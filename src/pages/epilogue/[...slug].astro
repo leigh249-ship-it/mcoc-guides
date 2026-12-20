@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import MasteryToggle from '../../components/MasteryToggle.astro';
+import CompleteToggle from '../../components/CompleteToggle.astro';
 import PathTabs from '../../components/PathTabs.astro';
 import ChampPill from '../../components/ChampPill.astro';
 import NodeBadge from '../../components/NodeBadge.astro';
@@ -11,11 +12,11 @@ export async function getStaticPaths() {
   const quests = await getCollection('epilogue');
   return quests.map((entry) => ({
     params: { slug: entry.id },
-    props: { quest: entry.data },
+    props: { quest: entry.data, entryId: entry.id },
   }));
 }
 
-const { quest } = Astro.props;
+const { quest, entryId } = Astro.props;
 const label = quest.quest
   ? `The Epilogue • Part ${quest.part}.${quest.quest}`
   : `The Epilogue • Part ${quest.part}`;
@@ -31,7 +32,10 @@ const label = quest.quest
         </p>
         <h1 class="text-3xl font-bold mt-1">{quest.title}</h1>
       </div>
-      <MasteryToggle />
+      <div class="flex flex-col items-start sm:items-end gap-2">
+        <MasteryToggle />
+        <CompleteToggle id={`epilogue:${entryId}`} variant="page" />
+      </div>
     </header>
 
     <QuestProgressBar totalPaths={quest.paths.length} />

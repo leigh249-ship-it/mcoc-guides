@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import MasteryToggle from '../../components/MasteryToggle.astro';
+import CompleteToggle from '../../components/CompleteToggle.astro';
 import PathTabs from '../../components/PathTabs.astro';
 import ChampPill from '../../components/ChampPill.astro';
 import NodeBadge from '../../components/NodeBadge.astro';
@@ -11,11 +12,11 @@ export async function getStaticPaths() {
   const guides = await getCollection('everest');
   return guides.map((entry) => ({
     params: { slug: entry.id },
-    props: { guide: entry.data },
+    props: { guide: entry.data, entryId: entry.id },
   }));
 }
 
-const { guide } = Astro.props;
+const { guide, entryId } = Astro.props;
 ---
 
 <BaseLayout title={guide.title} description={guide.overview} maxWidth="max-w-4xl">
@@ -27,7 +28,10 @@ const { guide } = Astro.props;
         </p>
         <h1 class="text-3xl font-bold mt-1">{guide.title}</h1>
       </div>
-      <MasteryToggle />
+      <div class="flex flex-col items-start sm:items-end gap-2">
+        <MasteryToggle />
+        <CompleteToggle id={`sq:${entryId}`} variant="page" />
+      </div>
     </header>
 
     <QuestProgressBar totalPaths={guide.paths.length} />
