@@ -12,6 +12,14 @@ export interface CarinaChallenge {
     verdict: string; verdictKey: string; teams: string; alternateTeamGuide?: string | null;
     strategy: string; masteryTweaks?: string | null; hazards?: string | null;
   };
+  pathGuide?: PathGuide;
+}
+export interface PathFight {
+  fightNumber: number; defender: string; approxHp?: string | null;
+  primaryChamp?: string | null; backupChamp?: string | null; notes?: string | null;
+}
+export interface PathGuide {
+  pathName: string; recommendedTeam?: string | null; globalNotes?: string | null; pathFights: PathFight[];
 }
 export interface CarinaVolume {
   id: string; name: string; releaseDateLabel: string; progressionMin: string;
