@@ -1,0 +1,171 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const allChampions = (await getCollection('champions')).sort((a, b) =>
+  a.data.name.localeCompare(b.data.name)
+);
+
+const CLASSES = ['Mutant', 'Cosmic', 'Tech', 'Skill', 'Science', 'Mystic'] as const;
+const IMMUNITY_FILTERS = ['Bleed', 'Poison', 'Incinerate', 'Shock', 'Coldsnap', 'Frostbite', 'Reverse Controls', 'Nullify', 'Power Burn'];
+const UTILITY_FILTERS = ['Slow', 'Heal Block', 'Heal Reversal', 'Nullify', 'Armor Break', 'True Strike', 'Power Control', 'Miss', 'Evade', 'Ability Accuracy'];
+
+const classColors: Record<string, string> = {
+  Mutant: 'bg-amber-500/20 text-amber-300 border-amber-500/30',
+  Cosmic: 'bg-sky-500/20 text-sky-300 border-sky-500/30',
+  Tech: 'bg-blue-500/20 text-blue-300 border-blue-500/30',
+  Skill: 'bg-red-500/20 text-red-300 border-red-500/30',
+  Science: 'bg-emerald-500/20 text-emerald-300 border-emerald-500/30',
+  Mystic: 'bg-purple-500/20 text-purple-300 border-purple-500/30',
+};
+---
+
+<BaseLayout title="Champion Directory" maxWidth="max-w-6xl">
+  <div class="space-y-8">
+    <header class="border-b border-zinc-800 pb-6 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
+      <div>
+        <h1 class="text-3xl font-bold">Champion Directory</h1>
+        <p class="text-sm text-zinc-400 mt-1">
+          Filter by class, immunities, utility, tags, or Suicide mastery compatibility.
+        </p>
+      </div>
+      <div class="text-sm text-zinc-400">
+        Showing <strong id="visible-count" class="text-zinc-100">{allChampions.length}</strong> of {allChampions.length} champions
+      </div>
+    </header>
+
+    <section class="rounded-xl bg-zinc-900/60 border border-zinc-800 p-5 space-y-4">
+      <div class="grid sm:grid-cols-4 gap-3">
+        <input id="filter-search" type="search" placeholder="Search name or #tag (e.g. #Metal)..." class="sm:col-span-2 w-full rounded-lg bg-zinc-950 border border-zinc-800 px-3.5 py-2 text-sm text-zinc-100 placeholder-zinc-500 focus:outline-none focus:border-blue-500" />
+        <select id="filter-immunity" class="w-full rounded-lg bg-zinc-950 border border-zinc-800 px-3 py-2 text-sm text-zinc-100 focus:outline-none focus:border-blue-500">
+          <option value="">All Immunities</option>
+          {IMMUNITY_FILTERS.map((imm) => <option value={imm.toLowerCase()}>{imm}</option>)}
+        </select>
+        <select id="filter-utility" class="w-full rounded-lg bg-zinc-950 border border-zinc-800 px-3 py-2 text-sm text-zinc-100 focus:outline-none focus:border-blue-500">
+          <option value="">All Utility</option>
+          {UTILITY_FILTERS.map((util) => <option value={util.toLowerCase()}>{util}</option>)}
+        </select>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-zinc-800">
+        <div class="flex flex-wrap gap-1.5" id="class-filters">
+          <button type="button" data-class-btn="" class="class-btn px-3 py-1 rounded-md text-xs font-medium bg-blue-600 text-white border border-blue-500">All Classes</button>
+          {CLASSES.map((cls) => (
+            <button type="button" data-class-btn={cls} class="class-btn px-3 py-1 rounded-md text-xs font-medium bg-zinc-950 text-zinc-300 border border-zinc-800 hover:border-zinc-700">{cls}</button>
+          ))}
+        </div>
+
+        <div class="flex items-center gap-4">
+          <label class="inline-flex items-center gap-2 text-sm text-zinc-300 cursor-pointer select-none">
+            <input id="filter-suicides" type="checkbox" class="rounded bg-zinc-950 border-zinc-700 text-emerald-500 focus:ring-0" />
+            <span>Suicide-Friendly Only</span>
+          </label>
+          <button id="reset-filters" type="button" class="text-xs text-zinc-400 hover:text-zinc-200 underline">Reset</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="champ-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      {allChampions.map((entry) => {
+        const c = entry.data;
+        const searchBlob = `${c.name} ${c.tags.join(' ')}`.toLowerCase();
+        const immBlob = c.immunities.join(' | ').toLowerCase();
+        const utilBlob = c.utility.join(' | ').toLowerCase();
+        return (
+          <a
+            href={`/champions/${entry.id}`}
+            data-champ-card
+            data-search={searchBlob}
+            data-class={c.class}
+            data-immunities={immBlob}
+            data-utility={utilBlob}
+            data-suicide={c.suicideRating}
+            class="block rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-blue-500/50 transition space-y-3"
+          >
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <h2 class="font-semibold text-base text-zinc-100">{c.name}</h2>
+                <span class={`inline-block mt-1 text-[11px] font-medium px-2 py-0.5 rounded border ${classColors[c.class]}`}>{c.class}</span>
+              </div>
+              {c.suicideRating === 'Friendly' && (
+                <span class="text-[11px] px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">Suicide-Friendly</span>
+              )}
+            </div>
+            {c.immunities.length > 0 && (
+              <p class="text-xs text-zinc-400 line-clamp-1"><strong class="text-zinc-300">Immunities:</strong> {c.immunities.join(', ')}</p>
+            )}
+            {c.utility.length > 0 && (
+              <div class="flex flex-wrap gap-1">
+                {c.utility.slice(0, 3).map((u) => (
+                  <span class="text-[11px] px-2 py-0.5 rounded bg-zinc-950 border border-zinc-800 text-zinc-300">{u}</span>
+                ))}
+              </div>
+            )}
+          </a>
+        );
+      })}
+    </section>
+
+    <div id="empty-state" class="hidden text-center py-12 text-zinc-400 text-sm">
+      No champions match your current filters.
+    </div>
+  </div>
+
+  <script is:inline>
+    const searchInput = document.getElementById('filter-search');
+    const immunitySelect = document.getElementById('filter-immunity');
+    const utilitySelect = document.getElementById('filter-utility');
+    const suicideCheckbox = document.getElementById('filter-suicides');
+    const resetBtn = document.getElementById('reset-filters');
+    const classButtons = document.querySelectorAll('[data-class-btn]');
+    const cards = document.querySelectorAll('[data-champ-card]');
+    const visibleCountEl = document.getElementById('visible-count');
+    const emptyState = document.getElementById('empty-state');
+    let activeClass = '';
+
+    function applyFilters() {
+      const query = searchInput.value.trim().toLowerCase();
+      const imm = immunitySelect.value;
+      const util = utilitySelect.value;
+      const suicidesOnly = suicideCheckbox.checked;
+      let visible = 0;
+      cards.forEach((card) => {
+        const show =
+          (!query || card.dataset.search.includes(query)) &&
+          (!activeClass || card.dataset.class === activeClass) &&
+          (!imm || card.dataset.immunities.includes(imm)) &&
+          (!util || card.dataset.utility.includes(util)) &&
+          (!suicidesOnly || card.dataset.suicide === 'Friendly');
+        card.classList.toggle('hidden', !show);
+        if (show) visible++;
+      });
+      visibleCountEl.textContent = String(visible);
+      emptyState.classList.toggle('hidden', visible > 0);
+    }
+
+    classButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeClass = btn.getAttribute('data-class-btn') || '';
+        classButtons.forEach((b) => {
+          const isActive = (b.getAttribute('data-class-btn') || '') === activeClass;
+          b.className = isActive
+            ? 'class-btn px-3 py-1 rounded-md text-xs font-medium bg-blue-600 text-white border border-blue-500'
+            : 'class-btn px-3 py-1 rounded-md text-xs font-medium bg-zinc-950 text-zinc-300 border border-zinc-800 hover:border-zinc-700';
+        });
+        applyFilters();
+      });
+    });
+
+    searchInput.addEventListener('input', applyFilters);
+    immunitySelect.addEventListener('change', applyFilters);
+    utilitySelect.addEventListener('change', applyFilters);
+    suicideCheckbox.addEventListener('change', applyFilters);
+    resetBtn.addEventListener('click', () => {
+      searchInput.value = '';
+      immunitySelect.value = '';
+      utilitySelect.value = '';
+      suicideCheckbox.checked = false;
+      classButtons[0].click();
+    });
+  </script>
+</BaseLayout>

@@ -1,0 +1,17 @@
+---
+interface Props {
+  pathId: string;
+  label?: string;
+}
+
+const { pathId, label = 'Mark path complete' } = Astro.props;
+---
+
+<label class="inline-flex items-center gap-2.5 px-3 py-1.5 rounded-lg bg-zinc-950 border border-zinc-800 hover:border-emerald-500/50 text-sm text-zinc-200 cursor-pointer select-none transition">
+  <input
+    type="checkbox"
+    data-path-check={pathId}
+    class="w-4 h-4 rounded bg-zinc-900 border-zinc-700 text-emerald-500 focus:ring-0 focus:ring-offset-0 cursor-pointer"
+  />
+  <span data-path-check-label={pathId} data-default-label={label}>{label}</span>
+</label>

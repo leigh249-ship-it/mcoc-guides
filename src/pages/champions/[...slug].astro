@@ -1,0 +1,275 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import MasteryToggle from '../../components/MasteryToggle.astro';
+
+interface Backlink {
+  title: string;
+  url: string;
+  category: 'Carina' | 'Story' | 'Everest' | 'Epilogue';
+  suicidesOnly?: boolean;
+}
+
+export async function getStaticPaths() {
+  const [champions, carinaGuides, storyQuests, everestGuides, epilogueQuests] =
+    await Promise.all([
+      getCollection('champions'),
+      getCollection('carina'),
+      getCollection('story'),
+      getCollection('everest'),
+      getCollection('epilogue'),
+    ]);
+
+  const champMap = new Map(champions.map((c) => [c.id, c.data.name]));
+
+  const checkMultiPath = (
+    data: {
+      paths: Array<{
+        teams: { standard: Array<{ champId: string }>; suicides: Array<{ champId: string }> };
+        fights: Array<{ standardCounters: string[]; suicideCounters: string[] }>;
+      }>;
+      bosses: Array<{ standardCounters: string[]; suicideCounters: string[] }>;
+    },
+    id: string
+  ) => {
+    const inStd =
+      data.paths.some(
+        (p) =>
+          p.teams.standard.some((s) => s.champId === id) ||
+          p.fights.some((f) => f.standardCounters.includes(id))
+      ) || data.bosses.some((b) => b.standardCounters.includes(id));
+
+    const inSui =
+      data.paths.some(
+        (p) =>
+          p.teams.suicides.some((s) => s.champId === id) ||
+          p.fights.some((f) => f.suicideCounters.includes(id))
+      ) || data.bosses.some((b) => b.suicideCounters.includes(id));
+
+    return { inStd, inSui };
+  };
+
+  return champions.map((entry) => {
+    const id = entry.id;
+    const backlinks = new Map<string, Backlink>();
+
+    for (const guide of carinaGuides) {
+      const inStd =
+        guide.data.teams.standard.some((s) => s.champId === id) ||
+        guide.data.fights.some((f) => f.standardCounters.includes(id));
+      const inSui =
+        guide.data.teams.suicides.some((s) => s.champId === id) ||
+        guide.data.fights.some((f) => f.suicideCounters.includes(id));
+      if (inStd || inSui) {
+        const url = `/carina/${guide.id}`;
+        backlinks.set(url, {
+          title: `${guide.data.volume}: ${guide.data.title}`,
+          url,
+          category: 'Carina',
+          suicidesOnly: inSui && !inStd,
+        });
+      }
+    }
+
+    for (const quest of storyQuests) {
+      const { inStd, inSui } = checkMultiPath(quest.data, id);
+      if (inStd || inSui) {
+        const url = `/story/${quest.id}`;
+        backlinks.set(url, {
+          title: `Act ${quest.data.act}.${quest.data.chapter}.${quest.data.quest} — ${quest.data.title}`,
+          url,
+          category: 'Story',
+          suicidesOnly: inSui && !inStd,
+        });
+      }
+    }
+
+    for (const guide of everestGuides) {
+      const { inStd, inSui } = checkMultiPath(guide.data, id);
+      if (inStd || inSui) {
+        const url = `/everest/${guide.id}`;
+        backlinks.set(url, {
+          title: guide.data.title,
+          url,
+          category: 'Everest',
+          suicidesOnly: inSui && !inStd,
+        });
+      }
+    }
+
+    for (const quest of epilogueQuests) {
+      const { inStd, inSui } = checkMultiPath(quest.data, id);
+      if (inStd || inSui) {
+        const url = `/epilogue/${quest.id}`;
+        const partLabel = quest.data.quest ? `Part ${quest.data.part}.${quest.data.quest}` : `Part ${quest.data.part}`;
+        backlinks.set(url, {
+          title: `${partLabel} — ${quest.data.title}`,
+          url,
+          category: 'Epilogue',
+          suicidesOnly: inSui && !inStd,
+        });
+      }
+    }
+
+    return {
+      params: { slug: id },
+      props: {
+        champ: entry.data,
+        recommendedFor: Array.from(backlinks.values()),
+        champMap: Object.fromEntries(champMap),
+      },
+    };
+  });
+}
+
+const { champ, recommendedFor, champMap } = Astro.props;
+
+const classColors: Record<string, string> = {
+  Mutant: 'bg-amber-500/20 text-amber-300 border-amber-500/30',
+  Cosmic: 'bg-sky-500/20 text-sky-300 border-sky-500/30',
+  Tech: 'bg-blue-500/20 text-blue-300 border-blue-500/30',
+  Skill: 'bg-red-500/20 text-red-300 border-red-500/30',
+  Science: 'bg-emerald-500/20 text-emerald-300 border-emerald-500/30',
+  Mystic: 'bg-purple-500/20 text-purple-300 border-purple-500/30',
+};
+
+const categoryColors: Record<Backlink['category'], string> = {
+  Story: 'text-emerald-400',
+  Carina: 'text-amber-400',
+  Everest: 'text-purple-400',
+  Epilogue: 'text-indigo-400',
+};
+---
+
+<BaseLayout title={champ.name} maxWidth="max-w-4xl">
+  <div class="space-y-8">
+    <header class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 border-b border-zinc-800 pb-6">
+      <div>
+        <span class={`inline-block text-xs font-semibold px-2.5 py-0.5 rounded border ${classColors[champ.class]}`}>
+          {champ.class}
+        </span>
+        <h1 class="text-3xl font-bold mt-2">{champ.name}</h1>
+        <div class="flex flex-wrap gap-1.5 mt-2">
+          {champ.tags.map((tag) => (
+            <span class="text-xs px-2 py-0.5 rounded bg-zinc-900 border border-zinc-800 text-zinc-400">{tag}</span>
+          ))}
+        </div>
+      </div>
+      <MasteryToggle />
+    </header>
+
+    <section class="grid sm:grid-cols-3 gap-4 bg-zinc-900/60 border border-zinc-800 rounded-xl p-5 text-sm">
+      <div>
+        <span class="text-zinc-400 block">Suicide Masteries</span>
+        <strong class={champ.suicideRating === 'Friendly' ? 'text-emerald-400' : champ.suicideRating === 'Unfriendly' ? 'text-red-400' : 'text-amber-300'}>
+          {champ.suicideRating}
+        </strong>
+      </div>
+      <div>
+        <span class="text-zinc-400 block">Awakening</span>
+        <strong>{champ.awakening.needed} ({champ.awakening.sigLevel})</strong>
+      </div>
+      <div>
+        <span class="text-zinc-400 block">Best Relic</span>
+        <strong>{champ.bestRelic ?? 'Flexible'}</strong>
+      </div>
+      {champ.suicideNotes && (
+        <p class="sm:col-span-3 text-zinc-300 pt-3 border-t border-zinc-800">
+          <strong class="text-zinc-200">Suicide Note:</strong> {champ.suicideNotes}
+        </p>
+      )}
+    </section>
+
+    <section class="grid sm:grid-cols-2 gap-4">
+      <div class="rounded-xl bg-zinc-900/50 border border-zinc-800 p-5">
+        <h2 class="text-base font-semibold mb-2">Immunities & Resistances</h2>
+        {champ.immunities.length > 0 ? (
+          <ul class="list-disc pl-5 text-sm text-zinc-300 space-y-1">
+            {champ.immunities.map((item) => <li>{item}</li>)}
+          </ul>
+        ) : (
+          <p class="text-sm text-zinc-500">None</p>
+        )}
+      </div>
+      <div class="rounded-xl bg-zinc-900/50 border border-zinc-800 p-5">
+        <h2 class="text-base font-semibold mb-2">Key Utility</h2>
+        <ul class="list-disc pl-5 text-sm text-zinc-300 space-y-1">
+          {champ.utility.map((item) => <li>{item}</li>)}
+        </ul>
+      </div>
+    </section>
+
+    <section class="space-y-3">
+      <h2 class="text-xl font-semibold">How to Play (Rotations)</h2>
+      <div class="grid gap-3 text-sm">
+        <div class="rounded-lg bg-zinc-900 border border-zinc-800 p-4">
+          <strong class="text-blue-400 block mb-1">Short Fights (Questing / BG)</strong>
+          <p class="text-zinc-300">{champ.rotations.short}</p>
+        </div>
+        <div class="rounded-lg bg-zinc-900 border border-zinc-800 p-4">
+          <strong class="text-blue-400 block mb-1">Long Fights (Everest / Bosses)</strong>
+          <p class="text-zinc-300">{champ.rotations.long}</p>
+        </div>
+        {champ.rotations.suicides && (
+          <div class="only-suicides rounded-lg bg-emerald-950/40 border border-emerald-500/30 p-4">
+            <strong class="text-emerald-400 block mb-1">Suicide-Safe Rotation</strong>
+            <p class="text-zinc-200">{champ.rotations.suicides}</p>
+          </div>
+        )}
+      </div>
+    </section>
+
+    <section class="grid sm:grid-cols-2 gap-4 text-sm">
+      <div class="rounded-xl bg-zinc-900/50 border border-zinc-800 p-5">
+        <h2 class="text-base font-semibold mb-1.5">Signature Ability</h2>
+        <p class="text-zinc-300">{champ.awakening.summary}</p>
+      </div>
+      <div class="rounded-xl bg-zinc-900/50 border border-zinc-800 p-5">
+        <h2 class="text-base font-semibold mb-1.5">Fighting Against {champ.name}</h2>
+        <p class="text-zinc-300">{champ.defenseTips}</p>
+      </div>
+    </section>
+
+    {champ.notableSynergies.length > 0 && (
+      <section class="space-y-3">
+        <h2 class="text-xl font-semibold">Notable Synergies</h2>
+        <div class="grid sm:grid-cols-2 gap-3 text-sm">
+          {champ.notableSynergies.map((syn) => {
+            const partnerName = champMap[syn.partnerId] ?? syn.partnerId;
+            return (
+              <div class="rounded-lg bg-zinc-900 border border-zinc-800 p-4">
+                {champMap[syn.partnerId] ? (
+                  <a href={`/champions/${syn.partnerId}`} class="font-semibold text-blue-400 hover:underline">{partnerName}</a>
+                ) : (
+                  <span class="font-semibold text-zinc-200">{partnerName}</span>
+                )}
+                <p class="text-zinc-400 mt-1">{syn.effect}</p>
+              </div>
+            );
+          })}
+        </div>
+      </section>
+    )}
+
+    <section class="space-y-3 pt-4 border-t border-zinc-800">
+      <h2 class="text-xl font-semibold">Recommended For</h2>
+      {recommendedFor.length > 0 ? (
+        <div class="grid sm:grid-cols-2 gap-3">
+          {recommendedFor.map((link) => (
+            <a href={link.url} class="flex items-center justify-between p-4 rounded-lg bg-zinc-900 border border-zinc-800 hover:border-blue-500/50 transition">
+              <div>
+                <span class={`text-xs uppercase tracking-wide font-medium ${categoryColors[link.category]}`}>{link.category}</span>
+                <p class="font-medium text-sm text-zinc-100 mt-0.5">{link.title}</p>
+              </div>
+              {link.suicidesOnly && (
+                <span class="text-xs px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-300 shrink-0 ml-2">Suicides</span>
+              )}
+            </a>
+          ))}
+        </div>
+      ) : (
+        <p class="text-sm text-zinc-500">No quest guides link to {champ.name} yet.</p>
+      )}
+    </section>
+  </div>
+</BaseLayout>

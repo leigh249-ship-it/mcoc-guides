@@ -1,0 +1,49 @@
+---
+import { getEntry } from 'astro:content';
+
+interface Props {
+  id: string;
+  size?: 'sm' | 'md';
+}
+
+const { id, size = 'sm' } = Astro.props;
+const entry = await getEntry('champions', id);
+
+const dotColors: Record<string, string> = {
+  Mutant: 'bg-amber-400',
+  Cosmic: 'bg-sky-400',
+  Tech: 'bg-blue-500',
+  Skill: 'bg-red-500',
+  Science: 'bg-emerald-400',
+  Mystic: 'bg-purple-400',
+};
+
+const fallbackName = id
+  .split('-')
+  .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
+  .join(' ');
+
+const sizeClasses =
+  size === 'md'
+    ? 'px-2.5 py-1 text-sm gap-2'
+    : 'px-2 py-0.5 text-xs gap-1.5';
+---
+
+{entry ? (
+  <a
+    href={`/champions/${entry.id}`}
+    class={`inline-flex items-center rounded-md bg-zinc-900 border border-zinc-800 font-medium text-zinc-100 hover:border-blue-500/60 hover:text-blue-300 transition ${sizeClasses}`}
+  >
+    <span
+      class={`w-2 h-2 rounded-full shrink-0 ${dotColors[entry.data.class] ?? 'bg-zinc-500'}`}
+      aria-hidden="true"
+    />
+    <span>{entry.data.name}</span>
+  </a>
+) : (
+  <span
+    class={`inline-flex items-center rounded-md bg-zinc-900/50 border border-zinc-800/60 font-medium text-zinc-400 ${sizeClasses}`}
+  >
+    <span>{fallbackName}</span>
+  </span>
+)}

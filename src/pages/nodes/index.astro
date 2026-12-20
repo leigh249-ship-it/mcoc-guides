@@ -1,0 +1,115 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import nodes from '../../data/nodes.json';
+
+interface NodeEntry {
+  name: string;
+  summary: string;
+  counters?: string[];
+}
+
+const nodeList = Object.entries(nodes as Record<string, NodeEntry>)
+  .map(([id, data]) => ({ id, ...data }))
+  .sort((a, b) => a.name.localeCompare(b.name));
+---
+
+<BaseLayout title="Node Glossary" description="Searchable glossary of Marvel Contest of Champions quest nodes, mechanics, and counters." maxWidth="max-w-6xl">
+  <div class="space-y-8">
+    <header class="border-b border-zinc-800 pb-6 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
+      <div>
+        <h1 class="text-3xl font-bold">Node Glossary</h1>
+        <p class="text-sm text-zinc-400 mt-1">
+          Search quest nodes by name, mechanic, or counter (e.g. "Regen", "Slow", "Poison").
+        </p>
+      </div>
+      <div class="text-sm text-zinc-400">
+        Showing <strong id="visible-count" class="text-zinc-100">{nodeList.length}</strong> of {nodeList.length} nodes
+      </div>
+    </header>
+
+    <section class="flex flex-col sm:flex-row gap-3">
+      <input id="node-search" type="search" placeholder="Filter nodes by name, effect, or counter..." class="flex-1 rounded-lg bg-zinc-900 border border-zinc-800 px-4 py-2.5 text-sm text-zinc-100 placeholder-zinc-500 focus:outline-none focus:border-amber-500" />
+      <button id="reset-node-search" type="button" class="px-4 py-2.5 rounded-lg bg-zinc-900 border border-zinc-800 text-sm text-zinc-300 hover:text-white hover:border-zinc-700 transition">Reset</button>
+    </section>
+
+    <section id="node-grid" class="grid md:grid-cols-2 gap-4">
+      {nodeList.map((node) => {
+        const searchBlob = [node.name, node.id, node.summary, ...(node.counters ?? [])].join(' ').toLowerCase();
+        return (
+          <article id={node.id} data-node-card data-search={searchBlob} class="scroll-mt-24 rounded-xl bg-zinc-900/70 border border-zinc-800 p-5 space-y-3 hover:border-amber-500/40 transition">
+            <div class="flex items-start justify-between gap-3">
+              <h2 class="font-semibold text-base text-amber-300">{node.name}</h2>
+              <code class="text-[11px] px-2 py-0.5 rounded bg-zinc-950 border border-zinc-800 text-zinc-500 shrink-0">{node.id}</code>
+            </div>
+            <p class="text-sm text-zinc-300 leading-relaxed">{node.summary}</p>
+            {node.counters && node.counters.length > 0 && (
+              <div class="pt-2 border-t border-zinc-800/80 flex flex-wrap items-center gap-1.5">
+                <span class="text-xs font-medium text-zinc-400 mr-1">Counters:</span>
+                {node.counters.map((counter) => (
+                  <span class="text-xs px-2 py-0.5 rounded bg-zinc-950 border border-zinc-800 text-zinc-300">{counter}</span>
+                ))}
+              </div>
+            )}
+          </article>
+        );
+      })}
+    </section>
+
+    <div id="node-empty-state" class="hidden text-center py-12 text-zinc-400 text-sm">
+      No nodes match your search.
+    </div>
+  </div>
+
+  <style is:global>
+    @keyframes node-card-flash {
+      0% { border-color: rgb(251 191 36); background-color: rgba(245, 158, 11, 0.16); box-shadow: 0 0 0 2px rgba(251, 191, 36, 0.45); }
+      70% { border-color: rgb(251 191 36); background-color: rgba(245, 158, 11, 0.12); box-shadow: 0 0 0 2px rgba(251, 191, 36, 0.3); }
+      100% { border-color: rgb(39 39 42); background-color: rgba(24, 24, 27, 0.7); box-shadow: 0 0 0 0 rgba(251, 191, 36, 0); }
+    }
+    .node-highlight { animation: node-card-flash 2.5s ease-out forwards; }
+  </style>
+
+  <script is:inline>
+    const searchInput = document.getElementById('node-search');
+    const resetBtn = document.getElementById('reset-node-search');
+    const cards = document.querySelectorAll('[data-node-card]');
+    const visibleCountEl = document.getElementById('visible-count');
+    const emptyState = document.getElementById('node-empty-state');
+
+    function filterNodes() {
+      const query = searchInput.value.trim().toLowerCase();
+      let visible = 0;
+      cards.forEach((card) => {
+        const match = !query || card.dataset.search.includes(query);
+        card.classList.toggle('hidden', !match);
+        if (match) visible++;
+      });
+      visibleCountEl.textContent = String(visible);
+      emptyState.classList.toggle('hidden', visible > 0);
+    }
+
+    function highlightFromHash() {
+      const id = decodeURIComponent(window.location.hash.slice(1));
+      if (!id) return;
+      const target = document.getElementById(id);
+      if (!target || !target.hasAttribute('data-node-card')) return;
+      if (target.classList.contains('hidden')) {
+        searchInput.value = '';
+        filterNodes();
+      }
+      target.classList.remove('node-highlight');
+      void target.offsetWidth;
+      target.classList.add('node-highlight');
+      target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    searchInput.addEventListener('input', filterNodes);
+    resetBtn.addEventListener('click', () => {
+      searchInput.value = '';
+      filterNodes();
+      searchInput.focus();
+    });
+    highlightFromHash();
+    window.addEventListener('hashchange', highlightFromHash);
+  </script>
+</BaseLayout>

@@ -1,0 +1,10 @@
+# Lines starting with # are ignored
+Hercules | Cosmic | #Hero, #Offensive: Raw Damage | | Friendly
+Cosmic Ghost Rider | Cosmic | #Villain, #Metal | Bleed, Incinerate | Friendly
+Doctor Doom | Mystic | #Villain, #Metal, #Size: XL | Armor Break, Shock | Neutral
+Wiccan | Mystic | #Hero, #Illuminati | Incinerate, Reverse Controls | Neutral
+Medusa | Cosmic | #Hero, #A-Force | Poison | Friendly
+Black Bolt | Cosmic | #Hero, #Illuminati | | Unfriendly
+Mister Fantastic | Science | #Hero, #Illuminati | | Friendly
+Namor | Mutant | #Hero, #Illuminati | | Friendly
+She-Hulk | Science | #Hero, #A-Force, #Size: XL | Poison | Unfriendly

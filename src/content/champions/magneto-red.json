@@ -1,0 +1,27 @@
+{
+  "name": "Magneto (Red)",
+  "class": "Mutant",
+  "tags": ["#Illuminati", "#Metal", "#Villain", "#X-Men", "#Size: M"],
+  "immunities": ["90% Bleed Resistance (Heals with Willpower)"],
+  "utility": [
+    "-70% Ability Accuracy vs #Metal",
+    "Unstoppable on Heavy",
+    "Armor Break & Shrapnel Bleeds",
+    "Heal Block (SP2)"
+  ],
+  "suicideRating": "Friendly",
+  "suicideNotes": "90% Bleed Resistance turns Double Edge into free Willpower healing, and his primary damage loop is SP3 (zero Recoil).",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened Fine (Sig 1+ adds burst damage)",
+    "summary": "Adds a cap on single-hit damage taken and extra burst damage on Heavy attacks, but his core #Metal shutdown works at Sig 0."
+  },
+  "bestRelic": "Wolverine (extra Bleed potency) or Storm (Prowess synergy)",
+  "rotations": {
+    "short": "Parry -> Hold Heavy to build 30-40 Prowess -> launch SP3. Against #Metal defenders, this usually ends the fight in one rotation.",
+    "long": "Build to 40+ Prowess via Heavy charges, launch SP3 to apply massive Shrapnel Bleeds and Armor Breaks, then repeat. Use SP2 only if you need Heal Block.",
+    "suicides": "Strictly Heavy-charge into SP3. Never throw SP1/SP2 unless you absolutely need SP2's Heal Block."
+  },
+  "defenseTips": "Avoid bringing #Metal champions against him. His SP1 is an easy dex; bait SP1s rather than pushing him to his harder-to-dex SP2.",
+  "notableSynergies": []
+}

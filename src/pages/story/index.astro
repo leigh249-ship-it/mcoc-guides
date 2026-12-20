@@ -1,0 +1,59 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const storyQuests = await getCollection('story');
+
+const storyByAct = new Map<number, typeof storyQuests>();
+for (const q of storyQuests) {
+  const act = q.data.act;
+  if (!storyByAct.has(act)) storyByAct.set(act, []);
+  storyByAct.get(act)!.push(q);
+}
+
+const sortedActs = Array.from(storyByAct.entries())
+  .sort((a, b) => b[0] - a[0])
+  .map(([act, quests]) => ({
+    act,
+    quests: quests.sort(
+      (a, b) => a.data.chapter - b.data.chapter || a.data.quest - b.data.quest
+    ),
+  }));
+---
+
+<BaseLayout title="Story Quests" description="Completion guides, path breakdowns, and boss phases for MCOC Story Quests." maxWidth="max-w-6xl">
+  <div class="space-y-8">
+    <header class="border-b border-zinc-800 pb-6 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
+      <div>
+        <p class="text-xs uppercase tracking-wider text-emerald-400 font-semibold">Progression</p>
+        <h1 class="text-3xl font-bold mt-1">Story Quests</h1>
+        <p class="text-sm text-zinc-400 mt-1">Path breakdowns, choice node tips, and boss phase guides grouped by Act.</p>
+      </div>
+      <span class="text-sm text-zinc-400">{storyQuests.length} quests published</span>
+    </header>
+
+    {sortedActs.length > 0 ? (
+      <div class="space-y-8">
+        {sortedActs.map(({ act, quests }) => (
+          <section class="space-y-3">
+            <h2 class="text-lg font-semibold text-zinc-200 border-b border-zinc-900 pb-2">Act {act}</h2>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+              {quests.map((q) => (
+                <a href={`/story/${q.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-emerald-500/50 transition space-y-1.5">
+                  <div class="flex items-center justify-between text-xs text-emerald-400 font-medium">
+                    <span>Act {q.data.act}.{q.data.chapter}.{q.data.quest}</span>
+                    <span class="text-zinc-500">{q.data.paths.length} paths</span>
+                  </div>
+                  <div class="font-semibold text-zinc-100">{q.data.title}</div>
+                  {q.data.overview && <p class="text-xs text-zinc-400 line-clamp-2">{q.data.overview}</p>}
+                </a>
+              ))}
+            </div>
+          </section>
+        ))}
+      </div>
+    ) : (
+      <p class="text-sm text-zinc-500">No story guides added yet.</p>
+    )}
+  </div>
+</BaseLayout>

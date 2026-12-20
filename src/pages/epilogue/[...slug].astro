@@ -1,0 +1,116 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import MasteryToggle from '../../components/MasteryToggle.astro';
+import PathTabs from '../../components/PathTabs.astro';
+import ChampPill from '../../components/ChampPill.astro';
+import NodeBadge from '../../components/NodeBadge.astro';
+import QuestProgressBar from '../../components/QuestProgressBar.astro';
+
+export async function getStaticPaths() {
+  const quests = await getCollection('epilogue');
+  return quests.map((entry) => ({
+    params: { slug: entry.id },
+    props: { quest: entry.data },
+  }));
+}
+
+const { quest } = Astro.props;
+const label = quest.quest
+  ? `The Epilogue • Part ${quest.part}.${quest.quest}`
+  : `The Epilogue • Part ${quest.part}`;
+---
+
+<BaseLayout title={`${label}: ${quest.title}`} description={quest.overview} maxWidth="max-w-4xl">
+  <div class="space-y-10">
+    <header class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 border-b border-zinc-800 pb-6">
+      <div>
+        <p class="text-sm text-indigo-400 font-medium">
+          {label}
+          {quest.energyPerPath && ` • ~${quest.energyPerPath} Energy/Path`}
+        </p>
+        <h1 class="text-3xl font-bold mt-1">{quest.title}</h1>
+      </div>
+      <MasteryToggle />
+    </header>
+
+    <QuestProgressBar totalPaths={quest.paths.length} />
+
+    <section class="bg-zinc-900/60 border border-zinc-800 rounded-xl p-5 space-y-4 text-sm">
+      <p class="text-zinc-300 leading-relaxed">{quest.overview}</p>
+      {quest.globalNodeIds.length > 0 && (
+        <div class="pt-3 border-t border-zinc-800">
+          <span class="text-zinc-400 block mb-1.5">Global Nodes</span>
+          <div class="flex flex-wrap gap-1.5">
+            {quest.globalNodeIds.map((nid) => <NodeBadge id={nid} />)}
+          </div>
+        </div>
+      )}
+    </section>
+
+    <section class="space-y-4">
+      <h2 class="text-xl font-semibold">Paths</h2>
+      <PathTabs paths={quest.paths} />
+    </section>
+
+    {quest.choiceNodeTip && (
+      <aside class="rounded-xl border border-indigo-500/30 bg-indigo-500/10 p-4 text-sm text-indigo-200">
+        <strong class="block text-indigo-300 mb-1">Choice Node (Before Boss)</strong>
+        {quest.choiceNodeTip}
+      </aside>
+    )}
+
+    {quest.bosses.length > 0 && (
+      <section class="space-y-5">
+        <h2 class="text-xl font-semibold">{quest.bosses.length > 1 ? 'Boss Options' : 'Boss Breakdown'}</h2>
+        {quest.bosses.map((boss) => (
+          <div class="rounded-xl border border-zinc-800 bg-zinc-900/60 p-5 space-y-4">
+            <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3">
+              <div class="space-y-2">
+                <div class="flex flex-wrap items-center gap-2">
+                  <h3 class="text-lg font-bold">{boss.title ?? 'Boss'}</h3>
+                  <ChampPill id={boss.defenderId} size="md" />
+                </div>
+                {boss.nodeIds.length > 0 && (
+                  <div class="flex flex-wrap gap-1.5">
+                    {boss.nodeIds.map((nid) => <NodeBadge id={nid} />)}
+                  </div>
+                )}
+              </div>
+              <div class="text-sm space-y-1 sm:text-right">
+                <span class="text-xs uppercase tracking-wide text-zinc-400 block">Top Counters</span>
+                <div class="only-standard flex flex-wrap sm:justify-end gap-1.5">
+                  {boss.standardCounters.map((cid) => <ChampPill id={cid} />)}
+                </div>
+                <div class="only-suicides flex flex-wrap sm:justify-end gap-1.5">
+                  {boss.suicideCounters.map((cid) => <ChampPill id={cid} />)}
+                </div>
+              </div>
+            </div>
+            <p class="text-sm text-zinc-300">{boss.overview}</p>
+            {boss.phases.length > 0 && (
+              <div class="grid gap-3 pt-2">
+                {boss.phases.map((p) => (
+                  <div class="rounded-lg bg-zinc-950/70 border border-zinc-800 p-3.5 text-sm">
+                    <div class="font-semibold text-amber-300">{p.phase}</div>
+                    <p class="text-zinc-300 mt-1"><strong>Goal:</strong> {p.goal}</p>
+                    <p class="text-zinc-400 mt-0.5"><strong>Watch out:</strong> {p.watchOut}</p>
+                  </div>
+                ))}
+              </div>
+            )}
+          </div>
+        ))}
+      </section>
+    )}
+
+    {quest.tips.length > 0 && (
+      <section class="space-y-2">
+        <h2 class="text-xl font-semibold">Quick Tips</h2>
+        <ul class="list-disc pl-5 space-y-1 text-sm text-zinc-300">
+          {quest.tips.map((tip) => <li>{tip}</li>)}
+        </ul>
+      </section>
+    )}
+  </div>
+</BaseLayout>

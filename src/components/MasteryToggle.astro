@@ -1,0 +1,45 @@
+<div class="inline-flex items-center rounded-lg bg-zinc-900 border border-zinc-800 p-1 text-xs font-medium" role="group" aria-label="Mastery setup">
+  <button
+    type="button"
+    data-mastery-btn="standard"
+    class="px-3 py-1.5 rounded-md transition"
+  >
+    Standard
+  </button>
+  <button
+    type="button"
+    data-mastery-btn="suicides"
+    class="px-3 py-1.5 rounded-md transition"
+  >
+    Suicides (Recoil)
+  </button>
+</div>
+
+<style is:global>
+  html[data-mastery="standard"] .only-suicides { display: none !important; }
+  html[data-mastery="suicides"] .only-standard { display: none !important; }
+
+  html[data-mastery="standard"] [data-mastery-btn="standard"],
+  html[data-mastery="suicides"] [data-mastery-btn="suicides"] {
+    background-color: #2563eb;
+    color: #ffffff;
+  }
+
+  html[data-mastery="standard"] [data-mastery-btn="suicides"],
+  html[data-mastery="suicides"] [data-mastery-btn="standard"] {
+    color: #a1a1aa;
+  }
+</style>
+
+<script is:inline>
+  if (!window.__masteryToggleInit) {
+    window.__masteryToggleInit = true;
+    document.addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-mastery-btn]');
+      if (!btn) return;
+      const mode = btn.getAttribute('data-mastery-btn');
+      document.documentElement.dataset.mastery = mode;
+      localStorage.setItem('mcoc-mastery', mode);
+    });
+  }
+</script>

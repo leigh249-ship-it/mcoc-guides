@@ -1,0 +1,210 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import MasteryToggle from '../components/MasteryToggle.astro';
+
+const [storyQuests, epilogueQuests, carinaGuides, everestGuides, champions] =
+  await Promise.all([
+    getCollection('story'),
+    getCollection('epilogue'),
+    getCollection('carina'),
+    getCollection('everest'),
+    getCollection('champions'),
+  ]);
+
+const storyByAct = new Map<number, typeof storyQuests>();
+for (const q of storyQuests) {
+  const act = q.data.act;
+  if (!storyByAct.has(act)) storyByAct.set(act, []);
+  storyByAct.get(act)!.push(q);
+}
+
+const sortedActs = Array.from(storyByAct.entries())
+  .sort((a, b) => b[0] - a[0])
+  .map(([act, quests]) => ({
+    act,
+    quests: quests.sort(
+      (a, b) => a.data.chapter - b.data.chapter || a.data.quest - b.data.quest
+    ),
+  }));
+
+const sortedEpilogue = [...epilogueQuests].sort(
+  (a, b) =>
+    a.data.part - b.data.part || (a.data.quest ?? 0) - (b.data.quest ?? 0)
+);
+
+const sortedCarina = [...carinaGuides].sort(
+  (a, b) =>
+    a.data.volume.localeCompare(b.data.volume) ||
+    a.data.title.localeCompare(b.data.title)
+);
+
+const sortedEverest = [...everestGuides].sort((a, b) =>
+  a.data.title.localeCompare(b.data.title)
+);
+---
+
+<BaseLayout title="Home" maxWidth="max-w-6xl">
+  <div class="space-y-14">
+    <section class="rounded-2xl bg-gradient-to-br from-zinc-900 via-zinc-900 to-blue-950/30 border border-zinc-800 p-6 sm:p-10 space-y-6">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+        <div class="space-y-2 max-w-2xl">
+          <h1 class="text-3xl sm:text-4xl font-bold tracking-tight">
+            MCOC Completion Guides & Champion Hub
+          </h1>
+          <p class="text-zinc-400 text-sm sm:text-base">
+            Fast, text-first path breakdowns, boss phase guides, and champion rotations—with built-in Standard and Suicide (Recoil) mastery toggles.
+          </p>
+        </div>
+        <div class="shrink-0">
+          <MasteryToggle />
+        </div>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-3 pt-2">
+        <a href="/champions" class="group rounded-xl bg-zinc-950/80 border border-zinc-800 p-4 hover:border-blue-500/60 transition">
+          <span class="text-xs uppercase tracking-wider text-blue-400 font-semibold">Database</span>
+          <div class="mt-1 flex items-baseline justify-between gap-2">
+            <span class="font-semibold text-zinc-100 group-hover:text-blue-300">Champions</span>
+            <span class="text-xs text-zinc-400">{champions.length}</span>
+          </div>
+          <p class="text-xs text-zinc-500 mt-1">Filter by class, utility & Suicides.</p>
+        </a>
+
+        <a href="#story" class="group rounded-xl bg-zinc-950/80 border border-zinc-800 p-4 hover:border-emerald-500/60 transition">
+          <span class="text-xs uppercase tracking-wider text-emerald-400 font-semibold">Progression</span>
+          <div class="mt-1 flex items-baseline justify-between gap-2">
+            <span class="font-semibold text-zinc-100 group-hover:text-emerald-300">Story</span>
+            <span class="text-xs text-zinc-400">{storyQuests.length}</span>
+          </div>
+          <p class="text-xs text-zinc-500 mt-1">Acts 6–9 paths & boss phases.</p>
+        </a>
+
+        <a href="#epilogue" class="group rounded-xl bg-zinc-950/80 border border-zinc-800 p-4 hover:border-indigo-500/60 transition">
+          <span class="text-xs uppercase tracking-wider text-indigo-400 font-semibold">Post-Act 9</span>
+          <div class="mt-1 flex items-baseline justify-between gap-2">
+            <span class="font-semibold text-zinc-100 group-hover:text-indigo-300">The Epilogue</span>
+            <span class="text-xs text-zinc-400">{sortedEpilogue.length}</span>
+          </div>
+          <p class="text-xs text-zinc-500 mt-1">Elder progression story quests.</p>
+        </a>
+
+        <a href="#carina" class="group rounded-xl bg-zinc-950/80 border border-zinc-800 p-4 hover:border-amber-500/60 transition">
+          <span class="text-xs uppercase tracking-wider text-amber-400 font-semibold">Objectives</span>
+          <div class="mt-1 flex items-baseline justify-between gap-2">
+            <span class="font-semibold text-zinc-100 group-hover:text-amber-300">Carina's</span>
+            <span class="text-xs text-zinc-400">{sortedCarina.length}</span>
+          </div>
+          <p class="text-xs text-zinc-500 mt-1">Restricted teams & 7-Star sets.</p>
+        </a>
+
+        <a href="#everest" class="group rounded-xl bg-zinc-950/80 border border-zinc-800 p-4 hover:border-purple-500/60 transition">
+          <span class="text-xs uppercase tracking-wider text-purple-400 font-semibold">Endgame</span>
+          <div class="mt-1 flex items-baseline justify-between gap-2">
+            <span class="font-semibold text-zinc-100 group-hover:text-purple-300">Everest</span>
+            <span class="text-xs text-zinc-400">{sortedEverest.length}</span>
+          </div>
+          <p class="text-xs text-zinc-500 mt-1">Necropolis, Epoch, Crucible & more.</p>
+        </a>
+      </div>
+    </section>
+
+    <section id="story" class="space-y-5 scroll-mt-24">
+      <div class="flex items-center justify-between border-b border-zinc-800 pb-3">
+        <h2 class="text-2xl font-bold">Story Quests</h2>
+        <span class="text-xs text-zinc-400">{storyQuests.length} published</span>
+      </div>
+      {sortedActs.length > 0 ? (
+        <div class="space-y-6">
+          {sortedActs.map(({ act, quests }) => (
+            <div class="space-y-3">
+              <h3 class="text-sm font-semibold uppercase tracking-wider text-zinc-400">Act {act}</h3>
+              <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                {quests.map((q) => (
+                  <a href={`/story/${q.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-emerald-500/50 transition space-y-1.5">
+                    <div class="flex items-center justify-between text-xs text-emerald-400 font-medium">
+                      <span>Act {q.data.act}.{q.data.chapter}.{q.data.quest}</span>
+                      <span class="text-zinc-500">{q.data.paths.length} paths</span>
+                    </div>
+                    <div class="font-semibold text-zinc-100">{q.data.title}</div>
+                  </a>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      ) : (
+        <p class="text-sm text-zinc-500">No story guides added yet.</p>
+      )}
+    </section>
+
+    <section id="epilogue" class="space-y-5 scroll-mt-24">
+      <div class="flex items-center justify-between border-b border-zinc-800 pb-3">
+        <h2 class="text-2xl font-bold">The Epilogue</h2>
+        <span class="text-xs text-zinc-400">{sortedEpilogue.length} published</span>
+      </div>
+      {sortedEpilogue.length > 0 ? (
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+          {sortedEpilogue.map((q) => {
+            const partLabel = q.data.quest ? `Part ${q.data.part}.${q.data.quest}` : `Part ${q.data.part}`;
+            return (
+              <a href={`/epilogue/${q.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-indigo-500/50 transition space-y-1.5">
+                <div class="flex items-center justify-between text-xs text-indigo-400 font-medium">
+                  <span>{partLabel}</span>
+                  <span class="text-zinc-500">{q.data.paths.length} paths</span>
+                </div>
+                <div class="font-semibold text-zinc-100">{q.data.title}</div>
+                <p class="text-xs text-zinc-400 line-clamp-1">{q.data.overview}</p>
+              </a>
+            );
+          })}
+        </div>
+      ) : (
+        <p class="text-sm text-zinc-500">No Epilogue quests added yet.</p>
+      )}
+    </section>
+
+    <section id="carina" class="space-y-5 scroll-mt-24">
+      <div class="flex items-center justify-between border-b border-zinc-800 pb-3">
+        <h2 class="text-2xl font-bold">Carina's Challenges</h2>
+        <span class="text-xs text-zinc-400">{sortedCarina.length} published</span>
+      </div>
+      {sortedCarina.length > 0 ? (
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+          {sortedCarina.map((guide) => (
+            <a href={`/carina/${guide.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-amber-500/50 transition space-y-1.5">
+              <div class="text-xs text-amber-400 font-medium">{guide.data.volume} • {guide.data.quest}</div>
+              <div class="font-semibold text-zinc-100">{guide.data.title}</div>
+              <p class="text-xs text-zinc-400 line-clamp-1">{guide.data.restrictions}</p>
+            </a>
+          ))}
+        </div>
+      ) : (
+        <p class="text-sm text-zinc-500">No Carina's Challenges added yet.</p>
+      )}
+    </section>
+
+    <section id="everest" class="space-y-5 scroll-mt-24">
+      <div class="flex items-center justify-between border-b border-zinc-800 pb-3">
+        <h2 class="text-2xl font-bold">Everest Content</h2>
+        <span class="text-xs text-zinc-400">{sortedEverest.length} published</span>
+      </div>
+      {sortedEverest.length > 0 ? (
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+          {sortedEverest.map((guide) => (
+            <a href={`/everest/${guide.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-purple-500/50 transition space-y-1.5">
+              <div class="flex items-center justify-between text-xs text-purple-400 font-medium">
+                <span>{guide.data.reviveEstimate}</span>
+                <span class="text-zinc-500">{guide.data.paths.length} paths</span>
+              </div>
+              <div class="font-semibold text-zinc-100">{guide.data.title}</div>
+              <p class="text-xs text-zinc-400 line-clamp-1">{guide.data.subtitle ?? guide.data.overview}</p>
+            </a>
+          ))}
+        </div>
+      ) : (
+        <p class="text-sm text-zinc-500">No Everest guides added yet.</p>
+      )}
+    </section>
+  </div>
+</BaseLayout>

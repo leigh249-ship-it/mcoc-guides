@@ -1,0 +1,302 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description?: string;
+  maxWidth?: 'max-w-4xl' | 'max-w-6xl';
+}
+
+const {
+  title,
+  description = 'Complete Marvel Contest of Champions completion guides, path breakdowns, and champion database.',
+  maxWidth = 'max-w-4xl',
+} = Astro.props;
+
+const navLinks = [
+  { label: 'Story', href: '/story' },
+  { label: 'Epilogue', href: '/epilogue' },
+  { label: 'Everest', href: '/everest' },
+  { label: "Carina's", href: '/carina' },
+  { label: 'Champions', href: '/champions' },
+  { label: 'Nodes', href: '/nodes' },
+];
+
+const currentPath = Astro.url.pathname;
+---
+
+<!doctype html>
+<html lang="en" data-mastery="standard" class="bg-zinc-950 text-zinc-100 antialiased">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <title>{title} — MCOC Guides</title>
+
+    <link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
+
+    <script is:inline>
+      const savedMastery = localStorage.getItem('mcoc-mastery') || 'standard';
+      document.documentElement.dataset.mastery = savedMastery;
+    </script>
+  </head>
+
+  <body class="min-h-screen flex flex-col">
+    <header class="sticky top-0 z-40 border-b border-zinc-800 bg-zinc-950/90 backdrop-blur">
+      <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-6">
+          <button
+            id="open-mobile-nav"
+            type="button"
+            class="md:hidden p-2 -ml-2 rounded-lg text-zinc-400 hover:text-zinc-100 hover:bg-zinc-900"
+            aria-label="Open menu"
+            aria-expanded="false"
+          >
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+
+          <a href="/" class="font-bold text-lg tracking-tight text-zinc-100 hover:text-blue-400 transition">
+            MCOC<span class="text-blue-500">Guides</span>
+          </a>
+
+          <nav class="hidden md:flex items-center gap-1">
+            {navLinks.map((link) => {
+              const isActive = currentPath.startsWith(link.href);
+              return (
+                <a
+                  href={link.href}
+                  class={`px-3 py-1.5 rounded-md text-sm font-medium transition ${
+                    isActive
+                      ? 'bg-zinc-800 text-white'
+                      : 'text-zinc-400 hover:text-zinc-100 hover:bg-zinc-900'
+                  }`}
+                >
+                  {link.label}
+                </a>
+              );
+            })}
+          </nav>
+        </div>
+
+        <button
+          id="open-search"
+          type="button"
+          class="flex items-center gap-3 px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-800 text-sm text-zinc-400 hover:text-zinc-200 hover:border-zinc-700 transition"
+          aria-label="Search site"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
+          </svg>
+          <span class="hidden sm:inline">Search quests, bosses, champs...</span>
+          <span class="sm:hidden">Search</span>
+          <kbd class="hidden lg:inline-block px-1.5 py-0.5 text-[11px] font-mono rounded bg-zinc-950 border border-zinc-800 text-zinc-400">
+            Ctrl K
+          </kbd>
+        </button>
+      </div>
+
+      <nav
+        id="mobile-nav"
+        class="hidden md:hidden border-t border-zinc-800 bg-zinc-950 px-4 py-3 space-y-1"
+      >
+        {navLinks.map((link) => {
+          const isActive = currentPath.startsWith(link.href);
+          return (
+            <a
+              href={link.href}
+              class={`block px-3 py-2 rounded-lg text-sm font-medium ${
+                isActive
+                  ? 'bg-zinc-800 text-white'
+                  : 'text-zinc-300 hover:bg-zinc-900 hover:text-white'
+              }`}
+            >
+              {link.label}
+            </a>
+          );
+        })}
+      </nav>
+    </header>
+
+    <main data-pagefind-body class={`flex-1 w-full ${maxWidth} mx-auto px-4 py-10`}>
+      <slot />
+    </main>
+
+    <footer class="border-t border-zinc-900 py-6 text-center text-xs text-zinc-500">
+      <div class="max-w-6xl mx-auto px-4">
+        MCOC Guides — Unofficial community resource. Not affiliated with Kabam.
+      </div>
+    </footer>
+
+    <dialog
+      id="search-modal"
+      class="w-full max-w-2xl rounded-xl bg-zinc-900 border border-zinc-800 text-zinc-100 p-0 backdrop:bg-black/75 backdrop:backdrop-blur-sm m-auto mt-20"
+    >
+      <div class="flex items-center justify-between px-4 py-3 border-b border-zinc-800">
+        <span class="text-sm font-medium text-zinc-300">Search MCOC Guides</span>
+        <button
+          id="close-search"
+          type="button"
+          class="text-xs px-2 py-1 rounded bg-zinc-800 text-zinc-300 hover:text-white"
+        >
+          ESC
+        </button>
+      </div>
+      <div class="p-4 max-h-[70vh] overflow-y-auto">
+        <div id="pagefind-search"></div>
+      </div>
+    </dialog>
+
+    <style is:global>
+      :root {
+        --pagefind-ui-scale: 0.9;
+        --pagefind-ui-primary: #3b82f6;
+        --pagefind-ui-text: #f4f4f5;
+        --pagefind-ui-background: #09090b;
+        --pagefind-ui-border: #27272a;
+        --pagefind-ui-tag: #18181b;
+        --pagefind-ui-border-width: 1px;
+        --pagefind-ui-border-radius: 8px;
+        --pagefind-ui-font: inherit;
+      }
+      .pagefind-ui__result-link {
+        color: #60a5fa !important;
+      }
+      .pagefind-ui__result-excerpt mark {
+        background-color: rgba(59, 130, 246, 0.25);
+        color: #ffffff;
+        padding: 0 2px;
+        border-radius: 2px;
+      }
+    </style>
+
+    <script is:inline>
+      const modal = document.getElementById('search-modal');
+      const openBtn = document.getElementById('open-search');
+      const closeBtn = document.getElementById('close-search');
+      const searchContainer = document.getElementById('pagefind-search');
+      let pagefindLoaded = false;
+
+      async function openSearch() {
+        modal.showModal();
+        if (!pagefindLoaded) {
+          pagefindLoaded = true;
+          try {
+            await new Promise((resolve, reject) => {
+              const script = document.createElement('script');
+              script.src = '/pagefind/pagefind-ui.js';
+              script.onload = resolve;
+              script.onerror = reject;
+              document.head.appendChild(script);
+            });
+            new window.PagefindUI({
+              element: '#pagefind-search',
+              showSubResults: true,
+              showImages: false,
+            });
+          } catch {
+            searchContainer.innerHTML =
+              '<p class="text-sm text-zinc-400">Search index not built yet. Run <code class="text-blue-400">npm run build && npm run preview</code> to test Pagefind locally.</p>';
+          }
+        }
+        setTimeout(() => {
+          const input = searchContainer.querySelector('input');
+          if (input) input.focus();
+        }, 50);
+      }
+
+      openBtn.addEventListener('click', openSearch);
+      closeBtn.addEventListener('click', () => modal.close());
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) modal.close();
+      });
+      window.addEventListener('keydown', (e) => {
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+          e.preventDefault();
+          modal.open ? modal.close() : openSearch();
+        }
+      });
+
+      const mobileNavBtn = document.getElementById('open-mobile-nav');
+      const mobileNav = document.getElementById('mobile-nav');
+      mobileNavBtn?.addEventListener('click', () => {
+        const isHidden = mobileNav.classList.toggle('hidden');
+        mobileNavBtn.setAttribute('aria-expanded', String(!isHidden));
+      });
+    </script>
+
+    <script is:inline>
+      (function () {
+        const STORAGE_KEY = 'mcoc-progress-v1';
+        const pageKey = window.location.pathname.replace(/\/+$/, '') || '/';
+
+        function loadStore() {
+          try {
+            return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+          } catch {
+            return {};
+          }
+        }
+
+        function saveStore(store) {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(store));
+        }
+
+        function syncUI() {
+          const store = loadStore();
+          const doneList = new Set(store[pageKey] || []);
+
+          document.querySelectorAll('[data-path-check]').forEach((input) => {
+            const id = input.getAttribute('data-path-check');
+            const isDone = doneList.has(id);
+            input.checked = isDone;
+            const labelEl = document.querySelector(`[data-path-check-label="${id}"]`);
+            if (labelEl) {
+              labelEl.textContent = isDone ? 'Completed' : labelEl.dataset.defaultLabel;
+            }
+          });
+
+          document.querySelectorAll('[data-tab-done]').forEach((badge) => {
+            const id = badge.getAttribute('data-tab-done');
+            badge.classList.toggle('hidden', !doneList.has(id));
+          });
+
+          document.querySelectorAll('[data-quest-progress]').forEach((wrap) => {
+            const total = Number(wrap.getAttribute('data-total-paths') || 0);
+            const count = doneList.size;
+            const pct = total > 0 ? Math.min(100, Math.round((count / total) * 100)) : 0;
+            const countEl = wrap.querySelector('[data-progress-count]');
+            const barEl = wrap.querySelector('[data-progress-bar]');
+            if (countEl) countEl.textContent = String(count);
+            if (barEl) barEl.style.width = `${pct}%`;
+          });
+        }
+
+        document.addEventListener('change', (e) => {
+          const input = e.target.closest('[data-path-check]');
+          if (!input) return;
+          const id = input.getAttribute('data-path-check');
+          const store = loadStore();
+          const doneList = new Set(store[pageKey] || []);
+          if (input.checked) doneList.add(id);
+          else doneList.delete(id);
+          store[pageKey] = Array.from(doneList);
+          saveStore(store);
+          syncUI();
+        });
+
+        document.addEventListener('click', (e) => {
+          const resetBtn = e.target.closest('[data-progress-reset]');
+          if (!resetBtn) return;
+          const store = loadStore();
+          delete store[pageKey];
+          saveStore(store);
+          syncUI();
+        });
+
+        syncUI();
+      })();
+    </script>
+  </body>
+</html>

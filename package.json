@@ -1,0 +1,21 @@
+{
+  "name": "mcoc-guides",
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "astro dev",
+    "validate": "node scripts/validate-refs.mjs",
+    "scaffold:champs": "node scripts/scaffold-champions.mjs",
+    "check:tbd": "node scripts/check-tbd.mjs",
+    "build": "npm run validate && npm run check:tbd && astro build && npx pagefind --site dist",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "^5.0.0",
+    "tailwindcss": "^4.0.0",
+    "@tailwindcss/vite": "^4.0.0"
+  },
+  "devDependencies": {
+    "pagefind": "^1.3.0"
+  }
+}

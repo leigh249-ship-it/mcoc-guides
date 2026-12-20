@@ -1,0 +1,12 @@
+{
+  "biohazard": {
+    "name": "Biohazard",
+    "summary": "Hitting the defender has a chance to inflict Bleed; hitting into their block has a chance to inflict Poison.",
+    "counters": ["Bleed Immunity", "Poison Immunity", "Ghost", "Magneto (Red)"]
+  },
+  "enhanced-special-1": {
+    "name": "Enhanced Special 1",
+    "summary": "Defender's Special 1 deals 40% more damage and is harder to survive on block.",
+    "counters": ["Dexterity", "Power Control"]
+  }
+}
