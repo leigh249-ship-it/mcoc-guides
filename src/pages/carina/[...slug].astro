@@ -1,117 +1,90 @@
 ---
-import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import MasteryToggle from '../../components/MasteryToggle.astro';
-import ChampPill from '../../components/ChampPill.astro';
-import NodeBadge from '../../components/NodeBadge.astro';
-import PathCheckbox from '../../components/PathCheckbox.astro';
+import { carinaVolumes, carinaChallenges, verdictStyle } from '../../data/carina';
 
-export async function getStaticPaths() {
-  const guides = await getCollection('carina');
-  return guides.map((entry) => ({
-    params: { slug: entry.id },
-    props: { guide: entry.data },
-  }));
+export function getStaticPaths() {
+  return [
+    ...carinaVolumes.map((v) => ({ params: { slug: v.id }, props: { kind: 'volume', id: v.id } })),
+    ...carinaChallenges.map((c) => ({ params: { slug: c.id }, props: { kind: 'challenge', id: c.id } })),
+  ];
 }
 
-const { guide } = Astro.props;
+const { kind, id } = Astro.props;
+const volume = kind === 'volume' ? carinaVolumes.find((v) => v.id === id)! : null;
+const challenge = kind === 'challenge' ? carinaChallenges.find((c) => c.id === id)! : null;
+const volumeOfChallenge = challenge ? carinaVolumes.find((v) => v.id === challenge.volumeId)! : null;
+const list = volume ? carinaChallenges.filter((c) => c.volumeId === volume.id) : [];
+const siblings = challenge ? carinaChallenges.filter((c) => c.volumeId === challenge.volumeId) : [];
+const idx = challenge ? siblings.findIndex((c) => c.id === challenge.id) : -1;
+const title = volume ? volume.name : `${challenge!.name} · ${challenge!.volume}`;
+const desc = volume ? `Carina's Challenges: ${volume.name}.` : `${challenge!.name}: teams, strategy and Suicides verdict.`;
 ---
 
-<BaseLayout title={`${guide.volume}: ${guide.title}`} description={guide.overview ?? guide.restrictions} maxWidth="max-w-4xl">
-  <div class="space-y-10">
-    <header class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 border-b border-zinc-800 pb-6">
-      <div>
-        <p class="text-sm text-amber-400 font-medium">{guide.volume} • {guide.quest}</p>
-        <h1 class="text-3xl font-bold mt-1">{guide.title}</h1>
+<BaseLayout title={title} description={desc} maxWidth={volume ? 'max-w-6xl' : 'max-w-4xl'}>
+  {volume && (
+    <div class="space-y-8">
+      <header class="border-b border-zinc-800 pb-6 space-y-2">
+        <p class="text-xs uppercase tracking-wider text-amber-400 font-semibold"><a href="/carina" class="hover:underline">Carina's Challenges</a></p>
+        <h1 class="text-3xl font-bold">{volume.name}</h1>
+        <p class="text-sm text-zinc-400">{volume.challengeCount} challenges · {volume.progressionMin}</p>
+        {volume.milestonesNote && <p class="text-sm text-zinc-300 bg-zinc-900/60 border border-zinc-800 rounded-lg p-3">{volume.milestonesNote}</p>}
+      </header>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+        {list.map((c) => (
+          <a href={`/carina/${c.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-amber-500/50 transition space-y-2">
+            <div class="flex items-center justify-between text-xs text-amber-400 font-medium">
+              <span>#{c.number}</span>
+              <span class="text-zinc-400">{c.difficulty.rating}</span>
+            </div>
+            <div class="font-semibold text-zinc-100">{c.name}</div>
+            <p class="text-xs text-zinc-400 line-clamp-2">{c.rosterRestriction}</p>
+            <span class={`inline-block text-[11px] px-2 py-0.5 rounded border ${verdictStyle[c.suicides.verdictKey] ?? ''}`}>Suicides: {c.suicides.verdict}</span>
+          </a>
+        ))}
       </div>
-      <MasteryToggle />
-    </header>
-
-    <div class="flex flex-wrap items-center justify-between gap-4 bg-zinc-900/60 border border-zinc-800 rounded-xl p-5 text-sm">
-      <div class="space-y-1 max-w-2xl">
-        <span class="text-zinc-400 block">Restrictions</span>
-        <strong class="text-zinc-100">{guide.restrictions}</strong>
-        {guide.overview && <p class="text-zinc-300 pt-2">{guide.overview}</p>}
-      </div>
-      <PathCheckbox pathId="complete" label="Mark challenge complete" />
     </div>
+  )}
 
-    <section class="space-y-4">
-      <div class="only-standard space-y-2">
-        <h2 class="text-xl font-semibold">Recommended Team (Standard)</h2>
-        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">
-          {guide.teams.standard.map((slot) => (
-            <div class="flex items-center justify-between p-3 rounded-lg bg-zinc-900/70 border border-zinc-800">
-              <ChampPill id={slot.champId} size="md" />
-              <span class="text-xs px-2 py-0.5 rounded bg-zinc-800 text-zinc-300">
-                {slot.isFlex ? 'Flex' : slot.role}
-              </span>
-            </div>
-          ))}
-        </div>
-      </div>
+  {challenge && (
+    <div class="space-y-8">
+      <header class="border-b border-zinc-800 pb-6 space-y-2">
+        <p class="text-xs uppercase tracking-wider text-amber-400 font-semibold">
+          <a href="/carina" class="hover:underline">Carina's Challenges</a> ·
+          <a href={`/carina/${volumeOfChallenge!.id}`} class="hover:underline"> {challenge.volume}</a> · #{challenge.number}
+        </p>
+        <h1 class="text-3xl font-bold">{challenge.name}</h1>
+        <p class="text-sm text-zinc-400">{challenge.difficulty.rating} · {challenge.progressionReq}</p>
+      </header>
 
-      <div class="only-suicides space-y-2">
-        <h2 class="text-xl font-semibold text-emerald-300">Recommended Team (Suicides)</h2>
-        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">
-          {guide.teams.suicides.map((slot) => (
-            <div class="flex items-center justify-between p-3 rounded-lg bg-zinc-900/70 border border-zinc-800">
-              <ChampPill id={slot.champId} size="md" />
-              <span class="text-xs px-2 py-0.5 rounded bg-zinc-800 text-zinc-300">
-                {slot.isFlex ? 'Flex' : slot.role}
-              </span>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-
-    {guide.fights.length > 0 && (
-      <section class="space-y-4">
-        <h2 class="text-xl font-semibold">Key Fights</h2>
-        <div class="rounded-xl border border-zinc-800 bg-zinc-900/60 overflow-x-auto sm:overflow-visible">
-          <table class="w-full text-sm text-left border-collapse">
-            <thead>
-              <tr class="border-b border-zinc-800 text-zinc-400 text-xs uppercase">
-                <th class="p-3">Defender</th>
-                <th class="p-3">Nodes</th>
-                <th class="p-3">Counters</th>
-                <th class="p-3">Notes</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-zinc-800/80">
-              {guide.fights.map((fight) => (
-                <tr>
-                  <td class="p-3"><ChampPill id={fight.defenderId} /></td>
-                  <td class="p-3">
-                    <div class="flex flex-wrap gap-1">
-                      {fight.nodeIds.map((nid) => <NodeBadge id={nid} />)}
-                    </div>
-                  </td>
-                  <td class="p-3">
-                    <div class="only-standard flex flex-wrap gap-1.5">
-                      {fight.standardCounters.map((cid) => <ChampPill id={cid} />)}
-                    </div>
-                    <div class="only-suicides flex flex-wrap gap-1.5">
-                      {fight.suicideCounters.map((cid) => <ChampPill id={cid} />)}
-                    </div>
-                  </td>
-                  <td class="p-3 text-zinc-300 text-xs">{fight.notes ?? ''}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
+      <section class="grid sm:grid-cols-2 gap-4 bg-zinc-900/60 border border-zinc-800 rounded-xl p-5 text-sm">
+        <div><span class="text-zinc-400 block">Quest path</span><strong>{challenge.questPath}</strong></div>
+        <div><span class="text-zinc-400 block">Roster restriction</span><strong>{challenge.rosterRestriction}</strong></div>
+        {challenge.rewardsSummary && <div class="sm:col-span-2"><span class="text-zinc-400 block">Rewards</span>{challenge.rewardsSummary}</div>}
+        {challenge.keyNotes && <div class="sm:col-span-2"><span class="text-zinc-400 block">Notes</span>{challenge.keyNotes}</div>}
       </section>
-    )}
 
-    {guide.tips.length > 0 && (
-      <section class="space-y-2">
-        <h2 class="text-xl font-semibold">Quick Tips</h2>
-        <ul class="list-disc pl-5 space-y-1 text-sm text-zinc-300">
-          {guide.tips.map((tip) => <li>{tip}</li>)}
-        </ul>
+      <section class="space-y-3">
+        <h2 class="text-xl font-bold border-b border-zinc-800 pb-2">Standard</h2>
+        <div><span class="text-xs uppercase tracking-wider text-zinc-500">Team</span><p class="text-zinc-200">{challenge.standard.teams}</p></div>
+        <div><span class="text-xs uppercase tracking-wider text-zinc-500">Strategy</span><p class="text-zinc-300 text-sm">{challenge.standard.strategy}</p></div>
       </section>
-    )}
-  </div>
+
+      <section class="space-y-3">
+        <div class="flex items-center justify-between gap-3 border-b border-zinc-800 pb-2">
+          <h2 class="text-xl font-bold">Suicides</h2>
+          <span class={`text-xs px-2 py-1 rounded border ${verdictStyle[challenge.suicides.verdictKey] ?? ''}`}>{challenge.suicides.verdict}</span>
+        </div>
+        <div><span class="text-xs uppercase tracking-wider text-zinc-500">Team</span><p class="text-zinc-200">{challenge.suicides.teams}</p></div>
+        {challenge.suicides.alternateTeamGuide && <div><span class="text-xs uppercase tracking-wider text-zinc-500">Alternate team</span><p class="text-zinc-300 text-sm">{challenge.suicides.alternateTeamGuide}</p></div>}
+        <div><span class="text-xs uppercase tracking-wider text-zinc-500">Strategy</span><p class="text-zinc-300 text-sm">{challenge.suicides.strategy}</p></div>
+        {challenge.suicides.masteryTweaks && <div><span class="text-xs uppercase tracking-wider text-zinc-500">Mastery tweaks</span><p class="text-zinc-300 text-sm">{challenge.suicides.masteryTweaks}</p></div>}
+        {challenge.suicides.hazards && <div><span class="text-xs uppercase tracking-wider text-zinc-500">Hazards</span><p class="text-zinc-300 text-sm">{challenge.suicides.hazards}</p></div>}
+      </section>
+
+      <nav class="flex justify-between text-sm border-t border-zinc-800 pt-4">
+        {idx > 0 ? <a href={`/carina/${siblings[idx - 1].id}`} class="text-zinc-400 hover:text-zinc-100">← {siblings[idx - 1].name}</a> : <span />}
+        {idx < siblings.length - 1 ? <a href={`/carina/${siblings[idx + 1].id}`} class="text-zinc-400 hover:text-zinc-100">{siblings[idx + 1].name} →</a> : <span />}
+      </nav>
+    </div>
+  )}
 </BaseLayout>

@@ -1,54 +1,31 @@
 ---
-import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-
-const carinaGuides = await getCollection('carina');
-
-const byVolume = new Map<string, typeof carinaGuides>();
-for (const g of carinaGuides) {
-  const vol = g.data.volume;
-  if (!byVolume.has(vol)) byVolume.set(vol, []);
-  byVolume.get(vol)!.push(g);
-}
-
-const sortedVolumes = Array.from(byVolume.entries())
-  .sort((a, b) => a[0].localeCompare(b[0]))
-  .map(([volume, guides]) => ({
-    volume,
-    guides: guides.sort((a, b) => a.data.title.localeCompare(b.data.title)),
-  }));
+import { carinaVolumes, carinaChallenges, carinaMeta } from '../../data/carina';
 ---
 
-<BaseLayout title="Carina's Challenges" description="Restricted-team completion guides for Carina's Challenges in Marvel Contest of Champions." maxWidth="max-w-6xl">
+<BaseLayout title="Carina's Challenges" description="Teams, strategy and Suicides verdicts for every Carina's Challenge in Marvel Contest of Champions." maxWidth="max-w-6xl">
   <div class="space-y-8">
     <header class="border-b border-zinc-800 pb-6 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
       <div>
         <p class="text-xs uppercase tracking-wider text-amber-400 font-semibold">Objectives</p>
         <h1 class="text-3xl font-bold mt-1">Carina's Challenges</h1>
-        <p class="text-sm text-zinc-400 mt-1">Restricted-team guides with Standard and Suicide mastery setups grouped by volume.</p>
+        <p class="text-sm text-zinc-400 mt-1">Pick a volume. Every challenge has a Standard team and a Suicides verdict.</p>
       </div>
-      <span class="text-sm text-zinc-400">{carinaGuides.length} guides published</span>
+      <span class="text-sm text-zinc-400">{carinaChallenges.length} challenges · updated {carinaMeta.lastUpdated}</span>
     </header>
 
-    {sortedVolumes.length > 0 ? (
-      <div class="space-y-8">
-        {sortedVolumes.map(({ volume, guides }) => (
-          <section class="space-y-3">
-            <h2 class="text-lg font-semibold text-zinc-200 border-b border-zinc-900 pb-2">{volume}</h2>
-            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
-              {guides.map((guide) => (
-                <a href={`/carina/${guide.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-amber-500/50 transition space-y-1.5">
-                  <div class="text-xs text-amber-400 font-medium">{guide.data.quest}</div>
-                  <div class="font-semibold text-zinc-100">{guide.data.title}</div>
-                  <p class="text-xs text-zinc-400 line-clamp-2">{guide.data.restrictions}</p>
-                </a>
-              ))}
-            </div>
-          </section>
-        ))}
-      </div>
-    ) : (
-      <p class="text-sm text-zinc-500">No Carina's Challenges added yet.</p>
-    )}
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+      {carinaVolumes.map((v) => (
+        <a href={`/carina/${v.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-5 hover:border-amber-500/50 transition space-y-1">
+          <div class="text-xs text-amber-400 font-medium">{v.challengeCount} challenges · {v.progressionMin}</div>
+          <div class="text-lg font-semibold text-zinc-100">{v.name}</div>
+        </a>
+      ))}
+      <a href="/carina/suicides-guide" class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-5 hover:border-amber-500/50 transition space-y-1">
+        <div class="text-xs text-amber-400 font-medium">Masteries</div>
+        <div class="text-lg font-semibold text-zinc-100">Suicides Guide</div>
+        <div class="text-xs text-zinc-400">Mastery setup and when to turn Suicides off.</div>
+      </a>
+    </div>
   </div>
 </BaseLayout>

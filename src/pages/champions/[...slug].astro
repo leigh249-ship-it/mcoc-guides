@@ -11,10 +11,9 @@ interface Backlink {
 }
 
 export async function getStaticPaths() {
-  const [champions, carinaGuides, storyQuests, everestGuides, epilogueQuests] =
+  const [champions, storyQuests, everestGuides, epilogueQuests] =
     await Promise.all([
       getCollection('champions'),
-      getCollection('carina'),
       getCollection('story'),
       getCollection('everest'),
       getCollection('epilogue'),
@@ -52,24 +51,6 @@ export async function getStaticPaths() {
   return champions.map((entry) => {
     const id = entry.id;
     const backlinks = new Map<string, Backlink>();
-
-    for (const guide of carinaGuides) {
-      const inStd =
-        guide.data.teams.standard.some((s) => s.champId === id) ||
-        guide.data.fights.some((f) => f.standardCounters.includes(id));
-      const inSui =
-        guide.data.teams.suicides.some((s) => s.champId === id) ||
-        guide.data.fights.some((f) => f.suicideCounters.includes(id));
-      if (inStd || inSui) {
-        const url = `/carina/${guide.id}`;
-        backlinks.set(url, {
-          title: `${guide.data.volume}: ${guide.data.title}`,
-          url,
-          category: 'Carina',
-          suicidesOnly: inSui && !inStd,
-        });
-      }
-    }
 
     for (const quest of storyQuests) {
       const { inStd, inSui } = checkMultiPath(quest.data, id);

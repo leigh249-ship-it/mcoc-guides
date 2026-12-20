@@ -43,23 +43,6 @@ const bossSchema = z.object({
   phases: z.array(bossPhaseSchema).default([]),
 });
 
-const carina = defineCollection({
-  loader: glob({ pattern: '**/*.json', base: './src/content/carina' }),
-  schema: z.object({
-    volume: z.string(),
-    quest: z.string(),
-    title: z.string(),
-    restrictions: z.string(),
-    overview: z.string().optional(),
-    teams: z.object({
-      standard: z.array(teamSlotSchema).default([]),
-      suicides: z.array(teamSlotSchema).default([]),
-    }),
-    fights: z.array(fightSchema).default([]),
-    tips: z.array(z.string()).default([]),
-  }),
-});
-
 const story = defineCollection({
   loader: glob({ pattern: '**/*.json', base: './src/content/story' }),
   schema: z.object({
@@ -143,4 +126,4 @@ const epilogue = defineCollection({
   }),
 });
 
-export const collections = { carina, story, champions, everest, epilogue };
+export const collections = { story, champions, everest, epilogue };

@@ -1,0 +1,1743 @@
+{
+  "meta": {
+    "title": "MCOC Carina's Challenges Master List",
+    "game": "Marvel Contest of Champions",
+    "lastUpdated": "2026-12-20",
+    "activeOnly": true,
+    "totalChallenges": 49,
+    "totalVolumes": 7,
+    "counts": {
+      "byVolume": {
+        "Vol 1 (May 2021)": 9,
+        "Vol 2 (Mar 2022)": 9,
+        "Vol 3 - EoP (Jan 2023)": 6,
+        "CCP 1 (Feb 2024)": 6,
+        "10th Anniv - Necro (Dec 2024)": 6,
+        "Heroes & Villains (Mar 2026)": 6,
+        "Elder Epilogue - Carina (Oct 2026)": 7
+      },
+      "byProgression": {
+        "Thronebreaker+": 23,
+        "Paragon+": 13,
+        "Elder": 7,
+        "Valiant+": 6
+      },
+      "byDifficulty": {
+        "4/5 - Very Hard": 20,
+        "3/5 - Hard": 12,
+        "5/5 - Everest": 10,
+        "2/5 - Moderate": 6,
+        "1/5 - Easy": 1
+      },
+      "bySuicidesVerdict": {
+        "Not Recommended (Turn OFF)": 19,
+        "Optimal (Keep ON)": 15,
+        "Viable (Alt Team / Partial)": 15
+      }
+    },
+    "filters": {
+      "volumes": [
+        "Vol 1 (May 2021)",
+        "Vol 2 (Mar 2022)",
+        "Vol 3 - EoP (Jan 2023)",
+        "CCP 1 (Feb 2024)",
+        "10th Anniv - Necro (Dec 2024)",
+        "Heroes & Villains (Mar 2026)",
+        "Elder Epilogue - Carina (Oct 2026)"
+      ],
+      "progressionTiers": [
+        "Thronebreaker+",
+        "Paragon+",
+        "Valiant+",
+        "Elder"
+      ],
+      "difficultyTiers": [
+        "1/5 - Easy",
+        "2/5 - Moderate",
+        "3/5 - Hard",
+        "4/5 - Very Hard",
+        "5/5 - Everest"
+      ],
+      "suicidesVerdicts": [
+        "Optimal (Keep ON)",
+        "Viable (Alt Team / Partial)",
+        "Not Recommended (Turn OFF)"
+      ]
+    }
+  },
+  "volumes": [
+    {
+      "id": "vol-1-may-2021",
+      "name": "Vol 1 (May 2021)",
+      "releaseDate": "2021-05",
+      "releaseDateLabel": "May 2021",
+      "progressionMin": "Thronebreaker+",
+      "challengeCount": 9,
+      "milestonesNote": "Completing all 9 Vol. 1 challenges awards 25% Tier 3 Alpha Catalyst, 25% Tier 6 Basic Catalyst, 1x Tier 5 Class Catalyst Selector, and 50x 6-Star Generic Signature Stones."
+    },
+    {
+      "id": "vol-2-mar-2022",
+      "name": "Vol 2 (Mar 2022)",
+      "releaseDate": "2022-03",
+      "releaseDateLabel": "Mar 2022",
+      "progressionMin": "Thronebreaker+",
+      "challengeCount": 9,
+      "milestonesNote": null
+    },
+    {
+      "id": "vol-3-eop-jan-2023",
+      "name": "Vol 3 - EoP (Jan 2023)",
+      "releaseDate": "2023-01",
+      "releaseDateLabel": "Jan 2023",
+      "progressionMin": "Thronebreaker+",
+      "challengeCount": 6,
+      "milestonesNote": "Volume 3 also includes Paragon-gated cumulative completion objectives for clearing multiple Volume 3 Eternity of Pain tag runs."
+    },
+    {
+      "id": "ccp-1-feb-2024",
+      "name": "CCP 1 (Feb 2024)",
+      "releaseDate": "2024-02",
+      "releaseDateLabel": "Feb 2024",
+      "progressionMin": "Paragon+",
+      "challengeCount": 6,
+      "milestonesNote": "Completing all 6 CCP 1 Community Challenges awards the \"Challenge Accepted\" title and an exclusive 7-Star CCP Champion Selector."
+    },
+    {
+      "id": "10th-anniv-necro-dec-2024",
+      "name": "10th Anniv - Necro (Dec 2024)",
+      "releaseDate": "2024-12",
+      "releaseDateLabel": "Dec 2024",
+      "progressionMin": "Paragon+",
+      "challengeCount": 6,
+      "milestonesNote": "Includes cumulative \"Complete Any 5\" and \"Complete All 6\" Solo Objectives; completing all 6 awards a 7-Star Maestro or Titan Nexus Selector and the \"Necromaster\" Legend title."
+    },
+    {
+      "id": "heroes-villains-mar-2026",
+      "name": "Heroes & Villains (Mar 2026)",
+      "releaseDate": "2026-03",
+      "releaseDateLabel": "Mar 2026",
+      "progressionMin": "Valiant+",
+      "challengeCount": 6,
+      "milestonesNote": "Includes permanent cumulative milestone objectives (Complete Any 4 Challenges for Tier 5 Alpha, and Complete All 6 Challenges for a Rank 5 Class Gem)."
+    },
+    {
+      "id": "elder-epilogue-carina-oct-2026",
+      "name": "Elder Epilogue - Carina (Oct 2026)",
+      "releaseDate": "2026-10",
+      "releaseDateLabel": "Oct 2026",
+      "progressionMin": "Elder",
+      "challengeCount": 7,
+      "milestonesNote": "Permanent Unlock & Awakening: Reach Elder progression and explore Book 2 Epilogue through E-4-2 (Dread Emperor Doom) to acquire 7-Star Carina. Completing all 7 Ouroboros boss-replay Solo Objectives with only Carina on your team awards the Cygnus Catalysts needed to rank her from Rank 1 to Rank 4 and reach Ascension 1. Fully exploring E-4-3 (Daughter and Elder – Carina) and E-4-4 (Closed Loop – Chronoserpent) permanently awards her Awakening Gem."
+    }
+  ],
+  "suicidesGuide": {
+    "summary": {
+      "totalChallenges": 49,
+      "optimal": 15,
+      "viable": 15,
+      "notRecommended": 19
+    },
+    "masterySetup": [
+      {
+        "topic": "Liquid Courage",
+        "recommendedRankOrRule": "3/3 (Max)",
+        "whyItMatters": "Permanent +30% Attack; Poison-immune champs get free damage with zero downside, and Double-Immune #Robots ignore both debuffs completely."
+      },
+      {
+        "topic": "Double Edge",
+        "recommendedRankOrRule": "3/3 (Max)",
+        "whyItMatters": "Permanent +30% Attack; Bleed expires after 16 seconds—pair with 3/3 Coagulate + 3/3 Willpower so Bleed-susceptible champs net-heal at fight start."
+      },
+      {
+        "topic": "Recoil",
+        "recommendedRankOrRule": "1/3 ONLY (Never 3/3)",
+        "whyItMatters": "Unlocks Liquid Courage/Double Edge while keeping self-damage at 5% per SP1/SP2. Use SP3 loops whenever possible (SP3 deals zero Recoil damage)."
+      },
+      {
+        "topic": "Willpower & Recovery",
+        "recommendedRankOrRule": "3/3 Willpower, 3/3 Recovery",
+        "whyItMatters": "Core sustain engine; turns Double Edge/Liquid Courage into net healing on Bleed-immune, Poison-immune, high-Coagulate, or debuff-shrugging champs."
+      },
+      {
+        "topic": "Coagulate",
+        "recommendedRankOrRule": "3/3 (Recommended)",
+        "whyItMatters": "Cuts Double Edge Bleed damage by 30%, dramatically reducing chip damage for non-immune or Poison-only-immune champs."
+      },
+      {
+        "topic": "When to Turn Suicides OFF",
+        "recommendedRankOrRule": "Solo non-immune & Heal Reversal fights",
+        "whyItMatters": "Turning off Suicides is cheaper in units for mandatory non-immune solos (Loki, Cyclops, Star-Lord, Doc Ock, Stark Spidey, Mojo, Carina) and fights with Void / Heal Reversal / forced SP1-SP2 prompts (Grandmaster, Superior Kang, Ares)."
+      }
+    ]
+  },
+  "challenges": [
+    {
+      "id": "vol-1-may-2021-1-mystic-dispersed",
+      "volumeId": "vol-1-may-2021",
+      "volume": "Vol 1 (May 2021)",
+      "number": 1,
+      "name": "Mystic Dispersed",
+      "releaseDate": "2021-05",
+      "releaseDateLabel": "May 2021",
+      "progressionReq": "Thronebreaker+",
+      "questPath": "Act 5.3.1 (Game Begins Anew)",
+      "rosterRestriction": "3-Star Non-Mystic Champions only",
+      "keyNotes": "Rewards 3-Star Cyclops (Blue Team & New Xavier School) for Miike's Revenge",
+      "rewardsSummary": "15,000x 6-Star Shards, 3x Tier 4 Class Catalyst Crystals, 3-Star Cyclops (Blue Team & New Xavier School)",
+      "difficulty": {
+        "score": 2,
+        "label": "Moderate",
+        "rating": "2/5 - Moderate"
+      },
+      "standard": {
+        "teams": "3-Star Cosmic Ghost Rider, Guillotine 2099, Spider-Man (Stark Enhanced), Ægon, Nick Fury, Colossus, Ghost",
+        "strategy": "Take the shortest outer path avoiding class gates; rely on high-burst or ramp champions (CGR, Ægon, Colossus) to overcome the -50% non-Mystic attack global."
+      },
+      "suicides": {
+        "verdict": "Optimal (Keep ON)",
+        "verdictKey": "optimal",
+        "teams": "3-Star Ghost, Omega Red, Corvus Glaive, Guillotine 2099, Warlock, Colossus",
+        "alternateTeamGuide": "3* Ghost, Omega Red, Corvus Glaive, Guillotine 2099, Warlock, Colossus, Kitty Pryde",
+        "strategy": "Strong with Suicides. Ghost converts Double Edge/Liquid Courage into huge Fury buffs via Phase + SP2 bursts; Omega Red activates Death Field immediately; G2099 and Warlock are double-immune (use SP3 on G2099 to skip Recoil).",
+        "masteryTweaks": "Ghost converts Double Edge/Liquid Courage into Fury + SP2 bursts; Omega Red starts with Death Field active (run 3/3 Coagulate); Corvus ignores Bleed with Glaive active and net-heals via Willpower; G2099/Warlock SP3 loop cleanly.",
+        "hazards": "Minimal; avoid unnecessary SP1/SP2 on non-immune backups."
+      }
+    },
+    {
+      "id": "vol-1-may-2021-2-asgardian-cheddar",
+      "volumeId": "vol-1-may-2021",
+      "volume": "Vol 1 (May 2021)",
+      "number": 2,
+      "name": "Asgardian Cheddar",
+      "releaseDate": "2021-05",
+      "releaseDateLabel": "May 2021",
+      "progressionReq": "Thronebreaker+",
+      "questPath": "Act 5.4.6 (Fight the Power)",
+      "rosterRestriction": "3-Star Loki only",
+      "keyNotes": "Solo Loki run against Act 5 Ultron",
+      "rewardsSummary": "15,000x 6-Star Shards, 7x Tier 4 Basic Catalysts, 300,000 Gold",
+      "difficulty": {
+        "score": 3,
+        "label": "Hard",
+        "rating": "3/5 - Hard"
+      },
+      "standard": {
+        "teams": "3-Star Loki (solo)",
+        "strategy": "Take the upper-right Vigor (Vitality) path; cast SP3 to apply Curse and spam heavies to refresh Curse and steal Vigor regeneration for near-immortality. Against Act 5 Ultron, apply Curse and parry to steal his Fury buffs and burst him down."
+      },
+      "suicides": {
+        "verdict": "Not Recommended (Turn OFF)",
+        "verdictKey": "not_recommended",
+        "teams": "3-Star Loki (solo — Suicides NOT recommended)",
+        "alternateTeamGuide": "3* Loki solo (no alternate champ allowed)",
+        "strategy": "Turn Suicides OFF if possible. Loki lacks Bleed/Poison immunity and relies on special cycling; if forced to keep them on, max Willpower + Coagulate and use strictly SP3 (zero Recoil) while stealing Vigor regen to offset Liquid Courage.",
+        "masteryTweaks": "Turn Suicides OFF. Loki lacks immunities and must spam SP1/SP3 to maintain Curse on the Vigor path and Act 5 Ultron.",
+        "hazards": "Constant SP1 spam + zero immunities + low 3* HP pool."
+      }
+    },
+    {
+      "id": "vol-1-may-2021-3-miike-s-revenge",
+      "volumeId": "vol-1-may-2021",
+      "volume": "Vol 1 (May 2021)",
+      "number": 3,
+      "name": "Miike's Revenge",
+      "releaseDate": "2021-05",
+      "releaseDateLabel": "May 2021",
+      "progressionReq": "Thronebreaker+",
+      "questPath": "Act 5.2.6 (Abrogation)",
+      "rosterRestriction": "3-Star or lower Cyclops (Blue Team) and/or Cyclops (New Xavier School) only",
+      "keyNotes": "Rewards 3-Star Loki for Asgardian Cheddar",
+      "rewardsSummary": "7,500x 6-Star Shards, 6-Star Rank 1-2 Generic Gem, 3-Star Loki",
+      "difficulty": {
+        "score": 4,
+        "label": "Very Hard",
+        "rating": "4/5 - Very Hard"
+      },
+      "standard": {
+        "teams": "3-Star Cyclops (Blue Team) + 3-Star Cyclops (New Xavier School)",
+        "strategy": "Bring both 3-Star Cyclops variants to maximize value from team revives; take the simplest lane to The Collector and chip him down with unblockable SP1/SP2 beams during openings."
+      },
+      "suicides": {
+        "verdict": "Not Recommended (Turn OFF)",
+        "verdictKey": "not_recommended",
+        "teams": "3-Star Cyclops (Blue Team) + 3-Star Cyclops (New Xavier School) (Mixed / Optional)",
+        "alternateTeamGuide": "3* Cyclops (Blue Team) + 3* Cyclops (New Xavier School) (no alternates)",
+        "strategy": "Useful for faster Collector revive-chips (+60% attack before Collector KOs you anyway), but Liquid Courage + Recoil hurts path sustain; rely on basic combos/SP3 on path fights and dump SP1/SP2 only on Collector.",
+        "masteryTweaks": "Turn Suicides OFF. Both Cyclops variants lack immunities and rely heavily on SP1/SP2 beams; Recoil accelerates deaths vs. The Collector.",
+        "hazards": "Collector unblockable specials/Bane + zero immunities + special reliance."
+      }
+    },
+    {
+      "id": "vol-1-may-2021-4-1992-1997",
+      "volumeId": "vol-1-may-2021",
+      "volume": "Vol 1 (May 2021)",
+      "number": 4,
+      "name": "1992–1997",
+      "releaseDate": "2021-05",
+      "releaseDateLabel": "May 2021",
+      "progressionReq": "Thronebreaker+",
+      "questPath": "Act 6.1.5 (The Only Game in Town)",
+      "rosterRestriction": "5-Star 1990s X-Men only (Beast, Cyclops Blue Team, Gambit, Jubilee, Nightcrawler, Rogue, Storm, Wolverine)",
+      "keyNotes": "Pick any 5 of the 8 eligible Champions",
+      "rewardsSummary": "4-Star Star-Lord, 50% Tier 5 Basic Catalyst, 20% Tier 5 Class Catalyst Selector",
+      "difficulty": {
+        "score": 2,
+        "label": "Moderate",
+        "rating": "2/5 - Moderate"
+      },
+      "standard": {
+        "teams": "5-Star Rogue (MVP), Wolverine, Storm, Gambit, Jubilee",
+        "strategy": "Take the far-left Bane path; Rogue can solo nearly the entire lane and Crossbones boss using SP1 Life Steal and shortened debuff durations (refresh buffs/debuffs with basic hits) while timing Bane transfers cleanly."
+      },
+      "suicides": {
+        "verdict": "Viable (Alt Team / Partial)",
+        "verdictKey": "viable",
+        "teams": "5-Star Rogue (MVP), Wolverine, Storm, Gambit, Jubilee (Viable w/ Willpower)",
+        "alternateTeamGuide": "5* Rogue (MVP), Wolverine, Gambit, Storm, Nightcrawler",
+        "strategy": "Manageable with Rogue and Wolverine. Rogue shrinks Double Edge/Liquid Courage duration by 70% and heals Recoil via SP1 Life Steal; high-sig Wolverine out-heals Poison with Regeneration (avoid unnecessary SP1/SP2 casts).",
+        "masteryTweaks": "Run 3/3 Coagulate. Rogue reduces Double Edge duration by 70% and uses SP1 Life Steal to offset Recoil; Wolverine regens through chip; Gambit uses SP3 stun-lock. Consider turning OFF for Crossbones boss if Poison/Vigor out-races DPS.",
+        "hazards": "Crossbones boss (Vigor + Biohazard + Shrug-off); Poison reduces healing by 30%."
+      }
+    },
+    {
+      "id": "vol-1-may-2021-5-astral-anger",
+      "volumeId": "vol-1-may-2021",
+      "volume": "Vol 1 (May 2021)",
+      "number": 5,
+      "name": "Astral Anger",
+      "releaseDate": "2021-05",
+      "releaseDateLabel": "May 2021",
+      "progressionReq": "Thronebreaker+",
+      "questPath": "Act 6.2.5 (The World for the People)",
+      "rosterRestriction": "5-Star Cosmic Champions only",
+      "keyNotes": "Mordo boss",
+      "rewardsSummary": "20% Tier 5 Class Catalyst Selector, 5-Star Ms. Marvel (Kamala Khan), 500,000 Gold",
+      "difficulty": {
+        "score": 2,
+        "label": "Moderate",
+        "rating": "2/5 - Moderate"
+      },
+      "standard": {
+        "teams": "5-Star Hercules, Cosmic Ghost Rider, Corvus Glaive, Captain Marvel (Movie), Hyperion, Medusa",
+        "strategy": "Take Portal F (Poison lane) or the cleanest path for your roster; manage Do Not Go Gentle charges and counter Mordo by punishing heavies/specials without striking into parry-stun Astral Evade."
+      },
+      "suicides": {
+        "verdict": "Optimal (Keep ON)",
+        "verdictKey": "optimal",
+        "teams": "5-Star Corvus Glaive (MVP), Captain Marvel (Movie), Hercules, Angela (high sig), King Groot, Hyperion",
+        "alternateTeamGuide": "5* Corvus Glaive (MVP), Angela (high sig), Captain Marvel (Movie), Medusa, King Groot, Hyperion",
+        "strategy": "Very strong with Suicides. Corvus ignores Bleed damage while Glaive Immunity is active and heals Liquid Courage via Willpower; CMM is Poison-immune in Binary; Angela shrugs debuffs at high sig; stick to SP2/SP3 finishers to minimize Recoil.",
+        "masteryTweaks": "Take Portal F (Poison lane). Corvus heals off Liquid Courage while ignoring Bleed; Medusa/CMM/King Groot get free +30% attack. vs. Mordo boss, use heavy/intercepts or SP3 to avoid Astral Evade and Recoil.",
+        "hazards": "Mordo Astral Evade + global Do Not Go Gentle node."
+      }
+    },
+    {
+      "id": "vol-1-may-2021-6-super-punchout",
+      "volumeId": "vol-1-may-2021",
+      "volume": "Vol 1 (May 2021)",
+      "number": 6,
+      "name": "Super Punchout",
+      "releaseDate": "2021-05",
+      "releaseDateLabel": "May 2021",
+      "progressionReq": "Thronebreaker+",
+      "questPath": "Act 6.2.6 (Round Two)",
+      "rosterRestriction": "5-Star and/or 6-Star Ms. Marvel (Kamala Khan) only",
+      "keyNotes": "Can bring both 5-Star and 6-Star Kamala Khan on the same team (or solo) against The Champion",
+      "rewardsSummary": "20% Tier 5 Class Catalyst Selector, 1x Tier 2 Alpha Catalyst, 450,000 Gold",
+      "difficulty": {
+        "score": 3,
+        "label": "Hard",
+        "rating": "3/5 - Hard"
+      },
+      "standard": {
+        "teams": "6-Star (or 5-Star) Ms. Marvel (Kamala Khan) solo",
+        "strategy": "Take the easiest outer path (no linked nodes required on The Champion after Act 6 nerf); stack Fury buffs to push phases and dex The Champion's SP1 three times in the final 10% Indestructible phase."
+      },
+      "suicides": {
+        "verdict": "Viable (Alt Team / Partial)",
+        "verdictKey": "viable",
+        "teams": "6-Star (or 5-Star) Ms. Marvel (Kamala Khan) solo (Viable — Poison Immune)",
+        "alternateTeamGuide": "6* (or 5*) Kamala Khan solo (Poison immune)",
+        "strategy": "Surprisingly viable because Kamala Khan is Poison-immune (completely negating Liquid Courage). Let Double Edge expire with Coagulate + Willpower, then avoid spamming SP1/SP2 so Recoil does not chip you down before the final 10% phase.",
+        "masteryTweaks": "Poison immunity gives free +30% attack from Liquid Courage + Willpower healing from Double Edge (use 3/3 Coagulate). Favor SP3 in early phases; turn OFF if SP1/SP2 Recoil costs extra revives on The Champion's final 10%.",
+        "hazards": "Recoil from Fury-building SP1/SP2 + Champion final 10% phase."
+      }
+    },
+    {
+      "id": "vol-1-may-2021-7-o-canada",
+      "volumeId": "vol-1-may-2021",
+      "volume": "Vol 1 (May 2021)",
+      "number": 7,
+      "name": "O Canada",
+      "releaseDate": "2021-05",
+      "releaseDateLabel": "May 2021",
+      "progressionReq": "Thronebreaker+",
+      "questPath": "Labyrinth of Legends (Any full path)",
+      "rosterRestriction": "4-Star #Canadian Champions only",
+      "keyNotes": "Any full path completion",
+      "rewardsSummary": "1x 6-Star Nexus Crystal, 4x Tier 2 Alpha Catalysts, 1,000,000 Gold",
+      "difficulty": {
+        "score": 4,
+        "label": "Very Hard",
+        "rating": "4/5 - Very Hard"
+      },
+      "standard": {
+        "teams": "4-Star Guardian, Sasquatch, Sabretooth, Old Man Logan, Wolverine (Weapon X) / Squirrel Girl",
+        "strategy": "Take the Easy Path (Red Hulk start, Colossus-to-Falcon shortcut); build Guardian's force-field charges or Sasquatch's Wrath of Tanaraq to beat Enrage timers across long fights."
+      },
+      "suicides": {
+        "verdict": "Viable (Alt Team / Partial)",
+        "verdictKey": "viable",
+        "teams": "4-Star Sabretooth (MVP w/ Sasquatch/OML synergy), Old Man Logan, Sasquatch, Guardian, Wolverine (Weapon X)",
+        "alternateTeamGuide": "4* Sasquatch, Sabretooth, Guardian, Old Man Logan, Wolverine (Weapon X)",
+        "strategy": "Viable for beating Enrage timers. OML's Bleed resistance + Regen offsets Poison; Sasquatch's huge health pool + Regen + SP3 focus avoids Recoil; Sabretooth benefits heavily from +60% attack (use SP3-heavy loops to skip Recoil).",
+        "masteryTweaks": "Suicides +60% attack extends Labyrinth enrage timers. Run 3/3 Coagulate; use SP3 loops on Guardian/Sabretooth to avoid Recoil and rely on Sasquatch/OML Regen.",
+        "hazards": "Long 3M+ HP Labyrinth fights punish SP1/SP2 Recoil; Maestro boss."
+      }
+    },
+    {
+      "id": "vol-1-may-2021-8-inhuman-stamina",
+      "volumeId": "vol-1-may-2021",
+      "volume": "Vol 1 (May 2021)",
+      "number": 8,
+      "name": "Inhuman Stamina",
+      "releaseDate": "2021-05",
+      "releaseDateLabel": "May 2021",
+      "progressionReq": "Thronebreaker+",
+      "questPath": "Labyrinth of Legends (Any full path)",
+      "rosterRestriction": "4-Star #Inhuman Champions only (Black Bolt, Kamala Khan, Karnak, Medusa, Quake)",
+      "keyNotes": "Any full path completion",
+      "rewardsSummary": "20% Tier 6 Basic Catalyst, 1x Tier 5 Basic Catalyst, 750,000 Gold",
+      "difficulty": {
+        "score": 4,
+        "label": "Very Hard",
+        "rating": "4/5 - Very Hard"
+      },
+      "standard": {
+        "teams": "4-Star Medusa (carry), Black Bolt, Karnak, Quake, Kamala Khan (Royal Family synergy)",
+        "strategy": "Take the Easy Path; Medusa with Black Bolt + Karnak synergy gains permanent Armor Shattered and Fury stacks for top DPS; use Quake to bypass painful fights like Magik's Limbo."
+      },
+      "suicides": {
+        "verdict": "Optimal (Keep ON)",
+        "verdictKey": "optimal",
+        "teams": "4-Star Medusa (Poison immune), Black Bolt (Poison immune), Kamala Khan (Poison immune), Karnak (85% Poison resistance), Quake",
+        "alternateTeamGuide": "4* Medusa (MVP), Black Bolt, Kamala Khan, Karnak, Quake",
+        "strategy": "Strong with Suicides. Medusa, Black Bolt, and Kamala Khan ignore Liquid Courage entirely, while Karnak shrugs 85% of Poison; cycle SP3 into Armor Shattered on Medusa to minimize Recoil while melting LoL health pools before Enrage.",
+        "masteryTweaks": "Almost the entire Royal Family is Poison immune—free +30% attack (longer enrage timers) + net Willpower healing off Double Edge with 3/3 Coagulate. Use Medusa SP3 (Armor Shattered) + basic combos to skip Recoil.",
+        "hazards": "Recoil if spamming Medusa SP1/SP2 instead of SP3; Maestro boss."
+      }
+    },
+    {
+      "id": "vol-1-may-2021-9-dance-off",
+      "volumeId": "vol-1-may-2021",
+      "volume": "Vol 1 (May 2021)",
+      "number": 9,
+      "name": "Dance Off",
+      "releaseDate": "2021-05",
+      "releaseDateLabel": "May 2021",
+      "progressionReq": "Thronebreaker+",
+      "questPath": "Labyrinth of Legends (Any full path)",
+      "rosterRestriction": "4-Star Star-Lord only",
+      "keyNotes": "Solo Star-Lord run, any full path completion",
+      "rewardsSummary": "20% Tier 3 Alpha Catalyst, 1x Tier 5 Basic Catalyst, 750,000 Gold",
+      "difficulty": {
+        "score": 4,
+        "label": "Very Hard",
+        "rating": "4/5 - Very Hard"
+      },
+      "standard": {
+        "teams": "4-Star Star-Lord solo (high sig)",
+        "strategy": "Take the Easy Path; maintain a 100+ hit combo streak without dropping hits so Star-Lord's sig attack scaling clears fights before the second Enrage timer expires."
+      },
+      "suicides": {
+        "verdict": "Not Recommended (Turn OFF)",
+        "verdictKey": "not_recommended",
+        "teams": "4-Star Star-Lord solo (Suicides NOT recommended)",
+        "alternateTeamGuide": "4* Star-Lord solo (no alternate champ allowed)",
+        "strategy": "Turn Suicides OFF. Star-Lord has no Bleed/Poison immunity and fights run long; Liquid Courage + Recoil will KO you well before Enrage. If forced to run them, max Willpower + Coagulate and use strictly SP3 or pure basic combos (never SP1/SP2).",
+        "masteryTweaks": "Turn Suicides OFF. Star-Lord has zero immunities and depends on SP2 crits over multi-million HP Labyrinth fights.",
+        "hazards": "Zero immunities + constant SP2 spam across 1.5M–3.3M HP fights."
+      }
+    },
+    {
+      "id": "vol-2-mar-2022-1-hunk-of-junk",
+      "volumeId": "vol-2-mar-2022",
+      "volume": "Vol 2 (Mar 2022)",
+      "number": 1,
+      "name": "Hunk of Junk",
+      "releaseDate": "2022-03",
+      "releaseDateLabel": "Mar 2022",
+      "progressionReq": "Thronebreaker+",
+      "questPath": "Realm of Legends",
+      "rosterRestriction": "3-Star #Robot Champions only",
+      "keyNotes": "Full RoL completion",
+      "rewardsSummary": "25% Tier 5 Class Catalyst Selector, 1x 6-Star Cosmic/Tech Dual Crystal, 200,000 Gold",
+      "difficulty": {
+        "score": 1,
+        "label": "Easy",
+        "rating": "1/5 - Easy"
+      },
+      "standard": {
+        "teams": "3-Star Guillotine 2099 (MVP), Warlock, Nimrod, Ultron, Dragon Man",
+        "strategy": "Ramp Guillotine 2099 to 100 combo on Winter Soldier (finish with SP3) and sweep the entire quest; use Warlock's Infection or G2099's SP2 Spectre to shut down Wolverine's healing."
+      },
+      "suicides": {
+        "verdict": "Optimal (Keep ON)",
+        "verdictKey": "optimal",
+        "teams": "3-Star Guillotine 2099 (MVP), Warlock, Ultron, Nimrod, Dragon Man",
+        "alternateTeamGuide": "3* Guillotine 2099 (MVP), Warlock, Ultron, Nimrod, Dragon Man",
+        "strategy": "Best-in-slot for Suicides. Every #Robot is double-immune to Bleed & Poison; finish fights with G2099 SP3 to maintain 100 combo with zero Recoil, and use Warlock SP3/Infection or Ultron Regen against Wolverine.",
+        "masteryTweaks": "Every #Robot is double-immune to Bleed & Poison. Ramp G2099 to 100 combo on Winter Soldier, finish every fight with SP3 (zero Recoil), and use Warlock Infection or G2099 SP2 Spectre for Wolverine.",
+        "hazards": "None (avoid unnecessary SP1/SP2 throws)."
+      }
+    },
+    {
+      "id": "vol-2-mar-2022-2-king-of-the-combo",
+      "volumeId": "vol-2-mar-2022",
+      "volume": "Vol 2 (Mar 2022)",
+      "number": 2,
+      "name": "King of the Combo",
+      "releaseDate": "2022-03",
+      "releaseDateLabel": "Mar 2022",
+      "progressionReq": "Thronebreaker+",
+      "questPath": "Realm of Legends",
+      "rosterRestriction": "3-Star Ægon only",
+      "keyNotes": "Solo 3-Star Ægon full RoL run (high sig strongly recommended)",
+      "rewardsSummary": "25% Tier 5 Class Catalyst Selector, 1x 6-Star Mutant/Skill Dual Crystal, 200,000 Gold",
+      "difficulty": {
+        "score": 2,
+        "label": "Moderate",
+        "rating": "2/5 - Moderate"
+      },
+      "standard": {
+        "teams": "3-Star Ægon solo (high sig)",
+        "strategy": "Ramp combo on Winter Soldier and Captain Marvel; use heavy/SP3 fury chains and Despair mastery (or high-combo AAR + crits) to overpower Wolverine's regeneration."
+      },
+      "suicides": {
+        "verdict": "Optimal (Keep ON)",
+        "verdictKey": "optimal",
+        "teams": "3-Star Ægon solo (Strong / Fast Ramp)",
+        "alternateTeamGuide": "3* Ægon solo (high sig)",
+        "strategy": "Very strong with Suicides. Above 100 combo Ægon's Tenacity shrugs off Double Edge & Liquid Courage, and +60% attack helps power through Wolverine's regen; stick to basic attacks and SP3 to avoid Recoil chip damage.",
+        "masteryTweaks": "Elite Suicides solo. Once ramped, Ægon purifies Double Edge & Liquid Courage on crits while keeping +60% attack; rely on Heavies, basics, and SP3 to take zero Recoil.",
+        "hazards": "Poison/Bleed tick during early ramp (Winter Soldier/Capt. Marvel) before combo builds."
+      }
+    },
+    {
+      "id": "vol-2-mar-2022-3-teams-aplenty",
+      "volumeId": "vol-2-mar-2022",
+      "volume": "Vol 2 (Mar 2022)",
+      "number": 3,
+      "name": "Teams Aplenty",
+      "releaseDate": "2022-03",
+      "releaseDateLabel": "Mar 2022",
+      "progressionReq": "Thronebreaker+",
+      "questPath": "Realm of Legends",
+      "rosterRestriction": "3-Star #A-Force and/or #Illuminati Champions only",
+      "keyNotes": "Full RoL completion",
+      "rewardsSummary": "25% Tier 5 Class Catalyst Selector, 1x 6-Star Science/Mystic Dual Crystal, 200,000 Gold",
+      "difficulty": {
+        "score": 2,
+        "label": "Moderate",
+        "rating": "2/5 - Moderate"
+      },
+      "standard": {
+        "teams": "3-Star She-Hulk (MVP), Mr. Fantastic (support/Wolverine), Magneto (Red), Scarlet Witch, Black Panther",
+        "strategy": "Bait specials to stack She-Hulk's Passive Furies for huge damage; use Mr. Fantastic's Petrify pre-fights/debuffs to reverse or block Wolverine's regen, and Magneto for Vision."
+      },
+      "suicides": {
+        "verdict": "Viable (Alt Team / Partial)",
+        "verdictKey": "viable",
+        "teams": "3-Star She-Hulk (Poison immune), Captain Marvel (Movie), Black Bolt (Poison immune), Magneto (Red, Bleed resistant), Mr. Fantastic",
+        "alternateTeamGuide": "3* Namor (high sig — reflects Suicides), Captain Marvel (Movie), Medusa, Black Bolt, She-Hulk, Mr. Fantastic (Wolverine support)",
+        "strategy": "Solid with Poison-immune carries. She-Hulk, CMM, and Black Bolt ignore Liquid Courage; ramp She-Hulk via heavies/basic hits with minimal SP1/SP2 usage to dodge Recoil, saving Mr. Fantastic strictly for pre-fights and Wolverine.",
+        "masteryTweaks": "CMM, Medusa, Black Bolt, and She-Hulk are Poison immune (free +30% attack + Willpower heal w/ 3/3 Coagulate); high-sig Namor reflects Bleed/Poison while attacking. Avoid She-Hulk SP1 spam—use CMM/Medusa or Heavy/SP3.",
+        "hazards": "She-Hulk's standard SP1 loop takes heavy Recoil; Mr. Fantastic is fragile under Suicides."
+      }
+    },
+    {
+      "id": "vol-2-mar-2022-4-new-heroes-and-foes",
+      "volumeId": "vol-2-mar-2022",
+      "volume": "Vol 2 (Mar 2022)",
+      "number": 4,
+      "name": "New Heroes and Foes",
+      "releaseDate": "2022-03",
+      "releaseDateLabel": "Mar 2022",
+      "progressionReq": "Thronebreaker+",
+      "questPath": "Act 6.3.1 (The World of Today)",
+      "rosterRestriction": "5-Star #New Avengers and/or #Villains of the Contest Champions only",
+      "keyNotes": "Medusa boss requires bleed counters",
+      "rewardsSummary": "9,000x Tier 3 Alpha Fragments, 25% Tier 5 Class Catalyst Selector, 500,000 Gold",
+      "difficulty": {
+        "score": 3,
+        "label": "Hard",
+        "rating": "3/5 - Hard"
+      },
+      "standard": {
+        "teams": "5-Star Squirrel Girl (top Medusa bleed counter), Joe Fixit, King Groot, Ultron, Wolverine",
+        "strategy": "Take the Biohazard or easiest path to Medusa; bring a reliable Bleed applier (Squirrel Girl parry-heavy/SP2, Wolverine, or Joe Fixit) since Medusa's Do You Bleed node only allows damage while Bleeding."
+      },
+      "suicides": {
+        "verdict": "Viable (Alt Team / Partial)",
+        "verdictKey": "viable",
+        "teams": "5-Star King Groot (MVP path carry), Ultron (double immune), Wolverine (Regen), Joe Fixit, Squirrel Girl (boss only)",
+        "alternateTeamGuide": "5* Ultron (MVP — double immune + Bleeds for Medusa), King Groot, Luke Cage, Red Hulk, Wolverine",
+        "strategy": "Viable with sustain path carries. King Groot shrugs Bleed/Poison with Fury stacks and heals massively via SP3 (zero Recoil) to clear Biohazard; Ultron is double-immune; keep Squirrel Girl healthy for Medusa and favor heavy/SP3 bleeds over SP1/SP2 spam.",
+        "masteryTweaks": "Ultron is the #1 Suicides swap here: double-immune AND applies Bleeds on crits to clear Act 6.3.1 Medusa's Do You Bleed node without special spam. Pair with Luke Cage (Bleed immune) or King Groot (Poison immune + Regen) for the path.",
+        "hazards": "Medusa's Do You Bleed node; non-Suicides MVP Squirrel Girl gets shredded by Recoil/Poison."
+      }
+    },
+    {
+      "id": "vol-2-mar-2022-5-sick-beast-of-a-player",
+      "volumeId": "vol-2-mar-2022",
+      "volume": "Vol 2 (Mar 2022)",
+      "number": 5,
+      "name": "Sick Beast of a Player",
+      "releaseDate": "2022-03",
+      "releaseDateLabel": "Mar 2022",
+      "progressionReq": "Thronebreaker+",
+      "questPath": "Act 6.3.3 (Revolt)",
+      "rosterRestriction": "5-Star Doctor Octopus only",
+      "keyNotes": "Solo Doctor Octopus run against Havok boss",
+      "rewardsSummary": "Tier 6 Basic Fragments, 25% Tier 5 Class Catalyst Selector, 500,000 Gold",
+      "difficulty": {
+        "score": 3,
+        "label": "Hard",
+        "rating": "3/5 - Hard"
+      },
+      "standard": {
+        "teams": "5-Star Doctor Octopus solo",
+        "strategy": "Take the simplest lane to Havok; on Havok, maintain Armor Up and a tight Power Lock loop (push Havok to 1 bar, parry-heavy refresh) so Havok never detonates Plasma charges."
+      },
+      "suicides": {
+        "verdict": "Not Recommended (Turn OFF)",
+        "verdictKey": "not_recommended",
+        "teams": "5-Star Doctor Octopus solo (Suicides NOT recommended)",
+        "alternateTeamGuide": "5* Doctor Octopus solo (no alternate champ allowed)",
+        "strategy": "Turn Suicides OFF. Doc Ock has no Bleed/Poison immunity and takes block/chip pressure while controlling Havok; if kept on, max Willpower + Coagulate and rely exclusively on SP3 to refresh Power Lock without Recoil damage.",
+        "masteryTweaks": "Turn Suicides OFF. Doc Ock lacks immunities and must frequently cycle SP1/SP3 to maintain Power Lock/Armor Up against Havok.",
+        "hazards": "Zero immunities + constant special rotation vs. Havok Plasma Detonation."
+      }
+    },
+    {
+      "id": "vol-2-mar-2022-6-revolution",
+      "volumeId": "vol-2-mar-2022",
+      "volume": "Vol 2 (Mar 2022)",
+      "number": 6,
+      "name": "Revolution",
+      "releaseDate": "2022-03",
+      "releaseDateLabel": "Mar 2022",
+      "progressionReq": "Thronebreaker+",
+      "questPath": "Act 6.4.6 (Reign)",
+      "rosterRestriction": "5-Star and/or 6-Star Hulk (Ragnarok), Thor (Ragnarok), and Korg only",
+      "keyNotes": "Grandmaster boss",
+      "rewardsSummary": "11,400x Tier 6 Basic Fragments, 4x Tier 5 Basic Catalysts, 500,000 Gold",
+      "difficulty": {
+        "score": 3,
+        "label": "Hard",
+        "rating": "3/5 - Hard"
+      },
+      "standard": {
+        "teams": "6-Star (and/or 5-Star) Hulk (Ragnarok), Thor (Ragnarok), and Korg",
+        "strategy": "Take the easiest Grandmaster lane; use Hulk (Ragnarok) for passive DoT / Face Me! matchups, follow Grandmaster prompts cleanly, and unleash your highest-rank attacker during Wounded phases."
+      },
+      "suicides": {
+        "verdict": "Viable (Alt Team / Partial)",
+        "verdictKey": "viable",
+        "teams": "6-Star Hulk (Ragnarok — Poison immune), Korg (Bleed immune), Thor (Ragnarok)",
+        "alternateTeamGuide": "6* Hulk (Ragnarok — Poison immune, primary carry), Korg (Bleed immune), Thor (Ragnarok)",
+        "strategy": "Solid with Suicides. Hulk (Ragnarok) ignores Liquid Courage and Korg ignores Double Edge, while +60% attack accelerates Grandmaster Wounded phases; avoid SP1/SP2 outside required Grandmaster prompts (stick to SP3 or basic combos).",
+        "masteryTweaks": "Hulk (Ragnarok) ignores Liquid Courage and Korg ignores Double Edge. However, Grandmaster prompts force SP1/SP2 throws—turn Suicides OFF before the boss if tight on revives.",
+        "hazards": "Grandmaster prompts force SP1/SP2 (guaranteed Recoil); Phase 3 reverse controls."
+      }
+    },
+    {
+      "id": "vol-2-mar-2022-7-come-out-to-play",
+      "volumeId": "vol-2-mar-2022",
+      "volume": "Vol 2 (Mar 2022)",
+      "number": 7,
+      "name": "Come Out to Play",
+      "releaseDate": "2022-03",
+      "releaseDateLabel": "Mar 2022",
+      "progressionReq": "Thronebreaker+",
+      "questPath": "Abyss of Legends (Green Goblin)",
+      "rosterRestriction": "#Spider-Verse Heroes only (any star rarity)",
+      "keyNotes": "Only requires defeating Green Goblin; no full path needed",
+      "rewardsSummary": "11,400x Tier 6 Basic Fragments (plus 6-Star Shards & Gold)",
+      "difficulty": {
+        "score": 2,
+        "label": "Moderate",
+        "rating": "2/5 - Moderate"
+      },
+      "standard": {
+        "teams": "Spider-Man (Stark Enhanced), Spider-Ham, Spider-Man 2099, Spider-Man (Stealth Suit), Peni Parker",
+        "strategy": "Enter Abyss Path 2/3 toward Green Goblin, defeat Green Goblin (control his regen/charges with Peni Heal Block, Spider-Ham Porker Poppers, or S2099), then quit out immediately once the objective completes."
+      },
+      "suicides": {
+        "verdict": "Viable (Alt Team / Partial)",
+        "verdictKey": "viable",
+        "teams": "Peni Parker (Poison immune + Sync Shield), Spider-Ham, Spider-Man 2099, Spider-Man (Stealth Suit), Silk",
+        "alternateTeamGuide": "Peni Parker (Poison immune + Sync Shield), Silk, Spider-Man 2099, Spider-Ham, Stealth Spidey",
+        "strategy": "Manageable for a single-fight sprint. Peni Parker ignores Poison and tanks chip damage with Sync Shield, while Spider-Ham punishes Goblin's specials with Poppers; limit SP1/SP2 casts to minimize Recoil.",
+        "masteryTweaks": "Only need to beat Green Goblin and quit out. Peni Parker handles Liquid Courage cleanly while Silk/Spider-Ham/Spidey 2099 burst GG down fast with +60% attack; stick to basics/SP3.",
+        "hazards": "Green Goblin Bag of Tricks DoT + Recoil on SP1/SP2 spam."
+      }
+    },
+    {
+      "id": "vol-2-mar-2022-8-mutant-domination",
+      "volumeId": "vol-2-mar-2022",
+      "volume": "Vol 2 (Mar 2022)",
+      "number": 8,
+      "name": "Mutant Domination",
+      "releaseDate": "2022-03",
+      "releaseDateLabel": "Mar 2022",
+      "progressionReq": "Thronebreaker+",
+      "questPath": "Abyss of Legends (Any full path)",
+      "rosterRestriction": "Mutant Class Champions only (any star rarity)",
+      "keyNotes": "Any full Abyss path completion",
+      "rewardsSummary": "9,000x Tier 3 Alpha Fragments (plus 6-Star Nexus / Rank-Up Resources)",
+      "difficulty": {
+        "score": 4,
+        "label": "Very Hard",
+        "rating": "4/5 - Very Hard"
+      },
+      "standard": {
+        "teams": "Stryfe (MVP), Apocalypse, Professor X, Onslaught, Magneto (Red), Kitty Pryde, Cable",
+        "strategy": "Take Path 1 (Easy Path); ramp Stryfe/Onslaught with Horseman Apocalypse & Prof X synergies, use Magneto to crush #Metal fights (IMIW, Darkhawk, Cyclops), and bring Stryfe/Kitty/Onslaught for Nameless Collector."
+      },
+      "suicides": {
+        "verdict": "Optimal (Keep ON)",
+        "verdictKey": "optimal",
+        "teams": "Kitty Pryde (MVP — Phase negates Recoil), Omega Red (MVP), Apocalypse (Bleed immune + Horseman), Colossus (Bleed immune), Cable, Mister Sinister",
+        "alternateTeamGuide": "Kitty Pryde (phases Recoil/DoT), Omega Red, Apocalypse + Cable (Heavy spam), Colossus, Onslaught, Namor, Toad",
+        "strategy": "Top-tier for Suicides. Kitty Pryde takes ZERO Recoil damage when throwing SP1/SP2 while Phased; Omega Red maintains nonstop Death Field; Apocalypse goes Bleed-immune after 8s and turns Omega/Cable into Horsemen; Sinister heals through debuffs via Willpower + Regen.",
+        "masteryTweaks": "Mutant thrives with Suicides in Abyss. Horseman Cable melts fights via Heavy Degens (zero Recoil); Kitty phases Recoil & DoT; Colossus, Apoc, and Onslaught maximize damage inside Abyss skirmish limits.",
+        "hazards": "Abyss Collector unblockable/unavoidable specials; avoid SP1/SP2 spam on Stryfe/Prof X."
+      }
+    },
+    {
+      "id": "vol-2-mar-2022-9-carina-s-challengers",
+      "volumeId": "vol-2-mar-2022",
+      "volume": "Vol 2 (Mar 2022)",
+      "number": 9,
+      "name": "Carina's Challengers",
+      "releaseDate": "2022-03",
+      "releaseDateLabel": "Mar 2022",
+      "progressionReq": "Thronebreaker+",
+      "questPath": "Abyss of Legends (Any full path)",
+      "rosterRestriction": "#Carina's Challengers Champions only (any star rarity)",
+      "keyNotes": "Any full Abyss path completion",
+      "rewardsSummary": "9,000x Tier 3 Alpha Fragments (plus 6-Star Nexus / Rank-Up Resources)",
+      "difficulty": {
+        "score": 4,
+        "label": "Very Hard",
+        "rating": "4/5 - Very Hard"
+      },
+      "standard": {
+        "teams": "Kate Bishop, Ægon, Stryfe, Shang-Chi, Longshot, Void, Falcon, Shuri, Wong, She-Hulk, Captain America (IW) (verified #Carina's Challengers pool)",
+        "strategy": "Take Path 1; ramp Ægon or carry with Kate Bishop/Shang-Chi/Stryfe, bring Longshot/Wong for buff-heavy Cosmics (CMM, VTD, Cull), Void/Shuri for regen/control fights, and Falcon/Ægon/Shang-Chi for Nameless Collector."
+      },
+      "suicides": {
+        "verdict": "Optimal (Keep ON)",
+        "verdictKey": "optimal",
+        "teams": "Immortal Abomination (MVP — loves Poison), Crossbones (shrugs debuffs into Fury), Ægon (Tenacity shrugs at 100+ combo), She-Hulk (Poison immune), Morningstar (Bleed immune), Stryfe",
+        "alternateTeamGuide": "Ægon (MVP — shrugs Suicides), Kingpin (Rage + Willpower), Guillotine 2099, Warlock, Diablo (heals from Poison), Claire Voyant",
+        "strategy": "Strong with Recoil-friendly #Carina's Challengers. Immortal Abomination converts Liquid Courage into Acid Burn pressure + healing; Crossbones shrugs Bleed/Poison into Fury stacks; Ægon shrugs debuffs once ramped; She-Hulk ignores Poison (rely on SP3/basics to dodge Recoil).",
+        "masteryTweaks": "Ægon + Kingpin + Diablo/G2099 make Abyss much faster with Suicides ON. Kingpin turns Bleed/Poison into instant Rage + Willpower heals; Ægon purifies debuffs and clears skirmish caps with +60% attack.",
+        "hazards": "Abyss Collector (rely on Ægon ramped basics/heavies/SP3 rather than SP1/SP2)."
+      }
+    },
+    {
+      "id": "vol-3-eop-jan-2023-1-eop-acceptance-robot",
+      "volumeId": "vol-3-eop-jan-2023",
+      "volume": "Vol 3 - EoP (Jan 2023)",
+      "number": 1,
+      "name": "EoP Acceptance: #Robot",
+      "releaseDate": "2023-01",
+      "releaseDateLabel": "Jan 2023",
+      "progressionReq": "Thronebreaker+",
+      "questPath": "Eternity of Pain – Acceptance (Either path + Nameless Thanos)",
+      "rosterRestriction": "#Robot Champions only",
+      "keyNotes": "3-Champion team; mid-path swap node allows non-tagged champ earlier if finishing team satisfies tag",
+      "rewardsSummary": "6-Star Class Nexus / Basic Crystal, Tier 6 Basic & Tier 3 Alpha Fragments, 6-Star Sig Stones",
+      "difficulty": {
+        "score": 3,
+        "label": "Hard",
+        "rating": "3/5 - Hard"
+      },
+      "standard": {
+        "teams": "Dragon Man (MVP right path vs. Ikaris/Thanos), Nebula (left path MVP), Warlock, Ultron, Omega Sentinel, Nimrod (swap in at mid-path node)",
+        "strategy": "Start with Hercules or a path specialist for the first 4 fights if desired, then swap to your all-#Robot finishing team at the mid-path swap node before Nameless Thanos (only the finishing roster must satisfy the tag)."
+      },
+      "suicides": {
+        "verdict": "Optimal (Keep ON)",
+        "verdictKey": "optimal",
+        "teams": "Guillotine 2099, Warlock, Ultron, Nimrod, Omega Sentinel, Dragon Man, Nebula",
+        "alternateTeamGuide": "Guillotine 2099, Warlock, Ultron, Nimrod, Omega Sentinel, Dragon Man, Nebula",
+        "strategy": "Best-in-slot for Suicides. Every #Robot is double-immune to Bleed & Poison; stick to SP3 rotations on Warlock/G2099/Dragon Man or Ultron/Omega Sentinel Regen to offset Recoil chip damage across long EoP fights and Thanos.",
+        "masteryTweaks": "Every #Robot is double-immune to Bleed & Poison. Use SP3 rotations on Warlock/G2099/Dragon Man and Ultron/Omega Sentinel Regen to offset occasional Thanos SP1/SP2 Recoil.",
+        "hazards": "Nameless Thanos special prompts incur minor Recoil."
+      }
+    },
+    {
+      "id": "vol-3-eop-jan-2023-2-eop-acceptance-thunderbolts",
+      "volumeId": "vol-3-eop-jan-2023",
+      "volume": "Vol 3 - EoP (Jan 2023)",
+      "number": 2,
+      "name": "EoP Acceptance: #Thunderbolts",
+      "releaseDate": "2023-01",
+      "releaseDateLabel": "Jan 2023",
+      "progressionReq": "Thronebreaker+",
+      "questPath": "Eternity of Pain – Acceptance (Either path + Nameless Thanos)",
+      "rosterRestriction": "#Thunderbolts Champions only",
+      "keyNotes": "Can overlap with Brotherhood of Mutants using Juggernaut",
+      "rewardsSummary": "6-Star Class Nexus / Basic Crystal, Tier 6 Basic & Tier 3 Alpha Fragments, 6-Star Sig Stones",
+      "difficulty": {
+        "score": 4,
+        "label": "Very Hard",
+        "rating": "4/5 - Very Hard"
+      },
+      "standard": {
+        "teams": "Juggernaut (overlaps w/ Brotherhood), Ghost, Baron Zemo, Crossbones, Luke Cage, Red Hulk, Ghost Rider",
+        "strategy": "Start with a non-tagged carry for the first 4 fights if needed, then swap to an all-#Thunderbolts squad at the mid-path node; double-dip Brotherhood of Mutants by finishing with only Juggernaut(s)."
+      },
+      "suicides": {
+        "verdict": "Optimal (Keep ON)",
+        "verdictKey": "optimal",
+        "teams": "Ghost (MVP), Red Hulk (converts Poison to Heat Charges), Crossbones (shrugs Bleed/Poison into Fury), Luke Cage (Bleed immune), Baron Zemo (Cleanses Bleed/Poison), Juggernaut",
+        "alternateTeamGuide": "Ghost (MVP), Omega Red, Crossbones (shrugs Suicides into Fury), Red Hulk, Luke Cage, Juggernaut, Baron Zemo",
+        "strategy": "Very strong with Suicides. Ghost turns Double Edge/Liquid Courage into huge Fury buffs via Phase; Red Hulk converts Liquid Courage into Heat Charges immediately; Crossbones & Zemo purify/cleanse Suicides; Luke Cage ignores Bleed and tanks SP3s.",
+        "masteryTweaks": "Loaded with Suicides gods. Use Ghost/Omega Red/Crossbones/Red Hulk to crush the path (and overlap Brotherhood via Juggernaut); stick to high-burst specials or SP3 on Thanos.",
+        "hazards": "Kraven/Ikaris/MODOK path hazards; Nameless Thanos special prompts."
+      }
+    },
+    {
+      "id": "vol-3-eop-jan-2023-3-eop-acceptance-brotherhood-of-mutants",
+      "volumeId": "vol-3-eop-jan-2023",
+      "volume": "Vol 3 - EoP (Jan 2023)",
+      "number": 3,
+      "name": "EoP Acceptance: #Brotherhood of Mutants",
+      "releaseDate": "2023-01",
+      "releaseDateLabel": "Jan 2023",
+      "progressionReq": "Thronebreaker+",
+      "questPath": "Eternity of Pain – Acceptance (Either path + Nameless Thanos)",
+      "rosterRestriction": "#Brotherhood of Mutants Champions only",
+      "keyNotes": "Can overlap with Thunderbolts using Juggernaut",
+      "rewardsSummary": "6-Star Class Nexus / Basic Crystal, Tier 6 Basic & Tier 3 Alpha Fragments, 6-Star Sig Stones",
+      "difficulty": {
+        "score": 4,
+        "label": "Very Hard",
+        "rating": "4/5 - Very Hard"
+      },
+      "standard": {
+        "teams": "Juggernaut (MVP, overlaps w/ Thunderbolts), Magneto (Red), Toad, Scarlet Witch (Classic — overlaps w/ A-Force), Rogue, Sabretooth",
+        "strategy": "Use the mid-path swap node to bring a carry for fights 1–4, then finish with Brotherhood champs; double-dip Thunderbolts with Juggernaut-only or double-dip Alternate Avengers (A-Force) with Scarlet Witch (Classic) + Rogue."
+      },
+      "suicides": {
+        "verdict": "Viable (Alt Team / Partial)",
+        "verdictKey": "viable",
+        "teams": "Toad (Poison immune + Regen), Magneto (Red — 90% Bleed resistance), Sabretooth (Regen), Rogue (70% shorter debuffs + SP1 Life Steal), Juggernaut",
+        "alternateTeamGuide": "Toad (Poison immune), Magneto (Red — SP3 nuke rotation), Juggernaut, Rogue, Sabretooth",
+        "strategy": "Viable with sustain picks. Toad ignores Poison and heals; Magneto shrugs most Bleed and uses SP3 nukes (zero Recoil) on #Metal fights; Rogue heals Recoil via SP1 Life Steal; avoid excessive SP1/SP2 spam on Juggernaut.",
+        "masteryTweaks": "Start first 4 fights with a Suicides carry (e.g., Ghost/Robot) then swap at mid-path node. Toad ignores Liquid Courage, Red Magneto nukes with SP3 (zero Recoil), and Juggernaut bursts Thanos.",
+        "hazards": "Magneto/Juggernaut lack Poison immunity; Nameless Thanos Phase 3–4 prompts cause Recoil."
+      }
+    },
+    {
+      "id": "vol-3-eop-jan-2023-4-eop-acceptance-dimensional-being",
+      "volumeId": "vol-3-eop-jan-2023",
+      "volume": "Vol 3 - EoP (Jan 2023)",
+      "number": 4,
+      "name": "EoP Acceptance: #Dimensional Being",
+      "releaseDate": "2023-01",
+      "releaseDateLabel": "Jan 2023",
+      "progressionReq": "Thronebreaker+",
+      "questPath": "Eternity of Pain – Acceptance (Either path + Nameless Thanos)",
+      "rosterRestriction": "#Dimensional Being Champions only",
+      "keyNotes": "Either path + Nameless Thanos",
+      "rewardsSummary": "6-Star Class Nexus / Basic Crystal, Tier 6 Basic & Tier 3 Alpha Fragments, 6-Star Sig Stones",
+      "difficulty": {
+        "score": 3,
+        "label": "Hard",
+        "rating": "3/5 - Hard"
+      },
+      "standard": {
+        "teams": "America Chavez (MVP), Kushala, Cosmic Ghost Rider, Absorbing Man, Future Ant-Man, Ghost Rider, Dormammu, The Hood",
+        "strategy": "Take the path best matched to your trio (use mid-path swap if needed); CGR and America Chavez nuke path fights, Kushala/Absorbing Man control buffs and immunities, and Chavez/Absorbing Man handle Nameless Thanos cleanly."
+      },
+      "suicides": {
+        "verdict": "Viable (Alt Team / Partial)",
+        "verdictKey": "viable",
+        "teams": "Absorbing Man (MVP — Bleed/Poison/Form immunities + Regen), Dormammu (double immune), Ghost Rider (Bleed immune + Regen), Future Ant-Man (high Bleed resistance + Armor), Cosmic Ghost Rider (Bleed immune)",
+        "alternateTeamGuide": "Dormammu (double immune), Kushala (Bleed immune), Absorbing Man, Ghost Rider (Bleed immune + Regen), America Chavez",
+        "strategy": "Strong with Absorbing Man & Ghost Rider. Absorbing Man ignores/shrugs Bleed & Poison and heals via forms; Dormammu is double-immune; CGR is Bleed-immune and finishes fast with SP2/SP3 bursts; lean on SP3 where possible to avoid Recoil on Thanos.",
+        "masteryTweaks": "Use mid-path swap node after clearing fights 1–4 with a Suicides carry. Dormammu is double-immune and Kushala/Ghost Rider ignore Bleed; limit SP1/SP2 spam on Chavez/Abs Man before Thanos.",
+        "hazards": "Heavy special cycling on Chavez/Kushala/Absorbing Man incurs Recoil."
+      }
+    },
+    {
+      "id": "vol-3-eop-jan-2023-5-eop-acceptance-a-force-alpha-flight",
+      "volumeId": "vol-3-eop-jan-2023",
+      "volume": "Vol 3 - EoP (Jan 2023)",
+      "number": 5,
+      "name": "EoP Acceptance: #A-Force / #Alpha Flight",
+      "releaseDate": "2023-01",
+      "releaseDateLabel": "Jan 2023",
+      "progressionReq": "Thronebreaker+",
+      "questPath": "Eternity of Pain – Acceptance (Either path + Nameless Thanos)",
+      "rosterRestriction": "#A-Force Champions only",
+      "keyNotes": "Either path + Nameless Thanos; can overlap with Brotherhood of Mutants using Scarlet Witch (Classic) & Rogue",
+      "rewardsSummary": "6-Star Class Nexus / Basic Crystal, Tier 6 Basic & Tier 3 Alpha Fragments, 6-Star Sig Stones",
+      "difficulty": {
+        "score": 3,
+        "label": "Hard",
+        "rating": "3/5 - Hard"
+      },
+      "standard": {
+        "teams": "America Chavez (MVP), She-Hulk, Medusa, Scarlet Witch (Classic), Rogue, Captain Marvel (Movie), Photon, Nico Minoru",
+        "strategy": "Either path + Nameless Thanos (use mid-path swap node if desired); America Chavez and She-Hulk handle Thanos well, and bringing only Scarlet Witch (Classic) + Rogue double-dips Brotherhood of Mutants in the same run."
+      },
+      "suicides": {
+        "verdict": "Optimal (Keep ON)",
+        "verdictKey": "optimal",
+        "teams": "She-Hulk (Poison immune), Captain Marvel (Movie — Poison immune in Binary), Medusa (Poison immune), Photon (Bleed immune), Rogue (70% shorter debuffs + Life Steal)",
+        "alternateTeamGuide": "Captain Marvel (Movie), Medusa, She-Hulk, Guardian (SP3 nuke), Sasquatch",
+        "strategy": "Very solid with Poison-immune carries. She-Hulk, CMM, and Medusa ignore Liquid Courage completely; Photon ignores Double Edge and hits hard with basic/SP3 loops; avoid SP1/SP2 spam on Thanos to keep Recoil chip manageable.",
+        "masteryTweaks": "CMM, Medusa, and She-Hulk are Poison immune (free +30% attack + Willpower heal w/ 3/3 Coagulate), while Guardian runs an SP3-heavy rotation with huge block proficiency for Thanos.",
+        "hazards": "Recoil if spamming She-Hulk SP1 or Chavez SP2; favor Guardian SP3 / CMM Binary bursts."
+      }
+    },
+    {
+      "id": "vol-3-eop-jan-2023-6-eop-acceptance-spider-verse-heroes-paragon",
+      "volumeId": "vol-3-eop-jan-2023",
+      "volume": "Vol 3 - EoP (Jan 2023)",
+      "number": 6,
+      "name": "EoP Acceptance: #Spider-Verse Heroes (Paragon)",
+      "releaseDate": "2023-01",
+      "releaseDateLabel": "Jan 2023",
+      "progressionReq": "Paragon+",
+      "questPath": "Eternity of Pain – Acceptance (Either path + Nameless Thanos)",
+      "rosterRestriction": "#Spider-Verse Heroes Champions only",
+      "keyNotes": "Paragon-gated objective; pairs with Vol. 3 cumulative completion milestones",
+      "rewardsSummary": "Paragon-tier 6-Star Rank-Up Resources (T6B/T3A/T6CC Fragments), 6-Star Nexus",
+      "difficulty": {
+        "score": 4,
+        "label": "Very Hard",
+        "rating": "4/5 - Very Hard"
+      },
+      "standard": {
+        "teams": "Spider-Man 2099 (Thanos MVP), Spider-Man Supreme (Ikaris/Kraven), Miles Morales (left path MODOK/Blade), Spider-Ham, Peni Parker, Spider-Man (Stealth Suit), Silk",
+        "strategy": "Use the mid-path swap node to optimize fights 1–4 vs. 5–8 + Thanos; Spider-Man 2099's zero-buff kit dominates Nameless Thanos, while Miles Morales cheeses unblockable specials on the left path and Spider-Man Supreme controls buff-heavy fights."
+      },
+      "suicides": {
+        "verdict": "Viable (Alt Team / Partial)",
+        "verdictKey": "viable",
+        "teams": "Peni Parker (Poison immune + Sync Shield), Spider-Man 2099 (SP3/heavy Wither rotation), Spider-Ham, Silk, Spider-Man (Symbiote/Stealth) (Suicides Challenging)",
+        "alternateTeamGuide": "Peni Parker (Poison immune + Sync Shield), Silk, Spider-Man 2099, Spider-Ham, Stealth Spidey",
+        "strategy": "Harder with Suicides — turn OFF if possible. Only Peni Parker is Poison-immune; Spider-Man 2099 and Spider-Ham take heavy chip from Liquid Courage + Recoil in long EoP fights. If kept on, max Willpower + Coagulate, lean on Peni for path fights, and rely on SP3/basic loops on S2099.",
+        "masteryTweaks": "Clear fights 1–4 with a Suicides carry, then swap in 3 Spider-Verse heroes at the mid-path node. Peni handles Poison/chip cleanly while Silk & Spidey 2099 finish Thanos with minimal SP1/SP2 throws.",
+        "hazards": "Avoid Miles Morales & Spider-Man Supreme under Suicides (zero immunities + SP1/SP2 spam)."
+      }
+    },
+    {
+      "id": "ccp-1-feb-2024-1-lagacy-s-challenge-a-tale-of-two-kangs-part-1",
+      "volumeId": "ccp-1-feb-2024",
+      "volume": "CCP 1 (Feb 2024)",
+      "number": 1,
+      "name": "Lagacy's Challenge: A Tale of Two Kangs (Part 1)",
+      "releaseDate": "2024-02",
+      "releaseDateLabel": "Feb 2024",
+      "progressionReq": "Paragon+",
+      "questPath": "Act 7.3.6 (Death May Die – Kang)",
+      "rosterRestriction": "5-Star Spider-Man (Stark Enhanced) only",
+      "keyNotes": "Defeat 7.3.6 Kang; rewards 6-Star Champion Selector & Deathless piece",
+      "rewardsSummary": "6-Star Champion Selector, Deathless Piece / 7-Star Rank-Up Fragments",
+      "difficulty": {
+        "score": 3,
+        "label": "Hard",
+        "rating": "3/5 - Hard"
+      },
+      "standard": {
+        "teams": "5-Star Spider-Man (Stark Enhanced) solo",
+        "strategy": "Take the Night Thrasher / Armor Break lane to build 10–11 Paradox charges (triggers Willpower healing + huge Prowess without shrinking Kang's time loop via Cyclops); build Poise charges and nuke 7.3.6 Kang during Wounded phases."
+      },
+      "suicides": {
+        "verdict": "Not Recommended (Turn OFF)",
+        "verdictKey": "not_recommended",
+        "teams": "5-Star Spider-Man (Stark Enhanced) solo (Suicides NOT recommended)",
+        "alternateTeamGuide": "5* Spider-Man (Stark Enhanced) solo (no alternate champ allowed)",
+        "strategy": "Turn Suicides OFF. Stark Spidey has zero Bleed/Poison immunity and throws frequent SP1/SP2s during Kang's Wounded windows; if kept on, lean on Armor Break Willpower healing from the Night Thrasher path and use SP3 when possible to dodge Recoil.",
+        "masteryTweaks": "Turn Suicides OFF. Zero immunities + frequent SP1/SP2s during Kang Wounded windows. If kept ON, run 3/3 Coagulate and take Night Thrasher/Armor Break lane for Paradox Willpower healing.",
+        "hazards": "Zero immunities + frequent Wounded-phase specials + 5* HP pool."
+      }
+    },
+    {
+      "id": "ccp-1-feb-2024-2-lagacy-s-challenge-a-tale-of-two-kangs-part-2",
+      "volumeId": "ccp-1-feb-2024",
+      "volume": "CCP 1 (Feb 2024)",
+      "number": 2,
+      "name": "Lagacy's Challenge: A Tale of Two Kangs (Part 2)",
+      "releaseDate": "2024-02",
+      "releaseDateLabel": "Feb 2024",
+      "progressionReq": "Paragon+",
+      "questPath": "Act 7.4.6 (No Tomorrow – Superior Kang)",
+      "rosterRestriction": "5-Star Spider-Man (Stark Enhanced) only",
+      "keyNotes": "Defeat 7.4.6 Superior Kang; awards \"Pirate King\" title upon completing Lagacy's Challenge",
+      "rewardsSummary": "7-Star Shards / Rank-Up Resources + \"Pirate King\" Title (upon completing Part 1 & 2)",
+      "difficulty": {
+        "score": 3,
+        "label": "Hard",
+        "rating": "3/5 - Hard"
+      },
+      "standard": {
+        "teams": "5-Star Spider-Man (Stark Enhanced) solo",
+        "strategy": "Take the safest lane to 7.4.6 Superior Kang; build 10 Poise charges via dexing, execute Kang's phase prompts cleanly, and unleash boosted SP2s during Wounded windows to minimize revives."
+      },
+      "suicides": {
+        "verdict": "Not Recommended (Turn OFF)",
+        "verdictKey": "not_recommended",
+        "teams": "5-Star Spider-Man (Stark Enhanced) solo (Suicides NOT recommended)",
+        "alternateTeamGuide": "5* Spider-Man (Stark Enhanced) solo (no alternate champ allowed)",
+        "strategy": "Turn Suicides OFF. Superior Kang's multi-phase fight punishes constant Poison + Recoil chip damage; if forced to run Suicides, max Willpower + Coagulate and hold specials exclusively for Wounded burst windows (SP2 finisher or SP3).",
+        "masteryTweaks": "Turn Suicides OFF. Superior Kang's phase prompts force regular SP1/SP2 throws; Recoil + Liquid Courage melts 5* Stark Spidey before Phase 3–4.",
+        "hazards": "Forced special prompts in Superior Kang phases + zero immunities."
+      }
+    },
+    {
+      "id": "ccp-1-feb-2024-3-karatemike-s-challenge-a-classic-threat",
+      "volumeId": "ccp-1-feb-2024",
+      "volume": "CCP 1 (Feb 2024)",
+      "number": 3,
+      "name": "KarateMike's Challenge: A Classic Threat",
+      "releaseDate": "2024-02",
+      "releaseDateLabel": "Feb 2024",
+      "progressionReq": "Paragon+",
+      "questPath": "The Grandmaster's Gauntlet (Nick Fury & Thanos)",
+      "rosterRestriction": "Iron Man, Thor, Black Widow, Hawkeye, and Ant-Man only",
+      "keyNotes": "2-part objective (Part 1: Nick Fury, Part 2: Thanos); rewards 2-Star Baron Zemo for House of Zemo",
+      "rewardsSummary": "5,000x 7-Star Shards, 1x 6-Star Champion Selector, 1x 2-Star Baron Zemo",
+      "difficulty": {
+        "score": 4,
+        "label": "Very Hard",
+        "rating": "4/5 - Very Hard"
+      },
+      "standard": {
+        "teams": "7-Star / 6-Star Iron Man (OG rework only), Thor, Black Widow, Hawkeye, Ant-Man",
+        "strategy": "Two-part Grandmaster's Gauntlet run (Part 1: Nick Fury, Part 2: Thanos); reworked OG Iron Man carries high-armor/block matchups and Spider-Ham/Doom, Ant-Man handles glancing/debuff fights, Hawkeye controls power, and Thor/Black Widow cover burst windows."
+      },
+      "suicides": {
+        "verdict": "Not Recommended (Turn OFF)",
+        "verdictKey": "not_recommended",
+        "teams": "Classic OG Iron Man (high Armor/Willpower), Ant-Man (Poison immune + Glancing), Hawkeye, Thor, Black Widow (Suicides Challenging)",
+        "alternateTeamGuide": "7*/6* Ant-Man (Poison immune), Iron Man (OG rework — SP3), Thor, Black Widow, Hawkeye",
+        "strategy": "Challenging with Suicides — turn OFF for cheapest clear. Ant-Man is Poison-immune and Glances hits well, while OG Iron Man's Armor/Willpower helps offset chip, but Gauntlet fights (especially Mojo, Void, and Thanos) punish Recoil heavily; stick to SP3/basic loops if keeping them on.",
+        "masteryTweaks": "Turn Suicides OFF for the Gauntlet stretch (Void/Mojo/Terrax/Thanos punish Recoil & Willpower). If keeping ON, lean on Poison-immune Ant-Man and Iron Man SP3 loops.",
+        "hazards": "Gauntlet Void (Heal Reversal vs. Willpower), Mojo, Terrax, long Thanos fight."
+      }
+    },
+    {
+      "id": "ccp-1-feb-2024-4-karatemike-s-challenge-house-of-zemo",
+      "volumeId": "ccp-1-feb-2024",
+      "volume": "CCP 1 (Feb 2024)",
+      "number": 4,
+      "name": "KarateMike's Challenge: House of Zemo",
+      "releaseDate": "2024-02",
+      "releaseDateLabel": "Feb 2024",
+      "progressionReq": "Paragon+",
+      "questPath": "The Grandmaster's Gauntlet (Nick Fury & Thanos)",
+      "rosterRestriction": "Baron Zemo only (any star rarities)",
+      "keyNotes": "2-part objective (Part 1: Nick Fury, Part 2: Thanos); awards \"House of Zemo\" title",
+      "rewardsSummary": "7-Star Rank-Up Resources (T6CC / T4A Fragments) + \"House of Zemo\" Title",
+      "difficulty": {
+        "score": 4,
+        "label": "Very Hard",
+        "rating": "4/5 - Very Hard"
+      },
+      "standard": {
+        "teams": "Baron Zemo team (7-Star/6-Star main carry + lower-star Baron Zemos for synergy/revive efficiency)",
+        "strategy": "Two-part Grandmaster's Gauntlet run (Part 1: Nick Fury, Part 2: Thanos); chain Baron Zemo's Cleanse + Root + Bleed loops aggressively while keeping Bleed-immune fights (Doom, Korg, Dragon Man, Thanos) manageable through Cleanse and Disorient/Root control."
+      },
+      "suicides": {
+        "verdict": "Viable (Alt Team / Partial)",
+        "verdictKey": "viable",
+        "teams": "Baron Zemo team (Viable — Instant Cleanse!)",
+        "alternateTeamGuide": "7*/6* Baron Zemo (main) + lower-star Baron Zemos for synergy",
+        "strategy": "Surprisingly viable with Suicides! Baron Zemo immediately Cleanses Double Edge and Liquid Courage at fight start (converting them safely without taking Poison/Bleed damage!), giving free +60% attack—just be careful with SP1/SP2 Recoil on long Gauntlet fights and use SP3 when low HP.",
+        "masteryTweaks": "Zemo's Cleanse passively purifies Double Edge & Liquid Courage at fight start for free +60% attack. Stick to basics/SP3 on shorter fights, or turn OFF for Void/Thanos if SP1/SP2 Root cycling drains HP via Recoil.",
+        "hazards": "Recoil from SP1/SP2 Root cycling; Gauntlet Void if Cleanse is on cooldown."
+      }
+    },
+    {
+      "id": "ccp-1-feb-2024-5-fintech-s-challenge-animal-instinct",
+      "volumeId": "ccp-1-feb-2024",
+      "volume": "CCP 1 (Feb 2024)",
+      "number": 5,
+      "name": "Fintech's Challenge: Animal Instinct",
+      "releaseDate": "2024-02",
+      "releaseDateLabel": "Feb 2024",
+      "progressionReq": "Paragon+",
+      "questPath": "Eternity of Pain – Acceptance (Grief Incarnate)",
+      "rosterRestriction": "Tigra and Jabari Panther only",
+      "keyNotes": "Full EoP Acceptance completion + Nameless Thanos",
+      "rewardsSummary": "7-Star Rank-Up Resources (T6CC / T4A Fragments)",
+      "difficulty": {
+        "score": 5,
+        "label": "Everest",
+        "rating": "5/5 - Everest"
+      },
+      "standard": {
+        "teams": "Tigra (primary carry w/ Nullify synergy for Warlock) + Jabari Panther (Cleanse for Biohazard Crossbones)",
+        "strategy": "Full Eternity of Pain – Acceptance (Grief Incarnate) completion + Nameless Thanos; use Tigra's neutralizes, miss-punishes, and heavy-charging for almost every fight (her Jabari synergy grants Nullify for Warlock), and swap to Jabari Panther for Biohazard Crossbones."
+      },
+      "suicides": {
+        "verdict": "Not Recommended (Turn OFF)",
+        "verdictKey": "not_recommended",
+        "teams": "Tigra + Jabari Panther (Suicides NOT recommended)",
+        "alternateTeamGuide": "Jabari Panther (Cleanse purifies Suicides) + Tigra (Suicides-unfriendly)",
+        "strategy": "Strongly turn Suicides OFF. Tigra relies on relentless SP1/SP2 cycling with zero Bleed/Poison immunity, making Recoil + Liquid Courage brutal across 9 Everest fights; Jabari Panther's Cleanse handles initial debuffs, so if forced to run Suicides, use Jabari for path sustain and accept heavy revive usage on Tigra.",
+        "masteryTweaks": "Turn Suicides OFF. Tigra is the main carry and must throw nonstop SP1/SP2s to maintain Neutralize/Ruptures—Recoil + Liquid Courage shreds her immediately.",
+        "hazards": "Tigra's nonstop SP1/SP2 rotation + zero immunities."
+      }
+    },
+    {
+      "id": "ccp-1-feb-2024-6-fintech-s-challenge-one-man-show",
+      "volumeId": "ccp-1-feb-2024",
+      "volume": "CCP 1 (Feb 2024)",
+      "number": 6,
+      "name": "Fintech's Challenge: One-Man Show",
+      "releaseDate": "2024-02",
+      "releaseDateLabel": "Feb 2024",
+      "progressionReq": "Paragon+",
+      "questPath": "Eternity of Pain – Acceptance (Grief Incarnate – Dragon Man)",
+      "rosterRestriction": "Mojo only",
+      "keyNotes": "Defeat Grief Incarnate Dragon Man with only Mojo on the team (no full path or Nameless Thanos required); awards \"The Main Character\" title",
+      "rewardsSummary": "7-Star Rank-Up Resources (T6CC / T4A Fragments) + \"The Main Character\" Title",
+      "difficulty": {
+        "score": 5,
+        "label": "Everest",
+        "rating": "5/5 - Everest"
+      },
+      "standard": {
+        "teams": "Mojo solo (7-Star or 6-Star R5 Ascended)",
+        "strategy": "Enter EoP – Acceptance (Grief Incarnate) left path and fight through Hercules, Havok, Warlock, Nick Fury, MODOK, Blade, Terrax, and Dragon Man; complete Mojo's Prompts to keep Anti-Life Field & Degen rolling, then QUIT immediately after defeating Dragon Man (no Nameless Thanos needed)."
+      },
+      "suicides": {
+        "verdict": "Not Recommended (Turn OFF)",
+        "verdictKey": "not_recommended",
+        "teams": "Mojo solo (Suicides NOT recommended)",
+        "alternateTeamGuide": "Mojo solo (no alternate champ allowed)",
+        "strategy": "Strongly turn Suicides OFF. Mojo lacks Bleed/Poison immunity and must spam SP1/SP2 to refresh Anti-Life Field and prompts; Recoil + Liquid Courage drains him rapidly on Warlock and Dragon Man. Turn Recoil off and invest in Mystic Dispersion (MD 4–5) instead.",
+        "masteryTweaks": "Turn Suicides OFF. Mojo lacks immunities and relies on nonstop SP1/SP2 throws to cycle Prompts & Anti-Life Field against Grief Incarnate Dragon Man.",
+        "hazards": "Zero immunities + heavy SP1/SP2 prompt cycling + Dragon Man Cornered pressure."
+      }
+    },
+    {
+      "id": "10th-anniv-necro-dec-2024-1-worthy-gods",
+      "volumeId": "10th-anniv-necro-dec-2024",
+      "volume": "10th Anniv - Necro (Dec 2024)",
+      "number": 1,
+      "name": "Worthy Gods",
+      "releaseDate": "2024-12",
+      "releaseDateLabel": "Dec 2024",
+      "progressionReq": "Paragon+",
+      "questPath": "The Necropolis – Path 1 Half-Path (Titania start)",
+      "rosterRestriction": "#God and/or #Cul's Worthy Champions only",
+      "keyNotes": "Half-path challenge only (2-part reward checkpoints ending at midpoint — Grandmaster boss NOT required)",
+      "rewardsSummary": "2-Part Checkpoint Rewards: 7-Star Shards, Titan Shards, 7-Star Sig Stones, T4A / T6CC Fragments",
+      "difficulty": {
+        "score": 4,
+        "label": "Very Hard",
+        "rating": "4/5 - Very Hard"
+      },
+      "standard": {
+        "teams": "Serpent (MVP), Odin, Beta Ray Bill, Angela, Kushala, Heimdall (avoid relying on Hercules — Necropolis nerfs his immortality)",
+        "strategy": "Clear Path 1 from Titania through the midpoint (7 fights, no Grandmaster). Use Serpent to carry Titania/path fights (his cheat-death/burst holds up well), Odin for prefights & damage, Beta Ray Bill/Angela for power-burn/bleed-free DPS, and Heimdall for single-hit cheat-death safety."
+      },
+      "suicides": {
+        "verdict": "Viable (Alt Team / Partial)",
+        "verdictKey": "viable",
+        "teams": "Angela (MVP — high sig shrugs debuffs + Willpower heals), Beta Ray Bill (high sustain), Serpent, Odin, Heimdall",
+        "alternateTeamGuide": "Angela (MVP — high sig shrugs Suicides + Willpower), Odin (prefights for Angela), Beta Ray Bill, Serpent, Heimdall",
+        "strategy": "Viable with Angela & Odin prefights. Max-sig Angela reduces Double Edge/Liquid Courage duration to near-zero for continuous Willpower healing; Serpent & Beta Ray Bill benefit from +60% attack (use SP3/basic loops when HP is tight to limit Recoil chip across long Necropolis health pools).",
+        "masteryTweaks": "Put Odin's 3 prefights on max-sig Angela so Double Edge/Liquid Courage drop almost instantly while she net-heals via Willpower with +60% attack. Use Serpent/BRB with SP3-heavy rotations.",
+        "hazards": "5M+ HP Necropolis fights punish SP1/SP2 Recoil heavily; Hercules immortality is nerfed in Necro."
+      }
+    },
+    {
+      "id": "10th-anniv-necro-dec-2024-2-masterful-mutants",
+      "volumeId": "10th-anniv-necro-dec-2024",
+      "volume": "10th Anniv - Necro (Dec 2024)",
+      "number": 2,
+      "name": "Masterful Mutants",
+      "releaseDate": "2024-12",
+      "releaseDateLabel": "Dec 2024",
+      "progressionReq": "Paragon+",
+      "questPath": "The Necropolis – Path 3 Half-Path (Sauron start)",
+      "rosterRestriction": "Mutant Class Champions only",
+      "keyNotes": "Half-path challenge only (2-part reward checkpoints ending at midpoint — Grandmaster boss NOT required)",
+      "rewardsSummary": "2-Part Checkpoint Rewards: 7-Star Shards, Titan Shards, 7-Star Sig Stones, T4A / T6CC Fragments",
+      "difficulty": {
+        "score": 4,
+        "label": "Very Hard",
+        "rating": "4/5 - Very Hard"
+      },
+      "standard": {
+        "teams": "Mister Sinister (MVP w/ Apocalypse, Cable, Cyclops, Sauron synergy squad), Onslaught, Stryfe, Kitty Pryde, Dazzler",
+        "strategy": "Clear Path 3 from Sauron through the midpoint (no Grandmaster). Full Mister Sinister synergy team (Apoc, Cable, Cyclops, Sauron) lets Sinister solo almost the entire half-path with Degeneration & Parry-Heavy loops; Onslaught or Kitty Pryde cover backup fights cleanly."
+      },
+      "suicides": {
+        "verdict": "Optimal (Keep ON)",
+        "verdictKey": "optimal",
+        "teams": "Mister Sinister (MVP — heals through debuffs via Willpower + Regen), Kitty Pryde (Phase negates Recoil), Apocalypse (Bleed immune + Horseman), Omega Red, Cable",
+        "alternateTeamGuide": "Mister Sinister (MVP — huge Regen + debuff transfer), Onslaught (90% Bleed resist), Kitty Pryde, Apocalypse + Cable, Colossus, Toad",
+        "strategy": "Very strong with Suicides! Mister Sinister thrives with Double Edge/Liquid Courage (transferring/healing via Willpower + Regen while heavy-spamming SP1/SP3), and Kitty Pryde takes ZERO Recoil damage when throwing SP1/SP2 while Phased.",
+        "masteryTweaks": "Sinister excels with Suicides—massive Regen + +60% boosted Degens without spamming Recoil-heavy specials (pair w/ Apoc/Cable/Cyclops synergies). Backed by Onslaught & Kitty Pryde.",
+        "hazards": "Avoid SP1/SP2 spam on non-regen Mutants (Stryfe/Dazzler) across 5M+ HP fights."
+      }
+    },
+    {
+      "id": "10th-anniv-necro-dec-2024-3-chosen-challengers",
+      "volumeId": "10th-anniv-necro-dec-2024",
+      "volume": "10th Anniv - Necro (Dec 2024)",
+      "number": 3,
+      "name": "Chosen Challengers",
+      "releaseDate": "2024-12",
+      "releaseDateLabel": "Dec 2024",
+      "progressionReq": "Paragon+",
+      "questPath": "The Necropolis – Path 4 Half-Path (Jubilee start)",
+      "rosterRestriction": "#Carina's Challengers Champions only",
+      "keyNotes": "Half-path challenge only (2-part reward checkpoints ending at midpoint — Grandmaster boss NOT required)",
+      "rewardsSummary": "2-Part Checkpoint Rewards: 7-Star Shards, Titan Shards, 7-Star Sig Stones, T4A / T6CC Fragments",
+      "difficulty": {
+        "score": 4,
+        "label": "Very Hard",
+        "rating": "4/5 - Very Hard"
+      },
+      "standard": {
+        "teams": "Kate Bishop (MVP), Shuri, Ægon, Wong, Shang-Chi, Wiccan, Void",
+        "strategy": "Clear Path 4 from Jubilee through the midpoint (no Grandmaster). Kate Bishop's Coldsnap/Caltrops loops melt most defenders (with Shuri handling crit-punish/shock matchups and Wong/Ægon as backup carries); watch trap node timing closely."
+      },
+      "suicides": {
+        "verdict": "Optimal (Keep ON)",
+        "verdictKey": "optimal",
+        "teams": "Ægon (MVP — shrugs debuffs at 100+ combo), Immortal Abomination (loves Poison), Crossbones (shrugs debuffs into Fury), She-Hulk (Poison immune), Shuri (use SP3)",
+        "alternateTeamGuide": "Ægon (MVP — shrugs Suicides), Kingpin (Rage + Willpower), Guillotine 2099, Warlock, Diablo (Poison heals)",
+        "strategy": "Strong if running Ægon or iBom, rough for Kate Bishop/Wong. Turn Suicides OFF if carrying with Kate Bishop (SP1 spam + Recoil drains her fast); if keeping Suicides ON, ramp Ægon to shrug debuffs and pair with iBom/She-Hulk/Crossbones, relying on basic combos & SP3 to avoid Recoil.",
+        "masteryTweaks": "Swap off Kate Bishop (who hates Recoil due to constant SP1 spam) and make Ægon your primary carry. Ramped Ægon purifies both debuffs and tears through Path 4 using basics/heavies/SP3.",
+        "hazards": "Standard MVPs Kate Bishop, Shuri, and Wong take heavy Recoil/Poison chip—don't pair them with Suicides."
+      }
+    },
+    {
+      "id": "10th-anniv-necro-dec-2024-4-out-of-this-world",
+      "volumeId": "10th-anniv-necro-dec-2024",
+      "volume": "10th Anniv - Necro (Dec 2024)",
+      "number": 4,
+      "name": "Out of This World",
+      "releaseDate": "2024-12",
+      "releaseDateLabel": "Dec 2024",
+      "progressionReq": "Paragon+",
+      "questPath": "The Necropolis – Path 6 Half-Path (Odin start)",
+      "rosterRestriction": "#Dimensional Being Champions only",
+      "keyNotes": "Half-path challenge only (2-part reward checkpoints ending at midpoint — Grandmaster boss NOT required)",
+      "rewardsSummary": "2-Part Checkpoint Rewards: 7-Star Shards, Titan Shards, 7-Star Sig Stones, T4A / T6CC Fragments",
+      "difficulty": {
+        "score": 5,
+        "label": "Everest",
+        "rating": "5/5 - Everest"
+      },
+      "standard": {
+        "teams": "Future Ant-Man (MVP — essential for Silver Centurion & Squirrel Girl), Kushala (Odin solo MVP), Wong, America Chavez, Absorbing Man, Shathra, Wiccan",
+        "strategy": "Clear Path 6 from Odin through the midpoint (no Grandmaster). Kushala easily solos Odin via Ignition/Soul Barb; Future Ant-Man is crucial for power-controlling Silver Centurion and surviving Squirrel Girl; America Chavez/Wong handle Claire Voyant, Shang-Chi, and Spider-Man 2099."
+      },
+      "suicides": {
+        "verdict": "Viable (Alt Team / Partial)",
+        "verdictKey": "viable",
+        "teams": "Absorbing Man (MVP — form immunities + Regen), Future Ant-Man (high Bleed resistance + Armor), Cosmic Ghost Rider (Bleed immune), Dormammu (double immune), Ghost Rider",
+        "alternateTeamGuide": "Absorbing Man (immunities + Regen), Kushala (Bleed immune), Dormammu (double immune), Ghost Rider (Bleed immune + Regen), America Chavez",
+        "strategy": "Harder with Suicides — turn OFF if relying on Kushala, Wong, or Chavez (heavy SP1/SP2 cycling gets shredded by Recoil + Poison). If keeping Suicides ON, lean heavily on Absorbing Man (immunities + form healing) and Future Ant-Man, using SP3/basic loops to dodge Recoil.",
+        "masteryTweaks": "Standard MVP Wong cycles SP1/SP2 heavily (Recoil hurts over 5M+ HP fights)—either turn Suicides OFF for Wong, or anchor with Absorbing Man, Kushala, and Dormammu using SP3 loops.",
+        "hazards": "5M+ HP fights punish Wong/Wiccan/Chavez special spam under Recoil."
+      }
+    },
+    {
+      "id": "10th-anniv-necro-dec-2024-5-new-challengers-approaching",
+      "volumeId": "10th-anniv-necro-dec-2024",
+      "volume": "10th Anniv - Necro (Dec 2024)",
+      "number": 5,
+      "name": "New Challengers Approaching",
+      "releaseDate": "2024-12",
+      "releaseDateLabel": "Dec 2024",
+      "progressionReq": "Paragon+",
+      "questPath": "The Necropolis – Any full path",
+      "rosterRestriction": "10-Year Challengers pool only",
+      "keyNotes": "Full path required including Grandmaster boss (unlike the 4 half-path challenges)",
+      "rewardsSummary": "Full-Path Rewards: 7-Star Crystal/Shards, Titan Shards, 7-Star Sig Stones, T4A / Rank-Up Resources",
+      "difficulty": {
+        "score": 5,
+        "label": "Everest",
+        "rating": "5/5 - Everest"
+      },
+      "standard": {
+        "teams": "Wong (MVP), Spider-Ham (MVP), Ironheart, Adam Warlock, Knull, Photon, Wiccan (Grandmaster reverse controls), Chee'ilth, Sentry, Black Cat (#10-Year Challengers pool)",
+        "strategy": "Complete ANY full Necropolis path including Nameless Grandmaster (e.g., Titania start -> Apocalypse second half). Wong/Spider-Ham/Ironheart/Photon carry path fights, Adam Warlock/Knull cover tricky defenders (do NOT use Knull vs. Nimrod), and Wiccan handles Grandmaster's reverse controls cleanly."
+      },
+      "suicides": {
+        "verdict": "Not Recommended (Turn OFF)",
+        "verdictKey": "not_recommended",
+        "teams": "Photon (Bleed immune), Ironheart (double immune? No — Ironheart is NOT double immune; use Ironheart w/ Armor/SP3, Knull w/ Willpower + Regen, Sentinel [double immune], Sentry, Spider-Ham — Suicides NOT recommended)",
+        "alternateTeamGuide": "Photon (Bleed immune), Adam Warlock, Wong (Regen offsets Poison, watch Recoil), Wiccan",
+        "strategy": "Turn Suicides OFF for cheapest full path. Wong, Spider-Ham, and Adam Warlock spam SP1/SP2 constantly across 15+ huge fights plus Nameless Grandmaster; if forced to keep Suicides ON, lean on Sentinel (double immune), Photon (Bleed immune), and Knull (heavy Willpower/Regen) with SP3-focused rotations.",
+        "masteryTweaks": "Turn Suicides OFF. Pool lacks classic double-immune carries, and Necropolis Grandmaster forces dozens of SP1/SP2 prompts across 4 phases where Recoil burns extra revives.",
+        "hazards": "Necropolis Grandmaster forced SP1/SP2 prompts + 14-fight endurance path."
+      }
+    },
+    {
+      "id": "10th-anniv-necro-dec-2024-6-deathless-disciple",
+      "volumeId": "10th-anniv-necro-dec-2024",
+      "volume": "10th Anniv - Necro (Dec 2024)",
+      "number": 6,
+      "name": "Deathless Disciple",
+      "releaseDate": "2024-12",
+      "releaseDateLabel": "Dec 2024",
+      "progressionReq": "Paragon+",
+      "questPath": "The Necropolis – Any full path",
+      "rosterRestriction": "Full 5-Champion Deathless squad (Guillotine, King Groot, Vision, She-Hulk, Thanos)",
+      "keyNotes": "Full path required including Grandmaster boss; required for 6/6 milestone rewards (including Maestro dupe) and 'Necromaster' Legend title",
+      "rewardsSummary": "Full-Path Rewards + unlocks 6/6 Milestone: 7-Star Maestro OR Titan Nexus Selector + \"Necromaster\" Legend Title",
+      "difficulty": {
+        "score": 5,
+        "label": "Everest",
+        "rating": "5/5 - Everest"
+      },
+      "standard": {
+        "teams": "Mandatory 5-Champion Deathless squad: Deathless Thanos (MVP), Deathless She-Hulk (MVP), Deathless King Groot, Deathless Vision, Deathless Guillotine",
+        "strategy": "Complete ANY full Necropolis path including Nameless Grandmaster (Titania -> Apocalypse is popular). Deathless She-Hulk and Deathless Thanos melt most path fights; Deathless Guillotine cheeses Wiccan by spamming SP1 Spectre so Wiccan degens himself; Thanos/She-Hulk finish Grandmaster."
+      },
+      "suicides": {
+        "verdict": "Viable (Alt Team / Partial)",
+        "verdictKey": "viable",
+        "teams": "Mandatory 5-Champion Deathless squad (Deathless Vision [double immune], Deathless King Groot [shrugs/Regen], Deathless Thanos, Deathless She-Hulk [Poison immune], Deathless Guillotine [double immune])",
+        "alternateTeamGuide": "Mandatory 5-champ squad: Deathless Thanos (double immune), Deathless Vision (double immune), Deathless King Groot (Poison immune + Regen), Deathless She-Hulk (Poison immune), Deathless Guillotine (Bleed immune)",
+        "strategy": "Surprisingly strong with Suicides! Deathless Vision and Deathless Guillotine are double-immune (Robots), Deathless She-Hulk is Poison-immune, and Deathless King Groot shrugs debuffs with Fury stacks and heals via SP3! Only watch Recoil chip on Deathless Thanos/She-Hulk (favor SP3 or high-value SP2 bursts).",
+        "masteryTweaks": "Surprisingly Suicides-friendly squad! D-Thanos & D-Vision are double-immune, D-KG shrugs Bleed + heals massively, and D-She-Hulk gets free Liquid Courage attack (use 3/3 Coagulate). Consider turning OFF before Grandmaster to dodge forced SP1/SP2 Recoil.",
+        "hazards": "Grandmaster forced SP1/SP2 prompts + D-She-Hulk Trauma loop uses SP1/SP2 frequently."
+      }
+    },
+    {
+      "id": "heroes-villains-mar-2026-1-gauntlet-of-salvation-ordeal-heroes",
+      "volumeId": "heroes-villains-mar-2026",
+      "volume": "Heroes & Villains (Mar 2026)",
+      "number": 1,
+      "name": "Gauntlet of Salvation (Ordeal – Heroes)",
+      "releaseDate": "2026-03",
+      "releaseDateLabel": "Mar 2026",
+      "progressionReq": "Valiant+",
+      "questPath": "The Ordeal (Enhanced Grandmaster's Gauntlet)",
+      "rosterRestriction": "7-Star #Hero Champions only",
+      "keyNotes": "Week 1 release (Mar 11, 2026)",
+      "rewardsSummary": "Generic 2-3 7-Star Rank Up Gem, 1x Titan Nexus, 1x 7-Star Relic Nexus, 100x 7-Star Sig Stones",
+      "difficulty": {
+        "score": 5,
+        "label": "Everest",
+        "rating": "5/5 - Everest"
+      },
+      "standard": {
+        "teams": "7-Star Jean Grey (MVP), Nico Minoru (MVP), Medusa, Kushala, Cassie Lang, Shuri, Peni Parker, Cyclops, Chee'ilth, Karolina Dean, White Magneto (prefight)",
+        "strategy": "Full Ordeal clear (all 20 fights + Thanos in one run, no skip portals). Nico Minoru solos Terrax and buff-heavy defenders, Jean Grey carries high-threat matchups, Medusa handles Armor Break needs, and White Magneto prefights trivialize Korg/Spider-Ham/passive-stun lanes."
+      },
+      "suicides": {
+        "verdict": "Not Recommended (Turn OFF)",
+        "verdictKey": "not_recommended",
+        "teams": "7-Star Medusa (Poison immune), Peni Parker (Poison immune + Sync Shield), Captain Marvel (Movie — Poison immune), Photon (Bleed immune), Hulkling (Poison immune + Regen), Angela (high sig), White Magneto (prefight)",
+        "alternateTeamGuide": "7* Warlock (double immune), Medusa, Peni Parker, Hulkling, Captain Marvel (Movie), Angela (high sig), Colossus, Photon",
+        "strategy": "Turn Suicides OFF if possible (The Ordeal has Void, Mojo, Terrax, and long fights that punish Recoil heavily). If keeping Suicides ON, anchor your squad with Poison/Bleed-immune carries (Medusa, Hulkling, Peni Parker, Photon, Angela) and use SP3/basic rotations to limit Recoil chip.",
+        "masteryTweaks": "Turn Suicides OFF if possible—The Ordeal's Void (Heal Reversal kills Willpower), Mojo, and Terrax punish Suicides heavily, and top carries Jean Grey/Nico Minoru cycle specials constantly. If keeping ON, anchor with Warlock, Medusa, Hulkling, Peni, and high-sig Angela.",
+        "hazards": "Ordeal Void (Heal Reversal), Mojo, Terrax, and 20-fight Recoil attrition."
+      }
+    },
+    {
+      "id": "heroes-villains-mar-2026-2-mad-titan-mayhem-ordeal-villains",
+      "volumeId": "heroes-villains-mar-2026",
+      "volume": "Heroes & Villains (Mar 2026)",
+      "number": 2,
+      "name": "Mad Titan Mayhem (Ordeal – Villains)",
+      "releaseDate": "2026-03",
+      "releaseDateLabel": "Mar 2026",
+      "progressionReq": "Valiant+",
+      "questPath": "The Ordeal (Enhanced Grandmaster's Gauntlet)",
+      "rosterRestriction": "7-Star #Villain Champions only",
+      "keyNotes": "Week 2 release (Mar 18, 2026)",
+      "rewardsSummary": "Generic 2-3 7-Star Rank Up Gem, 1x Titan Nexus, 1x 7-Star Relic Nexus, 100x 7-Star Sig Stones",
+      "difficulty": {
+        "score": 4,
+        "label": "Very Hard",
+        "rating": "4/5 - Very Hard"
+      },
+      "standard": {
+        "teams": "7-Star Deathless She-Hulk (MVP), Serpent (MVP), Onslaught, Mister Sinister, Absorbing Man, Crossbones, Count Nefaria, Scorpion, Nimrod, Bastion",
+        "strategy": "Full Ordeal clear with #Villains. Onslaught covers Doom/Spider-Ham/Domino/Mojo/Sasquatch/Void, Serpent handles MODOK/Nightcrawler/Spider-Gwen/Apocalypse, Deathless She-Hulk crushes Vision/Dragon Man/iBom, Absorbing Man handles Terrax/BPCW, and Crossbones counters Killmonger."
+      },
+      "suicides": {
+        "verdict": "Optimal (Keep ON)",
+        "verdictKey": "optimal",
+        "teams": "7-Star Mister Sinister (Willpower/Regen), Absorbing Man (form immunities + Regen), Nimrod / Bastion (double immune), Deathless She-Hulk (Poison immune), Crossbones (shrugs debuffs into Fury), Serpent",
+        "alternateTeamGuide": "7* Deathless Thanos (double immune), Bastion / Nimrod / Ultron (double immune), Kingpin (Rage + Void counter), Mister Sinister (Regen), Deathless She-Hulk (Poison immune), Onslaught, Serpent, Omega Red",
+        "strategy": "Much more Suicides-friendly than the Hero run! Nimrod and Bastion ignore both Bleed & Poison, Deathless She-Hulk ignores Poison, Crossbones shrugs both into Fury, and Sinister/Absorbing Man out-heal chip; still avoid SP1/SP2 spam on Void and Mojo (use SP3 or Crossbones/Sinister).",
+        "masteryTweaks": "Elite 7* Suicides pool! D-Thanos & Bastion/Ultron are double-immune; Kingpin & Sinister shrug/heal cleanly and handle Void; D-She-Hulk gets free Liquid Courage attack. Favor SP3/heavy rotations across the 20 fights.",
+        "hazards": "Ordeal Void (use Kingpin/double-immunes so Willpower doesn't reverse-kill you); 20-fight Recoil if spamming specials."
+      }
+    },
+    {
+      "id": "heroes-villains-mar-2026-3-gaze-into-the-abyss-abyss-heroes",
+      "volumeId": "heroes-villains-mar-2026",
+      "volume": "Heroes & Villains (Mar 2026)",
+      "number": 3,
+      "name": "Gaze Into the Abyss… (Abyss – Heroes)",
+      "releaseDate": "2026-03",
+      "releaseDateLabel": "Mar 2026",
+      "progressionReq": "Valiant+",
+      "questPath": "Abyss of Legends (Any full path)",
+      "rosterRestriction": "7-Star #Hero Champions only",
+      "keyNotes": "Week 3 release (Mar 25, 2026)",
+      "rewardsSummary": "500x T2 Ascension Dust, 1x Epoch Nexus (1 of 5), 1x Rank 4-5 6-Star Relic Gem, 100x 7-Star Generic Sig Stones",
+      "difficulty": {
+        "score": 3,
+        "label": "Hard",
+        "rating": "3/5 - Hard"
+      },
+      "standard": {
+        "teams": "7-Star Nico Minoru, Medusa (Armor Break for Ghost/IMIW), Joaquin Torres (Falcon), Sentry, Okoye, Chee'ilth, Beta Ray Bill, Northstar (Passive Slow for Collector), Kushala, Hulkling, White Magneto (prefight)",
+        "strategy": "Take Easy Path 1 (or Path 2/1 shortcut via Darkhawk). Bring 1 Mystic buff-controller (Nico/Kushala for CMM/VTD/Cull), 1 Cosmic Armor Breaker (Medusa for IMIW/Ghost), 1 Collector counter (Northstar Passive Slow, Beta Ray Bill/Chee'ilth Grit, Sentry Halt, or White Mags prefight), plus a general DPS carry."
+      },
+      "suicides": {
+        "verdict": "Optimal (Keep ON)",
+        "verdictKey": "optimal",
+        "teams": "7-Star Medusa (Poison immune), Hulkling (Poison immune + Regen), She-Hulk (Poison immune), Photon (Bleed immune), Beta Ray Bill, White Magneto (prefight), Warlock (double immune)",
+        "alternateTeamGuide": "7* Warlock (double immune), Medusa, Hulkling, Angela (high sig), Colossus, Peni Parker, Captain Marvel (Movie), Beta Ray Bill",
+        "strategy": "Very doable with Suicides thanks to modern 7-Star R3/R4 health pools. Anchor with Poison/Bleed-immune carries (Medusa, Hulkling, Warlock, She-Hulk, Photon), use White Magneto's prefight on Mordo & Collector, and stick to SP3/heavy-value specials to dodge Recoil on long fights.",
+        "masteryTweaks": "7* stats + +60% Suicides attack shred Abyss HP well inside skirmish caps. Anchor with Warlock, Medusa, Hulkling, Angela, and Colossus using SP3/basic combos vs. Collector.",
+        "hazards": "Abyss Collector unblockable specials; avoid SP1/SP2-heavy non-immunes (Nico Minoru/Okoye)."
+      }
+    },
+    {
+      "id": "heroes-villains-mar-2026-4-and-it-gazes-back-abyss-villains",
+      "volumeId": "heroes-villains-mar-2026",
+      "volume": "Heroes & Villains (Mar 2026)",
+      "number": 4,
+      "name": "…And It Gazes Back (Abyss – Villains)",
+      "releaseDate": "2026-04",
+      "releaseDateLabel": "Apr 2026",
+      "progressionReq": "Valiant+",
+      "questPath": "Abyss of Legends (Any full path)",
+      "rosterRestriction": "7-Star #Villain Champions only",
+      "keyNotes": "Week 4 release (Apr 1, 2026)",
+      "rewardsSummary": "500x T2 Ascension Dust, 1x Epoch Nexus (1 of 5), 1x Rank 1-2 7-Star Relic Gem, 100x 7-Star Generic Sig Stones",
+      "difficulty": {
+        "score": 3,
+        "label": "Hard",
+        "rating": "3/5 - Hard"
+      },
+      "standard": {
+        "teams": "7-Star Purgatory (Collector MVP — capture Ægon's soul!), Mister Sinister, Serpent, Onslaught, Deathless She-Hulk, Deathless Thanos, Shathra, Scream, Venom + Scorpion",
+        "strategy": "Take Path 1 (or short Path 3/1). Use Mister Sinister (parry-heavy SP1) and Shathra/Onslaught/Serpent to clear path fights cheaply, and make sure Purgatory captures Ægon's soul (plus Tech/Skill souls) so her Passive Slow/damage destroys Nameless Collector."
+      },
+      "suicides": {
+        "verdict": "Optimal (Keep ON)",
+        "verdictKey": "optimal",
+        "teams": "7-Star Mister Sinister (Willpower/Regen), Purgatory (Bleed/Incinerate immune), Deathless She-Hulk (Poison immune), Nimrod / Bastion / Ultron (double immune), Serpent, Absorbing Man",
+        "alternateTeamGuide": "7* Deathless Thanos, Deathless King Groot, Deathless She-Hulk, Bastion / Ultron, Mister Sinister, Kingpin, Onslaught, Purgatory (Collector)",
+        "strategy": "Strong with Suicides! Mister Sinister clears almost the entire path at full HP via Willpower + Regen; Purgatory ignores Double Edge while harvesting Ægon's soul for Collector; Deathless She-Hulk ignores Poison and #Robot Villains (Nimrod/Bastion/Ultron) ignore both—limit SP1/SP2 spam on Collector.",
+        "masteryTweaks": "One of the cleanest 7* Suicides runs. Double-immune D-Thanos & Bastion/Ultron plus Sinister & Kingpin tear through paths. Limit Purgatory SP1/SP2 throws on Collector or close with D-Thanos/Sinister.",
+        "hazards": "Abyss Collector; Recoil on Purgatory/Shathra if spamming SP1/SP2."
+      }
+    },
+    {
+      "id": "heroes-villains-mar-2026-5-hero-among-gods-epoch-heroes",
+      "volumeId": "heroes-villains-mar-2026",
+      "volume": "Heroes & Villains (Mar 2026)",
+      "number": 5,
+      "name": "Hero Among Gods (Epoch – Heroes)",
+      "releaseDate": "2026-04",
+      "releaseDateLabel": "Apr 2026",
+      "progressionReq": "Valiant+",
+      "questPath": "Epoch of Pain – True Olympian (All 4 paths combined + Ares boss — NOT the original class-gated Epoch quest)",
+      "rosterRestriction": "7-Star #Hero Champions only",
+      "keyNotes": "Week 5 release (Apr 8, 2026); True Olympian quest (NOT the original class-gated Epoch)",
+      "rewardsSummary": "Generic 3-4 7-Star Rank Up Gem, 1x Greater Empowered Crystal, 1x 7-Star Relic Awakening Gem, 15x Class Ascension Tokens",
+      "difficulty": {
+        "score": 5,
+        "label": "Everest",
+        "rating": "5/5 - Everest"
+      },
+      "standard": {
+        "teams": "7-Star Jean Grey, Heimdall (persistent ramp + Indestructible), Sentry, Karolina Dean, Nico Minoru, Spider-Woman, Stellar-Forged Star-Lord, Photon, Prowler (Falter immune), Okoye, Dazzler, Medusa, Kushala",
+        "strategy": "Clear all 4 combined Epoch paths + Ares in Epoch of Pain – True Olympian. Cover Buffed Up (Adam Warlock, Annihilus), reversed Buffed Up (iDoom — few unique buffs), Hubris (Mole Man), and Miss/Evade/Unstoppable counters; Heimdall's persistent ramp + Jean Grey/Sentry/Photon carry hard, then learn Ares's phase prompts."
+      },
+      "suicides": {
+        "verdict": "Not Recommended (Turn OFF)",
+        "verdictKey": "not_recommended",
+        "teams": "7-Star Medusa (Poison immune), Hulkling (Poison immune + Regen), Photon (Bleed immune), Warlock (double immune), Heimdall (Indestructible safety), Prowler (Bleed/Incinerate immune) — Suicides NOT recommended",
+        "alternateTeamGuide": "7* Warlock (double immune), Medusa, Hulkling, Angela (high sig), Colossus, Peni Parker, Heimdall (synergy)",
+        "strategy": "Turn Suicides OFF for True Olympian. The 20+ complex Epoch fights plus Ares demand heavy special cycling, strict prompt timing, and survival under punishing nodes (Hubris, Buffed Up, Ares phases); if forced to keep them on, lean on Medusa, Hulkling, Warlock, Prowler, and Photon with SP3-first rotations.",
+        "masteryTweaks": "Turn Suicides OFF. Combining all 4 Epoch paths + multi-phase Ares requires sustained HP control and frequent specials (Jean Grey/Nico Minoru/Spider-Woman). If keeping ON, lean on Warlock, Medusa, Hulkling, Angela + Heimdall safety net.",
+        "hazards": "Massive 4-path endurance gauntlet + Ares boss phases punishing low HP & Recoil."
+      }
+    },
+    {
+      "id": "heroes-villains-mar-2026-6-epoch-of-pain-true-olympian-villains",
+      "volumeId": "heroes-villains-mar-2026",
+      "volume": "Heroes & Villains (Mar 2026)",
+      "number": 6,
+      "name": "Epoch of Pain: True Olympian – Villains",
+      "releaseDate": "2026-04",
+      "releaseDateLabel": "Apr 2026",
+      "progressionReq": "Valiant+",
+      "questPath": "Epoch of Pain – True Olympian (All 4 paths combined + Ares boss — NOT the original class-gated Epoch quest)",
+      "rosterRestriction": "7-Star #Villain Champions only",
+      "keyNotes": "Week 6 release (Apr 15, 2026); True Olympian quest (NOT the original class-gated Epoch)",
+      "rewardsSummary": "Generic 3-4 7-Star Rank Up Gem, 1x Greater Empowered Crystal, 1x 7-Star Relic Awakening Gem, 15x Class Ascension Tokens",
+      "difficulty": {
+        "score": 5,
+        "label": "Everest",
+        "rating": "5/5 - Everest"
+      },
+      "standard": {
+        "teams": "7-Star Serpent, Onslaught, Deathless She-Hulk, Deathless Thanos, Mister Sinister, Count Nefaria, Purgatory, Shathra, Bastion, Absorbing Man",
+        "strategy": "Clear all 4 combined Epoch paths + Ares in Epoch of Pain – True Olympian. Bring Buffed Up counters (Serpent, Venom/Scream/Deathless Thanos), reversed Buffed Up counters (Onslaught/Sinister/Deathless She-Hulk), and reliable heavy/unstoppable/miss answers across all 4 sections before finishing Ares."
+      },
+      "suicides": {
+        "verdict": "Viable (Alt Team / Partial)",
+        "verdictKey": "viable",
+        "teams": "7-Star Mister Sinister (Willpower/Regen), Absorbing Man (form immunities + Regen), Bastion / Nimrod (double immune), Deathless She-Hulk (Poison immune), Serpent, Count Nefaria (Regen/sustain) — Suicides Challenging",
+        "alternateTeamGuide": "7* Deathless Thanos, Bastion / Nimrod / Ultron, Mister Sinister, Kingpin, Deathless She-Hulk, Onslaught, Serpent",
+        "strategy": "Challenging — turn Suicides OFF if possible before Ares. Villain immunities (Sinister, Bastion, Absorbing Man, Deathless She-Hulk) survive path fights far better than Heroes, but Ares's multi-phase fight punishes Recoil + Liquid Courage heavily; lean on SP3 bursts and Willpower healing if keeping Recoil on.",
+        "masteryTweaks": "Far more viable than the Hero side thanks to double-immune D-Thanos & Bastion plus Sinister & Kingpin. Favor SP3/basic rotations on paths; turning Suicides OFF specifically for Ares still saves revives if your Ares counter spams SP1/SP2.",
+        "hazards": "4-path endurance attrition + Ares boss phases punishing Recoil."
+      }
+    },
+    {
+      "id": "elder-epilogue-carina-oct-2026-1-carina-vs-scytalis",
+      "volumeId": "elder-epilogue-carina-oct-2026",
+      "volume": "Elder Epilogue - Carina (Oct 2026)",
+      "number": 1,
+      "name": "Carina vs. Scytalis",
+      "releaseDate": "2026-10",
+      "releaseDateLabel": "Oct 2026",
+      "progressionReq": "Elder",
+      "questPath": "Epilogue E-1-2: Twisting Form (Black Widow [Scytalis])",
+      "rosterRestriction": "7-Star Carina Tivan only (solo team)",
+      "keyNotes": "Permanent Ouroboros boss replay; requires unlocking 7-Star Carina via E-4-2 first",
+      "rewardsSummary": "Carina Rank-Up & Ascension Materials (Rank 1–4 & Ascension 1)",
+      "difficulty": {
+        "score": 4,
+        "label": "Very Hard",
+        "rating": "4/5 - Very Hard"
+      },
+      "standard": {
+        "teams": "7-Star Carina Tivan (solo)",
+        "strategy": "Execute Scytalis's Trap phases cleanly (push her into Traps while managing Bleed/Unstoppable timers) and capitalize on Carina's burst windows during Scytalis's Wounded phases."
+      },
+      "suicides": {
+        "verdict": "Not Recommended (Turn OFF)",
+        "verdictKey": "not_recommended",
+        "teams": "7-Star Carina Tivan (solo — Suicides NOT recommended)",
+        "alternateTeamGuide": "7* Carina Tivan solo (no alternate champ allowed)",
+        "strategy": "Turn Suicides OFF. Solo multi-phase Ouroboros boss fights require frequent special throws and tight health management; Recoil + Liquid Courage chip damage forces extra revives. If kept on, max Willpower + Coagulate and hold specials for Wounded phase finishers (or SP3).",
+        "masteryTweaks": "Turn Suicides OFF. Multi-phase Trap mechanics require frequent specials and tight HP control. If forced ON, run 3/3 Coagulate + health boosts and hold specials strictly for Scytalis's wounded burst windows.",
+        "hazards": "Mandatory solo champ + Trap phase special cycling + Recoil/Poison chip."
+      }
+    },
+    {
+      "id": "elder-epilogue-carina-oct-2026-2-carina-vs-bahamet",
+      "volumeId": "elder-epilogue-carina-oct-2026",
+      "volume": "Elder Epilogue - Carina (Oct 2026)",
+      "number": 2,
+      "name": "Carina vs. Bahamet",
+      "releaseDate": "2026-10",
+      "releaseDateLabel": "Oct 2026",
+      "progressionReq": "Elder",
+      "questPath": "Epilogue E-1-4: Deep Below (Hulk [Bahamet])",
+      "rosterRestriction": "7-Star Carina Tivan only (solo team)",
+      "keyNotes": "Permanent Ouroboros boss replay; only Carina allowed on the team",
+      "rewardsSummary": "Carina Rank-Up & Ascension Materials (Rank 1–4 & Ascension 1)",
+      "difficulty": {
+        "score": 4,
+        "label": "Very Hard",
+        "rating": "4/5 - Very Hard"
+      },
+      "standard": {
+        "teams": "7-Star Carina Tivan (solo)",
+        "strategy": "Reflect Bahamet's Radiation blast cleanly using parry/special timing to strip his Volatility Armor and open Wounded burst windows; avoid getting clipped during Radiation overload phases."
+      },
+      "suicides": {
+        "verdict": "Not Recommended (Turn OFF)",
+        "verdictKey": "not_recommended",
+        "teams": "7-Star Carina Tivan (solo — Suicides NOT recommended)",
+        "alternateTeamGuide": "7* Carina Tivan solo (no alternate champ allowed)",
+        "strategy": "Turn Suicides OFF. Bahamet forces deliberate special timing to reflect Volatility waves—taking Recoil damage every reflection cycle drains Carina rapidly. Disable Recoil tree before attempting.",
+        "masteryTweaks": "Turn Suicides OFF. Bahamet's Radiation/Gamma beam parry phases demand frequent specials to ping-pong blasts and push damage windows. If kept ON, run 3/3 Coagulate + boosts and reserve specials strictly for Vulnerability windows.",
+        "hazards": "Mandatory solo champ + forced special timing in Gamma beam phases + chip damage."
+      }
+    },
+    {
+      "id": "elder-epilogue-carina-oct-2026-3-carina-vs-cerastes",
+      "volumeId": "elder-epilogue-carina-oct-2026",
+      "volume": "Elder Epilogue - Carina (Oct 2026)",
+      "number": 3,
+      "name": "Carina vs. Cerastes",
+      "releaseDate": "2026-10",
+      "releaseDateLabel": "Oct 2026",
+      "progressionReq": "Elder",
+      "questPath": "Epilogue E-2-2: Horned Destroyer (Cerastes)",
+      "rosterRestriction": "7-Star Carina Tivan only (solo team)",
+      "keyNotes": "Permanent Ouroboros boss replay; only Carina allowed on the team",
+      "rewardsSummary": "Carina Rank-Up & Ascension Materials (Rank 1–4 & Ascension 1)",
+      "difficulty": {
+        "score": 4,
+        "label": "Very Hard",
+        "rating": "4/5 - Very Hard"
+      },
+      "standard": {
+        "teams": "7-Star Carina Tivan (solo)",
+        "strategy": "Strip Cerastes's Armor phases via heavy/special counters according to his phase prompts, bait manageable specials, and unload Carina's damage rotation during each Armor-broken Wounded window."
+      },
+      "suicides": {
+        "verdict": "Not Recommended (Turn OFF)",
+        "verdictKey": "not_recommended",
+        "teams": "7-Star Carina Tivan (solo — Suicides NOT recommended)",
+        "alternateTeamGuide": "7* Carina Tivan solo (no alternate champ allowed)",
+        "strategy": "Turn Suicides OFF. Cerastes's long multi-phase Armor-stripping fight punishes constant Poison + Recoil self-damage; only run Suicides if pushing short revive-bursts and stick to SP3 whenever possible.",
+        "masteryTweaks": "Turn Suicides OFF. Stripping Cerastes's Armor phases and maximizing wounded windows involves frequent specials that stack Recoil quickly. If kept ON, max 3/3 Coagulate and hold specials for Armor-down burst windows only.",
+        "hazards": "Mandatory solo champ + frequent specials across Armor phases + Recoil drain."
+      }
+    },
+    {
+      "id": "elder-epilogue-carina-oct-2026-4-carina-vs-glykhan",
+      "volumeId": "elder-epilogue-carina-oct-2026",
+      "volume": "Elder Epilogue - Carina (Oct 2026)",
+      "number": 4,
+      "name": "Carina vs. Glykhan",
+      "releaseDate": "2026-10",
+      "releaseDateLabel": "Oct 2026",
+      "progressionReq": "Elder",
+      "questPath": "Epilogue E-2-4: Plague Cloud (Glykhan)",
+      "rosterRestriction": "7-Star Carina Tivan only (solo team)",
+      "keyNotes": "Permanent Ouroboros boss replay; only Carina allowed on the team",
+      "rewardsSummary": "Carina Rank-Up & Ascension Materials (Rank 1–4 & Ascension 1)",
+      "difficulty": {
+        "score": 5,
+        "label": "Everest",
+        "rating": "5/5 - Everest"
+      },
+      "standard": {
+        "teams": "7-Star Carina Tivan (solo)",
+        "strategy": "Master Glykhan's phase transitions, Root/Unstoppable timing, and SP1/SP2 dex sequences; conserve health through early phases so you can push cleanly through the aggressive final phase."
+      },
+      "suicides": {
+        "verdict": "Not Recommended (Turn OFF)",
+        "verdictKey": "not_recommended",
+        "teams": "7-Star Carina Tivan (solo — Suicides NOT recommended)",
+        "alternateTeamGuide": "7* Carina Tivan solo (no alternate champ allowed)",
+        "strategy": "Strongly turn Suicides OFF. Glykhan is an Everest-level multi-phase solo fight with punishing chip/special mechanics where Liquid Courage + Recoil turns minor mistakes into instant KOs.",
+        "masteryTweaks": "Turn Suicides OFF. Glykhan's 4-phase Prowess/Root fight is an endurance test with frequent special exchanges where Recoil + Liquid Courage burns extra revives. If kept ON, maximize Coagulate/health boosts and avoid non-essential SP1/SP2s.",
+        "hazards": "Mandatory solo champ + 4-phase endurance fight + Root/special timing under Recoil."
+      }
+    },
+    {
+      "id": "elder-epilogue-carina-oct-2026-5-carina-vs-orochi",
+      "volumeId": "elder-epilogue-carina-oct-2026",
+      "volume": "Elder Epilogue - Carina (Oct 2026)",
+      "number": 5,
+      "name": "Carina vs. Orochi",
+      "releaseDate": "2026-10",
+      "releaseDateLabel": "Oct 2026",
+      "progressionReq": "Elder",
+      "questPath": "Epilogue E-3-2: Forked Branches (X-23 [Orochi])",
+      "rosterRestriction": "7-Star Carina Tivan only (solo team)",
+      "keyNotes": "Permanent Ouroboros boss replay; only Carina allowed on the team",
+      "rewardsSummary": "Carina Rank-Up & Ascension Materials (Rank 1–4 & Ascension 1)",
+      "difficulty": {
+        "score": 4,
+        "label": "Very Hard",
+        "rating": "4/5 - Very Hard"
+      },
+      "standard": {
+        "teams": "7-Star Carina Tivan (solo)",
+        "strategy": "Play around Orochi's phases and bleed/regen mechanics carefully, baiting clean specials and timing Carina's burst specials during safe openings to avoid triggering defensive counters."
+      },
+      "suicides": {
+        "verdict": "Not Recommended (Turn OFF)",
+        "verdictKey": "not_recommended",
+        "teams": "7-Star Carina Tivan (solo — Suicides NOT recommended)",
+        "alternateTeamGuide": "7* Carina Tivan solo (no alternate champ allowed)",
+        "strategy": "Turn Suicides OFF. Extended phase management plus Recoil self-damage heavily increases revive cost; disable Liquid Courage/Double Edge/Recoil for a much cleaner solo.",
+        "masteryTweaks": "Turn Suicides OFF. Managing Orochi's Armor/phase transitions and burst windows punishes self-inflicted Recoil and Poison chip. If kept ON, run 3/3 Coagulate + boosts and save specials for high-damage phases only.",
+        "hazards": "Mandatory solo champ + multi-phase burst cycling + Recoil/Poison attrition."
+      }
+    },
+    {
+      "id": "elder-epilogue-carina-oct-2026-6-carina-vs-lotan",
+      "volumeId": "elder-epilogue-carina-oct-2026",
+      "volume": "Elder Epilogue - Carina (Oct 2026)",
+      "number": 6,
+      "name": "Carina vs. Lotan",
+      "releaseDate": "2026-10",
+      "releaseDateLabel": "Oct 2026",
+      "progressionReq": "Elder",
+      "questPath": "Epilogue E-3-4: Coiled Storm (Jane Foster [Lotan])",
+      "rosterRestriction": "7-Star Carina Tivan only (solo team)",
+      "keyNotes": "Permanent Ouroboros boss replay; only Carina allowed on the team",
+      "rewardsSummary": "Carina Rank-Up & Ascension Materials (Rank 1–4 & Ascension 1)",
+      "difficulty": {
+        "score": 4,
+        "label": "Very Hard",
+        "rating": "4/5 - Very Hard"
+      },
+      "standard": {
+        "teams": "7-Star Carina Tivan (solo)",
+        "strategy": "Control Lotan's Storm/Shock phases and debuff pacing cleanly, dodging specials consistently and saving Carina's big damage windows for each Wounded transition."
+      },
+      "suicides": {
+        "verdict": "Not Recommended (Turn OFF)",
+        "verdictKey": "not_recommended",
+        "teams": "7-Star Carina Tivan (solo — Suicides NOT recommended)",
+        "alternateTeamGuide": "7* Carina Tivan solo (no alternate champ allowed)",
+        "strategy": "Turn Suicides OFF. Combined phase hazard pressure and Recoil/Poison chip rapidly erodes Carina's health bar in solo attempts; run standard non-Recoil masteries instead.",
+        "masteryTweaks": "Turn Suicides OFF. Lotan's Storm/phase mechanics require steady special usage and tight HP management across phases. If kept ON, use 3/3 Coagulate + health boosts and avoid throwing SP1/SP2 outside wounded windows.",
+        "hazards": "Mandatory solo champ + Storm phase chip damage + Recoil drain."
+      }
+    },
+    {
+      "id": "elder-epilogue-carina-oct-2026-7-carina-vs-dread-emperor-doom",
+      "volumeId": "elder-epilogue-carina-oct-2026",
+      "volume": "Elder Epilogue - Carina (Oct 2026)",
+      "number": 7,
+      "name": "Carina vs. Dread Emperor Doom",
+      "releaseDate": "2026-10",
+      "releaseDateLabel": "Oct 2026",
+      "progressionReq": "Elder",
+      "questPath": "Epilogue E-4-2: Cosmic Supremacy (Dread Emperor Doom)",
+      "rosterRestriction": "7-Star Carina Tivan only (solo team)",
+      "keyNotes": "Permanent Ouroboros boss replay; only Carina allowed on the team",
+      "rewardsSummary": "Carina Rank-Up & Ascension Materials (Rank 1–4 & Ascension 1)",
+      "difficulty": {
+        "score": 5,
+        "label": "Everest",
+        "rating": "5/5 - Everest"
+      },
+      "standard": {
+        "teams": "7-Star Carina Tivan (solo)",
+        "strategy": "Manage Dread Emperor Doom's Aura, Power Gain, and multi-phase cosmic prompts tightly; punish clean openings after his specials and save high-output rotations for Wounded phases."
+      },
+      "suicides": {
+        "verdict": "Not Recommended (Turn OFF)",
+        "verdictKey": "not_recommended",
+        "teams": "7-Star Carina Tivan (solo — Suicides NOT recommended)",
+        "alternateTeamGuide": "7* Carina Tivan solo (no alternate champ allowed)",
+        "strategy": "Strongly turn Suicides OFF. Dread Emperor Doom is an Everest multi-phase solo boss where sustained fight length and forced special usage make Recoil + Liquid Courage severely punishing.",
+        "masteryTweaks": "Turn Suicides OFF. Dread Emperor Doom's multi-phase Aura/Power mechanics are punishing enough without losing 5% HP per special plus Liquid Courage ticks. If kept ON, max 3/3 Coagulate + health boosts and restrict specials to burst windows.",
+        "hazards": "Mandatory solo champ + Everest-tier multi-phase boss + heavy Recoil/Poison attrition."
+      }
+    }
+  ]
+}

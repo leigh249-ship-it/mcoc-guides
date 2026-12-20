@@ -3,13 +3,13 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { STORY_ACTS } from '../data/storyMenu';
 import { SPECIAL_QUESTS } from '../data/specialQuests';
+import { carinaVolumes, carinaChallenges } from '../data/carina';
 import MasteryToggle from '../components/MasteryToggle.astro';
 
-const [storyQuests, epilogueQuests, carinaGuides, everestGuides, champions] =
+const [storyQuests, epilogueQuests, everestGuides, champions] =
   await Promise.all([
     getCollection('story'),
     getCollection('epilogue'),
-    getCollection('carina'),
     getCollection('everest'),
     getCollection('champions'),
   ]);
@@ -33,12 +33,6 @@ const sortedActs = Array.from(storyByAct.entries())
 const sortedEpilogue = [...epilogueQuests].sort(
   (a, b) =>
     a.data.part - b.data.part || (a.data.quest ?? 0) - (b.data.quest ?? 0)
-);
-
-const sortedCarina = [...carinaGuides].sort(
-  (a, b) =>
-    a.data.volume.localeCompare(b.data.volume) ||
-    a.data.title.localeCompare(b.data.title)
 );
 
 const sortedEverest = [...everestGuides].sort((a, b) =>
@@ -86,7 +80,7 @@ const sortedEverest = [...everestGuides].sort((a, b) =>
           <span class="text-xs uppercase tracking-wider text-amber-400 font-semibold">Objectives</span>
           <div class="mt-1 flex items-baseline justify-between gap-2">
             <span class="font-semibold text-zinc-100 group-hover:text-amber-300">Carina's</span>
-            <span class="text-xs text-zinc-400">{sortedCarina.length}</span>
+            <span class="text-xs text-zinc-400">{carinaChallenges.length}</span>
           </div>
           <p class="text-xs text-zinc-500 mt-1">Restricted teams & 7-Star sets.</p>
         </a>
@@ -120,21 +114,16 @@ const sortedEverest = [...everestGuides].sort((a, b) =>
     <section id="carina" class="space-y-5 scroll-mt-24">
       <div class="flex items-center justify-between border-b border-zinc-800 pb-3">
         <h2 class="text-2xl font-bold">Carina's Challenges</h2>
-        <span class="text-xs text-zinc-400">{sortedCarina.length} published</span>
+        <a href="/carina" class="text-xs text-zinc-400 hover:text-zinc-200">{carinaChallenges.length} challenges</a>
       </div>
-      {sortedCarina.length > 0 ? (
-        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
-          {sortedCarina.map((guide) => (
-            <a href={`/carina/${guide.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-amber-500/50 transition space-y-1.5">
-              <div class="text-xs text-amber-400 font-medium">{guide.data.volume} • {guide.data.quest}</div>
-              <div class="font-semibold text-zinc-100">{guide.data.title}</div>
-              <p class="text-xs text-zinc-400 line-clamp-1">{guide.data.restrictions}</p>
-            </a>
-          ))}
-        </div>
-      ) : (
-        <p class="text-sm text-zinc-500">No Carina's Challenges added yet.</p>
-      )}
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
+        {carinaVolumes.map((v) => (
+          <a href={`/carina/${v.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-amber-500/50 transition">
+            <div class="font-semibold text-zinc-100 text-sm">{v.name}</div>
+            <div class="text-xs text-zinc-400">{v.challengeCount} challenges</div>
+          </a>
+        ))}
+      </div>
     </section>
 
     <section id="special-quests" class="space-y-5 scroll-mt-24">

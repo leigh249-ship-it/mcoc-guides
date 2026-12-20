@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import { storyMenu } from '../data/storyMenu';
 import { specialQuestsMenu } from '../data/specialQuests';
+import { carinaMenu } from '../data/carina';
 
 interface Props {
   title: string;
@@ -18,7 +19,7 @@ const {
 const navLinks = [
   { label: 'Story', href: '/story', children: storyMenu },
   { label: 'Special Quests', href: '/special-quests', children: specialQuestsMenu },
-  { label: "Carina's", href: '/carina' },
+  { label: "Carina's", href: '/carina', children: carinaMenu },
   { label: 'Champions', href: '/champions' },
   { label: 'Tier Lists', href: '/tier-lists' },
   { label: 'Mastery Guide', href: '/mastery-guide' },

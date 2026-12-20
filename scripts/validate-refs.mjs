@@ -6,7 +6,6 @@ const CHAMPIONS_DIR = path.join(ROOT, 'src/content/champions');
 const NODES_PATH = path.join(ROOT, 'src/data/nodes.json');
 
 const CONTENT_DIRS = [
-  { name: 'carina', type: 'single-path', dir: path.join(ROOT, 'src/content/carina') },
   { name: 'story', type: 'multi-path', dir: path.join(ROOT, 'src/content/story') },
   { name: 'everest', type: 'multi-path', dir: path.join(ROOT, 'src/content/everest') },
   { name: 'epilogue', type: 'multi-path', dir: path.join(ROOT, 'src/content/epilogue') },
