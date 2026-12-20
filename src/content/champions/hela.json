@@ -32,6 +32,18 @@
     {
       "partnerId": "hulk-ragnarok",
       "effect": "Off Limits: Hela starts the fight with 1 Fury Buff, and gains one if she is ever without a Fury for 10 seconds. Hulk's chance to SMASH increases by 400% while Face Me is active."
+    },
+    {
+      "partnerId": "thor-ragnarok",
+      "effect": "Not Afraid of Death: Hela starts each fight with 100 Spirit of the Dead Charges. Thor heals 10% of Max Health each time an opponent is knocked out."
+    },
+    {
+      "partnerId": "thor-ragnarok",
+      "effect": "Immortal Souls: Nullify effects against Hela have a 35% reduced chance to trigger. Thor gains +100% Perfect Block Chance when Auto-Blocking."
+    },
+    {
+      "partnerId": "loki",
+      "effect": "Immortal Souls: Nullify effects against Hela have a 35% reduced chance to trigger. While Cursed, Loki always counts as having more Health than his opponent."
     }
   ]
 }

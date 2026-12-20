@@ -35,6 +35,14 @@
     {
       "partnerId": "hulk-ragnarok",
       "effect": "Puny God: Basic Attacks against Loki have a 10% chance to miss while his opponent is under the effect of any Buff. Hulk (Ragnarok) gets +1000 Physical Resistance while Unstoppable."
+    },
+    {
+      "partnerId": "thor-ragnarok",
+      "effect": "Like Old Days: Loki's Ascendant Signature Ability also provides Power Gain while he is below 2 bars of Power. While at 3 Bars of Power, Thor's Power Gain is paused."
+    },
+    {
+      "partnerId": "hela",
+      "effect": "Immortal Souls: while Cursed, Loki always counts as having more Health than his opponent. Nullify effects against Hela have a 35% reduced chance to trigger."
     }
   ]
 }

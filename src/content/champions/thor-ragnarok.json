@@ -10,33 +10,52 @@
     "#Size: L"
   ],
   "immunities": [
-    "Incoming Shock effects last 90% less time (a resistance, not an immunity)"
+    "Shock",
+    "Wither"
   ],
   "utility": [
-    "Each Shock Debuff he inflicts has a 16% chance to also Stun (2 seconds) and a 45% chance to Armor Break (10 seconds)",
-    "Stunning an opponent with an Armor Break deals a burst of extra Physical Damage equal to 250% of the attack",
-    "Boon of the Gods: fills his Power Meter over 6 seconds, gained every 40 Combo hits or 20 times struck (max 2 stacks)",
-    "30% chance to Auto-Block when an opponent intercepts his dash",
-    "Special 1: 75% chance to Stun for 1.8 seconds (100% at a Combo Meter of 40+)",
-    "Special 2: Armor Break that removes an Armor Up Buff (16 seconds)",
-    "Special 3: Shock plus Thunder God's Wrath, which shocks on contact for 30 seconds"
+    "Combo economy: each Basic Attack grants +1 extra Combo, interrupts +2, each Special 1 hit +6, and +5 when struck by an opponent without a Prowess effect",
+    "Boon of the Gods: at 100 Combo he gains a Power Gain that fills his Power Meter over 6 seconds; it is removed when a Special Attack strikes him",
+    "Combo Shield at the start of the fight (2.5 seconds, paused until he is struck; indefinite as a defender)",
+    "Endurance from dashing forward (50% for 6 seconds): shortens incoming non-damaging Debuffs, including Stuns",
+    "30% chance to Auto-Block when intercepted (counts as a Well-Timed Block)",
+    "While a personal Fury is active, contact has a 50% chance per Fury to inflict Shock; each Shock inflicted (or prevented by an immunity) also inflicts an Armor Break",
+    "Striking an Armor Broken opponent has a 16% chance to deal a burst of Energy Damage",
+    "Special 1: if the opponent has an Armor Break, the final hit Stuns for 1.8 seconds and deals burst damage",
+    "Special 2: a short 8 second Fury. Special 3: a 30 second Fury and 4 Shocks. Both Furies can be active together"
   ],
   "suicideRating": "Neutral",
   "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",
-    "summary": "Renewed Spark adds Attack Rating to Thunder God's Wrath, and each Shock Debuff on the opponent lowers their Ability Accuracy by 20%."
+    "summary": "Renewed Spark: each Shock Debuff on the opponent lowers their Defensive Ability Accuracy by 25% (up to 150%), and his Combo Shield returns 10 seconds after it is removed."
   },
   "rotations": {
-    "short": "Throw Special 3 early to apply Shock and gain Thunder God's Wrath. Then use Special 1 as often as you can: each Stun against an Armor Broken opponent triggers the 250% burst damage.",
-    "long": "Keep Shocks on the opponent through Thunder God's Wrath contact hits. Special 2 re-applies Armor Break, but it is paused while Boon of the Gods is active. His Special 3 cannot deal more than 20% of the opponent's Max Health (30% if Armor Broken)."
+    "short": "Open with Special 3 (or Special 2) for a Fury so contact hits start inflicting Shocks and Armor Breaks. Follow with Special 1 on an Armor Broken opponent for a guaranteed Stun and burst damage.",
+    "long": "Keep building Combo with Basic Attacks, interrupts and Special 1 to reach Boon of the Gods. Dash forward when you need Endurance against Stuns or other non-damaging Debuffs, and keep both Furies active for consistent Shocks and Armor Breaks."
   },
-  "defenseTips": "He turns Shock into Stuns and Armor Breaks, so Shock Immune champions and champions that shrug Debuffs remove a lot of his damage. His Boon of the Gods is removed when he is struck by a Special Attack.",
+  "defenseTips": "He is Shock and Wither Immune, and his Shocks (via his Furies) lower your Ability Accuracy over time. Hitting him with a Special Attack removes his Boon of the Gods. Prowess champions stop him gaining Combo from Basic Attacks, and his Endurance shortens Stuns and other non-damaging Debuffs.",
   "notableSynergies": [
     {
       "partnerId": "hulk-ragnarok",
       "effect": "Team Building Exercise: Thor's Special Attacks become Unblockable while Boon of the Gods is active. Hulk's SMASH attacks have a 20% chance to be Unblockable."
+    },
+    {
+      "partnerId": "hulk-ragnarok",
+      "effect": "Friend From Work: Thor's personal Furies gain 10% increased potency. Hulk (Ragnarok) gains an Indestructible Passive for 5 seconds when brought below 20% Max Health."
+    },
+    {
+      "partnerId": "hela",
+      "effect": "Not Afraid of Death: Thor heals 10% of Max Health each time an opponent is knocked out. Hela starts each fight with 100 Spirit of the Dead Charges."
+    },
+    {
+      "partnerId": "hela",
+      "effect": "Immortal Souls: Thor gains +100% Perfect Block Chance when Auto-Blocking. Nullify effects against Hela have a 35% reduced chance to trigger."
+    },
+    {
+      "partnerId": "loki",
+      "effect": "Like Old Days: while at 3 Bars of Power, Thor's Power Gain is paused. Loki's Ascendant Signature Ability also provides Power Gain while he is below 2 bars of Power."
     }
   ]
 }

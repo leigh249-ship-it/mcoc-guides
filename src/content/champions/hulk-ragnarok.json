@@ -48,6 +48,10 @@
     {
       "partnerId": "loki",
       "effect": "Puny God: Hulk gets +1000 Physical Resistance while Unstoppable. Basic Attacks against Loki have a 10% chance to miss while his opponent is under the effect of any Buff."
+    },
+    {
+      "partnerId": "thor-ragnarok",
+      "effect": "Friend From Work: Hulk (Ragnarok) gains an Indestructible Passive for 5 seconds when brought below 20% Max Health. Thor's personal Furies gain 10% increased potency."
     }
   ]
 }
