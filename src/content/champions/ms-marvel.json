@@ -1,0 +1,25 @@
+{
+  "name": "Ms. Marvel",
+  "class": "Cosmic",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Hero",
+    "#Kree",
+    "#A-Force",
+    "#Size: S"
+  ],
+  "immunities": [
+    "Advanced Kree physiology provides full immunity to the Poisons of the Battlerealm"
+  ],
+  "utility": [
+    "Special 1 (Cosmic Blast): A powerful beam of cosmic energy blasts all in its path. This attack deals True Damage, ignoring all of the opponent's Armor.",
+    "Special 2 (Cosmic Kick): Ms. Marvel delivers a massive kick with galactic grace.",
+    "Special 3 (Rocket Punch): Charging to maximum power levels, Ms. Marvel releases concussive energy bursts from her hands."
+  ],
+  "awakening": {
+    "summary": "Energy Absorption - Passive: Attack is increased by up to X based on stored Power. In addition, blocking partially absorbs energy-based attacks, fueling Ms. Marvel's Power Meter. [Attack Rating by tier (2★–6★): 2★: 38 - 153.25 | 3★: 102.4 - 412.96 | 4★: 256.6 - 1034.81 | 5★: 678.24 - 3085.39 | 6★: 1157.12 - 5263.88]"
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Friends - Level 3 (Captain America) — All Champions: +130 Armor Rating. | Teammates - Level 3 (Iron Man, Thor (Jane Foster)) — All Champions: +5% Perfect Block Chance. | Teammates - Level 3 (Thor) — All Champions: +5% Perfect Block Chance. | Teammates - Level 3 (Hulk) — All Champions: +5% Perfect Block Chance. || Incoming: Friends - Level 3 (Black Widow) — All Champions: +130 Armor Rating. | Marvelous (Captain Marvel) — Captain Marvel: Blocking energy-based attacks grants 2% of Max Power. Ms. Marvel: While Fury is active, Beam Attacks are Unblockable. Unique Synergy: Does not stack with duplicate synergies. | Alpha Flight Space Station (Hulk (Immortal)) — Hulk (Immortal): At the start of each fight inflict a Petrify Debuff of 40% Potency for 8 second(s). Ms. Marvel: +25% Fury Potency. Unique Synergy: Does not stack with duplicate synergies. | Enemies - Level 3 (Joe Fixit) — All Champions: +155 Critical Rating. | Teammates - Level 3 (Karnak) — All Champions: +5% Perfect Block Chance. | Idol - Level 3 (Ms. Marvel (Kamala Khan)) — All Champions: +4% Health & Attack Rating. | Contingency Plan (Nick Fury) — All Champions: If Nick is alive, all Fury Buffs have 20% increased duration, including his own. Unique Synergy: Does not stack with duplicate synergies. | Defenders for a Day (Prowler) — All Champions: +5% Perfect Block Chance. | Rivals - Level 3 (Rogue) — All Champions: +115 Critical Damage Rating. | Friends - Level 3 (Scarlet Witch (Classic)) — All Champions: +130 Armor Rating.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Ms._Marvel"
+}

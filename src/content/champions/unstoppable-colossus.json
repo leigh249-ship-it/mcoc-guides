@@ -1,0 +1,26 @@
+{
+  "name": "Unstoppable Colossus",
+  "class": "Mystic",
+  "tags": [
+    "#Defensive: Utility",
+    "#Villain",
+    "#Metal",
+    "#Psychic Shielding",
+    "#X-Men",
+    "#Size: L"
+  ],
+  "immunities": [
+    "Impenetrable armor provides full immunity to Bleeding"
+  ],
+  "utility": [
+    "Special 1 (Dropkick): A classic wrestling move used to knock down any opponent.",
+    "Special 2 (Unstoppable): Colossus demonstrates hand to hand combat with enough superhuman strength to careen 100 tons.",
+    "Special 3 (Unbreakable): In flesh form he is a man; in steel form he is a hero, increasing his damage based on his current Armor level. Damage increases by up to 130% based on Armor."
+  ],
+  "awakening": {
+    "summary": "Unstoppable - Special Attacks: Whenever Colossus starts the fight or launches a Special Attack, he calls upon the power of Cyttorak, becoming Unstoppable and shrugging off all enemy attacks for X seconds. [Duration (sec) by tier (2★–6★): 2★: 2 - 4 | 3★: 2 - 4 | 4★: 2 - 4 | 5★: 2.3 - 4.1 | 6★: 2.3 - 4.1]"
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Friends - Level 3 (Wolverine, Old Man Logan) — All Champions: +130 Armor Rating. | Family - Level 3 (Magik) — All Champions: +6% Health. | Rivals - Level 3 (Juggernaut) — All Champions: +115 Critical Damage Rating. | Teammates - Level 3 (Cyclops (New Xavier School)) — All Champions: +5% Perfect Block Chance. || Incoming: Feel Cyttorak's Embrace (Colossus) — Colossus: Armor Up Buffs also grant +1% Attack Rating. Unstoppable Colossus: +20% Fury and Armor Up Buff Potency. Unique Synergy: Does not stack with duplicate synergies. | Hard-Headed (Ikaris) — Ikaris: Gains 10% bonus duration on Incinerate Debuffs when paired with Unstoppable Colossus or Juggernaut (stacks if with both). Unstoppable Colossus: When gaining Unstoppable Buff will also trigger a 50% Fury Buff for 15 seconds. Unique Synergy: Does not stack with duplicate synergies. | Enemies - Level 3 (Juggernaut) — All Champions: +155 Critical Rating. | Family - Level 2 (Magik) — All Champions: +5% Health. | Living Steel Curtain (Red Guardian) — Unstoppable Colossus: Personal Fury Buffs gain an additional flat +10% chance to trigger and last 200% longer. Additionally landing a Heavy Attack pauses all personal Fury Buffs until another is gained. Unique Synergy: Does not stack with duplicate synergies.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Unstoppable_Colossus"
+}

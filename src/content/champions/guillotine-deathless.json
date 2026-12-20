@@ -1,0 +1,23 @@
+{
+  "name": "Guillotine (Deathless)",
+  "class": "Mystic",
+  "tags": [
+    "#Control: Counter",
+    "#Villain",
+    "#Metal",
+    "#Size: S",
+    "#Deathless"
+  ],
+  "immunities": [],
+  "utility": [
+    "Special 1 (La Force d'Ancêtres): Guided by the wisdom of those that came before, Guillotine strikes down her foe with a mighty cleaving blow. Dev Notes: Guillotine’s original kit didn’t have any abilities for Special Attack 1.",
+    "Special 2 (Coup de Massue): Thrusting her bestowed blade into the earth, Guillotine strikes her opponent, then delivers a heavy overhead slash. The final hit inflicts a 200% Spectre Debuff for 10 seconds, then consumes 2 Souls.",
+    "Special 3 (Coup de Grâce): Even a killing blow may be an act of mercy. La Fleur du Mal deals 2% of the Opponent’s Max Health in Direct Damage per Soul. After this attack, 50% of Guillotine’s Souls are consumed, rounded down."
+  ],
+  "awakening": {
+    "summary": "Ancestor's Strength -All Attacks: The Souls of her ancestors empower Guillotine further, granting a 10% chance to steal 20 - 54.99% of damage done as Health for every 4 Souls she possesses. Minimum 20 - 54.99% Health Steal regardless of current Soul count."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Two Sides of the Coin (Guillotine) — Guillotine (Deathless): Souls last 30% longer and are paused during either Champion’s Special Attacks. Guillotine: The potency of healing from damage taken by the Opponent is increased by 66.6%. Unique Synergy: Does not stack with duplicate synergies. | Harbinger (King Groot (Deathless)) — Guilotine (Deathless): Personal Degen Debuffs gain +20% potency for each #Deathless Champion on the team. King Groot (Deathless): For each #Deathless Champion on the team, gain +115 Critical Rating. Unique Synergy: Does not stack with duplicate synergies. | Deathless Harvester (Thanos (Deathless)) — Guillotine (Deathless): The amount of Max Health required to gain a new Soul is decreased by 2%. Thanos (Deathless): For each personal Debuff on the Opponent, gain +200 Critical Damage Rating. Unique Synergy: Does not stack with duplicate synergies. | Deathless Enemies (Guillotine, Morningstar, Purgatory, Guillotine 2099) — Synergy Champions: For each Synergy Champion present, gain 40 Critical Rating and 2% Ability Power Rate. Unique Synergy: Does not stack with duplicate synergies. || Incoming: Executioner (She-Hulk (Deathless)) — Synergy Champions: For each #Deathless Champion on the team, the Opponent's Critical Resistance is reduced by 250. Unique Synergy: Does not stack with duplicate synergies. | Reaping Blade (Thanos (Deathless)) — Guillotine (Deathless): Souls expire up to 70% more slowly based on how much more Max Health the Opponent has than Guillotine. Additionally, the first hit of Special 1 Nullifies 1 Buff. Unique Synergy: Does not stack with duplicate synergies. | Umbral Vanguard (Thanos (Deathless)) — Synergy Champions: In the Necropolis, gain +50 Vengeance Charges. If all Champions are present: Guillotine (Deathless): On activation, Special 1 inflicts a non-stacking 150% Neutralize Passive for 15 seconds. Unique Synergy: Does not stack with duplicate synergies.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Guillotine_(Deathless)"
+}
