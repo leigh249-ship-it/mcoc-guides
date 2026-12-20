@@ -21,18 +21,21 @@
     "Being hit by a Heavy Attack while recovering from a Special deactivates his current Form (20 second cooldown)",
     "Interrupting the opponent's Basic Attack with a Light Attack pauses his Form and inflicts stacking Vulnerability",
     "Refined Forms: Special Attacks are Passively Unblockable, and blocking drains 72% of the opponent's Ability Power Rate",
-    "Morph Charges (max 600) are spent to Refine a Form and inflict a 30 second Vulnerability Passive"
+    "Morph Charges (max 600, 90 from each Armor Break immunity) are spent to Refine a Form and inflict a 30 second Vulnerability Passive",
+    "Special 1 (Uru Rush): Black Uru Form for 10 seconds with Bleed and Shock immunity, +Physical Resistance and a burst of Physical Damage on every attack; Refined, he Crits and bursts through Block",
+    "Special 2 (Magma Spin): Magma Form for 18 seconds with Incinerate, Coldsnap and Frostbite immunity, +Energy Resistance, Energy Damage bursts; Refined, contact inflicts an Incinerate",
+    "Special 3 (Forbidden Fruit): an indefinite Cruelty Passive (a second if a Refined Form is active, max 5), then activates the latest Form Refined and pauses it for 15 seconds with bonus Critical Rating"
   ],
   "suicideRating": "Neutral",
   "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",
-    "summary": "Breaker of Wills makes Omni-Morph Forms last longer and gives a Regeneration Passive when he consumes Morph Charges."
+    "summary": "Breaker of Wills makes his Omni-Morph Forms last longer and gives a Regeneration Passive over 12 seconds when he consumes Morph Charges. As a Defender it also triggers whenever he enters or refreshes any Form. Regeneration pauses for 3 seconds when he is struck with True Damage."
   },
   "rotations": {
-    "short": "Throw Specials to change or Refine his Forms, and interrupt the opponent's Basic Attacks with Light Attacks to build Vulnerability. Some Special Attack details were not captured here; see the wiki for the full list.",
-    "long": "Gather Morph Charges (his Armor Break immunity gives 90 each) and spend them with a Medium, Light, Medium combo to Refine the Form and inflict Vulnerability. Some Special Attack details were not captured here; see the wiki for the full list."
+    "short": "Throw Special 1 or 2 to enter a Form and use its immunities for the matchup (Bleed and Shock, or Incinerate, Coldsnap and Frostbite). Interrupt Basic Attacks with Light Attacks to pause the Form and build Vulnerability.",
+    "long": "Gather Morph Charges and spend them to Refine a Form, then use Special 3 to activate the latest Form Refined and pause it for 15 seconds with extra Critical Rating. Spending Charges also triggers his Regeneration."
   },
   "defenseTips": "Land a Heavy Attack right after the last hit of his Special Attack to switch off his current Form. When defending against him, bait Special 1 and 2 in alternation, because each Form has its own cooldown. His Specials are Unblockable once Refined.",
   "notableSynergies": []

@@ -18,14 +18,15 @@
     "Blade Attacks inflict instant Bleeds, also when an attack is Evaded",
     "Killer Instinct: 100% Evade of incoming Basic Attacks after gaining a Bar of Power",
     "Dialed In: a Perfect Release increases the potency of his Cruelty Passives (max 5)",
-    "Special 1: True Accuracy and 2 extra Bleeds. Special 2: Impact and Bleed Vulnerability, then a Stun. Special 3: 45 second Disorient"
+    "Special 1 or 2 right after a Counter-Attack makes the first hit Unblockable and gives a 6 second Fury",
+    "Special 1 (Time to Deal): True Accuracy and 2 extra Bleeds. Special 2 (Old Friends): Impact and Bleed Vulnerability, then a 1.5 second Stun. Special 3 (Foul Ball): 45 second Disorient"
   ],
   "suicideRating": "Neutral",
   "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",
-    "summary": "The wiki's Signature Ability text was not captured here."
+    "summary": "Heightened Concentration: activating a Special briefly reduces the damage the opponent deals, and he has a chance to Purify half of his Debuffs (up to 10) whenever either Champion is Stunned or struck by a Heavy Attack. He also ignores nearly all damage from effects like Power Sting."
   },
   "rotations": {
     "short": "Every hit is a Critical Hit, so land Bleeds for Cruelty and throw Special 2 for Bleed Vulnerability and a Stun.",

@@ -18,11 +18,13 @@
   ],
   "utility": [
     "Incoming Bleed lasts 90% less, and Power Drain and Burn are 60% less potent",
-    "His Ability Power Rate cannot be reduced below 50% by non-Mystic Champions",
+    "His Ability Power Rate cannot be reduced below 50% by non-Mystic Champions; his Combat Power Rate is -30%",
+    "Starts each fight with a Power Gain Buff (25% of Max Power over 8 seconds)",
     "Dread (max 3) gives a Fury each fight and cuts the opponent's Critical Penetration and incoming instant damage by 20% each",
     "Culforce Charges (max 16): gained when his Buffs end or are prevented, when his Power is drained, and when he knocks the opponent down",
     "At 4, 8 and 12+ Charges he gains Resistance Up, then Pierce, then bursts that punish Evade and Miss abilities",
-    "Once per fight he can gain a Death Immunity Buff when he would be knocked out"
+    "His Specials gain a brief Unblockable and a True Focus Buff",
+    "Special 1 (Chill of Fear): Fear and an instant Coldsnap. Special 2 (Maelstrom of Nightmares): Direct Damage multiplied by 250% of the opponent's Armor Rating. Special 3 (Hour of the All-Father): doubles Culforce and Fury gains for 40 seconds"
   ],
   "suicideRating": "Neutral",
   "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
@@ -32,8 +34,8 @@
     "summary": "Immortal Resilience: each Culforce Charge gives Attack Rating (higher near the wall), Stun immunity during the opponent's Specials, and Death Immunity once per fight."
   },
   "rotations": {
-    "short": "Gain Culforce Charges by having his Buffs end, being drained, and knocking the opponent down with Specials. His Dread-powered Fury starts every fight. His Special Attacks were not captured here.",
-    "long": "Keep Charges at 8 and above so attacks into the wall burst, and stay at max Charges to build stacking Furies. The wiki says to time Specials around his Charge gains, since each Charge gives him a short Inexorable Passive."
+    "short": "Gain Culforce Charges by having his Buffs end, being drained, and knocking the opponent down with Specials. Special 1 inflicts Fear, and Special 2 hits hard against Armored opponents.",
+    "long": "Keep Charges at 8 and above so attacks into the wall burst, and stay at max Charges to build stacking Furies. Special 3 doubles Charge and Fury gains for 40 seconds."
   },
   "defenseTips": "He is tough to lock, heal-block or Fate Seal. As a defender he starts with 3 Dread and inflicts Fear when the opponent triggers Unblockable or Unstoppable effects.",
   "notableSynergies": []

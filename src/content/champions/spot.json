@@ -23,11 +23,11 @@
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",
-    "summary": "From the Spotted Dimension inflicts instant Ruptures after a Portal Block; the full text was not captured here."
+    "summary": "From the Spotted Dimension: after a Portal Block ends his next Light, Heavy or Special hits deal an instant Rupture for each Spot gained in it, and while Untouchable he gains a Fury when he strikes an opponent mid-Heavy or recovering from a Special."
   },
   "rotations": {
     "short": "Get struck to gather Spots, and hold block for Portal Blocks. Special 2 deals bursts of damage per Rupture inflicted so far.",
-    "long": "Use Special 3 at 10 Spots to double the duration of his Ruptures for the rest of the fight. Some Special Attack details were not captured here; see the wiki for the full list."
+    "long": "Use Special 3 at 10 Spots to double the duration of his Ruptures for the rest of the fight. At 10 Spots he is Untouchable, and Special 1 and 2 last twice as long."
   },
   "defenseTips": "He is hard to hit once Untouchable, but landing a hit while he recovers from a Special removes a Spot and stops Spot gain for 4 seconds. A Disorient effect prevents his Portal Block.",
   "notableSynergies": []

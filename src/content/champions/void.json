@@ -29,6 +29,6 @@
     "short": "Use Special 1 to stack Intimidating Presence Debuffs quickly for unique-Debuff Direct Damage, or use Special 2 to apply 2 Dark Stings that convert into Weakness or Degeneration when the opponent launches a Special.",
     "long": "Keep stacking Intimidating Presence with Special 1 to trigger Fear of the Void (when awakened) and layer Dark Stings via Special 2, then launch Special 3 with 5+ unique Debuffs active for the +250% passive Fury."
   },
-  "defenseTips": "Void is Immune to Incinerate, passively applies Intimidating Presence Debuffs every 10 seconds (+4 seconds if one is active) that deal Direct Damage per unique Debuff type; attackers can remove 1 Intimidating Presence Debuff every 10 hits on their Combo Meter. No separate Strengths/Weaknesses section was captured here (see the wiki).",
+  "defenseTips": "Void is Immune to Incinerate, and every 10 seconds (+4 seconds if one is active) his Intimidating Presence inflicts a random Debuff; the opponent can remove one for every 10 hits on their Combo Meter. Intimidating Presence Debuffs have a 0.6 second delay for each Champion alive on the opponent's team, and the opponent takes Direct Damage per second for every unique Debuff type on them.",
   "notableSynergies": []
 }

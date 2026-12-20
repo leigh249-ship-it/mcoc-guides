@@ -24,11 +24,11 @@
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",
-    "summary": "The wiki's Signature Ability text was not fully captured here."
+    "summary": "Never Back Down gives a Power Gain Buff (max 3) when the opponent fails to gain a Buff below 20 Mystical Charges, and Regeneration when he is struck or blocks while Unstoppable."
   },
   "rotations": {
     "short": "Neutralize the opponent and build Mystical Charges, push them against the wall, and hit with a fourth Light Attack to Root himself.",
-    "long": "Use Special 1 to gain charges and a Fury, and Special 2 to cash in all Ruptures for Attack Rating; Special 3 heals him per charge. Some Special Attack details were not captured here; see the wiki for the full list."
+    "long": "Use Special 1 to gain charges and a Fury, Special 2 to cash in all Ruptures for Attack Rating, and Special 3 to heal 1% of missing Health per charge and push the opponent to the wall."
   },
   "defenseTips": "Armor Break barely works on him, and he becomes Stun Immune at 15 charges. Knocking him down removes 5 charges, and his charges are lost 15 seconds after he inflicts a Rupture.",
   "notableSynergies": []

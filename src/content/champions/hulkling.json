@@ -18,22 +18,24 @@
   ],
   "utility": [
     "Reduces incoming Heal Block duration by 2 seconds",
-    "Each Immunity trigger grants a Shapeshift Charge (max 8); he starts with 3 and gains more while not attacking or being struck",
-    "Charges convert into Buffs: Pierce (hit into Block), Aptitude (Light or Medium hit), Bulwark (Well-Timed Block), Regeneration (struck)",
+    "Each Immunity trigger grants a Shapeshift Charge (max 8); he starts with 3 and gains 1 per second while not attacking or being struck",
+    "Charges convert into Buffs: Pierce (hit into Block), Aptitude (Light or Medium hit), Bulwark (Well-Timed Block), Regeneration (struck); each Buff lasts 16 seconds and stacks to 4, and gives 7% of a Bar of Power",
     "Every 5 Pierce Buffs also grant an Unblockable Buff, and every 8 Regeneration Buffs an Indestructible Buff",
     "Heavy Attacks inflict Intimidate",
-    "Special 1: faster Charges. Special 2: Fury (a second if Unblockable). Special 3 pauses Buffs to keep them for the rest of the fight"
+    "Special 1 (Oblivion Wings): a charge every 0.5 seconds for 10 seconds, and if Unblockable his Buffs pause during the attack",
+    "Special 2 (Sky Drop): a Fury Buff, and a second if Unblockable",
+    "Special 3 (By the Power of Excelsior): pauses 2 Bulwark Buffs for the rest of the fight (then Aptitude, then Pierce), or refills Shapeshift Charges"
   ],
   "suicideRating": "Neutral",
   "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",
-    "summary": "King of Space: personal Bulwark and Fury Buffs last longer, and he gains Armor Penetration for each Pierce Buff."
+    "summary": "King of Space: personal Bulwark and Fury Buffs last longer, and he gains Armor Penetration for each active Pierce Buff."
   },
   "rotations": {
-    "short": "Hit into Block for Pierce, Well-Timed Block for Bulwark, and let Shapeshift Charges build while not attacking. Special 2 gives a Fury.",
-    "long": "Use Special 1 to double the rate of Shapeshift Charges, then Special 3 to lock Buffs in for the rest of the fight. Unblockable and Indestructible from his Peak Transformation make him hard to stop. Some Special Attack details were not captured here; see the wiki for the full list."
+    "short": "Hit into Block for Pierce, Well-Timed Block for Bulwark, and let Shapeshift Charges build while not attacking. Special 2 gives a Fury, and a second one when he is Unblockable.",
+    "long": "Use Special 1 to double the rate of Shapeshift Charges, then Special 3 to lock Bulwark, Aptitude or Pierce Buffs in for the rest of the fight. Unblockable and Indestructible from his Peak Transformation make him hard to stop."
   },
   "defenseTips": "Immune to many common nodes and abilities (Poison, Shock, Power Drain and Burn). His Offensive Combat Power Rate is 20% lower, and his Indestructible is removed when he is struck by a Special 3.",
   "notableSynergies": []

@@ -18,18 +18,20 @@
     "Nano-Armor Up Buffs (up to 10) that count as Armor Ups; intercepts and Glances give more",
     "Surging Swarm above 5 Armor Ups: extra Attack, a faster Power Detonation, and Stuns on Glanced Combo Enders",
     "Fourth Light Attack briefly disables the opponent's highest Special",
-    "Special 1: Disintegration after the second hit"
+    "Special 1 (Holospear): the second hit inflicts a 15% Disintegration (max 2), and the final hit drains 15% of a Bar per Disintegration",
+    "Special 2 (Nano-punch): while Power Detonation is active each hit inflicts an instant Disintegration, gaining +100% potency per Disintegration already on the opponent",
+    "Special 3 (Nano-ant Swarm): 10 Nano-Armor Up Buffs and a 15% Disintegration for 60 seconds"
   ],
   "suicideRating": "Neutral",
   "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",
-    "summary": "Swarm Accelerator: shortens incoming Bleed and Incinerate, gives Self-Repair after they expire, and limits any single hit to 10% of his Max Health."
+    "summary": "Swarm Accelerator shortens incoming Bleed and Incinerate, gives a Self-Repair Buff when one expires on him, and caps any single hit (other than a Special 3) at 10% of his Max Health while healing him over 12 seconds."
   },
   "rotations": {
-    "short": "Intercept and punish Heavy Attacks to stack Nano-Armor Ups; above 5 Armor Ups Surging Swarm speeds up Power Detonation. Some Special Attack details were not captured here; see the wiki for the full list.",
-    "long": "Keep landing hits so the Encroaching Power Detonation stays unpaused, and use Glances to refill Nano-Armor Up Buffs. Some Special Attack details were not captured here; see the wiki for the full list."
+    "short": "Intercept and punish Heavy Attacks to stack Nano-Armor Ups. Special 1 stacks Disintegration while draining the opponent's Power, and Special 3 gives 10 Nano-Armor Ups straight away.",
+    "long": "Keep the opponent's Power low so Power Detonation lands, then throw Special 2 while it is active: each hit inflicts a Disintegration that gets stronger for every one already on them."
   },
   "defenseTips": "Pierce effects stop his Glancing abilities. Intercepting him cannot Glance and removes a Nano-Armor Up.",
   "notableSynergies": []

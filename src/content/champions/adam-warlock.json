@@ -16,19 +16,22 @@
   "immunities": [],
   "utility": [
     "Gains 2.5% of a Bar of Power each second, but his Combat Power Rate is -25%",
-    "Against non-Mystics his Ability Power Rate cannot be reduced",
+    "Against non-Mystics his Ability Power Rate cannot be reduced; when his Power is Drained or Burned he gains a 50% Energize for 12 seconds",
     "Sovereignty Counter: started by Light Attack 2 into Block or Special 1 or 2, it grows on every hit and gives Unblockable, True Damage, Precision and Fury Buffs at 1, 10, 20 and 30 hits",
     "At 40 hits he ends the counter and gains a stackable Fury (max 2) for 60 seconds",
-    "Special 1: Stun if he has a Precision Buff. Special 2: enters the Stasis Pod after the attack. Special 3: Fury"
+    "Sovereignty Buff: personal Buffs become Sovereign (Ability Accuracy cannot be reduced), immune to Nullify, Stagger and Fate Seal from Champions, and the opponent's Parry Stun fails",
+    "Stasis Pod (2 seconds, once per fight; a Defender enters at 25% Health, an Attacker by double-tapping Block): 75% less incoming damage, 74% of it regenerated, Energy Protection Buff for 60 seconds",
+    "Master of Souls: a 20% Taunt while the counter is active, and a 20% Intimidate for 4 seconds when its cooldown finishes",
+    "Special 1: Stun if he has a Precision Buff. Special 2: enters the Stasis Pod after the attack. Special 3: a 60 second Fury"
   ],
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",
-    "summary": "The wiki's Signature Ability text was not captured here."
+    "summary": "Cosmic Rebirth gives a Regeneration Buff when he enters the Stasis Pod (not while Soul Barbed), and the opponent has a chance to be Stunned for 2 seconds if they strike into the Pod."
   },
   "rotations": {
-    "short": "Open the Sovereignty Counter with Light Attack 2 into Block or a Special. Breaking Block with its first hit adds 10 instead of 1.",
-    "long": "Keep the opponent being hit to push the counter up toward 40 and the 60 second Fury. Some details were not captured here; see the wiki for the full list."
+    "short": "Open the Sovereignty Counter with Light Attack 2 into Block or a Special. Breaking Block with its first hit adds 10 instead of 1. At 20 hits he gains Precision, which turns Special 1 into a Stun.",
+    "long": "Keep landing hits to push the counter to 40 and bank the stackable 60 second Fury. Use the Stasis Pod (double-tap Block) as an Attacker to take almost no damage for 2 seconds and gain the Energy Protection Buff."
   },
-  "defenseTips": "As a Defender he gains a Sovereignty Buff after 20 strikes or Blocks by either Champion."
+  "defenseTips": "As a Defender he gains a Sovereignty Buff after 20 strikes or Blocks by either Champion, enters the Stasis Pod at 25% Health, and cannot be Nullified, Staggered or Fate Sealed by Champions. Quest node effects like Buffet can still remove his Buffs."
 }

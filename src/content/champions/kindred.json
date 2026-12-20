@@ -23,16 +23,16 @@
     "Infestation Charges (max 50): one every 2.5 seconds, plus from expiring Buffs and contact",
     "At 50 charges, Nightmare Outbreak for 18 seconds: nearby opponents gain stacking Degenerations (max 5) and he regenerates while they last",
     "Charging a Heavy spends 30% of a Bar to start Dread Aura for 6 seconds, and he gains Stun Immunity",
-    "Special 1: 5 Infestation Charges through Block and a Degeneration. Special 2: 5 charges twice and Power Steal. Special 3: bonus Attack, more against Nightmare Outbreak"
+    "Special 1 (Encroaching Pestilence): 5 Infestation Charges through Block and a Degeneration. Special 2 (Centipede Assault): 5 charges twice and Power Steal. Special 3 (Bad End): bonus Attack, more against Nightmare Outbreak"
   ],
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",
-    "summary": "The wiki's Signature Ability text was not captured here."
+    "summary": "Nightmare's Resurrection gives up to bonus Degeneration potency from missing Health, and once per fight at 5% Health he roots himself, cannot be knocked out, activates Dread Aura and triggers Nightmare Outbreak at 30+ charges."
   },
   "rotations": {
     "short": "Hit with Specials to dump 5 Infestation Charges at once, which triggers instant Degenerations and gets him to Nightmare Outbreak faster.",
-    "long": "During Nightmare Outbreak keep Passive Degenerations on the opponent so he regenerates. Special 3 hits harder while the opponent is in the Outbreak. Some details were not captured here; see the wiki for the full list."
+    "long": "During Nightmare Outbreak keep Passive Degenerations on the opponent so he regenerates, and use Special 2 in Dread Aura to Power Steal. Special 3 hits harder while the opponent is in the Outbreak."
   },
   "defenseTips": "A Heavy Attack on him shortens Nightmare Outbreak by 70%. Punishing him while he recovers from a Special pauses Infestation Charges for 8 seconds (14 against #Spider-Verse Heroes)."
 }

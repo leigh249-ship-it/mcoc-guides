@@ -18,17 +18,17 @@
     "Light and Medium Attacks inflict 10 to 16 Astral Eggs (16 to 24 if Stunned); a Special Attack hatches all Eggs into Astral Wasps (max 500 each)",
     "During Special 1 and 2 the Wasps attack, dealing Energy Damage per 10 Wasps",
     "Charging a Heavy kills Wasps to Power Steal 35% of a Bar, returning 425%",
-    "Her fourth Light Attack kills 30 Wasps to Nullify a Buff",
-    "Special 1: Atrophy and 300-350 Eggs. Special 2: Vulnerability Passives (Unblockable during a Heavy). Special 3: Regeneration, usable only while charging a Heavy"
+    "Her fourth Light Attack kills 30 Wasps to Nullify a Buff; every 15 dead Wasps becomes a Vulnerability Passive",
+    "Special 1: Atrophy and 300-350 Eggs. Special 2: Vulnerability Passives (Unblockable during a Heavy). Special 3: Regeneration, usable only while charging a Heavy, and a 3.5 second Stun"
   ],
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",
-    "summary": "The wiki's Signature Ability text was not captured here."
+    "summary": "Live and Die for your Ideals: as an Attacker she starts each fight with a Regeneration Passive per Vengeance, has a chance to inflict a Vulnerability whenever a Buff expires, and gains an extra Vengeance if she is defeated with any."
   },
   "rotations": {
     "short": "Spread Eggs with Light and Medium Attacks, hatch them with a Special, then use Special 2 for Vulnerabilities while the Wasps attack.",
-    "long": "Charge Heavy Attacks to Power Steal using Wasps, and kill Wasps to build Vulnerability Passives. Some details were not captured here; see the wiki for the full list."
+    "long": "Charge Heavy Attacks to Power Steal using Wasps, and kill Wasps to build Vulnerability Passives. Special 3, usable only while charging a Heavy, heals her and Stuns for 3.5 seconds."
   },
   "defenseTips": "Tapping Block swats away 12 Wasps (Eggs if none). Special 3 is usable only while she charges a Heavy Attack as an Attacker."
 }

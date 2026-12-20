@@ -19,18 +19,19 @@
     "Opponents gain Stored Energy from filling a Bar of Power and from Health or Power gains; every 10 becomes an Energy Build Up Debuff",
     "Well-Timed Blocks turn into a 100% Evade (11 second cooldown, ignored against Special Attacks) with a Counter Attack that inflicts 2 Energy Build Ups",
     "Punishing a Special after Evading it inflicts Energy Vulnerability for 18 seconds",
-    "Ionic Charges (max 100): +10 per Well-Timed Block; they give Attack, Resistances and 90% Degeneration Resistance",
-    "At 100 charges, Ionic Overcharge for 17 seconds",
-    "Special 1: devours Energy Build Ups for charges, Health and Power. Special 2: Furies and Incinerate (Plasma against Mystics). Special 3: 50 charges and Overcharge"
+    "Ionic Charges (max 100): +10 per Well-Timed Block, -20 if Bled by a non-Mystic; they give Attack, Resistances and 90% Degeneration Resistance",
+    "At 100 charges, Ionic Overcharge for 17 seconds: non-contact Energy Damage, the opponent's Regeneration and Ability Power Rates cut by 95%, and he takes 60% of the Power denied",
+    "The first hit of a Special that follows his Counter-Attack deals a burst of Energy Damage",
+    "Special 1 (Count's Consumption): devours Energy Build Ups for 16 charges, 2% missing Health and 9% of a Bar each. Special 2 (Ionic Obliteration): a Fury per 10 charges and Incinerate (Plasma against Mystics). Special 3 (Hundredfold Power): 50 charges, then Overcharge (paused for 10 seconds)"
   ],
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",
-    "summary": "The wiki's Signature Ability text was not captured here."
+    "summary": "Ionic Recharge: during Ionic Overcharge he regenerates a share of the Health denied to the opponent, and if the opponent gains a lot of Health or Power in 0.5 seconds he instantly gains 50 Ionic Charges and activates Ionic Overcharge."
   },
   "rotations": {
-    "short": "Well-Time Block to Evade and counter, which adds Energy Build Ups and Ionic Charges. Punish Specials after Evading for Energy Vulnerability.",
-    "long": "Use Special 1 to convert Energy Build Ups into charges and Health, and Special 3 to jump straight into Ionic Overcharge. Some details were not captured here; see the wiki for the full list."
+    "short": "Well-Time Block to Evade and counter, which adds Energy Build Ups and Ionic Charges. Punish Specials after Evading for Energy Vulnerability, then follow his Counter-Attack with a Special for extra burst.",
+    "long": "Use Special 1 to convert Energy Build Ups into charges and Health, Special 2 for Furies at high charges, and Special 3 to jump straight into Ionic Overcharge."
   },
   "defenseTips": "Bleeding him removes 20 Ionic Charges, unless the opponent is a Mystic. He cannot be Power Stolen from and resists Shock and Incinerate."
 }

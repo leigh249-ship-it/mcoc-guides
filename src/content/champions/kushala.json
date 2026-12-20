@@ -24,7 +24,7 @@
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",
-    "summary": "Spirit Rider affects the pause on activating the Blessing with the fewest stacks; the full text was not captured here."
+    "summary": "Spirit Rider lengthens the pause on activating her weakest Blessing, gives her Damaging Debuffs a chance to become stronger Passives per active Blessing, and replaces the Despair Mastery with a Regeneration reduction that scales with her Passives."
   },
   "rotations": {
     "short": "Parry the opponent's Special, punish it with a Heavy, or intercept with your own Special to trigger the longer Blessings. Special 1 turns their Buffs into Incinerates.",
