@@ -9,19 +9,27 @@ const allChampions = (await getCollection('champions')).sort((a, b) =>
 const CLASSES = ['Mutant', 'Cosmic', 'Tech', 'Skill', 'Science', 'Mystic'] as const;
 const IMMUNITY_FILTERS = ['Bleed', 'Poison', 'Incinerate', 'Shock', 'Coldsnap', 'Frostbite', 'Stun', 'Armor Break', 'Power Drain', 'Power Steal', 'Power Lock', 'Power Burn', 'Special Lock', 'Heal Block', 'Fate Seal', 'Nullify', 'Reverse Controls'];
 
-// Which filter names a champion is genuinely immune to. Entries that describe a
-// resistance (reduced potency etc.) are ignored so they don't count as immunities.
-const NOT_IMMUNITY = /resist|potency|reduced|shorter|less potent|\d+% less|by default|did not pick/i;
-function immunitySet(list: string[]): string[] {
-  const found = new Set<string>();
+// Works out, per champion, which filter names they are immune to. An entry that is
+// conditional ("while...", "only...", brackets) or only a resistance counts too, but
+// is marked with * so players can tell it isn't a full, unconditional immunity.
+const PARTIAL = /resist|potency|reduced|shorter|less potent|\d+% less|by default|did not pick|\(|\bwhile\b|\bonly\b|\bwhen\b|\bat \d/i;
+function immunityInfo(list: string[]) {
+  const full = new Set<string>();
+  const partial = new Set<string>();
+  const other: string[] = [];
   for (const entry of list) {
-    if (NOT_IMMUNITY.test(entry)) continue;
+    let matched = false;
     for (const f of IMMUNITY_FILTERS) {
       const re = f === 'Reverse Controls' ? /\breverse(d)? controls\b/i : new RegExp('\\b' + f + '\\b', 'i');
-      if (re.test(entry)) found.add(f.toLowerCase());
+      if (re.test(entry)) {
+        matched = true;
+        (PARTIAL.test(entry) ? partial : full).add(f);
+      }
     }
+    if (!matched) other.push(entry);
   }
-  return [...found];
+  for (const f of full) partial.delete(f);
+  return { full: [...full], partial: [...partial], other };
 }
 const UTILITY_FILTERS = ['Slow', 'Heal Block', 'Heal Reversal', 'Nullify', 'Armor Break', 'True Strike', 'Power Control', 'Miss', 'Evade', 'Ability Accuracy'];
 
@@ -60,6 +68,7 @@ const classColors: Record<string, string> = {
 
       <fieldset class="pt-2 border-t border-zinc-800">
         <legend class="text-xs uppercase tracking-wider text-zinc-400 font-semibold pb-2">Immune to <span class="normal-case tracking-normal text-zinc-500">(tick several to find champions immune to all of them)</span></legend>
+        <p class="text-xs text-zinc-500 pb-2">* means conditional, or a resistance rather than full immunity. Check the champion page for details.</p>
         <div class="flex flex-wrap gap-x-4 gap-y-2">
           {IMMUNITY_FILTERS.map((imm) => (
             <label class="inline-flex items-center gap-1.5 text-sm text-zinc-300 cursor-pointer select-none">
@@ -92,7 +101,9 @@ const classColors: Record<string, string> = {
       {allChampions.map((entry) => {
         const c = entry.data;
         const searchBlob = `${c.name} ${c.tags.join(' ')}`.toLowerCase();
-        const immBlob = immunitySet(c.immunities).join('|');
+        const imm = immunityInfo(c.immunities);
+        const immBlob = [...imm.full, ...imm.partial].map((n) => n.toLowerCase()).join('|');
+        const immDisplay = [...imm.full, ...imm.partial.map((n) => n + '*'), ...imm.other].join(', ');
         const utilBlob = c.utility.join(' | ').toLowerCase();
         return (
           <a
@@ -115,7 +126,7 @@ const classColors: Record<string, string> = {
               )}
             </div>
             {c.immunities.length > 0 && (
-              <p class="text-xs text-zinc-400 line-clamp-1"><strong class="text-zinc-300">Immunities:</strong> {c.immunities.join(', ')}</p>
+              <p class="text-xs text-zinc-400 line-clamp-2"><strong class="text-zinc-300">Immunities:</strong> {immDisplay}</p>
             )}
             {c.utility.length > 0 && (
               <div class="flex flex-wrap gap-1">
