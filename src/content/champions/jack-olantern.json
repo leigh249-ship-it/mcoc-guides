@@ -1,0 +1,35 @@
+{
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "notableSynergies": [],
+  "name": "Jack O'Lantern",
+  "class": "Tech",
+  "tags": [
+    "#Villain",
+    "#Psychic Shielding",
+    "#Offensive: Burst",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Reversed Controls",
+    "Incinerate"
+  ],
+  "utility": [
+    "Can trigger the Parry Mastery against non-contact attacks",
+    "Critical Hits become an instant Incinerate burst of Energy Damage, and his Damaging effects scale with Critical Damage Rating",
+    "Against Mutants his Incinerates become Plasma",
+    "Inflamed Passives (max 15, 25 seconds) from Damaging effects: Critical Damage, Ability Accuracy and Energy Resistance",
+    "Fourth Light Attack inflicts Cowardice; Mutants are less likely to use Special 1",
+    "Special 1: pushes the opponent back. Special 2: 2 Incinerates and 2 Poisons per final hit. Special 3: Precision and 12 Inflamed Passives"
+  ],
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "A Flame Imperishable gives a Bulwark Buff during the opponent's Special Attacks, and Regeneration while he suffers Energy Damaging Passives."
+  },
+  "rotations": {
+    "short": "Pile on Damaging effects to get Inflamed Passives, then throw Special 2 for Incinerates and Poisons.",
+    "long": "Special 3 gives 12 Inflamed Passives and a large Precision, setting up Critical Hits that become Incinerate bursts."
+  },
+  "defenseTips": "He is immune to Incinerate and Reversed Controls, and Inflamed Passives make Damaging effects less likely to land on his Block during Specials."
+}

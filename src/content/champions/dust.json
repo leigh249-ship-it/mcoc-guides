@@ -1,0 +1,40 @@
+{
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "notableSynergies": [],
+  "name": "Dust",
+  "class": "Mutant",
+  "tags": [
+    "#Hero",
+    "#Psychic Shielding",
+    "#X-Men",
+    "#Champions",
+    "#Offensive: Burst",
+    "#Defensive: Utility",
+    "#Control: Denial",
+    "#Size: S"
+  ],
+  "immunities": [
+    "Bleed",
+    "Poison",
+    "Shock"
+  ],
+  "utility": [
+    "Her Light and Heavy Attacks do not make contact, and she removes the opponent's Willpower Mastery",
+    "Incoming attacks in her Well-Timed Block window have a 100% chance to Glance",
+    "Sand Debuffs from Medium hits, Glances and punishing Heavy or Special Attacks; Purifying a Debuff gives her burst damage and Passive Sand",
+    "Her Light Attacks Purify her most recent personal Debuff on the opponent",
+    "Sandstorm (16 seconds as Attacker) converts Sand into Prowess Passives and Power Efficiency",
+    "Special 1: Sand through Block. Special 2: Physical Vulnerability and a Stun in Sandstorm. Special 3: starts a 22 second Sandstorm for no Power"
+  ],
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "The wiki's Signature Ability text was not captured here."
+  },
+  "rotations": {
+    "short": "Build Sand with Medium Attacks and Special 1, then trigger Sandstorm with a Heavy Attack to turn the Sand into Prowess.",
+    "long": "Special 3 can only be used while Sandstorm and its cooldown are off. Inflicting Incinerate or Plasma on her crystallizes her sand and removes a Sand effect from her opponent. Some details were not captured here; see the wiki for the full list."
+  },
+  "defenseTips": "As a Defender her Sandstorm starts when you reach 4 Sand effects, with no cooldown. Incinerate and Plasma strip her Sand."
+}

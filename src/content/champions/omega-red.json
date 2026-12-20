@@ -1,0 +1,35 @@
+{
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "notableSynergies": [],
+  "name": "Omega Red",
+  "class": "Mutant",
+  "tags": [
+    "#Villain",
+    "#Metal",
+    "#Brotherhood of Mutants",
+    "#Offensive: Damage Over Time",
+    "#Size: L"
+  ],
+  "immunities": [
+    "Poison",
+    "Bleed damage reduced by 90% (a resistance)"
+  ],
+  "utility": [
+    "Death Spores (max 10, 30 with Death Field): inflicted every 0.5 seconds while near; each lowers Armor Rating and Purify chance by 10%",
+    "Death Spores are inflicted 4 times slower against Robots",
+    "While he suffers a Bleed he emits the Death Field, which Degenerates the opponent per Spore",
+    "Heavy Attacks inflict a Degeneration per Spore",
+    "Special 1: converts Spores into Life Steal. Special 2: Death Field for 10 seconds. Special 3: Essence Steal of Health and Power"
+  ],
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Lethal Dose: with 10 or more Death Spores, they deal extra damage per second, and his Tentacle Hits have a chance to be Unblockable."
+  },
+  "rotations": {
+    "short": "Stay close so Death Spores build, make him Bleed to turn on the Death Field, then Special 1 or 3 to turn the Spores into Health.",
+    "long": "Special 2 turns the Death Field on for 10 seconds without needing a Bleed."
+  },
+  "defenseTips": "Keep distance or fight Robots to slow Death Spores. Bleeds barely hurt him but power the Death Field."
+}

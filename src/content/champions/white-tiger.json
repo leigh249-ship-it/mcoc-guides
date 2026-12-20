@@ -1,0 +1,37 @@
+{
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "notableSynergies": [],
+  "name": "White Tiger",
+  "class": "Mystic",
+  "tags": [
+    "#Hero",
+    "#God",
+    "#Mighty Avengers",
+    "#New Avengers",
+    "#Offensive: Raw Damage",
+    "#Control: Counter",
+    "#Size: S"
+  ],
+  "immunities": [
+    "Nullify"
+  ],
+  "utility": [
+    "-70% Offensive Combat Power Rate, but she gains Power equal to 50% of the Power the opponent gains",
+    "When inflicted with a Damaging Debuff she has a 20% chance per opponent Buff to Purify it",
+    "Dashing forward grants a Precision Passive for 2 seconds",
+    "Combo-Ending Attacks Nullify a Power Gain or Energize Buff",
+    "Special Attacks give Fury Buffs (max 5) and each hit Power Steals 1% of the opponent's Power, returning 200% to her",
+    "Special 2: Bleed that stops healing and transfers it to her. Special 3: Fear for 40 seconds and 2 extra Furies"
+  ],
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "The Darkness Outside the Cave: starts every fight with a Fear Passive that removes Unblockable Ability Accuracy and Perfect Block Chance, and once per fight, at 15% Health, she gains a Power Gain Buff for her full Power."
+  },
+  "rotations": {
+    "short": "Throw Special 1 for an extra Fury. Each Fury makes her hits Power Steal. Special 2's Bleed blocks all healing.",
+    "long": "Special 3 can only be activated while she is charging or performing a Heavy Attack as Attacker. It adds 2 Furies beyond the stack limit and inflicts Fear."
+  },
+  "defenseTips": "She cannot be Nullified, and she steals Power whenever you gain it. As a Defender her Power Gain at 15% only triggers once per quest."
+}

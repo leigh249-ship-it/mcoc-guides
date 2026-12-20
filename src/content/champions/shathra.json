@@ -1,0 +1,34 @@
+{
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "notableSynergies": [],
+  "name": "Shathra",
+  "class": "Mystic",
+  "tags": [
+    "#Villain",
+    "#Flying",
+    "#Dimensional Being",
+    "#God",
+    "#Offensive: Damage Over Time",
+    "#Size: L"
+  ],
+  "immunities": [],
+  "utility": [
+    "Vengeance (max 3, persistent): gained by defeating opponents (more against Cosmics and #Spider-Verse Heroes); each gives Attack Rating",
+    "Light and Medium Attacks inflict 10 to 16 Astral Eggs (16 to 24 if Stunned); a Special Attack hatches all Eggs into Astral Wasps (max 500 each)",
+    "During Special 1 and 2 the Wasps attack, dealing Energy Damage per 10 Wasps",
+    "Charging a Heavy kills Wasps to Power Steal 35% of a Bar, returning 425%",
+    "Her fourth Light Attack kills 30 Wasps to Nullify a Buff",
+    "Special 1: Atrophy and 300-350 Eggs. Special 2: Vulnerability Passives (Unblockable during a Heavy). Special 3: Regeneration, usable only while charging a Heavy"
+  ],
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "The wiki's Signature Ability text was not captured here."
+  },
+  "rotations": {
+    "short": "Spread Eggs with Light and Medium Attacks, hatch them with a Special, then use Special 2 for Vulnerabilities while the Wasps attack.",
+    "long": "Charge Heavy Attacks to Power Steal using Wasps, and kill Wasps to build Vulnerability Passives. Some details were not captured here; see the wiki for the full list."
+  },
+  "defenseTips": "Tapping Block swats away 12 Wasps (Eggs if none). Special 3 is usable only while she charges a Heavy Attack as an Attacker."
+}

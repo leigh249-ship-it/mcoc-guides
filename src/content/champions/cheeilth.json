@@ -1,0 +1,33 @@
+{
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "notableSynergies": [],
+  "name": "Chee'ilth",
+  "class": "Skill",
+  "tags": [
+    "#Hero",
+    "#10 Year Challenge",
+    "#Defensive: Guard",
+    "#Size: L"
+  ],
+  "immunities": [],
+  "utility": [
+    "Against #Gamma opponents her Debuffs have 40% more potency, and her Synergy Bonuses gain [Gamma] enhancements",
+    "Her Debuffs last 30% longer as an Attacker, and can go through Block as a Defender",
+    "Spirit Charges (max 10): one every 20 seconds (10 as a Defender); each gives Critical Damage Rating and +15% Bleed potency",
+    "Sister Eagle gives Cleanse Passives, and while she Blocks the opponent's Attack Rating is capped (50% after a Well-Timed Block)",
+    "Her Bleeds deal Direct Damage over 9 seconds; her Adze Axe hits inflict Bleed",
+    "Punishing a Heavy or Special Attack pauses her Debuffs on the opponent and speeds up Spirit Charges",
+    "Special 1: Grizzly's Grit and a 50% Bleed chance. Special 2: Tranquilize. Special 3 (once per fight): Vicious and a large Regeneration"
+  ],
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Claw of the Bear gives a Precision Passive whenever the opponent is Immune to Bleed, and lets her land Critical Hits through Block. Sister Eagle also heals her from Physical Damage effects."
+  },
+  "rotations": {
+    "short": "Block to cap the opponent's Attack Rating, build Spirit Charges, and use Special 1 for Grizzly's Grit so every attack can Bleed.",
+    "long": "Punish Heavy and Special Attacks to speed up Spirit Charges. Save Special 3, usable only once per fight, for a big heal and a permanent Vicious."
+  },
+  "defenseTips": "As a Defender her Debuffs go through Block and Spirit Charges arrive every 10 seconds, so keep the fight short."
+}

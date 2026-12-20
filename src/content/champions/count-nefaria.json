@@ -1,0 +1,36 @@
+{
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "notableSynergies": [],
+  "name": "Count Nefaria",
+  "class": "Science",
+  "tags": [
+    "#Villain",
+    "#Flying",
+    "#Offensive: Burst",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Power Steal",
+    "Bleed",
+    "90% Shock and Incinerate Resistance (a resistance)"
+  ],
+  "utility": [
+    "Opponents gain Stored Energy from filling a Bar of Power and from Health or Power gains; every 10 becomes an Energy Build Up Debuff",
+    "Well-Timed Blocks turn into a 100% Evade (11 second cooldown, ignored against Special Attacks) with a Counter Attack that inflicts 2 Energy Build Ups",
+    "Punishing a Special after Evading it inflicts Energy Vulnerability for 18 seconds",
+    "Ionic Charges (max 100): +10 per Well-Timed Block; they give Attack, Resistances and 90% Degeneration Resistance",
+    "At 100 charges, Ionic Overcharge for 17 seconds",
+    "Special 1: devours Energy Build Ups for charges, Health and Power. Special 2: Furies and Incinerate (Plasma against Mystics). Special 3: 50 charges and Overcharge"
+  ],
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "The wiki's Signature Ability text was not captured here."
+  },
+  "rotations": {
+    "short": "Well-Time Block to Evade and counter, which adds Energy Build Ups and Ionic Charges. Punish Specials after Evading for Energy Vulnerability.",
+    "long": "Use Special 1 to convert Energy Build Ups into charges and Health, and Special 3 to jump straight into Ionic Overcharge. Some details were not captured here; see the wiki for the full list."
+  },
+  "defenseTips": "Bleeding him removes 20 Ionic Charges, unless the opponent is a Mystic. He cannot be Power Stolen from and resists Shock and Incinerate."
+}

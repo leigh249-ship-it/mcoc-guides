@@ -1,0 +1,41 @@
+{
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "notableSynergies": [],
+  "name": "Vox",
+  "class": "Cosmic",
+  "tags": [
+    "#Villain",
+    "#Metal",
+    "#Inhuman",
+    "#Kree",
+    "#10 Year Challenge",
+    "#Offensive: Damage Over Time",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Poison",
+    "Power Burn",
+    "Power Drain",
+    "Power Lock",
+    "Special Lock"
+  ],
+  "utility": [
+    "Corrupted Buffs: 300% Ability Accuracy, last indefinitely, but being Nullified costs him a burst of Direct Damage",
+    "A non-Corrupted Fury, Cruelty, Precision, Armor Up, Intensify, Undermine or Vigilance expiring on him or an #Inhuman gives a matching Corrupted Buff",
+    "Medium Attacks give a Corrupted Fury; first and fourth Lights give Corrupted Cruelty; being struck by a Medium gives Corrupted Armor Up",
+    "His Dexterity Mastery Precisions have no stack limit",
+    "Final hit of Special 1 and 2: Degenerations per Corrupted Buff if none of his Degenerations are on the opponent",
+    "Special 3: True Damage, converts every Corrupted Buff into Corrupted Intensifies, and permanently Neutralizes #Inhuman opponents"
+  ],
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Lethal Edge: scythe contact increases the damage of his active Degenerations, and his Degenerations pause when he strikes Block."
+  },
+  "rotations": {
+    "short": "Use Medium and Light Attacks for Corrupted Furies and Cruelty, then Special 1 or 2 to turn the Corrupted Buffs into Degenerations.",
+    "long": "Save Special 3 for when he has many Corrupted Intensifies: it hits harder per Intensify and is True Damage."
+  },
+  "defenseTips": "Nullify costs him Health per Corrupted Buff removed. He is immune to Power Drain, Burn and Lock, and Special Lock."
+}

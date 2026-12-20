@@ -1,0 +1,36 @@
+{
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "notableSynergies": [],
+  "name": "Enchantress",
+  "class": "Mystic",
+  "tags": [
+    "#Villain",
+    "#God",
+    "#Cabal",
+    "#Defensive: Utility",
+    "#Control: Denial",
+    "#Size: S"
+  ],
+  "immunities": [
+    "Power Lock"
+  ],
+  "utility": [
+    "Light and Medium Attacks deal Energy Damage and Power Steal up to 1% of the opponent's Max Power (not when they hold a Special 3)",
+    "Her Ability and Combat Power Rates cannot go below 50%",
+    "When the opponent's effect would make her lose Power she regains it over 7 seconds",
+    "Special 1 casts Spells: after the first hit time slows and swiping a spell's pattern casts it; a wrong input casts a random Evocation Spell",
+    "Special 2: attack bonus per active Spell (up to 12), plus effects for the most-cast category (Evocation, Transmutation, Enchantment)",
+    "As a Defender: 20% incoming damage prevented per active Spell and returned on her next Special"
+  ],
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "The wiki's Signature Ability text was not captured here."
+  },
+  "rotations": {
+    "short": "Cast Spells with Special 1 (3 random Spells at the start of each fight, which costs 60% of her Power) and build up to Special 2 for bonus damage per Spell.",
+    "long": "Being struck by a Special with 9 or more Spells active removes them all, each dealing a burst of Direct Damage back. Some details were not captured here; see the wiki for the full list."
+  },
+  "defenseTips": "Punishing her Special Attacks while many Spells are active breaks them all. As a Defender she needs two Special 1s before her Special 2."
+}
