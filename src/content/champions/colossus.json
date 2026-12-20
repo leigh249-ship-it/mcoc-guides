@@ -1,0 +1,41 @@
+{
+  "name": "Colossus",
+  "class": "Mutant",
+  "tags": [
+    "#Defensive: Guard",
+    "#Hero",
+    "#Metal",
+    "#X-Men",
+    "#X-Force",
+    "#Size: L"
+  ],
+  "immunities": [
+    "Bleed",
+    "Incinerate",
+    "Coldsnap",
+    "Frostbite",
+    "Armor Break (when not fighting a Tech Champion)",
+    "Armor Shattered (when not fighting a Tech Champion)"
+  ],
+  "utility": [
+    "Starts the fight with 2 indefinite Armor Up Buffs plus 1 per X-Men Champion on his team (max 20 personal Armor Up Buffs), each granting +X Armor Rating and +X Critical Damage Rating.",
+    "Well-Timed Blocks grant a 15-second Armor Up Buff and inflict a 1-second Stun Debuff on contact Basic Attacks (or deal X direct damage on Parry if the Parry Mastery is active).",
+    "Heavy Attacks against a Stunned opponent Purify the Stun to grant a 3-second Passive Fury (+X Attack based on Armor), and Special and Heavy Attacks gain up to +X Attack Rating based on Armor Rating.",
+    "Special 1 (Russian Rushdown) grants an indefinite Armor Up Buff and has a flat 5% chance per Armor Up Buff to inflict a 2-second Stun Debuff.",
+    "Special 2 (Piotr's Powerful Pummelling) is Unblockable and gives a 50% chance per Armor Up Buff to gain another 15-second Armor Up Buff that can exceed the Max Stack limit.",
+    "Special 3 (Utterly Unbreakable) inflicts an indefinite Passive Fatigue (-X Critical Rating) and activates Organic Steel, increasing damage reduced by Armor and Resistances by 2% per Armor Up Buff and making Colossus Unstoppable while Blocking."
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "The Mighty Colossus! gives a chance (by tier) to gain a 15-second Armor Up Buff whenever one of his Immunities protects him, and a chance to convert an expiring Armor Up Buff into a permanent one."
+  },
+  "rotations": {
+    "short": "Use Well-Timed Blocks to place Stun and gain Armor Up Buffs, Purify the Stun with a Heavy Attack for the 3-second Passive Fury, and cancel after the first Heavy hit into Special 2 for Unblockable high damage and extra Armor Up Buffs.",
+    "long": "Use Special 1 to build indefinite Armor Up Buffs (especially while unawakened), mix in Special 3 to apply indefinite Passive Fatigue and Organic Steel, and launch Special 2 after Heavy-canceling a Stun for peak damage."
+  },
+  "defenseTips": "Colossus caps enemy Critical Hit damage at 150% of the opponent's Attack rating (refreshing his Armor Ups and giving a 50% chance to gain a 15-second Armor Up) and gains +100% Combat Power Rate when his Ability Accuracy is below 100%. The wiki notes he is weak to Nullify, Armor Break from Tech Champions, and Damage Over Time effects he is not immune to such as Poison, Degeneration, Rupture, and Neuroshock.",
+  "notableSynergies": []
+}

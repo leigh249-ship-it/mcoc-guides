@@ -1,0 +1,35 @@
+{
+  "name": "Guardian",
+  "class": "Tech",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Hero",
+    "#Size: M",
+    "#Metal",
+    "#Canadian",
+    "#Alpha Flight"
+  ],
+  "immunities": [],
+  "utility": [
+    "Cannot land natural Critical Hits, instead inflicting an instant Shock dealing Energy Damage scaling with Critical Damage Rating; can trigger Parry against non-contact attacks; inflicts a Shock Debuff if all his Abilities stay below 100% for 3+ seconds.",
+    "Starts with an indefinite +X Armor Up Buff (returns after 14 seconds if removed); while he has Armor Up, Well-Timed Blocks against Special Attacks grant 100% Perfect Block Chance over 0.5 seconds and 10% of a bar of Power per Perfect Block.",
+    "Gains 1 Force Field Charge every 12 seconds (up to 3 indefinite; extra charges last 22 seconds); with Armor Up, gains +15% chance per Charge (+15% vs Mutants, max 75%) to Auto-Block all hits of an opponent's Special Attack as a Well-Timed Block, and consumes 1 Charge to block Unblockable Mutant Specials.",
+    "Fourth Light Attack consumes 2 Force Field Charges to Power Drain 20% of the opponent's current Power; first hit of Heavy Attack consumes 1 Charge for a 15-second +X Armor Up Buff.",
+    "Special 1 (Supersonic Charge) grants 3 Force Field Charges after activation and inflicts a 6-second Taunt Debuff on the last hit.",
+    "Special 2 (Electromagnetic Beam) cannot be Evaded by Mutants, consumes all Force Field Charges for +X Attack per Charge, and at 3+ Charges consumes 1 Armor Up Buff to inflict a 3-second Shock Debuff dealing X Energy Damage.",
+    "Special 3 (Striking Oil) grants 6 indefinite Force Field Charges on activation and inflicts a 20-second Shock Debuff dealing X Energy Damage."
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Weapon Alpha passively grants Block Proficiency, Energy Resistance, Bleed Resistance and Critical Damage Resistance while Guardian has an Armor Up effect."
+  },
+  "rotations": {
+    "short": "Use Special 1 to quickly gain 3 Force Field Charges (and Taunt the opponent), optionally throw a Heavy Attack first for an extra Armor Up Buff so your defensive Armor Up remains active, then fire Special 2 for burst damage.",
+    "long": "Use Special 3 to stack 6 indefinite Force Field Charges reliably, then combine with Special 1 charges and launch Special 2 for a larger burst of damage."
+  },
+  "defenseTips": "While Guardian has an Armor Up Buff, his Force Field Charges give up to a 75% chance to Auto-Block an entire Special Attack as a Well-Timed Block, and his Signature Ability adds high Bleed, Energy, and Critical Damage Resistance. The wiki lists Armor Break and Nullify (to remove his Armor Up for 14 seconds) plus True Strike and Unblockable Specials as his main weaknesses.",
+  "notableSynergies": []
+}

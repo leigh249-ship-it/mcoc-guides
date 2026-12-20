@@ -1,0 +1,34 @@
+{
+  "name": "Void",
+  "class": "Science",
+  "tags": [
+    "#Defensive: Utility",
+    "#Offensive: Damage Over Time",
+    "#Villain",
+    "#Size: M",
+    "#Carina's Challengers"
+  ],
+  "immunities": [
+    "Incinerate"
+  ],
+  "utility": [
+    "Every 10 seconds (+4 seconds if one is already active), Intimidating Presence inflicts 1 random Debuff: Agility (-30% Evade and Dexterity Ability Accuracy, max 2), Fatigue (-X Critical Rating, max 2), or 50% Petrify (max 2); opponents can remove 1 Intimidating Presence Debuff every 10 hits on their Combo Meter.",
+    "Opponents take X Direct Damage per second for each unique Debuff type on them; when all Intimidating Presence Debuffs reach max stacks, they are removed after 5 seconds unless converted by his Signature Ability.",
+    "Special 1 (Existential Threat) inflicts 1 Intimidating Presence Debuff.",
+    "Special 2 (Abyssal Glimpse) inflicts 2 Dark Stings lasting 12 seconds; activating a Special Attack while Dark Stung applies a 20-second 25% Weakness or a 20-second Degeneration Debuff (X Direct Damage) per Sting.",
+    "Special 3 (Conquer the Void) grants a passive Fury based on unique Debuff types active on the opponent: +20% (1–2), +50% (3–4), or +250% (5+)."
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Fear of the Void converts max-stack Intimidating Presence Debuffs into a 40-second Passive Fear of the Void (max 2 stacks) that combines their effects, grants +X Attack Rating, and speeds up Intimidating Presence Debuff generation (by tier)."
+  },
+  "rotations": {
+    "short": "Use Special 1 to stack Intimidating Presence Debuffs quickly for unique-Debuff Direct Damage, or use Special 2 to apply 2 Dark Stings that convert into Weakness or Degeneration when the opponent launches a Special.",
+    "long": "Keep stacking Intimidating Presence with Special 1 to trigger Fear of the Void (when awakened) and layer Dark Stings via Special 2, then launch Special 3 with 5+ unique Debuffs active for the +250% passive Fury."
+  },
+  "defenseTips": "Void is Immune to Incinerate, passively applies Intimidating Presence Debuffs every 10 seconds (+4 seconds if one is active) that deal Direct Damage per unique Debuff type; attackers can remove 1 Intimidating Presence Debuff every 10 hits on their Combo Meter. No separate Strengths/Weaknesses section was captured here (see the wiki).",
+  "notableSynergies": []
+}

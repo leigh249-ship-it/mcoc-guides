@@ -1,0 +1,33 @@
+{
+  "name": "Angela",
+  "class": "Cosmic",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Hero",
+    "#Metal",
+    "#God",
+    "#Size: S"
+  ],
+  "immunities": [],
+  "utility": [
+    "Can Parry Non-Contact attacks; gains an indefinite Resilience Charge for each 10% Max Health lost, converting 1 into a 10-second Regeneration Buff (X Health) when below Max Health without an active Regeneration Buff.",
+    "Indefinite Huntress Buff changes with current Power: Armor Up below 1 Bar, Fury between 1 and 2 Bars, Precision between 2 and 3 Bars, and 60% Aptitude at 3 Bars; Critical Hits duplicate the active Huntress Buff for 15 seconds (max 1 duplicate per type), and Heavy Attacks gain +X Critical Rating.",
+    "All Special Attacks inflict 1 Armor Break Debuff per Buff on Angela, removing an Armor Up Buff and reducing Armor Rating by +X for 7 seconds.",
+    "Special 1 (Sword of the Stars) grants a +X Fury Buff for 5 seconds, or 20 seconds if Angela already has an active Fury Buff.",
+    "Special 2 (Blades of Ichor) grants a +X Armor Up Buff for 5 seconds, or 20 seconds if Angela already has an active Armor Up Buff.",
+    "Special 3 (Martial Mastery) grants a 60% Aptitude Buff for 5 seconds (30 seconds if she already has an Aptitude Buff) and increases Attack Rating by +X for each Buff active on her during the attack."
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Battle Focus passively reduces the opponent's Nullify and Auto-Block Ability Accuracy (by tier) per Buff on Angela, and reduces Damaging Debuff Duration per Buff on Angela."
+  },
+  "rotations": {
+    "short": "Cross above 1 Bar of Power for the indefinite Fury Huntress Buff, land a Critical Hit to duplicate it, and launch Special 1 while a Fury Buff is already active to get the extended 20-second Fury and stack Armor Breaks.",
+    "long": "Build to 3 Bars of Power for the indefinite Aptitude Buff, duplicate it on a Critical Hit, and launch Special 3 for the 30-second 60% Aptitude Buff and bonus Attack per Buff, then cycle Special 1 (20-second Fury) and Special 2 (20-second Armor Up) to stack Buffs and Armor Breaks."
+  },
+  "defenseTips": "Angela can Parry Non-Contact attacks, converts lost Health into Resilience Regeneration Buffs, and when awakened reduces Nullify, Auto-Block Ability Accuracy, and Damaging Debuff Duration per Buff. Per the wiki Weaknesses section, Fate Seal (e.g., The Hood) and Stagger (e.g., Juggernaut) bypass her Nullify-only Signature protection, and Buff-punishers like Ronan counter her heavy Buff stacking.",
+  "notableSynergies": []
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Mole Man",
+  "class": "Skill",
+  "tags": [
+    "#Defensive: Tank",
+    "#Villain",
+    "#Size: XL",
+    "#Carina's Challengers"
+  ],
+  "immunities": [
+    "Shock"
+  ],
+  "utility": [
+    "Passively gains True Accuracy while Frenzy is not active and he is below 10 Monster Mass; Critical Hits inflict a 6-second Bleed (X damage) plus a burst of X Energy Damage if the opponent is Shocked.",
+    "Gains Monster Mass (max 20) when inflicted with a Debuff (-70% chance vs Mutants) or when a Debuff fails due to Immunity, Purifying Debuffs after 1 second (0.5 seconds at 5+ Mass); blocking Basic Attacks (non-Well-Timed) consumes 1 Mass for a 0.85-second Unstoppable Buff.",
+    "Gets +X Physical Resistance per Monster Mass, and a 75% chance to Resist a Block Break while at least 1 Monster Mass is active.",
+    "Activating Unstoppable above 5 Monster Mass or reaching 20 Mass triggers Frenzy, making all hits Guaranteed Critical Hits while Monster Mass expires every 2 seconds and Debuffs cannot be Purified (15-second cooldown after Mass hits 0).",
+    "Heavy Attacks grant 4 Monster Mass and gain up to +X Attack Rating based on missing Health while Frenzied.",
+    "Special 1 (Monster Prod Strike) grants 2 Monster Mass and inflicts a 14-second Shock Debuff dealing X damage.",
+    "Special 2 (Holey Moley Bojutsu) gains +X Critical Damage Rating per hit and +X Attack Rating, and while Frenzied pauses Unstoppable Buffs and becomes Unblockable.",
+    "Special 3 (Subterranean Frenzy) grants 10 Monster Mass and triggers Frenzy if not on cooldown."
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Giganto Jr.'s Revenge grants up to +X Critical Damage Rating on all attacks based on missing Health, and up to +X Attack Rating while Unstoppable based on missing Health."
+  },
+  "rotations": {
+    "short": "Build Monster Mass with Heavy Attacks or Special 1 (which also places a 14-second Shock for bonus Energy Damage on Crits), trigger Frenzy, and launch Special 2 for Unblockable guaranteed Critical Hits.",
+    "long": "Use Special 3 to gain 10 Monster Mass and enter Frenzy, extend Frenzy duration by gaining more Mass via Heavy Attacks and Special 1, and weave in Special 2 while Frenzied for maximum Critical Bleed and bonus Shock burst damage."
+  },
+  "defenseTips": "Mole Man is Immune to Shock, Purifies Debuffs in 1 second (0.5 seconds at 5+ Monster Mass, making Parry risky), goes Unstoppable for 0.85 seconds when blocking Basic Attacks, and resists Block Breaks. The wiki lists Bleed-immune champions, Mutant Purify punishers (such as Sunspot, Havok, Bishop, and Storm), and reliable Stagger to remove his Unstoppable Buffs as his key weaknesses.",
+  "notableSynergies": []
+}

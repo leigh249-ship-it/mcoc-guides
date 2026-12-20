@@ -1,0 +1,33 @@
+{
+  "name": "Quake",
+  "class": "Science",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Hero",
+    "#Inhuman",
+    "#S.H.I.E.L.D.",
+    "#Size: S"
+  ],
+  "immunities": [],
+  "utility": [
+    "Charging a Heavy Attack creates an Earthquake dealing X Physical Damage per second, inflicts Concussion (-100% Ability Accuracy), and increases the Aftershock Scale by 1 every 0.48 seconds.",
+    "Passively Evades all Basic Attacks from opponents suffering from a Concussion.",
+    "An Aftershock triggers 10 seconds after an Earthquake, dealing X Physical Damage per Aftershock Scale point, giving a 10% chance (+10% accuracy and duration per Scale point) to Stun for 1.5 seconds, and inflicting a 5-second 100% Concussion if the Scale exceeds 4 points.",
+    "Special 1 (Compression Wave) adds 2 points to the Aftershock Scale.",
+    "Special 2 (Propulsion Pulse) adds 3 points to the Aftershock Scale and has a 100% chance to inflict a 5-second 100% Concussion.",
+    "Special 3 (Epicenter) adds 6 points to the Aftershock Scale and has a 100% chance to Stun for 3 seconds."
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Ricochet Pulse allows Quake to Block an additional percentage of Damage (by tier) and redirect it back to the opponent as a pulse of Physical Damage."
+  },
+  "rotations": {
+    "short": "Hold Heavy Attack to generate Earthquake damage, build Aftershock Scale points, and apply Concussion so you Evade Basic Attacks, or use Special 1 (+2 Scale) and Special 2 (+3 Scale and 5-second Concussion) to boost Aftershock.",
+    "long": "Continue chaining Heavy charges to trigger high-Scale Aftershocks (and 5-second Concussions above 4 Scale), or use Special 3 (+6 Scale and 3-second Stun) when you want a large Aftershock spike."
+  },
+  "defenseTips": "Quake passively Evades Basic Attacks while the opponent is Concussed, and redirects part of Blocked damage back when awakened. The wiki lists True Strike as her main weakness since it prevents her from Evading.",
+  "notableSynergies": []
+}

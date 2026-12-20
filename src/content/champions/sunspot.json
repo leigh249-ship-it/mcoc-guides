@@ -1,0 +1,36 @@
+{
+  "name": "Sunspot",
+  "class": "Mutant",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Hero",
+    "#Size: M",
+    "#New Avengers",
+    "#X-Men",
+    "#X-Force"
+  ],
+  "immunities": [
+    "Incinerate"
+  ],
+  "utility": [
+    "Starts fights at maximum Solar Charges (80 base; 1 expires every 3 seconds) and generates 5 Solar Charges whenever he would be Incinerated.",
+    "While he has Solar Charges, Flare State (max 10 stacks) expends 1 Solar Charge per hit per stack to add X bonus damage and inflict a 5-second Incinerate dealing X Energy Damage; Incinerates remove Perfect Block chance and lower Block Proficiency by 50%.",
+    "While the opponent is Incinerated, Well-Timed Blocks grant 100% Perfect Block chance for the opponent's entire Combo or Special Attack, Purifying 1 Incinerate per Perfect Block; charging a Heavy Attack Purifies 1 Incinerate every 0.18 seconds, recovering 1 Solar Charge and up to 10% of a bar of Power per Purify.",
+    "Special 1 (Kick Off) grants an additional stack of Flare State and makes Incinerates inflicted during the Special last 9 seconds longer.",
+    "Special 2 (Ultra-violent Radiation) expends up to 15 Solar Charges on the final hit and grants a Prowess effect increasing Special Attack damage by 200% per stack of Flare State.",
+    "Special 3 (SPF 10,000) restores Sunspot to maximum Solar Charges and inflicts 1 Incinerate Debuff (X Energy Damage over 12 seconds) for every 20 Solar Charges recovered."
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Gideon's Experiments passively increases Sunspot's maximum number of Solar Charges."
+  },
+  "rotations": {
+    "short": "Focus on Special 1 early to build Flare State stacks and longer Incinerates, charge Heavy Attacks or land Well-Timed Blocks to Purify Incinerates for Solar Charges and Power, then cash out with Special 2.",
+    "long": "If Solar Charges run low while building toward higher Flare State stacks, skip Special 2 and launch Special 3 to reload to maximum Solar Charges while preserving active Flare State stacks before unleashing Special 2."
+  },
+  "defenseTips": "Sunspot is Immune to all Incinerate effects and gains 5 Solar Charges whenever he would be Incinerated. Per the wiki Weaknesses section, inflicting Shock disables Flare State and removes all stacks, and Incinerate-immune opponents limit his damage output and force reliance on Special 3.",
+  "notableSynergies": []
+}
