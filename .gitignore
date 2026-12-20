@@ -11,3 +11,6 @@ mcoc-guides-preview.html
 .dev.vars*
 !.dev.vars.example
 !.env.example
+
+# Gemini research notes (local handoff, not published)
+research/notes/
