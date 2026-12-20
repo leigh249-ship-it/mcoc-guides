@@ -1,0 +1,36 @@
+{
+  "name": "Black Panther",
+  "class": "Skill",
+  "tags": [
+    "#Hero",
+    "#Illuminati",
+    "#Avengers",
+    "#Wakandan",
+    "#Offensive: Damage Over Time",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Stun (only while striking into an Auto-Block)"
+  ],
+  "utility": [
+    "Bleed on every Critical Hit (100% chance, 6 seconds)",
+    "Up to 5 Bleeds from Special 3, and an extra Bleed on intercepted Special 1 and 2",
+    "Cruelty Passives on every attack, up to 15 (extra for intercepts and for punishing Heavy or Special recovery)",
+    "Panther's Might: 50% less opponent Defensive Ability Accuracy and longer Bleeds",
+    "Debuff Purify on intercept (Signature Ability)",
+    "Each Bleed on the opponent lowers their Defensive Ability Accuracy (Signature Ability)"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder: his Bleeds are damage over time rather than Recoil-sensitive burst, but his kit needs steady aggression.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "For Wakanda! lets an intercept Purify one of each Debuff (15 second cooldown at base, 14.18 at higher tiers), and each Bleed on the opponent lowers their Defensive Ability Accuracy by 2.5%, up to 5 Bleeds."
+  },
+  "rotations": {
+    "short": "Stay aggressive to keep 15 Cruelty Passives. Dash back after a short combo to build Inactive Panther's Might Charges, then land a Heavy at 3 or more charges to enter Panther's Might. Special 1 grants 3 charges and enters it immediately.",
+    "long": "Intercept and punish Heavy or Special recovery to keep Panther's Might from pausing. Special 3 refreshes Panther's Might and applies up to 5 Bleeds, while Special 2 gains Attack for each Cruelty Passive and applies extra Bleed when intercepted during Panther's Might."
+  },
+  "defenseTips": "Bleed Immune champions remove most of his damage. Opponents with plenty of Power Gain are also bad, because he wants them at low Power to keep intercepting.",
+  "notableSynergies": []
+}

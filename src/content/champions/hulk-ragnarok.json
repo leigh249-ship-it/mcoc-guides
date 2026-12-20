@@ -1,0 +1,36 @@
+{
+  "name": "Hulk (Ragnarok)",
+  "class": "Science",
+  "tags": [
+    "#Hero",
+    "#Gamma",
+    "#Metal",
+    "#Avengers",
+    "#Offensive: Raw Damage",
+    "#Size: XL"
+  ],
+  "immunities": [
+    "Poison"
+  ],
+  "utility": [
+    "SMASH: 5% chance on every attack, plus a guaranteed SMASH every 15 seconds; SMASHing grants Unstoppable and bonus Attack",
+    "Heal Block for 10 seconds (Special 1)",
+    "Stun, 1.75 seconds (Special 1, 80% chance while Crowd Excitement is below 100)",
+    "Enervate for 5 seconds (Special 2)",
+    "Stun, 2.25 seconds (Special 2, while Crowd Excitement is 100)",
+    "Face Me: Enraged while suffering a cowardly Passive damage-over-time effect, gaining Attack and instantly regenerating 70% of damage taken"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder: Poison immunity helps, and his damage comes from SMASH Heavy Attacks rather than debuffs.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Pollice Verso triggers once per fight when either fighter reaches 20% Health. A Thumbs Up regenerates Health over 10 seconds; a Thumbs Down gives bonus Attack for the rest of the fight."
+  },
+  "rotations": {
+    "short": "Heavy Attacks are his best tool: a SMASHing Heavy gets bonus Attack, makes him Unstoppable and adds 15 Crowd Excitement. At 100 Crowd Excitement every attack SMASHes and his Special 2 Stuns.",
+    "long": "Keep Crowd Excitement high; both fighters' hits and Special Attacks raise it, and it locks at 100 for 7 seconds before resetting to 70. Use Special 1 for Heal Block against regenerating defenders, and Special 2 to Enervate and to Stun at 100. His Special 3 sets Crowd Excitement to 100."
+  },
+  "defenseTips": "Champions that shrug off Debuffs (Agent Venom, Purify) beat his Enervate and both Stuns, and he has no built-in protection from Bleed or Incinerate. Hyperion's Power Gain and Cosmic Charges hurt him because his damage is all Physical. Be careful throwing Specials into Black Panther (Civil War), since his Stuns are risky against him. He does well against Magik (Heal Block and Face Me), Mephisto (his Incinerate aura keeps Face Me up) and Mordo (an Unstoppable SMASH Heavy punches through Block).",
+  "notableSynergies": []
+}
