@@ -47,12 +47,21 @@ const REWARD_LABEL: Record<string, string> = { completion: 'Completion rewards',
           {data.energyPerTile && <span><span class="text-zinc-500">Energy per tile:</span> {data.energyPerTile}</span>}
           {data.energyPerChapterCompletion && <span><span class="text-zinc-500">Per chapter:</span> {data.energyPerChapterCompletion} completion / {data.energyPerChapterExploration} exploration</span>}
         </div>
+        {data.rarityRestriction && <p class="text-zinc-300"><span class="text-zinc-500">Restriction:</span> {data.rarityRestriction}</p>}
         {data.progressionUnlock && <p class="text-zinc-300"><span class="text-zinc-500">Progression:</span> {data.progressionUnlock}</p>}
+        {data.progressionUnlocks && data.progressionUnlocks.map((u) => <p class="text-zinc-300"><span class="text-zinc-500">Progression:</span> {u}</p>)}
+        {data.majorUpdates && data.majorUpdates.map((u) => <p class="text-zinc-300"><span class="text-zinc-500">Update:</span> {u}</p>)}
         {data.summary && <p class="text-zinc-300">{data.summary}</p>}
         {data.actMechanics && Object.entries(data.actMechanics).map(([k, v]) => <p class="text-zinc-300"><strong class="text-zinc-100">{pretty(k)}.</strong> {v}</p>)}
         {data.globalNodes && (
           <div><h2 class="text-xs uppercase tracking-wider text-zinc-500 mb-1">Global nodes</h2>
             <ul class="space-y-1 text-zinc-300">{data.globalNodes.map((n) => <li><strong class="text-zinc-100">{n.name}.</strong> {n.effect}</li>)}</ul></div>
+        )}
+        {data.rewards && (
+          <details><summary class="cursor-pointer text-emerald-400 hover:underline">Act rewards</summary>
+            <div class="mt-2 grid sm:grid-cols-2 gap-4">{Object.entries(data.rewards).map(([k, list]) => (
+              <div><h3 class="text-xs uppercase tracking-wider text-zinc-500 mb-1">{REWARD_LABEL[k] ?? pretty(k)}</h3><ul class="space-y-0.5 text-zinc-300 list-disc pl-5">{list.map((r) => <li>{r}</li>)}</ul></div>
+            ))}</div></details>
         )}
         {data.actRewards && (
           <details><summary class="cursor-pointer text-emerald-400 hover:underline">Act rewards</summary>
@@ -65,6 +74,7 @@ const REWARD_LABEL: Record<string, string> = { completion: 'Completion rewards',
       <section class="space-y-3">
         <div class="flex flex-wrap items-baseline gap-x-4 gap-y-1">
           <h2 class="text-xl font-semibold">{meta.act === 10 ? `Chapter ${c.chapter}` : `${meta.act}.${c.chapter}`} · {c.title}</h2>
+          {c.milestone && <span class="text-xs text-amber-300">{c.milestone}</span>}
           <span class="text-xs text-zinc-500">
             {c.releaseDate && <>Released {c.releaseDate}</>}
             {c.energyCompletion && <> · {c.energyCompletion} energy to complete, {c.energyExploration} to explore</>}

@@ -5,7 +5,8 @@ import data from './story.json';
 
 export interface Boss {
   name: string; chapterBoss: boolean; championId?: string; class?: string; tags?: string[];
-  originalAppearance?: string;
+  originalAppearance?: string; questNotes?: string;
+  bossNodes?: { name: string; effect: string }[];
   keyImmunitiesAndResistances?: { immunities?: string[]; resistances?: string[] };
   coreMechanicsSummary?: Record<string, string>;
   coreAbilities?: { name: string; effect: string }[];
@@ -17,10 +18,11 @@ export interface Boss {
 export interface StoryQuest {
   id: string; act: number | string; chapter: number; questNumber: number; title: string;
   energyPerTile?: number; questType?: string; choiceNodeBeforeBoss?: boolean; releaseDate?: string;
+  routes?: { label: string; classGate?: string }[];
   bosses: Boss[];
 }
 export interface StoryChapter {
-  id: string; chapter: number; title: string; releaseDate?: string;
+  id: string; chapter: number; title: string; releaseDate?: string; milestone?: string;
   energyCompletion?: number; energyExploration?: number;
   rewards?: Record<string, string[]>; quests: StoryQuest[];
 }
@@ -28,6 +30,7 @@ export interface StoryAct {
   act: number; title: string; releaseDate?: string; energyPerTile?: number; progressionUnlock?: string;
   actRewards?: string[]; actMechanics?: Record<string, string>; globalNodes?: { name: string; effect: string }[];
   energyPerChapterCompletion?: number; energyPerChapterExploration?: number; summary?: string;
+  rarityRestriction?: string; progressionUnlocks?: string[]; majorUpdates?: string[]; rewards?: Record<string, string[]>;
   chapters: StoryChapter[];
 }
 
@@ -40,7 +43,7 @@ export const questLabel = (act: number, q: StoryQuest) =>
 export const questTypeLabel = (q: StoryQuest) =>
   q.questType === 'boss-choice' ? `Choose 1 of ${q.bosses.length} bosses`
   : q.questType === 'returning-chapter-boss' ? 'Returning chapter boss'
-  : q.questType === 'chapter-boss' ? 'Chapter boss' : '';
+  : q.questType === 'chapter-boss' ? 'Chapter boss' : q.questType === 'single-boss' ? 'Single boss' : '';
 export const pretty = (k: string) =>
   k.replace(/([a-z])([A-Z])/g, '$1 $2').replace(/_/g, ' ').replace(/^./, (c) => c.toUpperCase());
 export const storyCount = (act: number) => getAct(act)?.chapters.reduce((n, c) => n + c.quests.length, 0) ?? 0;

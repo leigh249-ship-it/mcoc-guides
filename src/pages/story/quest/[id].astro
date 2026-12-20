@@ -37,9 +37,9 @@ const typeLabel = questTypeLabel(quest);
       <div class="space-y-4">{quest.bosses.map((b) => <BossDetail boss={b} champSlug={slugFor(b)} />)}</div>
     </section>
 
-    {quest.paths && (
-      <section class="space-y-3"><h2 class="text-xl font-semibold">Paths</h2>
-        {quest.paths.map((p: any) => <div class="rounded-lg bg-zinc-900/70 border border-zinc-800 p-4 text-sm space-y-1"><div class="font-medium text-zinc-100">{p.label}</div>{p.classGate && <p class="text-zinc-300">Class gate: {p.classGate}</p>}</div>)}
+    {quest.routes && (
+      <section class="space-y-3"><h2 class="text-xl font-semibold">Route</h2>
+        {quest.routes.map((p) => <div class="rounded-lg bg-zinc-900/70 border border-zinc-800 p-4 text-sm space-y-1"><div class="font-medium text-zinc-100">{p.label}</div>{p.classGate && <p class="text-zinc-300">Class gate: {p.classGate}</p>}</div>)}
       </section>
     )}
 

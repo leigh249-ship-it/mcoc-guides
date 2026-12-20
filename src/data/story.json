@@ -1,6 +1,587 @@
 {
  "acts": [
   {
+   "act": 6,
+   "title": "Rebirth",
+   "releaseDate": "2019-03-13",
+   "energyPerTile": 2,
+   "rarityRestriction": "5-Star Champions or higher only.",
+   "progressionUnlocks": [
+    "Completing Act 6 Chapter 1 unlocks Cavalier.",
+    "Completing Act 6 (plus owning 1x 6-Star Rank 3 Champion) unlocks Thronebreaker."
+   ],
+   "majorUpdates": [
+    "June 8, 2022 (Fandom Wiki): Reduced energy from 3 to 2/tile; added pre-boss Choice Nodes across Act 6; removed all Class and Rarity gates in 6.2; reworked The Champion (Power Stone) boss in 6.2.6; retuned attack/health values except Grandmaster."
+   ],
+   "rewards": {
+    "completion": [
+     "7x T2 Alpha Catalyst",
+     "3x T5 Basic Catalyst",
+     "1x 25% T5 Class Catalyst Fragment Selector",
+     "10,000x 5-Star Hero Crystal Shards",
+     "1x 5-Star Nexus Hero Crystal",
+     "10,000x 6-Star Hero Crystal Shards",
+     "1x 6-Star Rank Up Gem (1 to 2)",
+     "1,500,000 Gold"
+    ],
+    "exploration": [
+     "1x T5 Class Catalyst Crystal",
+     "4x T5 Basic Catalyst",
+     "8x T2 Alpha Catalyst",
+     "1x 6-Star Nexus Hero Crystal",
+     "1x 6-Star Awakening Gem Crystal",
+     "2x 6-Star Rank Up Gems (1 to 2)",
+     "3,000,000 Gold",
+     "1x Breaker of Thrones title"
+    ]
+   },
+   "chapters": [
+    {
+     "id": "6-1",
+     "chapter": 1,
+     "title": "Great Revival",
+     "milestone": "Unlocks Cavalier upon completion",
+     "quests": [
+      {
+       "id": "6-1-1",
+       "act": 6,
+       "chapter": 1,
+       "questNumber": 1,
+       "title": "Tentative Steps",
+       "energyPerTile": 2,
+       "questType": "single-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Sabretooth",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "6-1-2",
+       "act": 6,
+       "chapter": 1,
+       "questNumber": 2,
+       "title": "Worlds of Potential",
+       "energyPerTile": 2,
+       "questType": "single-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Ultron (Classic)",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "6-1-3",
+       "act": 6,
+       "chapter": 1,
+       "questNumber": 3,
+       "title": "A Father's Concern",
+       "energyPerTile": 2,
+       "questType": "single-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Ghost",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "6-1-4",
+       "act": 6,
+       "chapter": 1,
+       "questNumber": 4,
+       "title": "Pieces in Play",
+       "energyPerTile": 2,
+       "questType": "single-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Loki",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "6-1-5",
+       "act": 6,
+       "chapter": 1,
+       "questNumber": 5,
+       "title": "The Only Game in Town",
+       "energyPerTile": 2,
+       "questType": "single-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Crossbones",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "6-1-6",
+       "act": 6,
+       "chapter": 1,
+       "questNumber": 6,
+       "title": "Birthright",
+       "energyPerTile": 2,
+       "questType": "single-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Sentinel",
+         "chapterBoss": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "6-2",
+     "chapter": 2,
+     "title": "Guidance",
+     "quests": [
+      {
+       "id": "6-2-1",
+       "act": 6,
+       "chapter": 2,
+       "questNumber": 1,
+       "title": "Power's Purpose",
+       "energyPerTile": 2,
+       "questType": "single-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Symbiote Supreme",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "6-2-2",
+       "act": 6,
+       "chapter": 2,
+       "questNumber": 2,
+       "title": "Severed",
+       "energyPerTile": 2,
+       "questType": "single-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Mister Sinister",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "6-2-3",
+       "act": 6,
+       "chapter": 2,
+       "questNumber": 3,
+       "title": "Headstrong",
+       "energyPerTile": 2,
+       "questType": "single-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Omega Red",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "6-2-4",
+       "act": 6,
+       "chapter": 2,
+       "questNumber": 4,
+       "title": "Criminal Elements",
+       "energyPerTile": 2,
+       "questType": "single-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Kingpin",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "6-2-5",
+       "act": 6,
+       "chapter": 2,
+       "questNumber": 5,
+       "title": "Mistrust",
+       "energyPerTile": 2,
+       "questType": "single-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Mordo",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "6-2-6",
+       "act": 6,
+       "chapter": 2,
+       "questNumber": 6,
+       "title": "Round Two",
+       "energyPerTile": 2,
+       "questType": "chapter-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "championId": "the-champion-power-stone",
+         "name": "The Champion (Power Stone)",
+         "class": "Cosmic",
+         "questNotes": "1 center path with 8 split paths (9 to 21 opponents per path). All 4 original Class/Rarity gates and 4 Linked Nodes (Burden of Might, Aspect of Death, Dismay, Prove Yourself) were removed on June 8, 2022. Clearing the center path removes remaining Linked Nodes.",
+         "bossNodes": [
+          {
+           "name": "Power Stone",
+           "effect": "Grants new abilities and enhances original ones."
+          },
+          {
+           "name": "Attack / Health",
+           "effect": "+25% Attack, +200% Health."
+          },
+          {
+           "name": "Special 2 Bias",
+           "effect": "More likely to throw SP2."
+          },
+          {
+           "name": "Kinetic Transference - 1",
+           "effect": "Blocked attacks grant Defender 5% Power (10% if blocked attack dealt 0 damage)."
+          },
+          {
+           "name": "Spite",
+           "effect": "While Attacker has Buffs, grants 18% Power/sec."
+          }
+         ],
+         "phases": [
+          {
+           "phase": 1,
+           "name": "Pre-Show",
+           "hpRange": "100% to 71%",
+           "healthCap": "70%",
+           "mechanics": "Starts with 3 Fury Buffs if entered at 100% HP. (Start-of-fight 30% missing-HP regen removed in June 2022 rework.)",
+           "strategy": "Use Buff-immune or Nullify/Stagger Mystic counters to avoid triggering Spite."
+          },
+          {
+           "phase": 2,
+           "name": "Opening Bout",
+           "hpRange": "70% to 31%",
+           "healthCap": "40% (max 70%)",
+           "mechanics": "While Unstoppable, striking Attacker inflicts 1.5s Stun. Light Attacks are Unblockable; fights aggressively.",
+           "strategy": "Bait Specials cleanly, manage Unstoppable with Slow/Stagger/Nullify, and avoid getting clipped by Lights."
+          },
+          {
+           "phase": 3,
+           "name": "Main Event",
+           "hpRange": "30% to 11%",
+           "healthCap": "10% (max 40%)",
+           "mechanics": "Medium Attacks are Unblockable; very aggressive. Instantly purifies DoT and Stun Debuffs.",
+           "strategy": "Do not rely on Parry-Stun or DoTs — intercept/dex cleanly and push him to 10%."
+          },
+          {
+           "phase": 4,
+           "name": "Dark Match",
+           "hpRange": "10% to 0%",
+           "healthCap": "None",
+           "mechanics": "Gains 3 persistent Indestructible Charges (persist between fights). Dexing a Special removes 1 Charge (1s cooldown) and grants Prowess. Once all 3 are gone, Indestructible remains against Basic Attacks only.",
+           "strategy": "Dex 3 Specials to strip all persistent Indestructible Charges, then finish with a Special Attack (Basic Attacks stay blocked by Indestructible)."
+          }
+         ],
+         "suicideFriendly": false,
+         "suicideNotes": "Spite punishes Buff-heavy setups and Phase 4 requires finishing with a Special after 3 SP Dexes; Recoil is less ideal than clean Mystic control.",
+         "chapterBoss": true
+        }
+       ],
+       "routes": [
+        {
+         "label": "Center Path (8 split paths; 9-21 opponents)",
+         "classGate": "Removed June 8, 2022"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "6-3",
+     "chapter": 3,
+     "title": "Lordly Caliber",
+     "quests": [
+      {
+       "id": "6-3-1",
+       "act": 6,
+       "chapter": 3,
+       "questNumber": 1,
+       "title": "The World of Today",
+       "energyPerTile": 2,
+       "questType": "single-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Medusa",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "6-3-2",
+       "act": 6,
+       "chapter": 3,
+       "questNumber": 2,
+       "title": "Overhang",
+       "energyPerTile": 2,
+       "questType": "single-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Nick Fury",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "6-3-3",
+       "act": 6,
+       "chapter": 3,
+       "questNumber": 3,
+       "title": "Revolt",
+       "energyPerTile": 2,
+       "questType": "single-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Havok",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "6-3-4",
+       "act": 6,
+       "chapter": 3,
+       "questNumber": 4,
+       "title": "Winter Morning",
+       "energyPerTile": 2,
+       "questType": "single-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Iron Man (Infinity War)",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "6-3-5",
+       "act": 6,
+       "chapter": 3,
+       "questNumber": 5,
+       "title": "The World for the People",
+       "energyPerTile": 2,
+       "questType": "single-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Mysterio",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "6-3-6",
+       "act": 6,
+       "chapter": 3,
+       "questNumber": 6,
+       "title": "Footsteps from Darkness",
+       "energyPerTile": 2,
+       "questType": "single-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Captain America (Infinity War)",
+         "chapterBoss": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "6-4",
+     "chapter": 4,
+     "title": "Succession",
+     "milestone": "Unlocks Thronebreaker upon completion (with 1x 6-Star R3)",
+     "quests": [
+      {
+       "id": "6-4-1",
+       "act": 6,
+       "chapter": 4,
+       "questNumber": 1,
+       "title": "Troubleshooting Star",
+       "energyPerTile": 2,
+       "questType": "single-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Iceman",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "6-4-2",
+       "act": 6,
+       "chapter": 4,
+       "questNumber": 2,
+       "title": "One-Eyed Slugger",
+       "energyPerTile": 2,
+       "questType": "single-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Thor (Ragnarok)",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "6-4-3",
+       "act": 6,
+       "chapter": 4,
+       "questNumber": 3,
+       "title": "Receive You",
+       "energyPerTile": 2,
+       "questType": "single-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Darkhawk",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "6-4-4",
+       "act": 6,
+       "chapter": 4,
+       "questNumber": 4,
+       "title": "Interplanetary Spark",
+       "energyPerTile": 2,
+       "questType": "single-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Captain Marvel",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "6-4-5",
+       "act": 6,
+       "chapter": 4,
+       "questNumber": 5,
+       "title": "Judgement",
+       "energyPerTile": 2,
+       "questType": "single-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Adaptoid (Super Adaptoid Hydra)",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "6-4-6",
+       "act": 6,
+       "chapter": 4,
+       "questNumber": 6,
+       "title": "Reign",
+       "energyPerTile": 2,
+       "questType": "chapter-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "championId": "the-grandmaster",
+         "name": "The Grandmaster",
+         "class": "Superior",
+         "tags": [
+          "Unplayable",
+          "Control: Denial",
+          "Elder",
+          "Size: M"
+         ],
+         "keyImmunitiesAndResistances": {
+          "immunities": [
+           "Power manipulation",
+           "Ability Accuracy reduction",
+           "Evade",
+           "Miss",
+           "Stun (Phase 2+)"
+          ],
+          "resistances": [
+           "Only takes damage from attack hits (DoT/passive damage has no effect)",
+           "Incoming hit damage capped at 5% Max HP"
+          ]
+         },
+         "coreMechanicsSummary": {
+          "tokensAndWounded": "SP1 prompts grant Tokens of Competence (up to 5 persist across fights on K.O.) or Tokens of Blunder (5 Blunders = instant SP3 on Fandom Wiki). Heavy Attacks cannot be interrupted and clear Competence Tokens. Reaching Wounded stuns him and grants +150% Attack per Competence Token. Phase transitions run 3.50s defensive Indestructible + 6s aggressive Unblockable/Indestructible Infuriated.",
+          "sp1Prompt": "Starts with an Unblockable blast, then 3 left-to-right actions (Block, Dodge, or Get Struck by projectile). Each correct action = +1 Competence; failure = +1 Blunder."
+         },
+         "specials": {
+          "sp1": "Unblockable beam + 3 icon-prompt projectiles (Block / Dodge / Get Struck).",
+          "sp2": "Drains 10% Max Power per hit (through block).",
+          "sp3": "Guaranteed instant K.O."
+         },
+         "phases": [
+          {
+           "phase": 1,
+           "name": "Opening Gambit",
+           "hpRange": "100% to 70%",
+           "mechanics": "No Power gain for either side. Must make contact every 10s or take Degen. Intercepts give +1 Competence. Randomly bans 3 Tactics (Parry, Dexterity, Light Attack) — repeating a banned Tactic adds +1 Blunder. After all 3 are banned, throws SP1 and becomes Wounded 8s.",
+           "strategy": "Mix up opening actions, avoid banned Tactics, and complete the SP1 mini-game to burst during Wounded."
+          },
+          {
+           "phase": 2,
+           "name": "Transposition",
+           "hpRange": "69% to 30%",
+           "mechanics": "Stun Immune. Attacker capped at 1 Bar; GM gains 15% Bar per hit you land. Issues 7s random Challenges (Whiff an Attack, Land a Crit, Intercept, Gain a Buff, Inflict a DoT). Cycling all 5 wounds him 7s.",
+           "strategy": "Read the active Challenge prompt immediately and keep attacks brisk."
+          },
+          {
+           "phase": 3,
+           "name": "Zugzwang",
+           "hpRange": "29% to 1%",
+           "mechanics": "GM gains 5% Bar/sec (+10% potency per Special thrown). Every 8.5s issues a 7s Challenge (Strike Block, Back Dash, Knock Down, Stand Still, Well-Timed Block). Every 5th completed wounds him 6s. Controls reverse for 8.5s every 25.5s.",
+           "strategy": "Bring Reverse Controls immunity or watch the 25.5s timer closely while knocking out the 5-Challenge loop."
+          },
+          {
+           "phase": 4,
+           "name": "Checkmate",
+           "hpRange": "1% to 0%",
+           "mechanics": "Infuriated 18s (Unstoppable while dashing). Afterward becomes permanently Wounded — takes damage ONLY from Attacker's SP3.",
+           "strategy": "Dex cleanly through the 18s Infuriated window, build to SP3, and finish him."
+          }
+         ],
+         "suicideFriendly": false,
+         "suicideNotes": "Only direct hit damage counts (no DoT), Phase 2 caps you at 1 Bar, and SP3 is required to finish Phase 4.",
+         "chapterBoss": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "act": 7,
    "title": "The Union",
    "energyPerTile": 3,
