@@ -117,6 +117,7 @@ const everest = defineCollection({
     subtitle: z.string().optional(),
     overview: z.string(),
     restrictions: z.string().optional(),
+    category: z.string().optional(),
     reviveEstimate: z.string(),
     keyMasteries: z.array(z.string()).default([]),
     globalNodeIds: z.array(z.string()).default([]),

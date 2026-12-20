@@ -1,0 +1,76 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SPECIAL_QUESTS } from '../../data/specialQuests';
+
+const guides = (await getCollection('everest')).sort((a, b) =>
+  a.data.title.localeCompare(b.data.title)
+);
+
+const known = new Set(SPECIAL_QUESTS.map((q) => q.id));
+const sections = SPECIAL_QUESTS.map((q) => ({
+  ...q,
+  guides: guides.filter((g) => g.data.category === q.id),
+}));
+const other = guides.filter((g) => !g.data.category || !known.has(g.data.category));
+---
+
+<BaseLayout title="Special Quests" description="Long-form MCOC Special Quest guides: Necropolis, Epoch of Pain, Crucible, Abyss of Legends, and more." maxWidth="max-w-6xl">
+  <div class="space-y-8">
+    <header class="border-b border-zinc-800 pb-6 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
+      <div>
+        <p class="text-xs uppercase tracking-wider text-purple-400 font-semibold">Endgame</p>
+        <h1 class="text-3xl font-bold mt-1">Special Quests</h1>
+        <p class="text-sm text-zinc-400 mt-1">Permanent special quests with revive estimates, team restrictions, and multi-phase boss breakdowns.</p>
+      </div>
+      <span class="text-sm text-zinc-400">{guides.length} guides published</span>
+    </header>
+
+    <div class="space-y-8">
+      {sections.map((section) => (
+        <section id={section.id} class="space-y-3 scroll-mt-24">
+          <h2 class="text-lg font-semibold text-zinc-200 border-b border-zinc-900 pb-2">{section.label}</h2>
+          {section.guides.length > 0 ? (
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              {section.guides.map((guide) => (
+                <a href={`/special-quests/${guide.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-5 hover:border-purple-500/50 transition space-y-2">
+                  <div class="flex items-center justify-between text-xs text-purple-400 font-medium">
+                    <span>{guide.data.reviveEstimate}</span>
+                    <span class="text-zinc-500">{guide.data.paths.length} paths</span>
+                  </div>
+                  <h3 class="font-semibold text-base text-zinc-100">{guide.data.title}</h3>
+                  <p class="text-xs text-zinc-400 line-clamp-2">{guide.data.subtitle ?? guide.data.overview}</p>
+                  {guide.data.restrictions && (
+                    <p class="text-[11px] text-zinc-500 pt-2 border-t border-zinc-800/80">
+                      <strong class="text-zinc-400">Restriction:</strong> {guide.data.restrictions}
+                    </p>
+                  )}
+                </a>
+              ))}
+            </div>
+          ) : (
+            <p class="text-sm text-zinc-500">No {section.label} guides yet.</p>
+          )}
+        </section>
+      ))}
+
+      {other.length > 0 && (
+        <section id="other" class="space-y-3 scroll-mt-24">
+          <h2 class="text-lg font-semibold text-zinc-200 border-b border-zinc-900 pb-2">Other</h2>
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {other.map((guide) => (
+              <a href={`/special-quests/${guide.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-5 hover:border-purple-500/50 transition space-y-2">
+                <div class="flex items-center justify-between text-xs text-purple-400 font-medium">
+                  <span>{guide.data.reviveEstimate}</span>
+                  <span class="text-zinc-500">{guide.data.paths.length} paths</span>
+                </div>
+                <h3 class="font-semibold text-base text-zinc-100">{guide.data.title}</h3>
+                <p class="text-xs text-zinc-400 line-clamp-2">{guide.data.subtitle ?? guide.data.overview}</p>
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
+    </div>
+  </div>
+</BaseLayout>

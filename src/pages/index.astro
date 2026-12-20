@@ -89,10 +89,10 @@ const sortedEverest = [...everestGuides].sort((a, b) =>
           <p class="text-xs text-zinc-500 mt-1">Restricted teams & 7-Star sets.</p>
         </a>
 
-        <a href="#everest" class="group rounded-xl bg-zinc-950/80 border border-zinc-800 p-4 hover:border-purple-500/60 transition">
+        <a href="#special-quests" class="group rounded-xl bg-zinc-950/80 border border-zinc-800 p-4 hover:border-purple-500/60 transition">
           <span class="text-xs uppercase tracking-wider text-purple-400 font-semibold">Endgame</span>
           <div class="mt-1 flex items-baseline justify-between gap-2">
-            <span class="font-semibold text-zinc-100 group-hover:text-purple-300">Everest</span>
+            <span class="font-semibold text-zinc-100 group-hover:text-purple-300">Special Quests</span>
             <span class="text-xs text-zinc-400">{sortedEverest.length}</span>
           </div>
           <p class="text-xs text-zinc-500 mt-1">Necropolis, Epoch, Crucible & more.</p>
@@ -168,15 +168,15 @@ const sortedEverest = [...everestGuides].sort((a, b) =>
       )}
     </section>
 
-    <section id="everest" class="space-y-5 scroll-mt-24">
+    <section id="special-quests" class="space-y-5 scroll-mt-24">
       <div class="flex items-center justify-between border-b border-zinc-800 pb-3">
-        <h2 class="text-2xl font-bold">Everest Content</h2>
+        <h2 class="text-2xl font-bold">Special Quests</h2>
         <span class="text-xs text-zinc-400">{sortedEverest.length} published</span>
       </div>
       {sortedEverest.length > 0 ? (
         <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
           {sortedEverest.map((guide) => (
-            <a href={`/everest/${guide.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-purple-500/50 transition space-y-1.5">
+            <a href={`/special-quests/${guide.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-purple-500/50 transition space-y-1.5">
               <div class="flex items-center justify-between text-xs text-purple-400 font-medium">
                 <span>{guide.data.reviveEstimate}</span>
                 <span class="text-zinc-500">{guide.data.paths.length} paths</span>
@@ -187,7 +187,7 @@ const sortedEverest = [...everestGuides].sort((a, b) =>
           ))}
         </div>
       ) : (
-        <p class="text-sm text-zinc-500">No Everest guides added yet.</p>
+        <p class="text-sm text-zinc-500">No Special Quest guides added yet.</p>
       )}
     </section>
   </div>

@@ -6,7 +6,7 @@ import MasteryToggle from '../../components/MasteryToggle.astro';
 interface Backlink {
   title: string;
   url: string;
-  category: 'Carina' | 'Story' | 'Everest' | 'Epilogue';
+  category: 'Carina' | 'Story' | 'Special Quest' | 'Epilogue';
   suicidesOnly?: boolean;
 }
 
@@ -87,11 +87,11 @@ export async function getStaticPaths() {
     for (const guide of everestGuides) {
       const { inStd, inSui } = checkMultiPath(guide.data, id);
       if (inStd || inSui) {
-        const url = `/everest/${guide.id}`;
+        const url = `/special-quests/${guide.id}`;
         backlinks.set(url, {
           title: guide.data.title,
           url,
-          category: 'Everest',
+          category: 'Special Quest',
           suicidesOnly: inSui && !inStd,
         });
       }
@@ -136,7 +136,7 @@ const classColors: Record<string, string> = {
 const categoryColors: Record<Backlink['category'], string> = {
   Story: 'text-emerald-400',
   Carina: 'text-amber-400',
-  Everest: 'text-purple-400',
+  'Special Quest': 'text-purple-400',
   Epilogue: 'text-indigo-400',
 };
 ---
@@ -215,7 +215,7 @@ const categoryColors: Record<Backlink['category'], string> = {
           <p class="text-zinc-300">{champ.rotations.short}</p>
         </div>
         <div class="rounded-lg bg-zinc-900 border border-zinc-800 p-4">
-          <strong class="text-blue-400 block mb-1">Long Fights (Everest / Bosses)</strong>
+          <strong class="text-blue-400 block mb-1">Long Fights (Special Quests / Bosses)</strong>
           <p class="text-zinc-300">{champ.rotations.long}</p>
         </div>
         {champ.rotations.suicides && (
