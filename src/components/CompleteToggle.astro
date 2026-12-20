@@ -5,8 +5,8 @@ interface Props { id: string; variant?: 'card' | 'page' }
 const { id, variant = 'card' } = Astro.props;
 ---
 {variant === 'card' ? (
-  <button type="button" data-complete-toggle={id} aria-pressed="false" title="Mark as completed" aria-label="Mark as completed"
-    class="absolute top-2 right-2 z-10 w-6 h-6 rounded-full border border-zinc-600 bg-zinc-950/80 text-transparent hover:border-emerald-400 flex items-center justify-center text-xs aria-pressed:bg-emerald-500 aria-pressed:border-emerald-500 aria-pressed:text-zinc-950">✓</button>
+  <button type="button" data-complete-toggle={id} data-text aria-pressed="false"
+    class="w-full px-3 py-1.5 rounded-lg border border-zinc-700 bg-zinc-950/60 text-xs text-zinc-400 hover:border-emerald-400 hover:text-zinc-200 aria-pressed:bg-emerald-500/15 aria-pressed:border-emerald-500 aria-pressed:text-emerald-300">Mark as completed</button>
 ) : (
   <button type="button" data-complete-toggle={id} data-text aria-pressed="false"
     class="px-3 py-1.5 rounded-lg border border-zinc-700 text-sm text-zinc-300 hover:border-emerald-400 aria-pressed:bg-emerald-500/15 aria-pressed:border-emerald-500 aria-pressed:text-emerald-300">Mark as completed</button>

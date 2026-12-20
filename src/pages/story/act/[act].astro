@@ -35,7 +35,7 @@ import ShowCompleted from '../../../components/ShowCompleted.astro';
     {count > 0 ? (
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
         {story.map((q) => (
-          <div class="relative" data-complete-item={`story:${q.id}`}><CompleteToggle id={`story:${q.id}`} /><a href={`/story/${q.id}`} class="block rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 pr-10 hover:border-emerald-500/50 transition space-y-1.5">
+          <div class="flex flex-col-reverse gap-1.5" data-complete-item={`story:${q.id}`}><CompleteToggle id={`story:${q.id}`} /><a href={`/story/${q.id}`} class="block rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-emerald-500/50 transition space-y-1.5">
             <div class="flex items-center justify-between text-xs text-emerald-400 font-medium">
               <span>Act {q.data.act}.{q.data.chapter}.{q.data.quest}</span>
               <span class="text-zinc-500">{q.data.paths.length} paths</span>
@@ -45,7 +45,7 @@ import ShowCompleted from '../../../components/ShowCompleted.astro';
           </a></div>
         ))}
         {epilogue.map((q) => (
-          <div class="relative" data-complete-item={`epilogue:${q.id}`}><CompleteToggle id={`epilogue:${q.id}`} /><a href={`/epilogue/${q.id}`} class="block rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 pr-10 hover:border-emerald-500/50 transition space-y-1.5">
+          <div class="flex flex-col-reverse gap-1.5" data-complete-item={`epilogue:${q.id}`}><CompleteToggle id={`epilogue:${q.id}`} /><a href={`/epilogue/${q.id}`} class="block rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-emerald-500/50 transition space-y-1.5">
             <div class="flex items-center justify-between text-xs text-emerald-400 font-medium">
               <span>Epilogue {q.data.quest ? `Part ${q.data.part}.${q.data.quest}` : `Part ${q.data.part}`}</span>
               <span class="text-zinc-500">{q.data.paths.length} paths</span>

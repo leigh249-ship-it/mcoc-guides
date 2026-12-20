@@ -68,7 +68,7 @@ const currentPath = Astro.url.pathname;
           <nav class="hidden md:flex items-center gap-1">
             {navLinks.map((link) => {
               const isActive = currentPath.startsWith(link.href) || (link.href === '/story' && currentPath.startsWith('/epilogue'));
-              const linkClass = `px-3 py-1.5 rounded-md text-sm font-medium transition ${
+              const linkClass = `px-3 py-1.5 rounded-md text-sm font-medium whitespace-nowrap transition ${
                 isActive
                   ? 'bg-zinc-800 text-white'
                   : 'text-zinc-400 hover:text-zinc-100 hover:bg-zinc-900'
