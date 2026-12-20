@@ -1,0 +1,36 @@
+{
+  "name": "Corvus Glaive",
+  "class": "Cosmic",
+  "tags": [
+    "#Thanos's Army",
+    "#Metal",
+    "#Cabal",
+    "#Offensive: Burst",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Coldsnap, Bleed, Shock and Frostbite damage (only while Glaive's Immunity is active)"
+  ],
+  "utility": [
+    "Four Missions from Thanos: each completed mission gives a Persistent Charge and a Cruelty Buff",
+    "Glaive charges (20 per fight) give True Damage and guaranteed Critical Hits, which can land through Block",
+    "Glaive's Immunity is disabled for 50 seconds once the charges run out (3 seconds if he is knocked down by a Heavy or Special)",
+    "Well-Timed Blocks inflict Armor Breaks, with extra for each Armor Up on the opponent",
+    "Special 1: bonus Attack against Armor Broken opponents",
+    "Special 2: Unblockable while Glaive's Immunity is active, and drains 20% of an opponent at max Power",
+    "Special 3: bonus Attack with a Glaive charge, doubled below 10% Health"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Glaive of Immortality: while Glaive's Immunity is active he cannot die (it removes 4 charges instead, 2 after a Well-Timed Block), and spending all charges quickly shortens the cooldown."
+  },
+  "rotations": {
+    "short": "Use Well-Timed Blocks to Armor Break and keep Glaive's Immunity active. Special 1 hits hardest on an Armor Broken opponent.",
+    "long": "Watch the Glaive charge count: when it hits zero, the immunity is down for 50 seconds and he cannot land Critical Hits. Special 2 is Unblockable while the immunity is active."
+  },
+  "defenseTips": "He ignores Bleed, Shock, Coldsnap and Frostbite only while Glaive's Immunity is active, so a Heavy or Special knockdown briefly switches it off for 3 seconds.",
+  "notableSynergies": []
+}

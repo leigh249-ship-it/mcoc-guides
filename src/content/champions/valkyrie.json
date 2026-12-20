@@ -1,0 +1,36 @@
+{
+  "name": "Valkyrie",
+  "class": "Skill",
+  "tags": [
+    "#Hero",
+    "#Metal",
+    "#God",
+    "#Defenders",
+    "#Offensive: Raw Damage",
+    "#Size: S"
+  ],
+  "immunities": [
+    "Stun (while she has enough Bulwark effects active)"
+  ],
+  "utility": [
+    "Combo Meter: her Light Combo Ender inverts Combo gain and her Medium Combo Ender reverts it",
+    "Rising past a multiple of 10 Combo gives a Pierce Buff, and dropping past one gives a Bulwark Buff (max 3 each)",
+    "With 3+ Pierce effects, striking into Block inflicts an instant Bleed",
+    "Up to 90% chance to Purify non-damaging Debuffs, scaling with Block Proficiency",
+    "Heavy Attacks consume her Pierce and Bulwark Buffs and inflict Intimidate",
+    "Special 1: Evade charges and doubled Combo gain. Special 2: Fury scaling with Pierce and Bulwark. Special 3: Intimidate, a Combo Shield and Evade charges"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "King of New Asgard grants Grit while she has Pierce effects, and Stun immunity while she has Bulwark effects."
+  },
+  "rotations": {
+    "short": "Strike into Block to gain Combo, then use Combo Enders to flip her Combo Meter so she gains Pierce and Bulwark Buffs. Special 2 turns them into a Fury.",
+    "long": "Alternate rising and falling Combo to keep Pierce and Bulwark Buffs at 3 each. Special 1 doubles Combo gain and gives Evade charges."
+  },
+  "defenseTips": "Her Debuff Purify chance scales with Block Proficiency. Stuns are risky for the attacker because she can be Stun Immune while Bulwark is stacked.",
+  "notableSynergies": []
+}

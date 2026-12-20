@@ -1,0 +1,40 @@
+{
+  "name": "The Serpent",
+  "class": "Cosmic",
+  "tags": [
+    "#Villain",
+    "#God",
+    "#Defensive: Tank",
+    "#Offensive: Burst",
+    "#Size: L"
+  ],
+  "immunities": [
+    "Power Lock",
+    "Special Lock",
+    "Heal Block",
+    "Fate Seal",
+    "Coldsnap",
+    "Stun (during the opponent's Special Attacks)"
+  ],
+  "utility": [
+    "Incoming Bleed lasts 90% less, and Power Drain and Burn are 60% less potent",
+    "His Ability Power Rate cannot be reduced below 50% by non-Mystic Champions",
+    "Dread (max 3) gives a Fury each fight and cuts the opponent's Critical Penetration and incoming instant damage by 20% each",
+    "Culforce Charges (max 16): gained when his Buffs end or are prevented, when his Power is drained, and when he knocks the opponent down",
+    "At 4, 8 and 12+ Charges he gains Resistance Up, then Pierce, then bursts that punish Evade and Miss abilities",
+    "Once per fight he can gain a Death Immunity Buff when he would be knocked out"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Immortal Resilience: each Culforce Charge gives Attack Rating (higher near the wall), Stun immunity during the opponent's Specials, and Death Immunity once per fight."
+  },
+  "rotations": {
+    "short": "Gain Culforce Charges by having his Buffs end, being drained, and knocking the opponent down with Specials. His Dread-powered Fury starts every fight. His Special Attacks were not captured here.",
+    "long": "Keep Charges at 8 and above so attacks into the wall burst, and stay at max Charges to build stacking Furies. The wiki says to time Specials around his Charge gains, since each Charge gives him a short Inexorable Passive."
+  },
+  "defenseTips": "He is tough to lock, heal-block or Fate Seal. As a defender he starts with 3 Dread and inflicts Fear when the opponent triggers Unblockable or Unstoppable effects.",
+  "notableSynergies": []
+}

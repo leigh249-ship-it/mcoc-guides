@@ -1,0 +1,36 @@
+{
+  "name": "Onslaught",
+  "class": "Mutant",
+  "tags": [
+    "#Villain",
+    "#Psychic Shielding",
+    "#Offensive: Damage Over Time",
+    "#Defensive: Tank",
+    "#Size: XL"
+  ],
+  "immunities": [
+    "Incoming Bleed, Incinerate and Shock potency is reduced by 150% (a resistance)"
+  ],
+  "utility": [
+    "His Debuffs have 50% more Ability Accuracy against Skill Champions",
+    "Neuroshock Passives: both Champions' attacks have a 15% chance to inflict one (more on Critical Hits and Unblockable Specials)",
+    "Daunted Debuff (max 10) from Well-Timed Blocks, which disables the opponent's Willpower Mastery",
+    "Crush Debuff when the opponent's Combo passes a multiple of 10",
+    "Special 1: Neuroshocks plus Organic Magnetism",
+    "Special 2: Delirium (not against #Psychic Shielding), and converts Neuroshocks into Degeneration",
+    "Special 3: a 3 second Stun and 20 Neuroshocks"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Pure Psionic Entity lets him block Unblockable Specials from Skill Champions, increases Daunted potency, and gives his Specials Block Penetration per non-damaging Debuff."
+  },
+  "rotations": {
+    "short": "Build Neuroshocks with attacks and Special 1, then use Special 2 to convert them into Degeneration, or Special 3 to inflict 20 at once with a Stun.",
+    "long": "Keep Daunted stacks on the opponent through Well-Timed Blocks. His first Light and first Medium Attacks do not make contact."
+  },
+  "defenseTips": "Opponents with #Psychic Shielding avoid his Delirium. #Metal champions cannot remove Neuroshocks when defending against him.",
+  "notableSynergies": []
+}

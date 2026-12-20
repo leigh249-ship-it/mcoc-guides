@@ -1,0 +1,33 @@
+{
+  "name": "Kate Bishop",
+  "class": "Skill",
+  "tags": [
+    "#Hero",
+    "#Young Avengers",
+    "#Avengers",
+    "#Offensive: Damage Over Time",
+    "#Size: S"
+  ],
+  "immunities": [],
+  "utility": [
+    "Riposte: when she is stunned and attacked she Purifies the Stun and Evades; a Well-Timed Block becomes an Evade",
+    "Evades counter-attack with a Taser Arrow that inflicts a 3 second Passive Stun (then a 10 second cooldown)",
+    "Trick Arrows on Special 1 and 2: Cryo (Coldsnap), Tranquilizer, Caltrops and Dissolver (Fragility)",
+    "Dialed In: a Perfect Release extends Trick Arrow durations by 10% (max 2 stacks)",
+    "Nowhere to Run: with the opponent against the wall they are 60% more likely to launch a Special",
+    "A Heavy Attack that knocks them into the wall refreshes all Trick Arrow effects and inflicts Crush"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "The wiki says her Signature Ability is another reason to master Perfect Release; the details were not captured here."
+  },
+  "rotations": {
+    "short": "Use Special 1 or 2 for Trick Arrows and press Block after the first hit to slow time. Releasing at the right moment gives a Perfect Release bonus. Some Special Attack details were not captured here; see the wiki for the full list.",
+    "long": "Back the opponent into the wall and land a Heavy Attack to refresh every Trick Arrow effect. Her two passive Stuns make closing the distance easier. Some Special Attack details were not captured here; see the wiki for the full list."
+  },
+  "defenseTips": "As a defender her Trick Arrows deal 75% less damage. Pausing happens when you strike her while she recovers from a Heavy or Special Attack.",
+  "notableSynergies": []
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Photon",
+  "class": "Science",
+  "tags": [
+    "#Hero",
+    "#Avengers",
+    "#Mighty Avengers",
+    "#Thunderbolts",
+    "#10 Year Challenge",
+    "#Offensive: Raw Damage",
+    "#Defensive: Guard",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Bleed",
+    "Power Steal",
+    "Neutralize"
+  ],
+  "utility": [
+    "Her attacks deal Energy Damage, and her Medium Attacks cannot Miss",
+    "Gains a 100% Untouchable Passive for 2.5 seconds when Stunned",
+    "Inflicts a short Petrify on the opponent whenever they are inflicted with a Debuff, and removes their Willpower Mastery",
+    "Light Attacks inflict Energy Vulnerability; the opponent's first Heavy Attack inflicts Sunder on them",
+    "Electromagnetic Charges (max 25) from Debuffs, Specials and Misses power her Pure Light Form",
+    "Pure Light Form: a Fury for every 5 Charges, she cannot Miss, and her Specials cannot be avoided with the Dexterity Mastery"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "The Full Spectrum: Block Proficiency drops for each Debuff on the opponent, and she has a chance to inflict Energy Vulnerability when struck by or blocking a Light Attack."
+  },
+  "rotations": {
+    "short": "Parry non-contact attacks, build Electromagnetic Charges from Debuffs and Misses, and enter Pure Light Form at 10 or more Charges by dodging back and holding block. Some Special Attack details were not captured here; see the wiki for the full list.",
+    "long": "Punish the opponent's Special Attacks to pause Charge decay, which gets more out of Pure Light Form. Some Special Attack details were not captured here; see the wiki for the full list."
+  },
+  "defenseTips": "Bleed does nothing against her. She is good against tanky Mystics with Critical Hit resistance, such as Rintrah or Doom, because of Sunder.",
+  "notableSynergies": []
+}

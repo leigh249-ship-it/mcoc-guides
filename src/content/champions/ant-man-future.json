@@ -1,0 +1,36 @@
+{
+  "name": "Ant-Man (Future)",
+  "class": "Tech",
+  "tags": [
+    "#Hero",
+    "#Metal",
+    "#Dimensional Being",
+    "#Defensive: Tank",
+    "#Control: Denial",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Incoming Bleed and Incinerate last shorter (Signature Ability; a resistance)"
+  ],
+  "utility": [
+    "10% chance for incoming attacks to Glance",
+    "Power Detonation: drains 40% of the opponent's current Power on expiry, then inflicts a Passive that makes hits inflict Disintegration",
+    "Nano-Armor Up Buffs (up to 10) that count as Armor Ups; intercepts and Glances give more",
+    "Surging Swarm above 5 Armor Ups: extra Attack, a faster Power Detonation, and Stuns on Glanced Combo Enders",
+    "Fourth Light Attack briefly disables the opponent's highest Special",
+    "Special 1: Disintegration after the second hit"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Swarm Accelerator: shortens incoming Bleed and Incinerate, gives Self-Repair after they expire, and limits any single hit to 10% of his Max Health."
+  },
+  "rotations": {
+    "short": "Intercept and punish Heavy Attacks to stack Nano-Armor Ups; above 5 Armor Ups Surging Swarm speeds up Power Detonation. Some Special Attack details were not captured here; see the wiki for the full list.",
+    "long": "Keep landing hits so the Encroaching Power Detonation stays unpaused, and use Glances to refill Nano-Armor Up Buffs. Some Special Attack details were not captured here; see the wiki for the full list."
+  },
+  "defenseTips": "Pierce effects stop his Glancing abilities. Intercepting him cannot Glance and removes a Nano-Armor Up.",
+  "notableSynergies": []
+}

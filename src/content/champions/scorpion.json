@@ -1,0 +1,36 @@
+{
+  "name": "Scorpion",
+  "class": "Science",
+  "tags": [
+    "#Villain",
+    "#Metal",
+    "#Sinister Six",
+    "#Offensive: Burst",
+    "#Size: M"
+  ],
+  "immunities": [
+    "The two damage-over-time effects he did not pick in the Pre-Fight (Shock and Rupture by default)"
+  ],
+  "utility": [
+    "Sting Debuffs (max 30 stacks) on Medium Attacks: Poison by default, or Shock or Rupture chosen Pre-Fight",
+    "If the opponent triggers a Special while stung, he inflicts a burst of damage per Sting stack",
+    "Scorpion-Sense: a 20% chance to Evade for 15 seconds, and a counter-attack on a successful Evade",
+    "Torment Debuffs from charging Heavy Attacks make all his damaging Debuffs last 1 second longer",
+    "Special 1: Taunt (-15% Attack) and Suppression if they fail to launch a Special",
+    "Special 2: bursts of Sting damage and a 40% Petrify for 20 seconds",
+    "Special 3: 3 second Stun, 10 Torments, and Fury from Heavy charges"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Cybernetically Enhanced Armor: he can block Unblockable Specials while the opponent is Taunted (not against Skill), and heals against a Petrified opponent who tries to Heal."
+  },
+  "rotations": {
+    "short": "Stack Sting Debuffs with Medium Attacks, then throw Special 2 for bursts of Sting damage per stack and a Petrify.",
+    "long": "Charge Heavy Attacks to convert Torment charges into Debuffs and keep every Sting longer. Special 3 gives a 3 second Stun and 10 Torments, and turns Heavy charging into Fury."
+  },
+  "defenseTips": "His Stings are Debuffs, so Purify effects reduce him. As a defender he gains Scorpion-Sense every 15 seconds unless you reach a target Combo count.",
+  "notableSynergies": []
+}
