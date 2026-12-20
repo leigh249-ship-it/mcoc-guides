@@ -1,0 +1,39 @@
+{
+  "name": "Magneto",
+  "class": "Mutant",
+  "tags": [
+    "#Villain",
+    "#Psychic Shielding",
+    "#Brotherhood of Mutants",
+    "#Cabal",
+    "#Illuminati",
+    "#X-Force",
+    "#Offensive: Damage Over Time",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Incoming Bleed and Shock Debuffs suffer -90% potency (a resistance, not an immunity)"
+  ],
+  "utility": [
+    "Against #Metal opponents: -70% Ability Accuracy and -105% Regeneration rate, and his abilities gain stronger [Magnet] bonuses",
+    "His attacks deal Energy Damage and he gains +10% base Special Attack damage",
+    "Knocking the opponent down grants a Prowess Buff (+20% Special Attack damage, removed after his next Special)",
+    "Holding a Heavy Attack for 0.7 seconds gains more Prowess; he is Unstoppable while charging it",
+    "Personal Bleeds become Shrapnel Bleeds; against Bleed Immune opponents he inflicts an Armor Break instead",
+    "Special 1: Bleed (extra Bleed if the opponent is Armor Broken)",
+    "Special 2: Armor Break, re-applied each time he gains Prowess"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Homo Superior caps the damage he takes from any single source (except Special 3), and adds Critical Resistance, Block Penetration and Heavy Attack burst damage."
+  },
+  "rotations": {
+    "short": "Against #Metal champions he can shut down Regeneration and Ability Accuracy immediately. Knock the opponent down to build Prowess, then use Special attacks while it is stacked.",
+    "long": "Hold Heavy Attacks to gain extra Prowess, then launch Special 3 to cash in the stack. Special 1 stacks Bleeds, and Special 2 applies an Armor Break each time he gains Prowess."
+  },
+  "defenseTips": "Avoid bringing #Metal champions against him. He is far more effective against them. Bleed and Shock are weak against him, and his Prowess is removed after his next Special.",
+  "notableSynergies": []
+}

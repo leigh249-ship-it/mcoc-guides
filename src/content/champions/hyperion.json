@@ -1,0 +1,35 @@
+{
+  "name": "Hyperion",
+  "class": "Cosmic",
+  "tags": [
+    "#Hero",
+    "#New Avengers",
+    "#Cabal",
+    "#Defensive: Tank",
+    "#Size: L"
+  ],
+  "immunities": [
+    "Poison"
+  ],
+  "utility": [
+    "Cosmic Charges (up to 3): each raises Physical Resistance and Attack, and are converted to Power Gain Buffs when he is below full Power",
+    "Cosmic Healing: dash back and hold block for 2 seconds (3 charges) to regenerate Health over 15 seconds",
+    "Heavy Attacks: 40% chance of a Fury Buff",
+    "Special 1: Incinerate that removes Perfect Block Chance and halves Block Proficiency",
+    "Special 2: 60% chance to Stun for 4 seconds, and an Armor Break that removes an Armor Up",
+    "Special 3: gains up to 3 Cosmic Charges, or a Cosmic Overcharge at 3 charges"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Cosmic Potential increases the duration of his Fury, Precision, Power Gain and Regeneration Buffs."
+  },
+  "rotations": {
+    "short": "Let Cosmic Charges build for the Attack and Physical Resistance bonuses, and use Special 2 for the 4 second Stun and Armor Break.",
+    "long": "Use Special 3 to refill Cosmic Charges, and at 3 charges it gives Cosmic Overcharge. Spend 3 charges on Cosmic Healing when he needs Health, remembering he cannot generate charges for 45 seconds afterwards."
+  },
+  "defenseTips": "His charges turn into Power Gain Buffs, so he builds Power quickly when not at full Power. Poison is useless against him.",
+  "notableSynergies": []
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Nimrod",
+  "class": "Tech",
+  "tags": [
+    "#Villain",
+    "#Metal",
+    "#Robot",
+    "#Defensive: Tank",
+    "#Size: L"
+  ],
+  "immunities": [
+    "Bleed",
+    "Poison",
+    "Ability Accuracy modification (against Mutants)"
+  ],
+  "utility": [
+    "Armor Breaks cannot remove his Armor Ups and are 100% less potent; his attacks deal Energy Damage",
+    "Swaps between TITAN and BLITZ Protocols every 11 seconds and on a 4th Light Attack",
+    "TITAN: 20% less Critical Hit damage taken, Well-Timed Blocks create Armor Ups, and Special Attacks against him inflict Cowardice",
+    "BLITZ: extra Attack, Power Drain on the opponent's Specials, and each hit Invalidates a Prowess or Regeneration and adds a Shock",
+    "At 10 Protocol charges, a Special activates ERADICATE for 16 seconds, combining TITAN and BLITZ",
+    "Special 1: Energize (TITAN) and Energy Vulnerability (BLITZ)",
+    "Special 2: Unstoppable (TITAN) and Shocks on each hit (BLITZ)",
+    "Special 3: Self-Repair (TITAN) and burst damage based on missing Health (BLITZ)",
+    "As a defender, filling a Power bar inflicts a 1.5 second Special Lock"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Zero Tolerance makes his Special Attacks Unblockable during ERADICATE, increases their potency and duration, and gives extra Armor Ups against Mutants."
+  },
+  "rotations": {
+    "short": "Stay in TITAN Protocol and use Well-Timed Blocks to create Armor Ups, which also build Protocol charges. Time Special 1 so both Protocols are active.",
+    "long": "Reach 10 Protocol charges, then launch a Special to activate ERADICATE. The wiki recommends spending most of the fight in TITAN and using BLITZ while ERADICATE is active."
+  },
+  "defenseTips": "He is strong against Mutants, who give him bonus Armor Ups. True Strike and abilities that scale with his Armor, such as Serpent or Galan, break through him, and his base Health is below average.",
+  "notableSynergies": []
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Ghost",
+  "class": "Tech",
+  "tags": [
+    "#Villain",
+    "#Metal",
+    "#Thunderbolts",
+    "#Control: Counter",
+    "#Size: S"
+  ],
+  "immunities": [],
+  "utility": [
+    "Dash Back starts Phasing for 2 seconds: incoming attacks miss, except Psychic attacks",
+    "While Phasing, each damage-over-time Debuff on her converts to a Fury Passive",
+    "Phasing grants a Precision Passive; the next hit is a guaranteed Critical Hit, and the opponent cannot trigger Evade abilities",
+    "She can only land Critical Hits through her abilities",
+    "Non-Critical Hits have a 10% chance of a Cruelty Buff (stacks to 5)",
+    "Special 1: 3 Precision Passives. Special 2: Cruelty Buff and refreshes all her Cruelty",
+    "Special 3: Cruelty Buffs become permanent Cruelty Passives"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Quantum Augmentation: she starts the fight Phasing for 2 seconds and generates Power each time an opponent Misses."
+  },
+  "rotations": {
+    "short": "Dash back to Phase, then dash in with a Medium Attack to land a guaranteed Critical Hit and Phase again. The wiki suggests throwing Special 1 or 2 right after Phasing so every hit is a Critical Hit.",
+    "long": "Keep cycling Phasing and Critical Hits, and use Special 3 to make her Cruelty permanent. She cannot Phase while Armor Broken or holding a Precision Passive."
+  },
+  "defenseTips": "Phasing is a miss against most attacks, but Psychic attacks still land. Armor Break stops her Phasing, and opponents with multi-hit Specials give her Power each time they miss.",
+  "notableSynergies": []
+}

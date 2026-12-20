@@ -1,0 +1,34 @@
+{
+  "name": "Archangel",
+  "class": "Mutant",
+  "tags": [
+    "#Hero",
+    "#Metal",
+    "#X-Men",
+    "#X-Force",
+    "#Offensive: Damage Over Time",
+    "#Size: M"
+  ],
+  "immunities": [],
+  "utility": [
+    "His personal abilities cannot have their Ability Accuracy reduced",
+    "Neurotoxin: a Bleed triggered on a Poisoned opponent combines with the Poison into a Neurotoxin, which Stuns for 1.5 seconds when it expires",
+    "Critical Hits have a 40% chance of Bleed; Heavy Attacks have a 50% chance",
+    "Each Bleed on the opponent raises his Poison chance by 25% and lowers their Purify chance by the same",
+    "Special 1: 20% chance of Bleed. Special 2: 50% chance of Bleed",
+    "Special 3: Poison, Bleed and a 5 second Stun, all at 100%"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Increased Toxicity: each Neurotoxin Passive reduces the opponent's Ability Accuracy and prevents them gaining Health."
+  },
+  "rotations": {
+    "short": "Land Heavy Attacks and Critical Hits to create Bleeds, and use Special 3 to apply Poison and Bleed together with a 5 second Stun.",
+    "long": "Keep Poison on the opponent so each Bleed converts into a Neurotoxin, then let the Neurotoxins expire for repeated Stuns."
+  },
+  "defenseTips": "Poison and Bleed Immune champions disrupt the Neurotoxin loop. His Poison and Bleed are Debuffs, so champions that Purify them blunt him.",
+  "notableSynergies": []
+}

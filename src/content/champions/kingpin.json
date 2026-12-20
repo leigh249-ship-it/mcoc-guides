@@ -1,0 +1,36 @@
+{
+  "name": "Kingpin",
+  "class": "Skill",
+  "tags": [
+    "#Villain",
+    "#Cabal",
+    "#Offensive: Raw Damage",
+    "#Size: XL"
+  ],
+  "immunities": [
+    "Effects that modify Regeneration Rate (except Poison)"
+  ],
+  "utility": [
+    "Base Regeneration Rate starts at 50%",
+    "Rage: a Debuff with no effect of its own, gained from taking damage, Evades or Auto-Blocks, and by Purifying Debuffs (60% chance)",
+    "Each Debuff on him increases his Attack Rating and Combat Power Rate by 5%",
+    "Overpower: at 8+ Debuffs he Purifies 8 for +Attack Rating and Unblockable Specials for 15 seconds",
+    "Heavy Attacks give Physical Resistance and Unstoppable while charging",
+    "Special 1: Degeneration, -50% Attack and -65% Defensive Ability Accuracy while active",
+    "Special 2: Unstoppable for 7.5 seconds and Rage from hits",
+    "Special 3: 4 Rage, refreshes Overpower, and a 3.5 second Stun"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "True Nature starts the fight with 2-4 Rages active, and when Overpower ends he has a chance to gain up to 5 more."
+  },
+  "rotations": {
+    "short": "Take Debuffs to increase his Attack, then Purify 8 to trigger Overpower, which makes his Specials Unblockable.",
+    "long": "Land three Heavy Attacks within 4 seconds for a Fury. Special 1 weakens the opponent with Degeneration, Special 2 farms Rage, and Special 3 gives 4 Rage and a Stun."
+  },
+  "defenseTips": "Debuffs make him stronger, so Debuff-heavy champions can backfire. Regeneration Rate changes do not affect him.",
+  "notableSynergies": []
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Human Torch",
+  "class": "Science",
+  "tags": [
+    "#Hero",
+    "#Fantastic Four",
+    "#Flying",
+    "#Offensive: Damage Over Time",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Incinerate",
+    "Coldsnap",
+    "Frostbite"
+  ],
+  "utility": [
+    "Incinerates with Light, Medium and Heavy hits; each Incinerate on the opponent reduces their Regeneration Rate by 20%",
+    "Incinerate removes Perfect Block Chance and halves Block Proficiency",
+    "Temperature (raised by charging Heavy Attacks): at 10 his attacks cannot Miss, and it lengthens his Incinerates",
+    "Flame On! Pre-Fight Ability: all his Incinerates become Nova Flames for the fight",
+    "Nova Form: Nova Flames reduce Block Proficiency by 100% and inflict Power Sting",
+    "His basic attacks deal Energy Damage"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "The wiki lists his Signature Ability as a way to regain the Persistent Charge used by Flame On!."
+  },
+  "rotations": {
+    "short": "Stun the opponent with Parry, then charge a Heavy Attack to raise Temperature. At 20 Temperature, put on a lot of long Incinerates.",
+    "long": "Keep the opponent at 7 Incinerates at 20 Temperature to enter Nova Form, where Nova Flames and Power Sting punish Special Attacks. The wiki does not list his Special Attack effects in the part I read."
+  },
+  "defenseTips": "He is strong against Mystics, especially Mephisto, because their attacks raise his Temperature. Incinerate Immune champions like Red Hulk are a problem, since he can only bypass them with Nova Flames from Special 3 or his Pre-Fight ability.",
+  "notableSynergies": []
+}

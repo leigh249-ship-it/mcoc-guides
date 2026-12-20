@@ -1,0 +1,36 @@
+{
+  "name": "Apocalypse",
+  "class": "Mutant",
+  "tags": [
+    "#Villain",
+    "#Metal",
+    "#Offensive: Damage Over Time",
+    "#Defensive: Tank",
+    "#Size: XL"
+  ],
+  "immunities": [
+    "Bleed, Incinerate and Disorient (developed over 8 seconds of suffering them, then kept for the quest)",
+    "Stun (while striking with 3+ Genetic Code)"
+  ],
+  "utility": [
+    "Genetic Code (max 4): each gives an indefinite Prowess (+40% Special Attack damage)",
+    "At 4+ Genetic Code, a Light Attack into Block inflicts a 0.8 second Stun",
+    "Opponents suffer 100% reduced Purify Ability Accuracy",
+    "+10% chance to bypass Evade each time the opponent Evades (kept for the quest)",
+    "Heavy Attacks inflict Bleed and refresh his personal Weakness, Poison, Concussion and Degeneration",
+    "Horseman of Apocalypse: spends 4 Genetic Code to turn the next Mutant teammate into a Horseman for the quest"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Survival Of The Fittest: when he sits out a fight, he regenerates Health for each fight his teammates win while he sleeps (stacks up to 2)."
+  },
+  "rotations": {
+    "short": "Win fights to gather Genetic Code. Each one adds a permanent Prowess, so his Special Attacks hit harder as the quest goes on.",
+    "long": "Rotate Apocalypse and his Horseman every few fights so he can regenerate through Survival Of The Fittest. His Special Attack effects are not detailed here, but the wiki says they depend on whether the opponent is suffering a damage-over-time effect."
+  },
+  "defenseTips": "His Debuff immunities develop during the fight, and nothing can Purify his Debuffs. When defending, he starts with extra Genetic Code (2, or 3 on a final boss node).",
+  "notableSynergies": []
+}

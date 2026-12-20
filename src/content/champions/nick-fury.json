@@ -1,0 +1,35 @@
+{
+  "name": "Nick Fury",
+  "class": "Skill",
+  "tags": [
+    "#Hero",
+    "#S.H.I.E.L.D.",
+    "#Offensive: Damage Over Time",
+    "#Defensive: Utility",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Stun (when hitting into an Auto-Block)"
+  ],
+  "utility": [
+    "Bleeds from Light, Medium and Heavy Attacks (Heavy: up to 3 stacks)",
+    "Battle Scars: bonus Critical Rating against Bleeding opponents, ignoring Physical Resistance; Bleeds are 100% more potent when the opponent has no Regeneration Buff",
+    "Internal Bleed: at 8 Bleed stacks they are replaced by a Passive Internal Bleed",
+    "Tactical Charges: 5+ cannot Miss or be Evaded, 10+ Purifies all Debuffs, 15+ Unblockable, 20+ converts to Fury's Fury",
+    "Special 1: Disorient (-50% Block Proficiency, -70% Defensive Ability Accuracy) and 4 charges",
+    "Special 2: up to 4 Bleeds and a Stun (50% plus 10% per charge)"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Life Model Decoy lets him return after being knocked out with a permanent Fury's Fury and Stun Immunity, at the cost of his Infinity Formula (he then takes Direct Damage over time)."
+  },
+  "rotations": {
+    "short": "Build Bleeds with Medium and Heavy Attacks and use Special 1 to gain Tactical Charges quickly. Special 2 stacks more Bleeds with a high Stun chance.",
+    "long": "Keep a Fury active so Tactical Charges stop expiring; at 15+ charges he is Unblockable. At 8 Bleed stacks Internal Bleed takes over and gets longer with each charge."
+  },
+  "defenseTips": "Bleed Immune opponents are the main problem, and his Bleeds are 50% less effective against regenerating opponents. Opponents that lower his Ability Accuracy hurt too.",
+  "notableSynergies": []
+}

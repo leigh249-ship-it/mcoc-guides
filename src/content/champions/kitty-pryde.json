@@ -1,0 +1,36 @@
+{
+  "name": "Kitty Pryde",
+  "class": "Mutant",
+  "tags": [
+    "#Hero",
+    "#X-Men",
+    "#Offensive: Burst",
+    "#Size: S"
+  ],
+  "immunities": [
+    "Incinerate",
+    "Stun (while Phased)"
+  ],
+  "utility": [
+    "Prowess (max 20) from Critical Hits and Stuns; each adds 5% Special Attack damage until her next Special",
+    "Incinerate on the opponent ramps Prowess potency by up to 400%, and Lockheed blocking Incinerates adds 30%",
+    "Phasing: dashing forward with 3+ Prowess makes the opponent miss and reduces damage by 80%",
+    "Phased Robots suffer -20% Ability Accuracy",
+    "Special 1: three Incinerates that trigger through Block with 10+ Prowess",
+    "Special 2: bursts of Physical Damage, and Unblockable with 10+ Prowess",
+    "Special 3: Incinerate for 30 seconds, then Phasing"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Black Vortex Empowerment: while Phased she takes no damage, and her Incinerates can retrigger themselves once."
+  },
+  "rotations": {
+    "short": "Build Prowess with Critical Hits and Stuns, then stay Phased as much as you can; the wiki suggests Parry, dash back, then dash forward.",
+    "long": "Keep the opponent Incinerated for as long as possible so Prowess potency climbs, then throw Specials. Special 3 pushes the potency bonus close to its maximum."
+  },
+  "defenseTips": "Incinerate-Immune opponents are bad for her. Cowardice removes all her Prowess. She is strong against Special Attacks that are hard to dodge, because Phasing avoids their hits.",
+  "notableSynergies": []
+}
