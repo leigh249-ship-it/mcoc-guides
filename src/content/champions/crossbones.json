@@ -1,0 +1,28 @@
+{
+  "name": "Crossbones",
+  "class": "Skill",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Villain",
+    "#Metal",
+    "#Mercenary",
+    "#Hydra",
+    "#Thunderbolts",
+    "#Size: L",
+    "#Carina's Challengers"
+  ],
+  "immunities": [
+    "Conditional Immunity (synergy only — Hydra Recruiters outgoing synergy with Punisher 2099 and Red Skull): [Contempt] Gain Immunity to Nullify & Stagger"
+  ],
+  "utility": [
+    "Special 1 (Rout): Strike with overwhelming power. 100% chance to gain a Fury Buff. [Contempt] Gain 2 additional Fury Buff(s).",
+    "Special 2 (Incendiary Assault): With a special mix of incendiary rounds, let them burn. This attack Incinerates the enemy, dealing X Energy Damage over 8 seconds. This effect also removes Perfect Block Chance and reduces Block Proficiency by 50% while it's active. [Energy Damage by tier (2★–7★): 2★: 179 | 3★: 505 | 4★: 1193 | 5★: 2536 | 6★: 4326 | 7★: 10986] [Contempt] Inflict an additional Incinerate Debuff.",
+    "Special 3 (Eye for an Eye): It's time to make them pay for what they've done. 100% chance to gain a +X Precision Buff for 40 seconds. [Critical Rating by tier (2★–7★): 2★: 566.67 | 3★: 616.67 | 4★: 666.67 | 5★: 700 | 6★: 750 | 7★: 916.67] [Contempt] Precision Buff becomes Passive and lasts 70 seconds."
+  ],
+  "awakening": {
+    "summary": "Hydra Training - Passive: Brock Rumlow’s brutal Hydra Training allows him a X% chance to Purify incoming Debuffs. Each time he does so, he gains a Fury Buff. Chance decreases slightly for consecutive triggers. [Chance % by tier (2★–7★): 2★–4★: 35 - 62.98% | 5★–7★: 40 - 90%]"
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Nemesis - Level 3 (Captain America, Captain America (WWII), Captain America (Infinity War)) — All Champions: +6% Attack Rating. | Enemies - Level 3 (Falcon, Black Widow (Deadly Origin)) — All Champions: +155 Critical Rating. | Rivals - Level 3 (Winter Soldier, Black Widow) — All Champions: +115 Critical Damage Rating. | Hydra Recruiters (Punisher 2099, Red Skull) — Mercenary & Villain Champions: +5% Health & +400 Critical Damage Rating. Crossbones: [Contempt] Gain Immunity to Nullify & Stagger. Unique Synergy: Does not stack with duplicate synergies. | Mercenary Competition (Hit-Monkey, Yondu, Platinumpool, Nebula) — Mercenary & Villain Champions: +5% Attack Rating & +400 Critical Damage Rating. Crossbones: [Contempt] is expanded to include any Non-Villain Champion. Unique Synergy: Does not stack with duplicate synergies. | Contemptuous Hatred (Mangog) — Mangog: Start the fight with +1 Hatred while fighting #Hero Champions. Crossbones: [Contempt] Fury Buffs gain +50% Duration. Unique Synergy: Does not stack with duplicate synergies. || Incoming: Two More Shall Take Its Place (Arnim Zola) — #Hydra Champions: Start each fight with an indefinite +10% Lying In Hate Passive. Unique Synergy: Does not stack with duplicate synergies. | Rivals - Level 3 (Deadpool (X-Force)) — All Champions: +115 Critical Damage Rating. | Contemptuous Malice (King Groot) — King Groot: While fighting #Hero Champions, Malice grants an additional Fury Buff and the chance to gain Fury Charges during Cooldown is increased by a flat +10%. Crossbones: [Contempt] Start the fight with 2 Fury Buff(s). Unique Synergy: Does not stack with duplicate synergies. | Enemies - Level 3 (Quake) — All Champions: +155 Critical Rating. | Hydra Rebel (Spider-Woman (Jessica Drew)) — Spider-Woman (Jessica Drew): Against Mystic Champions, gaining a Buff inflicts a 50% Concussion Passive for 0.5 seconds which cannot affect Nodes. While in a fight, count as #Hydra and a #Villain instead of a #Hero. Crossbones: While Overrun is on cooldown, Intercepts trigger Crossbones’ Fury pause ability. Unique Synergy: Does not stack with duplicate synergies. | Professors in Crime (Taskmaster) — Taskmaster: Instantly gain 5% of his Max Power each time he Exploits a Weakness. Crossbones: Gain 2 additional Fury Buff(s) when entering Overrun. Unique Synergy: Does not stack with duplicate synergies.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Crossbones"
+}

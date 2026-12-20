@@ -1,0 +1,26 @@
+{
+  "name": "Blade",
+  "class": "Skill",
+  "tags": [
+    "#Defensive: Utility",
+    "#Hero",
+    "#Size: M",
+    "#Silver",
+    "#Mighty Avengers",
+    "#Midnight Sons"
+  ],
+  "immunities": [
+    "Reduced Duration (resistance, Passive, conditional on current Power): Blade’s immune system attacks alien substances, shrugging off Debuffs up to 95% faster based on current Power"
+  ],
+  "utility": [
+    "Special 1 (Go for the Head and the Heart): A powerful sword and glaive attack, inflicting deep wounds upon the opponent. Inflicts Bleed, dealing X Direct Damage over 10 seconds. [Direct Damage by tier (2★–7★): 2★: 198 | 3★: 525 | 4★: 1317 | 5★: 2640 | 6★: 4504 | 7★: 11439]",
+    "Special 2 (Safety’s Off): This fast multi-hit sword art finishes with a blast from Blade’s machine pistol. This attack receives X additional Critical Rating. [Critical Rating by tier (2★–7★): 2★: 1700 | 3★: 1850 | 4★: 2000 | 5★: 2100 | 6★: 2250 | 7★: 2750] Inflicts Bleed on Critical Hits, dealing X Direct Damage per stack over 1 second. For each Bleed inflicted, Blade instantly generates 8% of a Bar of Power. [Direct Damage by tier (2★–7★): 2★: 34.65 | 3★: 91.88 | 4★: 230.48 | 5★: 462 | 6★: 788.2 | 7★: 2001.83]",
+    "Special 3 (Day Walker’s Wrath): Blade throws both his glaives in an arc and immediately starts to strike his opponent with his sword, allowing for just enough time for his glaives to return and land the finishing blow. Inflicts 3 stacks of Bleed, each dealing X Direct Damage over 13 seconds. [Direct Damage by tier (2★–7★): 2★: 277.2 | 3★: 735 | 4★: 1843.8 | 5★: 3696 | 6★: 6305.6 | 7★: 16014.6] 70% chance to Stun for 3 seconds."
+  ],
+  "awakening": {
+    "summary": "Vampiric Immortality - Holding Block: When below 70% Health, Blade’s healing factor allows him to recover X Health for the cost of X% of a Bar of Power per second. [Health / Power Bar % by tier (2★–7★): 2★: 108.4 / 49.20 - 30.05% | 3★: 288 / 49.20 - 30.05% | 4★: 722.2 / 49.20 - 30.05% | 5★: 1448 / 39.61 - 23.96% | 6★: 2470.7 / 39.61 - 23.96% | 7★: 6275.6 / 39.61 - 23.96%]"
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Demon Hunter (Mephisto, Dormammu) — Blade: Danger Sense bonuses expand to include all Mystic Champions. Danger Sense's Ability Accuracy reduction does not ignore the Immunities from Mystic Champions. Mephisto, Dormammu: Opponent’s Energy Resistance is reduced by -950. Unique Synergy: Does not stack with duplicate synergies. | Spirit of Justice (Ghost Rider) — Blade: Danger Sense bonuses expand to include all Villain Champions. However, its Ability Accuracy reduction does not bypass Villains' immunities to Ability Accuracy reduction. Ghost Rider: The associated effects of each Judgment have their Ability Accuracies increased by 50%. Unique Synergy: Does not stack with duplicate synergies. | Heightened Senses (Spider-Man (Stark Enhanced)) — Blade: +45% Potency for Danger Sense Bonuses. Spider-Man (Stark Enhanced): Starts the fight with 3 Poise charges. Unique Synergy: Does not stack with duplicate synergies. || Incoming: Enemies - Level 3 (Cassandra Nova) — All Champions: +155 Critical Rating. | Vampyrsk, the Vampire Kingdom (Dracula) — Dracula: At the start of each fight, rapidly gain 25% of a Bar of Power for each other unique Synergy Champion present. Synergy Champions: Interrupting any attack inflicts a Bleed Debuff dealing 20% of Attack as Direct Damage over 8 seconds. Unique Synergy: Does not stack with duplicate synergies. | Order of Midnight Sons (Ghost Rider) — Midnight Sons: Once per fight, activating a Special Attack grants a 20% Rejuvenate Passive for 15 seconds. Unique Synergy: Does not stack with duplicate synergies. | Rivals - Level 3 (Maestro) — All Champions: +115 Critical Damage Rating. | The Hunter and the Hunted (Morbius) — Morbius: Well-Timed Blocks inflict a Bleed Debuff, dealing 1% of Attack Damage over 10 seconds. Max 10 stacks. Blade: Damaging Debuffs on the Opponent lower Ability Power Rate by 5%. Max 10 Debuffs. Unique Synergy: Does not stack with duplicate synergies. | Genetic Recode - Bloodletting (Venom the Duck) — Venom the Duck: +18% Bleed Debuff Duration. Solo Synergy: Only affects this Champion and does not stack. | The Void’s Resistance (Wolverine (X-23)) — Wolverine (X-23): +150 Critical Damage Rating. Blade: +6% Attack Rating. Synergy Champions: Gain the bonuses of all present Synergy Champions if Human Torch is knocked out. Unique Synergy: Does not stack with duplicate synergies.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Blade"
+}

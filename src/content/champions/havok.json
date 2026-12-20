@@ -1,0 +1,26 @@
+{
+  "name": "Havok",
+  "class": "Mutant",
+  "tags": [
+    "#Offensive: Burst",
+    "#Rising Power",
+    "#Hero",
+    "#Size: M",
+    "#X-Men"
+  ],
+  "immunities": [
+    "Immunity (Passive): Havok is Immune to all forms of Incinerate",
+    "Resistance (Passive): Havok’s mutation gives him +X Energy Resistance. [Energy Resistance by tier (2★–7★): 2★: 1700 | 3★: 1850 | 4★: 2000 | 5★: 2100 | 6★: 2250 | 7★: 2750] Conditional / Ability-Specific Damage Immunity (Plasma Build Up – Debuff): Champions with an Armor Up Buff, and Havok, receive no damage from this ability"
+  ],
+  "utility": [
+    "Special 1 (Blast Waves): If Havok has 7+ Stacks of Prowess all hits of his Special Attacks become Unblockable. Converts up to 5 Plasma Charge(s) into Passive Prowess Effects, each increasing Special Attack Damage by 10% and lasting for 13 seconds. Havok releases waves of raw plasma energy, to batter his foes while building up dangerous levels of residual energy in their very cells. On activating this Special Attack Havok gains an Overcharge Passive Effect for the next 9 seconds, granting +1 Plasma Charge(s) per second.",
+    "Special 2 (Focused Blast): If Havok has 7+ Stacks of Prowess all hits of his Special Attacks become Unblockable. Converts up to 5 Plasma Charge(s) into Passive Prowess Effects, each increasing Special Attack Damage by 10% and lasting for 13 seconds. Havok harnesses the energy within himself, propelling into the air before releasing a blast of plasma channeled directly towards his opponent. +X Attack as long as the Opponent doesn’t have an active Armor Up Buff. [Attack Rating by tier (2★–7★): 2★: 294 | 3★: 782.25 | 4★: 1960 | 5★: 3928.75 | 6★: 6702.5 | 7★: 17024]",
+    "Special 3 (Overwhelming Power): If Havok has 7+ Stacks of Prowess all hits of his Special Attacks become Unblockable. Converts up to 5 Plasma Charge(s) into Passive Prowess Effects, each increasing Special Attack Damage by 10% and lasting for 13 seconds. Nearly losing control Havok burns bright enough to compete with the very stars, before unleashing a devastating series of plasma blasts! Convert all Plasma Charges into Prowess Passive Effects. +X Attack for each Plasma Charge converted. [Attack Rating by tier (2★–7★): 2★: 67.2 | 3★: 178.8 | 4★: 448 | 5★: 898 | 6★: 1532 | 7★: 3891.2] Purifies all Plasma Build Ups on the Opponent."
+  ],
+  "awakening": {
+    "summary": "Plasma Amplification – Passive: Each time Havok gains a Plasma Charge, from any source other than this ability he has a X% chance to gain another one. [Plasma Charge Chance % by tier (2★–7★): 2★–4★: 25 - 50.01% | 5★–7★: 25.04 - 55%]"
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Runs in the Family (Cyclops (New Xavier School), Cyclops (Blue Team), Mister Sinister) — Havok: Gain 2 Plasma Charge(s) after each Special Attack. Mister Sinister: Well timed Blocking a contact attack inflicts a Degeneration Debuff, dealing 30% of Attack as Direct Damage over 1 second. Cyclops (New Xavier School): Increase the duration of Armor Breaks by 100%. Cyclops (Blue Team): Special Attack 2 gains +15% Attack as long as the Opponent doesn't have an active Armor Up Buff. Unique Synergy: Does not stack with duplicate synergies. | Old Teammates (Nightcrawler, Wolverine) — Havok: Each time Havok deals Energy Damage to the Opponent he has a 10% Chance to gain 1 Plasma Charge. Wolverine: Passively increases Attack by 20% of Base Attack while under the effect of a Regeneration Buff. Nightcrawler: Begin the fight in Swashbuckling Mode, and while in this mode his chance to Instant Bleed is increased by a flat 30%. Unique Synergy: Does not stack with duplicate synergies. | Uncanny Avengers (Captain America, Wasp) — Havok: Well Timed Blocks grant +1 Plasma Charge. Captain America: Passively increases Attack by 20% of Base Attack when Striking a Debuffed Opponent. Wasp: When Wasp charges a Heavy Attack while hitting with a Basic Attack Combo, she gains a Passive Fury Effect increasing her Attack by 50% of her Base Attack for 3 seconds. Unique Synergy: Does not stack with duplicate synergies. || Incoming: Enemies - Level 3 (Gladiator) — All Champions: +155 Critical Rating. | Energy Absorption (Mangog) — Synergy Champions: Once per fight when struck by an energy attack inflict the Opponent with a Stun Debuff for 1.2 seconds. Havok: +5% Combat Power Rate and +20% Ability Power Rate. Unique Synergy: Does not stack with duplicate synergies. | Maximum Output (Nova) — Nova: Gain 1 Nova Charge each time Nova receives Energy Damage. Havok: 10% chance to place a new Plasma Build Up Debuff on the Opponent when it is Removed or Purified. Unique Synergy: Does not stack with duplicate synergies. | Defenders for a Day (Prowler) — All Champions: +5% Perfect Block Chance. | Leeching Thy Friend (Sauron) — Sauron: Upon gaining 1 Power Bar, gain a 20% Armor Up Passive for 6 seconds. Havok: Upon consuming 1 Power Bar, gain a 20% Prowess Passive for 6 seconds. Unique Synergy: Does not stack with duplicate synergies. | Enemies - Level 3 (Stryfe) — All Champions: +155 Critical Rating.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Havok"
+}
