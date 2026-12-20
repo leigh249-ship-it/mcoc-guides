@@ -35,24 +35,24 @@ import ShowCompleted from '../../../components/ShowCompleted.astro';
     {count > 0 ? (
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
         {story.map((q) => (
-          <div class="flex flex-col-reverse gap-1.5" data-complete-item={`story:${q.id}`}><CompleteToggle id={`story:${q.id}`} /><a href={`/story/${q.id}`} class="block rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-emerald-500/50 transition space-y-1.5">
+          <div class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-emerald-500/50 transition flex flex-col" data-complete-item={`story:${q.id}`}><a href={`/story/${q.id}`} class="block flex-1 space-y-1.5">
             <div class="flex items-center justify-between text-xs text-emerald-400 font-medium">
               <span>Act {q.data.act}.{q.data.chapter}.{q.data.quest}</span>
               <span class="text-zinc-500">{q.data.paths.length} paths</span>
             </div>
             <div class="font-semibold text-zinc-100">{q.data.title}</div>
             {q.data.overview && <p class="text-xs text-zinc-400 line-clamp-2">{q.data.overview}</p>}
-          </a></div>
+          </a><CompleteToggle id={`story:${q.id}`} /></div>
         ))}
         {epilogue.map((q) => (
-          <div class="flex flex-col-reverse gap-1.5" data-complete-item={`epilogue:${q.id}`}><CompleteToggle id={`epilogue:${q.id}`} /><a href={`/epilogue/${q.id}`} class="block rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-emerald-500/50 transition space-y-1.5">
+          <div class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-emerald-500/50 transition flex flex-col" data-complete-item={`epilogue:${q.id}`}><a href={`/epilogue/${q.id}`} class="block flex-1 space-y-1.5">
             <div class="flex items-center justify-between text-xs text-emerald-400 font-medium">
               <span>Epilogue {q.data.quest ? `Part ${q.data.part}.${q.data.quest}` : `Part ${q.data.part}`}</span>
               <span class="text-zinc-500">{q.data.paths.length} paths</span>
             </div>
             <div class="font-semibold text-zinc-100">{q.data.title}</div>
             {q.data.overview && <p class="text-xs text-zinc-400 line-clamp-2">{q.data.overview}</p>}
-          </a></div>
+          </a><CompleteToggle id={`epilogue:${q.id}`} /></div>
         ))}
       </div>
       <p data-all-done class="hidden text-sm text-zinc-500">Everything here is completed. Tick "Show completed" to see it.</p>

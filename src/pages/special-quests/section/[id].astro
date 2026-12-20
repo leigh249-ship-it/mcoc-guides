@@ -28,7 +28,7 @@ import ShowCompleted from '../../../components/ShowCompleted.astro';
     {guides.length > 0 ? (
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
         {guides.map((guide) => (
-          <div class="flex flex-col-reverse gap-1.5" data-complete-item={`sq:${guide.id}`}><CompleteToggle id={`sq:${guide.id}`} /><a href={`/special-quests/${guide.id}`} class="block rounded-xl bg-zinc-900/70 border border-zinc-800 p-5 hover:border-purple-500/50 transition space-y-2">
+          <div class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-5 hover:border-purple-500/50 transition flex flex-col" data-complete-item={`sq:${guide.id}`}><a href={`/special-quests/${guide.id}`} class="block flex-1 space-y-2">
             <div class="flex items-center justify-between text-xs text-purple-400 font-medium">
               <span>{guide.data.reviveEstimate}</span>
               <span class="text-zinc-500">{guide.data.paths.length} paths</span>
@@ -40,7 +40,7 @@ import ShowCompleted from '../../../components/ShowCompleted.astro';
                 <strong class="text-zinc-400">Restriction:</strong> {guide.data.restrictions}
               </p>
             )}
-          </a></div>
+          </a><CompleteToggle id={`sq:${guide.id}`} /></div>
         ))}
       </div>
       <p data-all-done class="hidden text-sm text-zinc-500">Everything here is completed. Tick "Show completed" to see it.</p>

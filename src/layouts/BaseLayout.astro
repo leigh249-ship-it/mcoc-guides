@@ -344,6 +344,7 @@ const currentPath = Astro.url.pathname;
           document.querySelectorAll('[data-complete-toggle]').forEach(function (b) {
             var d = done.has(b.getAttribute('data-complete-toggle'));
             b.setAttribute('aria-pressed', d ? 'true' : 'false');
+            if (b.type === 'checkbox') b.checked = d;
             if (b.hasAttribute('data-text')) b.textContent = d ? 'Completed \u2713 (click to undo)' : 'Mark as completed';
           });
           document.querySelectorAll('[data-progress-ids]').forEach(function (el) {
@@ -361,7 +362,7 @@ const currentPath = Astro.url.pathname;
         document.addEventListener('click', function (e) {
           var b = e.target.closest && e.target.closest('[data-complete-toggle]');
           if (!b) return;
-          e.preventDefault();
+          if (b.type !== 'checkbox') e.preventDefault();
           var id = b.getAttribute('data-complete-toggle');
           var list = load(), i = list.indexOf(id);
           if (i >= 0) list.splice(i, 1); else list.push(id);

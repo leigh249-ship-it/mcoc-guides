@@ -37,9 +37,7 @@ const desc = volume ? `Carina's Challenges: ${volume.name}.` : `${challenge!.nam
       </div>
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
         {list.map((c) => (
-          <div class="flex flex-col-reverse gap-1.5" data-complete-item={c.id}>
-          <CompleteToggle id={c.id} />
-          <a href={`/carina/${c.id}`} class="block rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-amber-500/50 transition space-y-2">
+          <div class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-amber-500/50 transition flex flex-col" data-complete-item={c.id}><a href={`/carina/${c.id}`} class="block flex-1 space-y-2">
             <div class="flex items-center justify-between text-xs text-amber-400 font-medium">
               <span>#{c.number}</span>
               <span class="text-zinc-400">{c.difficulty.rating}</span>
@@ -47,8 +45,7 @@ const desc = volume ? `Carina's Challenges: ${volume.name}.` : `${challenge!.nam
             <div class="font-semibold text-zinc-100">{c.name}</div>
             <p class="text-xs text-zinc-400 line-clamp-2">{c.rosterRestriction}</p>
             <span class={`inline-block text-[11px] px-2 py-0.5 rounded border ${verdictStyle[c.suicides.verdictKey] ?? ''}`}>Suicides: {c.suicides.verdict}</span>
-          </a>
-          </div>
+          </a><CompleteToggle id={c.id} /></div>
         ))}
       </div>
       <p data-all-done class="hidden text-sm text-zinc-500">All challenges in this volume are completed. Tick "Show completed" to see them.</p>
