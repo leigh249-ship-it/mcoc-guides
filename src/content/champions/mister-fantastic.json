@@ -1,0 +1,37 @@
+{
+  "name": "Mister Fantastic",
+  "class": "Science",
+  "tags": [
+    "#Hero",
+    "#Illuminati",
+    "#Fantastic Four",
+    "#Offensive: Raw Damage",
+    "#Defensive: Utility",
+    "#Size: M"
+  ],
+  "immunities": [],
+  "utility": [
+    "Pre-Fight Debuffs: Petrify, Suppression, Debuff Siphon",
+    "Stagger and Taunt (Special 1)",
+    "Careful Study lowers opponent Special Attack damage",
+    "Evade, including against Unblockable attacks",
+    "Fury scaling with opponent Debuffs"
+  ],
+  "suicideRating": "Friendly",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Awakened for The Smartest Man in the Battlerealm",
+    "summary": "Raises his Offensive Combat Power Rate by up to 40-50% per Careful Study Passive on the opponent, and gives an extra 20% chance to Evade Unblockable attacks (rising 3% each time the opponent starts one, capped at 50% for basic attacks)."
+  },
+  "rotations": {
+    "short": "Before the fight, spend Persistent Charges on up to 3 unique Pre-Fight Debuffs (Petrify, Suppression, Debuff Siphon). Throw Special 1 to Stagger and Taunt the opponent, then Special 2 to re-trigger his selected Pre-Fight Debuffs and Shock.",
+    "long": "His Attack Rating rises for every Debuff on the opponent, and Special 3 grants a Passive Fury per Debuff. If he selects no Pre-Fight Debuffs his Specials are Unblockable. Careful Study Debuffs from the opponent's Specials combine into Passives that boost his Combat Power Rate through his Signature Ability."
+  },
+  "defenseTips": "His damage and Evade scale with Debuffs, so Purifying them or avoiding Debuff-based matchups helps. Each Special Attack you repeat adds a Careful Study Debuff that lowers that Special's hit Attack Rating by 25%, and three copies become a lasting Passive. Switching to a different Special Attack Purifies them.",
+  "notableSynergies": [
+    {
+      "partnerId": "doctor-doom",
+      "effect": "College Rivals: Mister Fantastic gains 5% of his Max Power each time a Buff is Nullified or its duration expires off the opponent."
+    }
+  ]
+}

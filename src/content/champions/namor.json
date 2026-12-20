@@ -1,0 +1,34 @@
+{
+  "name": "Namor",
+  "class": "Mutant",
+  "tags": [
+    "#Hero",
+    "#Illuminati",
+    "#X-Men",
+    "#Avengers",
+    "#Defenders",
+    "#Cabal",
+    "#Offensive: Burst",
+    "#Size: M"
+  ],
+  "immunities": [],
+  "utility": [
+    "Bleed (Medium Attacks and Special 1)",
+    "Stun (Special 2)",
+    "Regeneration on Specials (3% missing Health)",
+    "Special 3: Fury and the opponent gains no Power from Specials",
+    "Thorns-style Energy damage return with Signature"
+  ],
+  "suicideRating": "Friendly",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Awakened for Hydrokinetic Armor; damage reduction scales with sig level",
+    "summary": "Hydrokinetic Armor reduces the damage he takes from all sources while attacking (25% up to 100% by sig level) and sends the prevented damage back at the opponent as Energy Damage when he ends an attack."
+  },
+  "rotations": {
+    "short": "Outrage builds every 3 seconds and whenever his Bleed or Stun fails to apply. At 15 Outrage, dash back and hold block for 1.2 seconds to gain a Power bar and activate IMPERIUS REX; at 30 Outrage it activates instantly with up to 95% of his Max Power.",
+    "long": "While IMPERIUS REX is active, Specials cost 90% less Power and deal up to 240% extra damage based on Outrage, and Special 2 is Unblockable. Power drains 15% of a bar per second (plus 5% for each Special thrown), and Heavy Attacks convert 15 Outrage into a Power bar. When his Power reaches 0, all Outrage is lost and IMPERIUS REX ends."
+  },
+  "defenseTips": "Bleed and Stun immune opponents feed his Outrage, so he enters IMPERIUS REX faster against them. Power draining effects ruin IMPERIUS REX, because he loses all Outrage once his Power hits 0. Robots do not give him Outrage for failed Bleeds. At high sig, hitting him while he attacks reflects damage back at you.",
+  "notableSynergies": []
+}

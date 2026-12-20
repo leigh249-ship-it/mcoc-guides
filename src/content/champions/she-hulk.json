@@ -1,0 +1,35 @@
+{
+  "name": "She-Hulk",
+  "class": "Science",
+  "tags": [
+    "#Hero",
+    "#Gamma",
+    "#A-Force",
+    "#Mighty Avengers",
+    "#Carina's Challengers",
+    "#Offensive: Raw Damage",
+    "#Size: L"
+  ],
+  "immunities": [
+    "Poison"
+  ],
+  "utility": [
+    "Slow on Heavy Attacks (12 seconds)",
+    "Petrify (Special 2)",
+    "Exhaustion (Special 1)",
+    "Weakness and 3.5 second Stun (Special 3)",
+    "Stacking Passive Fury"
+  ],
+  "suicideRating": "Unfriendly",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Awakened for Citing Precedent (bonus depends on opponent class)",
+    "summary": "Citing Precedent gives a bonus based on the opponent's Class: Science opponents get a chance per hit to have a Debuff Purified from her, Mystic opponents gain 25% less Power, Cosmic opponents add Attack Rating per Buff, Tech opponents have weaker Armor Up effects, and Mutant opponents suffer lower Ability Accuracy on Specials."
+  },
+  "rotations": {
+    "short": "Heavy Attacks Slow the opponent for 12 seconds and ignore Unstoppable (removing it and granting her a Passive Fury). She gains Passive Furies with an 11% chance on hits, and Special 1 gives one guaranteed.",
+    "long": "Bait the opponent into Special Attacks to refresh all her personal Fury Passives (non-Skill opponents only); each Fury also raises the opponent's chance to launch a Special by 15%. Special 2 inflicts a strong Petrify that reverses Regeneration and Power Gain, and Special 3 adds a 3.5 second Stun and a Weakness cutting the opponent's Attack by 65%."
+  },
+  "defenseTips": "Her damage spikes when she refreshes stacked Furies off your Special Attacks, so limit them. Her Slow counters Unstoppable and Evade defenders, and Petrify reverses Regeneration and Power Gain. Skill champions give her Class disadvantage, so she cannot refresh Furies or apply Slow. She is immune to Poison.",
+  "notableSynergies": []
+}

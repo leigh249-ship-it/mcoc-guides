@@ -1,0 +1,42 @@
+{
+  "name": "Doctor Doom",
+  "class": "Mystic",
+  "tags": [
+    "#Villain",
+    "#Metal",
+    "#Cabal",
+    "#Offensive: Damage Over Time",
+    "#Defensive: Guard",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Armor Break",
+    "Armor Shatter",
+    "Shock"
+  ],
+  "utility": [
+    "Stagger on Heavy Attacks (Nullifies Buffs gained)",
+    "Shock on Medium Attacks",
+    "Nullify (Aura of Haazareth and Special 1)",
+    "Steals Power (Light Attacks and Special 1)",
+    "Incinerate on Special 2",
+    "2 second Passive Stun on Special 3"
+  ],
+  "suicideRating": "Neutral",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Awakened for Indomitable Will; Shock chance rises with sig level",
+    "summary": "Indomitable Will gives Doom his own Power Gain Buff (20% of max Power over 3 seconds) whenever he Nullifies one, and a chance to Shock an unshocked opponent whenever he Nullifies any Buff, letting him chain a Heavy into another Stagger."
+  },
+  "rotations": {
+    "short": "Land a Heavy Attack to Stagger the opponent, then open with Special 1: it steals Power, Nullifies Buffs and activates the Aura of Haazareth for 6 seconds. While the Aura is up, Specials 1 and 2 are Unblockable and grant no Power, so chain Special 1 into Special 2 for Incinerate damage.",
+    "long": "Special 3 gives a 2 second Passive Stun, a 12 second Aura and up to 2 Fury stacks, which is enough time to start a Light Attack combo that steals Power for another Special 1. Line up his Stagger against champions that trigger Buffs often so those Buffs are Nullified the moment they activate."
+  },
+  "defenseTips": "Armor Break, Armor Shatter and Shock do not work on him. While the Aura is active he becomes Unstoppable and Stun Immune against your last Special 1, Special 2 or Heavy hit, and damage from that hit is capped at 5% of your Attack. Slow and Petrify stop the Aura from triggering. After he lands a Heavy, avoid triggering Buffs because they are Nullified while you are Staggered.",
+  "notableSynergies": [
+    {
+      "partnerId": "mister-fantastic",
+      "effect": "College Rivals: Doctor Doom's Heavy Attacks apply up to 1 Armor Break Debuff for 10 seconds, reducing Armor Rating by 15%."
+    }
+  ]
+}

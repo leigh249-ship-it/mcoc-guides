@@ -1,0 +1,34 @@
+{
+  "name": "Wiccan",
+  "class": "Mystic",
+  "tags": [
+    "#Hero",
+    "#New Avengers",
+    "#Young Avengers",
+    "#Offensive: Damage Over Time",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Reverse Controls",
+    "Armor Break"
+  ],
+  "utility": [
+    "Spells: Shield, Flame, Silence and Arcane Theft",
+    "Shock and Incinerate fuse into Plasma",
+    "Neutralize on Well-Timed Block",
+    "Energy Vulnerability (Special 3)",
+    "Regeneration on Special 1"
+  ],
+  "suicideRating": "Neutral",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Awakened for Spell Mastery",
+    "summary": "Spell Mastery lets his Resistance Up block Unblockable attacks from Cosmic Champions, gives Incinerates a chance (5-50%) not to consume Shocks when creating Plasmas, and turns Shocks into Degeneration against Shock-immune opponents."
+  },
+  "rotations": {
+    "short": "Cast Spells by performing set actions: Shield is dash back and hold block for 1.2 seconds, Flame is Medium, Light, Light, Light, Medium, Silence is Medium then four Lights, and Arcane Theft is a Heavy Attack. Have several Spells active before Special 2, because its Power Efficiency Buff lasts 3 seconds plus 3 per unique Spell.",
+    "long": "Throw Special 2 to apply Shocks, then use repeated Special 1s while Power Efficiency is active to apply Incinerates, which fuse the Shocks into Plasmas. Special 3 applies Energy Vulnerability, boosting all his Energy damage. Casting a Spell that does not exist, or launching a Special, pauses active Spells and Debuffs."
+  },
+  "defenseTips": "Dexing him after you Parry makes your Precision Buff fail and inflicts an Incinerate on you, so be careful parrying him, especially on nodes where the attacker gains Buffs. Concussion or Disorient from a Science champion removes one of his Personal Passives or Debuffs, which stops his Spells. His basic attacks deal Energy damage and he cannot be Armor Broken.",
+  "notableSynergies": []
+}

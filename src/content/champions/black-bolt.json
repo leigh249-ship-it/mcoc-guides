@@ -1,0 +1,38 @@
+{
+  "name": "Black Bolt",
+  "class": "Cosmic",
+  "tags": [
+    "#Hero",
+    "#Illuminati",
+    "#Inhuman",
+    "#Inhuman Royal Family",
+    "#Offensive: Raw Damage",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Poison"
+  ],
+  "utility": [
+    "Armor Break on Specials (stacks)",
+    "True Damage (Special 1 and Special 3)",
+    "Stun on every Special (up to 4.5 seconds)",
+    "Fury and Cruelty Buffs from Critical Hits"
+  ],
+  "suicideRating": "Unfriendly",
+  "awakening": {
+    "needed": "Required",
+    "sigLevel": "Awakened required for any Fury and Cruelty Buffs",
+    "summary": "Provocation is the only way Black Bolt gains his Fury and Cruelty Buffs: being hit by a Critical Hit can grant a permanent Cruelty or Fury, and landing a Critical Hit grants a temporary one for 6.5 seconds. Without the Awakened ability he loses most of his damage potential."
+  },
+  "rotations": {
+    "short": "Land Critical Hits to gain Fury and Cruelty Buffs. His Specials each stun and can Armor Break, and Specials 1 and 3 deal True Damage that ignores Armor.",
+    "long": "Pair him with Medusa (and Hit-Monkey) so his Buffs become permanent and ramp up through the fight without being lost on a dropped combo. Special 2 can stack up to three Armor Breaks, and Special 3 is a 90% chance for a 4.5 second Stun when you need to get out of a bad spot."
+  },
+  "defenseTips": "Nullify and Buff-removing nodes like Buffet take away his Cruelty and Fury, and Critical Resistance stops him from earning them. His True Damage ignores Armor, so Armor-heavy defenders do not help. Mystic champions are the natural class counter.",
+  "notableSynergies": [
+    {
+      "partnerId": "medusa",
+      "effect": "Inhuman Royal Family: Black Bolt's Provocation generates permanent Buffs instead of temporary ones, Medusa gains 40% Fury potency, and Medusa, Black Bolt and Karnak together gain +25% Attack Rating."
+    }
+  ]
+}

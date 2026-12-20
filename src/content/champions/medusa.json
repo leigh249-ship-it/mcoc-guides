@@ -1,0 +1,40 @@
+{
+  "name": "Medusa",
+  "class": "Cosmic",
+  "tags": [
+    "#Hero",
+    "#Inhuman",
+    "#Inhuman Royal Family",
+    "#A-Force",
+    "#Offensive: Burst",
+    "#Size: S"
+  ],
+  "immunities": [
+    "Poison"
+  ],
+  "utility": [
+    "Armor Break (Medium Attacks and Special 1)",
+    "Armor Shatter (6+ Armor Breaks or Special 3)",
+    "Bleed (Special 2 and while Armor Shattered)",
+    "4 second Stun (Special 2 final hit)",
+    "Up to 6 personal Fury Buffs",
+    "True Accuracy"
+  ],
+  "suicideRating": "Friendly",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Awakened for Living Strands",
+    "summary": "Living Strands gives a 15-100% chance, while she has 3 or more personal Furies, to Auto-Block a double hit and remove Stuns. She also gains a True Accuracy Buff whenever she inflicts Armor Shattered or gains a Fervor Buff."
+  },
+  "rotations": {
+    "short": "Medium attacks apply Armor Break and she gains a Fury Buff every 3 seconds, up to 6. Use Special 1 after a Medium-Medium combo to reach Armor Shattered, after which her Light and Heavy Attacks have a 50% chance to inflict an indefinite Bleed.",
+    "long": "Keep Armor Shattered active. Special 3 inflicts Armor Shattered, and throwing it while the opponent is already Shattered refreshes it and grants Fervor, which makes her Bleeds guaranteed. Special 2 applies Bleeds and a 4 second Stun on the last hit."
+  },
+  "defenseTips": "Her Armor Breaks and Bleeds are Debuffs, so champions that shrug Debuffs or punish Armor Break (Dragon Man) blunt her. She gains many Buffs, so opponents that punish Buffs are strong. Be aware her Auto-Block can negate double hits once she has 3 Furies, and that robots lose Combat Power Rate, Ability Power Rate and Ability Accuracy against her Armor Shattered.",
+  "notableSynergies": [
+    {
+      "partnerId": "black-bolt",
+      "effect": "Inhuman Royal Family: Medusa gains 40% increased Fury Buff potency, and Black Bolt's Provocation generates permanent Buffs instead of temporary ones."
+    }
+  ]
+}

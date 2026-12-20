@@ -1,0 +1,34 @@
+{
+  "name": "Cosmic Ghost Rider",
+  "class": "Cosmic",
+  "tags": [
+    "#Hero",
+    "#Metal",
+    "#Dimensional Being",
+    "#Offensive: Burst",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Bleed",
+    "Incinerate"
+  ],
+  "utility": [
+    "Armor Break (Special 2, and Judgments converting)",
+    "Incinerate (Special 1)",
+    "Power Lock after 5 Judgments",
+    "Armor Break on #Villain opponents at fight start",
+    "Controllable Buffs: Armor Up, Fury, Precision, Cruelty, Power Gain, Unblockable, Vigilance, Aptitude"
+  ],
+  "suicideRating": "Friendly",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Awakened for Damnation (Cosmic Vengeance)",
+    "summary": "Cosmic Vengeance upgrades the Power Lock he applies at 5 Judgments into a Damnation Debuff that deals damage over 6 seconds and also Power Locks, Heal Blocks and Fate Seals the opponent, unaffected by Ability Accuracy changes."
+  },
+  "rotations": {
+    "short": "Trigger his Buffs to place Judgments: Armor Up when struck, Vigilance by finishing a 5-hit combo with a Medium, Power Gain by finishing one with a Light, Aptitude when charging a Heavy, and Cruelty, Unblockable, Precision and Fury from Specials 1 to 3. At 5 Judgments the opponent is Power Locked, then every Judgment converts into an Armor Break.",
+    "long": "Control the order of his Buffs. Trigger Aptitude first so it boosts the potency of Armor Up, Fury, Cruelty and Precision by 50%, and save Power Gain for when it is worth the most. Quest Buffs and synergy Buffs also place Judgments. Special 2 plus the converted Armor Breaks drive his damage. Avoid Nullify and Fate Seal, which wipes his Judgments."
+  },
+  "defenseTips": "Stop his Buffs, because each one places a Judgment that lengthens his Buffs. Fate Seal removes all his Judgments and stops new ones until it ends. Respect the Unblockable on his Special 1 until that Judgment is placed. With his Signature Ability, letting him reach 5 Judgments inflicts the much more dangerous Damnation Debuff. He is fully immune to Bleed and Incinerate.",
+  "notableSynergies": []
+}
