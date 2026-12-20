@@ -18,8 +18,6 @@
     "A Heavy Attack that knocks them into the wall refreshes all Trick Arrow effects and inflicts Crush; her Heavy also inflicts Tracking",
     "Special 1 (Back Up So I Can Hit You): the final hit is a Trick Arrow. Special 2 (Stand Right… There): a Trick Arrow through Block and a 3.5 second Passive Stun. Special 3 (Watch This!): Cruelty, and Precision on a Perfect Release"
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

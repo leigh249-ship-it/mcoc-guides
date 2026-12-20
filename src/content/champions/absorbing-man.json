@@ -26,8 +26,6 @@
     "Special 2 (Magma Spin): Magma Form for 18 seconds with Incinerate, Coldsnap and Frostbite immunity, +Energy Resistance, Energy Damage bursts; Refined, contact inflicts an Incinerate",
     "Special 3 (Forbidden Fruit): an indefinite Cruelty Passive (a second if a Refined Form is active, max 5), then activates the latest Form Refined and pauses it for 15 seconds with bonus Critical Rating"
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

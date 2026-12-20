@@ -24,8 +24,6 @@
     "Special 1: Shock and removes Infections to Power Drain. Special 2: two Armor Breaks and refreshes an Infection",
     "Special 3: Power Burn and regenerates Health for each Infection"
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

@@ -21,8 +21,6 @@
     "Necrosword Attacks (Light and Special 2) pause Corruption for 1.25 seconds and inflict instant Bleeds while the opponent is Corrupted",
     "Special 1 (Swarm): an Encroaching Corruption for 10 seconds that becomes Corruption for 10 seconds. Special 2 (Cull): 10 Armor Breaks. Special 3 (Rend): Corruption for 25 seconds"
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

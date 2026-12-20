@@ -20,8 +20,6 @@
     "Special 2: Unblockable while Glaive's Immunity is active, and drains 20% of an opponent at max Power",
     "Special 3: bonus Attack with a Glaive charge, doubled below 10% Health"
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

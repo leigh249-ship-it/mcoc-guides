@@ -16,8 +16,6 @@
     "Special 2: Armor Break for each Fury active (10 seconds)",
     "Special 3: bonus Physical Damage up to 7% of the target's missing Health, maxed at 5 Furies"
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

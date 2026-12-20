@@ -23,8 +23,6 @@
     "Special 1: Bleed (extra Bleed if the opponent is Armor Broken)",
     "Special 2: Armor Break, re-applied each time he gains Prowess"
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

@@ -20,8 +20,6 @@
     "Special 2: 3 second Stun on the final hit",
     "Special 3: Precision Buff for 45 seconds"
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

@@ -19,8 +19,6 @@
     "Heavy Attacks or hits against the wall inflict Slow and reduce Regeneration (Signature Ability)",
     "Special 1: burst of Physical Damage. Special 2: Sunder. Special 3: 4 second Stun with -100% opponent Combat Power Rate"
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

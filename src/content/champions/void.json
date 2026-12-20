@@ -18,8 +18,6 @@
     "Special 2 (Abyssal Glimpse) inflicts 2 Dark Stings lasting 12 seconds; activating a Special Attack while Dark Stung applies a 20-second 25% Weakness or a 20-second Degeneration Debuff (X Direct Damage) per Sting.",
     "Special 3 (Conquer the Void) grants a passive Fury based on unique Debuff types active on the opponent: +20% (1–2), +50% (3–4), or +250% (5+)."
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

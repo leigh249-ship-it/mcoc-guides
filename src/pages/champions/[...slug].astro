@@ -159,12 +159,14 @@ const categoryColors: Record<Backlink['category'], string> = {
     </header>
 
     <section class="grid sm:grid-cols-3 gap-4 bg-zinc-900/60 border border-zinc-800 rounded-xl p-5 text-sm">
-      <div>
-        <span class="text-zinc-400 block">Suicide Masteries</span>
-        <strong class={champ.suicideRating === 'Friendly' ? 'text-emerald-400' : champ.suicideRating === 'Unfriendly' ? 'text-red-400' : 'text-amber-300'}>
-          {champ.suicideRating}
-        </strong>
-      </div>
+      {champ.suicideRating && (
+        <div>
+          <span class="text-zinc-400 block">Suicide Masteries</span>
+          <strong class={champ.suicideRating === 'Friendly' ? 'text-emerald-400' : champ.suicideRating === 'Unfriendly' ? 'text-red-400' : 'text-amber-300'}>
+            {champ.suicideRating}
+          </strong>
+        </div>
+      )}
       <div>
         <span class="text-zinc-400 block">Awakening</span>
         <strong>{champ.awakening.needed} ({champ.awakening.sigLevel})</strong>

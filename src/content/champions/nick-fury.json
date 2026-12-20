@@ -19,8 +19,6 @@
     "Special 1: Disorient (-50% Block Proficiency, -70% Defensive Ability Accuracy) and 4 charges",
     "Special 2: up to 4 Bleeds and a Stun (50% plus 10% per charge)"
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

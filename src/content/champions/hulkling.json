@@ -26,8 +26,6 @@
     "Special 2 (Sky Drop): a Fury Buff, and a second if Unblockable",
     "Special 3 (By the Power of Excelsior): pauses 2 Bulwark Buffs for the rest of the fight (then Aptitude, then Pierce), or refills Shapeshift Charges"
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

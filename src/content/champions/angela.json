@@ -17,8 +17,6 @@
     "Special 2 (Blades of Ichor) grants a +X Armor Up Buff for 5 seconds, or 20 seconds if Angela already has an active Armor Up Buff.",
     "Special 3 (Martial Mastery) grants a 60% Aptitude Buff for 5 seconds (30 seconds if she already has an Aptitude Buff) and increases Attack Rating by +X for each Buff active on her during the attack."
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

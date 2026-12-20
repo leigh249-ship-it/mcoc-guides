@@ -20,8 +20,6 @@
     "Heavy Attacks inflict Bleed and refresh his personal Weakness, Poison, Concussion and Degeneration",
     "Horseman of Apocalypse: spends 4 Genetic Code to turn the next Mutant teammate into a Horseman for the quest"
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

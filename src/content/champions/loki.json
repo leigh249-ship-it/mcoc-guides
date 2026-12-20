@@ -19,8 +19,6 @@
     "Special 3: Curses the opponent and lets him steal Buffs for 10.5 seconds",
     "Ascendant (Signature Ability): generates 1 bar of Power while he is below 1 bar"
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

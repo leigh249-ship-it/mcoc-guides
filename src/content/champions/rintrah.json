@@ -19,8 +19,6 @@
     "Rooted: Passive Unstoppable, Taunt on the opponent, and extra Energy and Critical Resistance per charge",
     "Special 1: charges and a Fury. Special 2: bonus Attack per Rupture. Special 3: regenerates Health per charge and pushes the opponent to the wall"
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

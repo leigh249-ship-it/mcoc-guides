@@ -21,8 +21,6 @@
     "Nova Form: Nova Flames reduce Block Proficiency by 100% and inflict Power Sting",
     "His basic attacks deal Energy Damage"
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

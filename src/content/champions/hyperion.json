@@ -19,8 +19,6 @@
     "Special 2: 60% chance to Stun for 4 seconds, and an Armor Break that removes an Armor Up",
     "Special 3: gains up to 3 Cosmic Charges, or a Cosmic Overcharge at 3 charges"
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

@@ -18,8 +18,6 @@
     "Light Attacks inflict Suppression; the first hit of a Heavy inflicts Stagger",
     "Special 1: Debilitate and Weakness. Special 2: Physical Vulnerability. Special 3: triggers Haymakers and inflicts ten different Debuffs"
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

@@ -24,8 +24,6 @@
     "Special 1: if the opponent has an Armor Break, the final hit Stuns for 1.8 seconds and deals burst damage",
     "Special 2: a short 8 second Fury. Special 3: a 30 second Fury and 4 Shocks. Both Furies can be active together"
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

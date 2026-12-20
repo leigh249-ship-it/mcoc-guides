@@ -18,8 +18,6 @@
     "Special 1: 20% chance of Bleed. Special 2: 50% chance of Bleed",
     "Special 3: Poison, Bleed and a 5 second Stun, all at 100%"
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

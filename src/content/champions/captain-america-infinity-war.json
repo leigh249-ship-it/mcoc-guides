@@ -17,8 +17,6 @@
     "Special 2 (Kinetic Discharge) inflicts a 1-second Stun Debuff and grants +X Attack and +0.5 seconds Stun Duration per Kinetic Potential charge (all Specials consume all Kinetic Potential afterward).",
     "Special 3 (Lead from the Front) grants +X Attack per different Class on Cap's team (up to 2) if Kinetically Charged, plus 1 Non-Consumable Kinetic Potential charge lasting 30 seconds (allowing an effective 6 charges)."
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

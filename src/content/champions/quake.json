@@ -17,8 +17,6 @@
     "Special 2 (Propulsion Pulse) adds 3 points to the Aftershock Scale and has a 100% chance to inflict a 5-second 100% Concussion.",
     "Special 3 (Epicenter) adds 6 points to the Aftershock Scale and has a 100% chance to Stun for 3 seconds."
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

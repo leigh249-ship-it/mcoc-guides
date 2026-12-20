@@ -14,8 +14,6 @@
     "Heavy Attacks Nullify 1 Cruelty, Fury and Precision Buff",
     "Concentration (Signature Ability): 21% chance to reduce Armor Rating for 14 seconds; the effect is lost if incoming attacks break his concentration"
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

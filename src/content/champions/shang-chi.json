@@ -16,8 +16,6 @@
     "Special 2 (Wushu Barrage) consists of Guaranteed Critical Hits, consumes all Chi Charges for +X Attack Rating per hit per Charge, and readies all Unreadied Wushu Strikes.",
     "Special 3 (Total Focus) permanently grants +X Critical Damage Rating for the rest of the fight and grants 4 Chi Charges."
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

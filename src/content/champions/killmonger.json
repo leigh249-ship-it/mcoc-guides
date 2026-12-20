@@ -19,8 +19,6 @@
     "Special 2: 3 Indestructible Charges (max 4)",
     "Special 3: once per fight, a Bleed stack for every Bleed inflicted so far (needs 15+, max 50)"
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

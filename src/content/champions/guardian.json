@@ -19,8 +19,6 @@
     "Special 2 (Electromagnetic Beam) cannot be Evaded by Mutants, consumes all Force Field Charges for +X Attack per Charge, and at 3+ Charges consumes 1 Armor Up Buff to inflict a 3-second Shock Debuff dealing X Energy Damage.",
     "Special 3 (Striking Oil) grants 6 indefinite Force Field Charges on activation and inflicts a 20-second Shock Debuff dealing X Energy Damage."
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

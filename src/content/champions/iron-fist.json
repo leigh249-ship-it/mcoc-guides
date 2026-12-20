@@ -15,8 +15,6 @@
     "Heavy Attacks Nullify 1 Cruelty, Fury and Precision Buff",
     "Focus (Signature Ability): 21% chance on all attacks to reduce Armor Rating, stacking with each activation"
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Low Signature Ability level still reaches nearly top damage",

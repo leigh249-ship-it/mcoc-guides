@@ -19,8 +19,6 @@
     "Blessings of the Eagle (max 3 each): Wisdom blocks Unblockable attacks from non-Science Champions, Justice raises her damaging effects by 10%, Power shifts Ability Power Rate to her",
     "Special 1: may Nullify Buffs and inflicts an Incinerate for each. Special 2: Soul Barb. Special 3: a stack of every Blessing and Degeneration"
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

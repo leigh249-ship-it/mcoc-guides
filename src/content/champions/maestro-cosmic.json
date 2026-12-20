@@ -21,8 +21,6 @@
     "Superior Rage at 40 Neutronium: bonus Attack, and his Buffs become Passives; Neutronium drains each second",
     "Special 1: bursts of Energy Damage per Fury. Special 2: Furies per ISO-8 Buff. Special 3: 20 Neutronium, and a 4 second Stun during Superior Rage"
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

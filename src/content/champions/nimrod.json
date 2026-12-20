@@ -24,8 +24,6 @@
     "Special 3: Self-Repair (TITAN) and burst damage based on missing Health (BLITZ)",
     "As a defender, filling a Power bar inflicts a 1.5 second Special Lock"
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

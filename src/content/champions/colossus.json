@@ -25,8 +25,6 @@
     "Special 2 (Piotr's Powerful Pummelling) is Unblockable and gives a 50% chance per Armor Up Buff to gain another 15-second Armor Up Buff that can exceed the Max Stack limit.",
     "Special 3 (Utterly Unbreakable) inflicts an indefinite Passive Fatigue (-X Critical Rating) and activates Organic Steel, increasing damage reduced by Armor and Resistances by 2% per Armor Up Buff and making Colossus Unstoppable while Blocking."
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

@@ -22,8 +22,6 @@
     "Special 2 (Nano-punch): while Power Detonation is active each hit inflicts an instant Disintegration, gaining +100% potency per Disintegration already on the opponent",
     "Special 3 (Nano-ant Swarm): 10 Nano-Armor Up Buffs and a 15% Disintegration for 60 seconds"
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

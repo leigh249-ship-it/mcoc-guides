@@ -25,8 +25,6 @@
     "Special 2 (Attack Routine 11010100) makes the Function (Cauterize) attack bonus linger for 10 seconds after the Special ends and doubles any Function (Damage) Debuffs triggered during the attack.",
     "Special 3 (Eradication) inflicts a 3.5-second Stun Debuff and Power Burns 2 bars of Power, dealing direct damage proportional to Power drained."
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

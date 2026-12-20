@@ -79,7 +79,7 @@ const classColors: Record<string, string> = {
             data-class={c.class}
             data-immunities={immBlob}
             data-utility={utilBlob}
-            data-suicide={c.suicideRating}
+            data-suicide={c.suicideRating ?? ''}
             class="block rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-blue-500/50 transition space-y-3"
           >
             <div class="flex items-start justify-between gap-2">

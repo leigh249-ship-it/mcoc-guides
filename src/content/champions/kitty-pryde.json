@@ -20,8 +20,6 @@
     "Special 2: bursts of Physical Damage, and Unblockable with 10+ Prowess",
     "Special 3: Incinerate for 30 seconds, then Phasing"
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

@@ -20,8 +20,6 @@
     "Special 2 (Ultra-violent Radiation) expends up to 15 Solar Charges on the final hit and grants a Prowess effect increasing Special Attack damage by 200% per stack of Flare State.",
     "Special 3 (SPF 10,000) restores Sunspot to maximum Solar Charges and inflicts 1 Incinerate Debuff (X Energy Damage over 12 seconds) for every 20 Solar Charges recovered."
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

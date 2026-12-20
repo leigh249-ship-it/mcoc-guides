@@ -17,8 +17,6 @@
     "Special 3: 70% chance to Stun for 3.5 seconds",
     "Subtlety (Signature Ability): reduces the chance of triggering the opponent's abilities (more against Science, less against Mutants)"
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",

@@ -85,7 +85,7 @@ const champions = defineCollection({
     tags: z.array(z.string()).default([]),
     immunities: z.array(z.string()).default([]),
     utility: z.array(z.string()).default([]),
-    suicideRating: z.enum(['Friendly', 'Neutral', 'Unfriendly']),
+    suicideRating: z.enum(['Friendly', 'Neutral', 'Unfriendly']).optional(),
     suicideNotes: z.string().optional(),
     awakening: z.object({
       needed: z.enum(['Not Needed', 'Nice to Have', 'Required']),
