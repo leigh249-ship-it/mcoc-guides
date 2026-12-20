@@ -1,0 +1,23 @@
+{
+  "name": "Anti-Venomoid (Skill)",
+  "class": "Skill",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Recruit",
+    "#Symbiote"
+  ],
+  "immunities": [
+    "Anti-Venomoid is Immune to Incinerate and Poison"
+  ],
+  "utility": [
+    "Abilities: Always Active: Reduce the Defensive Ability Accuracy of #Spider-Verse Heroes and #Symbiotes, excluding Anti-Venom, by 25%. Anti-Venomoid is Immune to Incinerate and Poison. When the Opponent inflicts a Debuff or fails to inflict a Debuff due to reduced Ability Accuracy, gain a non-stacking Guaranteed Critical Passive for 5 seconds, paused while the Opponent is Stunned and during their Special Attacks. While the Opponent is suffering from a Stun Debuff, gain +147.83 Critical Damage Rating.",
+    "Special 1 (Spinnin' Groin Punch): On activation, for each Bar of Power spent, inflict a 25% Tranquilize Debuff for 15 seconds, paused during either Champion's Special Attack. On activation, gain a +57 Fury Passive for 10 seconds plus 5 seconds per Bar of Power spent. The final hit of the Special Attack has a 50% chance per Bar of Power spent to inflict a Stun Debuff for 3 seconds. A fancy way to punch someone where it counts.",
+    "Special 2 (High Pressure): On activation, for each Bar of Power spent, inflict a 25% Tranquilize Debuff for 15 seconds, paused during either Champion's Special Attack. On activation, gain a +57 Fury Passive for 10 seconds plus 5 seconds per Bar of Power spent. The final hit of the Special Attack has a 50% chance per Bar of Power spent to inflict a Stun Debuff for 3 seconds. Anti-Venomoid delivers a devastating series of punches and kicks."
+  ],
+  "awakening": {
+    "summary": "Anti-Symbiosis - Always Active: Increase the potency of the Critical Damage Rating bonus by 5 - 33%."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Skill Anti-Symbiote (Anti-Venomoid (Cosmic), Anti-Venomoid (Mutant), Anti-Venomoid (Mystic), Anti-Venomoid (Science), Anti-Venomoid (Tech)) — Synergy Champions: The Opponent's non-Damaging Debuff Ability Accuracy is reduced by 5%. | Spawns (Anti-Venom) — All Anti-Venomoids: Start each fight with 1 Bar of Power. || Incoming: Cosmic Anti-Symbiote (Anti-Venomoid (Cosmic)) — Synergy Champions: The Opponent's Armor Up potency is reduced by 5%. | Mutant Anti-Symbiote (Anti-Venomoid (Mutant)) — Synergy Champions: Reduce the Opponent's Attack Rating during Light Attacks by 5%. | Mystic Anti-Symbiote (Anti-Venomoid (Mystic)) — Synergy Champions: The Opponent's Buff Ability Accuracy is reduced by 5%. | Science Anti-Symbiote (Anti-Venomoid (Science)) — Synergy Champions: The Opponent's Ability Accuracy during Special Attacks is reduced by 5%. | Tech Anti-Symbiote (Anti-Venomoid (Tech)) — Synergy Champions: The Opponent's Prowess potency is reduced by 5%.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Anti-Venomoid_(Skill)"
+}

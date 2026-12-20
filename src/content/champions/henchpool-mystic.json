@@ -1,0 +1,22 @@
+{
+  "name": "Henchpool (Mystic)",
+  "class": "Mystic",
+  "tags": [
+    "#Control: Counter",
+    "#Rising Power",
+    "#Size: M",
+    "#Villain"
+  ],
+  "immunities": [],
+  "utility": [
+    "Abilities: Always Active: Generates 3.33% of a Bar of Power every 0.5 seconds. On Opponent Buff Activation: 20% Potency Fury, Precision, Cruelty, Armor Up, and Physical Resistance. Regeneration grants X Health. All Buffs last 10 seconds. 80% chance to Nullify the Opponent's Fury, Armor Up, Regeneration, Cruelty, Precision or Physical Resistance Buffs. When one of those Buffs is Nullified, gain the same Buff with the listed Potency and Duration.",
+    "Special 1 (Fracture): Expands their magnetic grasp deep under the arena, impaling their Opponent with metal from below.",
+    "Special 2 (Faltinian Triplicate): Orchestrate three Flames of the Faltines in a fiery symphony."
+  ],
+  "awakening": {
+    "summary": "Life Leech - Always Active: When a personal Buff activates, also Passively gain 70.5 - 281.72 Health."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Mystic Henchemony (Deadpooloid) — All Champions: +90 Energy Resistance. || Incoming: Cosmic Henchemony (Deadpooloid) — All Champions: +4% base Attack Rating. | Mutant Henchemony (Deadpooloid) — All Champions: +7% Special Attack Damage. | Science Henchemony (Deadpooloid) — All Champions: +90 Physical Resistance. | Skill Henchemony (Deadpooloid) — All Champions: +90 Critical Rating. | Tech Henchemony (Deadpooloid) — All Champions: +90 Armor.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Henchpool_(Mystic)"
+}

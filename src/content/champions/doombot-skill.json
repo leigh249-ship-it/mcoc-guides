@@ -1,0 +1,24 @@
+{
+  "name": "Doombot (Skill)",
+  "class": "Skill",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Villain",
+    "#Metal",
+    "#Robot",
+    "#Size: M",
+    "#Recruit"
+  ],
+  "immunities": [],
+  "utility": [
+    "Abilities: Class Advantage++: When fighting with Class Advantage, Doombots gain the following: 40% increased Ability Accuracy. +425 Block Penetration. At the start of the fight, rapidly generate 50% of a Bar of Power. Always Active: Doombot starts each fight with an indefinite 40% Endurance Passive, and an indefinite Combo Shield Passive. For each hit in its Combo Meter, Doombot gains +0.71 Attack Rating. Max: 400 Combo. Basic Attacks: Basic Attacks benefit from Passive True Focus and gain +1133.33 Critical Rating.",
+    "Special 1 (Aethereal Shredder): Doombot unleashes rapid lightning strikes to rip through the Opponent. Each hit has a 33% chance to inflict a Bleed Debuff dealing 92.3 Direct Damage over 7 seconds.",
+    "Special 2 (Martial Mastery): Advanced martial arts algorithms allow Doombot to strike with unparalleled finesse. Each hit inflicts a Bleed Debuff dealing 106.5 Direct Damage over 6 seconds."
+  ],
+  "awakening": {
+    "summary": "Deftness Protocol - Always Active: The Opponent passively suffers -5 - 50% Defensive Ability Accuracy. Whenever a Debuff on Doombot ends for any reason, it gains 5 Hits in its Combo Meter."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Skilled Sin (Doombot (Cosmic), Doombot (Mutant), Doombot (Mystic), Doombot (Science), Doombot (Tech)) — All Champions: +90 Critical Rating. | Legion of Doom (Doctor Doom) — All Doombots: Start each fight with an indefinite Heavy Proficiency Passive, increasing Attack Rating by +15% during Heavy Attacks. || Incoming: Cosmic Corruption (Doombot (Cosmic)) — All Champions: +4% Attack Rating. | Mutated Malice (Doombot (Mutant)) — All Champions: +5% Special Damage. | Mystic Malevolence (Doombot (Mystic)) — All Champions: +90 Energy Resistance. | Scientific Spite (Doombot (Science)) — All Champions: +90 Physical Resistance. | Technical Tyranny (Doombot (Tech)) — All Champions: +90 Armor Rating.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Doombot_(Skill)"
+}

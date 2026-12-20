@@ -1,0 +1,26 @@
+{
+  "name": "Doombot (Science)",
+  "class": "Science",
+  "tags": [
+    "#Defensive: Tank",
+    "#Villain",
+    "#Metal",
+    "#Robot",
+    "#Size: M",
+    "#Recruit"
+  ],
+  "immunities": [
+    "Doombot is Immune to all Poison, Nullify, Fate Seal, and Stagger effects"
+  ],
+  "utility": [
+    "Abilities: Class Advantage++: When fighting with Class Advantage, Doombots gain the following: 40% increased Ability Accuracy. +425 Block Penetration. At the start of the fight, rapidly generate 50% of a Bar of Power. Always Active: Doombot is Immune to all Poison, Nullify, Fate Seal, and Stagger effects. Debuffs: When either Champion lands a non-Critical Hit, Doombot has a 20% chance to inflict one of the following non-stacking Debuffs for 14 seconds. Slow. Weakness, reducing Attack Rating by 20%. Fatigue, reducing Critical Rating by 566.67. Vulnerability, reducing Physical and Energy Resistance by 300. Opponent Activates a Special Attack: Gain a Fury Passive, granting +13 Attack Rating for 30 seconds.",
+    "Special 1 (Static Shock): All personal Debuffs are Paused during Doombot's Special Attack. The final hit inflicts a Stun Debuff for 4 seconds. Cooldown: 20 seconds. Doombot expels excess power at the Opponent.",
+    "Special 2 (Crush Your Enemies): All personal Debuffs are Paused during Doombot's Special Attack. The final hit inflicts a Stun Debuff for 4 seconds. Cooldown: 20 seconds. The raw strength of a Doombot upends the very earth."
+  ],
+  "awakening": {
+    "summary": "Petrifying Protocol - Special Attacks: Activating a Special Attack inflicts a 10 - 35% Petrify Debuff for 20 seconds. Max stacks: 3."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Scientific Spite (Doombot (Cosmic), Doombot (Mutant), Doombot (Mystic), Doombot (Skill), Doombot (Tech)) — All Champions: +90 Physical Resistance. | Legion of Doom (Doctor Doom) — All Doombots: Start each fight with an indefinite Heavy Proficiency Passive, increasing Attack Rating by +15% during Heavy Attacks. || Incoming: Cosmic Corruption (Doombot (Cosmic)) — All Champions: +4% Attack Rating. | Mutated Malice (Doombot (Mutant)) — All Champions: +5% Special Damage. | Mystic Malevolence (Doombot (Mystic)) — All Champions: +90 Energy Resistance. | Skilled Sin (Doombot (Skill)) — All Champions: +90 Critical Rating. | Technical Tyranny (Doombot (Tech)) — All Champions: +90 Armor Rating.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Doombot_(Science)"
+}

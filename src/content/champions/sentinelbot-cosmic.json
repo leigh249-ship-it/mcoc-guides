@@ -1,0 +1,26 @@
+{
+  "name": "Sentinelbot (Cosmic)",
+  "class": "Cosmic",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Villain",
+    "#Metal",
+    "#Robot",
+    "#Size: XL",
+    "#Recruit"
+  ],
+  "immunities": [
+    "Advanced robotics provides Immunity to Bleed and Poison"
+  ],
+  "utility": [
+    "Abilities: Sentinelbot Hardware: Advanced robotics provides Immunity to Bleed and Poison. Sentinelbot starts each fight with an indefinite 10% Reverb Buff. Analysis Charges - Max: 50: When the Opponent performs the same action consecutively, Sentinelbot gains 1 Analysis Charge, or 2 with Class Advantage. Actions include Light Attacks, Medium Attacks, Heavy Attacks, Dodging, and Blocking an attack. At 10 or more Analysis Charges, personal Abilities can trigger through Block. At max Analysis Charges, Special Attacks are Passively Unblockable. Hunter of Armor: When the Opponent gains an Armor Up effect, Sentinelbot gains a +X Pierce Buff for 20 seconds. Max stacks: 10.",
+    "Special 1 (Crimson Sweep): A focused laser probes defenses, gathering data while debilitating the target. Each hit inflicts a X Armor Break Debuff for 20 seconds. Any Analysis Charges gained during this Special Attack are doubled.",
+    "Special 2 (Caustic Rounds): Fire a salvo of custom explosives, optimized for the Sentinelbot's primary target. Each hit inflicts a Corrosion Passive dealing X Direct Damage per Analysis Charge over 10 seconds."
+  ],
+  "awakening": {
+    "summary": "Adaptive Matrix - Always Active: When not fighting at Class Disadvantage, Sentinelbot's Attack Rating is increased by 0.1% - 0.5% per Analysis Charge, and the Opponent's is lowered by the same percentage."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Data Share: A-Move (Sentinelbot (Mutant), Sentinelbot (Mystic), Sentinelbot (Science), Sentinelbot (Skill), Sentinelbot (Tech)) — All Champions: +4% Attack Rating. | We Are Sentinel (Sentinel) — Sentinel: Enter the first fight ina quest with +1 spare Sentinel bot. All Sentinelbots: +10 max Analysis Charges. || Incoming: Data Share: Off-Meta (Sentinelbot (Mutant)) — All Champions: +5% Special Damage. | Data Share: ECO (Sentinelbot (Mystic)) — All Champions: +90 Energy Resistance. | Data Share: Rush (Sentinelbot (Science)) — All Champions: +90 Physical Resistance. | Data Share: APM (Sentinelbot (Skill)) — All Champions: +90 Critical Rating. | Data Share: Macro (Sentinelbot (Tech)) — All Champions: +90 Armor Rating.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Sentinelbot_(Cosmic)"
+}

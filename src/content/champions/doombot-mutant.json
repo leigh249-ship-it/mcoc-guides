@@ -1,0 +1,26 @@
+{
+  "name": "Doombot (Mutant)",
+  "class": "Mutant",
+  "tags": [
+    "#Offensive: Burst",
+    "#Villain",
+    "#Metal",
+    "#Robot",
+    "#Size: M",
+    "#Recruit"
+  ],
+  "immunities": [
+    "Doombot is immune to all Bleed effects, and its Defensive Ability Accuracy cannot be reduced"
+  ],
+  "utility": [
+    "Abilities: Class Advantage++: When fighting with Class Advantage, Doombots gain the following: 40% increased Ability Accuracy. +425 Block Penetration. At the start of the fight, rapidly generate 50% of a Bar of Power. Always Active: Doombot is immune to all Bleed effects, and its Defensive Ability Accuracy cannot be reduced. Whenever a Bleed is prevented by Immunity, Doombot has a 75% chance to gain a non-stacking Regeneration Buff healing up to 6% of Base Health based on stored Power over 8 seconds. Critical Hits: Incoming Critical Hits suffer -25% Attack Rating. When either Champion lands a Critical Hit, Doombot has a 75% chance to gain a +35% Prowess Passive for 20 seconds.",
+    "Special 1 (The Iceman Cometh): On activation, Doombot gains a 20% Power Efficiency Passive for 4 seconds. A unique makeup allows Doombot to project pure frost.",
+    "Special 2 (Uncanny Beam Cannon): On activation, Doombot gains a 20% Power Efficiency Passive for 4 seconds. Doombot blasts the Opponent with uncanny energies."
+  ],
+  "awakening": {
+    "summary": "Unblockable Protocol - Special Attacks: Doombot's Special Attacks have a 10 - 75% chance to be passively Unblockable."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Mutated Malice (Doombot (Cosmic), Doombot (Mystic), Doombot (Science), Doombot (Skill), Doombot (Tech)) — All Champions: +5% Special Damage. | Legion of Doom (Doctor Doom) — All Doombots: Start each fight with an indefinite Heavy Proficiency Passive, increasing Attack Rating by +15% during Heavy Attacks. || Incoming: Cosmic Corruption (Doombot (Cosmic)) — All Champions: +4% Attack Rating. | Mystic Malevolence (Doombot (Mystic)) — All Champions: +90 Energy Resistance. | Scientific Spite (Doombot (Science)) — All Champions: +90 Physical Resistance. | Skilled Sin (Doombot (Skill)) — All Champions: +90 Critical Rating. | Technical Tyranny (Doombot (Tech)) — All Champions: +90 Armor Rating.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Doombot_(Mutant)"
+}

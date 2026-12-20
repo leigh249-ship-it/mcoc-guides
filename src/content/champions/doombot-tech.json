@@ -1,0 +1,26 @@
+{
+  "name": "Doombot (Tech)",
+  "class": "Tech",
+  "tags": [
+    "#Control: Denial",
+    "#Villain",
+    "#Metal",
+    "#Robot",
+    "#Size: M",
+    "#Recruit"
+  ],
+  "immunities": [
+    "Doombot is Immune to all Poison and Bleed effects"
+  ],
+  "utility": [
+    "Abilities: Class Advantage++: When fighting with Class Advantage, Doombots gain the following: 40% increased Ability Accuracy. +425 Block Penetration. At the start of the fight, rapidly generate 50% of a Bar of Power. Always Active: Doombot is Immune to all Poison and Bleed effects. Start each fight with an indefinite Armor Up Buff, increasing Armor Rating by +1133.33. If this Buff is lost, it restores itself after 9 seconds. When Struck: If the opponent has 2 or fewer Buffs, Doombot has a 10% chance to inflict a non-stacking Shock Debuff dealing 32.5 Energy Damage over 8 seconds. Opponent Activates a Special Attack: The Opponent passively suffers 50% reduced Offensive Ability Accuracy during their Special Attacks.",
+    "Special 1 (Proto Helix Beam): Beam attacks Power Drain 50% of a Bar of Power. This can trigger through Block. The Potency of this Power Drain is reduced by 10% for each Buff on the opponent. Swirling energies are fired from Doombot's highly-advanced systems.",
+    "Special 2 (Iso-8 Capacitor Overload): Beam attacks Power Drain 50% of a Bar of Power. This can trigger through Block. The Potency of this Power Drain is reduced by 10% for each Buff on the opponent. Doombot unleashes an experimental 1.21 gigawatt beam."
+  ],
+  "awakening": {
+    "summary": "Decay Protocol - Always Active: At the start of each fight and when landing a Heavy Attack, inflict a Heal Block Debuff preventing any healing for 6 - 14 seconds. While the Opponent is Heal Blocked, Doombot gains a 15% Energize Passive."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Technical Tyranny (Doombot (Cosmic), Doombot (Mutant), Doombot (Mystic), Doombot (Science), Doombot (Skill)) — All Champions: +90 Armor Rating. | Legion of Doom (Doctor Doom) — All Doombots: Start each fight with an indefinite Heavy Proficiency Passive, increasing Attack Rating by +15% during Heavy Attacks. || Incoming: Cosmic Corruption (Doombot (Cosmic)) — All Champions: +4% Attack Rating. | Mutated Malice (Doombot (Mutant)) — All Champions: +5% Special Damage. | Mystic Malevolence (Doombot (Mystic)) — All Champions: +90 Energy Resistance. | Scientific Spite (Doombot (Science)) — All Champions: +90 Physical Resistance. | Skilled Sin (Doombot (Skill)) — All Champions: +90 Critical Rating.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Doombot_(Tech)"
+}

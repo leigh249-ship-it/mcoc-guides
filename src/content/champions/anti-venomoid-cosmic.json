@@ -1,0 +1,23 @@
+{
+  "name": "Anti-Venomoid (Cosmic)",
+  "class": "Cosmic",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Recruit",
+    "#Symbiote"
+  ],
+  "immunities": [
+    "Anti-Venomoid is Immune to Incinerate and Poison"
+  ],
+  "utility": [
+    "Abilities: Always Active: Reduce the Defensive Ability Accuracy of #Spider-Verse Heroes and #Symbiotes, excluding Anti-Venom, by 25%. Anti-Venomoid is Immune to Incinerate and Poison. Each personal Armor Break Debuff on the Opponent also reduces their Attack Rating by 5%, to a max of 5 Armor Breaks. All Attacks: When either Champion is struck, 30% chance to inflict a 242.86 Armor Break Debuff for 15 seconds. Potency is increased by 100% if the Opponent has an active Armor Up effect. Heavy Attacks: The final hit pauses all personal Armor Break Debuffs on the Opponent for 10 seconds. Cooldown: 15 seconds.",
+    "Special 1 (Energy Blast): On activation, refresh 1 personal Armor Break Debuffs on the Opponent per Bar of Power spent. The final hit inflicts a 164 Corrosion Debuff for each Bar of Power spent, lasting 10 seconds. Strike the Opponent with a huge energy blast.",
+    "Special 2 (Energy Pulse): On activation, refresh 1 personal Armor Break Debuffs on the Opponent per Bar of Power spent. The final hit inflicts a 164 Corrosion Debuff for each Bar of Power spent, lasting 10 seconds. Strike the Opponent with a destructive pulse of energy."
+  ],
+  "awakening": {
+    "summary": "Anti-Symbiosis - Always Active: Increase the potency of the personal Armor Breaks Debuff by 5 - 33%."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Cosmic Anti-Symbiote (Anti-Venomoid (Mutant), Anti-Venomoid (Mystic), Anti-Venomoid (Science), Anti-Venomoid (Skill), Anti-Venomoid (Tech)) — Synergy Champions: The Opponent's Armor Up potency is reduced by 5%. | Spawns (Anti-Venom) — All Anti-Venomoids: Start each fight with 1 Bar of Power. || Incoming: Mutant Anti-Symbiote (Anti-Venomoid (Mutant)) — Synergy Champions: Reduce the Opponent's Attack Rating during Light Attacks by 5%. | Mystic Anti-Symbiote (Anti-Venomoid (Mystic)) — Synergy Champions: The Opponent's Buff Ability Accuracy is reduced by 5%. | Science Anti-Symbiote (Anti-Venomoid (Science)) — Synergy Champions: The Opponent's Ability Accuracy during Special Attacks is reduced by 5%. | Skill Anti-Symbiote (Anti-Venomoid (Skill)) — Synergy Champions: The Opponent's non-Damaging Debuff Ability Accuracy is reduced by 5%. | Tech Anti-Symbiote (Anti-Venomoid (Tech)) — Synergy Champions: The Opponent's Prowess potency is reduced by 5%.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Anti-Venomoid_(Cosmic)"
+}

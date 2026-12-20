@@ -1,0 +1,21 @@
+{
+  "name": "Henchpool (Mutant)",
+  "class": "Mutant",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Size: S",
+    "#Villain"
+  ],
+  "immunities": [],
+  "utility": [
+    "Abilities: Always Active: Each time this champion loses 20% of its max Health, it gains a Regeneration Buff, recovering X Health over 5 seconds. Special Attacks: On activation, gain a X Prowess Buff for 15 seconds.",
+    "Special 1 (Pym Punch): With the help of Pym Particles, deliver a micro-sized uppercut punch.",
+    "Special 2 (Spinnin' Groin Punch): A fancy way to punch someone where it counts."
+  ],
+  "awakening": {
+    "summary": "Overrun - Special Attacks: Enhanced and empowered genetics allow Special Attacks to become Unblockable as long as the opponent is above 75 - 48.46% Health."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Mutant Henchemony (Deadpooloid) — All Champions: +7% Special Attack Damage. || Incoming: Cosmic Henchemony (Deadpooloid) — All Champions: +4% base Attack Rating. | Mystic Henchemony (Deadpooloid) — All Champions: +90 Energy Resistance. | Science Henchemony (Deadpooloid) — All Champions: +90 Physical Resistance. | Skill Henchemony (Deadpooloid) — All Champions: +90 Critical Rating. | Tech Henchemony (Deadpooloid) — All Champions: +90 Armor.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Henchpool_(Mutant)"
+}
