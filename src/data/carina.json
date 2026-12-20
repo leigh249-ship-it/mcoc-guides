@@ -13,7 +13,7 @@
         "Vol 3 - EoP (Jan 2023)": 6,
         "CCP 1 (Feb 2024)": 6,
         "10th Anniv - Necro (Dec 2024)": 6,
-        "Heroes & Villains (Mar 2026)": 6,
+        "Vol 4 (Mar 2026)": 6,
         "Elder Epilogue - Carina (Oct 2026)": 7
       },
       "byProgression": {
@@ -42,7 +42,7 @@
         "Vol 3 - EoP (Jan 2023)",
         "CCP 1 (Feb 2024)",
         "10th Anniv - Necro (Dec 2024)",
-        "Heroes & Villains (Mar 2026)",
+        "Vol 4 (Mar 2026)",
         "Elder Epilogue - Carina (Oct 2026)"
       ],
       "progressionTiers": [
@@ -114,8 +114,8 @@
       "milestonesNote": "Includes cumulative \"Complete Any 5\" and \"Complete All 6\" Solo Objectives; completing all 6 awards a 7-Star Maestro or Titan Nexus Selector and the \"Necromaster\" Legend title."
     },
     {
-      "id": "heroes-villains-mar-2026",
-      "name": "Heroes & Villains (Mar 2026)",
+      "id": "vol-4-mar-2026",
+      "name": "Vol 4 (Mar 2026)",
       "releaseDate": "2026-03",
       "releaseDateLabel": "Mar 2026",
       "progressionMin": "Valiant+",
@@ -4482,9 +4482,9 @@
       }
     },
     {
-      "id": "heroes-villains-mar-2026-1-gauntlet-of-salvation-ordeal-heroes",
-      "volumeId": "heroes-villains-mar-2026",
-      "volume": "Heroes & Villains (Mar 2026)",
+      "id": "vol-4-mar-2026-1-gauntlet-of-salvation-ordeal-heroes",
+      "volumeId": "vol-4-mar-2026",
+      "volume": "Vol 4 (Mar 2026)",
       "number": 1,
       "name": "Gauntlet of Salvation (Ordeal – Heroes)",
       "releaseDate": "2026-03",
@@ -4689,9 +4689,9 @@
       }
     },
     {
-      "id": "heroes-villains-mar-2026-2-mad-titan-mayhem-ordeal-villains",
-      "volumeId": "heroes-villains-mar-2026",
-      "volume": "Heroes & Villains (Mar 2026)",
+      "id": "vol-4-mar-2026-2-mad-titan-mayhem-ordeal-villains",
+      "volumeId": "vol-4-mar-2026",
+      "volume": "Vol 4 (Mar 2026)",
       "number": 2,
       "name": "Mad Titan Mayhem (Ordeal – Villains)",
       "releaseDate": "2026-03",
@@ -4896,9 +4896,9 @@
       }
     },
     {
-      "id": "heroes-villains-mar-2026-3-gaze-into-the-abyss-abyss-heroes",
-      "volumeId": "heroes-villains-mar-2026",
-      "volume": "Heroes & Villains (Mar 2026)",
+      "id": "vol-4-mar-2026-3-gaze-into-the-abyss-abyss-heroes",
+      "volumeId": "vol-4-mar-2026",
+      "volume": "Vol 4 (Mar 2026)",
       "number": 3,
       "name": "Gaze Into the Abyss… (Abyss – Heroes)",
       "releaseDate": "2026-03",
@@ -5095,9 +5095,9 @@
       }
     },
     {
-      "id": "heroes-villains-mar-2026-4-and-it-gazes-back-abyss-villains",
-      "volumeId": "heroes-villains-mar-2026",
-      "volume": "Heroes & Villains (Mar 2026)",
+      "id": "vol-4-mar-2026-4-and-it-gazes-back-abyss-villains",
+      "volumeId": "vol-4-mar-2026",
+      "volume": "Vol 4 (Mar 2026)",
       "number": 4,
       "name": "…And It Gazes Back (Abyss – Villains)",
       "releaseDate": "2026-04",
@@ -5294,9 +5294,9 @@
       }
     },
     {
-      "id": "heroes-villains-mar-2026-5-hero-among-gods-epoch-heroes",
-      "volumeId": "heroes-villains-mar-2026",
-      "volume": "Heroes & Villains (Mar 2026)",
+      "id": "vol-4-mar-2026-5-hero-among-gods-epoch-heroes",
+      "volumeId": "vol-4-mar-2026",
+      "volume": "Vol 4 (Mar 2026)",
       "number": 5,
       "name": "Hero Among Gods (Epoch – Heroes)",
       "releaseDate": "2026-04",
@@ -5533,9 +5533,9 @@
       }
     },
     {
-      "id": "heroes-villains-mar-2026-6-epoch-of-pain-true-olympian-villains",
-      "volumeId": "heroes-villains-mar-2026",
-      "volume": "Heroes & Villains (Mar 2026)",
+      "id": "vol-4-mar-2026-6-epoch-of-pain-true-olympian-villains",
+      "volumeId": "vol-4-mar-2026",
+      "volume": "Vol 4 (Mar 2026)",
       "number": 6,
       "name": "Epoch of Pain: True Olympian – Villains",
       "releaseDate": "2026-04",
