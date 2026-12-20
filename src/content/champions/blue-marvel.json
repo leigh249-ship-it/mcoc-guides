@@ -1,0 +1,27 @@
+{
+  "name": "Blue Marvel",
+  "class": "Science",
+  "tags": [
+    "#Offensive: Burst",
+    "#Control: Counter",
+    "#Hero",
+    "#Size: M",
+    "#Flying",
+    "#Mighty Avengers",
+    "#Defenders"
+  ],
+  "immunities": [
+    "Due to his unique composition, Blue Marvel is Immune to Bleed and Power Steal, and his Combat Power Rate cannot be reduced below 80%"
+  ],
+  "utility": [
+    "Special 1 (Throw Down the Gauntlet): Adam mixes his Opponent up with a couple of earthshaking haymakers before destabilizing them with an antimatter blast. The first hit inflicts a non-stacking Provoke Debuff for 5 seconds. While this Debuff is active, striking the Opponent re-inflicts it with its remaining duration, which is fixed. The final hit inflicts a 20% Wither Debuff for 30 seconds. Max stacks: 2. While the Opponent has more than 2 Bars of Power, these Withers reduce Ability Power Rate by an additional 30%. The final hit refreshes personal Overload and Wither Debuffs.",
+    "Special 2 (Point Blank): Adam unleashes the full power of the Blue Marvel, following up repeated blasts with a sudden burst of speed that places his last burst right in his Opponent's face. The bursts of damage dealt by personal Overload effects gain 65% additional potency during this attack. Before each beam blast, Blue Marvel taps into his hyper-cosmic awareness to slow time. Tapping Block during this slowed time grants a +X Precision Passive for 25 seconds. This is easier during Stable Release. [Critical Rating by tier (2★–7★): 2★: 728.57 | 3★: 792.86 | 4★: 857.14 | 5★: 900 | 6★: 964.29 | 7★: 1178.57]",
+    "Special 3 (Stay Down): Sometimes villains just don't listen. When that happens, Adam puts them at the bottom of a crater. Some assembly required. Gain a non-stacking Regeneration Passive, healing 6% of Max Health over 8 seconds. While in Stable Release, this Passive pauses for 0.5 seconds when the Opponent is struck. Inflict an indefinite 25% Overload Passive. Max stacks: 3."
+  ],
+  "awakening": {
+    "summary": "The Most Powerful Man in America - Always Active: Before taking non-hit Direct Damage from Champions, gain an Indestructible Passive for X seconds. Cooldown: 35 seconds. Cooldown is removed when Blue Marvel is Rooted. [Duration (sec) by tier (2★–7★): 2★: 2 - 5.87 | 3★: 2 - 5.87 | 4★: 2 - 5.87 | 5★: 1.5 - 8.04 | 6★: 1.5 - 8.04 | 7★: 1.5 - 8.04] Start each fight with a number of personal Cruelty Passives equal to X% of Persistent Antimatter, rounded down. [Persistent Antimatter % by tier (2★–7★): 2★: 10 - 18.07% | 3★: 10 - 18.07% | 4★: 10 - 18.07% | 5★: 10 - 25.02% | 6★: 10 - 25.02% | 7★: 10 - 25.02%] Adam’s Signature Ability also further enhances his cross-fight ramp, allowing him to retain more and more of his progress from previous fights."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Alone Together (Photon) — Synergy Champions: During the Opponent’s Special Attacks, personal Overload and Regeneration effects expire and tick 50% more slowly, respectively. Unique Synergy: Does not stack with duplicate synergies. | For Those Who Come After (Luke Cage) — Blue Marvel: +1000 Block Proficiency. If Awakened, Blue Marvel’s Indestructible Passive can also trigger against a Special Attack 3. When it does, the cooldown is doubled. Luke Cage: While the Opponent is Sundered, Luke gains +1000 Physical Penetration. Unique Synergy: Does not stack with duplicate synergies. | Heralds of Life (Galan, Black Panther, Captain Marvel (Classic), America Chavez) — Galan: The Harvest lasts 50% longer, and the potency of Galan’s Regeneration Buff is increased by 50%. Other Synergy Champions: Once per fight when falling below 50% Health, gain a Regeneration Passive, healing 20% of missing Health over 10 seconds. Unique Synergy: Does not stack with duplicate synergies. | Stay in Your Zone (Annihilus, Human Torch, Shathra, Vision (Aarkus)) — Synergy Champions: When activating a Well-Timed Special, gain a +10% Fury Passive for the duration of the attack. Unique Synergy: Does not stack with duplicate synergies. | Romance - Level 3 (Photon) — All Champions: +5% Combat Power Rate.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Blue_Marvel"
+}

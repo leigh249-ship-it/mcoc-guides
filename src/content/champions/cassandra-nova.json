@@ -1,0 +1,24 @@
+{
+  "name": "Cassandra Nova",
+  "class": "Mutant",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Villain",
+    "#Psychic Shielding",
+    "#Size: S"
+  ],
+  "immunities": [
+    "The duration of personal Stuns and the Stun from the Parry Mastery cannot be reduced"
+  ],
+  "utility": [
+    "Special 1 (Silence): Cassandra locks her foe in place and bombards them with psionic shockwaves. On activation, gain a Regeneration Passive healing 20% of missing Health over 20 seconds. Max stacks: 5. While active, Cassandra’s Regeneration Rate cannot be reduced below 0%. The first and final hits inflict 1 personal Neuroshock. These can be inflicted through non-Well-Timed Blocks.",
+    "Special 2 (Extinction): After a series of brutal energy slashes, Cassandra follows up with a massive blast of energy. Each hit that strikes the Opponent or a non-Well-Timed Block inflicts 1 personal Neuroshock. If 2 or more consecutive hits are Well-Timed Blocked or Dodged, remove 1 personal Neuroshock. When the Opponent or a non-Well-Timed Block has been struck 3 times, inflict a Reversed Controls Passive for 3 seconds, paused until the final hit of this attack.",
+    "Special 3 (I’m Done With You Now): After toying with her prey, Cassandra takes what she needs from the enemy, and tosses them aside. Cassandra consumes all personal Daunteds, and deals a burst of X Energy Damage with its base potency increased by +20% flat for each Daunted consumed. [Energy Damage by tier (2★–7★): 2★: 915 | 3★: 2425 | 4★: 6080 | 5★: 12185 | 6★: 20790 | 7★: 52795] All personal Daunteds are paused for 30 seconds, or until either Champion activates a Special Attack."
+  ],
+  "awakening": {
+    "summary": "Mummudrai - Always Active: When Cassandra would inflict a personal Neuroshock, she deals a burst of X Energy Damage that scales with Base Attack only. [Energy Damage by tier (2★–7★): 2★: 9.15 - 27.45 | 3★: 24.26 - 72.76 | 4★: 60.82 - 182.42 | 5★: 121.74 - 487.29 | 6★: 207.71 - 831.41 | 7★: 527.46 - 2111.31] While Channeling, reduce incoming damage from non-Special Attack 3 hits by X%, doubled while fighting Skill Champions. [Damage Reduction % by tier (2★–7★): 2★: 20 - 40% | 3★: 20 - 40% | 4★: 20 - 40% | 5★: 20 - 45% | 6★: 20 - 45% | 7★: 20 - 45%] When inflicted with Bleed, refresh Cassandra’s X oldest personal Regeneration Passives. [Regenerations Refreshed by tier (2★–7★): 2★: 2 | 3★: 2 | 4★: 2 | 5★: 3 | 6★: 3 | 7★: 3]"
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: LFG (Deadpool, Wolverine) — Cassandra Nova: While Cassandra is recovering from her Special Attack 1 or 2, charging a Heavy Attack refreshes her personal Root Passive. Solo Synergy: Only affects this Champion and does not stack. | Anima and Animus (Professor X) — Synergy Champions: Tapping Block while charging a Heavy Attack allows these Champions to interrupt their Channeling. Cooldown: 5 seconds. Unique Synergy: Does not stack with duplicate synergies. | Dark Mirrors (Void, Maestro (Cosmic), Madelyne Pryor) — Synergy Champions: Activating a Special Attack 2 triggers the following non-stacking effects for 20 seconds: Cassandra Nova: Inflict a 450 Energy Vulnerability Passive. Void: Inflict a 450 Physical Vulnerability Debuff. Maestro (Cosmic): +450 Precision Buff. Madelyne Pryor: +450 Bulwark Passive. Unique Synergy: Does not stack with duplicate synergies. | Enemies - Level 3 (Elektra, Blade, Gambit, Wolverine (X-23), Human Torch) — All Champions: +155 Critical Rating. | Family - Level 3 (Professor X, Juggernaut) — All Champions: +6% Health.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Cassandra_Nova"
+}
