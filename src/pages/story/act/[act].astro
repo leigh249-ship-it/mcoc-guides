@@ -18,6 +18,8 @@ const epilogue = meta.act === 10
     )
   : [];
 const count = story.length + epilogue.length;
+import CompleteToggle from '../../../components/CompleteToggle.astro';
+import ShowCompleted from '../../../components/ShowCompleted.astro';
 ---
 
 <BaseLayout title={`Story ${meta.label}`} description={`Completion guides for MCOC Story ${meta.label}.`} maxWidth="max-w-6xl">
@@ -27,32 +29,33 @@ const count = story.length + epilogue.length;
         <p class="text-xs uppercase tracking-wider text-emerald-400 font-semibold"><a href="/story" class="hover:underline">Story Quests</a></p>
         <h1 class="text-3xl font-bold mt-1">{meta.label}{meta.note && <span class="text-zinc-400 font-normal"> · {meta.note}</span>}</h1>
       </div>
-      <span class="text-sm text-zinc-400">{count} {count === 1 ? 'guide' : 'guides'} published</span>
+      <div class="flex items-center gap-4"><span class="text-sm text-zinc-400">{count} {count === 1 ? 'guide' : 'guides'} published</span><ShowCompleted /></div>
     </header>
 
     {count > 0 ? (
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
         {story.map((q) => (
-          <a href={`/story/${q.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-emerald-500/50 transition space-y-1.5">
+          <div class="relative" data-complete-item={`story:${q.id}`}><CompleteToggle id={`story:${q.id}`} /><a href={`/story/${q.id}`} class="block rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 pr-10 hover:border-emerald-500/50 transition space-y-1.5">
             <div class="flex items-center justify-between text-xs text-emerald-400 font-medium">
               <span>Act {q.data.act}.{q.data.chapter}.{q.data.quest}</span>
               <span class="text-zinc-500">{q.data.paths.length} paths</span>
             </div>
             <div class="font-semibold text-zinc-100">{q.data.title}</div>
             {q.data.overview && <p class="text-xs text-zinc-400 line-clamp-2">{q.data.overview}</p>}
-          </a>
+          </a></div>
         ))}
         {epilogue.map((q) => (
-          <a href={`/epilogue/${q.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-emerald-500/50 transition space-y-1.5">
+          <div class="relative" data-complete-item={`epilogue:${q.id}`}><CompleteToggle id={`epilogue:${q.id}`} /><a href={`/epilogue/${q.id}`} class="block rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 pr-10 hover:border-emerald-500/50 transition space-y-1.5">
             <div class="flex items-center justify-between text-xs text-emerald-400 font-medium">
               <span>Epilogue {q.data.quest ? `Part ${q.data.part}.${q.data.quest}` : `Part ${q.data.part}`}</span>
               <span class="text-zinc-500">{q.data.paths.length} paths</span>
             </div>
             <div class="font-semibold text-zinc-100">{q.data.title}</div>
             {q.data.overview && <p class="text-xs text-zinc-400 line-clamp-2">{q.data.overview}</p>}
-          </a>
+          </a></div>
         ))}
       </div>
+      <p data-all-done class="hidden text-sm text-zinc-500">Everything here is completed. Tick "Show completed" to see it.</p>
     ) : (
       <p class="text-sm text-zinc-500">No {meta.label} guides yet.</p>
     )}

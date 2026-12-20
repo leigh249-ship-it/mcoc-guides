@@ -11,6 +11,8 @@ const { meta } = Astro.props;
 const guides = (await getCollection('everest'))
   .filter((g) => g.data.category === meta.id)
   .sort((a, b) => a.data.title.localeCompare(b.data.title));
+import CompleteToggle from '../../../components/CompleteToggle.astro';
+import ShowCompleted from '../../../components/ShowCompleted.astro';
 ---
 
 <BaseLayout title={meta.label} description={`Guides for ${meta.label} in Marvel Contest of Champions.`} maxWidth="max-w-6xl">
@@ -20,13 +22,13 @@ const guides = (await getCollection('everest'))
         <p class="text-xs uppercase tracking-wider text-purple-400 font-semibold"><a href="/special-quests" class="hover:underline">Special Quests</a></p>
         <h1 class="text-3xl font-bold mt-1">{meta.label}</h1>
       </div>
-      <span class="text-sm text-zinc-400">{guides.length} {guides.length === 1 ? 'guide' : 'guides'} published</span>
+      <div class="flex items-center gap-4"><span class="text-sm text-zinc-400">{guides.length} {guides.length === 1 ? 'guide' : 'guides'} published</span><ShowCompleted /></div>
     </header>
 
     {guides.length > 0 ? (
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
         {guides.map((guide) => (
-          <a href={`/special-quests/${guide.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-5 hover:border-purple-500/50 transition space-y-2">
+          <div class="relative" data-complete-item={`sq:${guide.id}`}><CompleteToggle id={`sq:${guide.id}`} /><a href={`/special-quests/${guide.id}`} class="block rounded-xl bg-zinc-900/70 border border-zinc-800 p-5 pr-10 hover:border-purple-500/50 transition space-y-2">
             <div class="flex items-center justify-between text-xs text-purple-400 font-medium">
               <span>{guide.data.reviveEstimate}</span>
               <span class="text-zinc-500">{guide.data.paths.length} paths</span>
@@ -38,9 +40,10 @@ const guides = (await getCollection('everest'))
                 <strong class="text-zinc-400">Restriction:</strong> {guide.data.restrictions}
               </p>
             )}
-          </a>
+          </a></div>
         ))}
       </div>
+      <p data-all-done class="hidden text-sm text-zinc-500">Everything here is completed. Tick "Show completed" to see it.</p>
     ) : (
       <p class="text-sm text-zinc-500">No {meta.label} guides yet.</p>
     )}

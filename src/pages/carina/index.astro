@@ -18,6 +18,7 @@ import { carinaVolumes, carinaChallenges, carinaMeta } from '../../data/carina';
       {carinaVolumes.map((v) => (
         <a href={`/carina/${v.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-5 hover:border-amber-500/50 transition space-y-1">
           <div class="text-xs text-amber-400 font-medium">{v.challengeCount} challenges · {v.progressionMin}</div>
+          <div class="text-xs text-zinc-500" data-progress-ids={carinaChallenges.filter((c) => c.volumeId === v.id).map((c) => c.id).join(',')}></div>
           <div class="text-lg font-semibold text-zinc-100">{v.name}</div>
         </a>
       ))}

@@ -1,5 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import CompleteToggle from '../../components/CompleteToggle.astro';
+import ShowCompleted from '../../components/ShowCompleted.astro';
 import { carinaVolumes, carinaChallenges, verdictStyle } from '../../data/carina';
 
 export function getStaticPaths() {
@@ -29,9 +31,15 @@ const desc = volume ? `Carina's Challenges: ${volume.name}.` : `${challenge!.nam
         <p class="text-sm text-zinc-400">{volume.challengeCount} challenges · {volume.progressionMin}</p>
         {volume.milestonesNote && <p class="text-sm text-zinc-300 bg-zinc-900/60 border border-zinc-800 rounded-lg p-3">{volume.milestonesNote}</p>}
       </header>
+      <div class="flex items-center justify-between gap-3">
+        <span class="text-sm text-zinc-400" data-progress-ids={list.map((c) => c.id).join(',')}></span>
+        <ShowCompleted />
+      </div>
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
         {list.map((c) => (
-          <a href={`/carina/${c.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-amber-500/50 transition space-y-2">
+          <div class="relative" data-complete-item={c.id}>
+          <CompleteToggle id={c.id} />
+          <a href={`/carina/${c.id}`} class="block rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 pr-10 hover:border-amber-500/50 transition space-y-2">
             <div class="flex items-center justify-between text-xs text-amber-400 font-medium">
               <span>#{c.number}</span>
               <span class="text-zinc-400">{c.difficulty.rating}</span>
@@ -40,8 +48,10 @@ const desc = volume ? `Carina's Challenges: ${volume.name}.` : `${challenge!.nam
             <p class="text-xs text-zinc-400 line-clamp-2">{c.rosterRestriction}</p>
             <span class={`inline-block text-[11px] px-2 py-0.5 rounded border ${verdictStyle[c.suicides.verdictKey] ?? ''}`}>Suicides: {c.suicides.verdict}</span>
           </a>
+          </div>
         ))}
       </div>
+      <p data-all-done class="hidden text-sm text-zinc-500">All challenges in this volume are completed. Tick "Show completed" to see them.</p>
     </div>
   )}
 
@@ -54,6 +64,7 @@ const desc = volume ? `Carina's Challenges: ${volume.name}.` : `${challenge!.nam
         </p>
         <h1 class="text-3xl font-bold">{challenge.name}</h1>
         <p class="text-sm text-zinc-400">{challenge.difficulty.rating} · {challenge.progressionReq}</p>
+        <div class="pt-2"><CompleteToggle id={challenge.id} variant="page" /></div>
       </header>
 
       <section class="grid sm:grid-cols-2 gap-4 bg-zinc-900/60 border border-zinc-800 rounded-xl p-5 text-sm">

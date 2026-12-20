@@ -327,5 +327,53 @@ const currentPath = Astro.url.pathname;
         syncUI();
       })();
     </script>
+    <script is:inline>
+      (function () {
+        var KEY = 'mcoc-completed', SHOW = 'mcoc-show-completed';
+        function load() { try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) { return []; } }
+        function save(list) { try { localStorage.setItem(KEY, JSON.stringify(list)); } catch (e) {} }
+        function apply() {
+          var done = new Set(load());
+          var show = localStorage.getItem(SHOW) === '1';
+          document.querySelectorAll('[data-show-completed]').forEach(function (c) { c.checked = show; });
+          document.querySelectorAll('[data-complete-item]').forEach(function (el) {
+            var d = done.has(el.getAttribute('data-complete-item'));
+            el.classList.toggle('hidden', d && !show);
+            el.classList.toggle('opacity-50', d && show);
+          });
+          document.querySelectorAll('[data-complete-toggle]').forEach(function (b) {
+            var d = done.has(b.getAttribute('data-complete-toggle'));
+            b.setAttribute('aria-pressed', d ? 'true' : 'false');
+            if (b.hasAttribute('data-text')) b.textContent = d ? 'Completed \u2713 (click to undo)' : 'Mark as completed';
+          });
+          document.querySelectorAll('[data-progress-ids]').forEach(function (el) {
+            var ids = el.getAttribute('data-progress-ids').split(',');
+            var n = ids.filter(function (i) { return done.has(i); }).length;
+            el.textContent = n + '/' + ids.length + ' done';
+          });
+          document.querySelectorAll('[data-all-done]').forEach(function (msg) {
+            var list = msg.previousElementSibling;
+            var items = list ? list.querySelectorAll('[data-complete-item]') : [];
+            var allHidden = items.length > 0 && Array.prototype.every.call(items, function (i) { return i.classList.contains('hidden'); });
+            msg.classList.toggle('hidden', !allHidden);
+          });
+        }
+        document.addEventListener('click', function (e) {
+          var b = e.target.closest && e.target.closest('[data-complete-toggle]');
+          if (!b) return;
+          e.preventDefault();
+          var id = b.getAttribute('data-complete-toggle');
+          var list = load(), i = list.indexOf(id);
+          if (i >= 0) list.splice(i, 1); else list.push(id);
+          save(list); apply();
+        });
+        document.addEventListener('change', function (e) {
+          if (e.target && e.target.hasAttribute && e.target.hasAttribute('data-show-completed')) {
+            localStorage.setItem(SHOW, e.target.checked ? '1' : '0'); apply();
+          }
+        });
+        apply();
+      })();
+    </script>
   </body>
 </html>
