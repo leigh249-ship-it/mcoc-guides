@@ -1,0 +1,26 @@
+{
+  "name": "Northstar",
+  "class": "Mutant",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Defensive: Tank",
+    "#Hero",
+    "#Flying",
+    "#Size: M",
+    "#Canadian",
+    "#X-Men",
+    "#Alpha Flight"
+  ],
+  "immunities": [],
+  "utility": [
+    "Special 1 (Mach Speed Smackdown): On activation, 100% chance to gain a 12% Prowess Buff per Momentum for 10 seconds. Max stacks: 30. All Special Attack hits have a +5% chance per Momentum to grant an additional Prowess. All Special Attack hits gain +X Critical Rating during Speed Burst. [Critical Rating by tier (2★–7★): 2★: 728.57 | 3★: 792.86 | 4★: 857.14 | 5★: 900 | 6★: 964.29 | 7★: 1178.57] Northstar assails the Opponent with a flurry of punches and kicks faster than the eye can follow. On activation, inflict a Slow Passive for 10 seconds. Duration is increased by +4 seconds per Momentum. Each hit has a 15% chance to pause personal Prowess and Reverb effects for 2 seconds. These pauses can stack, and expire one at a time. Independently, if the hit was Critical, 100% chance to grant an additional pause.",
+    "Special 2 (Photonic Discharge): On activation, 100% chance to gain a 12% Prowess Buff per Momentum for 10 seconds. Max stacks: 30. All Special Attack hits have a +5% chance per Momentum to grant an additional Prowess. All Special Attack hits gain +X Critical Rating during Speed Burst. [Critical Rating by tier (2★–7★): 2★: 728.57 | 3★: 792.86 | 4★: 857.14 | 5★: 900 | 6★: 964.29 | 7★: 1178.57] Northstar warms up his Opponent with a series of strikes, then finishes them off with beams of pure light energy. Each hit converts one Reverb Charge into a 12% Reverb Passive for 14 seconds. Max stacks: 25. If the hit was Critical, gain 2 Reverb Passives instead. Independently, if Speed Burst is active, converting a Reverb Charge has a 20% chance to grant an additional Reverb.",
+    "Special 3 (Travelling at the Speed of Light): On activation, 100% chance to gain a 12% Prowess Buff per Momentum for 10 seconds. Max stacks: 30. All Special Attack hits have a +5% chance per Momentum to grant an additional Prowess. All Special Attack hits gain +X Critical Rating during Speed Burst. [Critical Rating by tier (2★–7★): 2★: 728.57 | 3★: 792.86 | 4★: 857.14 | 5★: 900 | 6★: 964.29 | 7★: 1178.57] Northstar dazzles the Opponent with a blast of light, then uses his incredible speed to attack them from seemingly every angle at once. He finishes off his Opponent before they even know what hit them. Gain 8 Reverb Charges. Once per fight, Northstar’s chance to trigger Prowess, Reverb, Reverb Charges, and pause effects is permanently increased by 200%."
+  ],
+  "awakening": {
+    "summary": "Aerodynamic - Always Active: Whenever Northstar would gain Momentum, gain a +X Physical Resistance Passive for 6 seconds. Duration is increased by +3 seconds per Momentum. Max stacks: 1. [Physical Resistance by tier (2★–7★): 2★: 89.47 - 2552.81 | 3★: 97.37 - 2778.06 | 4★: 105.26 - 3003.31 | 5★: 110.53 - 4907.51 | 6★: 118.42 - 5258.05 | 7★: 144.74 - 6426.5] While a Physical Resistance effect is active, gain a Reinforce Passive, and incoming hits have X% reduced Block Penetration. [Block Penetration % by tier (2★–7★): 2★: 5 - 50.03% | 3★: 5 - 50.03% | 4★: 5 - 50.03% | 5★: 5 - 60.09% | 6★: 5 - 60.09% | 7★: 5 - 60.09%]"
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: True North (Sasquatch, Guardian) — Northstar: While Speed Burst is ready to be activated, Northstar’s Combat Power Rate is increased by 15%. Sasquatch: When immune to a Stun or Frostbite effect, or when inflicted with Coldsnap Debuff, pause Wrath of Tanaraq for 5 seconds. Guardian: A Perfect Block briefly pauses any Force Field charges. Unique Synergy: Does not stack with duplicate synergies. | Born This Way (Iceman) — Northstar: Heavy Attacks remove all stacks of personal pause to deal a burst of 5% of Attack Rating in Physical Damage per personal Reverb and Prowess effect on Northstar. Iceman: Intercepts and Dash Attacks inflict a Frostbite Passive and cause the cooldown for Ice Armor to briefly expire faster. Unique Synergy: Does not stack with duplicate synergies. | Gotta Go Fast (Quicksilver) — Northstar: Successfully Dodging an attack grants a Reverb Charge and causes the cooldown for Speed Burst to briefly expire faster. Cooldown: 3 seconds. Quicksilver: Pause personal Trauma Debuffs while Dashing forward. Unique Synergy: Does not stack with duplicate synergies. | Pride - Level 3 (Angela, Valkyrie, Black Cat, Iceman) — All Champions: +90 Armor Rating, Block Proficiency, Energy Resistance and Physical Resistance. | Enemies - Level 3 (Loki, Wolverine) — All Champions: +155 Critical Rating. | Mutant Agenda - Level 3 (Cable, Phoenix, Magneto) — Mutant Champions: Special Attack hits gain +12% Attack Rating.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Northstar"
+}

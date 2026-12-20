@@ -1,0 +1,23 @@
+{
+  "name": "Mr. Knight",
+  "class": "Skill",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Hero",
+    "#Mercenary",
+    "#Size: M",
+    "#Midnight Sons"
+  ],
+  "immunities": [],
+  "utility": [
+    "Special 1 (Full Moon Rising): Mr. Knight attacks with a flurry of strikes from his truncheons, then snaps them into a staff to deliver a final crushing blow. The final hit grants 2 personal Light Proficiency Passives. If the Moon Phase changed during this attack, the final hit inflicts a Sleep Passive for 3 seconds.",
+    "Special 2 (Wax On, Wane Off): Mr. Knight throws his Opponent off guard with a series of punches and kicks, then sends them reeling with a pair of Crescent Darts. On activation, the next time Full Moon activates or if it is already active, pause it and all personal Light Proficiency Passives for 12 seconds. As a Defender, on activation inflict 2 personal Tranquilize Passives.",
+    "Special 3 (It’s High Moon): Rolling up his sleeves and getting down to business, Mr. Knight brutally attacks with his fist and truncheons. After the Opponent is knocked out cold, Mr. Knight makes sure he's presentable again. Gain a non-stacking Regeneration Buff, restoring 1% of Max Health over 9 seconds. Potency is increased by 150% while below 50% Health. This is refreshed when the Moon Phase changes or a personal Injury is inflicted. Refresh all personal Tranquilize and Light Proficiency effects."
+  ],
+  "awakening": {
+    "summary": "Case Closed - Always Active: Whenever one or more of the Opponent’s Debuffs fail to trigger due to reduced Ability Accuracy, they gain X Sleep Charges (rounded down). As a Defender, this includes Debuffs from Quest Nodes on Mr. Knight. [Sleep Charges by tier (2★–7★): 2★: 5 - 20.03 | 3★: 5 - 20.03 | 4★: 5 - 20.03 | 5★: 5 - 25.09 | 6★: 5 - 25.09 | 7★: 5 - 25.09] 1.5 seconds after reaching 100 Charges, inflict a Sleep Passive for 3 seconds and remove 100 Charges. Cooldown: 6 seconds. The timer to inflict this Sleep is paused during any Special Attack. As a Defender, when the Attacker activates a Special Attack, they lose 25 Sleep Charges per level of the Special Attack. As an Attacker in Battlegrounds, at the start of each fight inflict 2 10% Injury Passives for X seconds. [Duration (sec) by tier (2★–7★): 2★: 4 - 8.01 | 3★: 4 - 8.01 | 4★: 4 - 8.01 | 5★: 4 - 12 | 6★: 4 - 12 | 7★: 4 - 12] Keep an eye out for the Sleep timer, since Sleep will interrupt the Opponent as soon as it expires. And remember, if the Opponent is Sleeping, you should have enough time to just walk up to them and hit them with a Light Attack, rather than Dashing and hitting with a Medium. The Battleground ability at the end there speeds up Mr. Knight’s ramp in that mode, allowing him early access to Panic and inflicting Tranqulize for a period of time."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: It’s Crowded in Here (Moon Knight) — Mr. Knight: While Mr. Knight’s current Moon Phase matches the real-world Moon, personal Injury Passives have no cooldown. Moon Knight: If the real-world Moon is Full or Waxing, it is considered to be both. If it is New or Waning, it is considered to be both. Unique Synergy: Does not stack with duplicate synergies. Dev Notes: There was no way we were going to make a spin on Moon Knight and not use some of his real-life-Moon mechanics. When Injury has no cooldown due to the current Moon phase, you’ll see a blue-coloured icon on the Opponent instead of the regular one. | Midnight Mission (Jessica Jones, Misty Knight, Tigra) — Mr. Knight: Intercepting the Opponent with a Light Attack inflicts a personal indefinite Injury. Does not trigger the Injury cooldown. Jessica Jones: At the start of each fight, gain 3 Investigation. Misty Knight: Equilibrium Buff durations are increased by 50%. Tigra: If both Senses are active, activating Special Attack 1 pauses both of them for 6 seconds. Unique Synergy: Does not stack with duplicate synergies. | A Debt is Owed (Dracula) — Mr. Knight: Personal Tranquilize duration is increased by +2 seconds flat. Dracula: When the Opponent’s Unblockable, Unstoppable, or Evade effects fail due to reduced Ability Accuracy, pause active personal Fear and Slow effects for 5 seconds. Unique Synergy: Does not stack with duplicate synergies. | Sharp Dressed Men (Arcade, The Hood, Joe Fixit, Mister Negative, Sunspot) — All Champions: +155 Critical Rating. | Rivals - Level 3 (Count Nefaria, Werewolf By Night, Moondragon) — All Champions: +115 Critical Damage Rating.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Mr._Knight"
+}

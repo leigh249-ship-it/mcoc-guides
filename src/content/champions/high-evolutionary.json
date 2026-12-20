@@ -1,0 +1,25 @@
+{
+  "name": "High Evolutionary",
+  "class": "Science",
+  "tags": [
+    "#Defensive: Guard",
+    "#Offensive: Burst",
+    "#Villain",
+    "#Size: M"
+  ],
+  "immunities": [
+    "The High Evolutionary is Immune to Buffs granted by the Opponent and Immune to any Neutralize and Rupture",
+    "The High Evolutionary’s Combat Power Rate can only be reduced by Skill Champions"
+  ],
+  "utility": [
+    "Special 1 (High Tech Beat Down): While the Opponent is inside of the Evolutionary Field, they are not pushed back when struck by Special Attack hits and are Passively Slowed for the duration of the Special Attack. The High Evolutionary uses his superior technology to increase his mass to properly beat down his Opponent. On activation, inflict 5 personal Severe Wither Debuffs. As an Attacker, the final hit immediately expires the High Evolutionary’s Combo Detonation, but if it expires naturally during this Special while the Opponent is inside the Evolutionary Field, it re-inflicts itself when the Special ends. As a Defender, the real threat of this Special is its duration, if Combo Detonation is active on you and the High Evolutionary activates this Special, you lose so much time that it becomes almost impossible to build up enough Combos to avoid the Combo Detonation damage.",
+    "Special 2 (Evolutionary Field): While the Opponent is inside of the Evolutionary Field, they are not pushed back when struck by Special Attack hits and are Passively Slowed for the duration of the Special Attack. The High Evolutionary harnesses the power of his Evolutionary Exoskeleton to blast the Opponent with powerful concussive blasts and then placing an Evolutionary Field to devolve his Opponent back to a more primitive form. 0.7 seconds after activation, place the Evolutionary Field. If the personal Auto-Block is disabled due to activation, it becomes enabled.",
+    "Special 3 (Peak Science): While the Opponent is inside of the Evolutionary Field, they are not pushed back when struck by Special Attack hits and are Passively Slowed for the duration of the Special Attack. The High Evolutionary uses his gun to shoot down his Opponent, until he remembers he can just throw a black hole at them instead. On activation, inflict 5 personal Severe Wither Debuffs and place the Evolutionary Field."
+  ],
+  "awakening": {
+    "summary": "Master of Evolution - Passive: At the end of a fight against the High Evolutionary, each Debuff on the Opponent becomes a Cross-Fight 1.6% Devolve Debuff. These Cross-Fight Debuffs carry over to the next 3 fights. Max stacks: 10. For each Debuff on the Opponent, reduce their Regeneration Rate by 20%, up to a max of 100%. This effect replaces the Despair Mastery, and it is also granted to the Opponent of a Champion suffering from the Cross-Fight Devolve Debuff. The potency of the bursts of damage granted by the Evolutionary Field are increased by X%. [Direct Damage % by tier (2★–7★): 2★: 10 - 80% | 3★: 10 - 80% | 4★: 10 - 80% | 5★: 13.75 - 100% | 6★: 13.75 - 100% | 7★: 13.75 - 100%] When inflicting a Devolve Debuff, X% chance to gain an indefinite 1.6% Aspect of Evolution Passive. Max stacks: 10. [Chance % by tier (2★–7★): 2★: 10 - 80% | 3★: 10 - 80% | 4★: 10 - 80% | 5★: 13.75 - 100% | 6★: 13.75 - 100% | 7★: 13.75 - 100%]"
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Forced Mutation (Scarlet Witch, Quicksilver) — High Evolutionary: At the start of each fight, inflict 5 Devolve Debuffs. Scarlet Witch: At the start of each fight, gain 3 Instability. Quicksilver: Personal Trauma potency is increased by 15%. Unique Synergy: Does not stack with duplicate synergies. Dev Notes: A reminder that Quicksilver’s Trauma are also triggered by Whiplash damage, so this trauma potency increase also benefits Whiplash. | I Made You (Rocket Raccoon) — High Evolutionary: When the Opponent activates a Special Attack inside the Evolutionary Field, all personal Severe Wither Debuffs on them are refreshed. Rocket Raccoon: At the start of each fight, gain 25 Scrap Metal. Unique Synergy: Does not stack with duplicate synergies. | Spider Experiment (Spider-Woman (Jessica Drew)) — High Evolutionary: Personal Wither potency is increased by 25%. Spider-Woman (Jessica Drew): Power Stings gain 25% increased duration. Unique Synergy: Does not stack with duplicate synergies. | Orphaned (Adam Warlock) — High Evolutionary: The personal Inverse Controls is replaced by a 25% Special Concussion Passive. Adam Warlock: Special Attack 1 Stun cannot have its duration reduced. Unique Synergy: Does not stack with duplicate synergies. | Real Girl (Viv Vision) — High Evolutionary: +288 Critical Rating and +53 Critical Damage Rating. Viv Vision: +1733 Block Proficiency. Unique Synergy: Does not stack with duplicate synergies. | Enemies - Level 3 (Thor, Galan) — All Champions: +155 Critical Rating.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/High_Evolutionary"
+}

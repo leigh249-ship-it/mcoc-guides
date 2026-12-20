@@ -1,0 +1,26 @@
+{
+  "name": "Spider-Slayer (J. Jonah Jameson)",
+  "class": "Tech",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Defensive: Tank",
+    "#Metal",
+    "#Villain",
+    "#Size: XL"
+  ],
+  "immunities": [
+    "The Spider-Slayer’s robotics have thorough protection for J. Jonah’s physical body, providing Immunity to Bleed and Poison",
+    "While J. Jonah’s personal Falter is active, he gains Stun Immunity"
+  ],
+  "utility": [
+    "Special 1 (Knock 'Em Sock 'Em Mech): While the Opponent is below Max Power, each Special Attack hit Power Burns them, up to a combined total of 10%, 20%, or 30% of their Max Power based on the Special Attack used. These Power Burns deal up to X Direct Damage for every 1% of Max Power burnt. [Direct Damage by tier (2★–7★): 2★: 32.32 | 3★: 85.81 | 4★: 214.89 | 5★: 430.73 | 6★: 734.83 | 7★: 1866.38] Mechanized fists spin in a whirlwind of slaughter.",
+    "Special 2 (Explosive Delivery): While the Opponent is below Max Power, each Special Attack hit Power Burns them, up to a combined total of 10%, 20%, or 30% of their Max Power based on the Special Attack used. These Power Burns deal up to X Direct Damage for every 1% of Max Power burnt. [Direct Damage by tier (2★–7★): 2★: 32.32 | 3★: 85.81 | 4★: 214.89 | 5★: 430.73 | 6★: 734.83 | 7★: 1866.38] Deliver an assortment of attacks for the everyday menace.",
+    "Special 3 (Nuka Spider): While the Opponent is below Max Power, each Special Attack hit Power Burns them, up to a combined total of 10%, 20%, or 30% of their Max Power based on the Special Attack used. These Power Burns deal up to X Direct Damage for every 1% of Max Power burnt. [Direct Damage by tier (2★–7★): 2★: 32.32 | 3★: 85.81 | 4★: 214.89 | 5★: 430.73 | 6★: 734.83 | 7★: 1866.38] A powerful arsenal of Spider-Slaying weaponry fired at the peskiest of arachnids."
+  ],
+  "awakening": {
+    "summary": "Cowards Hide Behind Masks - Always Active: A completed Headline inflicts a X% Cowardice Passive for 12 seconds and refreshes existing ones. These are paused during Special Attacks. Max stacks: 3. [Special Damage % by tier (2★–7★): 2★: 10 - 15.64% | 3★: 10 - 15.64% | 4★: 10 - 15.64% | 5★: 10 - 20% | 6★: 10 - 20% | 7★: 10 - 20%] Once per fight when J. Jonah takes a picture of the Opponent, he gains an indefinite +X Austere Armor Up Buff. This Armor Up persists between fights if J. Jonah defeats the menace with at least one of these Armor Ups active. Max stacks: 8. [Armor Rating by tier (2★–7★): 2★: 52.58 - 143.87 | 3★: 57.22 - 156.57 | 4★: 61.86 - 169.26 | 5★: 64.95 - 370.58 | 6★: 69.59 - 397.05 | 7★: 85.05 - 485.28] It also allows him to ramp up more throughout a Quest. More Armor Ups means he gets even more durable and deals more damage from his Shocks & Power Burns."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Understanding Camera Value (Mojo) — Spider-Slayer (J. Jonah Jameson): Completing a Headline inflicts a Degeneration Passive dealing 80% of Attack as Direct Damage over 5 seconds. Mojo: Start each fight with J. Jonah’s Smile for the Camera! Falter effect available. It can be re-used after 2 completed Audience Prompts. Unique Synergy: Does not stack with duplicate synergies. | I Hired You (Scorpion, Venom) — Spider-Slayer (J. Jonah Jameson): Completing a Headline grants a 4% missing Health Self-Repair Buff for 5 seconds. Scorpion, Venom: After a fight begins, receive a basic Headline prompt to complete within 7 seconds. Completing it pays out a Power Gain Passive, granting 25% of a Bar of Power over 8 seconds. Receive a new Headline 20 seconds after one ends. Unique Synergy: Does not stack with duplicate synergies. | Mustache Panache (The Serpent, The Leader, Wong, Doctor Strange) — Synergy Champions: Intercepting the Opponent grants a non-stacking +15% Confidence Passive for 10 seconds. Unique Synergy: Does not stack with duplicate synergies. | I Disagree with the Implication (Mole Man, Peni Parker, Howard the Duck) — Synergy Champions: Start each fight with a 5% Safeguard Buff for 2 seconds that begins paused until it prevents damage, and is removed when the Opponent activates a Special Attack 3. When it ends for any reason, it returns after 45 seconds. Unique Synergy: Does not stack with duplicate synergies. | I’ll Make Them Infamous! - Level 3 (Green Goblin, Doctor Octopus, Sandman) — All Champions: +155 Critical Rating. | Neighborhood Rivals (Spider-Man (Classic), Spider-Man (Stark Enhanced), Spider-Man (Symbiote), Spider-Man (Stealth Suit), Spider-Man (Supreme)) — Spider-Slayer (J. Jonah Jameson): Start each fight furious with 1 personal Fury Passive. This effect does not stack with duplicate synergies. All Champions: +155 Critical Rating.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Spider-Slayer_(J._Jonah_Jameson)"
+}

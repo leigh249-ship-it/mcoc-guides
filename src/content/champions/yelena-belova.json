@@ -1,0 +1,23 @@
+{
+  "name": "Yelena Belova",
+  "class": "Skill",
+  "tags": [
+    "#Defensive: Utility",
+    "#Mercenary",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Yelena is Immune to Poison effects"
+  ],
+  "utility": [
+    "Special 1 (Pierce Defenses): Load armor-piercing rounds. Aim for suspected weak points. Debilitate target for easier disposal later. On activation, gain an Impact Passive increasing Block Penetration by X for 10 seconds. [Block Penetration by tier (2★–7★): 2★: 1390.91 | 3★: 1513.64 | 4★: 1636.36 | 5★: 1718.18 | 6★: 1840.91 | 7★: 2250] Observation: While this Impact is active, Yelena gains +5 Combo Meter each time she hits her target’s Block. Elimination: While this Impact is active, Yelena can execute a Reversal against Medium Attacks.",
+    "Special 2 (Disorient or Dispatch): Lay down suppressing fire. Blind and disorient target with flashbang. Study target's reactions. Eliminate at your discretion. The final hit inflicts a non-stacking Disarm Passive for 15 seconds. This can be inflicted through Block. Observation: Inflicting Disarm grants +50 Combo Meter. Elimination: Inflicting Disarm refreshes all Bleed Vulnerability effects then pauses them for 8 seconds.",
+    "Special 3 (Go Dark): Target has been blinded. Switching to night vision. Approaching via blind spot. Target eliminated. Inflict a Critical Bleed Passive dealing X Direct Damage multiplied by Yelena’s Critical Damage Multiplier over 12 seconds. This Bleed starts paused for 12 seconds if Yelena’s target is Indestructible or below 5% Max Health. [Direct Damage by tier (2★–7★): 2★: 277.5 | 3★: 735 | 4★: 1840.5 | 5★: 3688.5 | 6★: 6294 | 7★: 15985.5]"
+  ],
+  "awakening": {
+    "summary": "Cover All Contingencies - Observation and Elimination: While Yelena is in Observation mode, her target’s Critical Damage Rating is capped at X% of what it was at the start of the fight. [Critical Damage Rating % by tier (2★–7★): 2★: 100 - 60.02% | 3★: 100 - 60.02% | 4★: 100 - 60.02% | 5★: 90 - 50% | 6★: 90 - 50% | 7★: 90 - 50%] While Yelena is in Elimination Mode, her target cannot Evade or cause attacks to Miss. No effect against Mutant Champions."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: The Red Room (Black Widow, Black Widow (Deadly Origin)) — Yelena Belova: While the Opponent is suffering from a Bleed Vulnerability Debuff, they are also inflicted with a non-stacking 25% Sabotage Debuff. This Sabotage deals Direct Damage by inflicting Yelena’s Instant Bleed. Other Synergy Champions: Start each fight with an indefinite 35% Endurance Passive. Unique Synergy: Does not stack with duplicate synergies. | Mercenary Competition (Absorbing Man, Deadpool (X-Force), Hit-Monkey, Silver Sable) — Yelena Belova: Personal Impact and Disarm effects start paused for 6 seconds. #Mercenary & #Villain Champions: +5% Attack Rating and +400 Critical Damage Rating. Unique Synergy: Does not stack with duplicate synergies. | Perfectly Placed Shots (Hawkeye, Bullseye, Longshot) — Synergy Champions: Bleed effects that are inflicted during a non-contact attack gain 25% potency, excludes Special Attack 3. Unique Synergy: Does not stack with duplicate synergies. | A.I.M. Alumni (M.O.D.O.K., Sunspot, Hulkling, Wiccan) — Synergy Champions: +5% Attack Rating and +400 Critical Damage Rating. These bonuses are doubled while at Combo Meter 25+. Unique Synergy: Does not stack with duplicate synergies. | Teammates - Level 3 (Ghost, Taskmaster, Red Guardian) — All Champions: +5% Perfect Block Chance.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Yelena_Belova"
+}

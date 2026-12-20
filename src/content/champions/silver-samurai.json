@@ -1,0 +1,27 @@
+{
+  "name": "Silver Samurai",
+  "class": "Mutant",
+  "tags": [
+    "#Offensive: Burst",
+    "#Control: Denial",
+    "#Mercenary",
+    "#Villain",
+    "#Size: M",
+    "#Silver",
+    "#Metal"
+  ],
+  "immunities": [
+    "Silver Samurai can generate tachyon charges within his own body, making all his attacks deal Energy Damage and granting him 100% Resistance to Bleed effects"
+  ],
+  "utility": [
+    "Special 1 (Shuriken Whispers): Let shurikens fly before leaning in for some swift strikes. On activation and on the first two hits of this attack, consume up to 10 Combo from the Opponent’s Combo Meter. During this attack, increase the current potency of Silver Samurai's Overload Passive by 10% per Daunted on the Opponent.",
+    "Special 2 (Honor Bound in Silent Steel): A powerful flurry of steel and sheer power. The first hit consumes up to 100 Combo from the Opponent’s Combo Meter.",
+    "Special 3 (Ghost in Moonlit War): The ultimate showdown commences. Gain a non-stacking 35% Power Efficiency Passive for 30 seconds. Inflict a non-stacking 15% Overload Passive for 60 seconds."
+  ],
+  "awakening": {
+    "summary": "Silver Shogun - Always Active: Silver Samurai lives for the big fight, yearning for a challenge. At the start of a Battlegrounds or final Quest node fight, he grants the Opponent 20 Combo Meter and he gains a X% Power Efficiency Passive for 30 seconds. [Power Efficiency % by tier (2★–7★): 2★: 15 - 26.03% | 3★: 15 - 26.03% | 4★: 15 - 26.03% | 5★: 15 - 30.01% | 6★: 15 - 30.01% | 7★: 15 - 30.01%] Each hit of Special Attacks 1 and 2 gain +X Critical Rating per Daunted on the Opponent. [Critical Rating by tier (2★–7★): 2★: 34.69 - 80.16 | 3★: 37.76 - 87.23 | 4★: 40.82 - 94.3 | 5★: 42.86 - 110.61 | 6★: 45.92 - 118.51 | 7★: 56.12 - 144.85]"
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Licensed to Kill (Lady Deathstrike) — Silver Samurai: Knocking down the Opponent grants them 10 Combo Meter. Lady Deathstrike: Until Lady Deathstrike activates Ferocity for the first time each fight, when the Opponent activates a Special Attack, she gains an Unstoppable Passive for the duration of the Special. Unique Synergy: Does not stack with duplicate synergies. | Looking For A Hand? (Wolverine, Old Man Logan, Wolverine (Weapon X)) — Silver Samurai: While the Opponent is cornered, gain +300 Critical Rating. Other Synergy Champions: While either Champion is cornered, personal Bleed Debuffs gain 20% increased potency. Unique Synergy: Does not stack with duplicate synergies. | Silver Linings (Silver Sable, Silver Centurion, Silver Surfer) — Silver Samurai: Medium and Heavy Attacks gain +155 Critical Rating. All #Silver Champions: +155 Critical Damage Rating. Unique Synergy: Does not stack with duplicate synergies. | Enemies - Level 3 (Black Widow, Daredevil (Classic), Ronin, Spider-Man (Classic)) — All Champions: +155 Critical Rating.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Silver_Samurai"
+}
