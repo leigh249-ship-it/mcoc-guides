@@ -58,26 +58,29 @@ const classColors: Record<string, string> = {
     </header>
 
     <section class="rounded-xl bg-zinc-900/60 border border-zinc-800 p-5 space-y-4">
-      <div class="grid sm:grid-cols-3 gap-3">
+      <div class="grid sm:grid-cols-4 gap-3">
         <input id="filter-search" type="search" placeholder="Search name or #tag (e.g. #Metal)..." class="sm:col-span-2 w-full rounded-lg bg-zinc-950 border border-zinc-800 px-3.5 py-2 text-sm text-zinc-100 placeholder-zinc-500 focus:outline-none focus:border-blue-500" />
+        <details id="immunity-dropdown" class="relative">
+          <summary class="list-none cursor-pointer w-full rounded-lg bg-zinc-950 border border-zinc-800 px-3 py-2 text-sm text-zinc-100 flex items-center justify-between gap-2 select-none hover:border-zinc-700">
+            <span id="immunity-label">All Immunities</span>
+            <svg class="w-3 h-3 opacity-70" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+          </summary>
+          <div class="absolute z-30 mt-1 w-64 max-h-80 overflow-y-auto rounded-lg border border-zinc-800 bg-zinc-950 shadow-xl p-2">
+            <p class="px-2 pb-2 text-[11px] text-zinc-500">Tick several to find champions immune to all of them. * means conditional, or a resistance rather than full immunity.</p>
+            {IMMUNITY_FILTERS.map((imm) => (
+              <label class="flex items-center gap-2 px-2 py-1.5 rounded-md text-sm text-zinc-300 hover:bg-zinc-900 cursor-pointer select-none">
+                <input type="checkbox" data-immunity-filter value={imm.toLowerCase()} data-name={imm} class="rounded bg-zinc-950 border-zinc-700 text-blue-500 focus:ring-0" />
+                <span>{imm}</span>
+              </label>
+            ))}
+            <button type="button" id="immunity-clear" class="mt-1 w-full text-left px-2 py-1.5 text-xs text-zinc-400 hover:text-zinc-200 underline">Clear immunities</button>
+          </div>
+        </details>
         <select id="filter-utility" class="w-full rounded-lg bg-zinc-950 border border-zinc-800 px-3 py-2 text-sm text-zinc-100 focus:outline-none focus:border-blue-500">
           <option value="">All Utility</option>
           {UTILITY_FILTERS.map((util) => <option value={util.toLowerCase()}>{util}</option>)}
         </select>
       </div>
-
-      <fieldset class="pt-2 border-t border-zinc-800">
-        <legend class="text-xs uppercase tracking-wider text-zinc-400 font-semibold pb-2">Immune to <span class="normal-case tracking-normal text-zinc-500">(tick several to find champions immune to all of them)</span></legend>
-        <p class="text-xs text-zinc-500 pb-2">* means conditional, or a resistance rather than full immunity. Check the champion page for details.</p>
-        <div class="flex flex-wrap gap-x-4 gap-y-2">
-          {IMMUNITY_FILTERS.map((imm) => (
-            <label class="inline-flex items-center gap-1.5 text-sm text-zinc-300 cursor-pointer select-none">
-              <input type="checkbox" data-immunity-filter value={imm.toLowerCase()} class="rounded bg-zinc-950 border-zinc-700 text-blue-500 focus:ring-0" />
-              <span>{imm}</span>
-            </label>
-          ))}
-        </div>
-      </fieldset>
 
       <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-zinc-800">
         <div class="flex flex-wrap gap-1.5" id="class-filters">
@@ -148,6 +151,15 @@ const classColors: Record<string, string> = {
   <script is:inline>
     const searchInput = document.getElementById('filter-search');
     const immunityBoxes = document.querySelectorAll('[data-immunity-filter]');
+    const immunityDropdown = document.getElementById('immunity-dropdown');
+    const immunityLabel = document.getElementById('immunity-label');
+    function updateImmunityLabel() {
+      const names = Array.from(immunityBoxes).filter((b) => b.checked).map((b) => b.dataset.name);
+      immunityLabel.textContent = names.length === 0 ? 'All Immunities' : names.length <= 2 ? names.join(' + ') : names.length + ' immunities selected';
+    }
+    document.addEventListener('click', (e) => { if (!immunityDropdown.contains(e.target)) immunityDropdown.open = false; });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') immunityDropdown.open = false; });
+    document.getElementById('immunity-clear').addEventListener('click', () => { immunityBoxes.forEach((b) => { b.checked = false; }); updateImmunityLabel(); applyFilters(); });
     const utilitySelect = document.getElementById('filter-utility');
     const suicideCheckbox = document.getElementById('filter-suicides');
     const resetBtn = document.getElementById('reset-filters');
@@ -191,12 +203,13 @@ const classColors: Record<string, string> = {
     });
 
     searchInput.addEventListener('input', applyFilters);
-    immunityBoxes.forEach((b) => b.addEventListener('change', applyFilters));
+    immunityBoxes.forEach((b) => b.addEventListener('change', () => { updateImmunityLabel(); applyFilters(); }));
     utilitySelect.addEventListener('change', applyFilters);
     suicideCheckbox.addEventListener('change', applyFilters);
     resetBtn.addEventListener('click', () => {
       searchInput.value = '';
       immunityBoxes.forEach((b) => { b.checked = false; });
+      updateImmunityLabel();
       utilitySelect.value = '';
       suicideCheckbox.checked = false;
       classButtons[0].click();
