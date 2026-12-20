@@ -61,7 +61,7 @@ const sortedEverest = [...everestGuides].sort((a, b) =>
         </div>
       </div>
 
-      <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-3 pt-2">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-2">
         <a href="/champions" class="group rounded-xl bg-zinc-950/80 border border-zinc-800 p-4 hover:border-blue-500/60 transition">
           <span class="text-xs uppercase tracking-wider text-blue-400 font-semibold">Database</span>
           <div class="mt-1 flex items-baseline justify-between gap-2">
@@ -75,18 +75,9 @@ const sortedEverest = [...everestGuides].sort((a, b) =>
           <span class="text-xs uppercase tracking-wider text-emerald-400 font-semibold">Progression</span>
           <div class="mt-1 flex items-baseline justify-between gap-2">
             <span class="font-semibold text-zinc-100 group-hover:text-emerald-300">Story</span>
-            <span class="text-xs text-zinc-400">{storyQuests.length}</span>
+            <span class="text-xs text-zinc-400">{storyQuests.length + sortedEpilogue.length}</span>
           </div>
-          <p class="text-xs text-zinc-500 mt-1">Acts 6–9 paths & boss phases.</p>
-        </a>
-
-        <a href="#epilogue" class="group rounded-xl bg-zinc-950/80 border border-zinc-800 p-4 hover:border-indigo-500/60 transition">
-          <span class="text-xs uppercase tracking-wider text-indigo-400 font-semibold">Post-Act 9</span>
-          <div class="mt-1 flex items-baseline justify-between gap-2">
-            <span class="font-semibold text-zinc-100 group-hover:text-indigo-300">The Epilogue</span>
-            <span class="text-xs text-zinc-400">{sortedEpilogue.length}</span>
-          </div>
-          <p class="text-xs text-zinc-500 mt-1">Elder progression story quests.</p>
+          <p class="text-xs text-zinc-500 mt-1">Acts 6–9 & Epilogue paths, boss phases.</p>
         </a>
 
         <a href="#carina" class="group rounded-xl bg-zinc-950/80 border border-zinc-800 p-4 hover:border-amber-500/60 transition">
@@ -112,9 +103,9 @@ const sortedEverest = [...everestGuides].sort((a, b) =>
     <section id="story" class="space-y-5 scroll-mt-24">
       <div class="flex items-center justify-between border-b border-zinc-800 pb-3">
         <h2 class="text-2xl font-bold">Story Quests</h2>
-        <span class="text-xs text-zinc-400">{storyQuests.length} published</span>
+        <span class="text-xs text-zinc-400">{storyQuests.length + sortedEpilogue.length} published</span>
       </div>
-      {sortedActs.length > 0 ? (
+      {sortedActs.length > 0 || sortedEpilogue.length > 0 ? (
         <div class="space-y-6">
           {sortedActs.map(({ act, quests }) => (
             <div class="space-y-3">
@@ -132,35 +123,28 @@ const sortedEverest = [...everestGuides].sort((a, b) =>
               </div>
             </div>
           ))}
+          {sortedEpilogue.length > 0 && (
+            <div id="epilogue" class="space-y-3 scroll-mt-24">
+              <h3 class="text-sm font-semibold uppercase tracking-wider text-zinc-400">The Epilogue <span class="normal-case tracking-normal text-zinc-500">Post-Act 9</span></h3>
+              <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                {sortedEpilogue.map((q) => {
+                  const partLabel = q.data.quest ? `Part ${q.data.part}.${q.data.quest}` : `Part ${q.data.part}`;
+                  return (
+                    <a href={`/epilogue/${q.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-emerald-500/50 transition space-y-1.5">
+                      <div class="flex items-center justify-between text-xs text-emerald-400 font-medium">
+                        <span>Epilogue {partLabel}</span>
+                        <span class="text-zinc-500">{q.data.paths.length} paths</span>
+                      </div>
+                      <div class="font-semibold text-zinc-100">{q.data.title}</div>
+                    </a>
+                  );
+                })}
+              </div>
+            </div>
+          )}
         </div>
       ) : (
         <p class="text-sm text-zinc-500">No story guides added yet.</p>
-      )}
-    </section>
-
-    <section id="epilogue" class="space-y-5 scroll-mt-24">
-      <div class="flex items-center justify-between border-b border-zinc-800 pb-3">
-        <h2 class="text-2xl font-bold">The Epilogue</h2>
-        <span class="text-xs text-zinc-400">{sortedEpilogue.length} published</span>
-      </div>
-      {sortedEpilogue.length > 0 ? (
-        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
-          {sortedEpilogue.map((q) => {
-            const partLabel = q.data.quest ? `Part ${q.data.part}.${q.data.quest}` : `Part ${q.data.part}`;
-            return (
-              <a href={`/epilogue/${q.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-indigo-500/50 transition space-y-1.5">
-                <div class="flex items-center justify-between text-xs text-indigo-400 font-medium">
-                  <span>{partLabel}</span>
-                  <span class="text-zinc-500">{q.data.paths.length} paths</span>
-                </div>
-                <div class="font-semibold text-zinc-100">{q.data.title}</div>
-                <p class="text-xs text-zinc-400 line-clamp-1">{q.data.overview}</p>
-              </a>
-            );
-          })}
-        </div>
-      ) : (
-        <p class="text-sm text-zinc-500">No Epilogue quests added yet.</p>
       )}
     </section>
 

@@ -3,6 +3,9 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 
 const storyQuests = await getCollection('story');
+const epilogueQuests = (await getCollection('epilogue')).sort(
+  (a, b) => a.data.part - b.data.part || (a.data.quest ?? 0) - (b.data.quest ?? 0)
+);
 
 const storyByAct = new Map<number, typeof storyQuests>();
 for (const q of storyQuests) {
@@ -29,10 +32,10 @@ const sortedActs = Array.from(storyByAct.entries())
         <h1 class="text-3xl font-bold mt-1">Story Quests</h1>
         <p class="text-sm text-zinc-400 mt-1">Path breakdowns, choice node tips, and boss phase guides grouped by Act.</p>
       </div>
-      <span class="text-sm text-zinc-400">{storyQuests.length} quests published</span>
+      <span class="text-sm text-zinc-400">{storyQuests.length + epilogueQuests.length} quests published</span>
     </header>
 
-    {sortedActs.length > 0 ? (
+    {sortedActs.length > 0 || epilogueQuests.length > 0 ? (
       <div class="space-y-8">
         {sortedActs.map(({ act, quests }) => (
           <section class="space-y-3">
@@ -51,6 +54,26 @@ const sortedActs = Array.from(storyByAct.entries())
             </div>
           </section>
         ))}
+        {epilogueQuests.length > 0 && (
+          <section id="epilogue" class="space-y-3 scroll-mt-24">
+            <h2 class="text-lg font-semibold text-zinc-200 border-b border-zinc-900 pb-2">The Epilogue <span class="text-xs font-normal text-zinc-500">Post-Act 9</span></h2>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+              {epilogueQuests.map((q) => {
+                const partLabel = q.data.quest ? `Part ${q.data.part}.${q.data.quest}` : `Part ${q.data.part}`;
+                return (
+                  <a href={`/epilogue/${q.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-emerald-500/50 transition space-y-1.5">
+                    <div class="flex items-center justify-between text-xs text-emerald-400 font-medium">
+                      <span>Epilogue {partLabel}</span>
+                      <span class="text-zinc-500">{q.data.paths.length} paths</span>
+                    </div>
+                    <div class="font-semibold text-zinc-100">{q.data.title}</div>
+                    {q.data.overview && <p class="text-xs text-zinc-400 line-clamp-2">{q.data.overview}</p>}
+                  </a>
+                );
+              })}
+            </div>
+          </section>
+        )}
       </div>
     ) : (
       <p class="text-sm text-zinc-500">No story guides added yet.</p>
