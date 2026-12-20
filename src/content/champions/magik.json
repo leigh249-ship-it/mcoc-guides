@@ -1,0 +1,25 @@
+{
+  "name": "Magik",
+  "class": "Mystic",
+  "tags": [
+    "#Control: Denial",
+    "#Hero",
+    "#Dimensional Being",
+    "#X-Men",
+    "#S.H.I.E.L.D.",
+    "#Size: S",
+    "#Midnight Sons"
+  ],
+  "immunities": [],
+  "utility": [
+    "Soul Strike: Grants Opponent no Power; 100% chance to Nullify (dealing +X Energy Damage if a Buff is removed); 100% chance to enter Limbo during the attack.",
+    "Severance: Grants Opponent no Power; 100% chance to enter Limbo during the attack; 85% chance to Power Lock for 9 seconds; 100% chance to Power Steal 33% of enemy Power.",
+    "Singularity: Grants Opponent no Power; 100% chance to Nullify all Buffs and increase Attack by +X for each Buff removed."
+  ],
+  "awakening": {
+    "summary": "Darkchyld (Passive): Filling a Power bar gives a 25% chance (+12.5% at 2 bars, +25% at 3 bars, scaled by 1–100% Signature multiplier) to enter Limbo for 3 seconds."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Friends (Storm: +130 Armor Rating); Enemies (Juggernaut: +155 Crit Rating); Family (Colossus, Unstoppable Colossus: +5% Health); Teammates (Cyclops (New Xavier School), Guillotine: +5% Perfect Block Chance). Incoming: Colossus, Dani Moonstar, Gentle, Guillotine, Heimdall, Invisible Woman, Karnak, Magneto, Magneto (House of X), Morningstar, Nico Minoru, Platinumpool, Purgatory, Spot, Storm, Sunspot, Unstoppable Colossus, Warlock, Wong.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Magik"
+}

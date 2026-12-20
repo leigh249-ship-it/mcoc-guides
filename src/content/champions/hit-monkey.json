@@ -1,0 +1,21 @@
+{
+  "name": "Hit-Monkey",
+  "class": "Skill",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Mercenary",
+    "#Size: S"
+  ],
+  "immunities": [],
+  "utility": [
+    "Monkey Business: Has Vigilance if Assassin's Cunning is active and is Unblockable if Primal Rage is active; causing a Miss to fail or breaking Block refreshes both and grants Vigilance and Unblockable until either expires.",
+    "Barrels of Monkey: Guaranteed Critical Hits if activated immediately after a Critical Hit; pauses Assassin's Cunning and Primal Rage during the attack.",
+    "Macaque Massacre: Gains a +X Cruelty Buff for 27 seconds; while active, striking the Opponent pauses Assassin's Cunning and Primal Rage for 0.3 seconds."
+  ],
+  "awakening": {
+    "summary": "The Monkey, The Myth, The Legend (Passive): While Opponent is at/above 25% HP or #Mercenary, Assassin's Cunning and Primal Rage last 0.5–3.5s (0.5–3s on 2–4★) longer; while Opponent is below 25% HP or #Mercenary, passively reduces their Defensive Ability Accuracy by 10–40.06% (10–30.05% on 2–4★)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Not The Face! (Deadpool, Deadpool (X-Force): Hit-Monkey deals 50% instant Passive Bleed on Bleed immunity; Deadpools SP1 final hit 100% Bleed/Shbleed 120% over 6s); Spider-Monkey (Spider-Man (Classic): Hit-Monkey gains Lv1 Assassin Mastery vs #Mercenary or below 25% HP; Spider-Man 6+ Webbing inflicts Fragility); Furry Frenemies (Rocket Raccoon, Squirrel Girl, Beast: Hit-Monkey Crits 30% chance for -700 Armor Break 6s; Rocket +1 Scrap on Crits; Squirrel Girl/Beast 5s Combo Shield once); No Evil (Daredevil (Hell's Kitchen), Hawkeye, Black Bolt: Hit-Monkey Heavy last 3 hits Guaranteed Crits; Daredevil +100% Perfect Block vs non-contact Physical; Hawkeye +20% Arrow Attack vs Bleeding; Black Bolt +300 Crit Rating per Buff); Enemies (Black Widow (Deadly Origin), Elektra, Luke Cage, Taskmaster: +155 Crit Rating); Teammates (Old Man Logan, Masacre: +5% Perfect Block Chance). Incoming: Crossbones, Jubilee, Negasonic Teenage Warhead, Peni Parker, Spider-Man (Pavitr Prabhakar), Yelena Belova.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Hit-Monkey"
+}

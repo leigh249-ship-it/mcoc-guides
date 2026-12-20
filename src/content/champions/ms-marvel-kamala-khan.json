@@ -1,0 +1,26 @@
+{
+  "name": "Ms. Marvel (Kamala Khan)",
+  "class": "Cosmic",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Hero",
+    "#Inhuman",
+    "#Champions",
+    "#A-Force",
+    "#Size: S"
+  ],
+  "immunities": [
+    "Full immunity to Poison"
+  ],
+  "utility": [
+    "Morpho-Punch: Triggers up to 4 stacks of Fury (+X Attack Rating each for 9s); all Specials Nullify 2 Opponent Buffs while Ms. Marvel has 3+ Fury stacks.",
+    "Stretchy Cosmic Kick: 100% chance to gain 10s Fury Buff (+X Attack Rating).",
+    "Fake Out: 90% chance to grant a permanent Fury effect (+X Attack Rating)."
+  ],
+  "awakening": {
+    "summary": "Morphogenetics (Passive): Increases Fury durations by +2.2–8s (+2–7.5s on 2–4★) and increases Fury potency by +10%."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Idol (Ms. Marvel: +4% Health & Attack); Idol (Captain Marvel (Classic): +4% Health & Attack); Teammates (Spider-Man (Miles Morales), Thor (Jane Foster): +5% Perfect Block Chance); Teammates (Vision: +5% Perfect Block Chance). Incoming: Black Bolt, Captain Marvel, Cassie Lang, Dust, Howard the Duck, Ironheart, Kate Bishop, Nick Fury, Photon, She-Hulk, Silk, Spider-Man (Miles Morales), Spider-Man (Stark Enhanced), Spider-Punk, Viv Vision, Wolverine (X-23).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Ms._Marvel_(Kamala_Khan)"
+}

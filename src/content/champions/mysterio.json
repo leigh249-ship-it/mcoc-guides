@@ -1,0 +1,27 @@
+{
+  "name": "Mysterio",
+  "class": "Tech",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Metal",
+    "#Size: M",
+    "#Villain",
+    "#Stark Tech",
+    "#Sinister Six"
+  ],
+  "immunities": [
+    "Full Poison immunity",
+    "Ability Accuracy cannot be decreased (Mental Immunity synergy with Emma Frost adds Reverse Controls immunity)"
+  ],
+  "utility": [
+    "Out of Nowhere: Gains Reflection Gas Passive for 4s (+1s per Chemical Gas consumed); stores incoming damage taken and upon expiry reflects 70% to Opponent and Regenerates 100% of damage taken.",
+    "Invisible Killer: Gains Illusion Gas Passive for 4s (+1s per Chemical Gas consumed); inflicts Power Drain Debuff (6% max Power/sec) and grants 25% Miss chance (100% while charging Heavy).",
+    "Right Behind You: Gains Frenzy Gas Passive for 10s (+4s per Chemical Gas consumed), granting +X Attack Rating and +300% Poison potency."
+  ],
+  "awakening": {
+    "summary": "Lethal Gas (Passive): Generates 1 Chemical Gas every 19.8–6.01 seconds (26–10.11s on 2–4★)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Mine Can Hover (Night Thrasher: Mysterio 70% Falter on forward dash); Encroaching Insanity (Daredevil Classic/HK: Mysterio Poisons +2s); Enhanced Illusionist (Spider-Man (Stealth Suit): Mysterio Reflection/Illusion/Frenzy Gas +2s); Mental Immunity (Emma Frost: both Immune to reverse controls); Nemesis (Spider-Gwen, Spider-Man Classic/Symbiote/Miles/Stark/Stealth: +8% Attack at 5★+). Incoming: Dani Moonstar, Daredevil (Hell's Kitchen), Invisible Woman, Kindred, Lizard, Old Man Logan, Peni Parker, Sandman, Scorpion, Shocker, Silver Surfer, Spider-Man (Miles Morales), Spot, The Hood, Vision (Aarkus), Viv Vision, Vulture.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Mysterio"
+}

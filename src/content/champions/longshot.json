@@ -1,0 +1,23 @@
+{
+  "name": "Longshot",
+  "class": "Mystic",
+  "tags": [
+    "#Offensive: Burst",
+    "#Hero",
+    "#Size: M",
+    "#X-Men",
+    "#Carina's Challengers"
+  ],
+  "immunities": [],
+  "utility": [
+    "Final Cut: Consumes 2 Good Karma; cannot Miss or be Auto-Blocked; with Pure of Heart active, first hit inflicts 7 Instant Bleeds (X Direct Damage each, scaling with Crit Damage multiplier).",
+    "Workers' Compensation: Final hit inflicts Incinerate (X Energy Damage over 12s, removing Perfect Block & -50% Block Proficiency) and Fate Seal while active, removing all Buffs & Bad Karma to deal Passive Incinerates (X Energy Damage over 1s each, max 10, scaling with Crit Damage Rating); with Pure of Heart active, triggers on activation paused until attack ends.",
+    "Comedy of Errors: Stuns Opponent for 3.5 seconds; with Pure of Heart active, gains up to +X Attack Rating based on Good Karma."
+  ],
+  "awakening": {
+    "summary": "Fortune Favors the Lucky (Passive): 18–60% (14.4–48% on 2–4★) chance to Nullify any Buff and replace it with Bad Karma; Nullifying a True Strike, Unstoppable, or Unblockable Buff grants Longshot a matching Buff for 2–7s (2–5.6s on 2–4★)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Civil War Stories (Captain America (Infinity War), Captain America: Longshot starts with 5 Good Karma vs Villains; Cap IW starts with 1 Kinetic Potential vs Avengers/New Avengers; Cap -110% Ability Power Rate vs Fatigued); Mojoverse (Mojo: Mojo 50% chance not to lose Followers on failed Prompt; Longshot SP1 deals Degen vs Bleed-immune); Heartthrob (Rogue: Longshot SP2 42% chance for extra Incinerate per Bad Karma removed; Rogue deals 20% Degen per stolen Buff; Female Champions +200 Crit Rating & +12% AA); Probably OP (Domino: Longshot Pure of Heart +4s; Domino +10% Power bar if Opponent unstruck during Stun). Incoming: America Chavez, Arcade, Black Cat, Captain Britain, Dazzler, Jubilee, Kushala, Mojo, Spider-Man 2099, Spiral, Yelena Belova.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Longshot"
+}

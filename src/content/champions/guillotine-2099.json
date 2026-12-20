@@ -1,0 +1,26 @@
+{
+  "name": "Guillotine 2099",
+  "class": "Tech",
+  "tags": [
+    "#Control: Denial",
+    "#Offensive: Raw Damage",
+    "#Robot",
+    "#Metal",
+    "#Size: S",
+    "#Carina's Challengers"
+  ],
+  "immunities": [
+    "Advanced Robotics grants full Bleed and Poison immunity"
+  ],
+  "utility": [
+    "Special 1 (Soul Slash): Final hit drains 20% enemy current Power per Digi-Soul (40% per Digi-Soul if attack does not make contact).",
+    "Special 2 (LFM 99 Soulsplitter): On activation, 100% chance to inflict a 12s Spectre Debuff (-120% Regeneration Rate).",
+    "Special 3 (Soul Digitizer): KOs opponent at or below 5% Max Health (damage cannot be prevented/reduced); if SP3 KOs opponent, starts next fight at 100 Combo Meter."
+  ],
+  "awakening": {
+    "summary": "Advanced A.I. Integration (Passive): When struck, 16.41–100% (16.41–76.71% on 2–4★) chance to gain a Combo Shield Passive lasting 2s (+2s per Digi-Soul; 60s cooldown); while active, incoming hit damage (excl. SP3) is capped at 10% Max Health."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Our Shared Curse (Morningstar, Guillotine: Guillotine 2099 +30% Degen potency; Guillotine +20% Bleed AA & duration; Morningstar +300 Crit Damage per Soul); A.I. Uprising (Nebula, Sentinel, Warlock, Darkhawk: gain 70% Power Bar when immunity prevents Bleed/Poison, 12s cooldown); Enemies (Punisher 2099: +155 Crit Rating); Nemesis (Mephisto: +6% Attack Rating). Incoming: Gamora, Guillotine, Guillotine (Deathless), Lumatrix, Magneto, Nebula, Punisher 2099, Ultron.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Guillotine_2099"
+}

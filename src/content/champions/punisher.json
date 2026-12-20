@@ -1,0 +1,27 @@
+{
+  "name": "Punisher",
+  "class": "Skill",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Hero",
+    "#Defenders",
+    "#Thunderbolts",
+    "#Size: M"
+  ],
+  "immunities": [
+    "40% Bleed Resistance",
+    "Immune to Wither",
+    "gains stacking +X Physical Resistance Passives (127.96 to 206.99, max 20) on 1st or 3rd Light Attack"
+  ],
+  "utility": [
+    "Special 1 (Street Justice): First hit inflicts 20s 50% Injury Passive; if Unstoppable, pauses it, gun shots are Guaranteed Crits, and final shot grants 10s Precision Passive (+728.57 to 1178.57 Crit Rating) & +300% Bleed tick rate.",
+    "Special 2 (Punishment): Below 1 Bar Power, hits into Block grant 15% Power; Purifies Petrify on activation; final hit into Block grants 1.75s Unstoppable Passive and opponent blocks more (gun shots Guaranteed Crits with Impact/Indestructible).",
+    "Special 3 (Payback): Gains +1133.33 to 1833.33 Attack Rating per personal Endurance and +2833.33 to 4583.33 Attack Rating if Indestructible."
+  ],
+  "awakening": {
+    "summary": "Open Wounds - Always Active: When a Bleed Debuff expires on opponent, 25% chance (+100% flat while Precision is active) to inflict 2s Bleed Passive (47.47-82.46 to 2737.2-5885.42 Direct Damage)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: A Good Lie (Franken-Castle); Rivals - Level 3 (Spider-Man (Classic), Captain America, Wolverine, Daredevil (Classic), Daredevil (Hell's Kitchen), Kingpin); Teammates - Level 3 (Rhino, Luke Cage, Red Hulk, Elektra). Incoming: Headache (Anti-Venom); Crime and Punishment (Black Cat); Fisk's Downfall (Daredevil (Hell's Kitchen)); Dark Justice (Darkhawk); Teammates - Level 3 (Deadpool); Enemies - Level 3 (Dragon Man, Mister Negative, The Hood); Castles And Gallows (Franken-Castle); Rivals - Level 3 (Ghost Rider, Spider-Gwen); Nemesis - Level 3 (Jack O'Lantern); Tormented Souls / It's Alive! (Morbius); Midnight Pursuit (Night Thrasher); Cross Training (Punisher 2099); Friends - Level 3 (Rhino); Don't Mock the Shocker! (Shocker); Ross' Thunderbolts (The Leader); United By Chance (Werewolf By Night).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Punisher"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Scarlet Witch",
+  "class": "Mystic",
+  "tags": [
+    "#Defensive: Guard",
+    "#Hero",
+    "#Size: S",
+    "#Avengers",
+    "#A-Force"
+  ],
+  "immunities": [],
+  "utility": [
+    "Crushing Blow: First successful hit creates 1 Instability.",
+    "Chaos Bombardment: Each hit inflicts a random 10s Debuff (Poison with -30% Regen, Coldsnap, or Incinerate removing Perfect Block & -50% Block Proficiency) dealing X Damage; duration +20% per Buff on either Champion (max +100%).",
+    "Collective Destruction: Nullifies up to 5 Opponent Buffs (+X Attack per Buff Nullified); removes all Instabilities, each inflicting a 10s Passive Degeneration dealing X Direct Damage."
+  ],
+  "awakening": {
+    "summary": "Organized Chaos (On Chaos Surge Activation): 20% chance per Instability to inflict a 3s Petrify (40–100%; 30–80% on 2–4★) or Armor Break (-X Armor) vs Cosmic/Mystic/Tech Opponents, and 20% chance per Instability to inflict a 3s Power Sting (X Direct Damage) or Heal Block vs Cosmic/Mutant/Skill Opponents."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Decimation (Wolverine, Storm, Cyclops (New Xavier School), Emma Frost: Scarlet Witch copied Buffs +25% duration; Mutant Opponents -30% AA during Specials); Chaos Rising (Scarlet Witch (Classic): Scarlet Witch starts with 2 Instability; Classic +20% Buff duration & -20% Debuff duration); Till Infinity Do Us Part (Vision, Vision (Age of Ultron): Scarlet Witch 7.5% chance for 30% Aptitude 18s on Chaos Surge; Visions Heavy vs Heal Blocked grants +1000 Fury 15s); Demonic Pact (Mephisto, Dormammu: Scarlet Witch Chaos Surge grants 4% Regen instead of Prowess; Dormammu Imbued +1250 Attack; Mephisto Aura on failed Buff; #Dimensional Beings +15% Ability Power Rate); Friends (Captain America, Doctor Strange, Hawkeye, Black Widow: +6% Health); Family (Magneto, Magneto (House of X): +130 Armor Rating). Incoming: High Evolutionary, Nico Minoru, Pixie, Quicksilver, Toad, Wiccan.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Scarlet_Witch"
+}

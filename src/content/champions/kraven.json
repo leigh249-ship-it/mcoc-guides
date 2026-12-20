@@ -1,0 +1,26 @@
+{
+  "name": "Kraven",
+  "class": "Skill",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Villain",
+    "#Silver",
+    "#Sinister Six",
+    "#Thunderbolts",
+    "#Size: L"
+  ],
+  "immunities": [
+    "Endurance Passive: Each non-damaging Debuff received reduces future non-damaging Debuff duration by 10% (max 8 stacks)"
+  ],
+  "utility": [
+    "Special 1 (Hunter Fury): Sets a Trap at opponent's location (arms in 5s; immediate at Kraven's location as Defender). If already Rooted, increases Crit Damage by 147.83 to 239.13 by tier. Pauses Bleeds and grants 20s True Accuracy Buff.",
+    "Special 2 (Dirty Tricks): Grants 20s Precision Buff (+875.76 to +1416.67 Crit Rating, max 5). First hit is Unblockable and inflicts 3s Poison (174 to 10071 Direct Damage, -30% healing). Refreshes Bleeds if Rooted; pushing into Trap retriggers Trap.",
+    "Special 3 (The Way of the Hunter): Grants Cruelty Buff (+188.89 to +305.56 Crit Damage) until knocked down. If Rooted, opponent gains no Power during SP3 and Cruelty potency doubles; otherwise springs any placed Trap."
+  ],
+  "awakening": {
+    "summary": "Entrapment - Passive: While opponent is Rooted, Dash Attacks grant Trample Passive (Unblockable except vs Well-Timed Blocks) and all Bleeds become Critical Bleeds, multiplying potency by 100-170.03% (2-4★) / 102.45-200% (5-7★) of Critical Damage."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Sinister Six (Doctor Octopus, Electro, Green Goblin, Rhino, Vulture); Fun Adventures (Squirrel Girl); Big Game (Sasquatch, Beast, Dragon Man); Misunderstanding (Venompool, Agent Venom); Pressure Points (Tigra); Obsession (Spider-Man (Symbiote), Spider-Man (Classic)). Incoming: Claws (Arcade); Enemies - Level 3 (Deadpool (X-Force)); Legion Accursed (Diablo); Sinister Manipulator (Kindred); Just Another Sinister Six (Lizard); Teammates - Level 3 (Sandman, Scorpion); Into the Villain-Verse (Spider-Man (Supreme)).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Kraven"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Juggernaut",
+  "class": "Mystic",
+  "tags": [
+    "#Defensive: Tank",
+    "#Villain",
+    "#Brotherhood of Mutants",
+    "#Thunderbolts",
+    "#Psychic Shielding",
+    "#Size: XL"
+  ],
+  "immunities": [
+    "Immune to Reversed Controls"
+  ],
+  "utility": [
+    "Tremor: Activates Crimson Gem of Cyttorak if disabled; gains an Energize Buff (+25% Combat Power Rate) for 10 seconds.",
+    "Aftershock: Activates Crimson Gem of Cyttorak if disabled; each hit deals a burst of X Physical Damage; at Maximum Momentum, 100% chance to gain a +X Fury Buff for 10 seconds.",
+    "Avatar of Cyttorak: Activates Crimson Gem of Cyttorak if disabled and prevents it from being removed for 20 seconds; at Maximum Momentum, inflicts a 4-second Stun Debuff."
+  ],
+  "awakening": {
+    "summary": "Gem Acclimation (Passive): Crimson Gem of Cyttorak's Weakness Passive is reduced to 30–5% and becomes a Debuff instead; all attacks have a 1.5–3% chance per Unstoppable Buff to Nullify a Buff from the Opponent."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Enemies (Colossus, Unstoppable Colossus; Hulk: +155 Crit Rating); Nemesis (Doctor Strange: +5% Attack Rating). Incoming: Attuma, Cassandra Nova, Colossus, Deadpool (X-Force), Diablo, Ikaris, Jabari Panther, Luke Cage, Magik, Magneto, Magneto (House of X), Nightcrawler, Thor, Unstoppable Colossus, White Tiger.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Juggernaut"
+}

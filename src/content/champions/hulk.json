@@ -1,0 +1,29 @@
+{
+  "name": "Hulk",
+  "class": "Science",
+  "tags": [
+    "#Defensive: Tank",
+    "#Hero",
+    "#Gamma",
+    "#Size: XL",
+    "#Illuminati",
+    "#Avengers",
+    "#Defenders",
+    "#Cul's Worthy"
+  ],
+  "immunities": [
+    "Full Poison immunity",
+    "up to 90% Degeneration Resistance (scales with missing Health)"
+  ],
+  "utility": [
+    "Groundswell: Final hit inflicts a 4-second Stun Debuff (+100% duration in Gamma Rage); each infliction reduces its duration by 60% until next Gamma Rage.",
+    "Thunderclap: Final hit inflicts 1 Trauma Debuff (3s, +5% recent damage burst as Physical) per personal Fury Passive on Hulk (max 20).",
+    "Worldbreaker: If Gamma Rage is not active, gains 10 Fury Passives; if Gamma Rage is active, inflicts an X Physical Vulnerability Debuff for 3 seconds."
+  ],
+  "awakening": {
+    "summary": "Gamma Brawler (Always Active): Entering Gamma Rage or landing a Heavy during it grants an Unstoppable Passive for 1–5.51s (1–4.5s on 2–4★); gains up to +X Physical and Critical Resistance while Unstoppable based on missing health (-50% potency vs Skill Champions)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Friends (Hawkeye: +130 Armor Rating); Enemies (Abomination: +155 Crit Rating); Rivals (Thor: +115 Crit Damage Rating). Incoming: Abomination, Abomination (Immortal), Absorbing Man, Ant-Man, Attuma, Black Bolt, Black Widow, Black Widow (Deadly Origin), Captain America (Infinity War), Chee'ilth, Cull Obsidian, Enchantress, Hawkeye, Hercules, Hulkbuster, Joe Fixit, Juggernaut, King Groot, Loki, Maestro (Cosmic), Mangog, Ms. Marvel, Namor, Old Man Logan, Onslaught, Red Hulk, Ronan, Sasquatch, Sentry, She-Hulk, Silver Surfer, Sorcerer Supreme, Thanos, The Destroyer, The Leader, The Overseer, Thing, Thor (Ragnarok), Titania, Venompool, Void.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Hulk"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Viv Vision",
+  "class": "Tech",
+  "tags": [
+    "#Control: Denial",
+    "#Hero",
+    "#Metal",
+    "#Robot",
+    "#Champions",
+    "#Size: S"
+  ],
+  "immunities": [
+    "Full Immunity to Poison and Bleed",
+    "Immune to Nullify and Fateseal while Armor Up is active",
+    "Immune to Reversed Controls while SP3 Fury Buff is active"
+  ],
+  "utility": [
+    "Special 1 (Solar Beam): Passively Unblockable and grants no Power below 1 enemy Power Bar (20s cooldown if struck by SP2/SP3); each hit spends 1 Solar Energy for instant Incinerate (Plasma vs Mutants; 3655.5, 6237, 15838.5 shown).",
+    "Close-Quarters Protocol: On activation, converts up to 3 personal Armor Ups into Solar Energy; slows time before each hit — tapping Block converts up to 4 personal Armor Ups into Solar Energy and deals a burst of X Energy Damage (multiplied for each prior burst).",
+    "Special 3 (Awakened Awareness): Indefinite non-stacking Fury Buff (+609.25 / 1039.5 / 2639.75 Attack Rating; unaffected by Ability Accuracy), granting +75% Ability Accuracy and Reversed Controls Immunity while active."
+  ],
+  "awakening": {
+    "summary": "Proteinoid Android (Passive) - Above 5 Solar Energy, +5-10% flat Power gained on consumption; 5-hit Combo inflicts dormant Energy Vulnerability (max 5); SP1 hits convert them into 17s Energy Vulnerability Passives (233.34-525 / 250.01-562.5 / 305.56-687.5)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "evenanandro1dcancry (Viv Vision: once per Quest activates 1 of 3 Pre-Fights for other #Heroes except vs Cosmic — Threat Assessment -25% Ability Accuracy reduction, Countermeasures -25% non-Stun Non-Damaging Debuff duration, Interference -40% Power Drain/Burn potency); I Will Save Her (Vision, Vision (Age of Ultron): Viv starts next fight with 20s 10% Max Health Self-Repair Buff after sitting out a fight; Visions +0.5% Attack per % of Viv's missing Health); Go For Champions! (Ms. Marvel (Kamala Khan), Cyclops (Blue Team), Gwenpool, Spider-Man (Miles Morales): +5% Attack per unique Synergy Champion; Viv gains +1 Pre-Fight use after winning a fight); VVVVVV (Valkyrie, Venom, Vision (Aarkus), Void, Vulture: personal Buffs & Debuffs +10% potency); Hologramastery (Mysterio: Viv 5% Evade Basics +2% per Solar Energy; Mysterio Illusion Gas Power Drain +66% & Miss +40%). Incoming: Cassie Lang, Dani Moonstar, Falcon (Joaquín Torres), High Evolutionary, Ironheart, Patriot, Vision (Deathless).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Viv_Vision"
+}

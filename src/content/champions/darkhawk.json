@@ -1,0 +1,25 @@
+{
+  "name": "Darkhawk",
+  "class": "Tech",
+  "tags": [
+    "#Defensive: Guard",
+    "#Hero",
+    "#Robot",
+    "#Metal",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Passive (Advanced Robotics): Full immunity to Poison and Bleed effects"
+  ],
+  "utility": [
+    "Special 1 (Amulet Blast): Mode-dependent: Shield Mode Stuns for 3.5 seconds; Stealth Mode causes opponents to generate no Power from this attack; Null Mode inflicts Shock dealing X Energy Damage (197 / 520 / 1227 / 2607 / 4448) over 4 seconds.",
+    "Special 2 (Stealth Mode): Enters Stealth Mode for 20 seconds (unaffected by Ability Accuracy reduction), passively reducing opponent's Defensive Power Gain by 70% and giving incoming Light and Medium attacks a 30% chance to Miss.",
+    "Special 3 (Null Mode): Inflicts 30s Heal Block. Enters Null Mode for 30 seconds (+197 / +520 / +1227 / +2607 / +4448 Attack Rating and 25% Block Penetration); Basic Attacks have 100% chance to inflict instant Shock dealing X Energy Damage (19.7 / 52 / 122.7 / 260.7 / 444.8)."
+  ],
+  "awakening": {
+    "summary": "Null Space Upgrades - Passive: Shield Mode grants X% chance to Auto-Block Enemy Attacks triggering Parry (10.02 - 100% [2-4 Star] / 10 - 100% [5-6 Star]). Stealth Mode grants X% increased Offensive Combat Power Rate (10.01 - 60% [2-4 Star] / 10 - 60% [5-6 Star]). Null Mode grants X additional Attack Rating (19.74 - 197 / 52.09 - 520 / 122.92 - 1227 / 260.71 - 2607 / 444.81 - 4448)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Friends - Level 3 (Iron Man (Infinity War), Spider-Man (Stark Enhanced)); Night Hawks (Night Thrasher, Moon Knight); Dark Justice (Venom, Punisher, Ghost Rider); Birds of Prey (Vulture, Falcon, Hawkeye). Incoming: Double Negative (Annihilus); Avengers Arena (Arcade); Bird Telepathy (Captain America (Sam Wilson)); Hunting Party (Elsa Bloodstone); Enemies - Level 3 (Gladiator); A.I. Uprising (Guillotine 2099); Unphased (Invisible Woman); New Warrior Blood (Nova); Hooked on a Feeling (Prowler); Amulets Of Power (White Tiger).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Darkhawk"
+}

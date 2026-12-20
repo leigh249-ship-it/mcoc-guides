@@ -1,0 +1,22 @@
+{
+  "name": "Psycho-Man",
+  "class": "Tech",
+  "tags": [
+    "#Control: Denial",
+    "#Metal",
+    "#Villain",
+    "#Size: L"
+  ],
+  "immunities": [],
+  "utility": [
+    "Special 1 (Waves of Emotion): Hate: Inflicts Shock Debuff dealing X Energy Damage (174 / 463 / 1159 / 2324 / 3965) over 6s (max 6, +1 per Fury Buff). Fear: Inflicts Cowardice Debuff (-40% Special Damage for 12s). Doubt: Passively Unblockable and inflicts Power Drain Debuff (30% current Power over 8s).",
+    "Special 2 (Traumatic Experience): Hate: Gains Fury Buff (+X Attack: 174 / 463 / 1159 / 2324 / 3965) for 20s (max 2, refreshes on new Fury or mode cycle). Fear: Inflicts Heal Block Passive for 20s. Doubt: Passively Unblockable and inflicts Special Lock Debuff for 12s.",
+    "Special 3 (Emotional Breakdown): Inflicts 3s Stun Debuff and 3s Power Lock Passive. During opponent's next Special Attack, inflicts Passive Concussion (-100% Ability Accuracy) and Passive Weakness (-50% Attack Rating)."
+  ],
+  "awakening": {
+    "summary": "Microverse Overlord - Passive: When opponent's ability fails while suffering from Psycho-Man's Concussion, inflicts Heal Block Debuff for X seconds (3.5 - 8.5s / 3.5 - 9.51s); if already Heal Blocked for >=0.5s, Power Locks for X seconds (1 - 5.01s / 1 - 6s) instead. When opponent Heals while Heal Blocked or gains Power while Power Locked, gains X% of a Bar of Power (5 - 20.03% / 5 - 25.01%)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Malice (Invisible Woman); Pure Hatred (Mangog); Dinky Shrinks (Ant-Man, Wasp, Yellowjacket); There Goes the Multiverse (Deadpool, Deadpool (X-Force), Man-Thing); Enemies - Level 3 (She-Hulk, Thing, Human Torch, Mister Fantastic). Incoming: Rivals - Level 3 (Diablo); Nemesis - Level 3 (Howard the Duck); Enemies - Level 3 (Karnak); This One Also Has Mixed Emotions! (Mantis).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Psycho-Man"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Black Panther (Civil War)",
+  "class": "Skill",
+  "tags": [
+    "#Offensive: Burst",
+    "#Defensive: Guard",
+    "#Hero",
+    "#Avengers",
+    "#Wakandan",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Reflective Matrix grants +188.89 to +305.56 Critical Resistance (by tier) and reflects Stun Debuffs",
+    "Signature adds +89.47-1181.84 Physical Resistance"
+  ],
+  "utility": [
+    "Special 1 (King's Strength): Gains 4 non-Stun Cleanse Passives for 24s; gains 4 Reflect Charges per landed/blocked hit; each hit inflicts Bleed (86.5 to 5286 Direct Damage over 10s by tier).",
+    "Special 2 (Power of Ancestors): Each hit inflicts Bleed (155.7 to 9514.8 Direct Damage over 7s by tier; +10% potency per Reflect Charge). Final hit deals Kinetic Burst.",
+    "Special 3 (Wakandan Assault): Activates or refreshes Reflective Matrix and pauses it for 20s; gains 10 Reflect Charges and refreshes all Charges."
+  ],
+  "awakening": {
+    "summary": "Panther Habit - Always Active: Starts fights with 4-18.02 (2-4★) / 5-20.07 (5-7★) Reflect Charges; Reflective Matrix grants +X Physical Resistance. At 10+ Charges, 20-80.19% / 25-100.05% chance to spend 10 Charges to absorb Heavy impacts and go Unstoppable for 0.75s."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Prodigal Sons (Gentle); Friends - Level 3 (Vision (Age of Ultron), Black Widow); Nemesis - Level 3 (Winter Soldier, Killmonger); Rivals - Level 3 (Ant-Man); Skill Domination - Level 3 (Hawkeye, Black Panther). Incoming: Cat Scratch Fervor (Black Cat); Enemies - Level 3 (Cull Obsidian, Falcon); Cybernetics Upgrade - Assault (Gamora); Friends - Level 3 (Guillotine); Engineering Experts (Hulkbuster); Wakandan Insight (Iron Man (Infinity War)); Tribal Warfare (Jabari Panther); Wakanda Leadership (Killmonger); Voices of Wakanda (M'Baku); Increased Firepower (Nick Fury); Guardian of Wakanda's Throne (Okoye); No Mercy (Sabretooth); Skill Training (Sentinel); Usapho (Shuri); Kingdom of Wakanda (Storm (Pyramid X)); Feline Possession (Tigra); Teammates - Level 3 (War Machine).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Black_Panther_(Civil_War)"
+}

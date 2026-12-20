@@ -1,0 +1,26 @@
+{
+  "name": "Spider-Man 2099",
+  "class": "Science",
+  "tags": [
+    "#Offensive: Burst",
+    "#Hero",
+    "#Spider-Verse Heroes",
+    "#Size: S"
+  ],
+  "immunities": [
+    "Immune to Buffs (preventing a Buff pauses non-Stun personal Debuffs for 5s)",
+    "75% Damage Resistance vs True Strike or True Damage hits",
+    "Resistance Up Passives (max 100 stacks, boosting Physical and Energy Resistance)"
+  ],
+  "utility": [
+    "Special 1 (Raging Claws): Gains 15 Resistance Up Passives on activation (partial tiers: 87.5 / 93.75 / 114.58); final 3 hits guarantee 15s Physical Vulnerability Debuffs (partial tiers: 233.33 / 250 / 305.56, max 15 stacks).",
+    "Special 2 (Maximum Pressure): Inflicts 125% Wither Debuff for 15s (max 5 stacks) on activation; each hit deals burst Physical Damage (partial tiers: 947.63 / 1616.63 / 4106.25) per Unique Debuff on enemy.",
+    "Special 3 (Spider Venom): Inflicts 4s Stun Debuff and 25s Slow Debuff (Slow counts as 4 Unique Debuffs)."
+  ],
+  "awakening": {
+    "summary": "Persistent Ruptures (Passive): Ruptures have a 12.24–80% (7.5–60% on 2–4★) chance not to be consumed when a Burst of Physical Damage triggers; +5.64–25% (+5–20% on 2–4★) Combat Power Rate while Opponent has a Wither Debuff."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Co-Workers (Sabretooth, Longshot, Psylocke: Spidey 2099 +85 Crit Rating per Unique Debuff; Sabretooth 10% Block Regen; Longshot 5% Regen on Nullifying Regen; Psylocke -50% DAA at 0 Power); A.I Enthusiasts (Spider-Man (Stark Enhanced), Scarlet Witch (Classic), Iron Man: Spidey 2099 25% Debuff Pause on M2; Stark Spidey 33% Bulwark on Well-Timed Block; Scarlet Witch +15% Power on Buff; Iron Man Heavy Power Drains 50%); Symbiote Problems (Venom, Carnage: Spidey 2099 SP3 inflicts 85% Poison 25s; Venom Heavy grants 50% Aptitude 10s; Carnage +25% Unblockable Special Attack); Spider-Verse Veterans (Spider-Man (Classic), Spider-Man (Miles Morales), Spider-Ham, Spider-Gwen: Spidey 2099 100% Evade first hit; others 1s Unstoppable after Evade); Enemies (Doctor Doom, Punisher 2099, Doctor Octopus: +155 Crit Rating). Incoming: Anti-Venom, Scorpion, Spider-Man (Miles Morales), Spider-Man (Supreme), Spider-Woman (Jessica Drew).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Spider-Man_2099"
+}

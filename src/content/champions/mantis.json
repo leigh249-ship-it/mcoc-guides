@@ -1,0 +1,24 @@
+{
+  "name": "Mantis",
+  "class": "Skill",
+  "tags": [
+    "#Offensive: Burst",
+    "#Defensive: Utility",
+    "#Hero",
+    "#Guardians of the Galaxy",
+    "#Avengers",
+    "#Size: S"
+  ],
+  "immunities": [],
+  "utility": [
+    "Special 1 (Induced Hypersomnia): Inflicts 14s Encroaching Sleep Passive (expires into 2s Sleep Passive); on activation attempts to Purify up to 2 Debuffs (grants 16s Cleanse Passive per unused Purify; each purified Debuff inflicts 2 indefinite Mixed Emotion Passives).",
+    "Emotional Outburst: Deals Guaranteed Critical Hits if activated during Mantis' Heavy Attack.",
+    "Special 3 (Dance Off to Save the Contest): Inflicts 26s 100% Tranquilize Debuff."
+  ],
+  "awakening": {
+    "summary": "Celestial Madonna (Always Active): Increases Tranquilize effects below 100% potency by +5%-25% flat; inflicting Mixed Emotion while opponent is Tranquilized pauses Tranquilize for 0.2-0.8s."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: This One Also Has Mixed Emotions! (Psycho-Man); This One Has Found Romance (All); Bring Me A Dream (Sandman); Cannon Event (Synergy Champions); unnamed synergies (Gamora, Star-Lord, Rocket Raccoon). Incoming: Boogie Boogie Uprising (Baron Zemo); unnamed synergy (Moondragon).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Mantis"
+}

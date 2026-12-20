@@ -1,0 +1,29 @@
+{
+  "name": "Ironheart",
+  "class": "Tech",
+  "tags": [
+    "#Offensive: Burst",
+    "#Hero",
+    "#Flying",
+    "#Metal",
+    "#Champions",
+    "#Stark Tech",
+    "#Size: S",
+    "#10 Year Challenge"
+  ],
+  "immunities": [
+    "While an Armor Up effect is active, immune to Reversed Controls, Incinerate, Coldsnap, and Frostbite",
+    "personal Debuffs and Armor Ups unaffected by Ability Accuracy modification vs Mutants"
+  ],
+  "utility": [
+    "Special 1 (Light Show): First and final hits inflict 1 Repulsor Debuff; final hit inflicts non-stacking 20s Vulnerability Passive (tiers: 425-687.5) and pauses Repulsor Debuffs for 8s.",
+    "Special 2 (Uni-beamed): Each hit gains +X Attack per Repulsor Debuff on opponent and Armor Up on Ironheart (partial tiers: 45.75 / 121.25 / 304 / 1039.5 / 2639.75).",
+    "Special 3 (Stasis Protocol): Power Drains up to 2 Bars of Power; per Bar drained, gains indefinite Armor Up Passive and inflicts indefinite Repulsor Debuff (max 5; -20% potency per existing indefinite Repulsor)."
+  ],
+  "awakening": {
+    "summary": "Protective Heart (Always Active): Once per fight below 15% Health, gains a 10s Regeneration Buff healing 15.22–35% (15.7–28% on 2–4★) Max Health with +15.22–35% (+15.7–28% on 2–4★) Critical Resistance; gains +25% Block Proficiency Bulwark Passive while any Armor Up is active; Repulsor Debuffs gain +5.59–22.19% (+5.59–16% on 2–4★) potency."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Wakanda Strong (Black Panther, Shuri: Black Panther SP1 first/last hits Guaranteed Crits; Shuri SP1 hits 30% Shock; Ironheart SP1 final hit 8s Unstoppable); Champions (Spider-Man (Miles Morales), Ms. Marvel (Kamala Khan), Dust, Viv Vision: Miles/Kamala/Dust SP1 final hit pauses Debuffs/Furies 3s; Ironheart/Viv Vision -2s Armor Up cooldown); Family (Iron Man, Iron Man (Infinity War): +6% Health); Enemies (Captain Marvel (Classic), Iron Man (Infamous), Ultron, Rhino, Doctor Octopus: +155 Crit Rating). Incoming: Hooked on a Feeling (Prowler), Spider-Band Members (Spider-Punk).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Ironheart"
+}

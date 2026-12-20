@@ -1,0 +1,24 @@
+{
+  "name": "The Destroyer",
+  "class": "Mystic",
+  "tags": [
+    "#Defensive: Tank",
+    "#Psychic Shielding",
+    "#Size: XL"
+  ],
+  "immunities": [
+    "Immune to Slow, Armor Break, Poison, Bleed, Infuriate, and Intimidate",
+    "Salve and Willpower Masteries are disabled"
+  ],
+  "utility": [
+    "Special 1 (Crushing Strike): Grants 10 Destruction Charges per hit/block/whiff (0 on Dexterity; 15 as Defender). Final hit is Passively Unblockable (all hits Unblockable against wall) and inflicts 20s 75% Hinder Debuff.",
+    "Special 2 (Visor Blast): First hit pauses Degeneration for 10s; final 3 hits are Passively Unblockable; final hit deals burst Direct Damage (396 to 22878 by tier; +200% vs Degeneration).",
+    "Special 3 (Mega Visor Blast): Inflicts 15s Degeneration Passive (528 to 30504 by tier). Grants 10s 33% Energize Passive (paused during Specials; locks SP3 and stops SP1/SP2 from granting opponent Power) and 6s Unblockable Buff."
+  ],
+  "awakening": {
+    "summary": "Ultimate Asgardian Weapon - Passive: Personal Power Gain pauses at 3 Bars; while Power Gain is active, SP3 damage rises by 1-42.5% (2-4★) / 2.2-50% (5-7★). Protection potency rises by 1-4.25% / 1.03-5% per Buff. When struck, inflicts instant Rupture (40% prevented damage as Physical, capped at 70.4-4067.2 by tier) destroying Indestructible/Immortality Buffs."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Asgardian Weapon (Odin, Loki); Soul Possession (The Overseer, Maestro (Cosmic)); Piloted (Peni Parker, Howard the Duck); Armored Bodies (Morningstar); Enemies - Level 3 (Thor, Thor (Jane Foster), Thor (Ragnarok), Hercules, Hulk). Incoming: Minister of Justice (The Serpent).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/The_Destroyer"
+}

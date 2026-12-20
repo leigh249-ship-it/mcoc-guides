@@ -1,0 +1,29 @@
+{
+  "name": "Sasquatch",
+  "class": "Mystic",
+  "tags": [
+    "#Defensive: Tank",
+    "#Offensive: Burst",
+    "#Hero",
+    "#Gamma",
+    "#Size: XL",
+    "#Canadian",
+    "#Alpha Flight"
+  ],
+  "immunities": [
+    "From the Bush: 90% Coldsnap resistance",
+    "Immunity to Frostbite and Armor Break Debuffs",
+    "Wrath of Tanaraq: Stun Immune"
+  ],
+  "utility": [
+    "Special 1 (Rock Throw): Each hit refreshes Rupture Debuffs (through block). If final hit is blocked, 20% chance for 3s Stun Debuff (100% during Wrath of Tanaraq).",
+    "Special 2 (Swing n' Slash): First 2 hits remove opponent Rupture Debuffs, gaining +X Attack Rating (222.6 - 12867.4) per Rupture removed (+50% during Wrath of Tanaraq). Final hit inflicts up to 3 Rupture Debuffs (238.5 - 13786.5 Physical Damage each over 17s).",
+    "Special 3 (The Great Canadian Tundra): Passively Regenerates 10% missing health over 5s (+1% flat per Rage Stack); gains up to +5 Rage Stacks and enters Wrath of Tanaraq."
+  ],
+  "awakening": {
+    "summary": "Old Beast of the North: Below 40% max health, struck by Contact Attack has X% chance (10 - 50% [2-4 Star] / 10.01 - 70% [5-7 Star]) to Passively Regenerate 5% missing health over 20s (max 3). During Wrath of Tanaraq, Passively Unstoppable during Special/Heavy Attacks and reduces opponent Defensive Combat Power Rate by X% (10 - 50% [2-4 Star] / 10 - 70% [5-7 Star])."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Giant Challengers (King Groot, Thing, Sentinel); Just Hair and Things (Man-Thing, Sabretooth); Gamma Ray Ray (Hulk); Furry Buds (Squirrel Girl); Common History (Hulkbuster). Incoming: Teammates - Level 3 (Beta Ray Bill); If You Don't Talk, You Won't Know Them (Chee'ilth); Alpha Flight (Guardian); Gamma Mutates (Hulk (Immortal)); Big Game (Kraven); True North (Northstar); A Bit Too Feral (Sauron); Beast Friends (Werewolf By Night).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Sasquatch"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Abomination (Immortal)",
+  "class": "Science",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Defensive: Tank",
+    "#Villain",
+    "#Gamma",
+    "#Size: XL",
+    "#Carina's Challengers"
+  ],
+  "immunities": [
+    "Takes 100% less damage from Poison effects and Poison recovery reduction is 50% less effective",
+    "each Self-Inflicted Poison (max 10) grants +X Physical Resistance (first 5 reduce Opponent Inequity by 12% each)"
+  ],
+  "utility": [
+    "Special 1 (Toxic Roll): On activation, inflicts non-stacking 20% Petrify Debuff (25s) and self-inflicts +4 Poisons (+6 while Toxic Aura is active).",
+    "Corrosive Spray: Activates 10s Toxic Aura (max 4 stacks; consumes 1 self-Poison every 2s to stay paused); standing near Opponent inflicts 1 Poison/sec (X Direct Damage over 10s, -30% healing); each stack beyond 1 speeds up Poison infliction by 25%.",
+    "Acidic Feast: Inflicts Acid Burn (X Direct Damage over 5s) plus 1 additional Acid Burn per Toxic Aura stack; enhances Toxic Aura until expiry, increasing Poison consumption interval by +0.5s."
+  ],
+  "awakening": {
+    "summary": "Toxic Husk (Passive): Self-inflicted Poison stack limit increased to 12 and self-inflicts 3 Poisons at fight start; Poison, Petrify, and Acid Burn effects last +6.13–30% (+5–25% on 2–4★) longer."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Immortal Kings (King Groot: iBom +15% Poison & Acid Burn potency; King Groot 25% Poison on contact during cooldown & +11% Fury charge chance); Fairest of them All (Venom the Duck, Man-Thing: iBom Heavies inflict -350 Armor Break 15s; VtD +15% Symbiote Buff duration; Man-Thing up to -50% Special Combat Power Rate); Abominable Comrade (Abomination: 5% chance for 3s Enervate when Opponent Poison expires/removed); Immortal Rulers (Red Skull: iBom -2 Basics for Self-Poison; Red Skull SP1 final hit refreshes Heal Blocks); Enemies (Hulk, Red Hulk, Hulk (Immortal), Hulk (Ragnarok): +155 Crit Rating). Incoming: Absorbing Man, Baron Zemo, Chee'ilth, Hawkeye, Hulk (Immortal), King Groot, The Leader.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Abomination_(Immortal)"
+}

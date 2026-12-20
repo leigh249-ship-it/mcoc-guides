@@ -1,0 +1,25 @@
+{
+  "name": "Thing",
+  "class": "Science",
+  "tags": [
+    "#Defensive: Tank",
+    "#Hero",
+    "#Size: XL",
+    "#Fatastic Four",
+    "#Cul's Worthy"
+  ],
+  "immunities": [
+    "Bleed, Shock, Armor Break, Armor Shattered, Nullify, Stagger, and Fate Seal immune"
+  ],
+  "utility": [
+    "Fists of Stone: +X Damage per Rock Stack; at 15+ Rock Stacks removes all & becomes Unblockable; at 20 Rock Stacks inflicts 70% Weakness for 6s. (All Specials let attacks Nullify Unstoppable for 8s.)",
+    "Rush Down: Staggers Opponent for 6 seconds; at 15+ Rock Stacks removes all & becomes Unblockable; at 20 Rock Stacks Stuns for 4.5 seconds.",
+    "It's Clobberin' Time!: Unblockable and Unstoppable for 8 seconds; at 15+ Rock Stacks removes all & gains +X Passive Fury for 8s; at 20 Rock Stacks Furies are +100% stronger for 8s."
+  ],
+  "awakening": {
+    "summary": "Unbreakable Spirit (Charging Heavy / Stunned / 300%+ Attack hit): Activates Protection for 5 seconds reducing all damage by 20–80% (20–70% on 2–4★) +1% per Rock Stack (20s cooldown; 300%+ hit trigger ignores cooldown)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "The Brave and the Boulder (Human Torch, Invisible Woman, Mister Fantastic: others SP2 final hit grants +15% Fury 6s, doubled if all present); Passive Aggressive (Human Torch: Thing Rock Stacks past 20 convert to Passive Fury); School of Hard Rocks (Korg: Thing Rock Stack Furies +33.33% potency; Korg +2 Rock Shield charges); Worthy Opponent (The Champion: Thing 6s Indestructible at 1 HP once per fight, hits grant +100% Fury; The Champion +1.5s Fury); Rivals (Hulk, Hulk (Ragnarok): +115 Crit Damage Rating). Incoming: Air-Walker, America Chavez, Annihilus, Attuma, Captain Britain, Diablo, Doctor Doom, Human Torch, Invisible Woman, Iron Man (Infamous), Man-Thing, Mister Fantastic, Mole Man, Psycho-Man, Sasquatch, Silver Surfer, Super-Skrull, The Maker.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Thing"
+}

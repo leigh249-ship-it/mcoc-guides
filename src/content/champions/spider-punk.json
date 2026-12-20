@@ -1,0 +1,26 @@
+{
+  "name": "Spider-Punk",
+  "class": "Science",
+  "tags": [
+    "#Offensive: Burst",
+    "#Offensive: Damage Over Time",
+    "#Defensive: Utility",
+    "#Hero",
+    "#Spider-Verse Heroes",
+    "#Size: S"
+  ],
+  "immunities": [
+    "Immune to Concussion Debuffs and Rupture effects (Pre-Fight Heads Split synergy with Prowler also grants Immunity to Reversed Controls)"
+  ],
+  "utility": [
+    "Special 1 (I'm No Basket Case): Removes all personal Ruptures on activation; for each removed, each hit inflicts an instant Rupture dealing burst Physical Damage scaled to remaining duration (59.15 to 3415.75).",
+    "Special 2 (Blitzkrieg Banger): Final 3 guitar hits inflict Rupture Debuff (works through non-Well-Timed blocks); Attacker gets 3 Chords to swipe up/down for amplified hits (+10 Crowd Members each; all 3 amplified inflicts an extra Rupture).",
+    "Special 3 (Always Rise Against): Once per fight, permanently increases personal Rupture duration by 25%; inflicts 3 personal Rupture Debuffs; Mini Game grants 150/125/100 Crowd Members."
+  ],
+  "awakening": {
+    "summary": "Encore!! - On Opponent Special Finished: Inflicts Encore Passive (max 3; removed on different Special); opponent is 70% more likely to repeat that Special and has Special Attack Rating reduced by 12-18% (2-4★) / 12-24% (5-7★) per stack; 49.99-74.99% (2-4★) / 50-100% (5-7★) chance to inflict Rupture if Encore is already active."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Heads Split (Prowler); This Ain't MAX, Pal!! (Green Goblin, Red Goblin, Iron Patriot); I Don't Believe In... (Spider-Man (Miles Morales), Jessica Jones, Spot); Spider-Band Members (Ms. Marvel (Kamala Khan), Ironheart, Spider-Gwen, Spider-Ham, Peni Parker). Incoming: Punk's Pizzazz (Gladiator); Splitting Heads (Prowler); Wasps-Totem Corruption - VI / My Ssservantszz (Shathra); Rescue Mission: Distraction (Spider-Man (Pavitr Prabhakar)).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Spider-Punk"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Diablo",
+  "class": "Mystic",
+  "tags": [
+    "#Control: Counter",
+    "#Villain",
+    "#Size: M",
+    "#Carina's Challengers"
+  ],
+  "immunities": [
+    "Incoming Poison effects suffer -100% potency (immune to Poison damage)",
+    "+X Energy Resistance (partial tiers: 525 / 562.5 / 687.5)",
+    "Grain of Uru Pre-Fight grants Stun and Armor Break immunity"
+  ],
+  "utility": [
+    "Special 1 (Double-Edged Elixir): Drinks from flask after attack; drinking 1.5s grants 4s Regeneration Passive; if interrupted, gains Vial of Might and pauses all Poisons on opponent for 10s.",
+    "Special 2 (Whelming Surge): Unblockable; first hit reapplies all personal Poisons; deals burst Energy Damage (+20% per Buff and Poison opponent gained this fight, max +500%).",
+    "Special 3 (Epic Experimentation): Once per fight; grants +X Attack and bonus effects per Alchemical Ingredient (Grain of Uru pauses Philosopher's Mix 10s; each Vial of Might guarantees 2 Poison Debuffs)."
+  ],
+  "awakening": {
+    "summary": "Toxic Experimentation (Always Active): While Poisoned, takes 15–30% (10–25% on 2–4★) reduced damage from all sources; while Opponent is Poisoned, gains +X Attack Rating."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Unending Ambition (Loki, Red Skull, Kingpin: Diablo personal Poisons become Passive & +10% potency; Loki +35% Curse duration; Red Skull +10% Shock potency; Kingpin +1 Rage when Opponent Nullifies); Madcap Experimentalists (Doctor Octopus, Green Goblin, M.O.D.O.K.: Diablo Specials 70% Stun 1.5s/level; Green Goblin +1.5% Attack/charge; Doc Ock +35% Heal Block duration; M.O.D.O.K. +20% Debuff duration); Twisted Arcanists (Symbiote Supreme, Dormammu, Mangog: Diablo pauses Philosopher's Mix during Specials; Symbiote Supreme +1% Attack/Stagger; Dormammu +40 Dark Energy after Imbued; Mangog +10% Attack while Enraged); Legion Accursed (Mephisto, Juggernaut, Kraven: Diablo Poisons reduce healing by 50%; Mephisto +50% Power Bar on Poison; Juggernaut 2x Armor while Unstoppable; Kraven Traps +40% Direct Damage); Rivals (Annihilus, Doctor Doom, Mole Man, Psycho-Man: +115 Crit Damage Rating); Nemesis (Thing, Human Torch, Invisible Woman, Mister Fantastic: +6% Attack Rating). Incoming: Doctor Doom, Dragon Man, Hawkeye, Mole Man.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Diablo"
+}

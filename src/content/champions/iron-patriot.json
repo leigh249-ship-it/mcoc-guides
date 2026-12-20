@@ -1,0 +1,26 @@
+{
+  "name": "Iron Patriot",
+  "class": "Tech",
+  "tags": [
+    "#Defensive: Guard",
+    "#Villain",
+    "#Metal",
+    "#Size: M",
+    "#Sinister Six",
+    "#Thunderbolts",
+    "#Stark Tech",
+    "#Cabal"
+  ],
+  "immunities": [],
+  "utility": [
+    "Freedom Ray: 70% chance to inflict 8s Armor Break Debuff (removes 1 Armor Up Buff and reduces Armor Rating by X).",
+    "Special 2 (Power Spin): 54% chance for 9s Armor Break (739.73, 776.71, 832.19 shown); 74% chance for 4s Stun.",
+    "Special 3 (Air Strike): 100% chance for 4.75s Stun."
+  ],
+  "awakening": {
+    "summary": "Arc Overload (Passive) - Below 15% Health, gains Regeneration (2517.66-6717.19 / 5609-14016.61 / 9570.8-23916.95), 50% Power Gain, and Armor Up (+525-2098.24 / 562.5-2248.11); afterward suit burns out, losing base Armor and Armor Up/Armor Break/Stun triggers."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Enemies (Spider-Man (Classic): +155 Crit Rating); Friends (Iron Man: +130 Armor Rating); Rivals (Captain America: +115 Crit Damage Rating). Incoming: Beast, Bullseye, Green Goblin, Iron Man (Infamous), Iron Man (Infinity War), Kindred, Luke Cage, Moon Knight, Quake, Red Goblin, Red Skull, Sandman, Spider-Man (Miles Morales), Spider-Punk, The Hood.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Iron_Patriot"
+}

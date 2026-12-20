@@ -1,0 +1,26 @@
+{
+  "name": "Gorr",
+  "class": "Cosmic",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Villain",
+    "#Size: M",
+    "#10 Year Challenge",
+    "#Marvel Cinematic Universe"
+  ],
+  "immunities": [
+    "Heal Block immune (Willpower Mastery is removed and replaced with indefinite +25% DoT Vicious Buffs per rank",
+    "Shadow Magic Buffs trigger Regeneration from matching damaging Debuffs)"
+  ],
+  "utility": [
+    "Special 1 (Slicing Darkness): Pauses Shadow Magic Buffs for 6s after SP1; as Defender, activates all Shadow Magic Buffs on activation.",
+    "Special 2 (Grasping at Shadows): Gains a 20s Fury Buff on activation plus 1 extra Fury per unique damaging Debuff on enemy (Fury Buffs refresh on any Special activation).",
+    "Special 3 (Godbomb): Gains +X Attack during SP3 per damaging Debuff on enemy (+100% per unique damaging Debuff, +100% vs #Gods, #Elders, and per Heresy stack; partial tiers: 311.4, 531.36, 1349.4 / 519, 885.6, 2249)."
+  ],
+  "awakening": {
+    "summary": "Godhunter (Always Active): Gaining Shadow Magic also grants an Undermine Buff for 10–16.01s (10–14.01s on 2–4★); personal damaging Debuff duration +1.5–4.01s flat (+1.5–3s on 2–4★), plus +0.5s flat vs #Gods, #Elders, and per Heresy stack; gains 1 Heresy on entering final quest node (max Heresy increased to 4)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Deicide (Thor, Thor (Ragnarok), Thor (Jane Foster): Gorr Shadow Magic +2s); Blood and Gorr (Hercules, Sersi, Ikaris: Gorr Poison recovery reduction 50% less effective); Death to Valhalla (Mangog: Gorr indefinite True Damage Buff at 15+ damaging Debuffs; Mangog Heavy Energy burst charges 2x faster during Enrage); Consuming Darkness (Knull: Gorr Heavies grant 10s +20% Vicious Buff; Knull Necrosword hits vs Corrupted inflict 30% instant Bleed); Nemesis (Loki, Odin, Hela, Heimdall: +6% Attack Rating). Incoming: The Bald and the Beautiful (Moondragon), Love & Thunder (Thor (Jane Foster)).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Gorr"
+}

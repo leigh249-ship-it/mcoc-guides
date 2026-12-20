@@ -1,0 +1,26 @@
+{
+  "name": "Mister Negative",
+  "class": "Science",
+  "tags": [
+    "#Offensive: Burst",
+    "#Defensive: Utility",
+    "#Villain",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Immune to Nullify, Stagger, and Fateseal",
+    "reduces enemy Degeneration potency by 40% per unique Debuff on enemy",
+    "each Light Energy grants Energy Resistance via Signature Ability (31.87-182.62 / 34.15-195.66 / 41.74-239.14)"
+  ],
+  "utility": [
+    "Special 1 (Art of Lightforce): Gains 30s Bulwark Passive (+X Block Proficiency per Light Energy; tiers: 566.67-916.67), converts all Light Energy to Dark Energy (inflicting 60% Delirium Debuff for 0.8s per Light Energy converted); final hit inflicts 20s Exhaustion (225 / 241.07 / 375).",
+    "Special 2 (Art of Darkforce): 1st hit inflicts 20s 80% Petrify; 2nd hit inflicts another Petrify at 10+ Dark Energy; 3rd hit inflicts 10s Degeneration (3289.95 / 5613.3 / 14254.65); final hit consumes all Dark Energy for +1 Degeneration each.",
+    "Special 3 (Vortex Of The Negative): Inflicts 20s 60% Delirium Debuff and consumes all Light Energy, regenerating X Health per Light Energy (tiers: 28.48 / 75.67 / 2071.45 / 3534.3 / 8975.15)."
+  ],
+  "awakening": {
+    "summary": "Corrupting Touch (Passive): Prevented Nullify/Stagger/Fate Seal deals X burst Physical Damage; Regenerates +X Health/sec while suffering Degeneration; each Light Energy grants +X Energy Resistance; each Dark Energy deals X Physical Damage/sec while Opponent has a non-damaging Debuff."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "A Being Darker Than I (Dormammu, The Hood: Mister Negative 50% chance for 2s Enervate on Delirium; The Hood Heavy -700 Energy Vulnerability 8s; Dormammu 10% +20% Fury 9s on Dark Energy); Healing Touch (Venom, Anti-Venom: Mister Negative indefinite 1%/s Regen at 10 Light Energy once; Venom/Anti-Venom 20% Regen on Genetic Memory); From Light To Dark (Spider-Man (Classic), Spider-Man (Stark Enhanced), Spider-Man (Stealth Suit): #Spider-Verse Heroes start with 2 Dark Energy inflicting Armor Break/Degen/Weakness on Specials); Enemies (Daredevil (Classic), Doctor Octopus, Hawkeye, Wolverine, Punisher: +155 Crit Rating); Nemesis (Spider-Gwen, Spider-Ham, Spider-Man (Miles Morales): +6% Attack Rating). Incoming: Adam Warlock, Mr. Knight, Photon, Shang-Chi, Spider-Man (Miles Morales), Spot, The Serpent, Valkyrie, White Tiger.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Mister_Negative"
+}

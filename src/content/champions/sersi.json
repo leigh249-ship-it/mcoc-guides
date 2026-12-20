@@ -1,0 +1,21 @@
+{
+  "name": "Sersi",
+  "class": "Cosmic",
+  "tags": [
+    "#Defensive: Guard",
+    "#Hero",
+    "#Size: S"
+  ],
+  "immunities": [],
+  "utility": [
+    "Special 1 (Seismic Fracture): Shared Special mechanic (far with 1+ Transmutation grants 2.75s Unblockable; +X Attack per Armor Up on either champ). Close: 12s True Damage Buff (spend 1 Transmutation for +9s). Far: 2s Stun Debuff (spend 1 Transmutation to refresh personal Fury and True Damage Buffs).",
+    "Volcanic Surge: Close to Opponent — gains a 24s Fury Buff (+X Attack) and consumes all Transmutation Buffs for 1 extra Fury each (max 15); Far from Opponent — Regenerates 5% of damage dealt (+3% per Transmutation consumed); last hit deals +30% of damage dealt as burst Energy Damage.",
+    "Special 3 (Eternal Pyre): Inflicts 12s Incinerate Debuff (removes Perfect Block Chance and -50% Block Proficiency; partial tiers: 80.1 / 210.15 / 3021.3)."
+  ],
+  "awakening": {
+    "summary": "Ancient Molecular Control (Always Active): While Glancing Buff is active, Glanced hits (non-Blocked) grant a Regeneration Buff healing 5–15% (5–13% on 2–4★) of damage taken per Transmutation over 3s; gains a Power Gain Buff (15% Power Bar over 1.5s) whenever Sersi's Fury or Glancing Buffs expire or are Nullified."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Eternal Partner (Ikaris: Sersi Transmutations +10% Energy Resistance & -3% Opponent Energy Resistance; Ikaris Energize +5%/-1.5%); Partygoers (Hercules: Sersi Unblockable Block-breaking Special hits Guaranteed Crits; Hercules +1 Strength per 10 Combo); Ham's Odyssey (Spider-Ham: Sersi 60% chance for 6s Unstoppable on Glancing expiry; Spider-Ham +2 Porker Poppers on Unblockable Special vs Taunted); Eternal Knockout (Invisible Woman: Sersi Transmutations +200 Block Proficiency); Unrequited Romance (Captain America, Captain America (Infinity War): Sersi starts with indefinite +100 Armor Up). Incoming: Cyclops (Blue Team), Gorr, Spider-Man (Pavitr Prabhakar).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Sersi"
+}

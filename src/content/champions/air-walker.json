@@ -1,0 +1,23 @@
+{
+  "name": "Air-Walker",
+  "class": "Cosmic",
+  "tags": [
+    "#Control: Counter",
+    "#Villain",
+    "#Flying",
+    "#Metal",
+    "#Size: L"
+  ],
+  "immunities": [],
+  "utility": [
+    "Special 1 (Cosmic Flame): Last hit has 50% chance for 2s Stun (+50% flat if Unblockable); all Specials apply 11s Armor Break (-1700 to 2250 Armor, max 8) and if unblocked apply 1 Dark Tide + 1 per Buff on Air-Walker.",
+    "Special 2 (Bow of Gabriel): If opponent has a Dark Tide Passive, deals an additional 40% of damage dealt as burst Energy Damage (plus shared Special effects).",
+    "Special 3 (The Herald's Call): Usable at 3 Power Cosmic Buffs or while Defending; replaces Power Cosmic with 20s Power of Galactus Buff (+198 to 4504.5 Attack, +373.05 to 8504.4 Regen, 10.5% Power/sec, Passive Unstoppable, 100% chance per hit for 5% burst Direct Damage per Dark Tide), then sets Power to 0."
+  ],
+  "awakening": {
+    "summary": "Herald of the Destroyer - Passive: Inflicts a Dark Tide Debuff every 20-12s (2-4★) / 20-8s (5-6★)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Heralds of Galactus (Silver Surfer, Terrax, Cosmic Ghost Rider); Nova Corps Veterans (Nova); The High Ground (Green Goblin, Phoenix, Ebony Maw); Enemies - Level 3 (Thing, Human Torch, Invisible Woman, Mister Fantastic). Incoming: Heralds of Galactus (Cosmic Ghost Rider, Silver Surfer, Terrax); Heralds across the Battlerealm - I (Galan); Angel Attack (Peni Parker); Wings and Fear (Sauron); Cosmic Control (The Overseer).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Air-Walker"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Ikaris",
+  "class": "Cosmic",
+  "tags": [
+    "#Offensive: Burst",
+    "#Hero",
+    "#Flying",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Immune to Incinerate and Shock",
+    "reduces Poison damage by 20%"
+  ],
+  "utility": [
+    "Special 1 (Meteor Strike): Inflicts 3 Incinerates per hit; final hit removes and reapplies all Incinerates at full duration; at 10 Energize Buffs gains 30s Protection Buff (5% max health damage cap per hit excl. SP3), otherwise gains 30s Armor Up Buff.",
+    "Special 2 (Disintegration Beams): Doubles active Incinerates (or applies 10 if none); at 10 Energize Buffs gains 8s Unblockable Buff, otherwise gains 30s Physical Resistance Buff.",
+    "Special 3 (Eternal Destruction): True Damage; +X Attack Rating per unique Buff on Ikaris and per Incinerate on opponent, then consumes all but 10 Incinerates."
+  ],
+  "awakening": {
+    "summary": "Energy Backblast (Always Active): Whenever Opponent tries to apply an effect Ikaris is Immune to, inflicts 10s Energy Vulnerability Passive reducing Energy Resistance by X (max 10 stacks)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Lords of Energy (Cyclops (New Xavier School), Black Bolt); Hard-Headed (Unstoppable Colossus, Juggernaut); Blood and Gorr (Gorr). Incoming: Eternal Partner (Sersi).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Ikaris"
+}

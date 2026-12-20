@@ -1,0 +1,24 @@
+{
+  "name": "Deadpool",
+  "class": "Mutant",
+  "tags": [
+    "#Defensive: Utility",
+    "#Mercenary",
+    "#Size: M",
+    "#Canadian",
+    "#X-Men",
+    "#Thunderbolts"
+  ],
+  "immunities": [],
+  "utility": [
+    "Spinnin' Groin Punch: No additional base effects listed.",
+    "Spinny Sword Attack: 100% chance to inflict 3s Bleed Debuff (X Direct Damage).",
+    "Hold Up: 100% chance to inflict 5.5s Bleed Debuff (X Direct Damage)."
+  ],
+  "awakening": {
+    "summary": "Healing Factor (Passive): Permanently regenerates up to X Health per minute, scaling with Deadpool's Power Meter."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Enemies (Rhino: +155 Crit Rating); Family Lv2 (Wolverine, Old Man Logan: +5% Health); Family Lv3 (Venompool: +6% Health); Teammates (Punisher: +5% Perfect Block Chance). Incoming: Baron Zemo, Black Panther, Bullseye, Cable, Carnage, Cassandra Nova, Colossus, Deadpool (X-Force), Domino, Elektra, Ghost Rider, Goldpool, Guardian, Gwenpool, Hit-Monkey, Jack O'Lantern, M.O.D.O.K., Masacre, Moon Knight, Negasonic Teenage Warhead, Nick Fury, Psycho-Man, Quicksilver, Rogue, Silver Sable, Squirrel Girl, Thanos, The Leader, Venompool.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Deadpool"
+}

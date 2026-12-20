@@ -1,0 +1,23 @@
+{
+  "name": "Psylocke",
+  "class": "Mutant",
+  "tags": [
+    "#Control: Denial",
+    "#Hero",
+    "#X-Men",
+    "#X-Force",
+    "#Size: S"
+  ],
+  "immunities": [],
+  "utility": [
+    "Special 1 (Telekinetic Blade): Depletes up to 25% of Target's Max Power. If this attack causes opponent's Power to be reduced over a Special Attack bar threshold, Psylocke gains Power until she reaches 1 Bar of Power over 0.25 seconds.",
+    "Special 2 (Psionic Blast): 100% chance to Power Lock for 6 seconds. If this attack hits, 100% chance to consume 1 Psi-Charge and gain 34% Power over 0.25 seconds.",
+    "Special 3 (Psionic Knife Strike): Consumes all Psi-Charges. 100% chance to Power Lock for 10 seconds. Burns 20% of Target's Power for each Psi-Charge consumed, causing Direct Damage based on amount burned. If this attack reduces opponent to 0 Power, Stuns them for 5.5 seconds."
+  ],
+  "awakening": {
+    "summary": "Psi-Feedback - All Attacks: Reduces opponent's Defensive Ability Accuracy by X% (45 - 65.01% [2-4 Star] / 45.15 - 75% [5-6 Star]) when they have 0 Power. Gain up to X bonus Critical Damage Rating (728.57 / 792.86 / 857.14 / 900 / 964.29) the lower opponent's current Power."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Romance - Level 3 (Archangel); Teammates - Level 3 (Storm, Rogue). Incoming: Bringer of Death - I (Apocalypse); Romance - Level 3 (Archangel); Chronal Anchor - Level 1 (Bishop); Rivals - Level 3 (Black Widow (Deadly Origin)); Past and Present Self (Captain Britain); Like A Book (Dani Moonstar); Secret of the Hand (Daredevil (Hell's Kitchen)); Sisters in Hood (Enchantress); All New Sisterhood (Madelyne Pryor); Shared Knowledge - Genetics (Mister Fantastic); Smile for the Cameras (Mojo); Sentenced to Death (Omega Sentinel); Co-Workers (Spider-Man 2099); Enemies - Level 3 (Spiral).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Psylocke"
+}

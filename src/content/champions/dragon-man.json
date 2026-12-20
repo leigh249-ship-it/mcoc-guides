@@ -1,0 +1,25 @@
+{
+  "name": "Dragon Man",
+  "class": "Mystic",
+  "tags": [
+    "#Defensive: Tank",
+    "#Metal",
+    "#Robot",
+    "#Hero",
+    "#Size: XL"
+  ],
+  "immunities": [
+    "Full immunity to Bleed, Poison, and Armor Shattered"
+  ],
+  "utility": [
+    "Special 1 (Blitzkrieg): Final hit inflicts non-stacking 8s Slow; first contact hit spends 1 Power Charge for 30s Ineptitude (-75% potency to new Fury, Armor Up, Precision, Cruelty Buffs).",
+    "Scorched Earth: All 3 fire breath hits inflict 25s Incinerate (X Energy Damage, -50% Block Proficiency, removes Perfect Block); consumes 1 Power Charge for 30s Fury Buff (+X Attack Rating).",
+    "Special 3 (Danger Close): Consumes all Power Charges for Unstoppable Buff (4s per charge; instantly regenerates 85% hit damage from non-SP3 attacks), then generates 3 Power Charges."
+  ],
+  "awakening": {
+    "summary": "Tactical Programming (On Opponent Buff Activation): Against Non-Science Opponents with active Buffs (potency +100% vs Cosmic) — Regen: -10–35% Opponent Regen Rate; Power Gain: -10–35% Opponent Ability Power Rate; Fury: +X Armor Rating; Armor Up: +X Attack Rating; Precision: +X Critical Resistance; Cruelty: +10–35% Critical Damage Resistance."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Full Metal (Diablo: Dragon Man SP3 +1 Power Charge; Diablo Philosopher's Mix +20% duration & Vials of Might +10% Special Damage); First Crush (Invisible Woman: Dragon Man -50% Opponent Offensive Ability Accuracy while Unstoppable & attacked; IW retains 40% Fragility Debuffs when becoming visible); Student Loans (Mister Fantastic: Dragon Man Ineptitude reduces Armor/Attack/Crit/Crit Damage by 10%; Mr. Fantastic Careful Study increases matching Special damage by 50% each); Not so Hidden Dragon (Tigra: Dragon Man Cornered Opponent -25% Defensive Combat Power Rate on Specials; Tigra Neutralized Opponents -100% Auto-Block Ability Accuracy); Enemies (Elsa Bloodstone, Punisher, Punisher 2099: +155 Crit Rating). Incoming: Howard the Duck, Jessica Jones, Kitty Pryde, Kraven, Ultron.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Dragon_Man"
+}

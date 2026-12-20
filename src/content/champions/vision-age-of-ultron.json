@@ -1,0 +1,27 @@
+{
+  "name": "Vision (Age of Ultron)",
+  "class": "Tech",
+  "tags": [
+    "#Control: Denial",
+    "#Hero",
+    "#Metal",
+    "#Robot",
+    "#Size: M",
+    "#Stark Tech",
+    "#Avengers"
+  ],
+  "immunities": [
+    "Full immunity to Poison and Bleed"
+  ],
+  "utility": [
+    "Special 1 (Microwave Radiation): Power Burns up to 39% of target's Max Power for proportional Direct Damage; inflicts 7s Heal Block if reduced to 0 Power.",
+    "Special 2 (Power Punch): Power Burns up to 100% of target's Max Power for proportional Direct Damage; inflicts 7s Heal Block if reduced to 0 Power.",
+    "Special 3 (Physical Disruption): Power Burns up to 48% of target's Max Power for proportional Direct Damage; inflicts 7s Heal Block if reduced to 0 Power."
+  ],
+  "awakening": {
+    "summary": "Power Steal (Passive) - Special Attacks have 100% chance to steal X% of opponent's Power (12-27.99% / 15.33-37.87%)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Enemies (Scarlet Witch (Classic): +155 Crit Rating); Family (Iron Man: +6% Health); Nemesis (Ultron: +6% Attack Rating). Incoming: Adam Warlock, Black Panther (Civil War), Captain America (Infinity War), Falcon, Iron Man (Infinity War), Kang the Conqueror, Okoye, Proxima Midnight, Scarlet Witch, Thor (Ragnarok), Ultron, Ultron (Classic), Vision (Aarkus), Viv Vision, War Machine, Warlock, Wiccan.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Vision_(Age_of_Ultron)"
+}

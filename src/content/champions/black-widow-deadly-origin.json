@@ -1,0 +1,27 @@
+{
+  "name": "Black Widow (Deadly Origin)",
+  "class": "Skill",
+  "tags": [
+    "#Offensive: Burst",
+    "#Mercenary",
+    "#Hero",
+    "#S.H.I.E.L.D.",
+    "#Champions",
+    "#Avengers",
+    "#Size: S"
+  ],
+  "immunities": [
+    "gains Bleed potency reduction only via Remembering Budapest synergy)"
+  ],
+  "utility": [
+    "Special 1 (Flight of the Arachnid): Final hit inflicts 13s Shock Debuff (tiers: 183 / 485 / 1216 / 2437 / 4158 / 10559); ends with 6s Passive Evade (100% chance vs Basic Attacks, removed after triggering).",
+    "Spider Bite Combination: Inflicts an Instant Shock (X Energy Damage) when striking Shocked Opponents; if Widow's Insight is active, all hits reduce Defensive Ability Accuracy by 70%.",
+    "Special 3 (Dance of the Elusive Black Widow): Inflicts 16s Sabotage Debuff (-20% Defensive Ability Accuracy; tiers: 3.66 / 9.7 / 48.74 / 83.16 / 211.18 Direct Damage on failed defensive abilities); grants 1 Passive Cruelty (30s; partial tiers: 430.12 / 460.84 / 563.25) per 5 Widow's Insight gained since last SP3 and resets Widow's Insight to 0."
+  ],
+  "awakening": {
+    "summary": "Red Room Training (Passive): Increases Sabotage Debuff direct-damage potency by 50–120% (50–110% on 2–4★) and duration by 20–80% (20–70% on 2–4★); landing hits while Widow's Insight is active pauses Sabotage Debuffs for 0.5 seconds."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Family Reunion (Red Guardian: BWDO starts with Passive Evade until triggered; Red Guardian Intercept grants +1 Durability); Remember Me (Taskmaster: BWDO +2% Power Bar per hit with Widow's Insight; Taskmaster 30% Sabotage on Exploit Weakness); Remembering Budapest (Hawkeye, Ronin: BWDO -10% Bleed potency, extra -10% if Ronin/Hawkeye dead; Ronin/Hawkeye +10% Bleed/Disorient duration, +30% if BWDO dead); Covert Expertise (Captain America, Iron Man, Falcon, Black Panther: gain 0.85s Widow's Insight & +450 Cruelty 12s on combo ender); It's Complicated (Hulk, Hulk (Ragnarok): +60 Armor & +3% Combat Power Rate); Rivals (Elektra, Psylocke, Gamora: +115 Crit Damage Rating). Incoming: Crossbones, Hawkeye, Hit-Monkey, Nebula, Okoye, Red Guardian, Thor (Ragnarok), Ultron, War Machine, Yelena Belova.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Black_Widow_(Deadly_Origin)"
+}

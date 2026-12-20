@@ -1,0 +1,27 @@
+{
+  "name": "Thor",
+  "class": "Cosmic",
+  "tags": [
+    "#Offensive: Burst",
+    "#Hero",
+    "#Size: L",
+    "#Metal",
+    "#God",
+    "#Avengers",
+    "#Chronos Corps"
+  ],
+  "immunities": [
+    "Passive: 40% Shock Resistance"
+  ],
+  "utility": [
+    "Special 1 (Call Lightning): Deals True Damage, ignoring all of Opponent's Armor. 70% chance to inflict a 3s Stun Debuff.",
+    "Special 2 (Mjölnir's Fury): 85% chance to Stun for 4s.",
+    "Special 3 (Odin's Wrath): 100% chance to Stun for 4.5s."
+  ],
+  "awakening": {
+    "summary": "Ragnarok - Passive: Stunning Thor infuriates him, increasing Attack by X (37.2 / 98.8 / 247.6 / 496.4 / 846.8) for 4.5s. When Thor Stuns his opponent, tears apart Armor reducing it by X (360.61-2686.59 [2-Star] / 392.42-2923.64 [3-Star] / 424.24-3160.7 [4-Star] / 494.66-4361.54 [5-Star] / 529.99-4673.08 [6-Star]) for 7.5s."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Friends - Level 3 (Doctor Strange, Iron Man); Enemies - Level 3 (Juggernaut). Incoming: The Worthy (Absorbing Man); Enemies - Level 2 (Absorbing Man); Family - Level 3 (Angela, Loki); Cosmic Power (Captain America (Infinity War)); Enemies - Level 3 (Count Nefaria, High Evolutionary, Kang the Conqueror, Mordo, The Destroyer, Void); Friends - Level 3 (Doctor Strange, Hyperion); Romance - Level 3 (Enchantress, Thor (Jane Foster)); Deicide (Gorr); Warriors of Asgard (Heimdall); Arm Wrestling Club (Hercules); Rivals - Level 3 (Hulk, The Maker); Extreme Measures (Hulk (Immortal)); Teammates - Level 3 (Iron Man, Ms. Marvel, Superior Iron Man); Banish the Bright (Knull); Nemesis - Level 3 (Mangog, Ultron (Classic)); Odinsons & Odinsdottirs (Odin); Believer (Punisher 2099); Asgardian Republic (Silver Centurion); Bull Targets (Stryfe); Hammer Time (The Serpent); The Villain's Weakness (Vox).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Thor"
+}

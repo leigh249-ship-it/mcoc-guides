@@ -1,0 +1,25 @@
+{
+  "name": "Joe Fixit",
+  "class": "Science",
+  "tags": [
+    "#Defensive: Utility",
+    "#Villain",
+    "#Gamma",
+    "#Villain of the Contest",
+    "#Size: XL"
+  ],
+  "immunities": [
+    "Always Active: Full Immunity to Poison effects"
+  ],
+  "utility": [
+    "Special 1 (Place Your Bets): On Hit, 50% chance to inflict a Bleed Debuff dealing X Direct Damage (61.6 / 163.45 / 409.85 / 821.1 / 1401.4 / 3558.8) over 10 seconds (+1 per Dead Man's Hand Debuff).",
+    "Special 2 (Shorten the Odds): Final hit has 100% chance to inflict a 2.75 second Stun Debuff. Replays the last Dead Man's Hand Debuff that was played.",
+    "Special 3 (The House Always Wins): Inflicts a random Dead Man's Hand Debuff. Until opponent is no longer suffering any Dead Man's Hand Debuffs, Gambler's Draw card effects have +30% Potency."
+  ],
+  "awakening": {
+    "summary": "Stacked Deck - Passive: Playing Dead Man's Hand randomly assigns all slots 1 matching suit instead of removing them. Suits gain stackable bonuses during Specials: Hearts (+X% Debuff Duration: 5 - 10%), Spades (+X Critical Rating: 188.95-566.58 to 304.72-914.71), Clubs (X% of a bar of Power over 2s: 10 - 30.04%), Diamonds (+X% Armor Penetration: 10 - 25% / 9.98 - 24.96%). Jackpot counts as all 4 Suits."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: After Hours (Moon Knight); Banner Horde (Hulk, Hulk (Ragnarok), Hulk (Immortal)); Enemies - Level 3 (Ms. Marvel); Friends - Level 3 (Wolverine); Nemesis - Level 3 (Hulk). Incoming: What You Don't Know, You'll Fear (Chee'ilth); Competition (Kingpin); Sharp Dressed Men (Mr. Knight); Goodfella (Platinumpool); Big and Tall (Solvarch); Gamma Horde (Sorcerer Supreme); Crime Bosses (The Hood); Identity Disorder (The Overseer); Teammates - Level 3 (Thor (Jane Foster), Venom); Power of Money (Yellowjacket).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Joe_Fixit"
+}

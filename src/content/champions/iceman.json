@@ -1,0 +1,25 @@
+{
+  "name": "Iceman",
+  "class": "Mutant",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Hero",
+    "#X-Men",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Organic Ice grants full immunity to Incinerate, Nova Flame, Bleed, Poison, Coldsnap, and Frostbite",
+    "Ice Armor negates Stun while active (reforms in 15s, or 3s faster with Sig) and caps single-source damage at 5% Max Health"
+  ],
+  "utility": [
+    "Chill Out: Final hit inflicts Coldsnap (X Energy Damage over 14s) and 2 personal Frostbite Passives.",
+    "Blizzard: Consumes Ice Armor to gain +X Attack Rating for the duration of the attack (detonating Frostbite Passives).",
+    "Ice to Meet You: Inflicts Coldsnap (X Energy Damage over 18s) and instantly reforms Ice Armor."
+  ],
+  "awakening": {
+    "summary": "Absolute Zero (Always Active): While Opponent has Coldsnap, Frostbite chance on Crits increases by 5–30.01% (5–20.03% on 2–4★) flat; Ice Armor reforms 3s faster; starts fight inflicting Coldsnap (X Energy Damage over 12s)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Enemies (Magneto, Hyperion: +155 Crit Rating); Rivals (Spider-Man (Classic): +115 Crit Damage Rating); Teammates (Ghost Rider, Black Widow: +5% Perfect Block Chance). Incoming: Archangel, Human Torch, Kate Bishop, Korg, Northstar, Professor X, Scorpion, Sentinel, Solvarch, Venompool, Vision (Aarkus).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Iceman"
+}

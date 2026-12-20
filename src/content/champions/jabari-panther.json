@@ -1,0 +1,24 @@
+{
+  "name": "Jabari Panther",
+  "class": "Skill",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Hero",
+    "#Wakandan",
+    "#Size: S"
+  ],
+  "immunities": [
+    "Stun Immune while The Hunt is active (also gains Cleanse Passives on attacks to Purify Debuffs"
+  ],
+  "utility": [
+    "Special 1 (Javelin Violence): On activation inflicts 11s Ensnare Debuff (-30% Ability Accuracy, prevents Evade); activating any Special within 1s of The Hunt grants a non-stacking 9s Fury Buff.",
+    "The Pointy End: Pauses the Hunt during this attack (activating any Special and the Hunt within 1s of each other grants a non-stacking 9s Fury Buff increasing Attack Rating by +X).",
+    "Special 3 (Gorilla's Favor): Next time The Hunt activates, opponent is Stunned for 4.5s; gains 3 permanent Huntress Charges not removed when The Hunt triggers (max 6)."
+  ],
+  "awakening": {
+    "summary": "Chosen of Ghekre (Passive): Hunt duration increased by 0.5–3.01s (0.5–2.5s on 2–4★); gaining a Huntress Charge during the Hunt instead grants an indefinite Counterpunch Charge (max starts at 1, +1 per 50 sig levels, or per 33 on 2–4★), spent when Blocking an attack to gain 0.75s Unstoppable (all lost when Hunt ends)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Champions of Battleworld (Sorcerer Supreme, Storm (Pyramid X), Silver Centurion: Jabari Panther Stun Debuffs +0.7s); Tribal Warfare (Black Panther, Black Panther (Civil War), Killmonger: Jabari Panther +1 Cleanse Passive; Black Panthers Crits 80% chance for 4s 50% Attack Bleed; Killmonger Well-Timed Blocks grant 4s +700 Crit Rating Precision Buff); Huntresses (Tigra, Elsa Bloodstone: Jabari Panther gains Huntress Charge on Intercept; Tigra Unblockable hits Nullify 1 Buff; Elsa Reloading inflicts -50% Defensive Ability Accuracy & Block Proficiency Disorient); Pyramid X (Apocalypse, Juggernaut, Archangel, Storm: Specials grant +375 Crit Rating Precision Buff per DoT Debuff & Stagger Passive on Opponent); Temple of Vishanti (Doctor Strange, Mordo, Scarlet Witch (Classic), Doctor Voodoo: +10% Ability Power Rate). Incoming: Guillotine, M'Baku, Okoye, Scream, Silver Centurion, Sorcerer Supreme, Storm (Pyramid X), The Serpent.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Jabari_Panther"
+}

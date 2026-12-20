@@ -1,0 +1,28 @@
+{
+  "name": "Omega Sentinel",
+  "class": "Tech",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Metal",
+    "#Robot",
+    "#Villain",
+    "#Size: S"
+  ],
+  "immunities": [
+    "Bleed or Poison triggers a non-stacking Self-Repair Buff healing 20% missing health over 10s (ends early if Stunned)",
+    "gains Passive Energy Resistance per personal non-Damaging Debuff on enemy (Signature Ability)",
+    "Ability Accuracy cannot be modified vs Mutants",
+    "100% chance to resist Block Break when hit by Heavy while Auto-Blocking"
+  ],
+  "utility": [
+    "Special 1 (Nano-Shift Air Raid): Last hit refreshes all personal non-Damaging Debuffs (or inflicts 2 Debuffs matching current Weapon for 8s). Shared Special mechanic: spends up to 5 Armor Ups on contact (+1s duration per Armor Up); Special Debuffs trigger through Block.",
+    "Special 2 (Anti-Mutant Routine Omega): Last hit inflicts Incinerate plus 1 extra per personal Cowardice, Heal Block, or Tracking Debuff (and up to 5 more for enemy Prowess via Sig); inflicts Plasma instead vs Mutants.",
+    "Special 3 (Execute Extinction Protocol): Consumes all personal Incinerate/Plasma Debuffs for burst Energy Damage per Debuff; if none active, inflicts 6 Incinerates (Plasma vs Mutants)."
+  ],
+  "awakening": {
+    "summary": "Prime Technology (Always Active): Gains X Passive Energy Resistance per personal non-Damaging Debuff on enemy; SP2 inflicts 1 extra Incinerate per enemy Prowess (max 5); 20-50% chance to gain a new Armor Up per Armor Up spent by a Special."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Oil is Thicker Than Blood (Sentinel: Omega Sentinel Medium-ender Incinerate/Plasma Power Drains 5% Max Power; Sentinel knockdowns Invalidate 1 Prowess); Alpha and Omega (Professor X, Magneto (House of X): Omega Sentinel +35% Self-Repair potency; Prof X/Magneto HoX +1 Persistent Charge on KO); Sentenced to Death (Captain Britain, Psylocke: Omega Sentinel Cowardice Invalidates 1 Prowess; Psylocke Heavy knockdown +2 Psi-Charges; Captain Britain SP1 final Crit grants Unblockable next Special); Identical CPUs (Nimrod: Omega Sentinel inflicts 15% Shock Passive over 6s on non-contact Opponent Special hits); Different But The Same (Omega Red: Omega Sentinel inflicts 10% Armor Break per Armor Up consumed during Specials). Incoming: Bastion, Dazzler, Lady Deathstrike, Nimrod.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Omega_Sentinel"
+}

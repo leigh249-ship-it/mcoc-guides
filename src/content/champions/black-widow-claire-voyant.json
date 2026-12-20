@@ -1,0 +1,24 @@
+{
+  "name": "Black Widow (Claire Voyant)",
+  "class": "Mystic",
+  "tags": [
+    "#Offensive: Burst",
+    "#Control: Denial",
+    "#Hero",
+    "#Size: S"
+  ],
+  "immunities": [
+    "Rotating conditional immunities via active Curse (1 active at a time, switched on 4th Light Attack): Curse of Blood (Bleed immune, default), Curse of Plague (Poison immune), Curse of Hellfire (Incinerate immune)"
+  ],
+  "utility": [
+    "Special 1 (Curse of Damnation): Inflicts up to 3 Debuffs (8s) based on active Curse: Curse of Blood (Bleed), Curse of Plague (Poison, -30% health recovery), Curse of Hellfire (Incinerate, removes Perfect Block Chance and -50% Block Proficiency).",
+    "Special 2 (Wrath of the Widow): Guaranteed 10s Buff Immunity (50% vs Science); per-hit Curse effect: Curse of Blood (heal 35% of damage dealt), Curse of Plague (steal 5% current Power), Curse of Hellfire (burst Energy Damage; partial tiers: 2310.4, 3941.6, 10012).",
+    "Special 3 (Soul Reaver): Consumes all Clairvoyance charges for +X Attack per charge (43.4 / 115 / 288.2 / 577.6 / 985.4 / 2503) and grants Death Touch (1.2s per charge, doubling Curse potency and bypassing AAR)."
+  ],
+  "awakening": {
+    "summary": "Death Immunity (While Death Touch Active): Consumes Death Touch to prevent lethal damage, granting a Death Immunity Buff that heals 5.49-25.07% max Health over 4s."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Judgement Day (Ghost Rider: All Champions reduce Opponent Buff duration by 30%); A Spell A Day Keeps The Doctor Away (Doctor Strange: Claire SP2 final hit 50% chance for 2s Stun; Doctor Strange SP2 final 3 hits inflict 60% Poison/Incinerate/Bleed over 8s by Blessing); Fire and Forget (Sunspot, Human Torch, Mephisto: inflict 8s Slow when Opponent is Incinerate-immune); Spider's Bite (Black Widow: Claire attacks during Death Touch reduce Opponent AA by 50%; Black Widow Specials grant 20% Fury 6s); Guilty Souls (Black Widow (Claire Voyant): All Champions +10% Attack vs Villains); Teammates (Electro: +5% Perfect Block Chance). Incoming: Back from the Dead (Count Nefaria), Stayin' Alive (Dazzler), Senior's Discount (Vision (Aarkus)).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Black_Widow_(Claire_Voyant)"
+}

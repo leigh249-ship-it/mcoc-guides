@@ -1,0 +1,25 @@
+{
+  "name": "Jubilee",
+  "class": "Mutant",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Defensive: Utility",
+    "#Hero",
+    "#Size: S",
+    "#X-Men"
+  ],
+  "immunities": [
+    "Always Active: +X Energy Resistance (1133.33 / 1233.33 / 1333.33 / 1400 / 1500)"
+  ],
+  "utility": [
+    "Special 1 (Somersault Strike): On activation, gain 6s Firework Surge; last hit/block applies active Firework (+1s duration per Prowess): Orange inflicts Shock and consumes all Damaging Debuffs on Jubilee for extra 9s Shocks (171.9 / 456.3 / 1144.8 / 2295 / 3915 Energy Damage each); Pink inflicts 9s Taunt; Blue inflicts 9s Slow.",
+    "Special 2 (Zippity Zapper): On activation, gain 19s Firework Surge; last hit/block applies active Firework: Orange inflicts 22s Incinerate (334.25 / 887.25 / 2226 / 4462.5 / 7612.5 Energy Damage; removes Perfect Block Chance, -50% Block Proficiency); Pink inflicts 22s Suppression (-25% Combat Power Rate); Blue inflicts 22s Concussion (-25% Ability Accuracy).",
+    "Special 3 (Flashy Finale): On activation, gain 16s Firework Surge; consumes up to 12 Prowess Buffs for indefinite Prowess Passives (+12.5% Special Attack Damage each, max 12)."
+  ],
+  "awakening": {
+    "summary": "Princess of Pyrotechnics - Passive: When a personal Debuff expires on opponent, deals burst of X Energy Damage (77.47 - 143.26 / 205.64 - 380.26 / 515.92 - 954.04 / 1028.66 - 2040 / 1754.78 - 3480). When opponent Purifies any Debuff, deals burst of X Energy Damage (125.98 - 238.74 / 334.41 - 633.73 / 839 - 1589.94 / 1671.58 - 3315 / 2851.51 - 5655)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Petite (Gambit, Rogue); You're Tangling with the Wrong X-Men (Cyclops (Blue Team), Phoenix); All Adamantium and Attitude (Wolverine); The Lucky One (Longshot, Mojo); Execute Target Acquisition Subroutine (Sentinel); Deal With It (Doctor Octopus, Falcon, Hawkeye, Hit-Monkey). Incoming: Vampyrsk, the Vampire Kingdom (Dracula); The Shallow Twins (Dust); Ladies of Luminosity (Karolina Dean); Enemies - Level 3 (Lady Deathstrike); She's At It Again (Spiral); Friends - Level 3 (Storm).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Jubilee"
+}

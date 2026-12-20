@@ -1,0 +1,26 @@
+{
+  "name": "Silver Centurion",
+  "class": "Tech",
+  "tags": [
+    "#Offensive: Burst",
+    "#Hero",
+    "#Metal",
+    "#Silver",
+    "#Size: M",
+    "#Stark Tech"
+  ],
+  "immunities": [
+    "While personal Armor Up Buff is active, immune to Bleed and Shock effects"
+  ],
+  "utility": [
+    "Special 1 (Iron Barrage): On activation, refreshes Lock-On if active. Inflicts 10s Heal Block Debuff (turns into 15s Passive if opponent is under Regeneration).",
+    "Special 2 (Drone Onslaught): If Locked-On, refreshes all Plasma effects; at 5+ Plasma stacks final hit deals burst X Energy Damage (173 / 458 / 1148 / 2301 / 3927) per stack, otherwise inflicts 3 Plasma stacks. If not Locked-On, last hit inflicts 12s Plasma Debuff.",
+    "Special 3 (Electrical Cage): Activates Lock-On unconditionally. Inflicts 28s Slow Debuff and 10s Power Drain Debuff removing 1 Bar of Power (+25% Bar per Plasma stack)."
+  ],
+  "awakening": {
+    "summary": "Improved Lock-On - Passive: Personal Shock and Plasma Debuffs become Passives and their duration is increased by X% (5 - 14.99% [2-4 Star] / 5.49 - 25% [5-6 Star]). While Locked-On, Block Proficiency is increased by +X (188.89 - 1133.41 to 284.51 - 3375.07)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Pet Pals (Squirrel Girl, Mole Man); Patriot Garrison (Captain America, Captain America (Infinity War), Captain America (WWII)); Asgardian Republic (Thor (Jane Foster), Thor, Thor (Ragnarok)); Iron Men (Iron Man, Iron Man (Infinity War), Superior Iron Man); Champions of Battleworld (Sorcerer Supreme, Storm (Pyramid X), Jabari Panther); Family - Level 3 (War Machine). Incoming: Cybernetics Upgrade – Blitz (Gamora); Champions of Battleworld (Jabari Panther, Sorcerer Supreme, Storm (Pyramid X)); Silver Linings (Silver Samurai).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Silver_Centurion"
+}

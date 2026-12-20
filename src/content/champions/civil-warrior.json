@@ -1,0 +1,26 @@
+{
+  "name": "Civil Warrior",
+  "class": "Tech",
+  "tags": [
+    "#Defensive: Guard",
+    "#Hero",
+    "#Metal",
+    "#Size: M",
+    "#Stark Tech"
+  ],
+  "immunities": [
+    "Always Active: Immune to Nullify and Stagger effects",
+    "Each active Armor Up Buff reduces opponent's Bleed and Poison Ability Accuracy by 25%"
+  ],
+  "utility": [
+    "Special 1 (Arc Blast): On launch pauses all Armor Up Buffs for 20s; on hit pauses all Heal Block Debuffs for 6s. Gains up to 4 Armor Up Buffs (100% chance each).",
+    "Special 2 (Repulsor Rush): Pauses Armor Up Buffs (20s) and Heal Block Debuffs (6s). 100% chance to Power Burn 2 Bars of Power, dealing Direct Damage proportional to Power lost.",
+    "Special 3 (Overload): Pauses Armor Up Buffs (20s) and Heal Block Debuffs (6s). Opponent is Passively Power Locked during attack. 100% chance to Power Drain 1 Bar of Power; if reduced to 0 Power, inflicts 14s Power Lock Debuff."
+  ],
+  "awakening": {
+    "summary": "Arc Shield - Always Active: Begins fight with 2 indefinite Armor Up Buffs. Blocking during opponent's Special Attack (including prior to SP3) inflicts Passive Weakness, reducing Attack Rating by X% (10 - 50% [2-4 Star] / 15 - 60% [5-7 Star])."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Rivals - Level 3 (Iron Man, Hulkbuster, Iron Man (Infinity War), Superior Iron Man); Teammates - Level 3 (Guillotine); Nemesis - Level 3 (Captain America, Captain America (WWII), Captain America (Infinity War)); Friends - Level 3 (Winter Soldier, Falcon). Incoming: The Iron Mantle (Iron Man (Infamous)); A.I. Upgrade (Iron Man (Infinity War)); Extreme Conditions Kit (Nick Fury); Idol - Level 3 (Patriot); Fortify Enhancement (War Machine).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Civil_Warrior"
+}

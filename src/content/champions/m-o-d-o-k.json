@@ -1,0 +1,25 @@
+{
+  "name": "M.O.D.O.K.",
+  "class": "Science",
+  "tags": [
+    "#Defensive: Guard",
+    "#Metal",
+    "#Villain",
+    "#Size: XL",
+    "#Cabal"
+  ],
+  "immunities": [
+    "incoming Enhanced Adamantium: +1000 Energy Resistance while Force Field is active)"
+  ],
+  "utility": [
+    "SILENCE!: Reduces Opponent's Combat Power Rate by 100% during each hit; Opponent suffers -250% Ability Power Rate and Regeneration Rate during this attack.",
+    "Doomsday Blades: Each hit has 60% chance to inflict 2s Bleed Debuff (X Direct Damage, max 3 stacks); Bleed duration increased up to +100% based on Flux.",
+    "Thermodynamics: Each rocket has 80% chance to inflict one of: 8s Bleed, 4s Incinerate, 12s Fatigue, 9s Exhaustion, 6s 45% Weakness, 10s Poison, 11s Armor Break, 7s Heal Block, or 11s 85% Concussion."
+  ],
+  "awakening": {
+    "summary": "Master Plan (Always Active): Personal Debuffs gain +19.67–59.97% (+25–59.92% on 2–4★) Ability Accuracy; when attacked with Force Field active, removes all Stuns on himself and personal Auto-Blocks count as Well-Timed Blocks (can trigger Parry); removes Opponent's True Strike and True Sense when they activate a Special."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Advanced Idea Mechanics (Taskmaster: M.O.D.O.K. Force Field recharges 1s faster; Taskmaster +15% Bleed damage); Chair Larceny (Gwenpool, Deadpool: M.O.D.O.K. Flux paused +2s at max; Gwenpool/Deadpool +10% Bleed duration); Cubicle Mates (Abomination: M.O.D.O.K. -50% Poison damage taken; Abomination +50% Poison damage); Singularity (Ultron (Classic), Ultron: M.O.D.O.K. +25% Crit Rating every 7th hit; Ultron Classic +200 Crit Damage & +10% Perfect Block; Ultron Function Critical also triggers Damage); Masterminds (Doctor Octopus: +15% Attack at 15+ combo); Nemesis (Captain America, Falcon: +6% Attack Rating); Romance (Angela: +5% Combat Power Rate). Incoming: Captain America (Sam Wilson), Diablo, Doctor Doom, Domino, Hawkeye, Howard the Duck, Kingpin, Lizard, Magneto, Mister Sinister, Mojo, Old Man Logan, Red Skull, Rintrah, Squirrel Girl, Sunspot, The Hood, The Leader, Yelena Belova.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/M.O.D.O.K."
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Silver Sable",
+  "class": "Skill",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Mercenary",
+    "#Silver",
+    "#Psychic Shielding",
+    "#Size: S"
+  ],
+  "immunities": [
+    "as Attacker, passing over a Sable Mine Purifies 1 non-Damaging Debuff"
+  ],
+  "utility": [
+    "Special 1 (Bait and Trap): Final hit sets a Sable Mine in front of opponent (arms in 2s, max 3; Defender spawns 1 at Sable's location armed immediately) and inflicts a 20s Tracking Passive.",
+    "Special 2 (Split the Bounty): First hit grants non-stacking 20s Cruelty Buff (186 to 10755 by tier). Knocking opponent into a Sable Mine converts up to 15 personal Shock Debuffs into 5s Critical Shock Passives.",
+    "Special 3 (Wrap things up): Refreshes and pauses all personal Buffs, Debuffs, and Passives for 20s; deals burst Energy Damage (372 to 21510 by tier) and detonates all Sable Mines for extra bursts, putting them on cooldown."
+  ],
+  "awakening": {
+    "summary": "On the Hunt - Always Active: Activating a Special grants +X Cruelty Passive (1.86 to 538.43 by tier) for 15s per Shock on opponent (max 10). Intercepting Light/Medium attacks gain +10-50.08% (2-4★) / +10-60.02% (5-7★) flat Ability Accuracy to inflict an extra Shock."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: The Outlaws (Prowler, Sandman); Frenemies (Spider-Man (Classic)); Hell's Kitchen Cleanup - Level 3 (Daredevil (Classic), Misty Knight, Jessica Jones, Luke Cage); Rivals - Level 3 (Spider-Man (Miles Morales), Deadpool, Green Goblin); Friends - Level 3 (Captain America). Incoming: Silver Linings (Silver Samurai); Mercenary Competition (Yelena Belova).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Silver_Sable"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Thanos (Deathless)",
+  "class": "Cosmic",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Defensive: Tank",
+    "#Metal",
+    "#Villain",
+    "#Size: XL",
+    "#Deathless"
+  ],
+  "immunities": [
+    "Immune to Coldsnap, Frostbite, and Poison (TITAN Protocol)",
+    "Immune to Power Burn and Power Drain via Deathless Processor synergy (Vision (Deathless))"
+  ],
+  "utility": [
+    "Special 1 (Genesis Blast): On activation, gains 16s Fury Buff (+1074 [6-Star] / +2727.9 [7-Star] Attack, max 8). First hit consumes 20 Necrotic Energy; subsequent hits have 40% chance for Fury (100% if Energy consumed). Final hit grants 10s Genesis Passive (Regenerates 2% of damage taken by Opponent).",
+    "Special 2 (Nightmare Mote Barrage): Real bolts ignore 80% Block Proficiency and Armor Rating. Each hit inflicts 8s Corrosion Debuff (1790 [6-Star] / 4546.5 [7-Star] Physical Damage) and consumes 15 Necrotic Energy for 2 extra Debuffs.",
+    "Special 3 (Apotheosis): First use per fight permanently raises max Necrotic Energy by +20 and grants +1 Energy on Mediums. Inflicts indefinite Corrosion Passive (358 [6-Star] / 909.3 [7-Star] Physical Damage/s, max 10)."
+  ],
+  "awakening": {
+    "summary": "Death Arrives All The Same - Passive: Personal effects expire 10 - 40.13% slower and gain up to +100% Ability Accuracy scaling with Necrotic Energy (half at 0). Starts first Quest fight as Attacker / each fight as Defender with 5 - 30.07 Necrotic Energy. Personal Protections gain +1% flat potency per Energy."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Reaping Blade (Guillotine (Deathless)); Molten Fist (King Groot (Deathless)); Twisted Insight (Vision (Deathless)); Iron Heel (She-Hulk (Deathless)); Umbral Vanguard (Deathless team). Incoming: Deathless Harvester (Guillotine (Deathless)); Deathless Reaper (King Groot (Deathless)); Deathless Arbiter (She-Hulk (Deathless)); Enemies - Level 3 (Star-Lord (Stellar-Forged)); Deathless Processor (Vision (Deathless)).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Thanos_(Deathless)"
+}

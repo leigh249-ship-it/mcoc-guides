@@ -1,0 +1,26 @@
+{
+  "name": "America Chavez",
+  "class": "Mystic",
+  "tags": [
+    "#Offensive: Burst",
+    "#Hero",
+    "#Dimensional Being",
+    "#Thunderbolts",
+    "#Young Avengers",
+    "#Size: M"
+  ],
+  "immunities": [
+    "+X Energy Resistance"
+  ],
+  "utility": [
+    "Special 1 (Power Stomp): Each unique Parallel Dimension creates a Passive Power Gain generating 40% of a Power bar over 1.5s.",
+    "Special 2 (Star Burst): Final 3 hits open Big Bang Dimension dealing 50% hit damage as burst Energy Damage; bonus by last Dimension: Utopian Parallel (extra X damage), Dark Dimension (Regenerate 12% hit damage), Negative Zone (Unblockable).",
+    "Special 3 (Dimensional Dash): Activates 1 of each Parallel Dimension."
+  ],
+  "awakening": {
+    "summary": "Super Charged (Passive): With 3+ unique Dimensions active, becomes Supercharged (+12%-50% Dimensional Energy Infusion potency, and launching SP2 during Heavy Attack grants +1 stack of the activated Dimension)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Super Stars (Mojo, Longshot: America Utopian Parallel -50% Unstoppable duration; Mystic Champions +300 next hit damage per Buff expired/Nullified, max 1500); Out of this World (The Hood, Ghost Rider: America Dark Dimension Regenerates 30% of Dimension damage dealt; #Dimensional Beings +25% Degeneration Resistance); Stay Positive (Annihilus: America +1.2% Power Bar/s per Negative Zone; Annihilus -50% hit damage while Unstoppable); K.O. Queens (She-Hulk, Captain Marvel: America +12% Big Bang potency; Female Champions +600 Heavy Attack vs unstunned); Teammates (Tigra, Thing, Iron Man: +5% Perfect Block Chance). Incoming: Blue Marvel, Cassie Lang, Cyclops (Blue Team), Kate Bishop, Mordo, Negasonic Teenage Warhead, Spot, Wiccan.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/America_Chavez"
+}

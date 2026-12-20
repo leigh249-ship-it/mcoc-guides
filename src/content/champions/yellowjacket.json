@@ -1,0 +1,25 @@
+{
+  "name": "Yellowjacket",
+  "class": "Science",
+  "tags": [
+    "#Control: Denial",
+    "#Villain",
+    "#Metal",
+    "#Villain of the Contest",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Always Active: +X Physical Resistance (915.38 / 996.15 / 1076.92 / 1130.77 / 1211.54) and +X Energy Resistance (3966.67 / 4316.67 / 4666.67 / 4900 / 5250)"
+  ],
+  "utility": [
+    "Special 1 (Biosting Blast): Inflicts up to 3 Power Sting Debuffs (90% chance each, 10 seconds), dealing X Direct Damage (141 / 373.5 / 936.75 / 1878 / 3204.75) if opponent activates a Special Attack.",
+    "Special 2 (Power Sting): 100% chance to inflict a 50% Potency Petrify Debuff for 15 seconds.",
+    "Special 3 (Biosting Barrage): 100% chance to inflict an indefinite Power Sting Debuff causing X Direct Damage (413.6 / 1095.6 / 2747.8 / 5508.8 / 9400.6) if opponent activates a Special Attack."
+  ],
+  "awakening": {
+    "summary": "Hostile Takeover - Personal Debuff Enhancement: SP1 Power Sting has 100% chance to inflict a X second Stun Debuff (0.5 - 1.2 [2-4 Star] / 0.7 - 2.1 [5-6 Star]) if it expires after full duration. SP2: Gain +X Core Charge (4 [2-4 Star] / 5 [5-6 Star]) when Petrify ends. SP3: Power Sting has 100% chance to re-apply once activated; chance decreases by X% each time (50 - 10.02% [2-4 Star] / 45 - 0% [5-6 Star])."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: All-purpose Weapon of War (Yellowjacket); Power of Money (Joe Fixit, Yondu, Kingpin, Taskmaster); Revolutions Need Arms (Killmonger, Magneto, Mole Man, Storm (Pyramid X)); Nemesis - Level 3 (Ant-Man, Wasp); Idol - Level 3 (Hulkbuster, Iron Man, Iron Man (Infinity War), Superior Iron Man); Rivals - Level 3 (Ultron, Loki, Kang the Conqueror). Incoming: Nemesis - Level 3 (Ant-Man); Bugspeak (Ant-Man (Future)); Technological Competition (Hulkbuster); Rivals - Level 3 (Hulkbuster); Dinky Shrinks (Psycho-Man); The True Queen of the Hive (Shathra); Battlerealm's Changing… (Vulture); Deadly Sting (Wasp).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Yellowjacket"
+}

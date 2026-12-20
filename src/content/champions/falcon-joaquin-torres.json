@@ -1,0 +1,24 @@
+{
+  "name": "Falcon (Joaquín Torres)",
+  "class": "Science",
+  "tags": [
+    "#Defensive: Guard",
+    "#Hero",
+    "#Flying",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Hybrid Physiology instantly regenerates 40% of non-Crit damage taken during Opponent Specials, +10% flat per Special up to 3x)"
+  ],
+  "utility": [
+    "Special 1 (Lift Off): [Defensive Instinct]: First hit inflicts non-stacking 20% Special Weakness Debuff for 16s. [Aggressive Instinct]: First hit grants non-stacking +X Fury Passive (72.8 / 193.2 / 484 / 970 / 1655.2 / 4203.6) for 20s and 1 Velocity Charge.",
+    "Special 2 (Swift Kicks): [Defensive Instinct]: Pause all non-Damaging Debuffs other than Stun on Opponent during attack and for 6s after. [Aggressive Instinct]: Each hit inflicts a personal Trauma Debuff.",
+    "Special 3 (Take to the Skies): Gain 5 Velocity Charges. Inflict 2% Special Weakness Debuff for 20s (while active, Trauma Debuffs also grant Velocity Charges)."
+  ],
+  "awakening": {
+    "summary": "Enhanced Hybrid Physiology - Always Active: Increases Bulwark Passive potency by X% (10 - 40.02% [2-4 Star] / 10 - 50% [5-7 Star]). Deals X Physical Damage (18.21-72.84 [2-Star] to 1051.08-5254.63 [7-Star]) when Opponent's Unstoppable or Evade fails due to AAR (1s CD). Physical Vulnerability Debuff pauses during all Specials; inflicts 12s Slow Debuff after fight start."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: There goes my hero! (Captain America (Sam Wilson), Falcon); Who The Hell Are You? (Sauron, Morbius); Squawkman (Patriot); Birdman (Vulture); Friends - Level 3 (Spider-Man (Miles Morales), Black Widow, Viv Vision). Incoming: Heavy Lies the Mantle (Black Tarantula); Vampyrsk, the Vampire Kingdom (Dracula).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Falcon_(Joaqu%C3%ADn_Torres)"
+}

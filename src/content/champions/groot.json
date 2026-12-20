@@ -1,0 +1,25 @@
+{
+  "name": "Groot",
+  "class": "Cosmic",
+  "tags": [
+    "#Defensive: Tank",
+    "#Hero",
+    "#Guardians of the Galaxy",
+    "#Size: XL"
+  ],
+  "immunities": [
+    "Passive: Full immunity to Bleeding",
+    "Debuff effects shrugged off 55% faster than normal"
+  ],
+  "utility": [
+    "Special 1 (I am Groot): Pierces 85% of target's Armor.",
+    "Special 2 (I AM GROOT!): Unblockable. Advanced cellular regeneration recovers up to X Health (370.58 / 984.62 / 2469.04 / 4950.54 / 8447.18) over 6s based on lost health.",
+    "Special 3 (WE ARE GROOT!): 100% chance to inflict a Bleed Debuff dealing X Direct Damage (159.6 / 422.75 / 1058.3 / 2122.3 / 3620.45) over 3s."
+  ],
+  "awakening": {
+    "summary": "Gentle Giant - Passive: Begins fight with 2 Pacifism charges. Each Fury stack gained from throwing off gentle nature has X% chance (20-65.03% [2-4 Star] / 20-69.98% [5-6 Star]) to activate Resist Physical (+210.11 / 228.65 / 247.19 / 259.55 / 278.09 Physical Resistance each)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: We Are Groot! (Star-Lord, Gamora, Drax, Rocket Raccoon); Friends - Level 3 (Star-Lord); Inseparable - Level 3 (Rocket Raccoon); Teammates - Level 3 (Drax, Gamora). Incoming: Goldie (Adam Warlock); Teammates - Level 3 (Agent Venom, Gamora); Friends - Level 3 (Angela, Rocket Raccoon, Star-Lord); Galactic Breakout (Beta Ray Bill); Grow Big or Go Home (Cassie Lang); Yes! We Shall Guard the Galaxy Together! (Drax); The Deadliest Force in the Galaxy Just Got Deadlier (Gamora); Nemesis - Level 3 (King Groot, Nebula); Deathless Nemesis (King Groot (Deathless)); Shared Knowledge - Astronomy (Mister Fantastic); Me and These Idiots are Gonna Obliterate You! (Rocket Raccoon); We're the Flarking Guardians of the Galaxy! (Star-Lord); Genetic Recode – Regenesis (Venom the Duck).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Groot"
+}

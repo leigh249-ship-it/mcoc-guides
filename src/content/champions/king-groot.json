@@ -1,0 +1,24 @@
+{
+  "name": "King Groot",
+  "class": "Cosmic",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Villain",
+    "#Villain of the Contest",
+    "#Size: XL"
+  ],
+  "immunities": [
+    "Always Active: Immunity to Bleed, Power Drain, and Power Burn effects"
+  ],
+  "utility": [
+    "Special 1 (Floral Ferocity): Inflicts up to 3 Armor Break Debuffs (100% chance each, max 10 stacks), removing 1 Armor Up Buff and reducing Armor Rating by X (231.82 - 306.82) for 15s, plus -10% future Armor Up Buff Potency. Malice: Spend 1 Fury Buff to make Armor Break indefinite.",
+    "Special 2 (Internal Toxicity): Each hit deals X direct damage (87.5 - 1994.3; tripled vs #Robot). 100% chance to inflict Poison Debuff (-30% healing, X direct damage [250 - 5698] over 10s). Malice: Spend 1 Fury Buff to increase Poison duration by +100%.",
+    "Special 3 (Savagery Unleashed): 100% chance to gain Regeneration Buff recovering X Health (298.9 - 6814) over 3s (paused while Heal Blocked). Malice: Spend 1 Fury Buff to increase Buff duration by 50%."
+  ],
+  "awakening": {
+    "summary": "Unyielding Might - Special Attack 2: While Malice is active, gains up to +X% Poison duration based on fight time (40 - 100.01% [2-4 Star] / 50 - 100% [5-6 Star], max at 100s). When Malice enters Cooldown, gains Regeneration Buff recovering X Health (104.62 - 12921.39) over 13s."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Giant Monstrosities (Mojo, Mole Man, Abomination (Immortal), Venom the Duck); Contemptuous Malice (Crossbones); Friends - Level 3 (Venom, Abomination); Enemies - Level 3 (Hulk, Hulk (Immortal)); Nemesis - Level 3 (Groot). Incoming: Immortal Kings (Abomination (Immortal)); Nerve Toxin Arrows (Hawkeye); Cosmic Forces of The Contest (Imperiosa); Abscission (King Groot (Deathless)); My Contest Now (Magneto); Misunderstood Monsters (Man-Thing); Kings of the World (Namor); Giant Challengers (Sasquatch); ...But the Best Villain (The Hood); Greasy Swamp Boys (Toad).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/King_Groot"
+}

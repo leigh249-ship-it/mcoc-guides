@@ -1,0 +1,26 @@
+{
+  "name": "Captain America (Sam Wilson)",
+  "class": "Tech",
+  "tags": [
+    "#Control: Denial",
+    "#Hero",
+    "#Avengers",
+    "#Mighty Avengers",
+    "#Size: M"
+  ],
+  "immunities": [
+    "While Armor Up is active, can block Unblockable Specials from Mutants",
+    "Each Armor Up reduces opponent's Bleed Ability Accuracy by -25% flat"
+  ],
+  "utility": [
+    "Special 1 (Fly by Attack): Final hit inflicts X Physical Vulnerability Debuff (425 / 462.5 / 500 / 525 / 562.5 / 687.5) for 30s (paused while Locked-On, max 8). Lock-On: Inflicts 1 Sapped Charge.",
+    "Special 2 (Airstrike): On activation, gains up to +X Attack Rating (259.5 to 14959.5) based on current Armor Rating (all but one personal Armor Up consumed at end). Each hit inflicts Rupture Debuff dealing X Physical Damage (34.6 to 1994.6) over 10s. Lock-On: Each hit inflicts extra instant Rupture Passive.",
+    "Special 3 (Master of the Sky): Gains Precision Buff (+X Critical Rating: 6800 to 11000) for 8s (pauses 0.5s on Hit; can crit through blocks). Consumes all but one Armor Up (each grants 10% chance for extra Sapped Charge on Rupture; Sapped Power Drain restores consumed Armor Ups). Lock-On: Inflicts 10s Special Lock Debuff."
+  ],
+  "awakening": {
+    "summary": "Vibranium Enhanced Exo-8 Falcon - Passive: Redwing Lock-On lasts 2s longer, Attack Rating increased by X (8.65 - 58.82 to 584.19 - 3989.23), and SP2 inflicts Ruptures through blocks. Well-Timed Blocks inflict Sapped Charge; when opponent Miss fails or ability fails due to low Ability Accuracy, inflicts instant Rupture dealing X Physical Damage (8.65 - 43.25 to 559.75 - 2991.86)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Nemesis - Level 3 (M.O.D.O.K.); Who The Hell Are You? (Ant-Man); Bird Telepathy (Falcon, Darkhawk, Sauron); Expectations (War Machine); On Your Left (Captain America (Infinity War), Captain America (WWII)); White Wolf (Winter Soldier). Incoming: Tour Guide (Baron Zemo); Super S.H.I.E.L.D. Agents (Blade (Stellar-Forged)); There goes my hero! (Falcon (Joaquín Torres)); Vibranium Club (Gentle); Knights In Shining Armor (Misty Knight); The Same Thing I Want (Patriot); The Mighty Avengers (Photon).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Captain_America_(Sam_Wilson)"
+}

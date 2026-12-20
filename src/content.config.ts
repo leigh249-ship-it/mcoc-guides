@@ -76,12 +76,16 @@ const champions = defineCollection({
       summary: z.string(),
     }),
     bestRelic: z.string().optional(),
-    rotations: z.object({
-      short: z.string(),
-      long: z.string(),
-      suicides: z.string().optional(),
-    }),
-    defenseTips: z.string(),
+    rotations: z
+      .object({
+        short: z.string(),
+        long: z.string(),
+        suicides: z.string().optional(),
+      })
+      .optional(),
+    defenseTips: z.string().optional(),
+    synergyBonuses: z.string().optional(),
+    sourceUrl: z.string().optional(),
     notableSynergies: z
       .array(
         z.object({

@@ -1,0 +1,28 @@
+{
+  "name": "Old Man Logan",
+  "class": "Mutant",
+  "tags": [
+    "#Offensive: Burst",
+    "#Hero",
+    "#Metal",
+    "#Size: M",
+    "#Canadian",
+    "#X-Men"
+  ],
+  "immunities": [
+    "Always Active: Ability Accuracy cannot be decreased or increased",
+    "While Regeneration Buff is active, incoming Bleed effects gain +50% duration and suffer -95% potency",
+    "While not fighting Tech Champions: +X base Critical Resistance (425 / 462.5 / 500 / 525 / 562.5)"
+  ],
+  "utility": [
+    "Special 1 (X-Slash): Removes all Regeneration Buffs and Bleed effects from self, gaining 1 Fury Buff (+X Attack for 12s, max 15) per effect removed (Unblockable at 5+ Fury). 100% chance to inflict Armor Break Debuff, removing 1 Armor Up Buff and reducing Armor Rating by X (566.67 / 616.67 / 666.67 / 700 / 750) for 10 seconds.",
+    "Special 2 (Primal Rage): Removes all Regeneration Buffs and Bleed effects for Fury Buffs (Unblockable at 5+ Fury). 80% chance per strike to inflict Bleed Debuff dealing X Direct Damage (114.8 / 292.6 / 732.9 / 1468.6 / 2506) over 5s. Each Critical Hit also has 80% chance to inflict Critical Bleed for 5s dealing X damage multiplied by Critical Damage Multiplier.",
+    "Special 3 (Kill Frenzy): Removes all Regeneration Buffs and Bleed effects for Fury Buffs (Unblockable at 5+ Fury). 100% chance to inflict Deep Bleed Debuff for 35s dealing X Direct Damage (246 / 627 / 1570.5 / 3147 / 5370); +1 additional Deep Bleed if at 5+ Fury. While Deep Bleed active, attacks gain +X Critical Rating (566.67 / 616.67 / 666.67 / 700 / 750) and ignore Physical Resistance. 100% Armor Penetration (no effect vs Tech)."
+  ],
+  "awakening": {
+    "summary": "Old Scars - Passive: Whenever Logan gains a 0 Damage Passive Bleed, X% chance (25 - 64.99% [2-4 Star] / 26 - 61.7% [5-6 Star]) to gain +400% duration. Logan's first Special Attack each fight gains +X Attack Rating (82 - 218.63 / 209 - 557.23 / 523.5 - 1395.75 / 1069.98 - 2098.01 / 1825.8 - 3580.01)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Enhanced Adamantium (M.O.D.O.K., Wolverine (X-23)); No…Not You… (Mysterio); Friends - Level 3 (Hawkeye); Enemies - Level 3 (Wolverine); Nemesis - Level 3 (Hulk). Incoming: Fastball Special (Colossus); Friends - Level 3 (Colossus, Unstoppable Colossus); Family - Level 2 (Deadpool); Weapon X Strike Team (Domino); Mongrels (Enemies) (Franken-Castle); Adamantium Arrows (Hawkeye); Teammates - Level 3 (Hit-Monkey); True Hatred (Lady Deathstrike); Enemies - Level 3 (Magneto); Untamed Force (Sabretooth); Looking For A Hand? (Silver Samurai); Senior's Discount (Vision (Aarkus)); A Gang of… (Wolverine (Weapon X)); Family - Level 3 (Wolverine (X-23)).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Old_Man_Logan"
+}

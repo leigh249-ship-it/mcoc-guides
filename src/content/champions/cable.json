@@ -1,0 +1,26 @@
+{
+  "name": "Cable",
+  "class": "Mutant",
+  "tags": [
+    "#Offensive: Burst",
+    "#Hero",
+    "#Metal",
+    "#X-Men",
+    "#X-Force",
+    "#Size: L"
+  ],
+  "immunities": [
+    "future Poison durations are reduced by 20% each time Poison triggers on Cable (once reduced to 0%, gains Passive +50% Special Damage)"
+  ],
+  "utility": [
+    "Short Controlled Bursts: Unblockable while under a True Strike Buff.",
+    "Charge Shot: Incinerates Opponent (X Energy Damage over 10s, removes Perfect Block & -50% Block Proficiency); 90% chance for an 11s 90% Concussion Debuff (potency affected by Class).",
+    "TK Rifle: 100% chance to gain True Strike for 17 seconds."
+  ],
+  "awakening": {
+    "summary": "Techno Organic Virus Suppression (Passive): 30.4–50.01% (20–40.01% on 2–4★) chance to gain 16.5% Power over 10 seconds each time Cable fills a Power Bar."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Enemies (Deadpool, Deadpool (X-Force): +155 Crit Rating); Family (Cyclops (New Xavier School), Cyclops (Blue Team); Phoenix: +6% Health); Teammates (Rogue: +5% Perfect Block Chance). Incoming: Ant-Man (Future), Apocalypse, Bastion, Deadpool (X-Force), Domino, Madelyne Pryor, Magneto (House of X), Mister Sinister, Northstar, Onslaught, Sentinel, Spiral, Stryfe, Sunspot, Venompool, Warlock.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Cable"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Mephisto",
+  "class": "Mystic",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Villain",
+    "#Dimensional Being",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Poison, Coldsnap, and Frostbite immune",
+    "Energy Resistance listed among abilities"
+  ],
+  "utility": [
+    "Soul Imprisonment: Consumes 1 Persistent Soul Charge to imprison Opponent's Soul (-100% chance to activate Buffs for 15s); Incinerates Opponent for X Energy Damage over 4s, removing Perfect Block Chance and reducing Block Proficiency by 50%.",
+    "Aura of Incineration: Activates an Aura of Incineration around himself for 8 seconds.",
+    "Alternate Reality: Once per fight, instantly drains up to 2 Power Bars from Opponent; if maximum is drained, activates Aura of Incineration for the rest of the fight."
+  ],
+  "awakening": {
+    "summary": "Burning Aura (When Attacked): 6.32–18.98% for 5s (5.4–14.98% for 4s on 2–4★) chance to activate Aura of Incineration (+120% chance on Well-Timed Blocks); Immune to Passive Ability Accuracy Modifications."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Demons (Dormammu: Mephisto & Dormammu +80% Energy Resistance while taking DoT); Soul Seeker (Morningstar: Morningstar starts with 1 Power Bar; Mephisto +1 Soul at fight start); Pact with a Demon (Ghost Rider, Doctor Strange: Mephisto +70% Incinerate potency; Doctor Strange +10% Regen potency; Ghost Rider +10% Attack). Incoming: Black Widow (Claire Voyant), Blade, Cassie Lang, Diablo, Guillotine 2099, Hela, Hulk (Immortal), Iron Man (Infamous), Kindred, Madelyne Pryor, Morningstar, Odin, Omega Red, Pixie, Purgatory, Scarlet Witch, She-Hulk, Silver Surfer, Spot, Sunspot, Symbiote Supreme, The Champion.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Mephisto"
+}

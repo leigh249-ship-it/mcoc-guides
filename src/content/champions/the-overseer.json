@@ -1,0 +1,24 @@
+{
+  "name": "The Overseer",
+  "class": "Science",
+  "tags": [
+    "#Defensive: Tank",
+    "#Size: XL",
+    "#Gamma"
+  ],
+  "immunities": [
+    "Immune to Nullify, Fateseal, Stagger, and Poison",
+    "Stun Immune while Cap's Shield Auto-Block is active (7s after Special)"
+  ],
+  "utility": [
+    "Special 1 (Supersonic Impact): Inflicts 1.5s Stun Debuff; Cosmic Mode grants 10s Regeneration Buff (7% missing Health, -10% potency per Bleed on Overseer).",
+    "Special 2 (Cleaving Strike): Inflicts 12s Disorient Debuff (-40% Defensive Ability Accuracy scaling with Gamma Power, -50% Block Proficiency); Cosmic Mode grants 12s 25% Energize Buff.",
+    "Special 3 (Cosmic Assault): Inflicts 20s Physical Vulnerability Debuff (tiers: 566.67 / 616.67 / 666.67 / 700 / 750 / 916.67)."
+  ],
+  "awakening": {
+    "summary": "Retaliation (Passive): Enemy abilities failing via personal immunity or AAR deal burst Physical Damage (Base Attack scaling) and grant 1 Gamma Power (1s cooldown); striking enemies recovering from Heavy/Special deals burst Physical Damage (302.04-2345.99 / 515.5-4003.99 / 1309.09-10167.96)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Identity Disorder (Hulk, Hulk (Immortal), Hulk (Ragnarok), Joe Fixit: Immune to reverse controls); Hydra Rebel (Red Skull, Thanos: Overseer 50% indefinite Gamma Power on Taunted Opponent Special; Red Skull 8%/Armor Up SP2 Armor Break; Thanos Fury grants Power Gain); Space Surfers (Silver Surfer: Overseer SP2 Energize +450 Crit Rating; Silver Surfer SP2 +450 Precision 12s); Shield Buddies (Captain America Classic/IW/WWII: Overseer 15% Perfect Block; Caps Intercept grants +50% Passive Fury 7s); Cosmic Control (Terrax, Air-Walker: Overseer +0.66s Cosmic Mode per Gamma Power; Terrax/Air-Walker 1s Heavy-charge Unstoppable); Enemies (Doctor Doom: +155 Crit Rating). Incoming: Chee'ilth, Lizard, Maestro (Cosmic), Spider-Man (Pavitr Prabhakar), Spider-Man (Supreme), The Destroyer, Thor (Ragnarok).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/The_Overseer"
+}

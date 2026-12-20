@@ -1,0 +1,26 @@
+{
+  "name": "Beta Ray Bill",
+  "class": "Cosmic",
+  "tags": [
+    "#Offensive: Burst",
+    "#Hero",
+    "#Metal",
+    "#Guardians of the Galaxy",
+    "#Size: L"
+  ],
+  "immunities": [
+    "Shock and Power Drain immune (Power Drain Immunity grants 1 Power Bar over 0.5s, 14s cooldown)",
+    "incoming Bleed and Poison suffer 50% reduced potency"
+  ],
+  "utility": [
+    "Special 1 (Stormbreaker's Fury): On activation, gains 15s Fury Buff (+X Attack, max 3); personal burst damage potency +200% during SP1; while Buff pause is active, ending a Shock during SP1 inflicts a personal Shock Passive.",
+    "Special 2 (Call Lighting): First hit grants non-stacking 15s 15% Energize Buff; lightning hits inflict personal Shock Passives (+10% chance through Block per Intensify Buff); activating during Heavy charge pauses personal Buffs for 4 Basic Hits per Intensify (max 20).",
+    "Special 3 (Beta Ray Bill's Wrath): Gains 20s 100% Resonance Buff (paused during Special Attack)."
+  ],
+  "awakening": {
+    "summary": "Champion of Korbin (Passive): Personal burst damage potency increased by 9.2–40% (5–170% on 2–4★); Call of Thunder Unstoppable cooldown reduced by 2.08–10s (1–8.5s on 2–4★); while personal Unstoppable Buff is active, damage taken (excl. SP3) is reduced by 20.81–100% (10–85% on 2–4★)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Cage Fighters (Hulk (Ragnarok): when Rooted, passively gain up to nearest Power Bar over 1.5s); Thors (Thor (Ragnarok), Thor (Jane Foster): Bill SP1 final hit 33% 3s Stun; Thor Ragnarok starts with 10s Thunder God's Wrath; Jane Foster Basics 10% Shock 4s); Galactic Breakout (Moondragon, Groot, Captain Marvel: Bill Special final hit Pulverizes 3 Armor Ups for 100% Direct Damage each; Moondragon 2x Mind Blasts punishing Specials; Groot +25% Fury/Cruelty duration; Captain Marvel 15% Basic chance for Energy Charge); Anthropomorphism (Rintrah, Spider-Ham, Howard the Duck: first Special costs 33% less Power); Teammates (Guardian, Sasquatch: +5% Perfect Block Chance). Incoming: Doctor Bong, Gladiator, Vox.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Beta_Ray_Bill"
+}

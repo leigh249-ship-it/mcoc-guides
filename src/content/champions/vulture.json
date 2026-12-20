@@ -1,0 +1,25 @@
+{
+  "name": "Vulture",
+  "class": "Tech",
+  "tags": [
+    "#Control: Counter",
+    "#Villain",
+    "#Metal",
+    "#Sinister Six",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Always Active: Immunity to Incinerate effects. (Gains Immunity to Shock via Battlerealm's Changing... synergy, Immunity to Poison via ...Time We Changed Too synergy, and Immunity to Nullify via Parallel Enemies synergy.)"
+  ],
+  "utility": [
+    "Special 1 (Wingpack Strike): Inflicts Siphon Charge Debuff for 15 seconds (100% chance to trigger, passively drains 25% of opponent's Power gained from any source; all Power drained grants Core Charge at 1 Bar = 45 Charge).",
+    "Special 2 (Engine Flare): Inflicts Siphon Burn Debuff for 20 seconds (100% chance to trigger, passively drains 25% of opponent's Power gained from any source; all Power drained inflicts Direct Damage at 1 Bar = X Damage [365.4 / 972.3 / 2433.9 / 4880.4 / 8326.5]).",
+    "Special 3 (Hybrid Alien Technology): Incinerates the enemy dealing X Energy Damage (417.6 / 1111.2 / 2781.6 / 5577.6 / 9516) over 20 seconds, removing Perfect Block Chance and reducing Block Proficiency by 50%."
+  ],
+  "awakening": {
+    "summary": "Thermal Reconfiguration - Always Active: Begins the fight at full Chitauri Core Charge. While opponent is Incinerated, gains X% Max Power every 0.5 seconds (0.7 - 2.47% [2-4 Star] / 0.89 - 1.88% [5-6 Star])."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Battlerealm's Changing… (Kingpin, Yellowjacket, Masacre); …Time We Changed Too (War Machine, Ultron, Sentry); Teammates - Level 3 (Electro, Doctor Octopus, Rhino); Teammates - Level 3 (Venom, Mysterio, Green Goblin); Nemesis - Level 3 (Spider-Man (Stark Enhanced), Spider-Man (Stealth Suit)); Enemies - Level 3 (Spider-Man (Classic), Spider-Gwen, Spider-Man (Miles Morales)). Incoming: Birds of Prey (Darkhawk); Engineering (Doctor Octopus); Birdman (Falcon (Joaquín Torres)); Sinister Manipulator (Kindred); Sinister Six (Kraven); Shared Knowledge – Robotics (Mister Fantastic); Parallel Enemies (Prowler); Teammates - Level 3 (Sandman, Scorpion); Wings and Fear (Sauron); Homecoming Crasher (Shocker); Spider-Senses…Tingling (Spider-Man (Miles Morales)); Avengers Tryout (Spider-Man (Stark Enhanced)); Bad for Business (Spider-Man (Stealth Suit)); Into the Villain-Verse (Spider-Man (Supreme)); …But the Best Villain (The Hood); Entrée (Tigra); Arachnid Hunters (Venom); VVVVVV (Viv Vision).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Vulture"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Invisible Woman",
+  "class": "Science",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Defensive: Tank",
+    "#Hero",
+    "#Fantastic Four",
+    "#Size: S"
+  ],
+  "immunities": [
+    "Passive: Physical Resistance decreased by -X (566.67 / 616.67 / 666.67 / 700 / 750 / 916.67)",
+    "Force Field increases Physical and Energy Resistance by +X (300 / 326.47 / 352.94 / 370.59 / 397.06 / 485.29)"
+  ],
+  "utility": [
+    "Special 1 (Field Trip): On last hit, if Force Field is active, adds flat 25% to current strength (can exceed 100%); if on Cooldown, 50% chance to restore at 50% strength.",
+    "Special 2 (Force Smash): First hit grants Fury for 9s increasing Attack Rating by X (183 / 485 / 1216 / 2437 / 4158 / 10559) scaling with current Force Field strength; Force Field is drained when Fury expires. If Blocked, 50% chance to turn Invisible.",
+    "Special 3 (Now You See Me, Now You Don't): If Force Field is active, adds flat 100% to current strength; if on Cooldown, restores at 100% strength. Pauses Invisibility for 6 seconds."
+  ],
+  "awakening": {
+    "summary": "Vanishing Act - Passive: Turns Invisible at start of fight (not Paused). X% chance to turn Invisible when knocked down (10.04 - 50% [2-4 Star] / 10.01 - 60% [5-7 Star]). Whenever Opponent Misses, Force Field gains back X% of starting value (1.04 - 5.01% [2-4 Star] / 1.05 - 10% [5-7 Star])."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Force Block (Thing, Human Torch, Mister Fantastic); Till Death... (Mister Fantastic); Unphased (The Hood, Darkhawk, Ebony Maw, Mysterio); One Way or Another (Emma Frost, Omega Red, Sabretooth, Magik, Sentry); Just Friends (Namor). Incoming: Enemies - Level 3 (Air-Walker, Annihilus, Attuma, Mole Man); Frequent Kidnapper (Attuma); Nemesis - Level 3 (Diablo, Doctor Doom); First Crush (Dragon Man); Rain of Fire (Human Torch, Super-Skrull); H.E.R.B.I.E. (Mister Fantastic, Super-Skrull); The Fantastic Four (Mister Fantastic); …Do Us Part (Mister Fantastic); Romance - Level 3 (Namor); Malice (Psycho-Man); Eternal Knockout (Sersi); Deathless Rivals (She-Hulk (Deathless)); Women In STEM (Shuri); Friends - Level 3 (Silver Surfer); The Brave and the Boulder (Super-Skrull, Thing); Reeding Complications (The Maker).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Invisible_Woman"
+}

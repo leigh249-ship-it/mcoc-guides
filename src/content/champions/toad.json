@@ -1,0 +1,25 @@
+{
+  "name": "Toad",
+  "class": "Mutant",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Villain",
+    "#Size: M",
+    "#Brotherhood of Mutants"
+  ],
+  "immunities": [
+    "Always Active: Immune to Poison",
+    "Regeneration rate cannot be reduced below 100%"
+  ],
+  "utility": [
+    "Special 1 (Prehensile Poke): On activation, gain a Paralytic Secretion Regeneration Passive. Last hit is a Tongue Attack (100% chance to inflict Paralytic Poison Debuff on contact).",
+    "Special 2 (Paralytic Whip): On activation, inflict a Slow Passive for 30 seconds. First 3 hits are Tongue Attacks. Each hit inflicts an Instant Poison dealing a burst of X Direct Damage (86.5 / 229 / 574 / 1150.5 / 1963.5 / 4986.5). At end of attack, removes all personal Prowess Passives.",
+    "Special 3 (Slippery Escape): Inflicts a X Paralytic Poison Passive (173 / 458 / 1148 / 2301 / 3297 / 9973) for 25 seconds. Removes all personal Prowess Passives."
+  ],
+  "awakening": {
+    "summary": "Paralytic Resins - Always Active: When any Stun or personal Poison Debuff is Purified, Cleansed, or prevented by Immunity, gain an indefinite +X% Prowess Passive (5 - 21.25% [2-4 Star] / 5 - 25% [5-7 Star]; max stacks: 10). When a personal Poison Debuff is prevented by Immunity and Toad has 10+ Prowess Passives, consumes all personal Prowess Passives to inflict a 3s Stun Passive."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Brotherhood (Sauron); Lightning Rod (Storm); Greasy Swamp Boys (Man-Thing, King Groot); Truly Devoted (Magneto); Toxic Love (Scarlet Witch (Classic), Scarlet Witch); In My Nature (Scorpion). Incoming: Shining, Shimmering, Splendor (Attuma); Goo Platoon (Baron Zemo); He's so Ugly, I love him! (Cassie Lang); The Prince and the Frog (Hulkling).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Toad"
+}

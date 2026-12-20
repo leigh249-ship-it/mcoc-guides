@@ -1,0 +1,24 @@
+{
+  "name": "Gamora",
+  "class": "Cosmic",
+  "tags": [
+    "#Offensive: Burst",
+    "#Hero",
+    "#Metal",
+    "#Guardians of the Galaxy",
+    "#Size: S",
+    "#10 Year Challenge"
+  ],
+  "immunities": [],
+  "utility": [
+    "Vital Strike: 100% Critical Hit Chance; 100% chance to inflict Bleed (X Direct Damage over 5s); Godslayer grants flat +600% Critical Damage Multiplier.",
+    "The Jade Assassin: 100% Critical Hit Chance; 80% chance to inflict Armor Break (-X Armor Rating, removes 1 Armor Up) for 18s; Godslayer grants +50% Potency, +60% Duration, and +150% AA to Armor Break.",
+    "Godslayer: 100% chance to gain a 14-second True Strike Buff; Godslayer gives 100% chance to inflict Shock (X Energy Damage over 10s, or double-damage Degeneration vs Robots)."
+  ],
+  "awakening": {
+    "summary": "Deadliest Woman in the Galaxy (Special Attacks - Godslayer Strike): Increases Godslayer Blade activation chance during Specials to 100% and reduces cooldown to 50–20s (50–24.98s on 2–4★)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "The Deadliest Force in the Galaxy Just Got Deadlier (Star-Lord, Drax, Groot, Rocket Raccoon: #Guardian +7% Attack); Huntresses of the Contest (Angela, Guillotine: Gamora +20% Attack after 30s; Angela +15% Fury/Precision potency; Guillotine +2 Souls on Bleed immunity; all +5% Attack); Sibling Rivalry (Nebula: Gamora Robot opponents -10% AA & -2% Attack per personal Buff; Nebula first SP1 & SP2 Guaranteed Crits; all +5% Attack); Cybernetics Upgrade – Assault/Tactics/Blitz (Black Panther (Civil War), Mister Fantastic; Beast, Iron Man (Infinity War); Silver Centurion, Guillotine 2099: Gamora +20% Fury/Cruelty potency, 20% faster Godslayer & +20% Special Attack, +20% Buff duration & start with 1 Fury/1 Cruelty; all +5% Attack); Teammates (Agent Venom, Drax, Groot, Nova: +5% Perfect Block Chance); Friends (Star-Lord, Storm, She-Hulk: +130 Armor Rating). Incoming: Adam Warlock, Angela, Black Widow (Deadly Origin), Captain America (Infinity War), Captain Marvel (Classic), Drax, Groot, King Groot (Deathless), Mantis, Nebula, Nova, Phoenix, Rocket Raccoon, Ronan, Star-Lord, Thanos, War Machine.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Gamora"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Mordo",
+  "class": "Mystic",
+  "tags": [
+    "#Control: Counter",
+    "#Villain",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Astral Form - Always Active: Immune to Passive Ability Accuracy reductions",
+    "Holding Block >0.5s prevents Block from being broken by Unblockable Special Attacks"
+  ],
+  "utility": [
+    "Special 1 (Energy Blast): 30% chance for 3s Stun Debuff. 100% chance for Degeneration Debuff (138.4 - 7978.4 Direct Damage over 2.5s; triggers through Block if opponent has >=1 Buff).",
+    "Special 2 (Astral Strike): 100% chance to inflict X potency Soul Barb Debuff (20.76 - 1196.76 Energy Damage) for 14s and reduce Regeneration Rate of Soul Barbed opponents by 80%.",
+    "Special 3 (Mirror Dimension): 100% chance to gain 3 Fury Buffs (+86.5 - 4986.5 Attack Rating each for 17s); up to 50% chance based on lost Health to gain a Regeneration Buff (352.5 - 20412.3 Health over 6s) in place of a Fury."
+  ],
+  "awakening": {
+    "summary": "Mystical Barrier - Blocking: Gains X Energy Resistance while Blocking (1133.33 - 24821.12). If opponent strikes Mordo's Block with a True-Type Buff, 60 - 100.01% [2-4 Star] / 70 - 173.23% [5-7 Star] chance to Nullify it and replace with 20s Detonate Buff (103.8 - 6981.1 Energy Damage on Nullify/Expiry)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Nemesis - Level 3 (Doctor Strange, Rintrah); Enemies - Level 3 (Thor, America Chavez, Falcon, Abomination); Too Many Sorcerers... (Doctor Voodoo, Wong, Sorcerer Supreme, Wiccan). Incoming: Dark Empowerment - Level 3 (Dormammu); Noble Lords (Dracula); Annoyances! Assemble! (Goldpool); Temple of Vishanti (Jabari Panther); Mystic Observation (Sentinel); Mystic Arts (Sorcerer Supreme); Beat Up the Universe (Squirrel Girl); Mystic Masters (Symbiote Supreme); Elders' Game (Terrax).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Mordo"
+}

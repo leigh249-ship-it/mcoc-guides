@@ -1,0 +1,28 @@
+{
+  "name": "Rhino",
+  "class": "Science",
+  "tags": [
+    "#Defensive: Tank",
+    "#Villain",
+    "#Gamma",
+    "#Size: XL",
+    "#Sinister Six",
+    "#Thunderbolts"
+  ],
+  "immunities": [
+    "Reduces incoming Bleed Ability Accuracy by 75%",
+    "gains stacking +X Physical Resistance Passives (43.59 to 57.69, max 20)",
+    "Stun Immune while Unstoppable at 15+ Physical Resistance"
+  ],
+  "utility": [
+    "Special 1 (Stomp): On hit inflicts 1.75s Stun Debuff; on activation with 10+ Physical Resistances gains 5s Unstoppable Passive (Fury, Unstoppable, Trauma paused during Specials).",
+    "Special 2 (Slam): Each hit inflicts 10s 8.75% Trauma Debuff (max 8); final hit refreshes all personal Trauma Debuffs (Fury, Unstoppable, Trauma paused during Specials).",
+    "Special 3 (Ram): Inflicts 10s 20% Intimidate Debuff (Fury, Unstoppable, Trauma paused during Specials)."
+  ],
+  "awakening": {
+    "summary": "Rhino Armor - Always Active: Gains Critical Resistance equal to 10-50% of Physical Resistance; at 15+ Physical Resistances, contact pauses personal Breach, Taunt, and Trauma Debuffs for 0.1-0.5s."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Friends - Level 3 (Abomination, Punisher); Enemies - Level 3 (Spider-Man (Classic), Spider-Gwen); Teammates - Level 3 (Electro). Incoming: Friends - Level 3 (Abomination, Electro); What You Don't Know, You'll Fear (Chee'ilth); Enemies - Level 3 (Deadpool, Deadpool (X-Force), Ironheart, Luke Cage, Spider-Gwen); Sinister Six (Kraven); Full Speed Ahead (Nova); Teammates - Level 3 (Punisher, Vulture); Eastern Blockers (Red Guardian); Live and Die by the Horns (Rintrah); Insidious (Shocker).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Rhino"
+}

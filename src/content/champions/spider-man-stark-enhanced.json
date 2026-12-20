@@ -1,0 +1,24 @@
+{
+  "name": "Spider-Man (Stark Enhanced)",
+  "class": "Tech",
+  "tags": [
+    "#Defensive: Utility",
+    "#Hero",
+    "#Metal",
+    "#Spider-Verse Heroes",
+    "#Size: S",
+    "#Stark Tech"
+  ],
+  "immunities": [],
+  "utility": [
+    "Spider Strike: 50% chance to Stun for 2 seconds (+100% chance if Stark AI is active).",
+    "Stick & Shock: Electric webshots have a 70% chance to inflict Shock dealing X Energy Damage over 6.5 seconds (overcharged to deal double damage to Robot Champions).",
+    "Whatever a Spider Can...: 100% chance to Ensnare for 18 seconds, reducing Ability Accuracy by 30% and preventing Passive Evade."
+  ],
+  "awakening": {
+    "summary": "Hero's Mantra (Passive): Above 50% Health (Great Power), Taunts last +2s and each Poise grants +X Critical Rating; below 50% Health (Great Responsibility), +7% flat Evade chance and each Poise grants +X Block Proficiency."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Avengers Tryout (Vulture: Stark Spidey +15% AA while AI active; Vulture +40% Incinerate Damage); Knowledge Share (Iron Man, Hulkbuster: Stark Spidey AI Reboots 30% faster; Hulkbuster +30% Special Damage; Iron Man +15% Special Damage); Contest Noobs (Ms. Marvel (Kamala Khan), Spider-Man (Miles Morales): Stark Spidey Stun/Shock/Ensnare +30% duration; Kamala +30% Fury potency; Miles +20% Personal Debuff potency). Incoming: Blade, Darkhawk, Doctor Octopus, Doctor Strange, Green Goblin, Iron Man (Infinity War), Lizard, Maestro (Cosmic), Mister Negative, Mysterio, Red Goblin, Sandman, Scorpion, Shocker, Spider-Ham, Spider-Man (Classic), Spider-Man (Supreme), Spider-Man 2099, Spider-Slayer (J. Jonah Jameson), Vulture, War Machine.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Spider-Man_(Stark_Enhanced)"
+}

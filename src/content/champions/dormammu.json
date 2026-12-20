@@ -1,0 +1,24 @@
+{
+  "name": "Dormammu",
+  "class": "Mystic",
+  "tags": [
+    "#Control: Denial",
+    "#Villain",
+    "#Dimensional Being",
+    "#Size: XL"
+  ],
+  "immunities": [
+    "Full Poison and Bleed immunity"
+  ],
+  "utility": [
+    "Special 1 (Soul Fire): 100% chance to Nullify 1 Buff (Imbued: Nullify all Buffs).",
+    "Special 2 (Dimensional Blasts): 100% chance for 9s Power Lock (Imbued: Drains 20% of target's max Power per hit).",
+    "Special 3 (Lord of the Dark Dimension): Gains 20s Dimensional Link Buff generating Dark Energy (Imbued: Empowered Dimensional Link Regenerates 25% of Soul Bond detonation damage)."
+  ],
+  "awakening": {
+    "summary": "Soul Leech (Passive): Each time a Buff expires on Opponent, up to 100% chance (scales up over time since last trigger) to Degenerate them for X Direct Damage over 10 seconds."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Dark Empowerment (Mordo: Non-Robot Villains 20% chance to Revive at 10% Health on KO); Enemies (Doctor Voodoo: +155 Crit Rating); Inseparable (The Hood: +9% Special 3 Damage); Nemesis (Doctor Strange: +6% Attack Rating). Incoming: Blade, Diablo, Doctor Strange, Hela, Hulk (Immortal), Madelyne Pryor, Mantis, Mephisto, Mister Negative, Pixie, Purgatory, Rintrah, Scarlet Witch, Sorcerer Supreme, Symbiote Supreme, The Hood.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Dormammu"
+}

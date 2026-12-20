@@ -1,0 +1,27 @@
+{
+  "name": "Hawkeye",
+  "class": "Skill",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Hero",
+    "#Avengers",
+    "#S.H.I.E.L.D.",
+    "#Thunderbolts",
+    "#Size: M",
+    "#Carina's Challengers"
+  ],
+  "immunities": [
+    "Survival Gear grants Immunity to Poison Debuffs from Non-Mutant Champions)"
+  ],
+  "utility": [
+    "E.M.P. Arrow: 100% chance to Power Drain 75% of a bar of Power; final hit inflicts 10s Bleed Debuff dealing X Direct Damage. Perfect Release: Arrow attack is a Guaranteed Crit and 100% chance to inflict 8s Suppression Debuff (-50% Combat Power Rate).",
+    "Incendiary Arrow: 100% chance to inflict 25s Fragility Debuff (+X Critical Damage Rating when attacking, -50% Block Proficiency); final hit inflicts 2 Bleed Debuffs (15s). Perfect Release: Arrow attack is a Guaranteed Crit and inflicts an additional Fragility Debuff.",
+    "Explosive Barrage: Inflicts 3 Bleed Debuffs (20s) gaining up to +200% duration based on Critical Rating and able to become Critical Bleeds based on Critical Chance (Perfect SP3 Mini-Game grants max Critical Rating)."
+  ],
+  "awakening": {
+    "summary": "Hemorrhage (Passive): Landing a Critical Hit with an Arrow Shot turns any personal Bleed Debuff triggered into a Critical Bleed (potency multiplied by Critical Damage Multiplier); each Bleed Debuff on Opponent reduces their Physical Resistance by X."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Nerve Toxin Arrows (Abomination, Abomination (Immortal), Diablo, King Groot: Hawkeye Arrow strikes pause Slow Debuffs 6s per Special level; others +7% Attack); Adamantium Arrows (M.O.D.O.K., Old Man Logan, Wolverine (X-23), Wolverine (Weapon X): Hawkeye Arrow strikes remove all Rock Stacks/Charges; Synergy Champions +7% Attack); S.H.I.E.L.D. Survival Gear (Nick Fury, Black Widow, Black Widow (Deadly Origin), Quake: Hawkeye Immune to Poison from Non-Mutants; Synergy Champions +7% Attack); Romance (Scarlet Witch (Classic): +5% Combat Power Rate); Friends (Iron Man, Hulk, Hulk (Immortal), Moon Knight: +130 Armor Rating). Incoming: Black Panther (Civil War), Black Widow, Black Widow (Deadly Origin), Bullseye, Captain America (Infinity War), Dani Moonstar, Darkhawk, Falcon, Hercules, Hit-Monkey, Hulk, Hulkling, Jubilee, Kate Bishop, Mangog, Mister Negative, Old Man Logan, Quake, Quicksilver, Scarlet Witch, Sentry, Spider-Man (Classic), Spider-Woman (Jessica Drew), Taskmaster, The Maker, Tigra, Void, War Machine, White Tiger, Wiccan, Yelena Belova.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Hawkeye"
+}

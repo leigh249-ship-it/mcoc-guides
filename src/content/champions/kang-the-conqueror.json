@@ -1,0 +1,25 @@
+{
+  "name": "Kang the Conqueror",
+  "class": "Tech",
+  "tags": [
+    "#Defensive: Guard",
+    "#Villain",
+    "#Villain of the Contest",
+    "#Chronos Corps",
+    "#Metal",
+    "#Size: M",
+    "#Cabal"
+  ],
+  "immunities": [],
+  "utility": [
+    "Special 1 (Concussive Bolt): 100% chance to Stun for 2.4s.",
+    "Special 2 (E.M.P. Cannon): 100% chance to Stun for 2s; depletes up to 100% of target's Max Power.",
+    "Special 3 (Drone Assault): 100% chance to inflict 12s Heal Block."
+  ],
+  "awakening": {
+    "summary": "Kang Armor (Passive): Stored Power fuels neuro-kinetic armor, granting up to +X Armor Rating based on stored Power."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Enemies (Thor: +155 Crit Rating); Enemies (Vision (Age of Ultron): +155 Crit Rating); Friends (Black Bolt: +130 Armor Rating); Teammates (She-Hulk: +5% Perfect Block Chance). Incoming: Apocalypse, Black Bolt, Cassie Lang, Maestro (Cosmic), Peni Parker, The Maker, Ultron (Classic), Venompool, Wolverine (Weapon X), Yellowjacket.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Kang_the_Conqueror"
+}

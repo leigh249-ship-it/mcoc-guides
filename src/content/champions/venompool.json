@@ -1,0 +1,24 @@
+{
+  "name": "Venompool",
+  "class": "Cosmic",
+  "tags": [
+    "#Control: Counter",
+    "#Villain",
+    "#Symbiote",
+    "#Size: XL"
+  ],
+  "immunities": [
+    "Illogical DNA (While Fighting Tech Champions): Immune to Power Drain, Power Burn, Shock, and Armor Break Debuffs (gains 50 Cookin' Meter when prevented, 2s cooldown)"
+  ],
+  "utility": [
+    "Symbiotic Smack: Each hit has 75% chance to Om Nom 1 of each Unique Buff (+50 Cookin' Meter); Om Nomming an Armor Up grants a 5s Regeneration Buff (X Health).",
+    "Sword Spin: XL Edition: Intercepting gives 100% chance for 3s Stun; finishing moonwalk grants 20s temporary duplicates of all Blender Buffs (if interrupted, gains 1 Power Bar over 10s instead).",
+    "Ssssssave Me!: Cookin' Meter becomes Spicy for 20 seconds (builds 2x faster); hitting 100 while Spicy pauses all personal Bleed and Degeneration Debuffs for 8 seconds."
+  ],
+  "awakening": {
+    "summary": "Don't Stop Evolvin' (Pre-Fight): Starts each Quest with 1 Persistent Charge (refreshed every fight) to pick a Fav Food Blender Buff that triggers more often and gains +10–60% (+5–50% on 2–4★) potency."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "1. Start With Fresh Deadpool (Deadpool, Goldpool, Platinumpool, Deadpool (X-Force): 40% Regen at 100 Cookin' Meter); 2. Accurately Measure Ingredients (Daredevil Classic/HK, Falcon, Spider-Man Stealth: +300 Crit per Unique Buff); 3. Blend in Symbiote (Venom, Agent Venom, Venom the Duck, Symbiote Supreme: start with 1 Blender Buff); 4. Add Plain White Flour (Captain America Classic/IW/WWII: +3% Perfect Block per Buff max 21%); 5. Fry in Skillet (Red Hulk, Sunspot, Human Torch: Illogical DNA gains Incinerate Immunity); 6. Adjust Cooking Timer (Bishop, Cable, Kang, Nimrod: Cookin' Meter every 3s); 7. Allow to Cool (Vision (Aarkus), Iceman: 75% Ice Armor at 100 Cookin' Meter); 8. Munch Stunning Food (Ronan, Hulk, Hulk (Immortal), Thor (Jane Foster): SP2 Stun expands to SP1 & SP3) — all 8 also grant Synergy Champions +4% Health & Attack. Incoming: Agent Venom, Carnage, Deadpool, Franken-Castle, Goldpool, Guillotine, Imperiosa, Knull, Kraven, Masacre, Scream, Spider-Man (Supreme), Summoned Symbiote, Symbiote Supreme, Venom, Venom the Duck.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Venompool"
+}

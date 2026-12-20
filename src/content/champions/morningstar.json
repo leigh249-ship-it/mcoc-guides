@@ -1,0 +1,26 @@
+{
+  "name": "Morningstar",
+  "class": "Mystic",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Metal",
+    "#Villain",
+    "#Dimensional Being",
+    "#Size: L",
+    "#Carina's Challengers"
+  ],
+  "immunities": [
+    "Passive: Full immunity to Bleeding. 4 Captured Souls: Gain X Energy Resistance (86.5 / 229 / 574 / 1150.5 / 1963.5) and 50% Perfect Block Chance"
+  ],
+  "utility": [
+    "Special 1 (Strength of Languria): Each hit deals X Bonus Energy Damage per Captured Soul (47.58 / 125.95 / 315.7 / 632.78 / 1079.93; scales with Crits). At 2+ Souls triggers 2.5s Unstoppable.",
+    "Special 2 (Maiden's Furnace): Each hit deals X Bonus Energy Damage per active enemy Buff (129.75 / 343.5 / 861 / 1725.75 / 2945.25); 100% chance to Nullify all Buffs. At 3+ Souls becomes Unblockable.",
+    "Special 3 (Soul Chains): Places a counter on herself (damage dealt increases it, damage taken reduces it); reaching 100 captures the Soul, reaching 0 loses it (max 1 Soul captured per fight)."
+  ],
+  "awakening": {
+    "summary": "Soul Link - Passive: Starts fight with 1 Captured Soul if <1. Siphons enemy Fury, Power Gain, or Regeneration Buffs, reducing potency by X% (25-50.01% [2-4 Star] / 22.83-60% [5-6 Star]) and granting her own 15s Buff."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Masters of the Sword (Guillotine); Soul Seeker (Mephisto); Warrior Queens (Magik, Angela). Incoming: Mystic Tyrants (Doctor Doom); Nemesis - Level 3 (Guillotine); Deathless Enemies (Guillotine (Deathless)); Our Shared Curse (Guillotine 2099); Contest Originals - Level 3 (Lumatrix); Soul Seeker (Mephisto); Unchained (Purgatory); Mystic Observation (Sentinel); Bunker Punks (Silk); From the Contest (Spider-Man (Supreme)); Armored Bodies (The Destroyer).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Morningstar"
+}

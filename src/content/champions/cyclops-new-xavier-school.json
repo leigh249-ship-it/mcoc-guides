@@ -1,0 +1,22 @@
+{
+  "name": "Cyclops (New Xavier School)",
+  "class": "Mutant",
+  "tags": [
+    "#Offensive: Burst",
+    "#Villain",
+    "#X-Men",
+    "#Size: M"
+  ],
+  "immunities": [],
+  "utility": [
+    "Optic Blast: 50% chance to inflict 5s Armor Break Debuff (removes 1 Armor Up, reduces Armor Rating by X); all Specials have 75% chance to boost Critical Rating by +X for 6s.",
+    "Vigilance: 55% chance to inflict 5s Armor Break Debuff (removes 1 Armor Up, reduces Armor Rating by X).",
+    "Gigawatt Blast: 100% chance to inflict 7.5s Armor Break Debuff (removes 1 Armor Up, reduces Armor Rating by X)."
+  ],
+  "awakening": {
+    "summary": "Expertise (All Attacks): Beam attacks gain up to +X Critical Damage Rating; Beam attack damage is not reduced by Blocking once a Combo of 15+ hits is reached."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Mutant Agenda (Storm, Colossus: Mutants +12% Special Attack Rating); Nemesis (Magneto: +6% Attack Rating); Rivals (Wolverine: +115 Crit Damage Rating). Incoming: Bishop, Black Bolt, Bullseye, Cable, Emma Frost, Havok, Ikaris, Kitty Pryde, Magik, Magneto, Magneto (House of X), Mister Sinister, Night Thrasher, Nightcrawler, Professor X, Scarlet Witch, Storm, Stryfe, Sunspot, Unstoppable Colossus, Wolverine.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Cyclops_(New_Xavier_School)"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Sandman",
+  "class": "Science",
+  "tags": [
+    "#Offensive: Burst",
+    "#Villain",
+    "#Size: L",
+    "#Sinister Six"
+  ],
+  "immunities": [
+    "Immune to Bleed, Poison, and Shock (Always Active)"
+  ],
+  "utility": [
+    "Special 1 (Dry 'Em Up): Gains 1 Resistance Up on activation and 1 per hit; inflicts 2 Petrify Debuffs (8% potency) on activation and 2 per hit; while Unstable, final hit consumes up to 5 Resistance Ups for burst Physical Damage per Knockdown per personal Debuff (max 20).",
+    "Special 2 (Slow 'Em Down): Gains 2 Resistance Ups on activation and 1 per hit; inflicts 6 Decelerate Debuffs (7% potency) on activation and 3 per hit; while Unstable, final hit consumes up to 5 Resistance Ups for burst Physical Damage as on SP1.",
+    "Special 3 (Smash 'Em To Bits): Gains 20 Resistance Ups; while Unstable, instead inflicts an additional 20 Physical Vulnerability Debuffs."
+  ],
+  "awakening": {
+    "summary": "The Rude Sandstorm (Passive): While Unstable, gains indefinite Fury Passive (+X Attack Rating); Heavy Proficiency Passives grant an additional +X Attack Rating."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Sinister Substitutes (Mysterio, Scorpion, Iron Patriot, Red Goblin, Shocker: +10% Combat Power Rate vs #Heroes); Bring Me A Dream (Mantis: Mantis 10s True Accuracy Buff when Opponent is Sleeping; Sandman 10s +30% Attack Fury Passive after SP3); Interested? (Venom, Green Goblin: Venom SP1 hits +10% Buff steal; Green Goblin Bag of Tricks Power Drain deals 20% Energy Damage burst; Sandman Petrify +2% potency); I Just Want To Go Home (Spider-Man (Stark Enhanced), Spider-Man (Stealth Suit): Stark Spidey EMP Power Drain +15%; Stealth Spidey +5% Physical Resistance per unspent Web Cartridge; Sandman cannot Miss while Opponent is Decelerated by SP2); Teammates (Doctor Octopus, Vulture, Mysterio, Electro, Kraven: +5% Perfect Block Chance). Incoming: Dust, Lizard, Silver Sable, Spider-Slayer (J. Jonah Jameson), Vox.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Sandman"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Gambit",
+  "class": "Mutant",
+  "tags": [
+    "#Offensive: Burst",
+    "#Hero",
+    "#X-Men",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Flak Jacket gives incoming Bleeds -150% potency (ignores 100% Bleed damage while active), +X Armor Rating, and Critical Resistance vs Non-Contact Physical Attacks (tiers: 1133.33-1833.33)",
+    "Medium, Heavy, SP1, and SP2 cut enemy Passive Degeneration and Direct Damage by 100% for 0.2s"
+  ],
+  "utility": [
+    "Special 1 (Cardshark): 85% chance for 2.5s Stun Debuff (all Specials gain +20% Ability Accuracy vs enemies without Armor Up; Stuns pause during Specials).",
+    "Special 2 (Bayou Beatdown): 85% chance for 13s Concussion Debuff (-85% Ability Accuracy, affected by Class).",
+    "Special 3 (Royal Flush): 85% chance to inflict up to two 5s Stun Debuffs."
+  ],
+  "awakening": {
+    "summary": "Ragin' Cajun (Always Active): Prowess Buffs also grant +X Critical Damage Rating each; Flak Jacket absorbs an additional X Attack Damage before breaking."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Friends (Wolverine (X-23), Warlock: +130 Armor Rating); Romance (Rogue: +5% Combat Power Rate); Teammates (Nightcrawler, Beast, Magneto (House of X): +5% Perfect Block Chance); Enemies (Magneto, Apocalypse, Mister Sinister: +155 Crit Rating); Idol (Professor X: +4% Health & Attack Rating). Incoming: Apocalypse, Arcade, Beast, Cassandra Nova, Colossus, Howard the Duck, Jubilee, Onslaught, Rogue, Spiral, Wolverine (X-23).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Gambit"
+}

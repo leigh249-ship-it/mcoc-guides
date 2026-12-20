@@ -1,0 +1,28 @@
+{
+  "name": "Iron Man",
+  "class": "Tech",
+  "tags": [
+    "#Defensive: Guard",
+    "#Hero",
+    "#Metal",
+    "#Avengers",
+    "#Size: M",
+    "#Stark Tech"
+  ],
+  "immunities": [
+    "While an Armor Up is active: Immune to Coldsnap, Frostbite, and Incinerate",
+    "Can Block Unblockable Special Attacks from Mutants",
+    "Personal Armor Ups increase Critical Resistance by +8.54 to +70.51 (by tier), cannot be removed by Nullify or Stagger, and their Ability Accuracy can only be modified by Cosmic Champions"
+  ],
+  "utility": [
+    "Special 1 (Uni-Beam): Each hit inflicts an Armor Break Debuff, removing one Armor Up and reducing Armor Rating by X (728.57 / 792.86 / 857.14 / 900 / 964.29 / 1178.57) for 20s. Gains 1 Armor Up Buff per Prowess Invalidated during this Special. Arc Reactor: Grants no Power to Opponent.",
+    "Special 2 (Smart Missiles): On activation, gains 5 Armor Up Buffs. Activating Arc Reactor during this Special grants 15 Reactor Charges for each Armor Up above 12 stacks.",
+    "Special 3 (Micro Missiles Barrage): Gains 7 Armor Up Buffs and refreshes all existing Armor Ups. Inflicts an Incinerate Passive dealing X Energy Damage (474 / 1254 / 3141 / 6294 / 10740 / 27279) over 20s; while active, striking Opponent or their Block pauses all personal and synergy Incinerates for 0.5s."
+  ],
+  "awakening": {
+    "summary": "Iron Man Armor Mark III Upgrade - Passive: Increases potency of Armor Ups by X% (5 - 26.4% [2-4 Star] / 6.98 - 33% [5-7 Star]). Doubles Block Proficiency gained during Opponent's Special Attacks. Below 15% Health, gains Regeneration Passive granting X% of missing Health over 6s (10 - 56.8% [2-4 Star] / 13.95 - 65.9% [5-7 Star]; once per Quest as Attacker; pressing Block twice during a Special triggers it at 50% reduced potency)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Enemies - Level 3 (Ultron); Friends - Level 3 (Captain America); Teammates - Level 3 (Thor (Jane Foster), Thor, War Machine). Incoming: Teammates - Level 3 (America Chavez, Ant-Man, Misty Knight, Ms. Marvel, Vision); Covert Expertise (Black Widow (Deadly Origin), Captain America (Infinity War)); Enemies - Level 3 (Captain America, Hyperion, Medusa, Ronan); Friends - Level 3 (Captain Marvel (Classic), Hawkeye, Iron Patriot, Thor, War Machine); Rivals - Level 3 (Civil Warrior, The Maker); Two Sides of a Coin (Count Nefaria); Family - Level 3 (Hulkbuster, Ironheart, Ultron, Vision (Age of Ultron)); Fateful Friends (Ikaris); A.I. Upgrade (Iron Man (Infinity War)); By Your Powers Combined (Maestro); Banished (Mangog); Extreme Conditions Kit (Nick Fury); Suit Up (Peni Parker); Iron Men (Silver Centurion); House of Iron (Sorcerer Supreme); Knowledge Share (Spider-Man (Stark Enhanced)); A.I Enthusiasts (Spider-Man 2099); Leading Avengers (Sunspot); Romance - Level 3 (Tigra); Advanced Tech (Wasp); Idol - Level 3 (Yellowjacket).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Iron_Man"
+}

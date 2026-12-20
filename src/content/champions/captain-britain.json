@@ -1,0 +1,27 @@
+{
+  "name": "Captain Britain",
+  "class": "Mutant",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Control: Counter",
+    "#Hero",
+    "#Psychic Shielding",
+    "#X-Men",
+    "#Size: S"
+  ],
+  "immunities": [
+    "Stun Immune during Dash and Medium Attacks while in Psionic Mode",
+    "Starts fight with 3% Safeguard Passive (regains after 20s if removed/prevented unless suffering from Special Power Drain)"
+  ],
+  "utility": [
+    "Special 1 (Psyblast): On activation, inflicts non-stacking Exhaustion Passive (-X Critical Damage Rating: 6.83 / 7.43 / 8.03 / 8.43 / 9.04 / 11.04) for 6s. Each hit inflicts Slow Debuff for 16s (turns into matching Slow Passive if purified by Skill). While active, personal Exhaustions are paused.",
+    "Special 2 (Shield Assault): On activation, gains non-stacking +X Bulwark Passive (1700 / 1850 / 2000 / 2100 / 2250 / 2750 Block Proficiency) until Psionic Mode ends; while active, Basic Attacks inflict Neuroshock Passive (even through Block). Hits in SP2 gain +X Critical Rating (3966.67 / 4316.67 / 4666.67 / 4900 / 5250 / 6416.67).",
+    "Special 3 (Go Medieval): Cannot be activated if Psionic Mode is active. Enters Psionic Mode and increases its duration by +8s. Gains non-stacking 60% Power Efficiency Passive until Psionic Mode expires, and gains 6 additional indefinite +15% Prowess Passives."
+  ],
+  "awakening": {
+    "summary": "Pure Soul - Always Active: Increases personal Exhaustion duration by X% per Psionic Charge (5 - 9% [2-4 Star] / 5 - 10.1% [5-7 Star]; Psionic Mode counts as 10 Psionic Charges). Each personal Neuroshock reduces Opponent's Energy Resistance by X% (18 - 30.56% [2-4 Star] / 18 - 35.01% [5-7 Star], max 100%)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Past and Present Self (Psylocke); It's Good to Be Lucky (Domino, Longshot, Black Cat); Understanding Evil (Thing, Colossus); Sword & Board (Night Thrasher). Incoming: Avengers Arena (Arcade); Pride - Level 3 (Nico Minoru); Sentenced to Death (Omega Sentinel); No Sword Left Behind (Rintrah).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Captain_Britain"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Dazzler",
+  "class": "Mutant",
+  "tags": [
+    "#Offensive: Burst",
+    "#Hero",
+    "#X-Men",
+    "#S.H.I.E.L.D.",
+    "#A-Force",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Immune to Nullify (gains Incinerate Immunity via Kitty Pryde synergy)"
+  ],
+  "utility": [
+    "Special 1 (Opener): 4 hits; tapping Block in rhythm builds 10 Tempo per blast; final hit inflicts non-stacking 30s Energy Vulnerability Passive (1400, 1500, 1833.33 shown).",
+    "Special 2 (Show Stopper): Without Cowardice, gains 10% Resonance, Fury (222.4, 379.5, 909.3 shown), and +10% Prowess Buffs (+1% per Tempo) until attack ends; Unblockable if opponent has personal Energy Vulnerability; rhythmic Block taps on first 5 lasers grant Precision Buffs.",
+    "Special 3 (Encore): Triggers High Tempo for 40s (max 150 Tempo, double Tempo gains; Mini Game extends to 50s semi-Perfect / 60s Perfect)."
+  ],
+  "awakening": {
+    "summary": "Sounds of Light and Fury (Always Active): During her hits, takes no Physical Damage and reflects 20–200% (20–150% on 2–4★) back as a burst of Energy Damage; performing a Dazzling Dash grants a Pursuit Passive for 2–10s (2–8s on 2–4★), paused until end of Dash."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Your Favorite Mutant's Favorite Mutant (Kitty Pryde: Dazzler gains Incinerate Immunity; Kitty Pryde SP1 first hit inflicts 10s 30% Incinerate Vulnerability Passive); Forget Me Nots (Longshot: Dazzler +1 Tempo on Special Dodge; Longshot Basics vs Fate Sealed have 10% chance for 1s Ignition Buff); Disco Inferno (Human Torch, Masacre, Omega Sentinel, Phoenix, Sunspot: Dazzler Dazzling Dash inflicts 10s 20% Attack Incinerate; others Incinerate/Plasma +15% duration); Stayin' Alive (Black Widow (Claire Voyant), Hulk (Immortal), Kindred: Dazzler once per Quest gains 6s Immortality on KO; others dodge back after 4 consecutive Basics for 10.4s 10.4% Vitality Buff); Murder on the Dancefloor (Spiral: knocking down Opponent grants 10s +300 Jiggy With It Buff); Welcome To Die! (Colossus, Cyclops (Blue Team), Nightcrawler, Storm, Wolverine: +10% Special Damage, +20% if Magneto on team); Take a Chance On Me (Domino, Hyperion, Scarlet Witch (Classic): +155 Crit Rating). Incoming: Arcade, Doctor Bong, Enchantress, Karolina Dean.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Dazzler"
+}

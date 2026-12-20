@@ -1,0 +1,26 @@
+{
+  "name": "Vision",
+  "class": "Tech",
+  "tags": [
+    "#Control: Denial",
+    "#Hero",
+    "#Metal",
+    "#Robot",
+    "#Avengers",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Passive: Full immunity to Poison and Bleed effects"
+  ],
+  "utility": [
+    "Special 1 (Infared Beam): Burns up to 39% of target's max Power and inflicts proportionate Direct Damage; reducing enemy to 0 Power inflicts 7s Heal Block Debuff.",
+    "Special 2 (Power Crush): Burns up to 100% of target's max Power and inflicts proportionate Direct Damage; reducing enemy to 0 Power inflicts 7s Heal Block Debuff.",
+    "Special 3 (Physical Disruption): Burns up to 33% of target's max Power and inflicts proportionate Direct Damage; reducing enemy to 0 Power inflicts 7s Heal Block Debuff."
+  ],
+  "awakening": {
+    "summary": "Synthesis - Passive: Periodically synthesizes 8.89 - 50.02% [2-4 Star] / 8.94 - 50.01% [5-7 Star] Power during battle."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Enemies - Level 3 (Magneto); Romance - Level 3 (Scarlet Witch (Classic)); Teammates - Level 3 (Iron Man). Incoming: Infinity Avatars (Adam Warlock); Tech Breakthrough (Captain America (Infinity War)); Charmed, I'm Sure (Enchantress); Esoteric Insight (Iron Man (Infinity War)); This One Has Found Romance (Mantis); Teammates - Level 3 (Ms. Marvel (Kamala Khan), Thor (Jane Foster), War Machine); Till Infinity Do Us Part (Scarlet Witch); Romance - Level 3 (Scarlet Witch (Classic)); Friends - Level 3 (Sentry); My Beautiful Meteor (Ultron); Enemies - Level 3 (Ultron (Classic)); First of His Name (Vision (Aarkus)); Artificial Souls (Vision (Deathless)); I Will Save Her (Viv Vision); Overcoming Fear (Void); Robot Uprising (Warlock); Spiritual Parents (Wiccan).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Vision"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Annihilus",
+  "class": "Cosmic",
+  "tags": [
+    "#Offensive: Burst",
+    "#Villain",
+    "#Metal",
+    "#Size: M"
+  ],
+  "immunities": [
+    "While Cosmic Control Rod Buff is active: Immune to Incinerate, Frostbite, Coldsnap, Power Drain, Power Steal, Power Burn, Power Lock, and Enervate"
+  ],
+  "utility": [
+    "Special 1 (Control Infestation): Each hit refreshes all Stifle Debuffs on opponent; final hit pauses all active Stifle Debuffs for 6s; each paused Stifle increases Annihilus's Offensive Combat Power Rate by 9%.",
+    "Special 2 (Cosmic Obliteration): On activation, consumes every Stifle on opponent, generating 1 Fury Buff per Stifle (+X Attack Rating for 18s; tiers: 50.4, 132, 327.6, 656.7, 1120.2).",
+    "Special 3 (The Living Death That Walks): Inflicts 10 Stifle Debuffs (-9% Offensive Combat Power Rate each for 4s); until opponent has 0 Stifles, Stifle duration is increased by 125%."
+  ],
+  "awakening": {
+    "summary": "Tremble Before Me (Passive) - While opponent's back is near a wall, gains Passive Aptitude increasing potency of all Fury, Armor Up, and Precision Buffs by X% (25.04-100% / 25-100%)"
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Double Negative (Darkhawk: Annihilus 0.5s Taunt passive on Auto-Block; Darkhawk +9% Attack in any mode; Contingency: vs Darkhawk, Darkhawk -15% Armor); Challenger (Hulk (Ragnarok): Annihilus gains 4s +8% Armor Up when Opponent activates Fury; Hulk Ragnarok +12% Passive Fury during Face Me; Contingency: SMASH grants Annihilus 4s +100% Fury); Enemies (Thing, Human Torch, Invisible Woman, Mister Fantastic: +155 Crit Rating). Incoming: America Chavez, Blue Marvel, Diablo, Doctor Doom, Dracula, Mole Man, Nova, Sauron, She-Hulk, Silver Surfer, Terrax.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Annihilus"
+}

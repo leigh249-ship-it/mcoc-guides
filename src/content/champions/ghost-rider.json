@@ -1,0 +1,30 @@
+{
+  "name": "Ghost Rider",
+  "class": "Mystic",
+  "tags": [
+    "#Control: Counter",
+    "#Offensive: Damage Over Time",
+    "#Hero",
+    "#Dimensional Being",
+    "#Size: M",
+    "#Defenders",
+    "#Thunderbolts",
+    "#Legion of Monsters",
+    "#Champions",
+    "#Midnight Sons"
+  ],
+  "immunities": [
+    "Spirit of Vengeance - Always Active: Immunity to Bleed and Incinerate"
+  ],
+  "utility": [
+    "Special 1 (Hellfire Storm): Casts Judgment of Malice (6s Fear Passive) on activation; final hit inflicts non-stacking 15s Incinerate Passive (214.8 - 12436.8 Energy Damage, paused during Specials).",
+    "Special 2 (Look Into My Eyes): Casts Judgment of Greed (8s 2% Genesis Passive) on activation; uses Penance Stare up to 3s after final hit, converting Judgments/Incinerates into Degeneration Charges (53.7 - 3109.2 Direct Damage over 3s; +3 extra Degenerations and Passive Root as Attacker).",
+    "Special 3 (Evil's Bane): Inflicts 12s Damnation Passive (179 - 10364 Direct Damage) and converts all Judgments into additional Damnations (1 removed when struck)."
+  ],
+  "awakening": {
+    "summary": "Brother Blaze - Always Active: Fury Passives gain X% potency (10 - 40% [2-4 Star] / 10 - 50% [5-7 Star]). Against #Villains, Genesis Passives gain X% potency (50 - 150% [2-4 Star] / 50 - 200% [5-7 Star])."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Goose Rider (I'm a Duck!) (Howard the Duck); Firin' Brimstone (Elsa Bloodstone); Order of Midnight Sons (Morbius, Doctor Strange, Blade); Staring Contest (Family) - Level 3 (Kushala, Cosmic Ghost Rider); New Fantastic Four (Teammates) - Level 3 (Spider-Man (Classic), Wolverine, Joe Fixit); Circle of Four (Friends) - Level 3 (Red Hulk, Agent Venom, Wolverine (X-23)). Incoming: Out of this World (America Chavez); Teammates - Level 3 (Archangel, Blade (Stellar-Forged), Iceman); Crime and Punishment (Black Cat); Judgement Day (Black Widow (Claire Voyant)); Spirit of Justice (Blade); Spirits of Vengeance (Cosmic Ghost Rider); Stength of Martyrs (Daredevil (Hell's Kitchen)); Dark Justice (Darkhawk); Candle Heads (Jack O'Lantern); Shadows on the Road Behind (Kushala); Bane of Evil (Man-Thing); Pact with a Demon (Mephisto); Tormented Souls (Morbius); Justice on Wheels (Night Thrasher); Hooked on a Feeling (Prowler); Ross' Thunderbolts (The Leader); United By Chance (Werewolf By Night); Avatars (White Tiger).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Ghost_Rider"
+}

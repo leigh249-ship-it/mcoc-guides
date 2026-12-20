@@ -1,0 +1,27 @@
+{
+  "name": "Agent Venom",
+  "class": "Skill",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Hero",
+    "#Guardians of the Galaxy",
+    "#Symbiote",
+    "#Thunderbolts",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Passive: 70% chance to Purify any Debuff (no formal Immunities listed",
+    "Physical Resistance: 0, Energy Resistance: 0 in Stats)"
+  ],
+  "utility": [
+    "Special 1 (Suppressive Fire): Reduces enemy Evasion chance by 30%. 65% chance to inflict Bleed dealing X Direct Damage (382.8 / 1027.4 / 2600.4 / 5211.8 / 8892.4) over 4 seconds.",
+    "Special 2 (Thermite Breach): Incinerates enemy dealing X Energy Damage (174 / 467 / 1182 / 2369 / 4042) over 8.5 seconds, removing Perfect Block Chance and -50% Block Proficiency. Also 65% chance to inflict Bleed over 4s.",
+    "Special 3 (Shock & Awe): Any Bleed effect has +25% chance to trigger (90% total Bleed chance over 4s)."
+  ],
+  "awakening": {
+    "summary": "Klyntar Rage - Passive: At start of fight and whenever losing 50% Max Health, increases Attack by X (13.92 - 55.62 / 37.36 - 149.29 / 94.56 - 377.86 / 213.21 - 580.19 / 363.78 - 989.92) and Critical Damage Rating by X (27.64 - 116.12 / 30.08 - 126.36 / 32.52 - 136.61 / 38.49 - 108.16 / 41.24 - 115.89). Lost once struck 5 times."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Family - Level 3 (Venom, Venompool, Spider-Man (Symbiote)); Idol - Level 3 (Spider-Man (Classic)); Teammates - Level 3 (Red Hulk, Groot). Incoming: Maybe Later (Anti-Venom); Family - Level 3 (Carnage, Spider-Man (Symbiote), Venom); Teammates - Level 3 (Drax, Gamora, Wolverine (X-23)); Circle of Four (Friends) - Level 3 (Ghost Rider); Annoyances! Assemble! (Goldpool); Nemesis - Level 3 (Jack O'Lantern); Alumni (Jessica Jones); Abyssal Hosts (Knull); Misunderstanding (Kraven); This One Puts the “Guard” in Guardian! (Mantis); Thunderbolts - Level 3 (Red Hulk); Dressed For A Funeral (Scorpion); Separation Anxiety (Family) - Level 3 (Scream); Flashy Friend (Summoned Symbiote); Supreme Symbiosis (Symbiote Supreme); Romance - Level 3 (Valkyrie); Genetic Recode - Survival (Venom the Duck); 3. Blend in Symbiote (Venompool).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Agent_Venom"
+}

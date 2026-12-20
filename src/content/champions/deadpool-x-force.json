@@ -1,0 +1,23 @@
+{
+  "name": "Deadpool (X-Force)",
+  "class": "Mutant",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Mercenary",
+    "#Size: M",
+    "#Canadian",
+    "#X-Force"
+  ],
+  "immunities": [],
+  "utility": [
+    "Special 1 (Spinnin' Groin Punch): Duodenum Poke Bleed has no cooldown during SP1. At 10 Slap Charges, final hit triggers Super Slap, inflicting 20 additional Duodenum Bleeds (25 against Skill Champions).",
+    "Special 2 (Spinny Sword Attack): Each Blocked hit inflicts a Taunt Debuff. If all hits land, 100% chance to inflict 2s Stun Passive. First hit inflicts 50% Daunted Passive for 15s (paused during Specials).",
+    "Special 3 (Hold Up): Inflicts a Taunt Debuff. Gains a 60% Vicious Buff for 25 seconds; while active, all Taunt Debuffs on opponent are paused."
+  ],
+  "awakening": {
+    "summary": "Superciliously Superior Slander - Debuffs and Dooboofs: When opponent Purifies a Taunt or replaces it at max stacks, gains Power Efficiency Buff reducing Special cost by X% (100% [2-4 Star] / 20% [5-7 Star], Cooldown 30-15s / 25-5s, max 2). Against Skill Champions, Shbleed Dooboof Passive reduces Regeneration Rate by X% (5.08 - 12.43% / 5.08 - 20%)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Teammates - Level 3 (Cable, Archangel); Enemies - Level 3 (Rhino, Kraven, Thanos, Juggernaut); Friends - Level 3 (Magneto (House of X), Black Cat, Negasonic Teenage Warhead, Domino); Rivals - Level 3 (Moon Knight, Deadpool, Crossbones, Taskmaster). Incoming: Did We Just Become Best Friends (Bullseye); Enemies - Level 3 (Cable, Carnage); Friends - Level 3 (Colossus); X-Force (Domino); Teammates - Level 3 (Elektra); Team Deadpool Awesome-Force (Goldpool); Idol - Level 3 (Gwenpool); Not The Face! (Hit-Monkey); Inspiration (Masacre); Rivals - Level 3 (Moon Knight); One Was Already Too Many (Negasonic Teenage Warhead); Restoration Kit (Nick Fury); X Assassins (Omega Red); There Goes the Multiverse (Psycho-Man); Mutant Pursuit (Sentinel); Nemesis - Level 3 (Thanos); 1. Start With Fresh Deadpool (Venompool); Mercenary Competition (Yelena Belova).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Deadpool_(X-Force)"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Silver Surfer",
+  "class": "Cosmic",
+  "tags": [
+    "#Offensive: Burst",
+    "#Hero",
+    "#Silver",
+    "#Size: M",
+    "#Defenders"
+  ],
+  "immunities": [
+    "Takes -100% damage from Coldsnap, Incinerate, and Shock Debuffs (retains the Debuffs without taking damage)"
+  ],
+  "utility": [
+    "Force of Will: Pauses Power Cosmic cooldown, dormant icons & active Buffs during Specials; consumes Power Cosmic Buff if available to create 2 Buffs matching active dormant icon; with 3+ Unique Buffs, gains a 12s Vigilance Buff.",
+    "Test of Might: Increases potency of Energy/Physical damage bursts by 180% during this attack; with 3+ Unique Buffs, gains a 4s Unblockable Buff.",
+    "Lack of Patience: Gains a +25% Aptitude Buff (Fury/Armor Up/Precision/Combat Power Rate potency) for 24 seconds (max 1) and retriggers all active Rotating Buffs."
+  ],
+  "awakening": {
+    "summary": "Energies of the Universe: All Buffs on Silver Surfer have +5–50.64% (+5–50% on 2–4★) increased potency."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Herald of Galactus (Terrax, Air-Walker, Cosmic Ghost Rider: Silver Surfer once per fight consumes Power Cosmic for 6s Indestructible if losing >25% HP in one hit); Secret Defenders (Hulk, Doctor Strange: Silver Surfer -3s Power Cosmic cooldown; Hulk Buff Immunity & Physical Vulnerability; Doctor Strange +25% Blessing potency); Mine Travels Through Space (Mysterio, Night Thrasher: Silver Surfer board attacks -30% Opponent Power; Night Thrasher +5% board burst per Debuff; Mysterio Spider-Verse bonuses expand to all Heroes); Friends (Thing, Human Torch, Invisible Woman, Mister Fantastic: +130 Armor Rating); Enemies (Mephisto, Doctor Doom, Annihilus: +155 Crit Rating). Incoming: Adam Warlock, Air-Walker, Cosmic Ghost Rider, Doctor Doom, Galan, Gladiator, Knull, Mantis, Silver Samurai, Terrax, The Overseer, War Machine.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Silver_Surfer"
+}

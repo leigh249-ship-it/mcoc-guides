@@ -1,0 +1,27 @@
+{
+  "name": "Attuma",
+  "class": "Skill",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Villain",
+    "#Size: L",
+    "#Cabal",
+    "#Cul's Worthy"
+  ],
+  "immunities": [
+    "Conditional Incinerate Immunity at 10 stacks of Hydration",
+    "incoming Bleed Debuffs suffer 50-90% reduced potency (via Signature Ability)",
+    "Purifies non-damaging Debuffs (including Stun and Infuriate) into Concussions"
+  ],
+  "utility": [
+    "Special 1 (Hydro-Bomb Bash): 100% chance to gain 3 Hydration stacks; on activation, 120% chance for a 7s True Accuracy Passive (falls off one at a time).",
+    "Raging Typhoon: 200% chance to gain 2 Hydration stacks; each hit has 50% chance (even through Block) to grant 16s Cruelty Passive (+X Critical Damage Rating) that pauses Attuma's personal Concussions for its duration.",
+    "Special 3 (What Dwells Below): 110% chance to gain 5 Hydration stacks; 100% chance to inflict a 20s Bleed Debuff dealing Direct Damage (tiers include 261, 691.5, 964.29, 1178.57)."
+  ],
+  "awakening": {
+    "summary": "Tyrant Of The Deep (Always Active) - 100-205% chance to start fight with a personal Concussion Debuff (paused until another personal Concussion is gained); incoming Bleeds have 50-90% reduced potency; thorns damage also triggers on Attuma's strikes, increased by X% per Bleed on either Champion (tiers include 5-17.5%)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Sea-Worn Enemies (Namor: Attuma +20% Bleed potency, -25% Ability Accuracy; Namor +90 Crit Damage, -25% Bleed Ability Accuracy); Fear Itself (Juggernaut, Titania, Thing, Hulk, Absorbing Man: +20% Attack at Class Advantage & regains Attack penalty at Disadvantage); Frequent Kidnapper Miles (Wasp, Invisible Woman, Phoenix: Attuma +15% flat Power from Opponent Evade; Wasp +10% flat personal Purify chance per Debuff; IW Heavy repauses unpaused Invisibility; Phoenix Heavy hits grant 2 Phoenix Force Charges); Shining, Shimmering, Splendor (Toad, Man-Thing: Attuma starts with dormant Hydration charge giving 50% chance for up to 10 Hydration on Well-Timed Block; Toad Heavy refreshes Poisons; Man-Thing doubles Empathetic Agitation falloff delay); Enemies (Mister Fantastic, Invisible Woman, Human Torch, Thing: +155 Crit Rating). Incoming: M'Baku, Okoye, Shuri, The Serpent.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Attuma"
+}

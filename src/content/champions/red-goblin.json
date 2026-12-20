@@ -1,0 +1,25 @@
+{
+  "name": "Red Goblin",
+  "class": "Cosmic",
+  "tags": [
+    "#Offensive: Burst",
+    "#Villain",
+    "#Flying",
+    "#Size: M",
+    "#Symbiote"
+  ],
+  "immunities": [
+    "Immune to Incinerate and Power Burn"
+  ],
+  "utility": [
+    "Symbiote Rushdown — All 5 Symbiote hits deal a burst of Direct Damage equal to 100% of damage dealt (+100% potency per Unique Debuff on Opponent); Shrapnel Blast inflicts a 20s Incinerate dealing 237–13639.5 Energy Damage across tiers.",
+    "Goblin Onslaught — Carnage Bombs inflict Carnage Bomb Debuffs; all 3 After Burner hits deal a burst of 158–9093 Energy Damage across tiers.",
+    "Seething Madness — Activates Frenzy for 30s and inflicts 7 random Carnage Bomb Debuffs with +50% duration."
+  ],
+  "awakening": {
+    "summary": "Symbiotic Empowerment — While Frenzy is active, Special Attacks generate +1 Symbiote Buff with 90%–35% reduced potency."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Self Centered (Carnage, Green Goblin: Red Goblin +1 Bloodlust on first quest win); Family Feud (Venom: lose 1 less Bloodlust when defeated); Hatred (Spider-Man (Symbiote): +30% Buff duration during Frenzy); Osborn to be Wild (Iron Patriot: +15% Fury/Energize potency during Frenzy); Symbiote Consciousness (Carnage, Symbiote Supreme, Venom the Duck: +15% Crit Damage per Symbiote on team); Nemesis Lv3 (Spider-Man (Classic), Spider-Man (Stark Enhanced), Spider-Man (Stealth Suit): +6% Attack). Incoming: Galan (Villains across the Cosmos), Jack O'Lantern (Pumpkin Spice Bombings), Kindred (Compound Madness), Knull (Vessels of Darkness), Sandman (Sinister Substitutes), Scream (Separation Anxiety Lv3), Spider-Man (Miles Morales) (Spider-Senses…Tingling), Spider-Punk (This Ain't MAX, Pal!!), Summoned Symbiote (Abnormal Norman — Incursion only).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Red_Goblin"
+}

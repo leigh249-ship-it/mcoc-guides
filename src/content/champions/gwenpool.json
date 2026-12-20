@@ -1,0 +1,22 @@
+{
+  "name": "Gwenpool",
+  "class": "Skill",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Mercenary",
+    "#Hero",
+    "#Size: S"
+  ],
+  "immunities": [],
+  "utility": [
+    "Special 1 (Slice, Slice, Bang!): Incinerates enemy dealing X Energy Damage (210.45 / 557.75 / 1398.4 / 2802.55 / 4781.7 / 12142.85) over 14s, removing Perfect Block Chance and -50% Block Proficiency. On expiry, 100% chance to consume 1 Bleed to reapply.",
+    "Special 2 (Down, Set, Boom!): 100% chance to inflict Enervate Debuff for 7s (preventing Power gain when struck). On expiry, 100% chance to consume 1 Bleed to reapply.",
+    "Special 3 (Watch This!): 100% chance to inflict Armor Break Debuff removing 1 Armor Up Buff and reducing Armor Rating by X (5100 / 5550 / 6000 / 6300 / 6750 / 8250) for 16s. On expiry, 100% chance to consume 1 Bleed to reapply."
+  ],
+  "awakening": {
+    "summary": "Plot Armor - Passive: Prevents losing more than X% of current health per hit from Special Attacks (90 - 65.03% [2-4 Star] / 82.23 - 51.94% [5-7 Star]). Also reduces opponent's Defensive Ability Accuracy based on current combo count."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Friends - Level 3 (Howard the Duck); Teammates - Level 3 (Spider-Man (Miles Morales)); Idol - Level 3 (Deadpool (X-Force), Deadpool); Enemies - Level 3 (Thor (Jane Foster)). Incoming: Team Deadpool Awesome-Force (Goldpool); We Ain't No Punchline (Howard the Duck); Get Out Of My Dimension! (Isophyne); Chair Larceny (M.O.D.O.K.); Get in the Pool (Masacre); Fourth Wall Crawler (Spider-Ham); Go For Champions! (Viv Vision).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Gwenpool"
+}

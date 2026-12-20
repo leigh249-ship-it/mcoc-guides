@@ -1,0 +1,26 @@
+{
+  "name": "Magneto (House of X)",
+  "class": "Mutant",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Hero",
+    "#Psychic Shielding",
+    "#Brotherhood of Mutants",
+    "#X-Men",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Immune to Bleed effects"
+  ],
+  "utility": [
+    "Bleeding Fracture: 70% chance to inflict Armor Break (-X Armor Rating, removes 1 Armor Up) for 14 seconds (all Specials pause Prowess & gain Prowess-scaled bonuses: 1+ +50% AA, 3+ +50% duration, 6+ +50% potency, 9+ -80% Opponent Power).",
+    "Bloody Shrapnel: 70% chance to inflict Bleed (or Degeneration vs #Metal) dealing X Direct Damage over 6 seconds; 70% chance for an additional Bleed/Degen if Opponent has Armor Break.",
+    "Cold-Blooded Fusion: 70% chance to gain a Cruelty Buff (+X Crit Damage) for 40 seconds; while active, existing Prowess Buffs remain paused."
+  ],
+  "awakening": {
+    "summary": "Evolve But Remember (Passive): Bleed and Armor Break Debuffs gain up to +48.3–80.81% (+40–66.65% on 2–4★) duration based on Prowess Special damage bonus (max at +150% Prowess); knocking out an Opponent grants an additional Persistent Charge."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Metallic Affinity (Wolverine (X-23), Cable, Taskmaster). Incoming: Friends - Level 3 (Colossus; rest truncated).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Magneto_(House_of_X)"
+}

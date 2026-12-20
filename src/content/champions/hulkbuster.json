@@ -1,0 +1,25 @@
+{
+  "name": "Hulkbuster",
+  "class": "Tech",
+  "tags": [
+    "#Defensive: Tank",
+    "#Hero",
+    "#Metal",
+    "#Size: XL",
+    "#Stark Tech"
+  ],
+  "immunities": [
+    "Fighting Non-Cosmic Champions: each Armor Up Buff grants +X Energy Resistance and reduces incoming Bleed & Poison Debuff potency by 25%"
+  ],
+  "utility": [
+    "Hulk-Smasher: 100% chance for 20s Armor Break & 1s Unblockable (all Specials); 100% chance to Stun for 1.5s, consuming all Armor Up Buffs if Block is broken to add +1.25s Stun duration per Armor Up.",
+    "Hulk-Blaster: 100% chance for 20s Armor Break & 1s Unblockable; if Block is broken, all Beam hits Power Burn 1 Power Bar per hit; 100% chance to Power Lock for 3 seconds.",
+    "Hulk-Buster: Drains 50% of Opponent's current Power; up to 3 Shock Debuffs (80% each, X Energy Damage over 20s); Unblockable Buffs triggered gain +4.5s duration."
+  ],
+  "awakening": {
+    "summary": "Veronica Mk II (Below 15% Health, Once Per Fight): 100% chance to activate a 12s Self-Repair Buff recovering X Health (lost if Stunned); Giant-Buster grants +X Attack while active; Iron Wall grants +14–45% (+10–40.01% on 2–4★) Self-Repair potency."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Technological Competition (Yellowjacket: Hulkbuster Specials convert 1 Armor Up into 15s +30% Fury; Yellowjacket +65% Power Sting potency); Don't Mention Puny Banner! (Hulk, Hulk (Ragnarok): Hulkbuster up to +1000 Armor by missing HP; Hulk Immune to Nullify/Fate Seal/Stagger; Hulk Ragnarok up to +1000 Physical Resistance); Engineering Experts (Mister Fantastic, Black Panther, Black Panther (Civil War): Hulkbuster -15% Opponent Special OAA per Shock; Mister Fantastic +1000 Physical Resistance; Black Panther +25% Bleed duration; BPCW +2s Reflect Charges); Enemies (Ultron, Cull Obsidian, Ebony Maw, Proxima Midnight, Corvus Glaive: +155 Crit Rating); Family (Iron Man, Iron Man (Infinity War); Superior Iron Man: +6% Health); Rivals (Hulk, Yellowjacket: +115 Crit Damage Rating). Incoming: Black Widow, Civil Warrior, Cull Obsidian, Hulk (Immortal), Iron Man (Infinity War), Nebula, Sasquatch, Sorcerer Supreme, Spider-Man (Stark Enhanced), Ultron, War Machine, Yellowjacket.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Hulkbuster"
+}

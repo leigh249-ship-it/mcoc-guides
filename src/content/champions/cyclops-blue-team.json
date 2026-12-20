@@ -1,0 +1,24 @@
+{
+  "name": "Cyclops (Blue Team)",
+  "class": "Mutant",
+  "tags": [
+    "#Offensive: Burst",
+    "#Hero",
+    "#X-Men",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Calm Under Pressure: Defensive Ability Accuracy cannot be reduced"
+  ],
+  "utility": [
+    "Special 1 (Optic Blast): At 10+ Precisions, Specials are Passively Unblockable and first hit grants +20% Prowess Passive for 2s per Precision (max 100). On activation, gains 20% Power Efficiency Passive for 2s (max 2 stacks).",
+    "Special 2 (Beam Barrage): Passively Unblockable at 10+ Precisions; grants +20% Prowess Passives per Precision. On activation, gains non-stacking 30% Power Efficiency Passive for 2s and 5 personal Precision Passives.",
+    "Special 3 (Gigawatt Blast): Attacker can only activate with 20+ personal Precisions once per fight, costing 100% less Power. On activation, gains 5% Power Efficiency Passive for 2s (plus Prowess Passives per Precision)."
+  ],
+  "awakening": {
+    "summary": "To Me, My X-Men - Always Active: Stores X% (50 - 80% [2-4 Star] / 50 - 90% [5-7 Star]) of damage taken from Bleeds and Physical Thorns as Adrenaline. Enters first fight with 1 Persistent Tactician Charge per other #X-Men Champion on team (+1 on win, max 10), each increasing personal Prowess potency by +X% flat (0.2 - 1.5% / 0.2 - 2%) and personal True Focus and Precision durations by +1s."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Punch Dimension (America Chavez); Blue Boy Scouts (Gladiator); Odyssey (Hercules, Ikaris, Medusa, Sersi); Romance - Level 3 (Jean Grey, Phoenix, Dark Phoenix); Mutant Agenda - Level 3 (Colossus, Wolverine); Nemesis - Level 3 (Magneto); Teammates - Level 3 (Storm). Incoming: My Revenge (Arcade); Energy Conduit - Level 2 (Bishop); Pitcher Perfect (Bullseye); Family - Level 3 (Cable); Past Relations (Dark Phoenix); Welcome To Die! (Dazzler); Hand to Hand (Doctor Strange); It's Complicated (Emma Frost); Runs in the Family (Havok); Star-Crossed (Jean Grey); You're Tangling with the Wrong X-Men (Jubilee); Enemies - Level 3 (Lady Deathstrike); Unhappy Family (Madelyne Pryor); Nemesis - Level 3 (Magneto); Blood Lines (Mister Sinister); Tactical Training (Night Thrasher); Teammates - Level 3 (Nightcrawler, Storm); It's Complicated - Level 3 (Phoenix); Drug L (Professor X); Family? - Level 3 (Stryfe); Go For Champions! (Viv Vision); Rivals - Level 3 (Wolverine).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Cyclops_(Blue_Team)"
+}

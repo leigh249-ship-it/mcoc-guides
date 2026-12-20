@@ -1,0 +1,27 @@
+{
+  "name": "Spiral",
+  "class": "Mystic",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Metal",
+    "#Villain",
+    "#Dimensional Being",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Immune to Falter (Always Active)",
+    "gains Energy and Physical Resistance per Fervor without repeating an action",
+    "Signature Ability reduces incoming Shock, Incinerate, and Poison duration by 5-10% per Fervor"
+  ],
+  "utility": [
+    "Special 1 (Blade Dance): Beam hits gain Attack Rating (555, 947, 2405.2 shown) per Rupture on opponent (+30% per Power Bar spent); summons Dancing Blades for 10s per Power Bar spent (paused during Specials; 2s delay before firing as Attacker).",
+    "Beam Dance: Multi-hit magical beam attack (deals high damage via Beam hits while maintaining Fervor tempo; no additional SP2-exclusive status effects listed on wiki).",
+    "Special 3 (Fervorous Dance): Gains Attack Rating based on Fervors instead of Ruptures; summons Dancing Blades scaling with Power Bars spent."
+  ],
+  "awakening": {
+    "summary": "Mojoworld Stuntwoman (Always Active) - While Dancing Blades are active, instantly Regenerates up to 30-60% of Blocked hit damage; reduces incoming Shock, Incinerate, and Poison Debuff durations by 5-10% per Fervor."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Tormentee to Tormentor (Mojo, Longshot: Spiral Weapon Attacks instantly heal 1 Health per consecutive Fervor up to 50; Mojo Prompts expire 5% slower per million Followers; Longshot Heavy prevents SP3 until Heavy finishes); The Body Shop (Lady Deathstrike: Spiral Precisions on Opponent stack up to 2; Lady Deathstrike Immune to Degeneration during Nanobots Regenerator); Mr. and Mrs. X (Rogue, Gambit: Spiral Immune to Reverse Controls; Rogue Opponent starts with indefinite 1500 Precision Buff; Gambit +800 Block Proficiency with Precision); Re: The Apocalypse (Apocalypse, Cable, Stryfe: personal Damaging effects +2s duration); She's At It Again (Jubilee, Sunspot: start with indefinite +5% Prowess Passive); Enemies (Psylocke, Storm, Wolverine: +155 Crit Rating). Incoming: Arcade, Dazzler, Enchantress, Imperiosa, Lumatrix, Madelyne Pryor.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Spiral"
+}

@@ -20,8 +20,6 @@
     "Debuff Purify on intercept (Signature Ability)",
     "Each Bleed on the opponent lowers their Defensive Ability Accuracy (Signature Ability)"
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder: his Bleeds are damage over time rather than Recoil-sensitive burst, but his kit needs steady aggression.",
   "awakening": {
     "summary": "For Wakanda! lets an intercept Purify one of each Debuff (15 second cooldown at base, 14.18 at higher tiers), and each Bleed on the opponent lowers their Defensive Ability Accuracy by 2.5%, up to 5 Bleeds."
   },

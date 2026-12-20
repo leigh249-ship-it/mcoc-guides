@@ -1,0 +1,23 @@
+{
+  "name": "The Hood",
+  "class": "Mystic",
+  "tags": [
+    "#Control: Counter",
+    "#Villain",
+    "#Dimensional Being",
+    "#Size: M",
+    "#Cabal"
+  ],
+  "immunities": [],
+  "utility": [
+    "Eldritch Arc: 100% chance to inflict 7.5s Shock Debuff (X Energy Damage); if Shock expires after its full duration, 100% chance to inflict 3s Stun Debuff.",
+    "Occult Onslaught: 100% chance to apply 6.5s Fate Seal (Nullifies all Buffs, prevents new Buffs, reduces Opponent Ability Accuracy by 65%); activates Invisibility at end of attack.",
+    "Dark Pact: +X Attack Rating per full bar of Power the Opponent has; 100% chance to inflict 10s Bleed (X Direct Damage)."
+  ],
+  "awakening": {
+    "summary": "Dark Dealings (While Invisible): Immune to all Stun effects; firing a Bullet while Invisible has a 25–45% (20–39.99% on 2–4★) chance to Steal 10% of Opponent's current Power and gain twice that amount."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Not the Hero… (M.O.D.O.K., Mole Man, Mysterio, Mojo: Villains +3% Health & Attack; Hood loads 3 bullets on knockdown); …But the Best Villain (Abomination, King Groot, Ronan, Vulture: Villains +3% Health & Attack; Hood Invisibility starts at 140% Miss chance); Crime Bosses (Joe Fixit, Kingpin: Villains +150 Armor, +150 Crit Rating, +5% Perfect Block, +5% Health); Dark Empowerment (Dormammu: Non-Robot Villains 20% chance to Revive at 10% Health on KO); Enemies (Doctor Voodoo, Punisher, Tigra, Doctor Strange: +155 Crit Rating); Teammates (Iron Patriot, Loki, Terrax, Taskmaster: +5% Perfect Block Chance). Incoming: America Chavez, Count Nefaria, Dormammu, Ghost, Invisible Woman, Kingpin, Knull, Mister Negative, Mr. Knight, Purgatory, Sentinel, Stryfe, Titania, Wiccan.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/The_Hood"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Prowler",
+  "class": "Tech",
+  "tags": [
+    "#Control: Denial",
+    "#Metal",
+    "#Hero",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Always Active: Immunity to Bleed, Incinerate, and Falter"
+  ],
+  "utility": [
+    "Special 1 (Approaching Dusk): On activation, gain 30s Pursuit Passive; final hit inflicts 4s Taunt Debuff; does not grant Power to opponent.",
+    "Special 2 (Creeping In The Night): First hit refreshes and pauses personal Ruptures until final hit; each hit inflicts 1s Rupture Passive dealing X Physical Damage (32.6 / 86.2 / 216.2 / 433.2 / 739.2 / 1877.2).",
+    "Special 3 (Enlightened Gloom): Overcharges Gauntlets until end of next Special (+50% Combat Power Rate, locks SP2/SP3, Power Creep Charges not removed on conversion, new Fury Passives ignore cap); as Attacker grants opponent 30s 100% Power Efficiency Passive."
+  ],
+  "awakening": {
+    "summary": "Courtesy of the Prowler - Always Active: While opponent is Faltered, gains +X Critical Rating (425 - 1700 / 462.5 - 1850 / 500 - 2000 / 525 - 3150 / 562.5 - 3375 / 687.5 - 4125). While Prowler has at least 30 Fury effects, Special Attacks are Passively Unblockable."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Splitting Heads (Spider-Punk); Parallel Enemies (Spider-Man (Miles Morales), White Tiger, Electro, Vulture); Showing The Light (Spider-Man (Classic)); Caped Crusaders (Gladiator, Magneto (House of X), Moon Knight); Hooked On A Feeling (Black Cat, Darkhawk, Ghost Rider, Ironheart); Defenders For A Day (Falcon, Havok, Iron Fist, Ms. Marvel, Nova). Incoming: The Outlaws (Silver Sable); Heads Split (Spider-Punk).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Prowler"
+}

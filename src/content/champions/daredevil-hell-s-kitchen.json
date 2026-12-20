@@ -1,0 +1,26 @@
+{
+  "name": "Daredevil (Hell's Kitchen)",
+  "class": "Skill",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Hero",
+    "#Defenders",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Fight Start: Base Regeneration Rate set at 40%",
+    "Immune to all effects that modify Regeneration Rate except Poison",
+    "Signature (Stick's Apprentice): reduces Passive Degeneration & Direct Damage by X% (40 - 100.01% / 50 - 100%) for 0.2s"
+  ],
+  "utility": [
+    "Special 1 (Condemn): 100% chance to boost Critical Rating by X (566.67 / 616.67 / 666.67 / 700 / 750 / 916.67) for 15 seconds.",
+    "Special 2 (Swift Justice): 3 hits; each hit loses Combo Meter gained and spends 5 Combo Meter for 100% chance to inflict Bleed dealing X Direct Damage (226.25 / 601.25 / 1505 / 3017.5 / 5148.75 / 13077.5) over 5s. At end, gains 12s Rage Debuff replaced by Fury Buff (+X Attack: 144.8 to 8369.6) for 25s.",
+    "Special 3 (Deliverance): 100% chance to gain 70s Righteous Wrath Passive (basic attacks have 35% chance for instant Bleed dealing 120% of hit damage as Direct Damage)."
+  ],
+  "awakening": {
+    "summary": "Sinner or Saint - Enhanced Modes: Murdock Boy: Exiting grants 100% chance for stacking Rage Debuff (no effect) for X seconds (5 - 15s / 6 - 17s). Stick's Apprentice: Attacks reduce opponent's Passive Degeneration & Direct Damage by X% (40 - 100.01% [2-4 Star] / 50 - 100% [5-7 Star]) for 0.2s."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Teammates - Level 3 (Luke Cage, Iron Fist); Nemesis - Level 3 (Kingpin, Mysterio); Fisk's Downfall (Spider-Gwen, Punisher); Secret of the Hand (Elektra, Psylocke); Rule of Law (Ronan, She-Hulk, Daredevil (Classic)); Strength of Martyrs (Nightcrawler, Ghost Rider, Captain America). Incoming: Sins of the Father (Absorbing Man); Black And White And Red All Over (Bullseye); Romance - Level 3 (Elektra); No Evil (Hit-Monkey); New York Brawlers (Howard the Duck); Extrajudicial Proceedings (Jessica Jones); Bane of Hell's Kitchen (Kingpin); Spiritual Strength (Masacre); All Rise (Misty Knight); Good Vibrations (Mole Man); Encroaching Insanity (Mysterio); Field Trip (Peni Parker); Rivals - Level 3 (Punisher); Legal Defense - Level 1 (She-Hulk); Tempered in Battle (Star-Lord (Stellar-Forged)); Foresight (Superior Iron Man); 2. Accurately Measure Ingredients (Venompool).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Daredevil_(Hell%27s_Kitchen)"
+}

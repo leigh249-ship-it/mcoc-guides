@@ -1,0 +1,24 @@
+{
+  "name": "Super-Skrull",
+  "class": "Cosmic",
+  "tags": [
+    "#Offensive: Burst",
+    "#Villain",
+    "#Size: L",
+    "#Fantastic Four"
+  ],
+  "immunities": [
+    "Immune to Shock, Incinerate, and Special Lock (Armor Up Buffs also grant +89.47 to 144.74 Critical Resistance)"
+  ],
+  "utility": [
+    "Special 1 (Invisible Boulder Toss): On activation converts up to 5 Fury Buffs into 30s Armor Up Buffs (+323.81 to 523.81 Armor) and refreshes personal Vigilance and Undermine Buffs.",
+    "Special 2 (Elastic Firestorm): On activation converts up to 5 Armor Up Buffs into Fury Buffs (+23.52 to 1360.96 Attack); each hit inflicts 5s Incinerate Debuff (205.8 to 11908.4 Energy Damage).",
+    "Special 3 (For the Skrull Empire): Gains indefinite non-stacking +60% Aptitude Buff (Armor Up, Fury, Precision) and 100% chance for 3s Stun Debuff."
+  ],
+  "awakening": {
+    "summary": "Self Sustaining Power - Always Active: In Cosmic Energy Overload, gains Power Gain Buff (1.05-3.6% [2-4★] / 1.56-7.1% [5-7★] Power Bar/sec); vs Tech Champions, personal Incinerate Debuffs become matching Nova Flame Debuffs."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Hostile Takeover (Iron Fist); Wedding Crasher (Doctor Doom); H.E.R.B.I.E. (Thing, Human Torch, Invisible Woman); Force Block (Thing, Human Torch, Mister Fantastic); Rain of Fire (Thing, Invisible Woman, Mister Fantastic); The Brave and the Boulder (Human Torch, Invisible Woman, Mister Fantastic). Incoming: Fighting Destiny (Hulkling, Wiccan); Double (Triple) Agent (Spider-Woman (Jessica Drew)).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Super-Skrull"
+}

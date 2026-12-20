@@ -1,0 +1,22 @@
+{
+  "name": "Ronin",
+  "class": "Skill",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Hero",
+    "#Avengers",
+    "#Size: M"
+  ],
+  "immunities": [],
+  "utility": [
+    "Special 1 (Ambush from the Mists): Disorients opponent reducing Defensive Ability Accuracy by 60% and Block Proficiency by 50% for 9 seconds. Enters a prepared Stance.",
+    "Special 2 (Split the River): Inflicts a Bleed dealing X Direct Damage (62.3 / 165.2 / 413.7 / 829.15 / 1414.7 / 3593.1) over 3.5 seconds for each active Cruelty Passive; removes all Cruelty Passives.",
+    "Special 3 (Marksman's Revenge): Gains Fury Passive increasing Attack Rating by X (46.28 / 122.72 / 307.32 / 615.94 / 1050.92 / 2669.16) for 35s, plus an additional X per active Cruelty Passive; removes all Cruelty Passives."
+  ],
+  "awakening": {
+    "summary": "Unrelenting Agility - When Attacked: At 7 Cruelty Passives, gains Evasion on next hit for X seconds (0.4 - 1.5 [2-4 Star] / 0.4 - 2 [5-7 Star]), removing 3 Cruelty Passives. Evading grants Fury Passive increasing Attack Rating by X (23.14 - 35.57 / 61.36 - 94.31 / 153.66 - 236.17 / 307.97 - 473.81 / 525.46 - 808.41 / 1334.58 - 2053.23) for 12 seconds."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Last Hope (Captain Marvel); Unlikely Combination (Ant-Man); Live and Die by the Sword (Nightcrawler, Guillotine); Masterless (Moon Knight); Romance - Level 3 (Black Widow). Incoming: Remembering Budapest (Black Widow (Deadly Origin)); Rivals - Level 3 (Falcon); Partners (Kate Bishop); Enemies - Level 3 (Silver Samurai); Romance - Level 3 (Spider-Woman (Jessica Drew)).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Ronin"
+}

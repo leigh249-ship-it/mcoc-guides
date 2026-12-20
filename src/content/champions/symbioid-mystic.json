@@ -1,0 +1,22 @@
+{
+  "name": "Symbioid (Mystic)",
+  "class": "Mystic",
+  "tags": [
+    "#Size: S",
+    "#Villain",
+    "#Symbiote",
+    "#Recruit"
+  ],
+  "immunities": [
+    "Symbioid Mutation Passive can grant indefinite +X Physical Resistance Symbiosis Passive (max 3)"
+  ],
+  "utility": [
+    "Mystic Sealery — Final hit of Special Attacks Nullifies up to 2 Buffs on the Opponent.",
+    "Cast a Spell on You — Final hit of Special Attacks Nullifies up to 2 Buffs on the Opponent."
+  ],
+  "awakening": {
+    "summary": "Symbiosis — Shortens Symbioid Mutation Passive duration by 1–2.15s and increases Symbiosis Passive potency by 5%–15.35%."
+  },
+  "notableSynergies": [],
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Symbioid_(Mystic)"
+}

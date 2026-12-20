@@ -1,0 +1,23 @@
+{
+  "name": "Spider-Man (Stealth Suit)",
+  "class": "Skill",
+  "tags": [
+    "#Offensive: Burst",
+    "#Hero",
+    "#Metal",
+    "#Spider-Verse Heroes",
+    "#Size: S"
+  ],
+  "immunities": [],
+  "utility": [
+    "Special 1 (Stealth with a Kick): Re-activates Spider-Sense if on cooldown; otherwise gains Precision Passive (+X Critical Rating: 6800 / 7400 / 8000 / 8400 / 9000 / 11000) for 20s.",
+    "Special 2 (S.H.I.E.L.D. Web Slinger): Last two hits each expend a Web Cartridge Charge to inflict a Web Cartridge Debuff (Enervate 3.75s, Slow 12s, or Fragility 12s) with 250% duration.",
+    "Special 3 (Lights Out): Gains back all spent Web Cartridge Charges."
+  ],
+  "awakening": {
+    "summary": "S.H.I.E.L.D. Enhanced Spider - Passive: Increases the Potency of Fury Passives by X% (10 - 30% [2-4 Star] / 10 - 40% [5-7 Star])."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Bad for Business (Vulture); Stark Internship (Iron Man (Infinity War)); Spider-Men in Black (Spider-Man (Symbiote), Spider-Man (Miles Morales)); Culture Shock (Electro). Incoming: Teammates - Level 3 (Falcon, Spider-Ham, War Machine); New York Brawlers (Howard the Duck); Enemies - Level 3 (Lizard); From Light To Dark (Mister Negative); Enhanced Illusionist & Nemesis - Level 99 (Mysterio); Nemesis - Level 3 (Red Goblin, Vulture); I Just Want To Go Home (Sandman); JJJ Demanded It (Scorpion); You're Like Me! (Spider-Man (Classic)); Spider-Verse Mentors (Spider-Man (Miles Morales)); Into the Spider-Verse (Spider-Man (Supreme)); Neighborhood Rivals (Spider-Slayer (J. Jonah Jameson)); 2. Accurately Measure Ingredients (Venompool).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Spider-Man_(Stealth_Suit)"
+}

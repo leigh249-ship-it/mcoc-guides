@@ -1,0 +1,27 @@
+{
+  "name": "Gwenom",
+  "class": "Cosmic",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Defensive: Utility",
+    "#Hero",
+    "#Spider-Verse Heroes",
+    "#Size: S",
+    "#Symbiote"
+  ],
+  "immunities": [
+    "Immune to Power Drain and Special Lock",
+    "Offensive Combat Power Rate reduced by 25% (cannot be reduced further vs Tech)"
+  ],
+  "utility": [
+    "Special 1 (Pink and Black and Webbed All Over): After final hit gains 4 Spider-Sense Buffs and non-stacking indefinite Special Evade Buff (consumed on Special evade; Attacker cannot reuse SP1 until SP3; Defender loses Special Evade if Attacker launches Special while Gwen is Stunned).",
+    "Special 2 (It's Your Last Shot): Rapidly consumes all Spider-Sense Buffs to inflict Corrosion Passive lasting 2.5s per Buff consumed (7150.5 Attacker / 2383.5 Defender shown).",
+    "Special 3 (Let the Hate Consume You): Consumes all active Symbiote Buffs to re-enable personal Power Gain Buffs, Spider-Sense generation from Symbiote Buffs, and SP1."
+  ],
+  "awakening": {
+    "summary": "Further Entangled in the Corrupted Web (Always Active): Personal Armor Breaks gain +5–15% base potency; while at least 1 Spider-Sense Buff is active, base Evade chance increased by +6–12% flat."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Jam Sesh Later? (Silk, Dazzler, Pixie, Black Cat, Spider-Punk: +5% Perfect Block Chance). Incoming: Daredevil (Classic), Daredevil (Netflix), Punisher, Spider-Gwen, Spider-Man (Symbiote).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Gwenom"
+}

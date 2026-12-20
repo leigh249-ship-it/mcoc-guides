@@ -1,0 +1,26 @@
+{
+  "name": "Spider-Man (Miles Morales)",
+  "class": "Science",
+  "tags": [
+    "#Control: Denial",
+    "#Hero",
+    "#Spider-Verse Heroes",
+    "#New Avengers",
+    "#Champions",
+    "#Size: S"
+  ],
+  "immunities": [
+    "Spider-Sense Charges grant 7% Evade chance each, max 3)"
+  ],
+  "utility": [
+    "Special 1 (Triple Web Shot): Last hit has 100% chance to inflict a Weakness Debuff (-50% Attack Rating for 10s). Camo: Weakness gains +10s duration.",
+    "Special 2 (Pow! Thwack! Sizzle!): Final hit has 100% chance to inflict a Shock Debuff causing X Energy Damage (342 / 905.4 / 2269.8 / 4548.6 / 7759.8 / 19710) over 6s. Camo: Shock gains +30% Potency per personal Unique Debuff activated on Opponent this fight.",
+    "Special 3 (Flurry of Blows): 100% chance to inflict a Physical Vulnerability Debuff (-X Physical Resistance: 728.57 / 792.86 / 857.14 / 900 / 964.29 / 1178.57) for 50s. Camo: 100% chance to also inflict a 50s Power Sting Debuff (X Direct Damage: 427.5 / 1131.75 / 2837.25 / 5685.75 / 9699.75 / 24637.5 when Opponent activates Special)."
+  ],
+  "awakening": {
+    "summary": "Whatever A Spider Can - Spider-Challenges: Completing a Spider-Challenge grants a Passive Fury (+X Attack Rating for 12s: 66.5 - 191.79 [2-Star] to 4380 - 12039.99 [7-Star]). Spider-Challenges may be completed multiple times per fight (each still grants max 1 Spider-Sense Charge)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Enemies - Level 2 (Electro, Iron Patriot, Green Goblin); Nemesis - Level 3 (Venom, Doctor Doom); Teammates - Level 3 (Ms. Marvel (Kamala Khan), Hercules, Black Widow, Spider-Gwen); Idol - Level 3 (Spider-Man (Classic)); Spider-Verse Mentors (Spider-Ham, Spider-Man 2099, Spider-Man (Symbiote), Spider-Man (Stealth Suit)); Spider-Senses…Tingling (Mister Negative, Mysterio, Red Goblin, Vulture). Incoming: Enemies - Level 3 (Electro, Scorpion, Vulture); Friends - Level 3 (Falcon (Joaquín Torres)); Seething Hatred (Green Goblin); Teammates - Level 3 (Gwenpool, Ms. Marvel (Kamala Khan)); Champions (Ironheart); Dinner Party (Kindred); Nemesis - Level 3 (Mister Negative, Venom); Nemesis - Level 99 (Mysterio); Spider-Geddon (Peni Parker); Parallel Enemies (Prowler); Wasps-Totem Corruption - III & My Ssservantszz (Shathra); Order of the Web (Silk); Rivals - Level 3 (Silver Sable, The Maker); 2 Days? Try 30 Years! (Spider-Ham); Cannon Event (Spider-Man (Pavitr Prabhakar)); Contest Noobs (Spider-Man (Stark Enhanced), Spider-Man (Stealth Suit)); Spider-Verse Veterans (Spider-Man 2099); I Don't Believe In… (Spider-Punk); Spider Cop (Spider-Woman (Jessica Drew)); Spider-Guild (Storm (Pyramid X)); Go For Champions! (Viv Vision).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Spider-Man_(Miles_Morales)"
+}

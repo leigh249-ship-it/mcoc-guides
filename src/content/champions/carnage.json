@@ -1,0 +1,22 @@
+{
+  "name": "Carnage",
+  "class": "Cosmic",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Villain",
+    "#Symbiote",
+    "#Size: M"
+  ],
+  "immunities": [],
+  "utility": [
+    "Special 1 (Frenzied Assault): Mutates for 10s, then copies current Symbiotic Creation as Permanent Buff (max 5). Receives +X Critical Rating (915.38 - 1480.77).",
+    "Special 2 (Rabid Onslaught): Mutates for 10s, then copies current Symbiotic Creation as Permanent Buff (max 5). Receives +X Critical Damage Rating (1335.71 - 2160.71).",
+    "Special 3 (Aberrant Soul): Mutates for 10s, then copies current Symbiotic Creation as Permanent Buff (max 5). 100% chance to inflict Bleed dealing X Direct Damage (877.8 / 2468.1 / 5819.7 / 12374.7 / 21112.8 / 53614.2) over 30s."
+  ],
+  "awakening": {
+    "summary": "Bloodlust - Passive: Grants Power Gain Buff when activating Bleed or Armor Break on opponent lasting as long as Bleeding/Armor Broken, granting up to X% Bar of Power per second (6-8.48% [2-4 Star] / 6.5-9.5% [5-7 Star]) based on proximity."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Enemies - Level 3 (Deadpool, Deadpool (X-Force)); Family - Level 3 (Spider-Man (Symbiote), Agent Venom, Venompool); Nemesis - Level 3 (Spider-Man (Classic)); Shared Genetic Memory (Venom). Incoming: Close Family (Anti-Venom); Enemies - Level 3 (Elsa Bloodstone, Venom); Broken Minds (Goldpool); Abyssal Hosts (Knull); Lethal Protectors (Morbius); Self Centered (Red Goblin); Symbiote Consciousness (Red Goblin); Silence and Misery (Scream); Separation Anxiety (Family) - Level 3 (Scream); Gwenom Rising (Spider-Gwen); Into the Villain-Verse (Spider-Man (Supreme)); Symbiote Problems (Spider-Man 2099); Cletus Competition (Summoned Symbiote); Supreme Symbiosis (Symbiote Supreme); Genetic Recode - Aggression (Venom the Duck).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Carnage"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Thanos",
+  "class": "Cosmic",
+  "tags": [
+    "#Defensive: Tank",
+    "#Villain",
+    "#Villain of the Contest",
+    "#Metal",
+    "#Size: XL",
+    "#Cabal"
+  ],
+  "immunities": [],
+  "utility": [
+    "Special 1 (Obliterate): Deals True Damage (ignores Armor); 100% chance to inflict 7s Heal Block.",
+    "Special 2 (Terminate): Deals True Damage (ignores Armor); 100% chance to inflict 7s Heal Block.",
+    "Special 3 (Exterminate): 100% chance to inflict 7s Heal Block."
+  ],
+  "awakening": {
+    "summary": "Immortality - Passive: Passively reduces opponent's base Attack by 10 - 40% [2-4 Star] / 10.15 - 40% [5-7 Star]."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Enemies - Level 3 (Star-Lord, Hulk); Family - Level 3 (Gamora); Nemesis - Level 3 (Deadpool, Deadpool (X-Force)). Incoming: Infinity Avatars (Adam Warlock); Display of Strength (Cull Obsidian); Enemies - Level 3 (Deadpool (X-Force), Odin, Spider-Gwen, Star-Lord (Stellar-Forged)); Farm to Table (Galan); Punching Purple People (Jessica Jones); Big Bads (Maestro); This One Has Enemies (Mantis); Family - Level 3 (Nebula); Beat Up the Universe (Squirrel Girl); Hydra Rebel (The Overseer); Rivals - Level 3 (Ultron (Classic)); Trophy Case (Wolverine (Weapon X)).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Thanos"
+}

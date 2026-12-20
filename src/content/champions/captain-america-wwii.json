@@ -1,0 +1,24 @@
+{
+  "name": "Captain America (WWII)",
+  "class": "Science",
+  "tags": [
+    "#Defensive: Guard",
+    "#Hero",
+    "#S.H.I.E.L.D.",
+    "#Size: M"
+  ],
+  "immunities": [
+    "30% Perfect Block chance when Blocking)"
+  ],
+  "utility": [
+    "Special 1 (Shield Bash): 35% chance to inflict a 2.5 second Stun Debuff.",
+    "Special 2 (Shield Toss): 100% chance to inflict Bleed, dealing X Direct Damage (488.7 / 1377 / 3447.9 / 6517.8 / 11790.9) over 4 seconds.",
+    "Special 3 (American Justice): 45% chance to Stun for 3 second(s)."
+  ],
+  "awakening": {
+    "summary": "Safeguard - Passive: The chance to Perfectly Block all damage increases by up to X% (10 - 51.36% [2-4 Star] / 16.01 - 60% [5-6 Star]) while opponents are under Buff effects."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Friends - Level 3 (Winter Soldier, Wolverine, Guillotine). Incoming: On Your Left (Captain America (Sam Wilson)); Nemesis - Level 3 (Civil Warrior, Crossbones); Idol - Level 3 (Falcon, Patriot); Teammates - Level 3 (Guillotine, Vision (Aarkus)); Familiar Insight (Iron Man (Infinity War)); Loyal Minister (Punisher 2099); Eternal Adversaries (Red Skull); Patriot Garrison (Silver Centurion); Shield Buddies (The Overseer); 4. Add Plain White Flour (Venompool); Friends - Level 3 (Winter Soldier, Wolverine).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Captain_America_(WWII)"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Electro",
+  "class": "Science",
+  "tags": [
+    "#Offensive: Burst",
+    "#Villain",
+    "#Sinister Six",
+    "#Thunderbolts",
+    "#Size: S"
+  ],
+  "immunities": [
+    "Passive: Full Shock Resistance (takes no damage from Shock",
+    "each Shock grants +X Attack [37.2 / 110.8 / 277.4 / 556 / 948.6] and +15% Static Shock damage",
+    "enemy Shocks gain +75% Ability Accuracy & Duration)",
+    "Also gains +15% Energy Resistance via Energy Conduit - Level 2 synergy with Bishop"
+  ],
+  "utility": [
+    "Special 1 (Static Discharge): 60% chance to inflict a 3 second Stun Debuff.",
+    "Special 2 (Shock Wave): 70% chance to Stun for 4 seconds.",
+    "Special 3 (Electrocution): 90% chance to Stun for 4.5 seconds."
+  ],
+  "awakening": {
+    "summary": "Electrostatic - Passive: Increases Critical Rating by up to X based on stored Power in both Electro and opponent (147.83 - 1701.21 [2-Star] / 160.87 - 1851.32 [3-Star] / 173.91 - 2001.42 [4-Star] / 305.28 - 3145.49 [5-Star] / 327.08 - 3370.17 [6-Star])."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Friends - Level 3 (Rhino); Enemies - Level 3 (Spider-Man (Miles Morales)); Nemesis - Level 2 (Spider-Man (Classic)); Teammates - Level 3 (Venom). Incoming: Energy Conduit - Level 2 (Bishop); Teammates - Level 3 (Black Widow (Claire Voyant), Rhino, Sandman, Vulture); Particle Physics (Doctor Octopus); Electric Supercharge (Green Goblin); Sinister Six (Kraven); Just Another Sinister Six (Lizard); Shock Recursion (Nebula); Parallel Enemies (Prowler); Science Research (Sentinel); Enemies - Level 2 (Spider-Man (Miles Morales)); Culture Shock (Spider-Man (Stealth Suit)); Into the Villain-Verse (Spider-Man (Supreme)); Enemies - Level 3 (Spider-Man (Symbiote)); Rivals - Level 3 (Venom).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Electro"
+}

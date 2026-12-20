@@ -1,0 +1,27 @@
+{
+  "name": "Dracula",
+  "class": "Mystic",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Control: Counter",
+    "#Villain",
+    "#Metal",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Immune to Heal Block",
+    "-25% Regeneration Rate vs #Silver Champions",
+    "gains half potency from Mystic Dispersion mastery"
+  ],
+  "utility": [
+    "Special 1 (Wallachian Warlord): 6 sword hits; inflicts 40s Slow Passive on activation; each sword hit Nullifies 1 Buff (stealing Fury Buffs at 2x potency) and inflicts 3s Bleed Passive after Nullifying (58.2 - 3167.7 Direct Damage).",
+    "Special 2 (Dark Cloud): 2 sword hits plus bat hits; turns personal Degeneration Dire (+666% tick rate, or 1200% if already Dire); each bat hit inflicts 60s Fear Passive (works through Block).",
+    "Special 3 (A Night Eternal): Re-inflicts Degeneration Passive, applies 3s Power Steal Passive (1 Bar of Power), and ends with 3s Bleed Passive (315.44 - 17168.93 Direct Damage; up to +1260% potency below 30% Health)."
+  ],
+  "awakening": {
+    "summary": "The Prince of Darkness - Always Active: As Attacker, when Opponent's Unblockable, Unstoppable, or Evade fails due to reduced Ability Accuracy, inflicts 3s Bleed Passive (48.5 - 5279.5 Direct Damage); gains +48.5 - 5279.5 Attack Rating per Armor Break Debuff on himself (max 5)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Vampyrsk, the Vampire Kingdom (Blade, Morbius, Falcon (Joaquín Torres), Storm, Jubilee, Black Panther); You Big Nerd (Moon Knight); Children of the Night (Werewolf By Night); Horrible Cursed Night (Annihilus, Medusa, Apocalypse, Franken-Castle, Archangel); Noble Lords (Count Nefaria, Baron Zemo, Mordo); Up to Bat (Masacre). Incoming: Enemies - Level 3 (Blade (Stellar-Forged)); Canine Teeth in the Side of my Neck (Karolina Dean); A Debt is Owed (Mr. Knight); Pride - Level 3 (Nico Minoru).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Dracula"
+}

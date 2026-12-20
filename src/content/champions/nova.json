@@ -1,0 +1,24 @@
+{
+  "name": "Nova",
+  "class": "Cosmic",
+  "tags": [
+    "#Defensive: Guard",
+    "#Hero",
+    "#Size: M",
+    "#Metal"
+  ],
+  "immunities": [
+    "-70% Opponent Attack Rating when struck with True Strike, Unblockable, or guaranteed crits)"
+  ],
+  "utility": [
+    "Special 1 (Centurion Tackle): Pauses all Fury Buffs for 3.5s. Consumes 25 Nova Charges for 7s Energize Buff (+30% Combat Power Rate); at 75+ Nova Charges gains 7s True Strike Buff.",
+    "Special 2 (Gravimetric Cannon): Gains 9s Nova Surge Buff (+100% Nova Charge generation). Consumes up to 50 Nova Charges to deal up to 50% of damage done as burst Energy Damage per hit (+100% potency while personal Unblockable Buff active).",
+    "Special 3 (Gravimetric Hold): Consumes all Nova Charges and deals 0.5% of damage done as burst Energy Damage per Charge consumed. Re-activates permanent Fury Buff if on cooldown."
+  ],
+  "awakening": {
+    "summary": "The Human Rocket - Passive: Medium Attacks gain up to X Bonus Attack Rating (86.57-432.6 [2-Star] / 229.19-1145.27 [3-Star] / 574.47-2870.68 [4-Star] / 1150.62-5752.5 [5-Star] / 1963.7-9817.5 [6-Star] / 4987-24932.5 [7-Star]) based on dash distance. At 75+ Nova Charges, Auto-Block triggers Parry (cannot interrupt Specials). Buff duration +20-80%."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: New Warrior Blood (Night Thrasher, Darkhawk); Total Annihilation (Annihilus); Maximum Output (Bishop, Havok); Phalanx Feud (Gamora, Drax); Full Speed Ahead (Rhino, Iron Fist). Incoming: Nova Corps Veterans (Air-Walker); Heroes across the Cosmos (Galan); Teammates - Level 3 (Gamora); Flarking Annihilators (Gladiator); Mash-Up Monday - Level 3 (Lumatrix); Defenders for a Day (Prowler); Ultimate Teammates (White Tiger).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Nova"
+}

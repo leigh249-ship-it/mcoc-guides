@@ -1,0 +1,27 @@
+{
+  "name": "Misty Knight",
+  "class": "Skill",
+  "tags": [
+    "#Offensive: Burst",
+    "#Defensive: Utility",
+    "#Metal",
+    "#Hero",
+    "#Mercenary",
+    "#Size: S",
+    "#Stark Tech"
+  ],
+  "immunities": [
+    "100% Purify vs Science via Signature Ability)"
+  ],
+  "utility": [
+    "Special 1 (Metal Arm of the Law): Consumes all Anti-Metal Charges, increasing Attack Rating by X per Charge (40.2 / 106.8 / 267.8 / 537 / 916.2 / 2327). If 6+ consumed, Unblockable. If 9+ consumed, first hit inflicts 16s Armor Break (-X Armor Rating: 728.57 / 792.86 / 857.14 / 900 / 964.29 / 1178.57).",
+    "Special 2 (Freeze!): Consumes all Cryogenic Charges to inflict 14s Coldsnap Debuff (X Energy Damage: 402 / 1068 / 2678 / 5370 / 9162 / 23270). While active, basic attacks inflict indefinite Frostbite Passive (Crits inflict +1); when Coldsnap expires naturally, Frostbites shatter for X Energy Damage each (54.27 / 144.18 / 361.53 / 724.95 / 1236.87 / 3141.45). If 6+ Charges consumed, Stuns for 2s on shatter.",
+    "Special 3 (Maximum Bionic Overcharge): Instantly maxes out both Charges, gaining all Equilibrium effects. Gains Energize Buff (+35% Combat Power Rate for 14s)."
+  ],
+  "awakening": {
+    "summary": "Background Investigation - Passive: Takes 47-27s to investigate Opponent's Class, then gains an 18s counter effect: Science (Purifies all Debuffs & 100% instant Purify); Skill (Fury Buff per Bleed on Misty: +40.2 to +2327 Attack); Mutant (no effect); Tech (second Armor Break on SP1 if 2+ Armor Ups); Cosmic (Disorient: -5% Block Prof & -10% DAA per unique Buff); Mystic (Suppression: -10% Combat Power Rate per Bar of Power)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Knights in Shining Armor (Iron Fist, Iron Fist (Immortal), Captain America (Sam Wilson)); All Rise (Daredevil (Classic), Daredevil (Hell's Kitchen), She-Hulk); You're Busted (Elsa Bloodstone); Amazing Detectives Slash Geniuses (Human Torch); Heroes for Hire - Level 3 (Black Cat); Teammates - Level 3 (Black Panther, Luke Cage, Iron Man, War Machine). Incoming: Vibranium Club (Gentle); Ice Queens (Kate Bishop); Lethal Protectors (Morbius); Midnight Mission (Mr. Knight); How much for the Arms? (Rocket Raccoon); Rival Metallurgy (Shuri); Hell's Kitchen Cleanup - Level 3 (Silver Sable); A Night to Remember (Valkyrie).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Misty_Knight"
+}

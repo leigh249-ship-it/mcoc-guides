@@ -1,0 +1,28 @@
+{
+  "name": "The Leader",
+  "class": "Science",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Defensive: Guard",
+    "#Metal",
+    "#Villain",
+    "#Gamma",
+    "#Size: M",
+    "#Cabal"
+  ],
+  "immunities": [
+    "Full Poison Immunity",
+    "reduces non-SP3 incoming damage by 1% per personal Debuff on opponent (Defender: 3% vs Skill, 4% vs non-Skill)"
+  ],
+  "utility": [
+    "Special 1 (Gamma-infused Aerial Combat): Each hit inflicts 1 Spectre Debuff (works through Block). Final hit inflicts 9s 25% Vitality Passive if opponent's Regen Rate is <=0%.",
+    "Special 2 (Gamma Blast Assault): Each hit inflicts 1 Wither Debuff. Final hit inflicts non-stacking 18s Power Dissolve Debuff (4.89 to 281.58 Direct Damage by tier) if opponent's Ability Power Rate is <=0%.",
+    "Special 3 (All According to Plan): Inflicts 14s Degeneration Debuff (1956 to 112632 Direct Damage by tier). If Green Door is open, first gains 10 Fury Passives and inflicts indefinite 10% Degeneration Vulnerability Passive (max 3)."
+  ],
+  "awakening": {
+    "summary": "Enigmatic Machinations of the Mind - Always Active: At 12+ personal Debuffs (4 vs Mystic), gains Steadfast Passive. Personal Fury duration becomes 1-3.5s (2-4★) / 1-6s (5-7★) and pauses while Green Door is open. Light Intercepts have 34.96-65.96% / 35-100% chance to inflict Spectre or Wither."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: New Intelligencia Takedown (Elsa Bloodstone, Mole Man); Need a Good Lawyer (She-Hulk); Bestowed by the One Below All (Hulk, Hulk (Immortal), Abomination, Abomination (Immortal)); Intelligencia Old and New (M.O.D.O.K., Doctor Doom, Mister Sinister); Ross' Thunderbolts (Red Hulk, Deadpool, Punisher, Ghost Rider). Incoming: Mustache Panache (Spider-Slayer (J. Jonah Jameson)).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/The_Leader"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Jessica Jones",
+  "class": "Science",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Defensive: Tank",
+    "#Hero",
+    "#Psychic Shielding",
+    "#Size: S",
+    "#Defenders"
+  ],
+  "immunities": [
+    "Always Active: +425 to +687.5 Physical and Energy Resistance (by tier)",
+    "Gains Resistance Up Passive (2077.78 to 3361.11 by tier) for 2s after enemy Specials if opponent has 3+ Debuffs"
+  ],
+  "utility": [
+    "Special 1 (A Lesson in Improvisation): Last hit throws a random object (works on Block): Box (4s Stun), Garbage Can (9s Crush), Fire Hydrant (9s 40% Suppression), Pallet (13s Physical Vulnerability), Tire (9s Rupture), Propane Tank (9s Incinerate), Pizza (9s Regen), or Kitchen Sink (all effects at 50% potency).",
+    "Special 2 (Hail of Haymakers): On activation, grants a 10s Fury Passive (142.1 to 8213.1 by tier) plus 1 extra Fury per unique SP1 object thrown in the fight (max 5; paused during Specials).",
+    "Special 3 (Throwing Punches): Inflicts a 5s Stun Debuff and grants an indefinite non-stacking Indestructible Charge (consumed when struck, except by SP3, for a 2s Indestructible Passive)."
+  ],
+  "awakening": {
+    "summary": "Class Dossier - Passive: At max Investigation (10), gains Cross-Fight Dossier (+1-18.06% [2-4★] / +1-25% [5-7★] Combat Power Rate below 1 Bar; 3 Classes also grants Superior Class). Starts fights with 1 Investigation per 33 (2-4★) / 50 (5-7★) sig levels if holding opponent's Dossier."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Power Couple (Luke Cage); Best Man (Iron Fist, Iron Fist (Immortal)); Extrajudicial Proceedings (Daredevil (Classic), Daredevil (Hell's Kitchen)); Punching Purple People (Thanos, Dragon Man, Purgatory, Storm (Pyramid X), Baron Zemo); Alumni (Spider-Man (Classic), Agent Venom, Silk); Romance - Level 3 (Luke Cage). Incoming: Midnight Mission (Mr. Knight); Hell's Kitchen Cleanup - Level 3 (Silver Sable); I Don't Believe In… (Spider-Punk).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Jessica_Jones"
+}

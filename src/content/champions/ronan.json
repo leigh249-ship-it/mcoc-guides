@@ -1,0 +1,25 @@
+{
+  "name": "Ronan",
+  "class": "Cosmic",
+  "tags": [
+    "#Control: Counter",
+    "#Villain",
+    "#Metal",
+    "#Kree",
+    "#Size: L"
+  ],
+  "immunities": [
+    "Passive: Full immunity to Poison"
+  ],
+  "utility": [
+    "Special 1 (The Power Cosmic): 100% chance to inflict a 2.6s Stun Debuff; deals True Damage ignoring Armor. (All Specials convert enemy Fury Buffs into -44% Weakness Debuffs.)",
+    "Special 2 (Ray of Judgement): 100% chance to Stun for 2.6s; Attack increases by X (8.7 / 23.15 / 57.95 / 116.2 / 198.25) per Buff on target; deals True Damage ignoring Armor.",
+    "Special 3 (Kree Execution): 100% chance to Stun for 2.6s."
+  ],
+  "awakening": {
+    "summary": "Edict - Passive: Increases Attack by X (17.4 - 2377.89) per active Buff effect on target, and Stun Debuffs gain +X seconds duration (0.2 - 0.6s [2-4 Star] / 0.25 - 0.65s [5-6 Star]) per Buff on opponent."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Enemies - Level 3 (Iron Man, Hulk); Rivals - Level 3 (Gamora, Black Bolt). Incoming: Cosmic Supremacy - Level 3 (Black Bolt); Rule of Law (Daredevil (Hell's Kitchen)); Enemies - Level 3 (Drax, Yondu); Flarking Annihilators (Gladiator); By Your Powers Combined (Maestro (Cosmic)); Enemies - Level 2 (Rocket Raccoon); ...But the Best Villain (The Hood); 8. Munch Stunning Food (Venompool).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Ronan"
+}

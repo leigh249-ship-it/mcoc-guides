@@ -1,0 +1,27 @@
+{
+  "name": "Karnak",
+  "class": "Skill",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Mercenary",
+    "#Inhuman",
+    "#Inhuman Royal Family",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Passive +X Physical Resistance (507.79 to 672.08)",
+    "-60% incoming non-damaging Debuff duration",
+    "-65% incoming Poison damage (Poison Resistance)"
+  ],
+  "utility": [
+    "Special 1 (Distortion & Focus): 100% chance for 15s True Strike Passive (paused 3s on knockdown; Karnak keeps gaining Focus if struck while active).",
+    "Special 2 (The Three Worlds): 100% chance for 30s Passive Fury (+88.5 / 234.5 / 588 / 1179 / 2011.5 Attack; paused 5s on knockdown).",
+    "Special 3 (Blind Time): 100% chance for 30s Disorient Debuff (-50% Block Proficiency, -80% Defensive Ability Accuracy)."
+  ],
+  "awakening": {
+    "summary": "All Will Be As Dust - Always Active: Starts fight with 1 Focus Charge; Basic Attacks ignore 25-90% (2-4★) / 30-100% (5-6★) positive Physical Resistance; striking Block passively grants 60-90% (2-4★) / 65-110% (5-6★) of unblocked Power."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Enemies - Level 3 (Magneto, Magneto (House of X), Psycho-Man); Family - Level 3 (Black Bolt, Medusa); Teammates - Level 3 (Beast, Magik, Captain Marvel (Classic), Ms. Marvel). Incoming: Family - Level 3 (Black Bolt); Benders Of Earth (Dust); Inhuman Royal Family (Medusa); Rivals - Level 3 (Quake); Join or Die (Vox).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Karnak"
+}

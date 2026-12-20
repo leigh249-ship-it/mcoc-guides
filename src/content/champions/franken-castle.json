@@ -1,0 +1,31 @@
+{
+  "name": "Franken-Castle",
+  "class": "Skill",
+  "tags": [
+    "#Offensive: Burst",
+    "#Offensive: Damage Over Time",
+    "#Defensive: Tank",
+    "#Hero",
+    "#Metal",
+    "#Size: L",
+    "#Psychic Shielding",
+    "#Legion of Monsters"
+  ],
+  "immunities": [
+    "Immune to Poison, Petrify, and Spectre",
+    "Regeneration Rate fixed at 65% floor",
+    "grants Rank 1 Willpower Mastery",
+    "Stun Immune as Attacker while Unstoppable"
+  ],
+  "utility": [
+    "Special 1 (The Samaritans): First hit grants personal Berserk Passive; final 3 hits deal burst Energy Damage (87 - 5035.5; +12.5% flat potency per personal Incinerate on Opponent).",
+    "Special 2 (This Is My Best Weapon): First 4 hits each grant personal Berserk Passive; final hit refreshes personal Incinerates and inflicts 8 30s Incinerate Debuffs (121.8 - 7049.7 Energy Damage, paused during Specials, max 8).",
+    "Special 3 (It's Aliiiive!): Gains 15% missing Health as Adrenaline and Passively Stuns Opponent 3s; for 10s, Light and Medium Attacks inflict 1 SP2 Incinerate."
+  ],
+  "awakening": {
+    "summary": "Undead and Hating It - Always Active: Activating a Special grants 5 - 10s Undying Passive (if it prevents KO, gains 20s Rage Debuff); gains +89.47 - 687.5 Critical Rating per non-Damaging Debuff on self (max 10); gains +300 - 2250 Energy Penetration vs Incinerated Opponents (2x vs Science)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Bloodgem Corruption (Elsa Bloodstone); Stapled Together Mess (Venompool); What Real Monsters Are! (Morbius, Werewolf By Night); Pull The Lever! (Mole Man); Castles And Gallows - Level 3 (Punisher, Punisher 2099, Cosmic Ghost Rider); Mongrels - Level 3 (Wolverine, Wolverine (X-23), Old Man Logan, Wolverine (Weapon X)). Incoming: Horrible Cursed Night (Dracula); A Good Lie (Punisher).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Franken-Castle"
+}

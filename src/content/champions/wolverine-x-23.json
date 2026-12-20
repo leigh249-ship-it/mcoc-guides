@@ -1,0 +1,27 @@
+{
+  "name": "Wolverine (X-23)",
+  "class": "Mutant",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Hero",
+    "#Metal",
+    "#X-Force",
+    "#X-Men",
+    "#Size: S"
+  ],
+  "immunities": [
+    "Born to Kill (Always Active): Regeneration Rate cannot be reduced below 100%",
+    "lowers duration of incoming Bleed effects by 90% and Poison effects by 60%"
+  ],
+  "utility": [
+    "Special 1 (Arterial Strike): Personal Bleed, Rupture, and Cruelty effects are paused during this Special Attack and for 5 seconds after.",
+    "Special 2 (Triplicate Slash): On activation, gain a non-stacking 20% Vicious Passive for 10 seconds (paused during Opponent's Special Attacks). While active, Critical Hits inflict an additional Bleed Passive.",
+    "Special 3 (Finish the Mission): Consume all Frenzy to grant Laura a +X Cruelty Passive (89.47 / 97.37 / 105.26 / 110.53 / 118.42 / 144.74) for every 20 Frenzy consumed for 8 seconds (max 12 stacks, expire one at a time)."
+  ],
+  "awakening": {
+    "summary": "More Than Just an Animal - Always Active: While a Skill Opponent has 8+ personal Bleed/Rupture effects, Special Attacks or Eviscerating Stun inflict Marked Passive for 5s. When inflicted with Bleed, X% chance (39.99 - 68.6% [2-4 Star] / 40 - 80% [5-7 Star]) to gain a personal Regeneration Passive. Increases personal Vicious potency by X% (20 - 42.65% [2-4 Star] / 20 - 50% [5-7 Star])."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: With Your Heart in Your Hand (Wolverine); The Void's Resistance (Blade, Elektra, Gambit, Human Torch); Family - Level 3 (Wolverine, Old Man Logan); Teammates - Level 3 (Agent Venom, Red Hulk, Ms. Marvel (Kamala Khan)). Incoming: Enemies - Level 3 (Cassandra Nova); Friends - Level 3 (Colossus, Doctor Strange, Dust, Gambit); Hunt the Uncanny (Corvus Glaive); Roomates (Dust); Mongrels (Enemies) - Level 3 (Franken-Castle); Teammates - Level 3 (Ghost Rider, Red Hulk); Adamantium Arrows (Hawkeye); Enemies - Level 3 (Magneto); Metallic Affinity (Magneto (House of X)); Rivals - Level 3 (Nightcrawler); Enhanced Adamantium (Old Man Logan); Drug I (Professor X); Bloody Marys - Level 3 (Scream); Avengers Academy (White Tiger); A Gang of… (Wolverine (Weapon X)).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Wolverine_(X-23)"
+}

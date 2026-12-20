@@ -1,0 +1,24 @@
+{
+  "name": "Elektra",
+  "class": "Skill",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Mercenary",
+    "#Hero",
+    "#Defenders",
+    "#Thunderbolts",
+    "#Size: S"
+  ],
+  "immunities": [],
+  "utility": [
+    "Special 1 (Shuriken Jutsu): Guaranteed Crits vs bleeding targets; 75% chance to inflict Bleed dealing X Direct Damage (237.9 / 669.5 / 1675.7 / 3168.1 / 5730.4) over 7s. If Bleed fails due to Immunity, inflicts 9s Armor Break (-X Armor: 1133.33 / 1233.33 / 1333.33 / 1400 / 1500).",
+    "Special 2 (Sai Assault): 85% chance to inflict Bleed dealing X Direct Damage (256.2 / 721 / 1804.6 / 3411.8 / 6171.2) over 7s. If Bleed fails due to Immunity, inflicts 9s Armor Break (-X Armor: 1133.33 / 1233.33 / 1333.33 / 1400 / 1500).",
+    "Special 3 (Strikes of the Shinobi): 100% chance to inflict Bleed dealing X Direct Damage (484.95 / 1364.75 / 3415.85 / 6458.05 / 11681.2) over 3s. If Bleed fails due to Immunity, inflicts 9s Armor Break (-X Armor: 1133.33 / 1233.33 / 1333.33 / 1400 / 1500)."
+  ],
+  "awakening": {
+    "summary": "No Loose Ends - Passive: Final Strike triggers anytime opponent is below 25% Health; within Final Strike range, gains +X Critical Damage Rating (17.17-425.63 / 18.69-463.19 / 20.2-500.74 / 21.21-525.1 / 22.73-562.6)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Friends - Level 3 (Wolverine); Rivals - Level 3 (Black Widow); Romance - Level 3 (Daredevil (Classic), Daredevil (Hell's Kitchen)); Teammates - Level 3 (Deadpool, Deadpool (X-Force)). Incoming: Rivals - Level 3 (Black Widow (Deadly Origin)); Black And White And Red All Over (Bullseye); Enemies - Level 3 (Cassandra Nova, Hit-Monkey, Shang-Chi); Back from the Dead (Count Nefaria); Romance - Level 3 (Daredevil (Classic)); Secret of the Hand (Daredevil (Hell's Kitchen)); Teammates - Level 3 (Ghost Rider, Punisher); Defenders Destroyer (Kingpin); Thunderbolts - Level 3 (Red Hulk); The Void's Resistance (Wolverine (X-23)).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Elektra"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Night Thrasher",
+  "class": "Skill",
+  "tags": [
+    "#Offensive: Burst",
+    "#Hero",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Passive: Immune to Incinerate effects and +X Physical Resistance (566.67 / 616.67 / 666.67 / 700 / 750 / 916.67)"
+  ],
+  "utility": [
+    "Special 1 (Vengeance on a Skateboard): Inflicts Shock dealing X Energy Damage (69.2 to 3989.2) for 15s; after Light Attack inflicts 15s Disorient (-50% DAA & Block Proficiency); after Medium Attack inflicts 15s Incinerate dealing X Energy Damage (69.2 to 3989.2).",
+    "Special 2 (Pavement to Pain): On activation, gains +X Precision Buff (566.67 / 616.67 / 666.67 / 700 / 750 / 916.67) for 18s (+X per Unique Debuff on opponent).",
+    "Special 3 (Skateboard Warrior): Inflicts 45s Passive Debilitate (+75% Debuff duration) and refreshes all active Gadget Debuffs with extended duration."
+  ],
+  "awakening": {
+    "summary": "Board to Death - Passive: Final hit of Heavy Attack has 35% chance per active Gadget Debuff to inflict 10s Taunt; Skateboard Attacks vs Taunted opponent grant permanent Fury Buff (+X Attack: 17.3-34.61 / 45.8-91.64 / 114.8-229.7 / 230.1-460.19 / 392.7-785.38 / 997.3-1994.56; max 10, lost when Knocked Down). After Knockdown, 25-50% chance to Purify all Debuffs."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Midnight Pursuit (Punisher, Moon Knight); Justice on Wheels (Ghost Rider); Contest Teammates (Guillotine); Tactical Training (Captain America (Infinity War), Cyclops (New Xavier School), Cyclops (Blue Team), Star-Lord). Incoming: Sword & Board (Captain Britain); Cosmic Justice on Wheels (Cosmic Ghost Rider); Night Hawks (Darkhawk); My Hellfire Club (Magneto); Shared Knowledge - Astronomy (Cosmic and Skill Champions); Mine Can Hover (Mysterio); New Warrior Blood (Nova); Mine Travels Through Space (Silver Surfer); Skirmish Enhancement (War Machine).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Night_Thrasher"
+}

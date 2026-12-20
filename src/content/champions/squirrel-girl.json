@@ -1,0 +1,23 @@
+{
+  "name": "Squirrel Girl",
+  "class": "Skill",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Hero",
+    "#Size: S",
+    "#Canadian",
+    "#New Avengers"
+  ],
+  "immunities": [],
+  "utility": [
+    "Special 1 (Army of Squirrels): Inflicts Distraction Debuff (prevents Evade and Auto-Block); last hit adds +10 Combo Meter hits; gains 1 indefinite Combo Shield Buff (lost 2s after being struck).",
+    "Special 2 (Flurry of Fur): Each hit making contact inflicts Bleed Debuff dealing X Direct Damage (36.6 / 97 / 243.2 / 487.4 / 831.6) over 6s; pauses personal Bleeds during attack.",
+    "Special 3 (Tippy-Toe's Takedown): Inflicts 3 Bleed Debuffs dealing X Direct Damage (73.2 / 194 / 486.4 / 974.8 / 1663.2) over 20s; gains +100 Combo Meter hits; 30% chance to refresh each Bleed if Tippy inflicts Instant Bleed."
+  ],
+  "awakening": {
+    "summary": "Tippy-Toe Level Up - Passive: Starts each fight with 40 hits in Combo Meter. When Tippy-Toe inflicts Instant Bleed, each Bleed Debuff has X% chance (10.02 - 70% [2-4 Star] / 10.01 - 70% [5-6 Star]) to be refreshed instead of removed."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Supernanny (Luke Cage); Deadpool's Guide to Super Villains (Deadpool); Hardwired for Heartbreak (Sentinel); Beat Up the Universe (Doctor Doom, M.O.D.O.K., Mordo, Thanos). Incoming: On Guard for Thee (Guardian); Teammates - Level 3 (Guillotine, Wiccan); Furry Frenemies (Hit-Monkey); Kookie Triplet (Hulkling); Fun Adventures (Kraven); Furry Buds (Sasquatch); Bloody Marys - Level 3 (Scream); Pet Pals (Silver Centurion); Fourth Wall Crawler (Spider-Ham).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Squirrel_Girl"
+}

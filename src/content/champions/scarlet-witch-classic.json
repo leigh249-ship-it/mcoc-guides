@@ -1,0 +1,24 @@
+{
+  "name": "Scarlet Witch (Classic)",
+  "class": "Mystic",
+  "tags": [
+    "#Control: Denial",
+    "#Hero",
+    "#Brotherhood of Mutants",
+    "#Avengers",
+    "#A-Force",
+    "#Size: S"
+  ],
+  "immunities": [],
+  "utility": [
+    "Special 1 (Hex Sphere): Receives +X Critical Rating (1066.67 [1-Star] to 1833.33 [7-Star]).",
+    "Special 2 (Hex Bolt): Receives +X Critical Rating (1955.56 [1-Star] to 3361.11 [7-Star]).",
+    "Special 3 (Chaotic Bombardment): 100% chance to Nullify, removing all positive status effects from opponents."
+  ],
+  "awakening": {
+    "summary": "Veil of Fortune - Critical Hits: When a Critical Hit occurs for either player, 16 - 85% [2-4 Star] / 18 - 89.97% [5-7 Star] chance to trigger chaos magic, generating 0-8 Buffs or Debuffs (Fury, Cruelty, Regeneration, Power Lock, Power Steal, Armor, Weakness, Stun, Fatigue, Heal Block, Poison, Power Drain, Power Gain)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Friends - Level 3 (Captain Marvel (Classic), Ms. Marvel); Enemies - Level 3 (Phoenix); Romance - Level 3 (Vision); Teammates - Level 3 (Ant-Man). Incoming: Mystic Craft (Captain America (Infinity War)); Take a Chance On Me (Dazzler); Teammates - Level 3 (Doctor Strange); Enemies - Level 3 (Elsa Bloodstone, Ultron, Vision (Age of Ultron)); Romance - Level 3 (Hawkeye, Vision); Temple of Vishanti (Jabari Panther); My Brotherhood (Magneto); Power Kit (Nick Fury); Sisters of the Abbey (Nico Minoru); Chaotic Energy (Platinumpool); Infinity Enemies - Level 4 (Proxima Midnight); Dear Sister (Quicksilver); Decimation (Sabretooth); Chaos Rising (Scarlet Witch); Chai Time (Spider-Man (Pavitr Prabhakar)); A.I Enthusiasts (Spider-Man 2099); Toxic Love (Toad); Deathless Counterparts (Vision (Deathless)); Spiritual Parents (Wiccan).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Scarlet_Witch_(Classic)"
+}

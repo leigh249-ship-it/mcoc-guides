@@ -1,0 +1,26 @@
+{
+  "name": "Imperiosa",
+  "class": "Cosmic",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Control: Denial",
+    "#Villain",
+    "#Flying",
+    "#Eidol",
+    "#Size: L"
+  ],
+  "immunities": [
+    "Cosmic Eidol Physiology - Always Active: Immune to Bleed, Disintegrate, and Power Drain effects. (Gains Special Lock Immunity after Dodging a Basic Attack via Many-Armed Menaces synergy)"
+  ],
+  "utility": [
+    "Special 1 (Brilliance of the Founders): On activation, refresh up to 3 Damaging Debuffs on Opponent (prioritizing personal Corrosion Debuff).",
+    "Special 2 (Cruelty of the Founders): Places Synthect Trap in front of Imperiosa lasting 6s; while in Trap, Opponent is Passively Rooted, suffers -150% Stun Ability Accuracy, and is significantly more likely to Block.",
+    "Special 3 (Domination of the Founders): Inflict Corrosion Debuff dealing X Physical Damage (16555 [6-Star] / 42040 [7-Star]) over 20s, paused during Special Attacks."
+  ],
+  "awakening": {
+    "summary": "The Ascendant Empress - Always Active: Synthect Passives can trigger as Attacker at 10 - 30% potency (not from Nullify, Stagger, or Fateseal). When Auto-Blocked, triggers Synthect Trap directly under Opponent for 3s as well as each Synthect Passive."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Combined Genius of the Founders (Isophyne, Lumatrix, Solvarch); Hive Minds Think Alike (Ant-Man (Future), Ant-Man, Knull, Shathra); Many-Armed Menaces (Doctor Octopus, Spiral); Cosmic Forces of The Contest (King Groot, King Groot (Deathless), Venompool, Venom the Duck, Galan). Incoming: The Founder's Military Might (Isophyne); The Virtue of Duty (Lumatrix); Hunger for the Stars (Solvarch); Enemies - Level 3 (Star-Lord (Stellar-Forged)).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Imperiosa"
+}

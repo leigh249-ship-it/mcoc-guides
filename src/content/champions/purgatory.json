@@ -1,0 +1,24 @@
+{
+  "name": "Purgatory",
+  "class": "Mystic",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Villain",
+    "#Dimensional Being",
+    "#Size: L"
+  ],
+  "immunities": [
+    "Incinerate Immunity (all attacks deal Energy Damage)"
+  ],
+  "utility": [
+    "Spiral Punishment: On activation, gains 25 Bloodthirst; during Rampage, each hit Passively Regenerates 15% of damage dealt (all Specials capture soul on KO and grant 6s +X Fury Buff during Rampage).",
+    "Stinging Souls: Last hit inflicts 6s Degeneration Debuff (X Direct Damage); Passively Unblockable during Rampage.",
+    "Calamity Symphony: Gains non-stacking Power Gain Buff (3 Bars of Power over 35s); during Rampage or if Opponent's soul is Captured, ignores Armor and deals additional damage equal to 4% of Opponent's Max Health."
+  ],
+  "awakening": {
+    "summary": "Eternal Damnation (End of Fight): If Opponent is KO'd while Demonic Rampage is active, their soul is instantly Captured; Class Soul Ability durations increased by +10–35% (+10–30% on 2–4★)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Poor, Unfortunate Soul (Guillotine). Incoming: Deathless Enemies (Guillotine (Deathless)).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Purgatory"
+}

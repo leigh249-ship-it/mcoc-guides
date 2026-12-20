@@ -1,0 +1,28 @@
+{
+  "name": "Arnim Zola",
+  "class": "Tech",
+  "tags": [
+    "#Defensive: Tank",
+    "#Control: Denial",
+    "#Villain",
+    "#Robot",
+    "#Metal",
+    "#Size: L",
+    "#Hydra",
+    "#Cabal"
+  ],
+  "immunities": [
+    "Bleed Immunity and Poison Immunity (also reduces enemy Basic Attack Critical Penetration by -80% flat and caps single-source non-SP3 damage at 10% Max Health)"
+  ],
+  "utility": [
+    "Living Technical Wonder: On activation, gains 60s 10% Energize Passive (max 5); first hit grants 4s +X Fury Buff, paused until start of Zola's next Special Attack.",
+    "Special 2 (Aggressive Dissection): On activation inflicts 10s 40% Disintegration Passive (tiers include 2734.8, 4665.6, 11850 Direct Damage).",
+    "Special 3 (I've Got a Shiny New Body): Gains 20s Self-Repair Passive healing 100% missing Health (lost if Stunned); duration triples per prior use in Quest up to 3x (20s -> 60s -> 180s -> 540s; Armor Break duration also triples)."
+  ],
+  "awakening": {
+    "summary": "Grasp of Hydra (Always Active): Gains #Psychic Shielding tag during fights; striking a Sleeping Opponent grants Unblockable Passive for 3–12s (3–10s on 2–4★); when Zola's Specials remove his Disintegration Debuffs, each deals a final burst of X Direct Damage."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Two More Shall Take Its Place (Red Skull); Zema & Zolo (Baron Zemo); Super Specimen (Captain America (Infinity War)); Glued to the Tube (Mojo); Geneticists (Mister Sinister). Incoming: Hydra Rebel (Spider-Woman (Jessica Drew)).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Arnim_Zola"
+}

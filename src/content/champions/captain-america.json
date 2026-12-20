@@ -1,0 +1,23 @@
+{
+  "name": "Captain America",
+  "class": "Science",
+  "tags": [
+    "#Defensive: Guard",
+    "#Hero",
+    "#Avengers",
+    "#S.H.I.E.L.D.",
+    "#Size: M"
+  ],
+  "immunities": [],
+  "utility": [
+    "Shield Bash — Shared Special Attacks effect: 30% chance to Stun for 3s (+40% Stun chance if target is Fatigued).",
+    "Shield Toss — Shares the Special Attacks effect listed for SP1.",
+    "American Justice — Shares the Special Attacks effect listed for SP1."
+  ],
+  "awakening": {
+    "summary": "Last Stand (Passive) — Chance to Perfectly Block all damage increases by up to 10%–51.36% (lower tiers) / 10%–51.44% (higher tiers) based on lost Health."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Friends Lv3 (Spider-Man (Classic), Spider-Man (Symbiote), Winter Soldier: +130 Armor); Enemies Lv3 (Superior Iron Man, Iron Man: +155 Crit Rating). Incoming: Arnim Zola (Two More Shall Take Its Place), Black Widow (Deadly Origin) (Covert Expertise), Captain America (Infinity War) (Science Experiment), Captain Marvel (Classic) (Friends Lv3), Civil Warrior (Nemesis Lv3), Corvus Glaive (Infinity Enemies Lv4), Count Nefaria (Enemies Lv3), Crossbones (Nemesis Lv3), Daredevil (Hell's Kitchen) (Strength of Martyrs), Falcon (Idol Lv3), Havok (Uncanny Avengers), Hulk (Immortal) (Extreme Measures), Iron Man (Friends Lv3), Iron Man (Infinity War) (Familiar Insight), Iron Patriot (Rivals Lv3), Jack O'Lantern (Enemies Lv3), Longshot (Civil War Stories), M.O.D.O.K. (Nemesis Lv3), Maestro (Cosmic) (By Your Powers Combined), Mangog (Banished), Ms. Marvel (Friends Lv3), Onslaught (Enemies Lv3), Patriot (Idol Lv3), Punisher (Rivals Lv3), Punisher 2099 (Loyal Minister), Scarlet Witch (Friends Lv3), Sentry (Friends Lv3), Sersi (Unrequited Romance), Shang-Chi (Eyes of the Dragon), Silver Centurion (Patriot Garrison), Silver Sable (Friends Lv3), Spider-Man (Classic) (Friendly Neighbourhood), Sunspot (Leading Avengers), Superior Iron Man (Enemies Lv3), The Overseer (Shield Buddies), Venompool (4. Add Plain White Flour), Vision (Aarkus) (Senior's Discount), Void (Overcoming Fear), War Machine (Enemies Lv3), Winter Soldier (Teammates Lv3), Wolverine (Friends Lv3).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Captain_America"
+}

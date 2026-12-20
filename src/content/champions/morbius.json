@@ -1,0 +1,23 @@
+{
+  "name": "Morbius",
+  "class": "Science",
+  "tags": [
+    "#Offensive: Burst",
+    "#Villain",
+    "#Legion of Monsters",
+    "#Size: M",
+    "#Midnight Sons"
+  ],
+  "immunities": [],
+  "utility": [
+    "Vampiric Maul: 50% chance per hit to inflict 24s Bleed Debuff dealing X Direct Damage; pauses personal Fervor Buffs during attack and expires them immediately after.",
+    "Special 2 (Feast): Pauses personal Damaging Debuffs during SP2; if opponent is Petrified, 2nd hit is Guaranteed Critical Hit consuming all damaging debuffs for +X Attack per debuff (max 40); passively regenerates 15% of 2nd hit damage (max 10% Max Health).",
+    "Special 3 (Mesmerize): If opponent is Petrified, gains +X Attack per damaging debuff without consuming them (max 40); passively regenerates 15% of damage dealt (max 10% Max Health)."
+  ],
+  "awakening": {
+    "summary": "The Living Vampire (Always Active): When Opponent is Immune to personal Bleed, 30.3–100% (32.54–100% on 2–4★) chance to inflict Rupture Debuff instead; taking Direct Damage grants non-stacking Undying Passive (falls off after 2s without Direct Damage; 8s cooldown) that instantly Regenerates 10.01–50% (10.04–45% on 2–4★) of Direct Damage taken (-50% vs Skill)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Tormented Souls (Legion of Monsters Champions, Punisher); The Hunter and the Hunted (Blade); It's Alive! (Synergy Champions, Punisher). Incoming: Vampyrsk, the Vampire Kingdom (Dracula); Who The Hell Are You? (Falcon (Joaquín Torres)); Terrors in the Night (Jack O'Lantern); Canine Teeth in the Side of my Neck (Karolina Dean); What Real Monsters Are! (#Legion of Monsters Champions); The Munchies (Scream); Triple Edge (Synergy Champions); United By Chance (Legion of Monsters Champions).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Morbius"
+}

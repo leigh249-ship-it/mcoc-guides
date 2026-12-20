@@ -1,0 +1,26 @@
+{
+  "name": "Superior Iron Man",
+  "class": "Cosmic",
+  "tags": [
+    "#Defensive: Guard",
+    "#Villain",
+    "#Size: M",
+    "#Stark Tech",
+    "#Illuminati"
+  ],
+  "immunities": [
+    "Always Active: Reduces potency of incoming Bleed, Incinerate, and Shock effects by 50% (+15% per unique Superior Buff active",
+    "further advancement reduces Willpower Mastery potency by 75% and increases Bleed/Incinerate/Shock Resistance by 5% per rank)"
+  ],
+  "utility": [
+    "Special 1 (Repulsor Ray): For each unique Superior Buff on Tony, inflicts an Armor Break Debuff reducing Armor Rating by X (34.69 - 56.12) for 10s. If 2+ unique Superior Buffs are active, gains Superior Power Gain Buff (40% of a Bar of Power over 10s, won't trigger if active).",
+    "Special 2 (Uni-Beam): On activation, gains 1 copy of each active Core Superior Buff. Inflicts non-stacking 15s Armor Break Debuff reducing Armor Rating by X (300 - 485.29), with +50% potency per Buff on Tony.",
+    "Special 3 (Billion-Dollar Punch): Gains Superior Fury Buff (+86.5 - 4986.5 Attack Rating) for 10s; while active, pauses all other Superior Buffs (won't trigger if active)."
+  ],
+  "awakening": {
+    "summary": "Extremis 3.0verload - Always Active: Below 30% Health, increases Superior Regeneration potency by X% (50 - 279.76% [2-4 Star] / 48 - 304.1% [5-7 Star]). Reduces Endo-Sym Armor Auto-Block cooldown by X% (0.07 - 0.39% [2-4 Star] / 10.01 - 49.99% [5-7 Star]). When inflicted with Bleed, Incinerate, or Shock, pauses personal Buffs for X seconds (0.5 - 1.9s [2-4 Star] / 0.61 - 2.06s [5-7 Star])."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: My Suit is Better (Cassie Lang, Ant-Man, Wasp, Ant-Man (Future)); Foresight (Daredevil (Classic), Daredevil (Hell's Kitchen)); Enemies - Level 3 (Captain America); Rivals - Level 3 (Daredevil (Classic)); Teammates - Level 3 (Thor). Incoming: Masterminds - Level 3 (Beast); Enemies - Level 3 (Captain America); Rivals - Level 3 (Civil Warrior, Daredevil (Classic)); Family - Level 3 (Hulkbuster, Ultron); A.I. Upgrade (Iron Man (Infinity War)); Romance - Level 3 (She-Hulk); Iron Men (Silver Centurion); More Doom than Doom (The Maker); Friends - Level 3 (War Machine); Idol - Level 3 (Yellowjacket).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Superior_Iron_Man"
+}

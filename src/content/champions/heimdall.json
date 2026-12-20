@@ -1,0 +1,27 @@
+{
+  "name": "Heimdall",
+  "class": "Cosmic",
+  "tags": [
+    "#Control: Counter",
+    "#Hero",
+    "#Metal",
+    "#God",
+    "#Size: L"
+  ],
+  "immunities": [
+    "60% Resistance to Poison and Incinerate (pauses personal Buffs/Passives while suffering Poison or Incinerate from a Champion)",
+    "Fate Seal immune (Signature Ability)",
+    "8s Stun Immune Buff on SP1 activation"
+  ],
+  "utility": [
+    "Special 1 (Hofund): On activation, gains 8s Stun Immune Buff; if Armor Up active, also gains 8s Unstoppable Buff.",
+    "Blue Flame of the Stars: On activation, gains non-stacking 12s 7.5% Resonance Buff (+7.5% flat base potency per active Buff or personal Passive, up to 100%); if an Armor Up effect is active, also gains an 8s Unblockable Buff.",
+    "Special 3 (Master of the Bifrost): Converts all personal Buffs into Passives with +50% base duration and +25% base potency."
+  ],
+  "awakening": {
+    "summary": "All Seeing (Always Active): Immune to Fate Seal effects; once per fight when he would be Knocked Out, gains an Indestructible Buff for 0.56–5s (0.5–5.1s on 2–4★)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Guardian of the Rainbow Bridge (Heimdall: all other Champions once per fight when KO'd gain 2s Indestructible & Unstoppable); Warriors of Asgard (Thor, Thor (Ragnarok), Loki: all others once per fight dash back & hold Block 1.5s to instantly Regenerate 15% missing Health); Lost Daughters of Asgard (Angela, Hela: all others once per fight dash back & hold Block 1.5s for infinite +15% Base Attack Fury Buff); Enchanted Blades (Magik, Guillotine: all others once per fight dash back & hold Block 1.5s for infinite +250 Crit Rating Precision Buff). Incoming: Cull Obsidian, Ebony Maw, Enchantress, Galan, Gorr, Korg, Mangog, Odin, Okoye, War Machine.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Heimdall"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Captain Marvel",
+  "class": "Cosmic",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Hero",
+    "#Kree",
+    "#A-Force",
+    "#Size: S"
+  ],
+  "immunities": [
+    "Full immunity to Poison (Advanced Kree physiology)",
+    "base Energy Resistance (425 to 688 by tier)"
+  ],
+  "utility": [
+    "Special 1 (\"Photon\" Blast): Generates 3 Energy Charges; Energy Beams deal True Damage. In Binary Ignition, Beam Attacks are Unblockable and spend 2 Energy Charges instead.",
+    "Special 2 (Skrull Slayer): 100% chance to Stun for 2s (3.5s in Binary Ignition). Energy Beams deal True Damage; in Binary Ignition, Beam Attacks are Unblockable and spend 4 Energy Charges.",
+    "Special 3 (Space-faring Binary Star): Generates 10 Energy Charges (none in Binary Ignition) and grants a 10s Power Gain Buff generating 40% of max Power."
+  ],
+  "awakening": {
+    "summary": "Binary Durability - Above 20 Energy Charges: While Binary Ignition is active, gains an Indestructible Buff for 6-12 seconds (60-40s cooldown). Being struck by a Special Attack removes Indestructible and half of Energy Charges."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Stolen Memories (Rogue); Partners in S.H.I.E.L.D. (Nick Fury); Marvelous (Captain Marvel (Classic), Ms. Marvel); Fan Club (Ms. Marvel (Kamala Khan)). Incoming: K.O. Queens (America Chavez); Galactic Breakout (Beta Ray Bill); Son of Mar-Vell (Hulkling); Ladies of Luminosity (Karolina Dean); Contingency Plan (Nick Fury); The Marvels (Photon); Last Hope (Ronin); Nothin Personnel (Vox).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Captain_Marvel"
+}

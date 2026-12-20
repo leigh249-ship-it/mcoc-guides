@@ -1,0 +1,27 @@
+{
+  "name": "Thor (Jane Foster)",
+  "class": "Mystic",
+  "tags": [
+    "#Offensive: Burst",
+    "#Hero",
+    "#Metal",
+    "#God",
+    "#New Avengers",
+    "#Size: S"
+  ],
+  "immunities": [
+    "Increased Energy Resistance",
+    "100% Shock Resistance"
+  ],
+  "utility": [
+    "Mjölnir's Rage: On activation, gains a 65% Fervor Passive for 20s (max 2 stacks).",
+    "Fury of Asgard: Final hit inflicts 2s Shock Debuff (X Energy Damage) per personal Shock on Thor, then consumes all personal Shock Passives.",
+    "Freyja's Wrath: Gains Power Gain Passive granting 50% Max Power over 15s; while active, gains +60% Critical Rating."
+  ],
+  "awakening": {
+    "summary": "That Which Smashes (Always Active): Activating a Special Nullifies 1 Power Gain or Fury Buff on Opponent; while suffering from 7+ Shock effects, inflicts a 45–80% (40–75% on 2–4★) Wither Passive on Opponent."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Teammates - Level 3 (Joe Fixit, Vision); Romance - Level 3 (Thor); Teammates - Level 3 (Ms. Marvel). Incoming: The Worthy (Absorbing Man).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Thor_(Jane_Foster)"
+}

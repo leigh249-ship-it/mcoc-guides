@@ -1,0 +1,25 @@
+{
+  "name": "Baron Zemo",
+  "class": "Skill",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Control: Denial",
+    "#Villain",
+    "#Metal",
+    "#Thunderbolts",
+    "#Hydra",
+    "#Size: M"
+  ],
+  "immunities": [],
+  "utility": [
+    "Special 1 (Duel of Deception): On activation inflicts indefinite Disorient Passive (-25% Block Proficiency, -10% Defensive Ability Accuracy, max 4); final hit inflicts indefinite Bleed Debuff (if opponent is Rooted, pauses Root during SP1 and inflicts 5 extra indefinite Bleed Debuffs).",
+    "Special 2 (Explosive Ensnarement): Final hit inflicts a 5s Root Passive (can trigger through Block).",
+    "Special 3 (Masterstroke): Inflicts non-stacking indefinite Sunder Passive (reduces Critical Resistance to 0 and prevents increases); gains +X Attack Rating per indefinite Zemo effect on opponent."
+  ],
+  "awakening": {
+    "summary": "The Master Of Evil (Always Active): Gains +100–1000 (+75–750 on 2–4★) Critical Damage Rating and can Crit through Opponent's Block; vs #Heroes, intercepting attacks gain +100–1000 (+75–750 on 2–4★) Critical Rating."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "House of Zemo (Baron Zemo: +50% Bleed potency per other Zemo on team, +5% per Deep Wounds rank); Masters of Evil (Baron Zemo: Villains +3% Attack per #Villain on team, doubled vs #Heroes); Justice, Like Lightning… (Baron Zemo: Thunderbolts +3% Perfect Block & -5% Special Damage taken per #Thunderbolt, doubled vs #Villains); Tour Guide (Captain America (Sam Wilson), Falcon, Winter Soldier: Zemo +500 Armor & +500 Crit Damage; Cap SW/Falcon +25% Debuff duration & +500 Crit Damage; Winter Soldier +25% Debuff duration & +500 Armor); Invasion of the Body Snatchers (Apocalypse, Doctor Doom, Doctor Octopus: +300 Crit Rating vs Skill/Cosmic, +300 Block Proficiency vs Science/Tech, +30% Regen Rate vs Mystic/Mutant, all vs Superior); Boogie Boogie Uprising (Deadpool, Mantis, Star-Lord, Spider-Man (Symbiote): dodge back & hold Block 1.2s for 20s Jiggy With It Buff: +150 Crit Rating & Unstoppable while dashing/dodging); Goo Platoon (Abomination (Immortal), Man-Thing, Symbiote Supreme, Toad: Specials grant 10s +50% DoT potency Vicious Buff); Stole My Shtick (Phoenix: Zemo Medium & SP2 bullet hits inflict 6s 20% Attack Incinerate; Phoenix Fury Buffs +20% potency). Incoming: Arnim Zola, Count Nefaria, Dracula, Jessica Jones, Titania.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Baron_Zemo"
+}

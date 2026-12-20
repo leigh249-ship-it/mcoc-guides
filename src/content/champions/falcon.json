@@ -1,0 +1,24 @@
+{
+  "name": "Falcon",
+  "class": "Skill",
+  "tags": [
+    "#Control: Counter",
+    "#Hero",
+    "#Metal",
+    "#Avengers",
+    "#Carina's Challengers",
+    "#Size: M"
+  ],
+  "immunities": [],
+  "utility": [
+    "Fading Barrage: 100% chance to inflict Bleed (X Direct Damage over 3.5s); Zeroed In (while Locked On): 100% chance to inflict an additional Bleed.",
+    "Raptor Strike: Reduces Opponent's Physical Resistance by 100% during this attack; Zeroed In: +X Critical Damage Rating and second hit is a Guaranteed Critical Hit.",
+    "Tango Down: 100% chance to inflict Incinerate (X Energy Damage over 10s, removes Perfect Block & -50% Block Proficiency); Zeroed In: 100% chance to inflict a 25s Fragility Debuff (+X Crit Damage Rating & -50% Opponent Block Proficiency)."
+  ],
+  "awakening": {
+    "summary": "Exo-8 (Recon Scan): Redwing's Lock On lasts +2 seconds longer and provides an additional +X Critical Rating."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Teammates (Valkyrie, Thor (Ragnarok): +130 Armor & +3% Attack; Ant-Man, Hawkeye: +5.5% Perfect Block & +3% Attack; Hulk (Ragnarok), Spider-Man (Stealth Suit): +5% Perfect Block & +3% Attack); Enemies (War Machine, Black Widow; Vision (Age of Ultron), Black Panther (Civil War): +155 Crit Rating & +3% Attack); Rivals (Winter Soldier, Ronin: +115 Crit Damage & +3% Attack); Nemesis (Cull Obsidian, Ebony Maw: +9% Attack); Idol (Captain America Classic/IW/WWII: +4% Health & +7% Attack). Incoming: Ant-Man, Baron Zemo, Black Widow (Deadly Origin), Captain America (Sam Wilson), Civil Warrior, Crossbones, Cull Obsidian, Darkhawk, Falcon (Joaquín Torres), Hercules, Jubilee, M.O.D.O.K., Mordo, Patriot, Peni Parker, Prowler, Venompool, War Machine.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Falcon"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Negasonic Teenage Warhead",
+  "class": "Mutant",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Hero",
+    "#X-Men",
+    "#Size: S"
+  ],
+  "immunities": [],
+  "utility": [
+    "Special 1 (Blazing Rushdown Blitz): First hit refreshes all personal Incinerates (even if Blocked); each subsequent hit inflicts 1 Incinerate.",
+    "Special 2 (Incineration. Deflagration. Conflagration.): Rapidly tapping Block after first hit builds up to 16 dormant Incinerates inflicted on final hit (4 or fewer taps inflicts 4-12 randomly).",
+    "Special 3 (Fiery Thunderous Warhead): Inflicts 1 Stun, Incinerate Vulnerability (24s), and 3 Incinerates, all at +50% duration."
+  ],
+  "awakening": {
+    "summary": "Offensive Predetermination (Always Active) - As Attacker, Evade Counter-Attack inflicts X Incinerates (40-100% scaling shown); personal Incinerates paused during Specials; Striker Hits and Counter-Attacks pause Incinerate and Incinerate Vulnerability like Light Attacks."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Acquaintances. WHAT?! DEADPOOL & NTW ARE BFFS FOREVER! (Deadpool: +130 Armor Rating); Teammates (Domino, Hit-Monkey, Masacre, Colossus: +5% Perfect Block Chance); Pride (America Chavez, Chee'ilth, Hulkling, Wiccan: +90 Armor, Block Proficiency, Energy Resistance, Physical Resistance); Idol (Emma Frost: +4% Health & Attack Rating); One Was Already Too Many (Deadpool, Goldpool, Platinumpool, Deadpool (X-Force): NTW inflicts 60% potency Rupture Passives vs Incinerate-Immune Opponents; Deadpools +10% Regen & Bleed/Shbleed potency); Revivified Support Group (Doctor Strange, Human Torch, Moon Knight, Phoenix: NTW 100% Precognition Evade below 5% Health; Synergy Champions +10% Health). Incoming: Count Nefaria, Deadpool (X-Force), Spider-Man (Pavitr Prabhakar).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Negasonic_Teenage_Warhead"
+}

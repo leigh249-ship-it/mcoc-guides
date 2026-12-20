@@ -1,0 +1,25 @@
+{
+  "name": "Quicksilver",
+  "class": "Science",
+  "tags": [
+    "#Offensive: Burst",
+    "#Hero",
+    "#Size: M",
+    "#Avengers",
+    "#10 Year Challenge"
+  ],
+  "immunities": [
+    "gains +8.3% Degeneration Resistance per 100 Momentum Charges via Spiritual Uncle synergy with Wiccan)"
+  ],
+  "utility": [
+    "Special 1 (Hypersonic Trampling): On activation, gains 150 Momentum Charges. Last hit refreshes all Wither and Whiplash stacks. Terminal Velocity: Attack Rating increased by X (146.25 / 389.25 / 975 / 1954.5 / 3334.5 / 8469.75) and attacks become Unblockable except against Well-Timed Blocks.",
+    "Special 2 (Beat Down): First hit inflicts 15s Trauma Debuff (hits and Whiplashes deal +70% of recently dealt damage as burst Physical Damage). Terminal Velocity: Terminal Velocity and Whiplash are paused during Special, and last hit doubles Whiplashes on Opponent.",
+    "Special 3 (I am Speed): Gains 900 Momentum Charges (every 120 above max pauses Terminal Velocity 1s, max 15s). Terminal Velocity: Inflicts 6s Stun Debuff; Whiplash Ability Accuracy +40% flat and max stacks before burst double until Terminal Velocity expires."
+  ],
+  "awakening": {
+    "summary": "Super Speed - Passive: Terminal Velocity duration increased by X seconds (0.1-4.25 [2-4 Star] / 0.11-5 [5-7 Star]) and Wither max stacks increased by 3. When 60+ Whiplash stacks expire at once, inflicts 5s Stun Debuff. While Opponent suffers from personal Stun, Combat Power Rate is reduced by X% (5-50% [2-4 Star] / 6.87-50% [5-7 Star]), and Light/Medium attacks lock Opponent in place and increase Quicksilver's Speed."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Son of M (Black Bolt); You didn't see that coming? (Hawkeye, Ultron); Maybe Avenger (Thor (Ragnarok), Captain America (Infinity War), Iron Man (Infinity War)); Break Out (Professor X, Magneto, Beast, Wolverine); Spiritual Uncle (Wiccan); Dear Sister (Scarlet Witch (Classic), Scarlet Witch); Teammates (Deadpool, Human Torch, Rogue, Doctor Voodoo). Incoming: Sick Kicks (Cassie Lang); Forced Mutation (High Evolutionary); Gotta Go Fast (Northstar); Avengers Academy (White Tiger).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Quicksilver"
+}

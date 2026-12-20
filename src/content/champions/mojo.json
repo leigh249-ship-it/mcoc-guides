@@ -1,0 +1,25 @@
+{
+  "name": "Mojo",
+  "class": "Mystic",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Control: Counter",
+    "#Metal",
+    "#Villain",
+    "#Size: XL"
+  ],
+  "immunities": [
+    "Physical Resistance decreased by -X"
+  ],
+  "utility": [
+    "WHAT'S UP GUYS?!: 100% chance on first hit to Nullify 1 Buff from Opponent.",
+    "Special 2 (YOU WON'T BELIEVE IT!): If Anti-Life Field is active, triggers its Degeneration for every million Followers Mojo has (up to 5M).",
+    "SMASH THAT DISLIKE BUTTON!: Completes current Prompt and triggers Anti-Life Field Degeneration for every million Followers (up to 5M)."
+  ],
+  "awakening": {
+    "summary": "Big Mojo Energy (Passive): Activating Anti-Life Field with 5M+ Followers grants a +X Fury Buff for its duration; starts each Quest with 1M Persistent Subscribers (up to 5M, +1M on win if Followers > Subscribers, -1M on loss; Followers cannot fall below Subscribers)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Mojoverse (Longshot: Mojo 50% chance not to lose Followers on failed Prompt; Longshot SP1 deals Degen vs Bleed-immune); Smile for the Cameras (Psylocke: Mojo steals 10% current Power when Opponent completes Prompt; Psylocke +3s Power Lock); Without a Leg to Stand On (M.O.D.O.K.: Mojo Heavies Incinerate 80% over 6s; M.O.D.O.K. +20% Combat Power Rate under 1 Bar); Crowd Pleasers (Hulk (Ragnarok), Korg: Mojo 5s Unstoppable on Prompt completion; Hulk Ragnarok up to +25% Attack; Korg +50% Armor Break potency/duration); Romance (Mojo: +5% Power Gain); Cast of Characters (Mojo: all other Champions +7% Offensive Combat Power Rate). Incoming: America Chavez, Arcade, Arnim Zola, Jubilee, King Groot, Longshot, Magneto, Spider-Ham, Spider-Slayer (J. Jonah Jameson), Spiral, The Hood.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Mojo"
+}

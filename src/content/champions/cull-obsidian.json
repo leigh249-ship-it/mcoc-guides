@@ -1,0 +1,21 @@
+{
+  "name": "Cull Obsidian",
+  "class": "Cosmic",
+  "tags": [
+    "#Metal",
+    "#Thanos's Army",
+    "#Size: XL"
+  ],
+  "immunities": [],
+  "utility": [
+    "Collision of Challenge — Shared SP effect reduces Opponent Armor Up Ability Accuracy by 100%; SP1 grants 10 Combo Shield Buffs (max 10; 1 lost when struck instead of resetting Combo Meter).",
+    "Transformation Devastation — Each hit pauses personal Armor Break Debuffs for 5s; final hit inflicts a 2s Stun Debuff (100% chance).",
+    "Pummeling Eradication — Re-triggers all Thanos' Favor Buffs and grants +18.5 to +1129.7 Attack per Persistent Charge across tiers."
+  ],
+  "awakening": {
+    "summary": "Enforced Oblivion (Passive) — When Rout expires it enters a 30–15s (lower tiers) / 29–10s (higher tiers) cooldown and grants a Fury Buff (+148–295.99 up to +11409.97–18640.04 Attack across tiers) for 4s (+0.5s per hit landed during Rout)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Invasive Force (Corvus Glaive, Proxima Midnight: Disarm their Tech mission); Display of Strength (Ebony Maw, Thanos: Show Your Might mission); Heroes Never Learn (Hulkbuster, Hulk, Hulk (Ragnarok): +50% 4s Fury on SP activation, +150% duration vs #Heroes); Enemies Lv3 (Iron Man (Infinity War), Thor (Ragnarok), Captain America (Infinity War), Heimdall: +155 Crit Rating); Enemies Lv3 (Doctor Strange, Falcon, War Machine, Black Panther (Civil War): +155 Crit Rating). Incoming: Ebony Maw (Lieutenants of The Black Order; Cull of The Maw), Falcon (Nemesis Lv3), Hulkbuster (Enemies Lv3), M'Baku (Wakanda's Enemy), Okoye (Wakanda's Enemy), Star-Lord (Stellar-Forged) (Tempered in Battle), The Serpent (Hammer Time).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Cull_Obsidian"
+}

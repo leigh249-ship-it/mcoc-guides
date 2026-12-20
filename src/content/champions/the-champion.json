@@ -1,0 +1,23 @@
+{
+  "name": "The Champion",
+  "class": "Cosmic",
+  "tags": [
+    "#Defensive: Utility",
+    "#Elder",
+    "#Size: L"
+  ],
+  "immunities": [
+    "Immune to Fate Seal, Heal Block, Petrify, and Regeneration Rate Modification (other than Poison) on final Quest node via Signature Ability"
+  ],
+  "utility": [
+    "Special 1 (Judo Chop): At 4+ Persistent Charges, spends 1 for a 3s Regeneration Buff (104.04 / 276.48 / 693.28 / 1390.04 / 2371.88 Health).",
+    "Special 2 (Missile Dropkick): On hit, spends 2 Persistent Charges for +X Critical Rating (6800 / 7400 / 8000 / 8400 / 9000).",
+    "Special 3 (Champion's Press Backbreaker): Spends 2 Persistent Charges for a 10s Fury Buff (+29.8 / 79 / 198.2 / 397.2 / 677.6 Attack Rating; counts toward Primal Fury)."
+  ],
+  "awakening": {
+    "summary": "Primal Fury - Passive: With 1+ Fury Buff, +70.32-150% (2-4★) / 80.16-170% (5-6★) Armor Break potency; activating 2+ Fury Buffs grants 5s Unstoppable; on final Quest node regenerates 0.8-1.7% / 1-2.13% of damage taken per second per Fury/Unstoppable (cap 5%/s) plus immunities above."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Persistent Force (Mephisto, Sentry); Tough Brawlers (Luke Cage); Combo Fighter (Thor (Ragnarok)); David and Goliath (Ægon); Enemies - Level 3 (Drax, Mephisto). Incoming: David and Goliath (Ægon); Bluetiful People (Sorcerer Supreme); Worthy Opponent (Thing); Now You're Playing With Power (Titania).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/The_Champion"
+}

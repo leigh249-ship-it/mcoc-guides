@@ -1,0 +1,27 @@
+{
+  "name": "Wolverine (Weapon X)",
+  "class": "Mutant",
+  "tags": [
+    "#Offensive: Burst",
+    "#Metal",
+    "#Mercenary",
+    "#Size: M",
+    "#Canadian"
+  ],
+  "immunities": [
+    "Immune to all Regeneration Rate Modification except Poison",
+    "Stun Immune while Berserk",
+    "-50% incoming Bleed potency"
+  ],
+  "utility": [
+    "Special 1 (X-Slash): At 15+ Rage Charges, goes Berserk; 100% chance for 5s Bleed (tiers include 1207, 2059.5, 5231 Direct Damage).",
+    "Frenzied Rage: While Berserk, each hit pauses Rage falloff for 1s; if triggered while not Berserk, gains up to +X Attack based on Rage.",
+    "Special 3 (Scent of Blood): Gains Rage Charges up to 25 and goes Berserk; 100% chance for 15s Bleed (10462 shown)."
+  ],
+  "awakening": {
+    "summary": "Boundless Rage (Passive) - Decreases Berserk Rage Cooldown by 2-7s; starts fight with Regeneration Buff scaled to Rage Charges ended last fight (max 25; tiers include 2355.68-4709.7, 4019.62-8036.4, 10209.76-20412.3)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "A Gang of… (Wolverine, Old Man Logan, Wolverine (X-23): Regen Buffs grant +15% Attack Rating); Lab Partners (Sabretooth: +15% Bleed Debuff potency); Trophy Case (Kang the Conqueror, Thanos, Goldpool: Weapon X starts with 5 Rage charges; Goldpool/Thanos/Kang start with 15s +50% Base Attack Fury Buff). Incoming: Franken-Castle, Hawkeye, Lady Deathstrike, Mangog, Silk, Silver Samurai.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Wolverine_(Weapon_X)"
+}

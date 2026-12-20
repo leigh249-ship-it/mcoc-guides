@@ -1,0 +1,21 @@
+{
+  "name": "Ebony Maw",
+  "class": "Mystic",
+  "tags": [
+    "#Defensive: Utility",
+    "#Thanos's Army",
+    "#Size: M"
+  ],
+  "immunities": [],
+  "utility": [
+    "Special 1 (Unseen blades): On activation and each hit, Nullifies 1 Fury, Cruelty, or Precision Buff (all Buffs if Black Tongue active); if no Buffs Nullified, grants opponent 10s 0-potency Fury Buff.",
+    "Special 2 (Environmental Manipulation): Each hit inflicts 4s Passive Degeneration (229.62 / 646.29 / 1616.37 / 3240.48 / 5527.65 / 13243.14); +2 extra Degenerations per hit if opponent has Falter. Final hit refreshes active Falter Debuffs.",
+    "Special 3 (Microsurgery Paralysis): Grants no Power to opponent. Steals 100% of opponent's Power and gains 5s Power Gain Buff for 40% of Power stolen."
+  ],
+  "awakening": {
+    "summary": "Deteriorating Mind - Always Active: When opponent Misses, inflicts 1s Degeneration Passive (12.46-62.3 [2-Star] / 35.07-175.35 [3-Star] / 87.71-438.55 [4-Star] / 421.21-1004.81 [5-Star] / 718.5-1714.02 [6-Star] / 1721.38-4106.45 [7-Star]). While opponent has Falter, reduces Auto-Block Ability Accuracy by 100% and grants X% Ability Power Rate (9-35% [2-4 Star] / 9.76-40% [5-7 Star])."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Lieutenants of The Black Order (Corvus Glaive, Proxima Midnight, Cull Obsidian); Cull of The Maw (Cull Obsidian); Enemies - Level 3 (Iron Man (Infinity War), Doctor Strange, Hulk (Ragnarok), Spider-Man (Classic), Thor (Ragnarok), Heimdall, Loki). Incoming: The High Ground (Air-Walker); Display of Strength (Cull Obsidian); Nemesis - Level 3 (Falcon); Enemies - Level 3 (Hulkbuster); Unphased (Invisible Woman); Miss Me? (Stryfe).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Ebony_Maw"
+}

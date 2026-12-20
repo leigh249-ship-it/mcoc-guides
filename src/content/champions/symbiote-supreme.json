@@ -1,0 +1,23 @@
+{
+  "name": "Symbiote Supreme",
+  "class": "Mystic",
+  "tags": [
+    "#Control: Counter",
+    "#Rising Power",
+    "#Size: M",
+    "#Symbiote",
+    "#10 Year Challenge"
+  ],
+  "immunities": [],
+  "utility": [
+    "Special 1 (Grasping Tendrils): 100% chance to Nullify 1 Buff (+50 Genetic Potential if Nullified) and cycle to next Genetic Blessing (Chthon's Cunning -> Null's Shadow -> Set's Fangs).",
+    "Dark Triumvirate: Each hit has 100% chance to steal 15% Max Power during Chthon's Cunning, inflict a 33% Weakness Debuff (10s) during Null's Shadow, and inflict an Armor Break Debuff (-X Armor, 10s) during Set's Fangs.",
+    "Special 3 (Dimensional Hunger): Resets Genetic Blessing timer, activates all 3 Genetic Blessings, and grants +100 Genetic Potential."
+  ],
+  "awakening": {
+    "summary": "Symbiomancy (Passive): Every 19–10 seconds (20–12.51s on 2–4★), places a Stagger Passive on the Opponent lasting 10 seconds."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Mystic Masters (Doctor Strange, Mordo: Symbiote Supreme starts with 1 Power Bar; Doctor Strange 50% Direct Damage burst on Nullify; Mordo 20s Detonate Buff at start); Ancient Hunger (Dormammu, Mephisto: Symbiote Supreme SP2 triggers through Block; Dormammu +50% Empowered Soul Bond Regen; Mephisto 15% Aura on Basics); Supreme Symbiosis (Venom the Duck, Venom, Carnage, Venompool, Spider-Man (Symbiote), Agent Venom: Symbiote Supreme 25% chance to reapply expiring Stagger; #Symbiotes +20% Bleed duration). Incoming: Baron Zemo, Diablo, Doctor Doom, Isophyne, Knull, Lumatrix, Purgatory, Red Goblin, Scream, Sorcerer Supreme, Spider-Gwen, Spider-Man (Supreme), Summoned Symbiote, Venom the Duck, Venompool.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Symbiote_Supreme"
+}

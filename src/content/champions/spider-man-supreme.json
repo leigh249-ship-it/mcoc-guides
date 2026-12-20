@@ -1,0 +1,24 @@
+{
+  "name": "Spider-Man (Supreme)",
+  "class": "Mystic",
+  "tags": [
+    "#Offensive: Burst",
+    "#Hero",
+    "#Size: S",
+    "#Spider-Verse Heroes"
+  ],
+  "immunities": [
+    "Always Active: Bursts of Energy Damage, personal Passive effects, and Buffs cannot have their Ability Accuracy modified"
+  ],
+  "utility": [
+    "Special 1 (Arcane Webbing): Each hit grants 1 Spider-Seal Buff to Opponent. Blessing of the Web: Last hit inflicts Curse of the Web, reducing potency of Fury, Precision, Cruelty, Armor Up, Regeneration, and Pierce Buffs by 95% for 20s.",
+    "Special 2 (Spider's Wrath): Last 3 hits deal X Energy Damage (75 / 198.75 / 498 / 998.25 / 1703.25 / 4326.38). Blessing of the Spider Totem: Each hit Nullifies 1 Spider-Seal Buff and deals a burst of X Energy Damage (98 / 259.7 / 650.72 / 1304.38 / 2225.58 / 5653.13) per Buff nullified. Both effects go through Block.",
+    "Special 3 (Web Dimension Magic): Inflicts Root Passive for 4s. While Opponent is rooted, any contact Power Steals 2% of Opponent's current Power (gains 100% stolen) and grants Spider-Seal Buffs to Opponent."
+  ],
+  "awakening": {
+    "summary": "Arachnomancy - Passive: Blessing of the Astral Form gains X% Max Power when cooldown triggers (1 - 12% [2-4 Star] / 1.99 - 15% [5-7 Star]). Blessing of the Spider Totem increases Energy Damage Burst potency by X% (5 - 40% / 8.18 - 50%). Blessing of the Web increases granted Buff potency by X% (5 - 40% / 8.18 - 50%)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: The Supremes (Symbiote Supreme, Sorcerer Supreme); From the Contest (The Overseer, Venom the Duck, Venompool, Morningstar); Into the Villain-Verse (Kraven, Vulture, Carnage, Electro); Into the Spider-Verse (Spider-Man 2099, Spider-Gwen, Spider-Man (Stealth Suit), Spider-Man (Stark Enhanced)). Incoming: The Illusionists (Dani Moonstar); Mystical Forces of the Contest (Isophyne); Enemies - Level 3 (Lizard); Wasps-Totem Corruption - V & My Ssservantszz (Shathra); You're Like Me! (Spider-Man (Classic)); Neighborhood Rivals (Spider-Slayer (J. Jonah Jameson)).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Spider-Man_(Supreme)"
+}

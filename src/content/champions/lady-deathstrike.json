@@ -1,0 +1,29 @@
+{
+  "name": "Lady Deathstrike",
+  "class": "Tech",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Metal",
+    "#Villain",
+    "#Thunderbolts",
+    "#Size: S"
+  ],
+  "immunities": [
+    "Always Active: Incoming Bleed and Poison potency reduced by 90% (Willpower potency reduced 50%)",
+    "Against Mutants, Ability Accuracy cannot be modified",
+    "Regeneration Rate cannot be modified",
+    "Heal Blocks are immediately removed (Willpower removed for original duration)",
+    "While Nanobots Regenerator is active, immune to Armor Break and Rupture Debuffs"
+  ],
+  "utility": [
+    "Special 1 (Precise Butchery): On activation, inflicts Torment Debuff for duration of Special (damaging Debuffs last +6s) and pauses all Ruptures during Special. Ferocity: +X Attack Rating (91.5 / 242.5 / 608 / 1218.5 / 2079 / 5279.5) and Torment lasts +8s.",
+    "Special 2 (Savage Assault): Gains 25 Ferocity Charges. Ferocity: Regains and pauses Ferocity with +6s duration (re-pauses if no attack blocked for 3s).",
+    "Special 3 (Relentless Strikes): Gains non-stacking Relentless Passive (+35% Ferocity Attack Rating bonuses and allows Ruptures through Block) for 30s, paused while Ferocity is active."
+  ],
+  "awakening": {
+    "summary": "Cybernetic Assassin - Passive: Combo hits required for Armor Up Passive reduced to 15 and max stacks increased by 4. Ferocity increases Rupture potency by X% per Armor Up (1 - 8% [2-4 Star] / 1.29 - 10% [5-7 Star]). For every 2.5% of Opponent's Max Health prevented by Heal Block, inflicts a Rupture Debuff dealing X% of Armor Rating as Physical Damage over 3s (10 - 80% [2-4 Star] / 11.3 - 100% [5-7 Star])."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: True Hatred (Old Man Logan, Wolverine, Wolverine (Weapon X)); Omega Sentinel Potential (Sentinel, Omega Sentinel); 12 Inch Nails (Anti-Venom); Enemies - Level 3 (Cyclops (Blue Team), Storm, Phoenix, Beast, Jubilee, Rogue); Weapon-X Force - Level 3 (Omega Red, Sabretooth, Domino). Incoming: Sisters in Hood (Enchantress); All New Sisterhood (Madelyne Pryor); Licensed to Kill (Silver Samurai); The Body Shop (Spiral).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Lady_Deathstrike"
+}

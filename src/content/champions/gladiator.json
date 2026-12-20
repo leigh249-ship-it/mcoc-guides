@@ -1,0 +1,27 @@
+{
+  "name": "Gladiator",
+  "class": "Cosmic",
+  "tags": [
+    "#Defensive: Tank",
+    "#Offensive: Raw Damage",
+    "#Offensive: Damage Over Time",
+    "#Hero",
+    "#Flying",
+    "#Size: L"
+  ],
+  "immunities": [
+    "Immune to Power Drain and Power Burn (Strontian Physiology)",
+    "Stun Immune while personal Unstoppable Buff pause is active during enemy Specials"
+  ],
+  "utility": [
+    "Special 1 (Blue Shift): 4s Unstoppable Buff (paused during SP1; cannot lose Confidence during Specials or Basic Attacks in Ultra Confidence); Frost Breath hits inflict 12s Coldsnap (through Block at 25% potency as Defender).",
+    "Special 2 (Red Shift): 20s Vigilance Buff (paused during SP2); Eye Beam hits inflict 20s Incinerate (through Block at 25% potency as Defender).",
+    "Special 3 (Limit Breaker): +4 Confidence Limit (once per fight); 5s Power Gain Buff granting 100% of a Power Bar."
+  ],
+  "awakening": {
+    "summary": "Even Further Beyond (Passive): Winning as Attacker with >89.8–49.8% (>89.69–59.69% on 2–4★) Health adds +4 to Persistent Confidence Limit (max 8); starts each fight with Vigilance Buff for 2–15.03s (2–12.01s on 2–4★), during which all hits deal Passive True Damage and Opponent Armor Up effects suffer -100% Ability Accuracy."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Praetor Of The Imperial Guard (Gladiator: all other Champions +5% Attack & +5% Armor); Enemies (Phoenix, Darkhawk, Havok, Black Bolt, Medusa: +155 Crit Rating); Punk's Pizzazz (Sorcerer Supreme, Hulk (Ragnarok), Spider-Punk: Passively Unblockable Heavies if Gladiator alive, +10% Attack if Sorcerer Supreme alive, +750 Crit Rating if Hulk Ragnarok alive, +400 Crit Damage if Spider-Punk alive); Flarking Annihilators (Ronan, Silver Surfer, Nova, Beta Ray Bill: gaining a Bar of Power grants non-stacking 10s 5% Fury Buff, +5% flat per other living Synergy Champion); Great Guys (Sentry, Hyperion, Ikaris: indefinite Unstoppable Buff while far from Opponent, removed upon re-entering striking distance). Incoming: Count Nefaria, Cyclops (Blue Team), Isophyne, Prowler, White Tiger.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Gladiator"
+}

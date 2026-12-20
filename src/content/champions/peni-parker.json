@@ -1,0 +1,26 @@
+{
+  "name": "Peni Parker",
+  "class": "Tech",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Defensive: Guard",
+    "#Hero",
+    "#Spider-Verse Heroes",
+    "#Metal",
+    "#Size: XL"
+  ],
+  "immunities": [
+    "Poison and Incinerate immune"
+  ],
+  "utility": [
+    "Eject: First hit grants no Power & Burns 25% Power Bar; Spider-Protocol (11+ Spider-Sense) inflicts a 6s Power Burn Debuff (75% Power Bar); gains +4 Spider-Sense charges (+3 bonus if Opponent fills a Power Bar during the attack).",
+    "Propulsion Punch: Pauses Spider-Sense duration until Special ends; each Web Shooter hit inflicts an instant Incinerate (X Energy Damage per Spider-Sense charge); Spider-Protocol (8+ charges) consumes all charges on last hit for 1 Incinerate Debuff each (X Energy Damage over 8s, removes Perfect Block & -50% Block Proficiency).",
+    "Full Synchronization: Inflicts a 15s Power Burn Debuff (150% Power Bar); restores Sync-Shield at 100% if on cooldown and adds +50% flat strength (max 200%)."
+  ],
+  "awakening": {
+    "summary": "Teenage Weapon (Always Active): When Opponent fills a Power Bar or recovers >5% Max Health at once, inflicts a Heal Block Passive for 2.02–6s (2.02–4s on 2–4★); whenever Opponent heals while Heal Blocked, inflicts an instant Incinerate dealing 5.01–15% (5.01–12% on 2–4★) of would-be healed Health as Energy Damage (removes Salve Mastery if active)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Angel Attack (Air-Walker, Falcon: Peni Stun Immune while Sync-Shield active; Air-Walker +1 Power Cosmic on win; Falcon Lock On +1s); Spider-Geddon (Spider-Man (Miles Morales), Spider-Gwen, Spider-Ham: Peni/Gwen start with 4 Spider-Sense; Spider-Ham 4 Spider-Nonsense; Miles +4% Attack/Debuff duration & AA per Spider-Sense); Field Trip (Daredevil (Hell's Kitchen), Mysterio: Peni Parries non-contact with Sync-Shield; Daredevil 8s Righteous Wrath; Mysterio Heavy doesn't consume Chemical Gas); Technician (Kang the Conqueror: Peni +30% Attack, -50% Sync-Shield max); Strange Beasts and Bizarre Machines (Mole Man, Howard the Duck, Venom the Duck: +900 Attack & Armor vs #Size: XL); Suit Up (Iron Man, Sunspot, Hit-Monkey: +7% Health). Incoming: Bastion, Iron Man (Infamous), Spider-Man (Pavitr Prabhakar), Spider-Punk, Spider-Slayer (J. Jonah Jameson), The Destroyer.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Peni_Parker"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Proxima Midnight",
+  "class": "Cosmic",
+  "tags": [
+    "#Offensive: Burst",
+    "#Defensive: Utility",
+    "#Metal",
+    "#Thanos's Army",
+    "#Cabal",
+    "#Size: S"
+  ],
+  "immunities": [],
+  "utility": [
+    "Special 1 (Trapped Sun): +X Attack if opponent has active Regeneration (tiers: 2128 / 4264.75 / 7276.5); inflicts 7s Heal Block (doubled above 50 Combo hits).",
+    "Multi-Arcing Strike: 100% chance to Stun Opponent for 2 seconds.",
+    "Black Light Brutality: 100% chance to Stun for 6s and inflict 6s Armor Break Debuff (removes 1 Armor Up Buff and reduces Armor Rating by X)."
+  ],
+  "awakening": {
+    "summary": "Ultimate Mission - Extinguish All Hope: Reach 100 Combo Meter hits to gain 1 permanent Fury Buff per completed mission (tiers: 246.88-607.96 / 491.79-1364.72 / 839.08-2328.48 Attack) plus permanent Passive True Accuracy."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Unmerciful Punishment (Nebula: Proxima +15% Attack during True Accuracy; Nebula starts with 10 Amp Charges); Asgardian Hunt (Thor (Ragnarok): Proxima gains Combo Shield below 50 hits; Thor Ragnarok Boon of the Gods requires 10 fewer hits / 5 fewer when struck); Special Assist (Corvus Glaive: Proxima Ultimate Mission Combo Meter requirement drops to 75 hits); Infinity Enemies (Doctor Strange, Scarlet Witch (Classic), Vision (Age of Ultron), Hulk (Ragnarok): +7% Attack Rating). Incoming: Ægon, Corvus Glaive, Cull Obsidian, Ebony Maw, Hulkbuster, M'Baku, Okoye.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Proxima_Midnight"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Venom",
+  "class": "Cosmic",
+  "tags": [
+    "#Defensive: Tank",
+    "#Villain",
+    "#Symbiote",
+    "#Chronos Corps",
+    "#Size: XL"
+  ],
+  "immunities": [],
+  "utility": [
+    "Constituent Lash: Each of the 3 strikes has a 55% chance to steal a Buff, Nullifying it, triggering a Genetic Memory Buff, and healing Venom for X Health.",
+    "Constituent Carnage: Converts all Genetic Memory Buffs into Fury Buffs, each increasing Attack by X for 12 seconds.",
+    "Hide-And-Seek: Grants +5% damage during this attack for each Buff on Venom."
+  ],
+  "awakening": {
+    "summary": "Aggressive Symbiosis (Passive): Grants an additional Genetic Memory Buff at fight start plus a 34.95–100% (24.95–100% on 2–4★) chance to start with a third Buff; Genetic Memory Buffs gain 5.08–20% (5–18% on 2–4★) potency."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Arachnid Hunters (Vulture, Green Goblin: Venom +1 max Genetic Memory cap; Vulture Crit Resistance = Armor during Opponent Specials; Green Goblin +1% Attack per Madness/Cunning); Symbiote Progenitor (Venom: #Symbiotes +4% Attack & Health); Enemies (She-Hulk, Carnage: +155 Crit Rating); Family (Agent Venom, Venompool, Spider-Man (Symbiote): +6% Health); Nemesis (Spider-Man (Classic), Spider-Man (Miles Morales): +6% Attack); Rivals (Doctor Octopus, Electro: +115 Crit Damage Rating); Teammates (Joe Fixit: +5% Perfect Block Chance). Incoming: Agent Venom, Anti-Venom, Black Cat, Bullseye, Carnage, Darkhawk, Electro, Guillotine, King Groot, Knull, Mister Negative, Morbius, Red Goblin, Sandman, Scorpion, Scream, Spider-Gwen, Spider-Man (Miles Morales), Spider-Man 2099, Spider-Slayer (J. Jonah Jameson), Summoned Symbiote, Symbiote Supreme, The Maker, Venom the Duck, Venompool, Viv Vision, Vulture.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Venom"
+}

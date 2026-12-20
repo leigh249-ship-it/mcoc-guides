@@ -1,0 +1,26 @@
+{
+  "name": "Mister Sinister",
+  "class": "Mutant",
+  "tags": [
+    "#Control: Denial",
+    "#Villain",
+    "#Psychic Shielding",
+    "#Size: L"
+  ],
+  "immunities": [
+    "Immune to Taunt and Reversed Controls",
+    "Bleed Resistance reduces incoming Bleed potency by 100%",
+    "Regeneration Rate cannot be reduced"
+  ],
+  "utility": [
+    "Special 1 (Genetic Disruption): Transfers all Damaging Debuffs on Sinister to non-#Robot opponents as 6s Degeneration Debuffs (even if Blocked/avoided); self-inflicts non-stacking 0-potency Bleed for 20s.",
+    "Special 2 (Genetic Negation): 100% chance for 6s Concussion (-100% Ability Accuracy, even if Blocked/avoided) and 2.5s Stun.",
+    "Special 3 (Genetic Extraction): 100% chance for 12s Concussion (-100% Ability Accuracy) and 3s Power Steal Debuff (20% Max Power)."
+  ],
+  "awakening": {
+    "summary": "Engineered Perfection (Persistent Charge): Defeating an Opponent extracts genetic code for a permanent quest Passive by Class (max 3 each, 10 total) plus starts each fight with 3 random non-persistent effects — Mutant: +10–30% (+5.01–30% on 2–4★) Prowess; Skill: +X Precision; Science: +5–20% (+4.95–20% on 2–4★) Regen Rate; Mystic: +5–20% (+4.95–20% on 2–4★) Combat Power Rate; Cosmic: +X Fury."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Genetic Masterpiece (Cable: Mutants start with random +25% passive Attack, Power Rate, or Armor); Mutant Dominion (Magneto, Magneto (House of X): Mutants +20% Passive Fury at Class Disadvantage); Blood Lines (Cyclops (New Xavier School), Cyclops (Blue Team), Phoenix: Sinister/Cyclops NXS/Phoenix +20% Crit Rating & True Strike during Specials; Cyclops BT Beams +20% Crit Penetration); Masterminds (M.O.D.O.K., Kingpin, Ultron: 6s Power Lock when Opponent uses Special). Incoming: Apocalypse, Arnim Zola, Colossus, Count Nefaria, Gambit, Havok, Kingpin, Lizard, Madelyne Pryor, Sauron, Storm, Stryfe, The Leader.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Mister_Sinister"
+}

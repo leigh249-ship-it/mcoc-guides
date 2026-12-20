@@ -1,0 +1,24 @@
+{
+  "name": "Sentry",
+  "class": "Science",
+  "tags": [
+    "#Offensive: Burst",
+    "#Hero",
+    "#Size: M",
+    "#10 Year Challenge"
+  ],
+  "immunities": [
+    "Always Active: Immune to all Nullify, Fateseal, and Incinerate effects"
+  ],
+  "utility": [
+    "Special 1 (Light Blast): On activation, inflict a non-stacking Halt Debuff for 20 seconds (prevents Unstoppable benefits).",
+    "Special 2 (Soaring Strike): On activation, gains 1 personal Fury Passive for each Debuff on Opponent (max 10).",
+    "Special 3 (Channel the Void): Instead of Solar Energy, gains a Regeneration Buff for each Buff converted into a Passive, healing +X (23.5 / 62.45 / 156.6 / 313.98 / 535.76 / 1360.82) over 15s (max 20)."
+  ],
+  "awakening": {
+    "summary": "Molecular Reformation - Passive: When struck by a basic attack, gain an Indestructible Passive for 2s (Cooldown: 89.7 - 60.15s [2-4 Star] / 89.7 - 29.7s [5-7 Star]). Entering a Solar Form with >20 Solar Energy pauses personal Debuffs for X seconds (0.1 - 0.3s / 0.1 - 0.5s) per Solar Energy over 20."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Other Half (Void); Friends - Level 3 (Black Widow, Vision, Hawkeye, Captain America); Rivals - Level 3 (Hulk). Incoming: Friends - Level 3 (Ægon); Dark Avengers - Level 3 (Bullseye); Great Guys (Gladiator); One Way or Another (Invisible Woman); Darkness Inside You (Knull); Shared Knowledge – Robotics (Mister Fantastic); Persistent Force (The Champion); Engulfed by the Void (Void); …Time We Changed Too (Vulture).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Sentry"
+}

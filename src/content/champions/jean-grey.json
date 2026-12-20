@@ -1,0 +1,25 @@
+{
+  "name": "Jean Grey",
+  "class": "Mutant",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Defensive: Utility",
+    "#Hero",
+    "#Psychic Shielding",
+    "#Size: S"
+  ],
+  "immunities": [
+    "Full Immunity to Reversed Controls (Omega Level Telepathy)"
+  ],
+  "utility": [
+    "Id Rend: First hit Purifies all Neuroshock & non-Damaging Debuffs off Opponent and consumes all Psionic Charges, inflicting a personal Neuroshock Passive for each; final hit inflicts 2–4 additional Neuroshock Passives (all Specials pause personal Neuroshock/Daunted/Delirium and inflict 2s 30% Delirium Passive after first hit at 100% as Attacker / 50% as Defender).",
+    "Corpus Fragmenta: On activation, inflicts non-stacking 20s 35% Daunted Passive; each hit deals X burst Energy Damage per Neuroshock on Opponent and per Psionic Charge on Jean; final hit consumes 50% of Psionic Charges (rounded down).",
+    "Ego Storm: Adds flat +100% strength to Force Field (or reactivates it at full strength), then inflicts a personal Neuroshock Passive for every 20% of Force Field's remaining strength."
+  ],
+  "awakening": {
+    "summary": "Limitless Potential (Always Active): While Force Field is active, Parry inflicts a 1.5s Stun Passive (Skill Champions cannot reduce its Ability Accuracy); retains 1 Uncanny Passive after SP1; personal Neuroshock Passive duration increased by +2–8.03s (+2–6.02s on 2–4★)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "From the Ashes… (Phoenix, Dark Phoenix: Incinerate Damage does not reduce Jean's Force Field; all Champions +10% Special Damage); Star-Crossed (Cyclops (Blue Team): Jean +2 Psionic Charges when activating Special vs Dashing Opponent; Cyclops starts with 50% Uncanny Buff); Mentor (Professor X: Jean personal Delirium +20% flat potency; Professor X Falter can trigger vs Specials while charging Heavy, +10s CD); The Fire Within (Purgatory: Jean crossing Power Bar grants 10s +750 Bulwark Passive; Purgatory starts quest with Mutant Cross-Fight Class Soul); Sisters (Storm: Jean Heavy first hit pauses personal Daunted 5s; Storm Special/Striker during Heavy pauses Prowess 10s). Incoming: Count Nefaria, Cyclops (Blue Team), Dark Phoenix, Gentle, Madelyne Pryor, Phoenix.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Jean_Grey"
+}

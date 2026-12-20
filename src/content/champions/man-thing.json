@@ -1,0 +1,27 @@
+{
+  "name": "Man-Thing",
+  "class": "Mystic",
+  "tags": [
+    "#Defensive: Tank",
+    "#Hero",
+    "#Thunderbolts",
+    "#Legion of Monsters",
+    "#Size: L",
+    "#Midnight Sons"
+  ],
+  "immunities": [
+    "Made of Mush - Passive: Immune to Armor Break, Armor Shatter, and Bleed effects",
+    "prevents Critical Hits from dealing bonus Damage"
+  ],
+  "utility": [
+    "Special 1 (Armed and Dangerous): On activation and each contact hit (2 hits), 100% chance to place 15s Toxic Pustule Buff on opponent (total 3 Pustules).",
+    "Special 2 (Toxic Burst): On activation places 15s Toxic Pustule Buff; 100% chance to Nullify up to 2 Buffs per hit (3 hits = up to 6 Nullifies; Nullified Pustules burst into Poison and Armor Break).",
+    "Special 3 (Evil's Bane): 100% chance for 30s Fury Buff (+X Attack based on Agitation: 132.8 - 7665.6), 20s Poison Debuff (244.85 - 14133.45 damage, -30% Regen), and places 2 Toxic Pustule Buffs for 15s (plus 1 on activation)."
+  ],
+  "awakening": {
+    "summary": "Strength of the Swamp - Special Attacks: At >=50% Health, 100% chance for 10s Fury Buff (+X Attack: 20.76-41.5 to 1197.91-2874.6). Below 50% Health, 100% chance for 10s Regeneration Buff (72.46-115.92 to 4294.17-7728.93 Health)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Misunderstood Monsters (King Groot); Fearsome Four (She-Hulk, Howard the Duck); Bane of Evil (Ghost Rider); Things (Thing). Incoming: Fairest of them All (Abomination (Immortal)); Shining, Shimmering Splendor (Attuma); Goo Platoon (Baron Zemo); Cosmic Bane of Evil (Cosmic Ghost Rider); Teammates - Level 3 (Howard the Duck); Mean Greens (Lizard); Monster Mash (Mole Man); Tormented Souls (Morbius); There Goes the Multiverse (Psycho-Man); Just Hair and Things (Sasquatch); Greasy Swamp Boys (Toad); United By Chance (Werewolf By Night); Big Game Monsters (Werewolf By Night).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Man-Thing"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Terrax",
+  "class": "Cosmic",
+  "tags": [
+    "#Control: Counter",
+    "#Villain",
+    "#Size: L",
+    "#Cabal"
+  ],
+  "immunities": [
+    "Shock and Bleed immune",
+    "immune to Power Drain, Power Steal, Power Burn, Power Lock, and Enervate from #Metal Champions"
+  ],
+  "utility": [
+    "Special 1 (Rock Torrent): Gains 20 Attack Charges if below 6 Power Cosmic (or 3 Indestructible Charges until Rock Field expires if at 6+ Power Cosmic); Rock Field after SP1 has flat +40% Armor Break chance.",
+    "Meteor Strike: Specials cost 100% less Power then drain Power Bar to 0 while Rock Field is active; last hit grants a Power Gain Buff generating 40% Max Power over 12 seconds (max 1).",
+    "Buried Alive: Inflicts a 2-second Stun Debuff and an Armor Break Debuff (-X Armor Rating for 25s, max 1)."
+  ],
+  "awakening": {
+    "summary": "Galactus' Favor (Passive): If Terrax has <1 Power Cosmic at fight start, gains 2; starts each fight with Rock Field active and 33.03–66% (33.08–66% on 2–4★) of Max Power."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Heralds of Galactus (Silver Surfer, Air-Walker, Cosmic Ghost Rider: Terrax gains +1 Indestructible Charge Buff when Rock Field starts); Death & Resurrection (Phoenix: Terrax Well-Timed Blocks +3% Power Bar; Phoenix +50% Rite of the Phoenix Buff duration); Elders' Game (Red Hulk, Mordo: Terrax +15% Armor Break chance in Rock Field; Red Hulk Heavy consumes Heat Charge for 50% Armor Break 8s; Mordo Heavy-charge Evade 25s cooldown); Prisoner (Annihilus: Terrax +15% Attack Rating; Annihilus Fury Buffs +1s). Incoming: Air-Walker, Cosmic Ghost Rider, Dust, Galan, Mole Man, Silver Surfer, The Hood, The Overseer, The Serpent.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Terrax"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Symbioid (Cosmic)",
+  "class": "Cosmic",
+  "tags": [
+    "#Size: L",
+    "#Villain",
+    "#Symbiote",
+    "#Recruit"
+  ],
+  "immunities": [
+    "Symbioid Mutation Passive can grant indefinite +X Physical Resistance (max 3 stacks"
+  ],
+  "utility": [
+    "Command the Earth — Shared Special Attacks effect: 10% chance to grant an 8s +X Fury Buff.",
+    "Uprising Blade — Shares the Special Attacks effect listed for SP1."
+  ],
+  "awakening": {
+    "summary": "Symbiosis (Passive) — Shortens Symbioid Mutation Passive duration by 1–2.15s and increases Symbiosis Passive potency by 5%–15.35%."
+  },
+  "notableSynergies": [],
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Symbioid_(Cosmic)"
+}

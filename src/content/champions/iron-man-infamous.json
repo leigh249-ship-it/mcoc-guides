@@ -1,0 +1,28 @@
+{
+  "name": "Iron Man (Infamous)",
+  "class": "Tech",
+  "tags": [
+    "#Control: Denial",
+    "#Defensive: Tank",
+    "#Defensive: Guard",
+    "#Hero",
+    "#Metal",
+    "#Size: M",
+    "#Stark Tech"
+  ],
+  "immunities": [
+    "Shock and Incinerate immune while personal Armor Up Buff is active (starts fight with indefinite Armor Up, restores after 12s if lost)",
+    "Passively Unstoppable and Stun Immune vs last hit of incoming SP1, SP2, and Heavy Attacks"
+  ],
+  "utility": [
+    "Special 1 (Zero-Point Barrage): Enters Aura of Iron for 8s on activation (replaces personal Shocks with instant Energy Power Burn); if already active, passively Special Locks opponent for remaining Aura duration.",
+    "Special 2 (Aerial Uni-Bombardment): After first hit, gains +X Attack per filled enemy Power bar; each beam hit inflicts 5s Shock (replaced by instant Energy Power Burn during Aura of Iron).",
+    "Special 3 (Wrath of von Doom): Enters Aura of Iron for 24s (cannot end early) and gains +X Critical Rating per filled enemy Power bar until Aura expires."
+  ],
+  "awakening": {
+    "summary": "Arcane Overload (Passive): Once per fight below 15% Health, gains a Regeneration Buff healing 5–35% Max Health over 10 seconds while passively Special Locking the Opponent; while Aura of Iron is active, Opponent suffers -100% flat Unblockable Ability Accuracy; while personal Armor Up Buff is active, gains +X Block Proficiency and Energy Resistance."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "I Know How They Think (Iron Man (Infamous): +460 Crit Damage Rating vs #Villains per KO'd teammate); Atonement (Doctor Doom: #Hero +8% Attack; #Robot +20% AA); The Iron Mantle (Iron Man (Infinity War), War Machine, Civil Warrior, Iron Patriot: team Armor Up potency +10% per Synergy Champion); Trust Issues (Thing, Human Torch, Mister Fantastic: Infamous Iron Man +4900 Crit Rating at 2+ Opponent Power Bars; Thing extra Fury when Rock Stacks removed; Torch +100% flat Incinerate chance when struck; Mister Fantastic 15s Soul Imprisonment at start); Doctor Despots (Doctor Strange: Infamous Iron Man +50% Cowardice potency; Doctor Strange +40% Attack on SP1); Contingency Protocols (Peni Parker: prevented Shock/Incinerate inflicts the other); Rotted Souls (Mephisto: Infamous Iron Man immunity deals 200% Energy burst, -20% per trigger; Mephisto 2x Soul Imprisonment duration). Incoming: Ironheart, Shuri.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Iron_Man_(Infamous)"
+}

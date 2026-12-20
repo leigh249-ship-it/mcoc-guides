@@ -1,0 +1,21 @@
+{
+  "name": "Tigra",
+  "class": "Mystic",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Hero",
+    "#Size: S"
+  ],
+  "immunities": [],
+  "utility": [
+    "Claws and Effect: Alternates triggering Primal Sense and Huntress Sense for 14 seconds (paused while Opponent is Neutralized). Primal Sense deals up to X burst Physical Damage on Rupture (+100% during Specials); Huntress Sense gives 10% Miss chance on non-contact Special hits and 10% Power bar on Rupture or Miss. (Unblockable Special hits when Opponent is far away inflict 8s Rupture.)",
+    "Crouching Tiger: Each hit has a 10% chance (+10% flat per damaging Debuff on Opponent) to inflict Rupture dealing X Physical Damage over 4 seconds.",
+    "Prey for Mercy: Gains both Primal Sense and Huntress Sense for 14 seconds; inflicts a non-stacking indefinite Rupture dealing X Physical Damage every 0.5 seconds (removed and reapplied on each Unblockable strike)."
+  ],
+  "awakening": {
+    "summary": "Warrior Spirit (Passive): Starts each fight with Primal Sense and Huntress Sense active for 3-9s."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "West Coast Avengers (Hawkeye, War Machine: Tigra -80% Opponent Purify AA for 0.25s after hit; War Machine +30% flat Armor Up AA/potency & +30% Special Attack per Armor Up up to 300%; Hawkeye Bleeds become Poison); Feline Possession (Black Panther, Black Panther (Civil War): Tigra Nullifies Unstoppable during Rupture; Black Panther +1 Cruelty per hit; BPCW SP1 +2 Cleanse); Entrée (Vulture, Howard the Duck: Tigra +50% Heavy Attack vs #Small; Vulture Raptor Strike pauses Siphon/Thermal Feedback 5s; Howard +20 max Fury); Big Game Hunters (Elsa Bloodstone: Tigra +25% Rupture duration vs #Large/#XL; Elsa +4s Enhanced Munitions & blocks True Strike/Accuracy on quest boss); Romance (Luke Cage, Iron Man, Moon Knight: +5% Combat Power Rate). Incoming: America Chavez, Dragon Man, Jabari Panther, Kitty Pryde, Kraven, Mr. Knight, Nico Minoru, She-Hulk (Deathless), The Hood, Werewolf By Night, White Tiger.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Tigra"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Winter Soldier",
+  "class": "Skill",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Mercenary",
+    "#Metal",
+    "#Thunderbolts",
+    "#Size: M"
+  ],
+  "immunities": [],
+  "utility": [
+    "Special 1 (Deuces are Wild): 55% chance to inflict Bleed dealing X Direct Damage (164.35 / 435.1 / 1090.6 / 2185.95 / 3730.65) over 4 seconds (up to 2 Bleeds). Plus active Ammo effect (Armor Piercing / Incendiary / Hollow Point).",
+    "Special 2 (1945): 85% chance to inflict Bleed dealing X Direct Damage (198.95 / 526.7 / 1320.2 / 2646.15 / 4516.05) over 4 seconds. Plus active Ammo effect.",
+    "Special 3 (Fist of the Red Army): 100% chance to inflict Bleed dealing X Direct Damage (397.9 / 1053.4 / 2640.4 / 5292.3 / 9032.1) over 3.5 seconds. Plus active Ammo effect."
+  ],
+  "awakening": {
+    "summary": "EMP Upgrade - Critical Hits: Grants Critical Hits a 15% chance to Power Drain target for X% of max Power (13 - 25.01% [2-4 Star] / 13 - 27.97% [5-6 Star]), increasing with Critical Hit Damage."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Friends - Level 3 (Wolverine, Captain America (WWII)); Teammates - Level 3 (Captain America). Incoming: Tour Guide (Baron Zemo); Nemesis - Level 3 (Black Panther (Civil War)); Romance - Level 3 (Black Widow); White Wolf (Captain America (Sam Wilson)); Friends - Level 3 (Captain America, Captain America (WWII), Civil Warrior, Doctor Voodoo); Rivals - Level 3 (Crossbones, Falcon); Enhanced Soldiers - Level 3 (Killmonger); How much for the Arms? (Rocket Raccoon); Strike Force (Spider-Woman (Jessica Drew)); Thunderbolts (Taskmaster); Teammates - Level 3 (Vision (Aarkus), Wiccan); Skirmish Enhancement (War Machine); Enemies - Level 3 (War Machine).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Winter_Soldier"
+}

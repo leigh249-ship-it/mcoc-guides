@@ -1,0 +1,28 @@
+{
+  "name": "Luke Cage",
+  "class": "Science",
+  "tags": [
+    "#Defensive: Guard",
+    "#Mercenary",
+    "#Hero",
+    "#Defenders",
+    "#Thunderbolts",
+    "#Mighty Avengers",
+    "#Size: L"
+  ],
+  "immunities": [
+    "Bleed immune",
+    "reduces incoming non-contact Physical hit damage by 30%"
+  ],
+  "utility": [
+    "Beatdown: Each hit deals a burst of X Physical Damage; if personal Concussion is active, final hit inflicts a 2.5s Stun Debuff (-50% duration per repeat until next Concussion). (All Specials pause Exhaustion/Trauma.)",
+    "Power Man: Consumes up to 5 personal Exhaustion Debuffs to inflict a 25s Concussion Debuff (-15% AA per Debuff consumed); applies an additional Concussion vs Mystic Opponents if 5 Exhaustions were consumed.",
+    "Sweet Christmas: Inflicts a non-stacking 30s Trauma Debuff (+20% recent damage burst as Physical) and 4 Exhaustion Debuffs (-X Crit Damage Rating for 30s, max 4)."
+  ],
+  "awakening": {
+    "summary": "Tough it Out (When Attacked): Grants an Indestructible Passive for 1.5–4s (1.2–3s on 2–4★) when struck (60–35s cooldown; 65–40s on 2–4★); while not on cooldown, gains +X Block Proficiency."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Enemies (Rhino: +155 Crit Rating); Heroes for Hire (Iron Fist, Iron Fist (Immortal): +85 Block Proficiency & Physical Resistance); Teammates (Daredevil (Classic): +5% Perfect Block Chance); Thunderbolts (Juggernaut, Iron Patriot: -15% Special Damage). Incoming: Blue Marvel, Daredevil (Hell's Kitchen), Hit-Monkey, Howard the Duck, Iron Fist, Iron Fist (Immortal), Jessica Jones, Kingpin, Misty Knight, Moondragon, Photon, Punisher, Shang-Chi, She-Hulk, Silver Sable, Squirrel Girl, The Champion, Tigra, White Tiger.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Luke_Cage"
+}

@@ -20,8 +20,6 @@
     "Stun, 2.25 seconds (Special 2, while Crowd Excitement is 100)",
     "Face Me: Enraged while suffering a cowardly Passive damage-over-time effect, gaining Attack and instantly regenerating 70% of damage taken"
   ],
-  "suicideRating": "Neutral",
-  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder: Poison immunity helps, and his damage comes from SMASH Heavy Attacks rather than debuffs.",
   "awakening": {
     "summary": "Pollice Verso triggers once per fight when either fighter reaches 20% Health. A Thumbs Up regenerates Health over 10 seconds; a Thumbs Down gives bonus Attack for the rest of the fight."
   },

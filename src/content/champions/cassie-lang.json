@@ -1,0 +1,28 @@
+{
+  "name": "Cassie Lang",
+  "class": "Science",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Defensive: Utility",
+    "#Metal",
+    "#Hero",
+    "#Size: S",
+    "#Young Avengers"
+  ],
+  "immunities": [
+    "Pym Suit Technology – Always Active: Buff Immunity, Poison Immunity, Shock Immunity",
+    "Signature Ability (Pym Suit Upgrade): Power Steal Immunity",
+    "Special 3 (furious): +X Physical Resistance (1133.33 / 1233.33 / 1333.33 / 1400 / 1500 / 1833.33)"
+  ],
+  "utility": [
+    "Special 1 (The Lang Special): Final hit inflicts non-stacking 50% Taunt Debuff for 12s; during Special, Opponent's Combat Power Rate +300% while under 1.5 Bars of Power. As Defender, inflicts 12s Combo Detonation Debuff on activation (if Opponent fails to build 14 Combo before expiry, burst of X Direct Damage: 484.4 / 1282.4 / 3214.4 / 6442.8 / 10995.6 / 27924.4).",
+    "Special 2 (Growing Frustrations): Gains +X Attack Rating per Power Sting on Opponent (25.95 / 68.7 / 172.2 / 345.15 / 589.05 / 1495.95). If activated while personal Taunt is active, deals Guaranteed Critical Hits.",
+    "Special 3 (Pym Suit Overdrive): Inflicts 10s Crush Debuff. Once per fight, becomes furious and grows in size for rest of fight, gaining indefinite Fury Passive (+X Attack Rating: 69.2 / 183.2 / 459.2 / 920.4 / 1570.8 / 3989.2), +X Physical Resistance (1133.33 / 1233.33 / 1333.33 / 1400 / 1500 / 1833.33), and +20% personal Power Sting duration."
+  ],
+  "awakening": {
+    "summary": "Pym Suit Upgrade - Always Active: Grants Immunity to Power Steal. Power Stings stack limit increased by X (2-6 [2-4 Star] / 2-10 [5-7 Star], rounded down). Gains X% chance to Evade attacks (3.04-6.04% [2-4 Star] / 3.02-9.02% [5-7 Star]). On Evade, inflicts a 14s Power Sting Debuff dealing X Direct Damage if Opponent launches a Special (69.2 / 183.2 / 459.2 / 920.4 / 1570.8 / 3989.2)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: He's so Ugly, I love him! (Toad); One Bug Happy Family (Ant-Man, Wasp); How's the Weather down there? (Sentinel); Sick Kicks (America Chavez, Quicksilver, Viv Vision); Grow Big or Go Home (Hulk (Immortal), Mephisto, Apocalypse, Ms. Marvel (Kamala Khan), Groot); Teammates - Level 3 (Hulkling, Wiccan, Kang the Conqueror). Incoming: Young Avengers (Kate Bishop); Founder (Patriot); My Suit is Better (Superior Iron Man).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Cassie_Lang"
+}

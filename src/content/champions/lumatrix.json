@@ -1,0 +1,25 @@
+{
+  "name": "Lumatrix",
+  "class": "Skill",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Villain",
+    "#Eidol",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Always Active - Skilled Eidol Physiology: Immune to Bleed and Rupture effects",
+    "Stun Immune while Invisible or performing Special Attack 1"
+  ],
+  "utility": [
+    "Special 1 (Dimensional Cloak): On activation, gain 1 Cunning. Just before final hit, activate Invisibility (if already Invisible, also gain Unblockable Passive for 2s).",
+    "Special 2 (Spiral Bolt): On activation, gain 3 Cunning (as Defender, also gain Evade Charge paused until SP2 ends). First landed hit grants +X Fury Passive (2800.5 [6-Star] / 7113 [7-Star]) for 20s (+1 additional Fury if Unblockable, max 2).",
+    "Special 3 (Refracted Beam Cannon): On activation, gain 7 Cunning, activate Invisibility, and pause it for 10s (will not be removed by Heavy knockdown or Opponent Specials while paused)."
+  ],
+  "awakening": {
+    "summary": "The Shining Assassin - Always Active: When a non-Damaging Debuff expires naturally, Passively reduces incoming damage by 30% - 60%. Opponent's Instant Damaging effects have Ability Accuracy reduced by 20% - 45% (doubled when fighting Science Champions)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: The Virtue of Duty (Isophyne, Solvarch, Imperiosa); Suit of Lights (Rintrah); Clerics of Chaos (Symbiote Supreme); Contest Originals - Level 3 (Chee'ilth, Purgatory, Guillotine, Guillotine 2099, Morningstar); Mash-Up Monday - Level 3 (Ægon, Nightcrawler, Spiral, Nova). Incoming: Combined Genius of the Founders (Imperiosa); The Founder's Military Might (Isophyne); Hunger for the Stars (Solvarch).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Lumatrix"
+}

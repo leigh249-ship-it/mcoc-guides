@@ -1,0 +1,27 @@
+{
+  "name": "Goldpool",
+  "class": "Mutant",
+  "tags": [
+    "#Defensive: Utility",
+    "#Mercenary",
+    "#Devilishly Handsome",
+    "#1000% Awesome",
+    "#Size: M",
+    "#Canadian",
+    "#Trophy Champion"
+  ],
+  "immunities": [
+    "Incoming Bleed damage reduced by 20% (no full immunities)"
+  ],
+  "utility": [
+    "Special 1 (Golden Groin Punch): 65% chance to Stun for 2s (doubled vs Non-Robot Male Champions).",
+    "Special 2 (Sparkly Sword Attack): 100% chance to inflict 5.5s Bleed dealing X Direct Damage (311.85 / 826.65 / 2067.45 / 3983.1 / 6796.35 / 18298.5; scales with Prowess) and 25% chance to Stun 3s (100% on first use); completing post-attack dance grants 40s +100% Prowess (if interrupted, gains 25% Power).",
+    "Special 3 (Important Call): Refreshes Prowess and Regeneration Buffs; 100% chance to inflict 4.5s Bleed dealing X Direct Damage (510.3 / 1352.7 / 3383.1 / 6517.8 / 11121.3 / 29943; scales with Prowess)."
+  ],
+  "awakening": {
+    "summary": "Double Regen = Double Fun (Below 35% Max Health) - Once per fight gains 8s Regeneration recovering X Health (230.1 - 690.04 [2-Star] / 611.2 - 1832.91 [3-Star] / 1532.5 - 4595.78 [4-Star] / 2950.86 - 8859.43 [5-Star] / 5035.03 - 15116.78 [6-Star] / 14323.76 - 43004.53 [7-Star]); if suppressed by Skill Champion, retries after 2s."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Team Deadpool (Deadpool, Venompool, Deadpool (X-Force), Gwenpool); Annoyances! Assemble! (Agent Venom, Mordo); Broken Minds (Carnage, Void, Green Goblin); The Gold Standard (Goldpool). Incoming: Friends - Level 3 (Colossus); We Ain't No Punchline (Howard the Duck); Inspiration (Masacre); One Was Already Too Many (Negasonic Teenage Warhead); Restoration Kit (Nick Fury); Fourth Wall Crawler (Spider-Ham); 1. Start With Fresh Deadpool (Venompool); Trophy Case (Wolverine (Weapon X)).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Goldpool"
+}

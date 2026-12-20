@@ -1,0 +1,26 @@
+{
+  "name": "Phoenix",
+  "class": "Cosmic",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Hero",
+    "#Flying",
+    "#Rising Power",
+    "#Size: S",
+    "#X-Men"
+  ],
+  "immunities": [
+    "Phoenix Force: Immunity to Incinerate, Power Drain, Power Burn, Power Lock, Special Lock, and Heal Block"
+  ],
+  "utility": [
+    "Special 1 (Pyrokinetic Blast): On activation, gains +X Fury Buff (27.45 - 1583.85) plus 1 per 5 Incinerates on Opponent (max 9), lasting 3s (expire 1 at a time, paused below 3 Bars of Power). Special Echo: Gains Power Gain Buff (125% of a Bar of Power over 3s).",
+    "Special 2 (Cosmic Flame): Each hit grants 1 Phoenix Force Charge. Final hit activates Cosmic Flame Aura for 4s; after ending, Charges expire 75% slower until a new one is gained. Special Echo: When Cosmic Flame Aura expires naturally, reactivates 1 time.",
+    "Special 3 (Rite of the Phoenix): Once per fight, gains indefinite Rite of the Phoenix Charge (consumed on KO for 5s Immortality and 20% Max Health Regeneration). Consumes all personal Fury, Power Gain Buffs, and Phoenix Force Charges. Special Echo (Consume): Gains 10s Regeneration Buff healing 0.33% Max Health per Fury and Power Gain consumed."
+  ],
+  "awakening": {
+    "summary": "The Eternal Phoenix - Always Active: 50 - 100% chance to start each fight with an indefinite Rite of the Phoenix Charge. Each personal Fury Buff (up to 6) reduces Opponent's Auto Block Ability Accuracy by 20 - 35%. Starting a fight with exactly 60%, 40%, or 20% Max Health grants a Regeneration Buff healing 20 - 40% Max Health over 30s."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: ...We Are Reborn (Jean Grey); Friends - Level 3 (Storm); It's Complicated - Level 3 (Cyclops (Blue Team), Wolverine); Teammates - Level 3 (Beast, Nightcrawler, Gamora). Incoming: The High Ground (Air-Walker); Mutant Agenda - Level 3 (Archangel, Northstar); Frequent Kidnapper Miles (Attuma); Stole My Shtick (Baron Zemo); Family - Level 3 (Cable); Romance - Level 3 (Cyclops (Blue Team)); Like A Book (Dani Moonstar); Consumed by Flame (Dark Phoenix); Disco Inferno (Dazzler); Friends - Level 3 (Dust); Phoenix Force (Emma Frost); Enemies - Level 3 (Gladiator, Lady Deathstrike, Scarlet Witch (Classic)); From the Ashes… (Jean Grey); You're Tangling with the Wrong X-Men (Jubilee); Fire Cleanses (Kushala); Identity Crises (Madelyne Pryor); My Hellfire Club (Magneto); Blood Lines (Mister Sinister); Revivified Support Group (Negasonic Teenage Warhead); Drug L (Professor X); Family? - Level 3 (Stryfe); Death & Resurrection (Terrax).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Phoenix"
+}

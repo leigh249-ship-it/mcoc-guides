@@ -1,0 +1,23 @@
+{
+  "name": "Guillotine",
+  "class": "Mystic",
+  "tags": [
+    "#Control: Counter",
+    "#Hero",
+    "#Metal",
+    "#Size: S",
+    "#Carina's Challengers"
+  ],
+  "immunities": [],
+  "utility": [
+    "Special 1 (La Force d'Ancêtres): Final hit has 100% chance to inflict 10s Pain Link Debuff (Non-Physical damage taken by Guillotine is also inflicted on opponent as Physical Damage). Unshackled: Spend 10 Souls to apply an additional Pain Link Debuff on launch.",
+    "Special 2 (Coup De Massue): Final hit has 100% chance to inflict 10s Spectre Debuff (-200% Regeneration Rate). Unshackled: Spend 10 Souls to Pause Spectre for 10s on activation.",
+    "Special 3 (Coup De Grâce): 100% chance to inflict Degeneration Debuff (130.2 - 2963.8 direct damage over 3s), then consumes all Soul Charges to increase Degeneration duration by +3s per Soul spent."
+  ],
+  "awakening": {
+    "summary": "Cursed Aura - Always Active: Whenever Opponent is Immune to Guillotine's personal Bleed effects, 50 - 99.99% [2-4 Star] / 60 - 100% [5-6 Star] chance to inflict a matching Rupture Debuff (Physical Damage), granting 1 Soul Charge."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Friends - Level 3 (Black Panther, Black Panther (Civil War), Jabari Panther); Nemesis - Level 3 (Venom, Red Skull, Morningstar); Rivals - Level 3 (Magik, Guillotine 2099); Teammates - Level 3 (Captain America (WWII), Squirrel Girl); Contest Origins (Ægon, Venompool, Venom the Duck, Chee'ilth). Incoming: Friends - Level 3 (Captain America (WWII)); Teammates - Level 3 (Civil Warrior, Magik); Enemies - Level 3 (Doctor Voodoo); Huntresses of the Contest (Gamora); Two Sides of the Coin (Guillotine (Deathless)); Deathless Enemies (Guillotine (Deathless)); Our Shared Curse (Guillotine 2099); Enchanted Blades (Heimdall); Contest Originals - Level 3 (Lumatrix); Masters of the Sword (Morningstar); Contest Teammates (Night Thrasher); Poor, Unfortunate Soul (Purgatory); Live and Die by the Sword (Ronin); Bull Targets (Stryfe).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Guillotine"
+}

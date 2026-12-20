@@ -1,0 +1,25 @@
+{
+  "name": "War Machine",
+  "class": "Tech",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Hero",
+    "#Metal",
+    "#Size: M",
+    "#Stark Tech"
+  ],
+  "immunities": [
+    "Support Pre-Fight grants 2 Cleanse Charges)"
+  ],
+  "utility": [
+    "Special 1 (Blast Barrage): Each shot has 100% chance to inflict Suppression Debuff (-10% Combat Power Rate for 10s, applies on Blocked hits, max 5) and Invalidates 1 Prowess per Suppression applied. Each shot has 60% chance (+60% per Armor Break) to inflict Rupture Debuff dealing X Physical Damage (103.8 / 274.8 / 688.8 / 1380.6 / 2356.2 / 5983.8) over 5.5s.",
+    "Special 2 (Shoulder Artillery): 100% chance to inflict an Armor Break Debuff, removing an Armor Up Buff and reducing Armor Rating by X (2550 / 2775 / 3000 / 3150 / 3375 / 4125) for 30s (max 2 stacks).",
+    "Special 3 (Heavy Ordnance): 100% chance to inflict a 3.5s Stun Debuff. Gains a Fury Passive (+X Attack Rating: 95.15 / 251.9 / 631.4 / 1265.55 / 2159.85 / 5485.15) for 30s, plus an additional Fury Passive per Armor Break on Opponent."
+  ],
+  "awakening": {
+    "summary": "Empty the Clip - When brought below 15% Max Health: Gains 12 Fury Passives (+X Attack Rating each: 7.27 - 23.29 [2-Star] / 19.24 - 61.66 [3-Star] / 48.22 - 154.56 [4-Star] / 103.55 - 366.88 [5-Star] / 176.72 - 626.14 [6-Star] / 448.79 - 1590.13 [7-Star], lost as War Machine lands attacks) and 12 Regeneration Passives (recovering X Health over 15s: 29.38 - 94.17 to 1537.73 - 5448.46 by tier, lost as struck)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Support Enhancement (Silver Surfer, Gamora, Heimdall); Fortify Enhancement (Hulkbuster, Guardian, Civil Warrior); Skirmish Enhancement (Falcon, Night Thrasher, Winter Soldier, Black Widow (Deadly Origin)); Friends - Level 3 (Iron Man, Superior Iron Man, Hulkbuster, Iron Man (Infinity War)); Enemies - Level 3 (Hawkeye, Captain America (Infinity War), Falcon, Ant-Man, Winter Soldier, Captain America); Teammates - Level 3 (Black Widow, Vision (Age of Ultron), Black Panther (Civil War), Vision, Spider-Man (Stark Enhanced), Spider-Man (Stealth Suit)). Incoming: Expectations (Captain America (Sam Wilson)); Enemies - Level 3 (Cull Obsidian, Falcon); Teammates - Level 3 (Iron Fist (Immortal), Iron Man, Misty Knight); The Iron Mantle (Iron Man (Infamous)); A.I. Upgrade (Iron Man (Infinity War)); Family - Level 3 (Silver Centurion); House of Iron (Sorcerer Supreme); West Coast Avengers (Tigra); …Time We Changed Too (Vulture).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/War_Machine"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Drax",
+  "class": "Cosmic",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Hero",
+    "#Guardians of the Galaxy",
+    "#Size: L"
+  ],
+  "immunities": [],
+  "utility": [
+    "Special 1 (Skull Crack): 100% chance to gain a Fury Buff for 8s granting +X Attack (55.5 / 147.3 / 347.7 / 739.2 / 1260.9) [shared Special Attacks effect; no additional S1-specific mechanical effect listed].",
+    "Special 2 (Twin Blades): 100% chance to gain 8s Fury Buff (+X Attack); 40% chance to inflict Bleed dealing X Direct Damage (296 / 785.6 / 1854.4 / 3942.4 / 6724.8) over 4s.",
+    "Special 3 (The Destroyer): 100% chance to gain 8s Fury Buff (+X Attack); 100% chance to inflict Bleed Debuff dealing X Direct Damage (407 / 1080.2 / 2549.8 / 5420.8 / 9246.6) over 5.5s."
+  ],
+  "awakening": {
+    "summary": "Enthrall - All Attacks: Fixed 12% chance to cumulatively increase Attack by X (18.5-86.51 [2-Star] / 49.1-229.6 [3-Star] / 115.9-541.96 [4-Star] / 295.68-1232.73 [5-Star] / 504.36-2102.74 [6-Star]) for 6s with each activation."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Yes! We Shall Guard the Galaxy Together! (Star-Lord, Gamora, Groot, Rocket Raccoon); Enemies - Level 3 (Ronan); Rivals - Level 3 (Gamora); Teammates - Level 3 (Agent Venom, Star-Lord). Incoming: Goldie (Adam Warlock); Possible Futures (Doctor Strange); The Deadliest Force in the Galaxy Just Got Deadlier (Gamora); Teammates - Level 3 (Gamora, Groot, Rocket Raccoon, Star-Lord); We Are Groot! (Groot); Deathless Nemesis (King Groot (Deathless)); This One Won't Let Anything Go Over Your Head! (Mantis); Beach Bods (Namor); Nemesis - Level 3 (Nebula); Phalanx Feud (Nova); Me and These Idiots are Gonna Obliterate You! (Rocket Raccoon); We're the Flarking Guardians of the Galaxy! (Star-Lord); Enemies - Level 3 (The Champion); Do You Even Lift? (Titania).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Drax"
+}

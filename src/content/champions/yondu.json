@@ -1,0 +1,23 @@
+{
+  "name": "Yondu",
+  "class": "Tech",
+  "tags": [
+    "#Defensive: Utility",
+    "#Mercenary",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Immune to incoming Concussion Debuffs vs Mutant Champions (Yondu's Fin)"
+  ],
+  "utility": [
+    "Special 1 (Quick Draw): On activation inflicts non-stacking 10s 60% Stifle Debuff; final hit inflicts 20s Heal Block Debuff (30s if opponent has Regeneration).",
+    "Special 2 (A Little Help From My Friends): Gains +X Block Penetration (up to 916.67); on activation gains 24s Fury Passive (+1 extra Fury per Special opponent has used, max 8).",
+    "Special 3 (Yaka Attacka): 100% chance for 20s Precision Buff (up to 916.67) and indefinite non-stacking Passive Special Concussion (-100% Ability Accuracy during opponent's next Special)."
+  ],
+  "awakening": {
+    "summary": "Centaurian Archery (Passive): For each Debuff on Opponent, inflicts a 15.47–40% (15–30.01% on 2–4★) Weakness Debuff when they activate a Special Attack, reducing their Attack Rating for 5 seconds."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Friends (Rocket Raccoon: +130 Armor Rating); Enemies (Ronan: +155 Crit Rating); It Ain't Easy (Beast, Nightcrawler: +400 Block Penetration); Rivals (Star-Lord: +115 Crit Damage Rating). Incoming: Crossbones, Mantis, Rocket Raccoon, Sentinel, Titania, Yellowjacket.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Yondu"
+}

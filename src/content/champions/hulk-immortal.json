@@ -1,0 +1,27 @@
+{
+  "name": "Hulk (Immortal)",
+  "class": "Science",
+  "tags": [
+    "#Defensive: Tank",
+    "#Offensive: Raw Damage",
+    "#Hero",
+    "#Gamma",
+    "#Size: XL",
+    "#Carina's Challengers"
+  ],
+  "immunities": [
+    "Gamma Mutate - Always Active: Full Immunity to Poison",
+    "Regeneration Rate cannot be decreased or increased by outside sources"
+  ],
+  "utility": [
+    "Special 1 (Rampage): Last hit has 60% chance to inflict a 1.75s Stun Debuff (first hit applies a RAGE stack).",
+    "Special 2 (Shoulder Bash): First and last hits apply a RAGE stack. Last hit has 100% chance to inflict a 3s Stun Debuff. Inflicts a 15s Suppression Debuff per RAGE stack (-5% Combat Power Rate each, max 14 stacks).",
+    "Special 3 (Devil Incarnate): Adds a flat 15% strength to Gamma Radiation. Inflicts a 25% Petrify Debuff for 20s."
+  ],
+  "awakening": {
+    "summary": "The Green Door - Passive: Gains benefits above Gamma Radiation thresholds: 25%: Basic Attacks have X% chance to inflict 0.75s Stun Debuff (2.02-4% [2-4 Star] / 2.02-5% [5-7 Star]). 50%: When Opponent is Stun Immune or Stun expires, inflicts 4s Weakness Debuff (-X% Attack Rating: 25.06-40% [2-4 Star] / 25.03-45% [5-7 Star]). 75%: Inflicts indefinite Petrify Debuff of X% Potency (27.86-70% [2-4 Star] / 27.08-75% [5-7 Star])."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Alpha Flight Space Station (Ms. Marvel, Captain Marvel (Classic)); Gamma Mutates (She-Hulk, Abomination (Immortal), Sasquatch); Extreme Measures (Hulkbuster, Thor, Captain America, Black Panther); Hell and Back (Mephisto, Dormammu). Incoming: Enemies - Level 3 (Abomination (Immortal), King Groot); The Green Door (Absorbing Man); Grow Big or Go Home (Cassie Lang); If You Don't Talk, You Won't Know Them (Chee'ilth); Stayin' Alive (Dazzler); Friends - Level 3 (Hawkeye); Incredible Substitute (Hercules); Banner Horde (Joe Fixit); Rage On (Mangog); Many As One (Purgatory); Bestowed by the One Below All (The Leader); Identity Disorder (The Overseer); Friend From Work (Thor (Ragnarok)); 8. Munch Stunning Food (Venompool).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Hulk_(Immortal)"
+}

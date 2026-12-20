@@ -1,0 +1,24 @@
+{
+  "name": "Nightcrawler",
+  "class": "Mutant",
+  "tags": [
+    "#Defensive: Utility",
+    "#Hero",
+    "#X-Men",
+    "#Size: M"
+  ],
+  "immunities": [
+    "while Dodging back, cannot be struck by attacks)"
+  ],
+  "utility": [
+    "Special 1 (Displacement Strikes): Neyaphem Mode: On activation, gain non-stacking Evasion Passive (+33% Evade chance for 10s). Swashbuckling Mode: Gain 10s 100% Prowess Passive.",
+    "Special 2 (Unglaublich Acrobatics): Neyaphem Mode: Reduce Opponent Block Proficiency by -X (1335.71 / 1453.57 / 1571.43 / 1650 / 1767.86 / 2160.71) during attack. Swashbuckling Mode: Inflict 15s Bleed Vulnerability (+50% incoming Bleed potency).",
+    "Special 3 (Bamf! Bamf! Bamf!): Inflict non-stacking Incinerate Passive dealing X Energy Damage (8.7 / 23.15 / 57.95 / 116.2 / 198.25 / 503.55) over 30s; while active, personal Bleed effects turn into Incinerates with same potency."
+  ],
+  "awakening": {
+    "summary": "Neyaphem Heritage - Always Active: Evade Chance can only be lowered by Tech Champions. Increases potency of instant Bleeds and Critical Damage Rating by X% (0.11 - 0.7% [2-4 Star] / 11 - 103.09% [5-7 Star]) of current Prowess potency."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Friends - Level 3 (Beast); Enemies - Level 3 (Juggernaut); Rivals - Level 3 (Wolverine (X-23)); Teammates - Level 3 (Cyclops (New Xavier School), Cyclops (Blue Team)). Incoming: The Most Dangerous Game (Arcade); Need a Hand? (Bastion); The Destiny Inside Me (Bastion); Mutant Agenda - Level 3 (Beast); Stength of Martyrs (Daredevil (Hell's Kitchen)); Welcome To Die! (Dazzler); Teammates - Level 3 (Gambit); Friends - Level 3 (Guardian); Old Teammates (Havok); Friends - Level 3 (Kitty Pryde); Mash-Up Monday - Level 3 (Lumatrix); Teammates - Level 3 (Phoenix); Meine Kleine Fee (Pixie); Time to get Infernal (Pixie); Gateway (Professor X); Family - Level 3 (Rogue); Live and Die by the Sword (Ronin); Mutant Pursuit (Sentinel); Onomatopotent (Spider-Man (Classic)); It Ain't Easy - Level 3 (Yondu).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Nightcrawler"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Wong",
+  "class": "Mystic",
+  "tags": [
+    "#Offensive: Burst",
+    "#Defensive: Utility",
+    "#Control: Denial",
+    "#Hero",
+    "#Size: M",
+    "#10 Year Challenge",
+    "#Midnight Sons"
+  ],
+  "immunities": [
+    "consumes 1 of each Spell to Purify Wither Debuff)"
+  ],
+  "utility": [
+    "Special 1 (Portal Punch): On activation, casts an Eldritch Spell associated with currently active Mandala (Orange: Bastion of Balthakk; Green: Absorption of Watoomb; Blue: Virtue of Valtorr).",
+    "Special 2 (Beam of the Octessence): +X Attack Rating (119.66 / 317.44 / 795.46 / 1594.64 / 2720.56 / 6910.52) per active Spell; last 2 hits deal Energy Damage. Unblockable if Unstoppable from Heavy charge. Refreshes all active Spells.",
+    "Special 3 (Dimensional Portal World Tour): Final hit applies Fate Seal Debuff for 3s (+1s per active Spell). Refreshes all active Spells (or casts one of each Spell if none active)."
+  ],
+  "awakening": {
+    "summary": "Mastery of the Mystic Arts - Always Active: Pre-Fight Mandala selection starts fight with enhanced 14-26s Spell (immune to Wither). Instantly Nullifies Indestructible and Immortality Buffs on non-Science opponents, dealing burst of X Energy Damage (38.6 / 102.4 / 256.6 / 514.4 / 877.6 / 2229.2)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: 177A Bleecker Street (Doctor Strange); Next In Line (Doctor Voodoo, Magik, Wiccan); That hurt, Emil (Abomination); Responsible Adults (Shang-Chi); When's the Wedding? (Iron Man (Infinity War)). Incoming: Shadows on the Road Ahead (Kushala); Too Many Sorcerers… (Mordo); Mustache Panache (Spider-Slayer (J. Jonah Jameson)); Now You're Punching with Portals (Spot).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Wong"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Wolverine",
+  "class": "Mutant",
+  "tags": [
+    "#Defensive: Utility",
+    "#Hero",
+    "#Metal",
+    "#X-Men",
+    "#New Avengers",
+    "#X-Force",
+    "#Size: M"
+  ],
+  "immunities": [],
+  "utility": [
+    "X-Slash: Delivers a signature slash with Adamantium claws (no additional Special 1-only mechanical effects listed on wiki beyond base kit Bleeds).",
+    "Primal Rage: Multi-hit claw assault (no additional Special 2-only mechanical effects listed on wiki beyond base kit Bleeds).",
+    "Kill-Frenzy: 100% chance to inflict a Bleed Debuff dealing X Direct Damage over 5 seconds."
+  ],
+  "awakening": {
+    "summary": "Cellular Regeneration (Passive): 8% chance when landing a hit or when struck to gain an additional Regeneration Buff restoring up to X Health based on current Power over 5 seconds."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Friends (Captain America, Captain America (WWII): +130 Armor Rating); Enemies (Magneto: +155 Crit Rating); Rivals (Cyclops (New Xavier School), Cyclops (Blue Team): +115 Crit Damage Rating). Incoming: Apocalypse, Arcade, Captain America (Infinity War), Captain America (WWII), Captain Marvel (Classic), Cassandra Nova, Colossus, Corvus Glaive, Cyclops (Blue Team), Cyclops (New Xavier School), Dark Phoenix, Dazzler, Deadpool, Domino, Dust, Elektra, Elsa Bloodstone, Franken-Castle, Gentle, Guardian, Havok, Hercules, Iron Fist, Joe Fixit, Jubilee, Kitty Pryde, Lady Deathstrike, Magneto, Magneto (House of X), Medusa, Mister Negative, Northstar, Old Man Logan, Omega Red, Onslaught, Phoenix, Pixie, Professor X, Punisher, Quicksilver, Sabretooth, Scarlet Witch, Silk, Silver Samurai, Spider-Man (Classic), Spiral, Storm (Pyramid X), Unstoppable Colossus, Winter Soldier, Wolverine (Weapon X), Wolverine (X-23).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Wolverine"
+}

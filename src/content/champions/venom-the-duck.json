@@ -1,0 +1,22 @@
+{
+  "name": "Venom the Duck",
+  "class": "Cosmic",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Villain",
+    "#Symbiote",
+    "#Size: XL"
+  ],
+  "immunities": [],
+  "utility": [
+    "Special 1 (Symbiotic Siphon): Each strike has 85% chance to siphon an additional X Health (10.74 / 28.56 / 71.58 / 149.58 / 255.24 / 648.24) as direct damage and feed it to Aberration (+10% charge).",
+    "Special 2 (Caustic Onslaught): 75% chance to apply Toxic Armor Buff to Opponent (+X Armor: 728.57 / 792.86 / 857.14 / 900 / 964.29 / 1178.57 for 15s); striking an Opponent with Toxic Armor deals up to +90% additional direct damage based on Opponent's Armor.",
+    "Special 3 (Ravenous Ambush): Does not lock Symbiote Buffs into RNA Bank, instead activates all Symbiote Buffs locked in the RNA Bank."
+  ],
+  "awakening": {
+    "summary": "Symbiosis Apotheosis - Passive: Grants Aberration effect X% charge at start of fight (5 - 25% [2-4 Star] / 5.1 - 25% [5-7 Star]); +X% siphon damage during SP1 (11 - 30% / 12 - 30%); Toxic Armor gains +X% duration (25 - 60% / 26 - 60%); X% Aberration charge gained after SP3 (5 - 20% / 6 - 20%)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing (Solo): Genetic Recode - Aggression (Carnage, Venompool); Genetic Recode - Survival (Agent Venom, Spider-Man (Symbiote)); Genetic Recode - Probability (Domino); Genetic Recode - Regenesis (Groot); Genetic Recode - Hive Mind (Venom); Genetic Recode - Bloodletting (Blade); Genetic Recode - Evolution (Howard the Duck); Genetic Recode - Barrier (Symbiote Supreme). Incoming: Fairest of them All (Abomination (Immortal)); Villains across the Cosmos (Galan); Contest Origins (Guillotine); Cosmic Forces of The Contest (Imperiosa); Giant Monstrosities (King Groot); Vessels of Darkness (Knull); Strange Beasts and Bizarre Machines (Peni Parker); What If? (Purgatory); Symbiote Consciousness (Red Goblin); I Answer With A Scream (Rivals) - Level 3 (Scream); Gwenom Rising (Spider-Gwen); From the Contest (Spider-Man (Supreme)); Cracks And Quacks (Summoned Symbiote); Supreme Symbiosis (Symbiote Supreme); 3. Blend in Symbiote (Venompool).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Venom_the_Duck"
+}

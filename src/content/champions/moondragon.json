@@ -1,0 +1,28 @@
+{
+  "name": "Moondragon",
+  "class": "Skill",
+  "tags": [
+    "#Offensive: Burst",
+    "#Defensive: Utility",
+    "#Hero",
+    "#Guardians of the Galaxy",
+    "#Size: M",
+    "#Psychic Shielding",
+    "#10 Year Challenge"
+  ],
+  "immunities": [
+    "Always Active: Immunity to Reversed Controls (Pre-Fight Presence of the Moondragon grants 3 Dragon of the Moon Charges for Reversed Controls Immunity)",
+    "reduces incoming Bleed, Power Sting, Degeneration, and Poison potency by 30% (+50% flat during Psionic Transcendence)"
+  ],
+  "utility": [
+    "Special 1 (Psionic Flow State): After final hit, gains 3 Psionic Charges and channels up to 6 more (stops if acting or struck). After final hit, incoming Basic Attacks Passively Miss for 3.1s.",
+    "Special 2 (Advancing Psionic Barrage): All hits deal X Energy Damage (66.4 / 176 / 441.2 / 884.4 / 1509.2 / 3832.8), multiplied by Critical Damage Multiplier. Psionic Transcendence is paused during this attack (full-screen beam when awakened).",
+    "Special 3 (The Dragon of the Moon's Flame): Inflicts 25s Incinerate Debuff (X Energy Damage: 381.8 / 1012 / 2536.9 / 5085.3 / 8677.9 / 22038.6), removing Perfect Block Chance and decreasing Block Proficiency by 50%. During Psionic Transcendence, inflicts Critical Incinerate Passive and pauses Psionic Transcendence while active."
+  ],
+  "awakening": {
+    "summary": "Disciple of the Shao-Lorn - While Psionic Transcendence is Active: Heavy Attacks gain X Critical Rating while under 1 Bar of Power (425-1699.74 [2-Star] to 687.5-4124.92 [7-Star]) and inflict indefinite Energy Vulnerability Debuff (or trigger Mind Blast when punishing a Special). Special Attacks are Passively Unblockable."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: In the Name of the Moon (Moon Knight, Dani Moonstar, Silk); Psycho-Mantis (Mantis); The Bald and the Beautiful (Gorr, Luke Cage, Kingpin, Vision (Aarkus)); Open Palm Technique (Iron Fist, Iron Fist (Immortal)). Incoming: Galactic Breakout (Beta Ray Bill); Rivals - Level 3 (Mr. Knight).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Moondragon"
+}

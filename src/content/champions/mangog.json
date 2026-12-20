@@ -1,0 +1,26 @@
+{
+  "name": "Mangog",
+  "class": "Mystic",
+  "tags": [
+    "#Offensive: Burst",
+    "#Control: Denial",
+    "#Rising Power",
+    "#Villain",
+    "#Size: XL"
+  ],
+  "immunities": [
+    "Always Active: Immune to Armor Break Debuffs and all Bleed effects",
+    "Enraged SP1: Energy Protection Buff grants full immunity to Shock, Incinerate, Coldsnap, and Frostbite for 15s (paused while Enraged)"
+  ],
+  "utility": [
+    "Special 1 (Flurry of Hate): On activation +2 Hatred (bypasses cooldown). 2nd and final hits inflict 14s Stagger Debuff. If Enraged, gains 15s Energy Protection Buff (Shock, Incinerate, Coldsnap, Frostbite immunity; paused while Enraged).",
+    "Special 2 (Energy Cannon): Each hit deals burst of X Energy Damage (88.2 - 5103.45). First hit Steals opponent's Power above nearest Full Bar (all Power if <1 Bar) and Mangog gains 100% of Power stolen. If Enraged, final hit inflicts 3s Stun (removed if struck).",
+    "Special 3 (Unstoppable Rage And Malice): Nullifies up to 10 Buffs; gains 5s Regeneration Buff (+66.18 - 3831.43 Base Health, +extra per Buff Nullified). If Enraged, inflicts 2s Stun Debuff."
+  ],
+  "awakening": {
+    "summary": "Empowered by Sin - Passive: When Stagger expires naturally, X% chance (10-20% [2-4 Star] / 10.03-25.01% [5-7 Star]) for +1 Hatred. While Unstoppable, Passively Regenerates X% (5-14.99% [2-4 Star] / 10.42-20% [5-7 Star]) of incoming hit damage instantly. +X Attack Rating and +X Critical Damage Rating per Hatred."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Amber Prison (Loki); Rage On (Kingpin, Hulk (Immortal), Wolverine (Weapon X)); Energy Absorbption (Bishop, Havok); Banished (Hulk, Black Widow, Captain America, Hawkeye, Iron Man); Fueled With Rage (Odin); Enemies - Level 3 (Angela, Hela, Loki); Nemesis - Level 3 (Thor, Heimdall, Thor (Jane Foster), Odin). Incoming: Crime and Punishment (Black Cat); Contemptuous Hatred (Crossbones); Twisted Arcanists (Diablo); Death to Valhalla (Gorr); Pure Hatred (Psycho-Man); Live and Die by the Horns (Rintrah).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Mangog"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Dark Phoenix",
+  "class": "Cosmic",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Villain",
+    "#Size: S",
+    "#Flying",
+    "#Psychic Shielding"
+  ],
+  "immunities": [
+    "Immune to Incinerate, Nova Flame, and Power Drain",
+    "Ability and Combat Power Rates cannot be reduced by more than 50%"
+  ],
+  "utility": [
+    "Special 1 (Concussive Blast): Gains 5s Unstoppable Buff (-5% duration per non-permanent Ember Charge as Attacker) and +3 Ember Charges; at 5+ Charges gains 5s Power Gain Buff (15% Max Power, max 2, +10% flat potency as Attacker); 3s post-Special channel inflicts Nova Flame.",
+    "Special 2 (Gusts of Flame): Inflicts Root Passive until after final hit and gains non-stacking 35s Fury Buff (+1328.1 [6-Star] / +3373.2 [7-Star] Attack, +30% flat potency per Ember Charge); 3s post-Special channel inflicts Nova Flame.",
+    "Special 3 (A Phoenix Unbound): Gains +3 permanent Ember Charges (max 9), inflicts indefinite Nova Flame Passive (110.68 [6-Star] / 281.1 [7-Star] Energy Damage/s, max 3), and gains 30s Power Gain Buff (100% Max Power); 3s post-Special channel inflicts Nova Flame."
+  ],
+  "awakening": {
+    "summary": "Ease into Darkness - Always Active: As Defender, gains Phoenix Rising Charge at 5+ Ember Charges; lowers Safeguard Health threshold at fight start by 10 - 60.02%; while Immortal, Specials are Passively Unblockable."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Consumed by Flame (Phoenix); ...We Rise (Jean Grey); Ancient Powers - Level 3 (Iron Fist, Iron Fist (Immortal)); Past Relations (Cyclops (Blue Team)); Teammates - Level 3 (Wolverine, Beast, Professor X, Storm). Incoming: Romance - Level 3 (Cyclops (Blue Team)); From the Ashes... (Jean Grey).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Dark_Phoenix"
+}

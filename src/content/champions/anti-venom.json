@@ -1,0 +1,23 @@
+{
+  "name": "Anti-Venom",
+  "class": "Science",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Size: L",
+    "#Symbiote"
+  ],
+  "immunities": [
+    "Always Active immunity to Incinerate and Poison"
+  ],
+  "utility": [
+    "Special 1 (Constituent Hammer): Gains 15s Accelerated Mutation Passive (extra Genetic Memory Debuff) and refreshes Evolved Mutation (if already active, hits deal burst Physical Damage); 1st hit inflicts 20s 40% Petrify Debuff.",
+    "Special 2 (Constituent Spear): On activation, gains 25s +X Fury Passive per Genetic Memory Debuff on opponent, then consumes all but the 2 most recent Genetic Memory Debuffs.",
+    "Special 3 (Purge): Inflicts 15s Rupture Debuff; gains non-stacking 25s Evolved Mutation Passive (+4 max Genetic Memory Debuffs, +25% Fury potency and duration)."
+  ],
+  "awakening": {
+    "summary": "Controlled Symbiosis (When Attacked): While Klyntar Debuff is active, struck/blocked non-Crits grant Passive Regeneration recovering 20.08–65% over 20s (15.15–51.59% over 25s on 2–4★) of hit damage taken (removed if Klyntar Debuff is Purified/Cleansed); each personal Debuff inflicts indefinite 2.5% Exacerbate Passive (max 10), increasing personal Debuff potency by +2.5% each."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Headache (Punisher); Counter Measures (Green Goblin); Maybe Later (Agent Venom); Time Travellers (Spider-Man 2099); Close Family (Venom, Carnage). Incoming: Lab Rats (Adam Warlock); Spawns (All Anti-Venomoids); Abyssal Hosts (Knull); 12 Inch Nails (Lady Deathstrike); Silence and Misery (Scream).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Anti-Venom"
+}

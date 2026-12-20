@@ -1,0 +1,22 @@
+{
+  "name": "Symbioid (Science)",
+  "class": "Science",
+  "tags": [
+    "#Size: XL",
+    "#Villain",
+    "#Symbiote",
+    "#Recruit"
+  ],
+  "immunities": [
+    "Symbioid Mutation Passive can grant indefinite +X Physical Resistance Symbiosis Passive (max 3)"
+  ],
+  "utility": [
+    "Magnitude 10: No additional mechanical effects listed on wiki.",
+    "Ultrasonic Clap: No additional mechanical effects listed on wiki."
+  ],
+  "awakening": {
+    "summary": "Symbiosis — Shortens Symbioid Mutation Passive duration by 1–2.15s and increases Symbiosis Passive potency by 5%–15.35%."
+  },
+  "notableSynergies": [],
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Symbioid_(Science)"
+}

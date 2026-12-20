@@ -1,0 +1,23 @@
+{
+  "name": "Spider-Man (Classic)",
+  "class": "Science",
+  "tags": [
+    "#Defensive: Utility",
+    "#Hero",
+    "#Spider-Verse Heroes",
+    "#New Avengers",
+    "#Size: S"
+  ],
+  "immunities": [],
+  "utility": [
+    "Special 1 (Web-Slinger): Each web-shooter attack applies 1 stack of Webbing (1+: 35% Debilitate; 2+: 50% Decelerate; 3+: 15% Suppression).",
+    "Special 2 (Swingin'): Inflicts a 3 second Stun Debuff. While Stun is active, Opponent's Physical Resistance is lowered by X (728.57 / 792.86 / 857.14 / 900 / 964.29 / 1178.57) for each Taunt on them.",
+    "Special 3 (Thwip, Thwip, Pow!): Applies 5 stacks of Webbing."
+  ],
+  "awakening": {
+    "summary": "Spider-Sense - When Attacked: Grants X% chance (5 - 24.99% [2-4 Star] / 7 - 27.95% [5-7 Star]) to Evade attacks (does not trigger while Blocking unless Unblockable). Personal Taunt duration +0.1 - 4s, potency +0.05 - 2% flat. 4+ Webbing: Debuffs from Webbing can stack up to 2 times."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: You're Like Me! (Spider-Man (Symbiote), Spider-Man (Stark Enhanced), Spider-Man (Stealth Suit), Spider-Man (Supreme)); Holding Back This Whole Time (Doctor Octopus); Onomatopotent (Wolverine, Nightcrawler); Friendly Neighbourhood (Captain America, Wolverine, Hawkeye); Romance - Level 3 (Black Cat, Captain Marvel (Classic), Kitty Pryde). Incoming: Idol - Level 3 (Agent Venom, Spider-Man (Miles Morales)); Teammates - Level 3 (Ant-Man, Guardian, Spider-Ham); My Revenge (Arcade); Friends - Level 3 (Black Bolt, Captain America, Doctor Strange, Moon Knight); My Kitty Senses Are Purring (Black Cat); Nemesis - Level 3 (Carnage, Doctor Octopus, Red Goblin, Venom); Nemesis - Level 2 (Electro); Nemesis - Level 99 (Mysterio); Enemies - Level 3 (Ebony Maw, Iron Patriot, Jack O'Lantern, Onslaught, Rhino, Scorpion, Silver Samurai, Vulture); Seething Hatred (Green Goblin); Spider-Monkey (Hit-Monkey); Rivals - Level 3 (Iceman, Punisher); Alumni (Jessica Jones); Dinner Party (Kindred); Obsession (Kraven); Everyone Must Be Lizards! (Lizard); From Light To Dark (Mister Negative); Showing The Light (Prowler); The Way of the Spider (Shang-Chi); Wasps-Totem Corruption – I & My Ssservantszz (Shathra); Don't Mock the Shocker! (Shocker); Spider Dyad (Silk); Frenemies (Silver Sable); Romance - Level 3 (Spider-Gwen); Spider-Verse Veterans (Spider-Man 2099); Neighborhood Rivals (Spider-Slayer (J. Jonah Jameson)); Spider Cop (Spider-Woman (Jessica Drew)); Impetuous Youth (Spot); Spider-Guild (Storm (Pyramid X)); Ultimate Teammates (White Tiger).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Spider-Man_(Classic)"
+}

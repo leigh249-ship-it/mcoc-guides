@@ -1,0 +1,27 @@
+{
+  "name": "Howard the Duck",
+  "class": "Tech",
+  "tags": [
+    "#Control: Counter",
+    "#Hero",
+    "#Metal",
+    "#Defenders",
+    "#Size: L",
+    "#Carina's Challengers"
+  ],
+  "immunities": [
+    "Always Active: Bulky ISO-Loader suit provides Immunity to Bleed effects",
+    "Signature Ability (with Class Advantage): Critical Resistance equal to X% of Armor Rating (5-35% / 8-40%) and incoming Debuffs suffer -X duration (0.1-1s / 0.2-1.3s)"
+  ],
+  "utility": [
+    "Special 1 (Unarmed Attack): 100% chance to inflict 2 Heal Block Debuffs lasting 2.5s each. MASH! Inflict additional Heal Block Debuffs.",
+    "Special 2 (B.F.G Surprise): 80% chance to inflict a Suppression Debuff reducing Combat Power Rate by 10% for 4s. MASH! Additional hits can inflict additional Suppression Debuffs.",
+    "Special 3 (Junkyard Smackdown): 100% chance to inflict a 3s Stun Debuff. Perfect result in SP3 Mini Game turns this Stun into a 4s Passive."
+  ],
+  "awakening": {
+    "summary": "Quack-Fu - Always Active: With Class Advantage, gains Critical Resistance equal to X% of Armor Rating (5 - 35% [2-4 Star] / 8 - 40% [5-7 Star]), Base Ability Accuracy of 115%, and incoming Debuffs suffer -X second(s) duration (0.1 - 1s / 0.2 - 1.3s)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Friends - Level 3 (She-Hulk, Rocket Raccoon); Teammates - Level 3 (Ms. Marvel (Kamala Khan), Dragon Man, Man-Thing); Nemesis - Level 3 (M.O.D.O.K., Psycho-Man); We Ain't No Punchline (Gwenpool, Spider-Ham, Goldpool); New York Brawlers (Daredevil (Hell's Kitchen), Doctor Strange, Luke Cage, Spider-Man (Stealth Suit)); Not So Uncanny (Gambit, Bishop, Storm (Pyramid X), Platinumpool). Incoming: Anthropomorphism (Beta Ray Bill); Friends - Level 3 (Gwenpool); Get Out Of My Dimension! (Isophyne); Fearsome Four (Man-Thing); Strange Beasts and Bizarre Machines (Peni Parker); I Disagree with the Implication (Spider-Slayer (J. Jonah Jameson)); Piloted (The Destroyer); Entrée (Tigra); Genetic Recode – Evolution (Venom the Duck).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Howard_the_Duck"
+}

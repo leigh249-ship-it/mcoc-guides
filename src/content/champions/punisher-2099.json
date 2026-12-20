@@ -1,0 +1,24 @@
+{
+  "name": "Punisher 2099",
+  "class": "Tech",
+  "tags": [
+    "#Control: Denial",
+    "#Metal",
+    "#Villain",
+    "#Size: M",
+    "#Hydra",
+    "#Cabal"
+  ],
+  "immunities": [],
+  "utility": [
+    "Special 1 (Excessive Force): Switches Nano-Tech Battery into Overcharge mode, gaining 20% charge over 10 seconds.",
+    "Special 2 (Crowd Control): Drains 15% Battery for Auto-Targeting (cannot trigger Passive Evade, +X Critical Rating: 1133.33 / 1233.33 / 1333.33 / 1400 / 1500 / 1833.33). Grenade Launcher: 100% chance to inflict a stacking Armor Break Debuff removing an Armor Up and reducing Armor Rating by X (2550 / 2775 / 3000 / 3150 / 3375 / 4125) for 15 seconds (expends 10% Battery if available to double duration).",
+    "Special 3 (Final Deletion): Drains 40% Battery to inflict a Disintegration Debuff causing X Direct Damage (402.6 / 1067 / 2675.2 / 5361.4 / 9147.6 / 23229.8) over 20 seconds; while active, Opponent's Combat Power Rate is reduced by 90%."
+  ],
+  "awakening": {
+    "summary": "Retribution 2099 - Passive: Starts each fight with additional X% Nano-Tech Battery charge (20% [2-4 Star] / 25% [5-7 Star]). When Opponent hits 3 Power Bars, 40% Battery is drained to drain X Bars of Power (0.5 [2-4 Star] / 0.6 [5-7 Star]) and inflict a Power Lock Debuff for X seconds (3 - 10s [2-4 Star] / 2.91 - 10s [5-7 Star])."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Teammates - Level 3 (Doctor Doom); Nemesis - Level 3 (Guillotine 2099); Believer (Thor); Cross Training (Punisher); Loyal Minister (Captain America, Captain America (Infinity War), Captain America (WWII)). Incoming: Two More Shall Take Its Place (Arnim Zola); Punishments of Infinite Variety (Cosmic Ghost Rider); Hydra Recruiters (Crossbones); Enemies - Level 3 (Dragon Man, Guillotine 2099, Spider-Man 2099); Castles And Gallows (Family) (Franken-Castle); Covert Insight (Iron Man (Infinity War)); Extreme Conditions Kit (Nick Fury); Hail Hydra! (Red Skull).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Punisher_2099"
+}

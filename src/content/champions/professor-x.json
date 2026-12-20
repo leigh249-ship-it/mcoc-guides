@@ -1,0 +1,27 @@
+{
+  "name": "Professor X",
+  "class": "Mutant",
+  "tags": [
+    "#Offensive: Burst",
+    "#Control: Denial",
+    "#Hero",
+    "#Psychic Shielding",
+    "#Brotherhood of Mutants",
+    "#X-Men",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Immune to Reversed Controls (Inverted Controls Immunity)"
+  ],
+  "utility": [
+    "Psychic Grasp: On activation, gains 25 Channeling Charges.",
+    "Psi-Blades: Last 3 hits deal a burst of X Energy Damage (scales with Special Attack Damage).",
+    "Duel of the Mind: Gains a +60% Prowess Buff lasting 40 seconds for each Cerebro Charge (max 4 stacks)."
+  ],
+  "awakening": {
+    "summary": "Krakoan Sovereignty (Passive): Below 75 Channeling Charges, gains 1 Charge/second (doubled & active all fight while Defending); gains up to 10.34–50% (10.56–45% on 2–4★) Prowess Potency scaling with Opponent's Power Meter."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Birthright (Professor X: Mutants/X-Men except Prof X +25% Special Damage per Cerebro Charge, max 100%); Drug I (Wolverine, Wolverine (X-23), Colossus: Mutants/X-Men +18% Poison Resistance per Cerebro Charge, max 72%; Wolverine/X-23 +15% Crit Rating; Colossus starts with indefinite +15% Armor Up); Habitat (Storm, Storm (Pyramid X), Emma Frost: Mutants/X-Men +15% Prowess duration per Cerebro Charge, max 60%; Storms +20% Shock potency; Emma up to +30% Crit Rating); Drug L (Cyclops (New Xavier School), Cyclops (Blue Team), Phoenix: Mutants/X-Men instant Regen 7.5% HP per Cerebro Charge before KO, max 30%; Cyclops NXS Beam Crits/Armor Break; Cyclops BT +5 Precision cap; Phoenix +3 Fury cap); Gateway (Beast, Nightcrawler, Archangel: Mutants/X-Men +6% Power bar every 10s per Cerebro Charge, max 24%; Beast +5s Combo Success; Nightcrawler/Archangel +30% Bleed potency); Drug M (Magneto, Magneto (House of X), Iceman: Mutants/X-Men Mental Barrier 2.5% HP per Cerebro Charge, max 10%; Magneto +15% Attack vs #Metal; Magneto HoX +5%/+15% Guidance Attack; Iceman +3 Frostbite on Coldsnap Purify). Incoming: Cassandra Nova, Count Nefaria, Dani Moonstar, Dark Phoenix, Gambit, Jean Grey, Kitty Pryde, Magneto, Magneto (House of X), Omega Sentinel, Onslaught, Quicksilver.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Professor_X"
+}

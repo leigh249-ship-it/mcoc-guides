@@ -1,0 +1,24 @@
+{
+  "name": "Green Goblin",
+  "class": "Tech",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Villain",
+    "#Metal",
+    "#Sinister Six",
+    "#Cabal",
+    "#Size: M"
+  ],
+  "immunities": [],
+  "utility": [
+    "Special 1 (Manic Assault): Laser Blasts: 40% chance to Power Drain (8% Max Power). Pumpkin Bomb: 90% chance to inflict Weakness (-45% Attack for 12s).",
+    "Special 2 (Oscorp Offensive): Afterburner: 100% chance to Incinerate (195.8 - 4446.2 Energy Damage over 4s, removes Perfect Block Chance, -50% Block Proficiency). Pumpkin Bomb: 85% chance to Poison (222.5 - 5052.5 Direct Damage over 12s).",
+    "Special 3 (Goblin King's Blitz): Pumpkin Bombs: 40% chance to inflict Power Drain, Weakness, Incinerate, and Poison."
+  ],
+  "awakening": {
+    "summary": "Oscorp Weaponry - Special Attacks: X% chance per bar of Power (15 - 30.01% [2-4 Star] / 22.05 - 40.01% [5-6 Star]) to activate a Super Bomb causing all Bag of Tricks effects to trigger instead of standard Pumpkin Bomb effect. Each Cunning and Madness charge increases Pumpkin Bomb damage by 10%."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Electric Supercharge (Electro); Seething Hatred (Spider-Man (Classic), Spider-Man (Symbiote), Spider-Man (Miles Morales), Spider-Man (Stark Enhanced)); Split Personality (Iron Patriot). Incoming: Lab Rats (Adam Warlock); The High Ground (Air-Walker); Counter Measures (Anti-Venom); The Enemy of My Frenemy (Black Cat); Madcap Experimentalists (Diablo); Broken Minds (Goldpool); Pumpkin Spice Bombings (Jack O'Lantern); Compound Madness (Kindred); Sinister Six (Kraven); Ghosts and Goblins (Madelyne Pryor); Self Centered (Red Goblin); Interested? (Sandman); Teammates - Level 3 (Scorpion, Vulture); Tech Advancement (Sentinel); Rivals - Level 3 (Silver Sable); Enemies - Level 2 (Spider-Man (Miles Morales)); This Ain't MAX, Pal!! (Spider-Punk); I'll Make Them Infamous! - Level 3 (Spider-Slayer (J. Jonah Jameson)); Arachnid Hunters (Venom).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Green_Goblin"
+}

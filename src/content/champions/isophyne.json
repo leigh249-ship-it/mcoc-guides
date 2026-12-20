@@ -1,0 +1,25 @@
+{
+  "name": "Isophyne",
+  "class": "Mystic",
+  "tags": [
+    "#Villain",
+    "#Flying",
+    "#Eidol",
+    "#Size: L"
+  ],
+  "immunities": [
+    "Immune to Bleed, Coldsnap, and Frostbite (Mystic Eidol)",
+    "gains +X Energy Resistance per Ego Passive (67.1 to 99.74 by tier)"
+  ],
+  "utility": [
+    "Special 1 (ISO Harvest): First hit inflicts 14s Energy Vulnerability Passive (392.42 to 583.33 by tier; paused during Specials/Strikers; +1 if above 2 Power Bars, max 8). Final hit Nullifies 2 Buffs.",
+    "Special 2 (Crystal Chaos): Final hit inflicts non-stacking 24s 100% Wither Passive (Nullifies trigger an extra Nullify). Passively Unblockable after hitting Block with Light/Medium; gains +X Fury Passive per Ego (107.8 to 2347.84 by tier).",
+    "Special 3 (A Gift from the Founders): Inflicts 35s Degeneration Passive (3185 to 69368 by tier; paused during Specials; +10% damage per Energy Vulnerability). While active, SP1 inflicts +1 Energy Vulnerability."
+  ],
+  "awakening": {
+    "summary": "The Living ISO-Sphere - Always Active: Inflicts indefinite 125% Marked Passive on Cosmic foes under 10% Health. Specials grant 4s Regen Passive (0.3-0.6% missing Health per Ego for 5-7★). Starts fights with 10s Power Gain (33-99% of a Bar for 5-7★)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: The Founder's Military Might (Lumatrix, Solvarch, Imperiosa - Solo); Those That Are Truly Confident (Gladiator); Get Out Of My Dimension! (Howard the Duck, Gwenpool, Spot, The Maker); Found Technology (Ægon); Mystical Forces of the Contest (Purgatory, Spider-Man (Supreme), Sorcerer Supreme, Symbiote Supreme). Incoming: Combined Genius of the Founders (Imperiosa); The Virtue of Duty (Lumatrix); Hunger for the Stars (Solvarch); Teammates - Level 3 (Star-Lord (Stellar-Forged)).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Isophyne"
+}

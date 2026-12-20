@@ -1,0 +1,28 @@
+{
+  "name": "Doctor Strange",
+  "class": "Mystic",
+  "tags": [
+    "#Control: Denial",
+    "#Hero",
+    "#Rising Power",
+    "#Flying",
+    "#Size: M",
+    "#Illuminati",
+    "#Defenders",
+    "#Midnight Sons"
+  ],
+  "immunities": [
+    "Stats: High Energy Resistance (425 - 688) and negative Physical Resistance (-425 to -687)"
+  ],
+  "utility": [
+    "Special 1 (Elemental Wizardry): First hit inflicts Coldsnap Debuff (84.6 - 4851 Energy Damage over 2.5s); next 3 hits inflict Incinerate Debuffs (28.2 - 1617 Energy Damage each over 0.5s). Agamotto's Insight Attack bonus is doubled during SP1.",
+    "Special 2 (Eldritch Incantation): First 3 hits grant Opponent a 10s Placebo Buff; after final hit, 3 Buffs each have 50% chance to be Nullified. Hoggoth's Wisdom grants +1 Arcane Font per Nullify during SP2.",
+    "Special 3 (Rush Hour): Refreshes current Vishanti Blessing and inflicts 15s Fate Seal Passive; while active, prevented enemy Buffs grant Doctor Strange an Arcane Font."
+  ],
+  "awakening": {
+    "summary": "Well of Unseen Worlds - Always Active: At fight start, grants Opponent 1-2 / 1-3 indefinite Placebo Buffs and inflicts 3s Fate Seal Passive. When gaining an Arcane Font, 10-20% / 10-30% chance to gain another (can trigger itself). Before Opponent is Knocked Out, inflicts 125% Neutralize Passive for 3s."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Aggressive Negotiations (Dormammu); Hand to Hand (Cyclops (Blue Team)); Possible Futures (Iron Man (Infinity War), Spider-Man (Stark Enhanced), Star-Lord, Mantis, Drax); Friends - Level 3 (Thor, Wolverine (X-23), Spider-Man (Classic)); Teammates - Level 3 (Black Bolt, Scarlet Witch (Classic)). Incoming: Energy Conduit - Level 2 (Bishop); A Spell A Day Keeps The Doctor Away (Black Widow (Claire Voyant)); Teammates - Level 3 (Blade (Stellar-Forged), Vision (Aarkus)); Mystic Craft (Captain America (Infinity War)); Infinity Enemies - Level 4 (Corvus Glaive, Proxima Midnight); Peak Fashion (Count Nefaria); Enemies - Level 3 (Cull Obsidian, Ebony Maw, Hyperion, The Hood, Void); Sorcery Reversal (Doctor Doom); Rivals - Level 3 (Doctor Voodoo); Nemesis - Level 3 (Dormammu, Mordo); Order of Midnight Sons (Ghost Rider); New York Brawlers (Howard the Duck); Fateful Friends (Ikaris); Friends - Level 3 (Iron Fist, Iron Fist (Immortal), Thor); Doctor Despots (Iron Man (Infamous)); Temple of Vishanti (Jabari Panther); Nemesis - Level 2 (Juggernaut); Shadows on the Road Ahead (Kushala); Pact with a Demon (Mephisto); Shared Knowledge - Genetics (Mister Fantastic); Revivified Support Group (Negasonic Teenage Warhead); Eager to Learn (Pixie); No More Patients (Sauron); Friends - Level 3 (Scarlet Witch); Secret Defenders (Silver Surfer); Doctors Strange (Sorcerer Supreme); Chai Time (Spider-Man (Pavitr Prabhakar)); Mustache Panache (Spider-Slayer (J. Jonah Jameson)); Mystic Masters (Symbiote Supreme); 177A Bleecker Street (Wong).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Doctor_Strange"
+}

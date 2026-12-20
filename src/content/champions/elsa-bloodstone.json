@@ -1,0 +1,26 @@
+{
+  "name": "Elsa Bloodstone",
+  "class": "Skill",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Hero",
+    "#Size: S",
+    "#Silver",
+    "#Legion of Monsters",
+    "#Midnight Sons"
+  ],
+  "immunities": [
+    "inflicts Degen & Passive Heal Block on Non-Mutants when Bleeding)"
+  ],
+  "utility": [
+    "Special 1 (Focused Fire): Gains 9s Precision Buff (tiers: 2550 / 2775 / 3150 / 3375 / 4125), paused until next Special Attack; fires two Hellfire Rounds.",
+    "The Bigger They Are: Fires a volley of Behemoth Busters (fires Hellfire Rounds instead if out of Behemoth Busters).",
+    "From Dust to Dust: Gains up to 3 Cruelty Buffs (+X Crit Damage Rating each for 22s, expiring one at a time; refreshed whenever Elsa triggers Reloading)."
+  ],
+  "awakening": {
+    "summary": "Huntress of the Contest (Passive): Critical Hits with Hellfire Rounds deal +X damage vs Science Champions; Critical Hits with Behemoth Busters deal +X damage vs #Large/#XL Champions; +X Critical Damage Rating on the final node of a Quest."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Hunting Party (Darkhawk: Elsa gains Lv1 Assassin Mastery vs Villains or below 25% HP; Darkhawk charges 50% Power Bar on mode switch); Beauty and the Beast (Beast: Elsa -2s Evade counter cooldown; Beast maintains SP3 Fury until Combo lost); Friends (Wolverine: +130 Armor Rating); Enemies (Carnage, Doctor Octopus, Scarlet Witch (Classic): +155 Crit Rating). Incoming: Arcade, Dragon Man, Franken-Castle, Ghost Rider, Jabari Panther, Kate Bishop, Misty Knight, Morbius, Photon, The Leader, Tigra, Werewolf By Night, White Tiger.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Elsa_Bloodstone"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Nico Minoru",
+  "class": "Mystic",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Control: Denial",
+    "#Hero",
+    "#Size: M",
+    "#A-Force",
+    "#Midnight Sons"
+  ],
+  "immunities": [
+    "Staff of One Pre-Fight (Ward): Gains Immunity to Poison and Rupture effects"
+  ],
+  "utility": [
+    "Special 1 (Murder of Crows): On activation, inflict 13s Halt Passive (refreshed on any Special). Final hit deals burst Energy Damage (249 / 660 / 1654.5 / 3316.5 / 5659.5 / 14373; +20% per Damaging effect on Opponent up to 10, triggers through Block; -50% as Defender) and grants 4s Invisibility Passive (10s CD if it causes Miss).",
+    "Special 2 (What Ails You): Each hit inflicts X Poison Debuff (498 / 1320 / 3309 / 6633 / 11319 / 28746) for 30s (paused during Opponent Specials; Cosmic Immune targets take Acid Burn instead). Final hit inflicts Buff Immunity (on activation as Defender).",
+    "Special 3 (Delete): Gains +X Attack (66.4 / 176 / 441.2 / 884.4 / 1509.2 / 3832.8) per Damaging effect on Opponent. First use each fight increases personal effect durations by 50% for rest of fight."
+  ],
+  "awakening": {
+    "summary": "W.I.T.C.H. - Passive: When a Buff or personal non-Poison effect on Opponent is prevented/removed by Immunity, inflicts X Poison Passive (33.2-60.1 [2-Star] to 1916.4-4803.42 [7-Star]) for 12s (max 20). Personal effects on Opponent pause during Nico's Specials. Causing an attack to Miss grants X Adrenaline (7.87-28.43 [2-Star] to 455.81-3044.51 [7-Star]; 0.5s CD)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Love Brighter than the Sun (Karolina Dean); Sisters of the Abbey (Magik, Scarlet Witch (Classic), Scarlet Witch); West Coast Best Coast (Kate Bishop, She-Hulk, Werewolf By Night, Tigra); Pride - Level 3 (Hercules, Loki, Captain Britain, Black Cat, Dracula). Incoming: Love to the Moon and Back (Karolina Dean); Romance - Level 3 (Karolina Dean); Chai Time (Spider-Man (Pavitr Prabhakar)).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Nico_Minoru"
+}

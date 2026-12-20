@@ -1,0 +1,26 @@
+{
+  "name": "Beast",
+  "class": "Mutant",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Hero",
+    "#X-Men",
+    "#Illuminati",
+    "#Size: L"
+  ],
+  "immunities": [
+    "Passive: Resistant to Bleed effects, decreasing their Potency and Duration by 65%. (Base Physical Resistance: 255-337",
+    "Energy Resistance: -157 to -209 in Stats)"
+  ],
+  "utility": [
+    "Special 1 (Freestyle Combat): Employs Freestyle combat form (Critical hits have 60% chance to inflict X Bleed over 4s). 55% chance to Stun for 1.5 seconds.",
+    "Special 2 (Acrobatic Kicks): Employs Acrobatic combat form (85% chance to reduce incoming Physical Critical Damage by 85%, opponent gains 55% less Power when hit). 80% chance to Stun for 2.5 seconds.",
+    "Special 3 (Animalistic Instincts): Increases Attack by X (5.22 / 13.89 / 34.77 / 69.72 / 118.95) per hit in the combo meter, up to a maximum of 150% total Attack increase."
+  ],
+  "awakening": {
+    "summary": "Chain Combo - Passive: In Freestyle form, Medium-Light-Light-Light-Medium combo inflicts X Direct Damage per blow (8.7-48.68 to 240.32-1313.41) and increases Critical Rating by X (89.47-118.42) for 5s. In Acrobatic form, Block-Medium-Light-Light-Medium combo Regenerates X Health per move (6.71-37.57 to 185.68-1031.87) and reduces opponent Power gain by 50% for 5s."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Friends - Level 3 (Gambit); Enemies - Level 3 (Iron Patriot); Masterminds - Level 3 (Superior Iron Man, Black Panther); Mutant Agenda - Level 3 (Nightcrawler, Colossus). Incoming: Mutant Agenda - Level 3 (Archangel); The Destiny Inside Me (Bastion); Mutant Evolution (Captain America (Infinity War)); Friends - Level 3 (Colossus, Nightcrawler, Sunspot); Teammates - Level 3 (Dark Phoenix, Gambit, Karnak, Phoenix); Beauty and the Beast (Elsa Bloodstone); Cybernetics Upgrade - Tactics (Gamora); Furry Frenemies (Hit-Monkey); Big Game (Kraven); Enemies - Level 3 (Lady Deathstrike, Stryfe); Beach Bods (Namor); Gateway (Professor X); Break Out (Quicksilver); A Bit Too Feral (Sauron); Eyes of the Dragon (Shang-Chi); Q Branch (Shuri); Beast Friends (Werewolf By Night); It Ain't Easy - Level 3 (Yondu).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Beast"
+}

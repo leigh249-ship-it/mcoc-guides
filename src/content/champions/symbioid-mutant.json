@@ -1,0 +1,22 @@
+{
+  "name": "Symbioid (Mutant)",
+  "class": "Mutant",
+  "tags": [
+    "#Size: S",
+    "#Villain",
+    "#Symbiote",
+    "#Recruit"
+  ],
+  "immunities": [
+    "Symbioid Mutation Passive can grant indefinite +X Physical Resistance Symbiosis Passive (max 3)"
+  ],
+  "utility": [
+    "Shocking Surge — Grants 7s +20% Prowess Passive (max 3) on activation; final hit has 33% chance to inflict a 1.80s Stun Passive.",
+    "Commanding Bolt — Grants 7s +20% Prowess Passive (max 3) on activation; on hit inflicts a 2.80s Stun Passive."
+  ],
+  "awakening": {
+    "summary": "Symbiosis — Shortens Symbioid Mutation Passive duration by 1–2.15s and increases Symbiosis Passive potency by 5%–15.35%."
+  },
+  "notableSynergies": [],
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Symbioid_(Mutant)"
+}

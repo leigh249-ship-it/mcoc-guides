@@ -1,0 +1,23 @@
+{
+  "name": "Star-Lord",
+  "class": "Tech",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Hero",
+    "#Guardians of the Galaxy",
+    "#Size: M",
+    "#Carina's Challengers"
+  ],
+  "immunities": [],
+  "utility": [
+    "Special 1 (Rocket Kick): Deals 20% bonus damage when striking a charging enemy.",
+    "Special 2 (Element Gun): Element Gun selects one element at random: Fire (Armor Break reducing Armor by X [1086.89 - 1438.52] for 8s), Air (Shock dealing X Energy Damage [330.43 - 7500.57] over 6s), Water (Power Drain up to 50% max Power), or Earth (Heal Block for 11s).",
+    "Special 3 (Heroic Blast): Element Gun selects one element at random (Fire Armor Break, Air Shock, Water 50% Power Drain, or Earth 11s Heal Block)."
+  ],
+  "awakening": {
+    "summary": "Tactician - All Attacks: Increases Attack by X (3.46 - 8.71 / 9.16 - 23.05 / 22.96 - 57.78 / 57.53 - 137.31 / 98.18 - 234.34) for each hit of Combo Meter (max 400 hits). Gains X Block Proficiency (34.69 - 71.24 / 37.76 - 77.52 / 40.82 - 83.81 / 53.85 - 109.49 / 57.69 - 117.31) per hit of opponent's Combo Meter."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: We're the Flarking Guardians of the Galaxy! (Gamora, Drax, Groot, Rocket Raccoon); Friends - Level 3 (Rocket Raccoon, Groot); Teammates - Level 3 (Drax, Gamora). Incoming: Goldie (Adam Warlock); Combo Breakers (Ægon); Friends - Level 3 (Angela, Gamora, Groot, Rocket Raccoon); Boogie Boogie Uprising (Baron Zemo); Possible Futures (Doctor Strange); Yes! We Shall Guard the Galaxy Together! (Drax); Teammates - Level 3 (Drax); The Deadliest Force in the Galaxy Just Got Deadlier (Gamora); We Are Groot! (Groot); Deathless Nemesis (King Groot (Deathless)); Romance - Level 3 (Kitty Pryde); Rivals - Level 3 (Maestro, Yondu); This One Can Sense That Things Are Complicated (Mantis); Nemesis - Level 3 (Nebula); Tactical Training (Night Thrasher); Crossover? (Platinumpool); Me and These Idiots are Gonna Obliterate You! (Rocket Raccoon); Reshaped in the Stars (Star-Lord (Stellar-Forged)); Enemies - Level 3 (Thanos).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Star-Lord"
+}

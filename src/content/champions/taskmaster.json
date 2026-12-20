@@ -1,0 +1,29 @@
+{
+  "name": "Taskmaster",
+  "class": "Skill",
+  "tags": [
+    "#Control: Denial",
+    "#Villain",
+    "#Mercenary",
+    "#Metal",
+    "#Size: M",
+    "#Hydra",
+    "#Thunderbolts",
+    "#Cabal"
+  ],
+  "immunities": [
+    "Learn the Foe - Passive: Each Debuff placed on Taskmaster reduces future Debuff Potency by 10%",
+    "at 100% reduction, becomes Immune to Debuffs"
+  ],
+  "utility": [
+    "Special 1 (Use their Weaknesses): Causes 5s Bleed dealing X damage (26.1 / 69 / 173.1 / 346.95 / 591.9) per Debuff triggered on opponent this fight (max 10). Gains +X Attack (60.9 / 161 / 403.9 / 809.55 / 1381.1) per Debuff active on either fighter.",
+    "Special 2 (Steal their Strengths): Causes 10s Armor Break reducing Armor by X (300 / 326.47 / 352.94 / 370.59 / 397.06) per Buff triggered on opponent this fight (max 10). Gains +X Attack (60.9 / 161 / 403.9 / 809.55 / 1381.1) per Debuff active on either fighter.",
+    "Special 3 (Ideal Counter): Auto-triggers active Exploit Weakness target for X additional Direct Damage (139.2 / 368 / 923.2 / 1850.4 / 3156.8). Also inflicts SP1 Bleed (5s, max 10) and SP2 Armor Break (10s, max 10), and gains +X Attack per active Debuff."
+  ],
+  "awakening": {
+    "summary": "Intuitive Pattern Recognition - Passive: Increases Concussion Debuff Durations by X seconds (1 - 4 [2-4 Star] / 1.28 - 5 [5-6 Star]). Exploit Weakness places Concussion reducing Ability Accuracy by X% (5 - 10.01% / 5.53 - 12.5%) for 6s; 5 simultaneous Concussions convert to Passive reducing Ability Accuracy by X% (25 - 50.04% / 27.83 - 65%) for 15s and removing Exploit Weakness cooldown."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Professors in Crime (Crossbones); Mostly Average Joes (Hawkeye); Thunderbolts (Winter Soldier); Termination Contract (Moon Knight). Incoming: Two More Shall Take Its Place (Arnim Zola); Remember Me (Black Widow (Deadly Origin)); Rivals - Level 3 (Deadpool (X-Force)); Better Luck Next Time (Domino); Enemies - Level 3 (Hit-Monkey); Advanced Idea Mechanics (M.O.D.O.K.); Metallic Affinity (Magneto (House of X)); No Sword Left Behind (Rintrah); Teammates - Level 3 (The Hood, Yelena Belova); Power of Money (Yellowjacket).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Taskmaster"
+}

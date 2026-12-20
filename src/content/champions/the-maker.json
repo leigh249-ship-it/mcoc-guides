@@ -1,0 +1,27 @@
+{
+  "name": "The Maker",
+  "class": "Tech",
+  "tags": [
+    "#Offensive: Burst",
+    "#Control: Denial",
+    "#Villain",
+    "#Size: M",
+    "#Fantastic Four",
+    "#Cabal"
+  ],
+  "immunities": [
+    "Always Active: Immunity to Neuroshock and Reversed Controls",
+    "Contingency Plans grants 4s Stun Immunity when Tactical Evasion Stun fails or is removed early"
+  ],
+  "utility": [
+    "Special 1 (What's Yours is Mine): Deploy a Plasma Mine in front of The Maker.",
+    "Special 2 (Elastic Gatling): On activation, removes Plasma Mine recharge. If Opponent is not Blocking, triggering Plasma Mine during SP2 overcharges it (+200% base potency, +40% per personal Suppression) and destroys it. Gain 1 Planning Charge (+1 per 3 Suppressions) on overcharged Mine trigger.",
+    "Special 3 (Flexible Schemes): Re-trigger selected Pre-Fight Planned Obsolescence Passives. Moves existing Plasma Mine behind Opponent and empowers it for 12s (auto-recharges every 0.5s)."
+  ],
+  "awakening": {
+    "summary": "Contingency Plans - Always Active: When Tactical Evasion Stun fails or is removed early, inflicts non-stacking X Energy Vulnerability Passive (147.03-273.76 [2-Star] to 237.84-685.8 [7-Star]) and grants 4s Stun Immunity. Starts fight with 1 Special Evade Charge (+1 per 60 sig levels) to Evade Special hits (removed on Heavy hit; regains when Plasma Mine triggers during Specials)."
+  },
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: More Doom than Doom (Doctor Doom, Superior Iron Man); Council of Reeds (Mister Fantastic, The Maker); Reeding Complications (Invisible Woman); Rock and Scorch (Thing, Human Torch); Questionable Good (Nick Fury, Sunspot, Kang the Conqueror, Venom); Rivals - Level 3 (Iron Man, Thor, Hawkeye, Spider-Man (Miles Morales)). Incoming: Get Out Of My Dimension! (Isophyne); Which Universe Are You Again? (Spider-Man (Pavitr Prabhakar)).",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/The_Maker"
+}
