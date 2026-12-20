@@ -13,7 +13,7 @@
     "Shock"
   ],
   "utility": [
-    "Prowess Buffs (20 seconds, +20% Special Attack damage) from Critical Hits, opponent Purifies, Bleeds on her and blocked Shocks",
+    "Prowess Buffs (20 seconds, +20% Special Attack damage): 1 per Critical Hit by either Champion, and 2 each time the opponent Purifies a Debuff, she gains a Bleed, or her Immunity blocks a Shock",
     "If a Skill opponent Purifies a Stun Debuff, it is replaced with a 2 second Stun",
     "Heavy Attacks pause her Prowess effects",
     "Special 1: Shock (70% per hit, 100% against a Stunned opponent)",
