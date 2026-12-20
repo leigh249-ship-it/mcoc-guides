@@ -1,0 +1,36 @@
+{
+  "name": "Shuri",
+  "class": "Tech",
+  "tags": [
+    "#Hero",
+    "#Wakandan",
+    "#Offensive: Damage Over Time",
+    "#Defensive: Guard",
+    "#Size: S"
+  ],
+  "immunities": [
+    "Shock and Precision effects that are not her own",
+    "Ability Accuracy cannot be altered"
+  ],
+  "utility": [
+    "Her attacks are non-contact and deal Energy Damage; she cannot land Critical Hits without her personal Precisions",
+    "Kinetic Matrix (max 10 charges): gained when struck or blocking; at max they become Armor Up Passives (up to 20)",
+    "Light and Medium Attacks spend a charge to inflict a long Shock (up to 50 stacks); Critical Shocks become Passives that use her Critical Damage Multiplier",
+    "Charging a Heavy spends 10 charges for 5 seconds of Untouchable",
+    "Her Special Attacks cannot be Evaded and refresh active Shocks",
+    "Special 1: Precision Passives. Special 2: a Shock per Critical Shock. Special 3: 20 charges and burst damage per Shock"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Vibranium Aegis lets her block Unblockable Special Attacks and gives Perfect Block chance for each personal Armor Up Passive."
+  },
+  "rotations": {
+    "short": "Block or Well-Time Block to build Matrix charges, then use Light and Medium Attacks to put on Shocks. Special 1 gives Precision Passives that turn the next hits into guaranteed Critical Hits.",
+    "long": "Convert Shocks into Critical Shocks with a Heavy Attack, then Special 2 for more Shocks, and Special 3 for burst damage per Shock."
+  },
+  "defenseTips": "Shock and Precision opponents cannot affect her, and her Ability Accuracy cannot be changed. Special attacks against her can be blocked even when Unblockable.",
+  "notableSynergies": []
+}

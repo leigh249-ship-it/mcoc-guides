@@ -1,0 +1,38 @@
+{
+  "name": "Galan",
+  "class": "Cosmic",
+  "tags": [
+    "#Dimensional Being",
+    "#Offensive: Burst",
+    "#Defensive: Utility",
+    "#Size: L"
+  ],
+  "immunities": [
+    "Fate Seal",
+    "Nullify",
+    "Power Drain",
+    "Power Burn",
+    "Power Lock",
+    "Special Lock"
+  ],
+  "utility": [
+    "Solar Intensity (max 3): each gives an Intensify Passive (+20% potency to all future Buffs); at 3, his Specials bypass Miss and Auto-Block",
+    "Resist Physical and Resist Energy Buffs from his Staff of Taa (max 20 each)",
+    "Planetary Mass from Buffs and opponent Armor Ups; a Heavy Attack at 100+ triggers the Harvest",
+    "The Harvest (14 seconds): Unstoppable and Regeneration, then a burst of Direct Damage per Planetary Mass when it ends",
+    "Special 1: 4 Furies. Special 2: 8 Intensify Buffs and Incinerates. Special 3: 200 Planetary Mass and starts a Harvest"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "The wiki lists his Signature Ability as granting Stun Immunity while Planetary Harvest is active; the full text was not captured here."
+  },
+  "rotations": {
+    "short": "Build Buffs to gain Planetary Mass, land a Heavy Attack with 100 or more to start the Harvest, and throw a Special in it to make it Unblockable.",
+    "long": "Use Special 3 to start or refresh a Harvest, and Special 2 to stack Intensify Buffs before long fights."
+  },
+  "defenseTips": "Nullify, Fate Seal, Power Drain, Power Burn and Locks do not work on him. Planetary Mass is lost when he is knocked down by a Special, and the Harvest burst is halved on defense.",
+  "notableSynergies": []
+}

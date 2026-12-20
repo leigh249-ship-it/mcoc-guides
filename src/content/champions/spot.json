@@ -1,0 +1,34 @@
+{
+  "name": "Spot",
+  "class": "Science",
+  "tags": [
+    "#Villain",
+    "#Dimensional Being",
+    "#Defensive: Utility",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Stun (while Untouchable)"
+  ],
+  "utility": [
+    "Spots (max 10): a 20% chance to gain one when struck; at 5+ he becomes Untouchable when hit by a Basic Attack",
+    "While Untouchable he is Stun Immune and each Miss inflicts Rupture; hits pause Untouchable and inflict Infuriate",
+    "Incoming attacks and contact inflict Rupture Debuffs (scaling with Base Attack only)",
+    "Portal Block: hold block to open a portal; at higher Spots he resists Heavy Attacks and blocks Unblockable attacks",
+    "Foul Play Pre-Fight Ability gives his Science teammate a Buff Immune Debuff",
+    "Special 1: Buff Immunity on himself that makes Ruptures. Special 2: Physical Vulnerability and bursts per Rupture. Special 3: Max Spots"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "From the Spotted Dimension inflicts instant Ruptures after a Portal Block; the full text was not captured here."
+  },
+  "rotations": {
+    "short": "Get struck to gather Spots, and hold block for Portal Blocks. Special 2 deals bursts of damage per Rupture inflicted so far.",
+    "long": "Use Special 3 at 10 Spots to double the duration of his Ruptures for the rest of the fight. Some Special Attack details were not captured here; see the wiki for the full list."
+  },
+  "defenseTips": "He is hard to hit once Untouchable, but landing a hit while he recovers from a Special removes a Spot and stops Spot gain for 4 seconds. A Disorient effect prevents his Portal Block.",
+  "notableSynergies": []
+}

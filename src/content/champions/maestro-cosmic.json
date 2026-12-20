@@ -1,0 +1,37 @@
+{
+  "name": "Maestro (Cosmic)",
+  "class": "Cosmic",
+  "tags": [
+    "#Villain",
+    "#Villain of the Contest",
+    "#Gamma",
+    "#Metal",
+    "#Defensive: Tank",
+    "#Size: XL"
+  ],
+  "immunities": [
+    "Poison",
+    "Shock",
+    "Incinerate"
+  ],
+  "utility": [
+    "Extra Attack Rating against Tech Champions",
+    "Neutronium (max 40): +1 per second, and more from second Medium Attacks, immunities triggering and Buffs being Nullified",
+    "ISO-8 Buffs at 10 / 20 / 30 Neutronium: Glancing, Pierce, and a Cosmic Radiation aura",
+    "Superior Rage at 40 Neutronium: bonus Attack, and his Buffs become Passives; Neutronium drains each second",
+    "Special 1: bursts of Energy Damage per Fury. Special 2: Furies per ISO-8 Buff. Special 3: 20 Neutronium, and a 4 second Stun during Superior Rage"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Neutronium Might: each Special Attack gives 3 extra Neutronium and refreshes personal Furies, and each Neutronium adds Block Penetration."
+  },
+  "rotations": {
+    "short": "Build Neutronium with Medium Attacks and Special Attacks to unlock ISO-8 Buffs, then enter Superior Rage at 40.",
+    "long": "Throw Special 3 for 20 Neutronium. During Superior Rage, Special 1 hits through Block and Special 2 gives Fury Passives and Energy Penetration."
+  },
+  "defenseTips": "Knocking him down stops Neutronium gain for 6 seconds. He gains Neutronium more slowly against Mystics and loses 5 when knocked down during Superior Rage.",
+  "notableSynergies": []
+}

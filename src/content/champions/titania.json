@@ -1,0 +1,34 @@
+{
+  "name": "Titania",
+  "class": "Science",
+  "tags": [
+    "#Villain",
+    "#Cul's Worthy",
+    "#Defensive: Tank",
+    "#Offensive: Raw Damage",
+    "#Size: L"
+  ],
+  "immunities": [
+    "Buffs (she is immune to Buffs)"
+  ],
+  "utility": [
+    "Extra Physical Resistance, and all her Debuffs can be inflicted through Block",
+    "Haymakers (a Dash, second Medium or Heavy charge): Unblockable, Unstoppable and Indestructible for 4 seconds, with bursts of damage per Debuff on the opponent",
+    "Each Debuff on the opponent gives her a Fury and shortens the Haymakers cooldown by 1 second",
+    "Light Attacks inflict Suppression; the first hit of a Heavy inflicts Stagger",
+    "Special 1: Debilitate and Weakness. Special 2: Physical Vulnerability. Special 3: triggers Haymakers and inflicts ten different Debuffs"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Grudge Match gives a chance for her stackable Debuffs to apply twice, and stronger Fury against #L and #XL opponents."
+  },
+  "rotations": {
+    "short": "Stack Debuffs on the opponent: each gives a Fury and speeds up Haymakers. Haymakers makes her Unblockable and Indestructible, so use it to land Heavy Attacks.",
+    "long": "Special 3 triggers Haymakers with 50% longer duration, ignoring its cooldown, and inflicts many Debuffs at once to feed her damage."
+  },
+  "defenseTips": "She is immune to Buffs and her damage scales with the Debuffs on you, so Debuff Immune or Purifying champions blunt her. Haymakers has a 30 second cooldown.",
+  "notableSynergies": []
+}

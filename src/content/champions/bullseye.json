@@ -1,0 +1,36 @@
+{
+  "name": "Bullseye",
+  "class": "Skill",
+  "tags": [
+    "#Villain",
+    "#Mercenary",
+    "#Thunderbolts",
+    "#Offensive: Burst",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Precision",
+    "Fatigue"
+  ],
+  "utility": [
+    "All hits bypass Miss and are guaranteed Critical Hits, which can be inflicted through Blocks that are not Well-Timed",
+    "Cruelty Passives when the opponent would be inflicted with a Bleed (max 10); each raises Physical Resistance",
+    "Blade Attacks inflict instant Bleeds, also when an attack is Evaded",
+    "Killer Instinct: 100% Evade of incoming Basic Attacks after gaining a Bar of Power",
+    "Dialed In: a Perfect Release increases the potency of his Cruelty Passives (max 5)",
+    "Special 1: True Accuracy and 2 extra Bleeds. Special 2: Impact and Bleed Vulnerability, then a Stun. Special 3: 45 second Disorient"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "The wiki's Signature Ability text was not captured here."
+  },
+  "rotations": {
+    "short": "Every hit is a Critical Hit, so land Bleeds for Cruelty and throw Special 2 for Bleed Vulnerability and a Stun.",
+    "long": "Press Block after the first hit of Special 1 or 2 to slow time, then release as the final projectile is thrown for a Perfect Release. Keep Killer Instinct up to Evade Basic Attacks."
+  },
+  "defenseTips": "Bleed Immune opponents deny his Cruelty. As a defender, his Special 3 always triggers a Perfect Release bonus.",
+  "notableSynergies": []
+}

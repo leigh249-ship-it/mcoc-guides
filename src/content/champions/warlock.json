@@ -1,0 +1,40 @@
+{
+  "name": "Warlock",
+  "class": "Tech",
+  "tags": [
+    "#Hero",
+    "#Metal",
+    "#Robot",
+    "#Carina's Challengers",
+    "#Offensive: Damage Over Time",
+    "#Control: Denial",
+    "#Size: XL"
+  ],
+  "immunities": [
+    "Bleed",
+    "Poison",
+    "Coldsnap",
+    "Frostbite"
+  ],
+  "utility": [
+    "A permanent Armor Up Buff that refreshes after 10 seconds, and the opponent's Special Attacks cannot be Critical while it is active",
+    "Contact gives the opponent a Techno-Organic Transmode Virus charge; at 20 charges they become Infected for 20 seconds",
+    "Infected opponents cannot gain Health, have -30% Offensive Ability Accuracy, and are Power Drained when they would gain Health",
+    "Heavy Attacks inflict Bleed",
+    "Special 1: Shock and removes Infections to Power Drain. Special 2: two Armor Breaks and refreshes an Infection",
+    "Special 3: Power Burn and regenerates Health for each Infection"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Child of Kvch inflicts a Degeneration Passive whenever the opponent's Power is Drained or Burned."
+  },
+  "rotations": {
+    "short": "Make contact to build Virus charges, and use Well-Timed Blocks for 3 at once. At 20 charges Infection shuts off their healing and Ability Accuracy.",
+    "long": "Use Special 1 to convert Infections into Power Drain, Special 2 for Armor Breaks and to refresh an Infection, and Special 3 to Burn their Power and regain Health."
+  },
+  "defenseTips": "Bleed, Poison, Coldsnap and Frostbite do nothing to him. Opponents with several unique Buffs shorten the Infection by 6 seconds each, and Special Attacks against him cannot crit while his Armor Up is up.",
+  "notableSynergies": []
+}

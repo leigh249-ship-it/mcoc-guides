@@ -1,0 +1,35 @@
+{
+  "name": "Kushala",
+  "class": "Mystic",
+  "tags": [
+    "#Hero",
+    "#Dimensional Being",
+    "#Midnight Sons",
+    "#Offensive: Damage Over Time",
+    "#Size: S"
+  ],
+  "immunities": [
+    "Bleed",
+    "Incinerate"
+  ],
+  "utility": [
+    "All attacks deal Energy Damage, and her Combat Power Rate is reduced by 20%",
+    "Light Attacks have a 40% chance to place an Ignition Buff on the opponent (max 10)",
+    "She gains Power when the opponent gains a Buff",
+    "Blessings of the Eagle (max 3 each): Wisdom blocks Unblockable attacks from non-Science Champions, Justice raises her damaging effects by 10%, Power shifts Ability Power Rate to her",
+    "Special 1: may Nullify Buffs and inflicts an Incinerate for each. Special 2: Soul Barb. Special 3: a stack of every Blessing and Degeneration"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Spirit Rider affects the pause on activating the Blessing with the fewest stacks; the full text was not captured here."
+  },
+  "rotations": {
+    "short": "Parry the opponent's Special, punish it with a Heavy, or intercept with your own Special to trigger the longer Blessings. Special 1 turns their Buffs into Incinerates.",
+    "long": "Alternate Special 1 and Special 2, and use Special 3 to refresh every Blessing and add Judgement. Her damaging effects pause during her own Specials."
+  },
+  "defenseTips": "Bleed and Incinerate are useless against her. She gains Power whenever you gain a Buff, so Buff-heavy champions feed her.",
+  "notableSynergies": []
+}

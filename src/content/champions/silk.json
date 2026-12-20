@@ -1,0 +1,35 @@
+{
+  "name": "Silk",
+  "class": "Science",
+  "tags": [
+    "#Hero",
+    "#Spider-Verse Heroes",
+    "#Offensive: Raw Damage",
+    "#Defensive: Utility",
+    "#Size: S"
+  ],
+  "immunities": [
+    "Incoming Rupture and Slow last 90% less (a resistance)"
+  ],
+  "utility": [
+    "Cannot be struck while dodging back; each Dexterity rank gives +200 Critical Rating",
+    "Silk-Sense: 100% chance to Evade Special Attacks (25 second cooldown, or until the opponent is struck 20 times)",
+    "Her attacks inflict stacking Physical Vulnerability (up to 50)",
+    "Heavy Attacks Stun a vulnerable opponent in range, and give a short Fury",
+    "Heavy Attacks or hits against the wall inflict Slow and reduce Regeneration (Signature Ability)",
+    "Special 1: burst of Physical Damage. Special 2: Sunder. Special 3: 4 second Stun with -100% opponent Combat Power Rate"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Crazy Stuff Happens, I Punch It inflicts Slow on a Heavy or wall hit and reduces the opponent's Regeneration Rate while it is active."
+  },
+  "rotations": {
+    "short": "Keep the opponent stacked with Physical Vulnerability, and use a Heavy Attack to Stun them while charging.",
+    "long": "Silk-Sense Evades the first Special attack. Her effects are removed when the opponent uses a Special or is knocked down, except after her own Special 3."
+  },
+  "defenseTips": "Her Evade on Specials is 100% but goes on cooldown once triggered or when she is Critically Hit. Rupture and Slow barely affect her.",
+  "notableSynergies": []
+}
