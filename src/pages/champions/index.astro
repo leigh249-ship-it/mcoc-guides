@@ -7,7 +7,22 @@ const allChampions = (await getCollection('champions')).sort((a, b) =>
 );
 
 const CLASSES = ['Mutant', 'Cosmic', 'Tech', 'Skill', 'Science', 'Mystic'] as const;
-const IMMUNITY_FILTERS = ['Bleed', 'Poison', 'Incinerate', 'Shock', 'Coldsnap', 'Frostbite', 'Reverse Controls', 'Nullify', 'Power Burn'];
+const IMMUNITY_FILTERS = ['Bleed', 'Poison', 'Incinerate', 'Shock', 'Coldsnap', 'Frostbite', 'Stun', 'Armor Break', 'Power Drain', 'Power Steal', 'Power Lock', 'Power Burn', 'Special Lock', 'Heal Block', 'Fate Seal', 'Nullify', 'Reverse Controls'];
+
+// Which filter names a champion is genuinely immune to. Entries that describe a
+// resistance (reduced potency etc.) are ignored so they don't count as immunities.
+const NOT_IMMUNITY = /resist|potency|reduced|shorter|less potent|\d+% less|by default|did not pick/i;
+function immunitySet(list: string[]): string[] {
+  const found = new Set<string>();
+  for (const entry of list) {
+    if (NOT_IMMUNITY.test(entry)) continue;
+    for (const f of IMMUNITY_FILTERS) {
+      const re = f === 'Reverse Controls' ? /\breverse(d)? controls\b/i : new RegExp('\\b' + f + '\\b', 'i');
+      if (re.test(entry)) found.add(f.toLowerCase());
+    }
+  }
+  return [...found];
+}
 const UTILITY_FILTERS = ['Slow', 'Heal Block', 'Heal Reversal', 'Nullify', 'Armor Break', 'True Strike', 'Power Control', 'Miss', 'Evade', 'Ability Accuracy'];
 
 const classColors: Record<string, string> = {
@@ -35,17 +50,25 @@ const classColors: Record<string, string> = {
     </header>
 
     <section class="rounded-xl bg-zinc-900/60 border border-zinc-800 p-5 space-y-4">
-      <div class="grid sm:grid-cols-4 gap-3">
+      <div class="grid sm:grid-cols-3 gap-3">
         <input id="filter-search" type="search" placeholder="Search name or #tag (e.g. #Metal)..." class="sm:col-span-2 w-full rounded-lg bg-zinc-950 border border-zinc-800 px-3.5 py-2 text-sm text-zinc-100 placeholder-zinc-500 focus:outline-none focus:border-blue-500" />
-        <select id="filter-immunity" class="w-full rounded-lg bg-zinc-950 border border-zinc-800 px-3 py-2 text-sm text-zinc-100 focus:outline-none focus:border-blue-500">
-          <option value="">All Immunities</option>
-          {IMMUNITY_FILTERS.map((imm) => <option value={imm.toLowerCase()}>{imm}</option>)}
-        </select>
         <select id="filter-utility" class="w-full rounded-lg bg-zinc-950 border border-zinc-800 px-3 py-2 text-sm text-zinc-100 focus:outline-none focus:border-blue-500">
           <option value="">All Utility</option>
           {UTILITY_FILTERS.map((util) => <option value={util.toLowerCase()}>{util}</option>)}
         </select>
       </div>
+
+      <fieldset class="pt-2 border-t border-zinc-800">
+        <legend class="text-xs uppercase tracking-wider text-zinc-400 font-semibold pb-2">Immune to <span class="normal-case tracking-normal text-zinc-500">(tick several to find champions immune to all of them)</span></legend>
+        <div class="flex flex-wrap gap-x-4 gap-y-2">
+          {IMMUNITY_FILTERS.map((imm) => (
+            <label class="inline-flex items-center gap-1.5 text-sm text-zinc-300 cursor-pointer select-none">
+              <input type="checkbox" data-immunity-filter value={imm.toLowerCase()} class="rounded bg-zinc-950 border-zinc-700 text-blue-500 focus:ring-0" />
+              <span>{imm}</span>
+            </label>
+          ))}
+        </div>
+      </fieldset>
 
       <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-zinc-800">
         <div class="flex flex-wrap gap-1.5" id="class-filters">
@@ -69,7 +92,7 @@ const classColors: Record<string, string> = {
       {allChampions.map((entry) => {
         const c = entry.data;
         const searchBlob = `${c.name} ${c.tags.join(' ')}`.toLowerCase();
-        const immBlob = c.immunities.join(' | ').toLowerCase();
+        const immBlob = immunitySet(c.immunities).join('|');
         const utilBlob = c.utility.join(' | ').toLowerCase();
         return (
           <a
@@ -113,7 +136,7 @@ const classColors: Record<string, string> = {
 
   <script is:inline>
     const searchInput = document.getElementById('filter-search');
-    const immunitySelect = document.getElementById('filter-immunity');
+    const immunityBoxes = document.querySelectorAll('[data-immunity-filter]');
     const utilitySelect = document.getElementById('filter-utility');
     const suicideCheckbox = document.getElementById('filter-suicides');
     const resetBtn = document.getElementById('reset-filters');
@@ -125,7 +148,7 @@ const classColors: Record<string, string> = {
 
     function applyFilters() {
       const query = searchInput.value.trim().toLowerCase();
-      const imm = immunitySelect.value;
+      const imms = Array.from(immunityBoxes).filter((b) => b.checked).map((b) => b.value);
       const util = utilitySelect.value;
       const suicidesOnly = suicideCheckbox.checked;
       let visible = 0;
@@ -133,7 +156,7 @@ const classColors: Record<string, string> = {
         const show =
           (!query || card.dataset.search.includes(query)) &&
           (!activeClass || card.dataset.class === activeClass) &&
-          (!imm || card.dataset.immunities.includes(imm)) &&
+          imms.every((i) => card.dataset.immunities.split('|').includes(i)) &&
           (!util || card.dataset.utility.includes(util)) &&
           (!suicidesOnly || card.dataset.suicide === 'Friendly');
         card.classList.toggle('hidden', !show);
@@ -157,12 +180,12 @@ const classColors: Record<string, string> = {
     });
 
     searchInput.addEventListener('input', applyFilters);
-    immunitySelect.addEventListener('change', applyFilters);
+    immunityBoxes.forEach((b) => b.addEventListener('change', applyFilters));
     utilitySelect.addEventListener('change', applyFilters);
     suicideCheckbox.addEventListener('change', applyFilters);
     resetBtn.addEventListener('click', () => {
       searchInput.value = '';
-      immunitySelect.value = '';
+      immunityBoxes.forEach((b) => { b.checked = false; });
       utilitySelect.value = '';
       suicideCheckbox.checked = false;
       classButtons[0].click();
