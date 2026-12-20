@@ -29,7 +29,7 @@
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Unawakened is workable",
-    "summary": "Renewed Spark: each Shock Debuff on the opponent lowers their Defensive Ability Accuracy by 25% (up to 150%), and his Combo Shield returns 10 seconds after it is removed."
+    "summary": "Renewed Spark: each Shock Debuff on the opponent lowers their Defensive Ability Accuracy by 25% (up to 150%), and his Combo Shield returns after a cooldown once it is removed (about 19.7 seconds at Sig 80, 10 seconds at Sig 200)."
   },
   "rotations": {
     "short": "Open with Special 3 (or Special 2) for a Fury so contact hits start inflicting Shocks and Armor Breaks. Follow with Special 1 on an Armor Broken opponent for a guaranteed Stun and burst damage.",
