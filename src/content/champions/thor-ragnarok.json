@@ -1,0 +1,42 @@
+{
+  "name": "Thor (Ragnarok)",
+  "class": "Skill",
+  "tags": [
+    "#Hero",
+    "#God",
+    "#Metal",
+    "#Avengers",
+    "#Defensive: Utility",
+    "#Size: L"
+  ],
+  "immunities": [
+    "Incoming Shock effects last 90% less time (a resistance, not an immunity)"
+  ],
+  "utility": [
+    "Each Shock Debuff he inflicts has a 16% chance to also Stun (2 seconds) and a 45% chance to Armor Break (10 seconds)",
+    "Stunning an opponent with an Armor Break deals a burst of extra Physical Damage equal to 250% of the attack",
+    "Boon of the Gods: fills his Power Meter over 6 seconds, gained every 40 Combo hits or 20 times struck (max 2 stacks)",
+    "30% chance to Auto-Block when an opponent intercepts his dash",
+    "Special 1: 75% chance to Stun for 1.8 seconds (100% at a Combo Meter of 40+)",
+    "Special 2: Armor Break that removes an Armor Up Buff (16 seconds)",
+    "Special 3: Shock plus Thunder God's Wrath, which shocks on contact for 30 seconds"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Renewed Spark adds Attack Rating to Thunder God's Wrath, and each Shock Debuff on the opponent lowers their Ability Accuracy by 20%."
+  },
+  "rotations": {
+    "short": "Throw Special 3 early to apply Shock and gain Thunder God's Wrath. Then use Special 1 as often as you can: each Stun against an Armor Broken opponent triggers the 250% burst damage.",
+    "long": "Keep Shocks on the opponent through Thunder God's Wrath contact hits. Special 2 re-applies Armor Break, but it is paused while Boon of the Gods is active. His Special 3 cannot deal more than 20% of the opponent's Max Health (30% if Armor Broken)."
+  },
+  "defenseTips": "He turns Shock into Stuns and Armor Breaks, so Shock Immune champions and champions that shrug Debuffs remove a lot of his damage. His Boon of the Gods is removed when he is struck by a Special Attack.",
+  "notableSynergies": [
+    {
+      "partnerId": "hulk-ragnarok",
+      "effect": "Team Building Exercise: Thor's Special Attacks become Unblockable while Boon of the Gods is active. Hulk's SMASH attacks have a 20% chance to be Unblockable."
+    }
+  ]
+}

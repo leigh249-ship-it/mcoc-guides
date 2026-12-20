@@ -1,0 +1,40 @@
+{
+  "name": "Killmonger",
+  "class": "Skill",
+  "tags": [
+    "#Villain",
+    "#Wakandan",
+    "#Defensive: Utility",
+    "#Offensive: Burst",
+    "#Size: M"
+  ],
+  "immunities": [
+    "Additional Critical Resistance (a resistance, not an immunity)"
+  ],
+  "utility": [
+    "Vibranium Armor: Armor Rating from the start of the fight, and gains 15% of missing Power whenever he is Debuffed (disabled while Armor Broken)",
+    "Hitting an opponent recovering from a Special Attack grants True Strike for 16 seconds",
+    "Critical Hits have an 80% chance to inflict Bleed",
+    "Special 1: 2 Counterpunch Charges",
+    "Special 2: 3 Indestructible Charges (max 4)",
+    "Special 3: once per fight, a Bleed stack for every Bleed inflicted so far (needs 15+, max 50)"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Reverberation reflects part of the damage he takes as Physical Damage, and he gains extra Attack Rating while Reverberation and True Strike are both active."
+  },
+  "rotations": {
+    "short": "Hit the opponent while they recover from a Special to gain True Strike, and land Critical Hits to build Bleeds toward 15 for Special 3.",
+    "long": "Special 2 provides Indestructible Charges to absorb hits, and Special 1 provides Counterpunch Charges. Throw Special 3 once he has inflicted 15 or more Bleeds."
+  },
+  "defenseTips": "Armor Break disables his Vibranium Armor, and Bleed Immune champions stop Special 3 from working.",
+  "notableSynergies": [
+    {
+      "partnerId": "black-panther",
+      "effect": "Kings: Killmonger can activate his Special 3 Bleed Debuffs an additional 1 time per fight. Black Panther gains a True Strike Passive for 10 seconds when he Intercepts."
+    }
+  ]
+}

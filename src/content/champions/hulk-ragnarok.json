@@ -32,5 +32,22 @@
     "long": "Keep Crowd Excitement high; both fighters' hits and Special Attacks raise it, and it locks at 100 for 7 seconds before resetting to 70. Use Special 1 for Heal Block against regenerating defenders, and Special 2 to Enervate and to Stun at 100. His Special 3 sets Crowd Excitement to 100."
   },
   "defenseTips": "Champions that shrug off Debuffs (Agent Venom, Purify) beat his Enervate and both Stuns, and he has no built-in protection from Bleed or Incinerate. Hyperion's Power Gain and Cosmic Charges hurt him because his damage is all Physical. Be careful throwing Specials into Black Panther (Civil War), since his Stuns are risky against him. He does well against Magik (Heal Block and Face Me), Mephisto (his Incinerate aura keeps Face Me up) and Mordo (an Unstoppable SMASH Heavy punches through Block).",
-  "notableSynergies": []
+  "notableSynergies": [
+    {
+      "partnerId": "thor-ragnarok",
+      "effect": "Team Building Exercise: Hulk's SMASH attacks have a 20% chance to be Unblockable. Thor's Special Attacks become Unblockable while Boon of the Gods is active."
+    },
+    {
+      "partnerId": "black-widow",
+      "effect": "Lullaby: when struck, Hulk has a 20% chance to ready a SMASH for his next attack. Black Widow's Evade chance increases by 100%."
+    },
+    {
+      "partnerId": "hela",
+      "effect": "Off Limits: Hulk's chance to SMASH increases by 400% while Face Me is active. Hela begins the fight with 1 Fury Buff, and gains one if she is without a Fury for 10 seconds."
+    },
+    {
+      "partnerId": "loki",
+      "effect": "Puny God: Hulk gets +1000 Physical Resistance while Unstoppable. Basic Attacks against Loki have a 10% chance to miss while his opponent is under the effect of any Buff."
+    }
+  ]
 }

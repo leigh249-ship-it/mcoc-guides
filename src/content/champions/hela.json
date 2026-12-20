@@ -1,0 +1,37 @@
+{
+  "name": "Hela",
+  "class": "Cosmic",
+  "tags": [
+    "#Villain",
+    "#God",
+    "#Offensive: Raw Damage",
+    "#Size: S"
+  ],
+  "immunities": [],
+  "utility": [
+    "Spirits of the Dead: Fury Buffs last indefinitely while she has Spirits, but each active Fury drains Spirits",
+    "Gains Fury Buffs continuously while charging a Heavy Attack",
+    "Gains Physical Resistance after taking more than 8% of Base Health in one strike (lasts until struck by a Heavy Attack)",
+    "Special 1: 100% chance to gain a Fury Buff",
+    "Special 2: Armor Break for each Fury active (10 seconds)",
+    "Special 3: bonus Physical Damage up to 7% of the target's missing Health, maxed at 5 Furies"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Goddess of Death gives Spirits for each knocked out Champion on her team and an Indestructible Buff the first time she would be knocked out each fight."
+  },
+  "rotations": {
+    "short": "Charge Heavy Attacks to stack Furies, then throw Special 3 at 5 Furies for maximum bonus damage.",
+    "long": "Keep her Spirits up so the Furies do not expire. Special 2 places a bigger Armor Break the more Furies she has active."
+  },
+  "defenseTips": "Her damage is tied to her Fury Buffs, so Nullify and Buff removal hurt her. Striking her with a Heavy Attack removes her Physical Resistance bonus.",
+  "notableSynergies": [
+    {
+      "partnerId": "hulk-ragnarok",
+      "effect": "Off Limits: Hela starts the fight with 1 Fury Buff, and gains one if she is ever without a Fury for 10 seconds. Hulk's chance to SMASH increases by 400% while Face Me is active."
+    }
+  ]
+}

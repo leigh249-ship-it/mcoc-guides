@@ -1,0 +1,40 @@
+{
+  "name": "Loki",
+  "class": "Mystic",
+  "tags": [
+    "#Villain",
+    "#Villain of the Contest",
+    "#God",
+    "#Young Avengers",
+    "#Cabal",
+    "#Control: Denial",
+    "#Size: M"
+  ],
+  "immunities": [],
+  "utility": [
+    "Basic Attacks have a 17.5% chance to Stun for 1 second while the opponent is Cursed",
+    "Heavy Attacks are guaranteed Critical Hits while the opponent is Cursed, and reset the Curse",
+    "Special 1: steals all of the opponent's Buffs (7.5 seconds)",
+    "Special 2: deals Energy Damage equal to 7% of their max Health if he has more Health than the opponent; Passively Unblockable",
+    "Special 3: Curses the opponent and lets him steal Buffs for 10.5 seconds",
+    "Ascendant (Signature Ability): generates 1 bar of Power while he is below 1 bar"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Ascendant generates 1 bar of Power over time whenever he is below 1 bar."
+  },
+  "rotations": {
+    "short": "Open with a Special to Curse the opponent, then use Heavy Attacks: they are guaranteed Critical Hits while Cursed and keep the Curse refreshed.",
+    "long": "Use Special 1 and Special 3 to steal Buffs, and Special 2 when he has more Health than the opponent for a guaranteed percentage hit that cannot be blocked."
+  },
+  "defenseTips": "He steals Buffs, so champions that rely on a few strong Buffs are at risk. Special 2 does nothing unless he has more Health than you.",
+  "notableSynergies": [
+    {
+      "partnerId": "hulk-ragnarok",
+      "effect": "Puny God: Basic Attacks against Loki have a 10% chance to miss while his opponent is under the effect of any Buff. Hulk (Ragnarok) gets +1000 Physical Resistance while Unstoppable."
+    }
+  ]
+}

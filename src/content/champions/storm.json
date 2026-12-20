@@ -1,0 +1,41 @@
+{
+  "name": "Storm",
+  "class": "Mutant",
+  "tags": [
+    "#Hero",
+    "#X-Men",
+    "#X-Force",
+    "#Wakandan",
+    "#Offensive: Burst",
+    "#Size: S"
+  ],
+  "immunities": [
+    "Shock"
+  ],
+  "utility": [
+    "Prowess Buffs (20 seconds, +20% Special Attack damage) from Critical Hits, opponent Purifies, Bleeds on her and blocked Shocks",
+    "If a Skill opponent Purifies a Stun Debuff, it is replaced with a 2 second Stun",
+    "Heavy Attacks pause her Prowess effects",
+    "Special 1: Shock (70% per hit, 100% against a Stunned opponent)",
+    "Special 2: 3 second Stun on the final hit",
+    "Special 3: Precision Buff for 45 seconds"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Conduit grants a Prowess Buff per level of Special Attack used, and each Prowess (up to 10) raises the potency of her Shock Debuffs."
+  },
+  "rotations": {
+    "short": "Throw Special 3 early for the Precision Buff so Critical Hits stack Prowess for later Specials. Special 2 Stuns the opponent, and Special 1 against a Stunned opponent gets a guaranteed Shock.",
+    "long": "Avoid Heavy Attacks when Prowess is high, since they pause it. Land Special 2 first, then follow with Special 1 while they are Stunned."
+  },
+  "defenseTips": "She is Shock Immune, which makes her good against Shock defenders and gives her Prowess each time a Shock is blocked. Opponents who Purify Debuffs also give her Prowess, so shrugging Debuffs is not a clean counter.",
+  "notableSynergies": [
+    {
+      "partnerId": "black-panther",
+      "effect": "Royals: each Shock Debuff on the opponent grants Storm +20% Special Attack damage (max at 5 Shocks). Black Panther gains a 1 second Unblockable Passive when activating a Special Attack during Panther's Might."
+    }
+  ]
+}

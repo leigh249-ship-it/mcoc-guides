@@ -1,0 +1,38 @@
+{
+  "name": "Black Widow",
+  "class": "Skill",
+  "tags": [
+    "#Hero",
+    "#Mercenary",
+    "#S.H.I.E.L.D.",
+    "#Champions",
+    "#Avengers",
+    "#Offensive: Burst",
+    "#Size: S"
+  ],
+  "immunities": [],
+  "utility": [
+    "3% chance to automatically dodge incoming attacks",
+    "Special Attacks: 100% chance to boost Critical Rating and Critical Damage Rating for 8 seconds",
+    "Special 3: 70% chance to Stun for 3.5 seconds",
+    "Subtlety (Signature Ability): reduces the chance of triggering the opponent's abilities (more against Science, less against Mutants)"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Unawakened is workable",
+    "summary": "Subtlety reduces the chance of triggering the opponent's abilities, by 15% more against Science Champions and 15% less against Mutants."
+  },
+  "rotations": {
+    "short": "The wiki's dev notes say to use Special 1 as often as possible to keep her Cruelty and Precision buffs up. Every Special Attack boosts her Critical Rating and Critical Damage.",
+    "long": "Use Special 3 for its 70% chance to Stun, and keep throwing Specials to refresh the 8 second Critical buffs."
+  },
+  "defenseTips": "Subtlety is weaker against Mutants, so expect ability-heavy Mutants to trigger more often against her. Her Stun and critical boosts come only from Special Attacks.",
+  "notableSynergies": [
+    {
+      "partnerId": "hulk-ragnarok",
+      "effect": "Lullaby: Black Widow's Evade chance increases by 100%. Hulk (Ragnarok) has a 20% chance to ready a SMASH when struck."
+    }
+  ]
+}

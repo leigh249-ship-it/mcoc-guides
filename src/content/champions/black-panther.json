@@ -32,5 +32,22 @@
     "long": "Intercept and punish Heavy or Special recovery to keep Panther's Might from pausing. Special 3 refreshes Panther's Might and applies up to 5 Bleeds, while Special 2 gains Attack for each Cruelty Passive and applies extra Bleed when intercepted during Panther's Might."
   },
   "defenseTips": "Bleed Immune champions remove most of his damage. Opponents with plenty of Power Gain are also bad, because he wants them at low Power to keep intercepting.",
-  "notableSynergies": []
+  "notableSynergies": [
+    {
+      "partnerId": "storm",
+      "effect": "Royals: Black Panther gains a 1 second Unblockable Passive when activating a Special Attack during Panther's Might. Each Shock Debuff on the opponent grants Storm +20% Special Attack damage (max at 5)."
+    },
+    {
+      "partnerId": "killmonger",
+      "effect": "Kings: Intercepting the opponent grants Black Panther a True Strike Passive for 10 seconds. Killmonger can activate Special 3 Bleed Debuffs an additional 1 time per fight."
+    },
+    {
+      "partnerId": "iron-fist",
+      "effect": "Warriors: Black Panther starts the fight with 3 Inactive Panther's Might Charges. Iron Fist gets +25% Armor Break Debuff Potency."
+    },
+    {
+      "partnerId": "iron-fist-immortal",
+      "effect": "Warriors: Black Panther starts the fight with 3 Inactive Panther's Might Charges. Iron Fist (Immortal) gets +25% Armor Break Debuff Potency."
+    }
+  ]
 }

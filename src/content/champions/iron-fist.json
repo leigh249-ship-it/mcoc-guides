@@ -1,0 +1,36 @@
+{
+  "name": "Iron Fist",
+  "class": "Mystic",
+  "tags": [
+    "#Hero",
+    "#Defenders",
+    "#Midnight Sons",
+    "#Offensive: Burst",
+    "#Size: S"
+  ],
+  "immunities": [],
+  "utility": [
+    "Critical Hits have a 55% chance to Armor Break (5 seconds)",
+    "8% chance on all attacks to boost Critical Rating for 6 seconds",
+    "Heavy Attacks Nullify 1 Cruelty, Fury and Precision Buff",
+    "Focus (Signature Ability): 21% chance on all attacks to reduce Armor Rating, stacking with each activation"
+  ],
+  "suicideRating": "Neutral",
+  "suicideNotes": "Not rated by the wiki. Neutral is a placeholder.",
+  "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Low Signature Ability level still reaches nearly top damage",
+    "summary": "The wiki's dev notes say he needs his Signature Ability to Armor Break frequently, but that even a low Signature level nearly reaches his top damage."
+  },
+  "rotations": {
+    "short": "Land Critical Hits to Armor Break the opponent, and keep attacking so Focus stacks cumulative Armor Rating reductions.",
+    "long": "Use Heavy Attacks to remove Cruelty, Fury and Precision Buffs, which the wiki notes works well against Cosmic Champions. The wiki lists no mechanical effects for his Special Attacks."
+  },
+  "defenseTips": "His damage depends on Armor Break, so opponents without Armor, or who are immune to Armor Break, blunt him.",
+  "notableSynergies": [
+    {
+      "partnerId": "black-panther",
+      "effect": "Warriors: Iron Fist gets +25% Armor Break Debuff Potency. Black Panther starts the fight with 3 Inactive Panther's Might Charges."
+    }
+  ]
+}
