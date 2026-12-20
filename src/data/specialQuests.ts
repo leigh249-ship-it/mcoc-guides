@@ -1,6 +1,6 @@
 // The Special Quests sub menu. Names come from the MCOC wiki's list of permanent
 // Special Event content. A guide goes in a section when its `category` field
-// equals the section id below; guides without a matching category show under "Other".
+// equals the section id below (page: /special-quests/section/<id>); guides without a matching category show under "Other".
 // Edit this list to add, remove or reorder sections.
 export const SPECIAL_QUESTS = [
   { id: 'realm-of-legends', label: 'Realm of Legends' },
@@ -22,5 +22,5 @@ export const SPECIAL_QUESTS = [
 
 export const specialQuestsMenu = [
   { label: 'All Special Quests', href: '/special-quests' },
-  ...SPECIAL_QUESTS.map((q) => ({ label: q.label, href: `/special-quests#${q.id}` })),
+  ...SPECIAL_QUESTS.map((q) => ({ label: q.label, href: `/special-quests/section/${q.id}` })),
 ];

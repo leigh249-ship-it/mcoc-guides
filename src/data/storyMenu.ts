@@ -1,9 +1,18 @@
-// The Story sub menu. Edit STORY_ACTS to add or remove an Act; the nav dropdown
-// and the sections on /story both read from here.
-export const STORY_ACTS = [9, 8, 7, 6];
+// The Story sub menu. Edit STORY_ACTS to add or remove an Act; the nav dropdown,
+// the Story page and the per-Act pages all read from here.
+// The Epilogue is treated as Act 10 (its guides live in the "epilogue" collection).
+export const STORY_ACTS = [
+  { act: 10, label: 'Act 10', note: 'The Epilogue' },
+  { act: 9, label: 'Act 9', note: '' },
+  { act: 8, label: 'Act 8', note: '' },
+  { act: 7, label: 'Act 7', note: '' },
+  { act: 6, label: 'Act 6', note: '' },
+];
 
 export const storyMenu = [
   { label: 'All Story Quests', href: '/story' },
-  ...STORY_ACTS.map((act) => ({ label: `Act ${act}`, href: `/story#act-${act}` })),
-  { label: 'The Epilogue', href: '/story#epilogue' },
+  ...STORY_ACTS.map((a) => ({
+    label: a.note ? `${a.label} · ${a.note}` : a.label,
+    href: `/story/act/${a.act}`,
+  })),
 ];

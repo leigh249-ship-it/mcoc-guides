@@ -1,0 +1,60 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { STORY_ACTS } from '../../../data/storyMenu';
+
+export function getStaticPaths() {
+  return STORY_ACTS.map((a) => ({ params: { act: String(a.act) }, props: { meta: a } }));
+}
+
+const { meta } = Astro.props;
+const story = (await getCollection('story'))
+  .filter((q) => q.data.act === meta.act)
+  .sort((a, b) => a.data.chapter - b.data.chapter || a.data.quest - b.data.quest);
+// The Epilogue is Act 10.
+const epilogue = meta.act === 10
+  ? (await getCollection('epilogue')).sort(
+      (a, b) => a.data.part - b.data.part || (a.data.quest ?? 0) - (b.data.quest ?? 0)
+    )
+  : [];
+const count = story.length + epilogue.length;
+---
+
+<BaseLayout title={`Story ${meta.label}`} description={`Completion guides for MCOC Story ${meta.label}.`} maxWidth="max-w-6xl">
+  <div class="space-y-8">
+    <header class="border-b border-zinc-800 pb-6 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
+      <div>
+        <p class="text-xs uppercase tracking-wider text-emerald-400 font-semibold"><a href="/story" class="hover:underline">Story Quests</a></p>
+        <h1 class="text-3xl font-bold mt-1">{meta.label}{meta.note && <span class="text-zinc-400 font-normal"> · {meta.note}</span>}</h1>
+      </div>
+      <span class="text-sm text-zinc-400">{count} {count === 1 ? 'guide' : 'guides'} published</span>
+    </header>
+
+    {count > 0 ? (
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+        {story.map((q) => (
+          <a href={`/story/${q.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-emerald-500/50 transition space-y-1.5">
+            <div class="flex items-center justify-between text-xs text-emerald-400 font-medium">
+              <span>Act {q.data.act}.{q.data.chapter}.{q.data.quest}</span>
+              <span class="text-zinc-500">{q.data.paths.length} paths</span>
+            </div>
+            <div class="font-semibold text-zinc-100">{q.data.title}</div>
+            {q.data.overview && <p class="text-xs text-zinc-400 line-clamp-2">{q.data.overview}</p>}
+          </a>
+        ))}
+        {epilogue.map((q) => (
+          <a href={`/epilogue/${q.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-emerald-500/50 transition space-y-1.5">
+            <div class="flex items-center justify-between text-xs text-emerald-400 font-medium">
+              <span>Epilogue {q.data.quest ? `Part ${q.data.part}.${q.data.quest}` : `Part ${q.data.part}`}</span>
+              <span class="text-zinc-500">{q.data.paths.length} paths</span>
+            </div>
+            <div class="font-semibold text-zinc-100">{q.data.title}</div>
+            {q.data.overview && <p class="text-xs text-zinc-400 line-clamp-2">{q.data.overview}</p>}
+          </a>
+        ))}
+      </div>
+    ) : (
+      <p class="text-sm text-zinc-500">No {meta.label} guides yet.</p>
+    )}
+  </div>
+</BaseLayout>

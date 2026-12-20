@@ -1,0 +1,48 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { SPECIAL_QUESTS } from '../../../data/specialQuests';
+
+export function getStaticPaths() {
+  return SPECIAL_QUESTS.map((q) => ({ params: { id: q.id }, props: { meta: q } }));
+}
+
+const { meta } = Astro.props;
+const guides = (await getCollection('everest'))
+  .filter((g) => g.data.category === meta.id)
+  .sort((a, b) => a.data.title.localeCompare(b.data.title));
+---
+
+<BaseLayout title={meta.label} description={`Guides for ${meta.label} in Marvel Contest of Champions.`} maxWidth="max-w-6xl">
+  <div class="space-y-8">
+    <header class="border-b border-zinc-800 pb-6 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
+      <div>
+        <p class="text-xs uppercase tracking-wider text-purple-400 font-semibold"><a href="/special-quests" class="hover:underline">Special Quests</a></p>
+        <h1 class="text-3xl font-bold mt-1">{meta.label}</h1>
+      </div>
+      <span class="text-sm text-zinc-400">{guides.length} {guides.length === 1 ? 'guide' : 'guides'} published</span>
+    </header>
+
+    {guides.length > 0 ? (
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        {guides.map((guide) => (
+          <a href={`/special-quests/${guide.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-5 hover:border-purple-500/50 transition space-y-2">
+            <div class="flex items-center justify-between text-xs text-purple-400 font-medium">
+              <span>{guide.data.reviveEstimate}</span>
+              <span class="text-zinc-500">{guide.data.paths.length} paths</span>
+            </div>
+            <h2 class="font-semibold text-base text-zinc-100">{guide.data.title}</h2>
+            <p class="text-xs text-zinc-400 line-clamp-2">{guide.data.subtitle ?? guide.data.overview}</p>
+            {guide.data.restrictions && (
+              <p class="text-[11px] text-zinc-500 pt-2 border-t border-zinc-800/80">
+                <strong class="text-zinc-400">Restriction:</strong> {guide.data.restrictions}
+              </p>
+            )}
+          </a>
+        ))}
+      </div>
+    ) : (
+      <p class="text-sm text-zinc-500">No {meta.label} guides yet.</p>
+    )}
+  </div>
+</BaseLayout>

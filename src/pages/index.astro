@@ -1,6 +1,8 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { STORY_ACTS } from '../data/storyMenu';
+import { SPECIAL_QUESTS } from '../data/specialQuests';
 import MasteryToggle from '../components/MasteryToggle.astro';
 
 const [storyQuests, epilogueQuests, carinaGuides, everestGuides, champions] =
@@ -103,49 +105,16 @@ const sortedEverest = [...everestGuides].sort((a, b) =>
     <section id="story" class="space-y-5 scroll-mt-24">
       <div class="flex items-center justify-between border-b border-zinc-800 pb-3">
         <h2 class="text-2xl font-bold">Story Quests</h2>
-        <span class="text-xs text-zinc-400">{storyQuests.length + sortedEpilogue.length} published</span>
+        <a href="/story" class="text-xs text-zinc-400 hover:text-zinc-200">{storyQuests.length + sortedEpilogue.length} published</a>
       </div>
-      {sortedActs.length > 0 || sortedEpilogue.length > 0 ? (
-        <div class="space-y-6">
-          {sortedActs.map(({ act, quests }) => (
-            <div class="space-y-3">
-              <h3 class="text-sm font-semibold uppercase tracking-wider text-zinc-400">Act {act}</h3>
-              <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
-                {quests.map((q) => (
-                  <a href={`/story/${q.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-emerald-500/50 transition space-y-1.5">
-                    <div class="flex items-center justify-between text-xs text-emerald-400 font-medium">
-                      <span>Act {q.data.act}.{q.data.chapter}.{q.data.quest}</span>
-                      <span class="text-zinc-500">{q.data.paths.length} paths</span>
-                    </div>
-                    <div class="font-semibold text-zinc-100">{q.data.title}</div>
-                  </a>
-                ))}
-              </div>
-            </div>
-          ))}
-          {sortedEpilogue.length > 0 && (
-            <div id="epilogue" class="space-y-3 scroll-mt-24">
-              <h3 class="text-sm font-semibold uppercase tracking-wider text-zinc-400">The Epilogue <span class="normal-case tracking-normal text-zinc-500">Post-Act 9</span></h3>
-              <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
-                {sortedEpilogue.map((q) => {
-                  const partLabel = q.data.quest ? `Part ${q.data.part}.${q.data.quest}` : `Part ${q.data.part}`;
-                  return (
-                    <a href={`/epilogue/${q.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-emerald-500/50 transition space-y-1.5">
-                      <div class="flex items-center justify-between text-xs text-emerald-400 font-medium">
-                        <span>Epilogue {partLabel}</span>
-                        <span class="text-zinc-500">{q.data.paths.length} paths</span>
-                      </div>
-                      <div class="font-semibold text-zinc-100">{q.data.title}</div>
-                    </a>
-                  );
-                })}
-              </div>
-            </div>
-          )}
-        </div>
-      ) : (
-        <p class="text-sm text-zinc-500">No story guides added yet.</p>
-      )}
+      <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-3">
+        {STORY_ACTS.map((a) => (
+          <a href={`/story/act/${a.act}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-emerald-500/50 transition">
+            <div class="font-semibold text-zinc-100">{a.label}</div>
+            <div class="text-xs text-zinc-400">{a.note || 'Story'}</div>
+          </a>
+        ))}
+      </div>
     </section>
 
     <section id="carina" class="space-y-5 scroll-mt-24">
@@ -171,24 +140,15 @@ const sortedEverest = [...everestGuides].sort((a, b) =>
     <section id="special-quests" class="space-y-5 scroll-mt-24">
       <div class="flex items-center justify-between border-b border-zinc-800 pb-3">
         <h2 class="text-2xl font-bold">Special Quests</h2>
-        <span class="text-xs text-zinc-400">{sortedEverest.length} published</span>
+        <a href="/special-quests" class="text-xs text-zinc-400 hover:text-zinc-200">{sortedEverest.length} published</a>
       </div>
-      {sortedEverest.length > 0 ? (
-        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
-          {sortedEverest.map((guide) => (
-            <a href={`/special-quests/${guide.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-purple-500/50 transition space-y-1.5">
-              <div class="flex items-center justify-between text-xs text-purple-400 font-medium">
-                <span>{guide.data.reviveEstimate}</span>
-                <span class="text-zinc-500">{guide.data.paths.length} paths</span>
-              </div>
-              <div class="font-semibold text-zinc-100">{guide.data.title}</div>
-              <p class="text-xs text-zinc-400 line-clamp-1">{guide.data.subtitle ?? guide.data.overview}</p>
-            </a>
-          ))}
-        </div>
-      ) : (
-        <p class="text-sm text-zinc-500">No Special Quest guides added yet.</p>
-      )}
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
+        {SPECIAL_QUESTS.map((q) => (
+          <a href={`/special-quests/section/${q.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-purple-500/50 transition">
+            <div class="font-semibold text-zinc-100 text-sm">{q.label}</div>
+          </a>
+        ))}
+      </div>
     </section>
   </div>
 </BaseLayout>
