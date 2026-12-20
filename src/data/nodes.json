@@ -1,12 +1,314 @@
 {
   "biohazard": {
     "name": "Biohazard",
-    "summary": "Hitting the defender has a chance to inflict Bleed; hitting into their block has a chance to inflict Poison.",
-    "counters": ["Bleed Immunity", "Poison Immunity", "Ghost", "Magneto (Red)"]
+    "summary": "When the defender is struck, 20% chance to inflict Bleed (100% of Attack over 7.5 seconds). When the defender blocks an attack, 50% chance to inflict Poison (100% of Attack over 7.5 seconds).",
+    "counters": [
+      "Bleed Immunity",
+      "Poison Immunity"
+    ]
+  },
+  "caustic-temper": {
+    "name": "Caustic Temper",
+    "summary": "The defender has a 50% chance to inflict Poison when struck (15% of your Max Health over 10 seconds). If you have no active Fury Buffs, the defender takes 90% less damage.",
+    "counters": [
+      "Poison Immunity",
+      "Fury Buffs"
+    ]
+  },
+  "explosive-personality": {
+    "name": "Explosive Personality",
+    "summary": "When the defender blocks an attack they gain an indefinite 25% Armor Up Buff. At 5 stacks the Armor Ups are removed and you take Direct Damage equal to 25% of your Max Health.",
+    "counters": [
+      "Armor Break"
+    ]
+  },
+  "enhanced-bleed": {
+    "name": "Enhanced Bleed",
+    "summary": "Bleed abilities are 40% more effective.",
+    "counters": [
+      "Bleed Immunity"
+    ]
+  },
+  "enhanced-incinerate": {
+    "name": "Enhanced Incinerate",
+    "summary": "Incinerate abilities are 40% more effective.",
+    "counters": [
+      "Incinerate Immunity"
+    ]
+  },
+  "enhanced-shock": {
+    "name": "Enhanced Shock",
+    "summary": "Shock abilities are 40% more effective.",
+    "counters": [
+      "Shock Immunity"
+    ]
+  },
+  "enhanced-armor-up": {
+    "name": "Enhanced Armor Up",
+    "summary": "Armor Up abilities are 40% more effective.",
+    "counters": [
+      "Armor Break"
+    ]
+  },
+  "enhanced-crits": {
+    "name": "Enhanced Crits",
+    "summary": "+40% Critical Rate and Damage.",
+    "counters": [
+      "Critical Resistance"
+    ]
   },
   "enhanced-special-1": {
     "name": "Enhanced Special 1",
-    "summary": "Defender's Special 1 deals 40% more damage and is harder to survive on block.",
-    "counters": ["Dexterity", "Power Control"]
+    "summary": "Special 1 deals 30% more damage, and its first melee hit or instant projectile hit (a beam or psychic blast) is Unblockable. Projectiles with flight time, like an arrow or rock, are not Unblockable.",
+    "counters": [
+      "Dexterity Mastery",
+      "Power Control"
+    ]
+  },
+  "thorns-physical": {
+    "name": "Thorns (Physical)",
+    "summary": "When struck by a contact attack (level 2), the defender has a 60% chance to deal 10% of their Attack as a burst of Physical Damage back at you.",
+    "counters": [
+      "Physical Resistance"
+    ]
+  },
+  "power-leak": {
+    "name": "Power Leak",
+    "summary": "The defender's Critical Hits have a 50% chance to drain 1 Bar of your Power over 6 seconds.",
+    "counters": [
+      "Critical Resistance"
+    ]
+  },
+  "buffed-up": {
+    "name": "Buffed Up",
+    "summary": "The defender takes 100% less damage when you have fewer than 3 Buffs active. The Buffs can be of the same type.",
+    "counters": [
+      "Champions that hold 3+ Buffs"
+    ]
+  },
+  "buffet": {
+    "name": "Buffet",
+    "summary": "Every 7 seconds the next Buff you trigger is immediately Nullified, and the defender Regenerates Max Health each time (5% at level 1, 10% at level 2).",
+    "counters": [
+      "Champions that do not rely on Buffs"
+    ]
+  },
+  "all-natural": {
+    "name": "All Natural",
+    "summary": "You cannot gain Buffs and the defender cannot be inflicted with any Debuffs.",
+    "counters": [
+      "Champions that do not rely on Buffs or Debuffs"
+    ]
+  },
+  "aggravate": {
+    "name": "Aggravate",
+    "summary": "While you are suffering from a Debuff, your Defensive Ability Accuracy is reduced by 50%."
+  },
+  "armored-assault": {
+    "name": "Armored Assault",
+    "summary": "While the defender has an Armor Up Buff active they gain +65% Attack Rating and become Passively Unblockable.",
+    "counters": [
+      "Armor Break",
+      "Nullify"
+    ]
+  },
+  "natural-armor": {
+    "name": "Natural Armor",
+    "summary": "At level 1, Armor Break Debuffs inflicted on the defender are 25% more potent, but the defender takes 50% less damage from all sources unless they are suffering an Armor Break Debuff.",
+    "counters": [
+      "Armor Break"
+    ]
+  },
+  "arc-overload": {
+    "name": "Arc Overload",
+    "summary": "At the start of the fight and then every 20 seconds at level 1 (15 at level 2, 10 at level 3), the defender gains a 25% Armor Up Buff and a Regeneration Buff that heals 25% of Max Health. The Buffs last 6 seconds.",
+    "counters": [
+      "Nullify",
+      "Armor Break",
+      "Heal Block"
+    ]
+  },
+  "vigor": {
+    "name": "Vigor",
+    "summary": "Every 15 seconds the defender Regenerates 50% of Base Health over 5 seconds. The timer refreshes each time the defender reaches another 25% of missing Health.",
+    "counters": [
+      "Heal Block"
+    ]
+  },
+  "recovery": {
+    "name": "Recovery",
+    "summary": "Healing and Regeneration abilities recover 50% more Health."
+  },
+  "heal-block-passive": {
+    "name": "Heal Block (Passive)",
+    "summary": "You are permanently affected by a Passive Heal Block."
+  },
+  "heal-block-debuff": {
+    "name": "Heal Block (Debuff)",
+    "summary": "You are permanently affected by a Heal Block Debuff."
+  },
+  "heal-prevention": {
+    "name": "Heal Prevention",
+    "summary": "You are unable to heal through any means."
+  },
+  "special-attack-heal-block": {
+    "name": "Special Attack Heal Block",
+    "summary": "The defender's Special Attacks inflict a Heal Block Debuff and a Passive Fate Seal against Regeneration Buffs for 10 seconds."
+  },
+  "energize": {
+    "name": "Energize",
+    "summary": "Increases Combat Power Rate by 100% for both Champions."
+  },
+  "power-draw": {
+    "name": "Power Draw",
+    "summary": "Whenever you inflict the defender with a damaging Debuff, you gain a Power Gain Buff that increases your Defensive Combat Power Rate by 10% for 10 seconds."
+  },
+  "power-lock-passive": {
+    "name": "Power Lock 1 (Passive)",
+    "summary": "You suffer from a Power Lock Passive after acquiring one bar of Power."
+  },
+  "power-removal": {
+    "name": "Power Removal",
+    "summary": "The first hit of the defender's Special Attacks removes 100% of your Power."
+  },
+  "power-shield": {
+    "name": "Power Shield",
+    "summary": "Your basic attacks deal no damage but still generate Power, and your Special Attacks deal 400% more damage."
+  },
+  "special-1-lock": {
+    "name": "Special 1 Lock",
+    "summary": "The defender's Special 1 is Special Locked."
+  },
+  "special-3-lock": {
+    "name": "Special 3 Lock",
+    "summary": "The defender's Special 3 is Special Locked."
+  },
+  "special-2-bias": {
+    "name": "Special 2 Bias",
+    "summary": "This defender is more likely to activate Special Attack 2."
+  },
+  "special-3-bias": {
+    "name": "Special 3 Bias",
+    "summary": "This defender is more likely to activate Special Attack 3."
+  },
+  "special-bias": {
+    "name": "Special Bias",
+    "summary": "This defender is more likely to activate Special 3 first, then Special 2, then Special 1."
+  },
+  "unblockable-specials": {
+    "name": "Unblockable Specials",
+    "summary": "The defender's Special Attacks are Passively Unblockable. This is not affected by Ability Accuracy.",
+    "counters": [
+      "Dexterity Mastery",
+      "Evade abilities"
+    ]
+  },
+  "unblockable-opener": {
+    "name": "Unblockable Opener",
+    "summary": "The defender's attacks are Passively Unblockable for the first 6 seconds of the fight.",
+    "counters": [
+      "Dexterity Mastery",
+      "Evade abilities"
+    ]
+  },
+  "unblockable-finale": {
+    "name": "Unblockable Finale",
+    "summary": "Attacks are Unblockable as long as the defender's Health remains below 25%.",
+    "counters": [
+      "Dexterity Mastery",
+      "Evade abilities"
+    ]
+  },
+  "true-strike": {
+    "name": "True Strike",
+    "summary": "The defender's attacks ignore Armor, Resistance, Evasion, and Auto-Block."
+  },
+  "tank-buster": {
+    "name": "Tank Buster",
+    "summary": "At level 1, the defender's Critical Damage and Combat Power Rate increase by up to 75% based on your Block Proficiency."
+  },
+  "aggressive": {
+    "name": "Aggressive",
+    "summary": "This defender is more aggressive and excels at offensive abilities like Heavy and Dash Attacks."
+  },
+  "defensive": {
+    "name": "Defensive",
+    "summary": "This defender is more passive and excels at defensive abilities like Blocking and Dodging."
+  },
+  "heavy-bias": {
+    "name": "Heavy Bias",
+    "summary": "The defender launches Heavy Attacks more often (5% more at level 1)."
+  },
+  "combo-shield": {
+    "name": "Combo Shield",
+    "summary": "The defender's Combo Meter is not reset after being struck."
+  },
+  "combo-up": {
+    "name": "Combo Up",
+    "summary": "Every 1 second (level 2) the defender's Combo Meter increases by 1. If you perform an intercept, the timer pauses for 10 seconds."
+  },
+  "bubble-shield": {
+    "name": "Bubble Shield",
+    "summary": "At level 1, each time you block an attack your Block Proficiency drops by 2%. After 10 stacks, the defender's next attack is Unblockable."
+  },
+  "bleed-vulnerability": {
+    "name": "Bleed Vulnerability",
+    "summary": "While the defender is Bleeding, your Attack Rating is increased by 200% when landing an attack."
+  },
+  "stun-vulnerability": {
+    "name": "Stun Vulnerability",
+    "summary": "While the defender is Stunned, your Attack Rating is increased by 200% when landing an attack."
+  },
+  "dash-vulnerability": {
+    "name": "Dash Vulnerability",
+    "summary": "While the defender is dashing forward, your Attack Rating is increased by 200% when landing an attack."
+  },
+  "physical-resistance": {
+    "name": "Physical Resistance",
+    "summary": "+40% Physical Resistance."
+  },
+  "critical-resistance": {
+    "name": "Critical Resistance",
+    "summary": "+80% Critical Resistance."
+  },
+  "immunity-armor-break": {
+    "name": "Immunity (Armor Break)",
+    "summary": "The defender is immune to Armor Break Debuffs."
+  },
+  "immunity-bleed": {
+    "name": "Immunity (Bleed)",
+    "summary": "The defender is immune to Bleed effects."
+  },
+  "immunity-coldsnap": {
+    "name": "Immunity (Coldsnap)",
+    "summary": "The defender is immune to Coldsnap effects."
+  },
+  "immunity-debuffs": {
+    "name": "Immunity (Debuffs)",
+    "summary": "The defender is immune to Debuffs."
+  },
+  "immunity-incinerate": {
+    "name": "Immunity (Incinerate)",
+    "summary": "The defender is immune to Incinerate effects."
+  },
+  "immunity-poison": {
+    "name": "Immunity (Poison)",
+    "summary": "The defender is immune to Poison effects."
+  },
+  "immunity-shock": {
+    "name": "Immunity (Shock)",
+    "summary": "The defender is immune to Shock effects."
+  },
+  "immunity-stun": {
+    "name": "Immunity (Stun)",
+    "summary": "The defender is immune to Stun effects."
+  },
+  "immunity-taunt": {
+    "name": "Immunity (Taunt)",
+    "summary": "The defender is immune to Taunt effects."
+  },
+  "stun-immunity": {
+    "name": "Stun Immunity",
+    "summary": "The defender is immune to the effects of Stun."
   }
 }
