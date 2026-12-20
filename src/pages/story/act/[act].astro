@@ -1,13 +1,17 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import CompleteToggle from '../../../components/CompleteToggle.astro';
+import ShowCompleted from '../../../components/ShowCompleted.astro';
 import { STORY_ACTS } from '../../../data/storyMenu';
+import { getAct, questLabel, questTypeLabel, pretty } from '../../../data/story';
 
 export function getStaticPaths() {
   return STORY_ACTS.map((a) => ({ params: { act: String(a.act) }, props: { meta: a } }));
 }
 
 const { meta } = Astro.props;
+const data = getAct(meta.act);
 const story = (await getCollection('story'))
   .filter((q) => q.data.act === meta.act)
   .sort((a, b) => a.data.chapter - b.data.chapter || a.data.quest - b.data.quest);
@@ -17,9 +21,10 @@ const epilogue = meta.act === 10
       (a, b) => a.data.part - b.data.part || (a.data.quest ?? 0) - (b.data.quest ?? 0)
     )
   : [];
-const count = story.length + epilogue.length;
-import CompleteToggle from '../../../components/CompleteToggle.astro';
-import ShowCompleted from '../../../components/ShowCompleted.astro';
+const dataQuests = data ? data.chapters.flatMap((c) => c.quests) : [];
+const count = story.length + epilogue.length + dataQuests.length;
+const dataIds = dataQuests.map((q) => `quest:${q.id}`);
+const REWARD_LABEL: Record<string, string> = { completion: 'Completion rewards', exploration: 'Exploration rewards', pathRewards: 'Path rewards', milestones: 'Milestone rewards' };
 ---
 
 <BaseLayout title={`Story ${meta.label}`} description={`Completion guides for MCOC Story ${meta.label}.`} maxWidth="max-w-6xl">
@@ -27,12 +32,69 @@ import ShowCompleted from '../../../components/ShowCompleted.astro';
     <header class="border-b border-zinc-800 pb-6 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
       <div>
         <p class="text-xs uppercase tracking-wider text-emerald-400 font-semibold"><a href="/story" class="hover:underline">Story Quests</a></p>
-        <h1 class="text-3xl font-bold mt-1">{meta.label}{meta.note && <span class="text-zinc-400 font-normal"> · {meta.note}</span>}</h1>
+        <h1 class="text-3xl font-bold mt-1">{meta.label}{(data?.title || meta.note) && <span class="text-zinc-400 font-normal"> · {data?.title ?? meta.note}</span>}</h1>
       </div>
-      <div class="flex items-center gap-4"><span class="text-sm text-zinc-400">{count} {count === 1 ? 'guide' : 'guides'} published</span><ShowCompleted /></div>
+      <div class="flex items-center gap-4">
+        <span class="text-sm text-zinc-400" data-progress-ids={dataIds.join(',')}>{count} {count === 1 ? 'quest' : 'quests'}</span>
+        <ShowCompleted />
+      </div>
     </header>
 
-    {count > 0 ? (
+    {data && (
+      <section class="rounded-xl bg-zinc-900/60 border border-zinc-800 p-5 space-y-3 text-sm">
+        <div class="flex flex-wrap gap-x-6 gap-y-1 text-zinc-300">
+          {data.releaseDate && <span><span class="text-zinc-500">Released:</span> {data.releaseDate}</span>}
+          {data.energyPerTile && <span><span class="text-zinc-500">Energy per tile:</span> {data.energyPerTile}</span>}
+          {data.energyPerChapterCompletion && <span><span class="text-zinc-500">Per chapter:</span> {data.energyPerChapterCompletion} completion / {data.energyPerChapterExploration} exploration</span>}
+        </div>
+        {data.progressionUnlock && <p class="text-zinc-300"><span class="text-zinc-500">Progression:</span> {data.progressionUnlock}</p>}
+        {data.summary && <p class="text-zinc-300">{data.summary}</p>}
+        {data.actMechanics && Object.entries(data.actMechanics).map(([k, v]) => <p class="text-zinc-300"><strong class="text-zinc-100">{pretty(k)}.</strong> {v}</p>)}
+        {data.globalNodes && (
+          <div><h2 class="text-xs uppercase tracking-wider text-zinc-500 mb-1">Global nodes</h2>
+            <ul class="space-y-1 text-zinc-300">{data.globalNodes.map((n) => <li><strong class="text-zinc-100">{n.name}.</strong> {n.effect}</li>)}</ul></div>
+        )}
+        {data.actRewards && (
+          <details><summary class="cursor-pointer text-emerald-400 hover:underline">Act rewards</summary>
+            <ul class="mt-2 space-y-0.5 text-zinc-300 list-disc pl-5">{data.actRewards.map((r) => <li>{r}</li>)}</ul></details>
+        )}
+      </section>
+    )}
+
+    {data && data.chapters.map((c) => (
+      <section class="space-y-3">
+        <div class="flex flex-wrap items-baseline gap-x-4 gap-y-1">
+          <h2 class="text-xl font-semibold">{meta.act === 10 ? `Chapter ${c.chapter}` : `${meta.act}.${c.chapter}`} · {c.title}</h2>
+          <span class="text-xs text-zinc-500">
+            {c.releaseDate && <>Released {c.releaseDate}</>}
+            {c.energyCompletion && <> · {c.energyCompletion} energy to complete, {c.energyExploration} to explore</>}
+          </span>
+        </div>
+        {c.rewards && (
+          <details class="text-sm"><summary class="cursor-pointer text-emerald-400 hover:underline">Chapter rewards</summary>
+            <div class="mt-2 grid sm:grid-cols-2 gap-4">
+              {Object.entries(c.rewards).map(([k, list]) => (
+                <div><h3 class="text-xs uppercase tracking-wider text-zinc-500 mb-1">{REWARD_LABEL[k] ?? pretty(k)}</h3>
+                  <ul class="space-y-0.5 text-zinc-300 list-disc pl-5">{list.map((r) => <li>{r}</li>)}</ul></div>
+              ))}
+            </div></details>
+        )}
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+          {c.quests.map((q) => (
+            <div class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-emerald-500/50 transition flex flex-col" data-complete-item={`quest:${q.id}`}><a href={`/story/quest/${q.id}`} class="block flex-1 space-y-1.5">
+              <div class="flex items-center justify-between text-xs text-emerald-400 font-medium">
+                <span>{questLabel(meta.act, q)}</span>
+                <span class="text-zinc-500">{questTypeLabel(q)}</span>
+              </div>
+              <div class="font-semibold text-zinc-100">{q.title}</div>
+              <p class="text-xs text-zinc-400 line-clamp-2">{q.bosses.map((b) => b.name).join(' · ')}</p>
+            </a><CompleteToggle id={`quest:${q.id}`} /></div>
+          ))}
+        </div>
+      </section>
+    ))}
+
+    {(story.length > 0 || epilogue.length > 0) && (
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
         {story.map((q) => (
           <div class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-emerald-500/50 transition flex flex-col" data-complete-item={`story:${q.id}`}><a href={`/story/${q.id}`} class="block flex-1 space-y-1.5">
@@ -55,6 +117,8 @@ import ShowCompleted from '../../../components/ShowCompleted.astro';
           </a><CompleteToggle id={`epilogue:${q.id}`} /></div>
         ))}
       </div>
+    )}
+    {count > 0 ? (
       <p data-all-done class="hidden text-sm text-zinc-500">Everything here is completed. Tick "Show completed" to see it.</p>
     ) : (
       <p class="text-sm text-zinc-500">No {meta.label} guides yet.</p>

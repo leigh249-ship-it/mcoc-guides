@@ -2,14 +2,15 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { STORY_ACTS } from '../../data/storyMenu';
+import { storyCount } from '../../data/story';
 
 const story = await getCollection('story');
 const epilogue = await getCollection('epilogue');
 const acts = STORY_ACTS.map((a) => ({
   ...a,
-  count: story.filter((q) => q.data.act === a.act).length + (a.act === 10 ? epilogue.length : 0),
+  count: story.filter((q) => q.data.act === a.act).length + (a.act === 10 ? epilogue.length : 0) + storyCount(a.act),
 }));
-const total = story.length + epilogue.length;
+const total = acts.reduce((n, a) => n + a.count, 0);
 ---
 
 <BaseLayout title="Story Quests" description="Completion guides, path breakdowns, and boss phases for MCOC Story Quests." maxWidth="max-w-6xl">
@@ -26,7 +27,7 @@ const total = story.length + epilogue.length;
     <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
       {acts.map((a) => (
         <a href={`/story/act/${a.act}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-5 hover:border-emerald-500/50 transition space-y-1">
-          <div class="text-xs text-emerald-400 font-medium">{a.count} {a.count === 1 ? 'guide' : 'guides'}</div>
+          <div class="text-xs text-emerald-400 font-medium">{a.count} {a.count === 1 ? 'quest' : 'quests'}</div>
           <div class="text-lg font-semibold text-zinc-100">{a.label}</div>
           {a.note && <div class="text-xs text-zinc-400">{a.note}</div>}
         </a>

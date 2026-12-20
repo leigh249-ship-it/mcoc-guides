@@ -1,0 +1,51 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import BossDetail from '../../../components/BossDetail.astro';
+import CompleteToggle from '../../../components/CompleteToggle.astro';
+import { allStoryQuests, questLabel, questTypeLabel } from '../../../data/story';
+
+export async function getStaticPaths() {
+  const all = allStoryQuests();
+  return all.map((e, i) => ({
+    params: { id: e.quest.id },
+    props: { act: e.act.act, actTitle: e.act.title, chapter: e.chapter, quest: e.quest,
+      prev: all[i - 1]?.chapter.id === e.chapter.id ? all[i - 1].quest : null,
+      next: all[i + 1]?.chapter.id === e.chapter.id ? all[i + 1].quest : null },
+  }));
+}
+const { act, actTitle, chapter, quest, prev, next } = Astro.props;
+const champs = new Set((await getCollection('champions')).map((c) => c.id));
+const slugFor = (b: { championId?: string }) => (b.championId && champs.has(b.championId) ? b.championId : null);
+const label = questLabel(act, quest);
+const typeLabel = questTypeLabel(quest);
+---
+<BaseLayout title={`${quest.title} · ${label}`} description={`${label} ${quest.title}: boss line-up and details.`} maxWidth="max-w-4xl">
+  <div class="space-y-8">
+    <header class="border-b border-zinc-800 pb-6 space-y-2">
+      <p class="text-xs uppercase tracking-wider text-emerald-400 font-semibold">
+        <a href="/story" class="hover:underline">Story</a> · <a href={`/story/act/${act}`} class="hover:underline">{act === 10 ? 'Act 10 · Epilogue' : `Act ${act} · ${actTitle}`}</a>
+      </p>
+      <h1 class="text-3xl font-bold">{quest.title}</h1>
+      <p class="text-sm text-zinc-400">{label} · Chapter: {chapter.title}{quest.energyPerTile ? ` · ${quest.energyPerTile} energy per tile` : ''}{typeLabel ? ` · ${typeLabel}` : ''}</p>
+      <div class="pt-1"><CompleteToggle id={`quest:${quest.id}`} variant="page" /></div>
+    </header>
+
+    <section class="space-y-3">
+      <h2 class="text-xl font-semibold">{quest.bosses.length > 1 ? 'Boss choices' : 'Boss'}</h2>
+      {quest.choiceNodeBeforeBoss && <p class="text-sm text-zinc-400">A Choice Node sits before the boss, so you can swap in a full-health counter from your roster.</p>}
+      <div class="space-y-4">{quest.bosses.map((b) => <BossDetail boss={b} champSlug={slugFor(b)} />)}</div>
+    </section>
+
+    {quest.paths && (
+      <section class="space-y-3"><h2 class="text-xl font-semibold">Paths</h2>
+        {quest.paths.map((p: any) => <div class="rounded-lg bg-zinc-900/70 border border-zinc-800 p-4 text-sm space-y-1"><div class="font-medium text-zinc-100">{p.label}</div>{p.classGate && <p class="text-zinc-300">Class gate: {p.classGate}</p>}</div>)}
+      </section>
+    )}
+
+    <nav class="flex justify-between gap-4 text-sm border-t border-zinc-800 pt-4">
+      {prev ? <a href={`/story/quest/${prev.id}`} class="text-emerald-400 hover:underline">← {prev.title}</a> : <span />}
+      {next ? <a href={`/story/quest/${next.id}`} class="text-emerald-400 hover:underline">{next.title} →</a> : <span />}
+    </nav>
+  </div>
+</BaseLayout>

@@ -1,0 +1,2930 @@
+{
+ "acts": [
+  {
+   "act": 7,
+   "title": "The Union",
+   "energyPerTile": 3,
+   "progressionUnlock": "Completing Act 7 Chapter 4 (plus owning 3x 6-Star Rank 4 Champions) unlocks the Paragon title.",
+   "actRewards": [
+    "1x 6-Star Rank Up Gem (1 to 2)",
+    "1x 6-Star Rank Up Gem (2 to 3)",
+    "1x 6-Star Awakening Gem Crystal",
+    "1x 6-Star Nexus Hero Crystal",
+    "50x 6-Star Signature Stones"
+   ],
+   "actMechanics": {
+    "questStructure": "4 Chapters x 6 Quests, 6 paths per quest, 6 encounters per path, 3 path-independent boss choices (for quests 1-5), and 1-3 Choice Nodes right before the final bosses.",
+    "energyPerChapter7_4": "414 completion / 2484 exploration"
+   },
+   "chapters": [
+    {
+     "id": "7-1",
+     "chapter": 1,
+     "title": "Brave New Battlerealm",
+     "quests": [
+      {
+       "id": "7-1-1",
+       "act": 7,
+       "chapter": 1,
+       "questNumber": 1,
+       "title": "Reboot",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Black Widow (Deadly Origin)",
+         "chapterBoss": false
+        },
+        {
+         "name": "Yondu",
+         "chapterBoss": false
+        },
+        {
+         "name": "Black Widow (Claire Voyant)",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "7-1-2",
+       "act": 7,
+       "chapter": 1,
+       "questNumber": 2,
+       "title": "Break Out",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Green Goblin",
+         "chapterBoss": false
+        },
+        {
+         "name": "Venom",
+         "chapterBoss": false
+        },
+        {
+         "name": "Rhino",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "7-1-3",
+       "act": 7,
+       "chapter": 1,
+       "questNumber": 3,
+       "title": "Recycle",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Hulkbuster",
+         "chapterBoss": false
+        },
+        {
+         "name": "Red Hulk",
+         "chapterBoss": false
+        },
+        {
+         "name": "Vision (Aarkus)",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "7-1-4",
+       "act": 7,
+       "chapter": 1,
+       "questNumber": 4,
+       "title": "Usurp",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Juggernaut",
+         "chapterBoss": false
+        },
+        {
+         "name": "Hela",
+         "chapterBoss": false
+        },
+        {
+         "name": "Wolverine (Weapon X)",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "7-1-5",
+       "act": 7,
+       "chapter": 1,
+       "questNumber": 5,
+       "title": "Mashup",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Punishing Angel",
+         "chapterBoss": false
+        },
+        {
+         "name": "Electro Luke",
+         "chapterBoss": false
+        },
+        {
+         "name": "Nightcarnage",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "7-1-6",
+       "act": 7,
+       "chapter": 1,
+       "questNumber": 6,
+       "title": "Remix",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Ice Phoenix",
+         "chapterBoss": false
+        },
+        {
+         "name": "Spider-Witch",
+         "chapterBoss": false
+        },
+        {
+         "name": "Gwenperion",
+         "chapterBoss": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "7-2",
+     "chapter": 2,
+     "title": "Upset the Meta",
+     "quests": [
+      {
+       "id": "7-2-1",
+       "act": 7,
+       "chapter": 2,
+       "questNumber": 1,
+       "title": "Wakeup",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Magneto",
+         "chapterBoss": false
+        },
+        {
+         "name": "Mole Man",
+         "chapterBoss": false
+        },
+        {
+         "name": "M.O.D.O.K.",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "7-2-2",
+       "act": 7,
+       "chapter": 2,
+       "questNumber": 2,
+       "title": "Zoning",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Magneto (House of X)",
+         "chapterBoss": false
+        },
+        {
+         "name": "Guardian",
+         "chapterBoss": false
+        },
+        {
+         "name": "Tigra",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "7-2-3",
+       "act": 7,
+       "chapter": 2,
+       "questNumber": 3,
+       "title": "Footsies",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Hit-Monkey",
+         "chapterBoss": false
+        },
+        {
+         "name": "Venom the Duck",
+         "chapterBoss": false
+        },
+        {
+         "name": "Punisher 2099",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "7-2-4",
+       "act": 7,
+       "chapter": 2,
+       "questNumber": 4,
+       "title": "Poke",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Abomination (Immortal)",
+         "chapterBoss": false
+        },
+        {
+         "name": "Nova",
+         "chapterBoss": false
+        },
+        {
+         "name": "Man-Thing",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "7-2-5",
+       "act": 7,
+       "chapter": 2,
+       "questNumber": 5,
+       "title": "Frame by Frame",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Platinumpool",
+         "chapterBoss": false
+        },
+        {
+         "name": "Void",
+         "chapterBoss": false
+        },
+        {
+         "name": "Dragon Man",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "7-2-6",
+       "act": 7,
+       "chapter": 2,
+       "questNumber": 6,
+       "title": "Negative Edge",
+       "energyPerTile": 3,
+       "questType": "chapter-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "championId": "gwenmaster",
+         "name": "Gwenmaster",
+         "class": "Superior",
+         "tags": [
+          "Unplayable",
+          "Control: Denial",
+          "Size: S"
+         ],
+         "keyImmunitiesAndResistances": {
+          "immunities": [
+           "Special Lock",
+           "Power Lock",
+           "Power Drain",
+           "Power Steal",
+           "Power Burn",
+           "Ability Accuracy modification"
+          ],
+          "resistances": [
+           "Attacker Ability Power Rate -75%",
+           "SP1 and Basics cannot Miss",
+           "Max 5% Max HP loss per hit",
+           "Incoming DoT potency reduced 100%",
+           "Debuff duration -50%"
+          ]
+         },
+         "coreMechanicsSummary": {
+          "countdownToDestruction": "30s Countdown (SP2 Special Locked while active). Interrupting Gwenmaster pauses Countdown 3s (or Special duration +3s). On expiry, sets Power to 2 Bars and unlocks SP2. If expired naturally: deals 6% Attacker Max HP Direct Damage and repeats the current Plot Armor. If triggered by breaking Plot Armor: deals 50% Gwenmaster Max HP Direct Damage (+3% per 5s remaining as Prowess) and advances to the next Plot Armor.",
+          "specials": "SP2 stuns Attacker and resolves Countdown damage, then resets both Power bars to 0 and purifies Debuffs. SP3 is guaranteed instant K.O."
+         },
+         "phases": [
+          {
+           "phase": 1,
+           "name": "Emma Frost's Insulated Leggings",
+           "mechanics": "Diamond Form when 1 Bar below Attacker; above Attacker drops it and grants +50% Prowess. SP1 inflicts Reverse Controls (2.20s).",
+           "strategy": "Keep her 1 Bar above you until she has 4 Prowess, then Dex her SP1 to break Plot Armor."
+          },
+          {
+           "phase": 2,
+           "name": "Killmonger's Royal Necklace",
+           "mechanics": "60 Counterpunch charges (0.75s Unstoppable on block). Hits/blocks remove 1; knockdowns remove 3. SP1 triggers Vibranium Armor (10s, reflects up to 100% contact Special damage).",
+           "strategy": "Break to 0 Counterpunch charges quickly with aggressive hits and knockdowns; avoid contact Specials into Vibranium."
+          },
+          {
+           "phase": 3,
+           "name": "Invisible Woman's Wedding Ring",
+           "mechanics": "Force Field absorbs 90% of damage (286,538.9 HP in 7.2.6). Intercepts/Specials grant +300% Fury (5s). SP1 grants Invisibility (2.20s, paused until Miss or Bleed).",
+           "strategy": "Chain Intercepts and Specials with +300% Fury to shatter the Force Field."
+          },
+          {
+           "phase": 4,
+           "name": "Doom's Favorite Hoodie",
+           "mechanics": "Aura of Haazareth grants Unstoppable vs repeated knockdowns and steals 5% Power/sec. Knockdowns grant Energize (+45% CPR). SP1 Shock becomes 1.5s Stun on Heavy charge.",
+           "strategy": "Knock her down once each with Heavy, SP1, SP2, and SP3 to break Plot Armor."
+          },
+          {
+           "phase": 5,
+           "name": "Aarkus's Retro Cape",
+           "mechanics": "Near her: she gains 10% Bar/sec. Far away: inflicts immunity-ignoring Armor Break every 2.20s. SP1 Frozen Air inflicts Coldsnap (639.7/s in 7.2.6) if Armor Broken nearby.",
+           "strategy": "Stack 10 Armor Breaks by staying back briefly, then knock her down."
+          },
+          {
+           "phase": 6,
+           "name": "Iron Man's Flashy Aviators",
+           "mechanics": "6 Passive Armor Ups (+1 every 14s, paused if Armor Broken). SP1 gives indefinite 100% Auto-Block (removed by Heavy-interrupting her Heavy, -1 Armor Up). Block breaks or L4 hits remove 1 Armor Up.",
+           "strategy": "Clear all Armor Ups with L4 combo enders, block breaks, or Heavy-interrupts."
+          }
+         ],
+         "suicideFriendly": false,
+         "suicideNotes": "Requires frequent SP1/SP2/SP3 knockdowns in Phase 4 and zero DoT value (100% DoT potency reduction).",
+         "chapterBoss": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "7-3",
+     "chapter": 3,
+     "title": "A Matter of Time",
+     "quests": [
+      {
+       "id": "7-3-1",
+       "act": 7,
+       "chapter": 3,
+       "questNumber": 1,
+       "title": "Uncertainty",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Ultron (Classic)",
+         "chapterBoss": false
+        },
+        {
+         "name": "Red Goblin",
+         "chapterBoss": false
+        },
+        {
+         "name": "Taskmaster",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "7-3-2",
+       "act": 7,
+       "chapter": 3,
+       "questNumber": 2,
+       "title": "Dichotomy",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Cosmic Ghost Rider",
+         "chapterBoss": false
+        },
+        {
+         "name": "Hulk (Immortal)",
+         "chapterBoss": false
+        },
+        {
+         "name": "Old Man Logan",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "7-3-3",
+       "act": 7,
+       "chapter": 3,
+       "questNumber": 3,
+       "title": "Bootstrap",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Spider-Man (Stark Enhanced)",
+         "chapterBoss": false
+        },
+        {
+         "name": "Spider-Ham",
+         "chapterBoss": false
+        },
+        {
+         "name": "Spider-Man (Stealth Suit)",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "7-3-4",
+       "act": 7,
+       "chapter": 3,
+       "questNumber": 4,
+       "title": "Cruel to Be Kind",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Symbiote Supreme",
+         "chapterBoss": false
+        },
+        {
+         "name": "Doctor Strange",
+         "chapterBoss": false
+        },
+        {
+         "name": "Sorcerer Supreme",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "7-3-5",
+       "act": 7,
+       "chapter": 3,
+       "questNumber": 5,
+       "title": "All Ravens Are Black",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Elsa Bloodstone",
+         "chapterBoss": false
+        },
+        {
+         "name": "Warlock",
+         "chapterBoss": false
+        },
+        {
+         "name": "Cable",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "7-3-6",
+       "act": 7,
+       "chapter": 3,
+       "questNumber": 6,
+       "title": "Death May Die",
+       "energyPerTile": 3,
+       "questType": "chapter-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "championId": "kang-the-conqueror-act-7-3",
+         "name": "Kang the Conqueror (Act 7.3)",
+         "class": "Tech",
+         "tags": [
+          "Unplayable",
+          "Villain",
+          "Villain of the Contest",
+          "Metal",
+          "Chronos Corps",
+          "Size: M",
+          "Defensive: Guard"
+         ],
+         "keyImmunitiesAndResistances": {
+          "immunities": [
+           "Miss",
+           "Power Lock",
+           "Power Steal",
+           "Power Drain",
+           "Power Burn",
+           "Special Lock at 3 Bars"
+          ],
+          "resistances": [
+           "Enhanced Neuro-Kinetic Suit reduces damage by 90% (75% at 1 Bar, 55% at 2 Bars, 30% at 3 Bars)",
+           "Gains +2046.4 Attack vs Cosmic",
+           "Stun duration -0.1s per future Stun"
+          ]
+         },
+         "coreMechanicsSummary": {
+          "powerLoop": "10s timer randomly picks 0, 1, 2, or 3 Bars. Matching that Bar count on expiry grants 1 cross-fight Power Charge (or deals 12,278.4 Direct Damage if missed). Knocking Kang down with the matching Special removes Power Loop immediately and awards a Power Charge. Hitting him with a Heavy pauses timer 3.50s.",
+          "phaseTransitions": "9.50s transition (Indestructible; defensive 6s, then Unblockable/aggressive/un-knockdownable 3.50s). Resets both Power bars to 0."
+         },
+         "specials": {
+          "sp1": "Hits stun 2.40s; blocked hits drain 50% Bar; whiffed hits grant Kang 50% Bar.",
+          "sp2": "Applies Power Lock + Special Lock (8s); Kang gains 100% of Power you would gain.",
+          "sp3": "Guaranteed instant K.O."
+         },
+         "phases": [
+          {
+           "phase": 1,
+           "name": "Phase 1",
+           "hpRange": "100% to 91%",
+           "mechanics": "3 Power Charges trigger 10s Time Collapse (Stunned, 0% suit DR, +25% Attack & +10% CPR/APR per Charge).",
+           "strategy": "Match 3 Power Loop prompts (or knock down with matching Special) to burst during Time Collapse."
+          },
+          {
+           "phase": 2,
+           "name": "Phase 2",
+           "hpRange": "90% to 51%",
+           "mechanics": "4 Power Charges for Time Collapse. Both Specials cost 50% Power. Gain 1-7% Bar/sec. Power Loop grants dormant Furies (10% Attack each) that transfer to Attacker on Power Charge and activate in Time Collapse. -60% AA during Specials.",
+           "strategy": "Exploit half-cost Specials and transferred Fury stacks during Time Collapse."
+          },
+          {
+           "phase": 3,
+           "name": "Phase 3",
+           "hpRange": "50% to 2%",
+           "mechanics": "6 Power Charges for Time Collapse. Lose 1-7% Bar/sec. Repeating same combo ender (L4/M2/Heavy) drains 50% Bar.",
+           "strategy": "Vary combo enders strictly and watch SP1 Power Drain (+50% flat potency)."
+          },
+          {
+           "phase": 4,
+           "name": "Phase 4",
+           "hpRange": "2% and Below",
+           "mechanics": "100% DR against everything except SP3. Power Loop removed. Kang gains 18% Bar/sec and is Unblockable (SP1/SP2 locked). Attacker gains up to 25% Bar/sec based on proximity.",
+           "strategy": "Stay right in Kang's face to race to SP3 before he reaches 3 Bars, then finish with SP3."
+          }
+         ],
+         "suicideFriendly": false,
+         "suicideNotes": "Heavy Special matching and SP3 finisher; SP1 block drains make Recoil awkward.",
+         "chapterBoss": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "7-4",
+     "chapter": 4,
+     "title": "Kangdom Come",
+     "releaseDate": "2022-03-23",
+     "energyCompletion": 414,
+     "energyExploration": 2484,
+     "quests": [
+      {
+       "id": "7-4-1",
+       "act": 7,
+       "chapter": 4,
+       "questNumber": 1,
+       "title": "Manifest Destiny",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Guillotine 2099",
+         "chapterBoss": false
+        },
+        {
+         "name": "Darkhawk",
+         "chapterBoss": false
+        },
+        {
+         "name": "Ultron",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "7-4-2",
+       "act": 7,
+       "chapter": 4,
+       "questNumber": 2,
+       "title": "Tempting Fate",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Sabretooth",
+         "chapterBoss": false
+        },
+        {
+         "name": "Crossbones",
+         "chapterBoss": false
+        },
+        {
+         "name": "Yellowjacket",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "7-4-3",
+       "act": 7,
+       "chapter": 4,
+       "questNumber": 3,
+       "title": "Paradise Lost",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "King Groot",
+         "chapterBoss": false
+        },
+        {
+         "name": "Mangog",
+         "chapterBoss": false
+        },
+        {
+         "name": "Purgatory",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "7-4-4",
+       "act": 7,
+       "chapter": 4,
+       "questNumber": 4,
+       "title": "Between the Eons",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Mojo",
+         "chapterBoss": false
+        },
+        {
+         "name": "Annihilus",
+         "chapterBoss": false
+        },
+        {
+         "name": "Super-Skrull",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "7-4-5",
+       "act": 7,
+       "chapter": 4,
+       "questNumber": 5,
+       "title": "Future Tense",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Mister Negative",
+         "chapterBoss": false
+        },
+        {
+         "name": "Killmonger",
+         "chapterBoss": false
+        },
+        {
+         "name": "Namor",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "7-4-6",
+       "act": 7,
+       "chapter": 4,
+       "questNumber": 6,
+       "title": "No Tomorrow",
+       "energyPerTile": 3,
+       "questType": "chapter-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "championId": "superior-kang",
+         "name": "Superior Kang",
+         "class": "Superior",
+         "tags": [
+          "Unplayable",
+          "Defensive: Guard",
+          "Villain",
+          "Villain of the Contest",
+          "Size: M"
+         ],
+         "keyImmunitiesAndResistances": {
+          "immunities": [
+           "Power Lock",
+           "Special Lock",
+           "Ability Accuracy modification",
+           "Regeneration Rate modification"
+          ],
+          "resistances": [
+           "Damage cap 3% Max HP per hit",
+           "Neurokinetic Armor 75% DR",
+           "Power Steal/Drain/Burn -60%",
+           "Block unbreakable",
+           "Attackers suffer -200% True Strike/Accuracy/Sense AA",
+           "Willpower and Despair disabled"
+          ]
+         },
+         "coreMechanicsSummary": {
+          "timestreamAndSlipstream": "Hitting Kang while Stunned, Dashing, Heavying, or recovering from a Special triggers Counter-Attack (back booster + avoidable Beam). Parry or Dex the Beam for 1 persistent Slipstream Charge. At 10 Charges, next Counter-Attack triggers Wounded (20s Stun, Neurokinetic Armor off, +25% CPR). Repeating the same opening strike gets Blocked + 2s Passive Stun + Archive Buff/Debuff.",
+          "theArchive": "Logs targeted Buffs on Attacker and Debuffs on Kang. Every 15s grants Kang a random Archive Buff and you a random Archive Debuff. On the 5th restart per phase, starts 15s Evangelos Timer (expiry = instant K.O. SP3)."
+         },
+         "specials": {
+          "sp1": "Random Archive Buff on activation; Dex all hits for 1 Slipstream Charge.",
+          "sp2": "Unlocks in Phase 2; Dex all hits for 2 Slipstream Charges.",
+          "sp3": "Guaranteed instant K.O. (Evangelos)."
+         },
+         "phases": [
+          {
+           "phase": 1,
+           "name": "Unique Buffs",
+           "hpRange": "Full HP bar",
+           "mechanics": "+30% damage per Unique Buff on Attacker while Wounded (max 8). SP2 locked.",
+           "strategy": "Vary your opening strikes (L/M/Heavy/Special), build 10 Slipstream Charges via Counter-Attack Beams/SP1, then burst during Wounded with Unique Buffs."
+          },
+          {
+           "phase": 2,
+           "name": "Unique Debuffs",
+           "hpRange": "Full HP reset",
+           "mechanics": "+30% damage per Unique Debuff on Kang while Wounded (max 8). SP2 unlocks. Counter-Attacks vary fight speed (Slow-Mo / Normal / Fast-Forward).",
+           "strategy": "Dex SP2 for 2 Slipstream Charges at a time and apply Unique Debuffs during Wounded."
+          },
+          {
+           "phase": 3,
+           "name": "Buffs",
+           "hpRange": "Full HP reset",
+           "mechanics": "+20% damage per Buff on Attacker while Wounded (max 12). Blocks last 2 opening strikes used. Immune to Nullify/Stagger/Fateseal.",
+           "strategy": "Cycle 3+ distinct opening strikes so you never trigger his Block penalty."
+          },
+          {
+           "phase": 4,
+           "name": "Damaging Debuffs",
+           "hpRange": "Full HP reset",
+           "mechanics": "+20% damage per Damaging Debuff on Kang while Wounded (max 12). Single 80s Evangelos Timer (SP3 on expiry). SP1/SP2 alter fight speed. -200% Purify/Cleanse AA. At 0 HP he becomes Wounded — land 5 Basic Attacks to finish.",
+           "strategy": "Race the 80s Evangelos Timer with DoT champions, watch tempo shifts during Specials, then finish with 5 Basic Attacks."
+          }
+         ],
+         "suicideFriendly": false,
+         "suicideNotes": "Willpower and Despair are completely disabled, and fight speed shifts punish passive Recoil play.",
+         "chapterBoss": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "act": 8,
+   "title": "The Radiance",
+   "releaseDate": "2022-09-21",
+   "energyPerTile": 3,
+   "actMechanics": {
+    "weaponNodes": "Act 8 Weapon Nodes give defenders dangerous buffs countered by Disarm Nodes (Parry, Wall Knock-Down, Intercept). Disarming puts the Weapon on cooldown, clears its effects, and enables Unarmed Nodes (huge damage boost windows) or Capture Nodes (8.2+: steal the Weapon Node effect briefly).",
+    "choiceNodes": "1-3 Choice Nodes sit before the Final Bosses in every quest to swap in a full-HP boss counter."
+   },
+   "globalNodes": [
+    {
+     "name": "Adrenaline Rush",
+     "effect": "Attacker gains up to 100% Damage Reduction at all times, scaling with current Adrenaline (gained after being struck)."
+    },
+    {
+     "name": "Hold the Line",
+     "effect": "Attacker gains up to +80% Block Proficiency at all times, scaling with current Adrenaline."
+    },
+    {
+     "name": "Pulling Rank – 6-Stars",
+     "effect": "6-Star Attackers gain a permanent Attack Bonus based on Rank (+100 to +2000)."
+    }
+   ],
+   "chapters": [
+    {
+     "id": "8-1",
+     "chapter": 1,
+     "title": "Casting Shadows",
+     "releaseDate": "2022-09-21",
+     "energyCompletion": 414,
+     "energyExploration": 2484,
+     "rewards": {
+      "completion": [
+       "22,500x T3 Alpha Catalyst Fragments",
+       "28,500x T6 Basic Catalyst Fragments",
+       "1x 6-Star Rank Up Gem Crystal (2 to 3)",
+       "25x 6-Star Signature Stone Crystal",
+       "20,000x 6-Star Hero Crystal Shards",
+       "1,500,000 Gold"
+      ],
+      "exploration": [
+       "1x 6-Star Rank Up Gem Crystal (3 to 4)",
+       "1x 6-Star Awakening Gem Crystal",
+       "30,000x 6-Star Hero Crystal Shards",
+       "50x 6-Star Signature Stones",
+       "1x 25% T6 Class Catalyst Fragment Selector",
+       "3,000,000 Gold"
+      ],
+      "pathRewards": [
+       "90 Units",
+       "200,000 Gold",
+       "2x 25% T5 Class Catalyst Fragment Crystal",
+       "4,000x 6-Star Hero Crystal Shards",
+       "108,000x T2 Alpha Catalyst Fragments",
+       "67,500x T5 Basic Catalyst Fragments"
+      ]
+     },
+     "quests": [
+      {
+       "id": "8-1-1",
+       "act": 8,
+       "chapter": 1,
+       "questNumber": 1,
+       "title": "Old Sins",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Red Skull",
+         "chapterBoss": false
+        },
+        {
+         "name": "The Hood",
+         "chapterBoss": false
+        },
+        {
+         "name": "Stryfe",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "8-1-2",
+       "act": 8,
+       "chapter": 1,
+       "questNumber": 2,
+       "title": "Dark Horse",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Black Panther (Civil War)",
+         "chapterBoss": false
+        },
+        {
+         "name": "War Machine",
+         "chapterBoss": false
+        },
+        {
+         "name": "She-Hulk",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "8-1-3",
+       "act": 8,
+       "chapter": 1,
+       "questNumber": 3,
+       "title": "The Valley",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Diablo",
+         "chapterBoss": false
+        },
+        {
+         "name": "Mister Sinister",
+         "chapterBoss": false
+        },
+        {
+         "name": "Psycho-Man",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "8-1-4",
+       "act": 8,
+       "chapter": 1,
+       "questNumber": 4,
+       "title": "Me and Mine",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Corvus Glaive",
+         "chapterBoss": false
+        },
+        {
+         "name": "Ebony Maw",
+         "chapterBoss": false
+        },
+        {
+         "name": "Proxima Midnight",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "8-1-5",
+       "act": 8,
+       "chapter": 1,
+       "questNumber": 5,
+       "title": "Without a Doubt",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Wasp",
+         "chapterBoss": false
+        },
+        {
+         "name": "Hercules",
+         "chapterBoss": false
+        },
+        {
+         "name": "Daredevil (Hell's Kitchen)",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "8-1-6",
+       "act": 8,
+       "chapter": 1,
+       "questNumber": 6,
+       "title": "Pitch Black",
+       "energyPerTile": 3,
+       "questType": "chapter-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "championId": "black-widow-scytalis",
+         "name": "Black Widow (Scytalis)",
+         "class": "Skill",
+         "tags": [
+          "Unplayable",
+          "Offensive: Burst",
+          "Control: Counter",
+          "Villain",
+          "Mercenary",
+          "Size: S"
+         ],
+         "keyImmunitiesAndResistances": {
+          "immunities": [
+           "Ability Accuracy modification"
+          ],
+          "resistances": [
+           "Corrupted Armor reduces all incoming damage by 85% (ignores True Strike/True Damage)",
+           "Attackers suffer -200% True Strike / True Accuracy AA"
+          ]
+         },
+         "coreMechanicsSummary": {
+          "widowsBite": "On Evade, maneuvers back and counter-attacks with two energy blasts (cannot Miss, Stun Immune during Evade). Final blast grants 38% Bar to Scytalis on contact or to Attacker on block.",
+          "widowsAmbush": "After Specials, sets a Trap (20s duration after arming). Stepping on it Roots the Attacker (4.50s) and gives Scytalis Unblockable (4.50s). Triggering it during your Special or activating a Special while Rooted breaks it and grants an indefinite +10% Special Damage Prowess (persists across fights). Forcing Scytalis onto her own Trap stuns her 7s, removes Corrupted Armor 15s (+600% dmg taken, +50% attacker Combat Power Rate), and grants Prowess."
+         },
+         "specials": {
+          "sp1": "Sabotage Debuff (12s, -70% DAA, 1255.8 Direct Damage when defensive abilities fail).",
+          "sp2": "Precision (+8600) and Cruelty (+1689.29) Passives for 18s.",
+          "sp3": "Guaranteed instant K.O."
+         },
+         "phases": [
+          {
+           "phase": 1,
+           "name": "Target Acquired",
+           "hpRange": "100% to 81%",
+           "mechanics": "100% Evade on Medium combo enders for the rest of the fight. Traps arm 1.50s after SP1.",
+           "strategy": "End combos with Lights. Bait SP1, wait 1.50s, push or knock her into the Trap to strip Corrupted Armor."
+          },
+          {
+           "phase": 2,
+           "name": "Commence Operation",
+           "hpRange": "80% to 41%",
+           "mechanics": "No longer vulnerable to Traps from normal hits (must knock down with Heavy/Special). Traps arm 3.50s after SP2.",
+           "strategy": "Bait SP2, wait 3.50s, knock her down with Heavy or Special into the Trap."
+          },
+          {
+           "phase": 3,
+           "name": "Agent Provocateur",
+           "hpRange": "40% to 6%",
+           "mechanics": "Traps arm 5.50s after SP1.",
+           "strategy": "Bait SP1, stall 5.50s, knock her down into the Trap."
+          },
+          {
+           "phase": 4,
+           "name": "Final Objective",
+           "hpRange": "5% and Below",
+           "mechanics": "100% Evade on Heavy Attacks even while Stunned. Traps arm 7.50s after SP2. Corrupted Armor cannot be removed by Traps; each hit of a Special consumes a Prowess to remove 10% damage reduction.",
+           "strategy": "Stop throwing Heavies. Knock her onto an SP2 Trap with a Special to stack Prowess, then finish with a multi-hit Special."
+          }
+         ],
+         "suicideFriendly": false,
+         "suicideNotes": "Punishes passive Recoil play because Special management breaks Root and cracks Phase 4 Armor; Mutant class has Class Bonus.",
+         "chapterBoss": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "8-2",
+     "chapter": 2,
+     "title": "Blinding Light",
+     "releaseDate": "2023-04-19",
+     "energyCompletion": 414,
+     "energyExploration": 2484,
+     "rewards": {
+      "completion": [
+       "20,000x 6-Star Hero Crystal Shards",
+       "1,000x 7-Star Hero Crystal Shards",
+       "25x 6-Star Signature Stone Crystals",
+       "1x T5 Class Catalyst Crystal",
+       "1x 6-Star Generic Rank Up Gem (2 to 3)",
+       "1x T3 Alpha Catalyst",
+       "1x T6 Basic Catalyst",
+       "4x 25% T6 Class Catalyst Fragment Crystals",
+       "1,500,000x Gold"
+      ],
+      "exploration": [
+       "2x 6-Star Nexus Hero Crystals",
+       "3,000x 7-Star Hero Crystal Shards",
+       "50x 6-Star Generic Signature Stones",
+       "1x 6-Star Generic Awakening Gem",
+       "2x T5 Class Catalyst Crystals",
+       "1x 6-Star Generic Rank Up Gem (3 to 4)",
+       "3x T3 Alpha Catalysts",
+       "3x T6 Basic Catalysts",
+       "4x 25% T6 Class Catalyst Fragment Selectors",
+       "3,000,000x Gold"
+      ],
+      "pathRewards": [
+       "400,000x Gold",
+       "2x 25% T5 Class Catalyst Fragment Crystals",
+       "6,000x 6-Star Hero Crystal Shards",
+       "22,500x T3 Alpha Catalyst Fragments",
+       "28,500x T6 Basic Catalyst Fragments",
+       "1x T6 Class Catalyst Fragment Crystal",
+       "90x Units"
+      ]
+     },
+     "quests": [
+      {
+       "id": "8-2-1",
+       "act": 8,
+       "chapter": 2,
+       "questNumber": 1,
+       "title": "Reflection",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Scarlet Witch",
+         "chapterBoss": false
+        },
+        {
+         "name": "Vision",
+         "chapterBoss": false
+        },
+        {
+         "name": "Black Panther",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "8-2-2",
+       "act": 8,
+       "chapter": 2,
+       "questNumber": 2,
+       "title": "Refraction",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Elektra",
+         "chapterBoss": false
+        },
+        {
+         "name": "Domino",
+         "chapterBoss": false
+        },
+        {
+         "name": "Deadpool (X-Force)",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "8-2-3",
+       "act": 8,
+       "chapter": 2,
+       "questNumber": 3,
+       "title": "Diffraction",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Nimrod",
+         "chapterBoss": false
+        },
+        {
+         "name": "Joe Fixit",
+         "chapterBoss": false
+        },
+        {
+         "name": "Ronan",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "8-2-4",
+       "act": 8,
+       "chapter": 2,
+       "questNumber": 4,
+       "title": "Looking Glass",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Morningstar",
+         "chapterBoss": false
+        },
+        {
+         "name": "Scorpion",
+         "chapterBoss": false
+        },
+        {
+         "name": "Masacre",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "8-2-5",
+       "act": 8,
+       "chapter": 2,
+       "questNumber": 5,
+       "title": "Prism",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Sersi",
+         "chapterBoss": false
+        },
+        {
+         "name": "Peni Parker",
+         "chapterBoss": false
+        },
+        {
+         "name": "Kitty Pryde",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "8-2-6",
+       "act": 8,
+       "chapter": 2,
+       "questNumber": 6,
+       "title": "Superposition",
+       "energyPerTile": 3,
+       "questType": "chapter-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "championId": "hulk-bahamet",
+         "name": "Hulk (Bahamet)",
+         "class": "Science",
+         "tags": [
+          "Unplayable",
+          "Defensive: Tank",
+          "Gamma",
+          "Villain",
+          "Villain of the Contest",
+          "Size: XL"
+         ],
+         "keyImmunitiesAndResistances": {
+          "immunities": [
+           "Poison",
+           "Intimidate",
+           "Enervate",
+           "Power Lock",
+           "Special Lock",
+           "Ability Accuracy modification"
+          ],
+          "resistances": [
+           "Reduces Power Steal/Drain/Burn by 60%",
+           "Reduces Attacker Willpower by 75%"
+          ]
+         },
+         "coreMechanicsSummary": {
+          "corruptedArmor": "85% damage reduction, blocks True Strike/Accuracy/Sense, and allows blocking Unblockable attacks.",
+          "gammaBuildUp": "Every 8s: far away gives X-Gamma Charge; close gives Volatility Charge. Purifying debuffs gives Volatility and re-inflicts as Passive. At 3 X-Gamma triggers Gamma Reactor (10s, 70% burst energy damage, Incinerate 9161 over 10s if close 1.5s). Throwing Specials at 3+ Volatility fires Radiation Blast (4580.5 Energy Damage).",
+          "removalCharges": "Throw a Special into Radiation Blast for +1 Bar, Unstoppable/Indestructible, and 1 Removal Charge. Removing armor gives persistent Cruelty (+93.75 Crit Damage) and an 18s window (+500% dmg taken, +50% attacker CPR). Same Special twice in a row triggers 100% Auto-Block (Keen Mind)."
+         },
+         "specials": {
+          "sp1": "Disorient 25% (10s) and Incinerate (9161 Energy Damage over 10s).",
+          "sp2": "Wither 80% and Suppression 33% (both 10s).",
+          "sp3": "Guaranteed instant K.O."
+         },
+         "phases": [
+          {
+           "phase": 1,
+           "name": "In Control",
+           "hpRange": "100% to 81%",
+           "mechanics": "Remove Corrupted Armor by knocking Bahamet down while holding a Removal Charge.",
+           "strategy": "Stay close for Volatility, bait Special -> Special into Blast -> knockdown."
+          },
+          {
+           "phase": 2,
+           "name": "Rage Build Up",
+           "hpRange": "80% to 41%",
+           "mechanics": "With Removal Charge active, reflect Radiation Blast with Heavy Attack or Well-Timed Block (+25% longer window on Parry).",
+           "strategy": "Alternate SP1/SP2 to avoid Keen Mind Auto-Block; Parry-reflect Radiation Blasts."
+          },
+          {
+           "phase": 3,
+           "name": "Gamma Release",
+           "hpRange": "40% to 11%",
+           "mechanics": "25% chance Radiation Blast is a red Fire Blast (cannot be reflected, applies Incinerate 9161 over 10s through block/Specials).",
+           "strategy": "Dodge red Fire Blasts; only reflect green Radiation Blasts."
+          },
+          {
+           "phase": 4,
+           "name": "Gamma Meltdown",
+           "hpRange": "10% and Below",
+           "mechanics": "No Removal Charge needed. Each reflected Blast strips 20% DR (+5% per Parry reflect). Bahamet can Auto-Block reflected blasts (-25% AA per Auto-Block, resets on hit).",
+           "strategy": "Bounce green Radiation Blasts back and forth until DR hits 0%, then K.O."
+          }
+         ],
+         "suicideFriendly": false,
+         "suicideNotes": "Willpower reduced 75%, purifying hurts you, and Keen Mind forces alternating SP1/SP2.",
+         "chapterBoss": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "8-3",
+     "chapter": 3,
+     "title": "Illumination",
+     "releaseDate": "2023-10-18",
+     "quests": [
+      {
+       "id": "8-3-1",
+       "act": 8,
+       "chapter": 3,
+       "questNumber": 1,
+       "title": "Reality Check",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Gorr",
+         "chapterBoss": false
+        },
+        {
+         "name": "Vulture",
+         "chapterBoss": false
+        },
+        {
+         "name": "Omega Sentinel",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "8-3-2",
+       "act": 8,
+       "chapter": 3,
+       "questNumber": 2,
+       "title": "Shame the Devil",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Mephisto",
+         "chapterBoss": false
+        },
+        {
+         "name": "Dormammu",
+         "chapterBoss": false
+        },
+        {
+         "name": "Attuma",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "8-3-3",
+       "act": 8,
+       "chapter": 3,
+       "questNumber": 3,
+       "title": "The Sun, The Moon",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Knull",
+         "chapterBoss": false
+        },
+        {
+         "name": "Venompool",
+         "chapterBoss": false
+        },
+        {
+         "name": "Anti-Venom",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "8-3-4",
+       "act": 8,
+       "chapter": 3,
+       "questNumber": 4,
+       "title": "High Fidelity",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Wong",
+         "chapterBoss": false
+        },
+        {
+         "name": "Thing",
+         "chapterBoss": false
+        },
+        {
+         "name": "Misty Knight",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "8-3-5",
+       "act": 8,
+       "chapter": 3,
+       "questNumber": 5,
+       "title": "Children and Fools",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Havok",
+         "chapterBoss": false
+        },
+        {
+         "name": "Bishop",
+         "chapterBoss": false
+        },
+        {
+         "name": "Quicksilver",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "8-3-6",
+       "act": 8,
+       "chapter": 3,
+       "questNumber": 6,
+       "title": "Stranger Than Fiction",
+       "energyPerTile": 3,
+       "questType": "chapter-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "championId": "iron-man-cerastes",
+         "name": "Iron Man (Cerastes)",
+         "class": "Tech",
+         "tags": [
+          "Unplayable",
+          "Metal",
+          "Size: M",
+          "Villain",
+          "Villain of the Contest",
+          "Stark Tech"
+         ],
+         "keyImmunitiesAndResistances": {
+          "immunities": [
+           "Slow",
+           "Neutralize",
+           "Power Drain",
+           "Power Lock",
+           "Ability Accuracy modification"
+          ],
+          "resistances": [
+           "Removes Attacker Indestructible/Immortality (once/fight grants Cerastes 6s Indestructible)",
+           "3 Corrupted Armor variants each reduce damage by 30%"
+          ]
+         },
+         "coreMechanicsSummary": {
+          "spiritBonus": "Attacker Spirit Gain Rate increased by 400%.",
+          "armorVariants": "Leg Armor (knockdowns, max 300), Shield Armor (hitting Block or breaking/bypassing Auto-Block, max 300), Spirit Armor (final hit of Striker, max 300). Each hit damages 100 stacks (+5 per Unique Buff, max 125). Repairs 1 stack every 0.40s (50% slower in Specials/Strikers; 35% faster vs Mutants; 70% faster if Infuriated). Damaging a variant locks it until another variant is damaged. Breaking one lasts 12s (+1s per Armor Break/DoT, up to 18s), gives +125% dmg taken, and refreshes active breaks. Breaking all 3 stuns Cerastes 16s with no Power gain (taking >15% Max HP speeds expiry 200%).",
+          "overdrive": "Between phases, suit removes Stuns, restores Armor, and prevents HP/Armor loss until Cerastes is Intercepted with Light or Medium (detonates for 1% Max HP Direct Damage)."
+         },
+         "specials": {
+          "sp1_sp2": "Each hit inflicts Plasma Passive (4328 Energy Damage over 4s, half through block, none on Parry). Gains 3s Auto-Block Passive on activation.",
+          "sp3": "Guaranteed instant K.O."
+         },
+         "phases": [
+          {
+           "phase": 1,
+           "name": "Initializing",
+           "hpRange": "100% to 91%",
+           "mechanics": "If a variant repairs back to 300 stacks, it triggers its Overcharge (Leg: Unstoppable/Stun Immune on SP1/SP2/Heavy final hit; Shield: Repulsor Blast on block; Spirit: Unblockable/Unstoppable/True Sense).",
+           "strategy": "Use Cosmic attackers (avoid Mutants: 35% faster repair). Rotate knockdown -> hit Block -> Striker finisher to break all 3 variants into the 16s Stun window."
+          },
+          {
+           "phase": 2,
+           "name": "Directive Found",
+           "hpRange": "90% to 51%",
+           "mechanics": "Variants start at 225 stacks. Hitting a locked variant instantly repairs 100 stacks.",
+           "strategy": "Respect the lock rotation strictly — never hit the same variant twice in a row."
+          },
+          {
+           "phase": 3,
+           "name": "Analysis Complete",
+           "hpRange": "50% to 6%",
+           "mechanics": "Variants randomize between 50 and 250 stacks. Immune to non-self Stuns. Hitting a locked variant triggers its Overcharge.",
+           "strategy": "Watch variant icons carefully; intercept to pause Spirit Overcharge if triggered."
+          },
+          {
+           "phase": 4,
+           "name": "I Am Cerastes",
+           "hpRange": "5% to 1%",
+           "mechanics": "All 3 variants Overcharge indefinitely while draining 4% Max HP over 16s (immune to attacker damage). At 1% HP, Meltdown sets both Attack Ratings to 0 and applies Intimidate; striking Cerastes' Block with a Light Attack triggers 99,999 Direct Damage.",
+           "strategy": "Survive the 16s Overcharge drain cleanly, then tap his Block with a Light Attack at 1% HP to end the fight."
+          }
+         ],
+         "suicideFriendly": true,
+         "suicideNotes": "400% Spirit Gain Rate lets Striker-heavy/Cosmic buff rotations tear through Armor Variants without excessive Special spam, though avoid Infuriate/Mutants.",
+         "chapterBoss": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "8-4",
+     "chapter": 4,
+     "title": "Darkest Dawn",
+     "releaseDate": "2024-04-10",
+     "quests": [
+      {
+       "id": "8-4-1",
+       "act": 8,
+       "chapter": 4,
+       "questNumber": 1,
+       "title": "The More You Know",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Howard the Duck",
+         "chapterBoss": false
+        },
+        {
+         "name": "Ægon",
+         "chapterBoss": false
+        },
+        {
+         "name": "America Chavez",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "8-4-2",
+       "act": 8,
+       "chapter": 4,
+       "questNumber": 2,
+       "title": "Tell No Tales",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Ikaris",
+         "chapterBoss": false
+        },
+        {
+         "name": "Professor X",
+         "chapterBoss": false
+        },
+        {
+         "name": "Black Cat",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "8-4-3",
+       "act": 8,
+       "chapter": 4,
+       "questNumber": 3,
+       "title": "Bite the Hand",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Valkyrie",
+         "chapterBoss": false
+        },
+        {
+         "name": "Sasquatch",
+         "chapterBoss": false
+        },
+        {
+         "name": "Emma Frost",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "8-4-4",
+       "act": 8,
+       "chapter": 4,
+       "questNumber": 4,
+       "title": "Heads or Tails",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Spot",
+         "chapterBoss": false
+        },
+        {
+         "name": "Terrax",
+         "chapterBoss": false
+        },
+        {
+         "name": "Omega Red",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "8-4-5",
+       "act": 8,
+       "chapter": 4,
+       "questNumber": 5,
+       "title": "Hope Springs",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Jessica Jones",
+         "chapterBoss": false
+        },
+        {
+         "name": "Spider-Man (Supreme)",
+         "chapterBoss": false
+        },
+        {
+         "name": "Captain America (Sam Wilson)",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "8-4-6",
+       "act": 8,
+       "chapter": 4,
+       "questNumber": 6,
+       "title": "The Bell Tolls",
+       "energyPerTile": 3,
+       "questType": "chapter-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "championId": "glykhan",
+         "name": "Glykhan",
+         "class": "Superior",
+         "tags": [
+          "Unplayable",
+          "Offensive: Damage Over Time",
+          "Size: M",
+          "Villain",
+          "2024"
+         ],
+         "keyImmunitiesAndResistances": {
+          "immunities": [
+           "Ability Accuracy modification",
+           "Regeneration Rate modification"
+          ],
+          "resistances": [
+           "Immune to all damage EXCEPT hits chained from punishing his Heavy or Special Attacks (guaranteed Crits + bonus damage)",
+           "All personal effects bypass immunities",
+           "Attacker Attack/Crit Damage & Glykhan Armor/Resistances locked to base values",
+           "Gaining Immortality/Indestructible instantly gives Glykhan SP3"
+          ]
+         },
+         "coreMechanicsSummary": {
+          "woundOfDefiance": "Each hit of Glykhan's Specials deals 3.5% Attacker Max HP as Direct Damage over 2s (triggers through block).",
+          "divinePunishments": "5 cross-fight Punishments (max 3 stacks each): Stupor (Stun him), Banality (hit block with L1), Frustration (double Intercept), Tedium (hit with Striker first hit), Obliqueness (hit with Special first hit). Each trigger grants an unremovable 40% Prowess Passive for the phase and +100% Spirit Rate per stack. In Phases 1–2, hitting 12 total stacks clears all stacks and grants 3 Prowess. Punishing a non-contact Special clears 1 random stack. Triggering a maxed stack grants Glykhan a Counter-Attack Charge (paralyzing blast removing all Prowess; cleared by first hit of Special/Striker)."
+         },
+         "specials": {
+          "sp1": "Kick + hatchet throw + teleport slam.",
+          "sp2": "Hatchet spin + double teleport slashes + dual throw.",
+          "sp3": "Guaranteed instant K.O. (also triggered immediately if Attacker gains Immortality/Indestructible)."
+         },
+         "phases": [
+          {
+           "phase": 1,
+           "name": "For Justice",
+           "hpRange": "100% (Phase 1 HP bar)",
+           "mechanics": "SP1/SP2 cost 5% less Power per Divine Punishment stack. Combat Power Rate -25%.",
+           "strategy": "Focus exclusively on punishing Glykhan's Specials and Heavies — raw unpunished hits deal 0 damage. Avoid bringing Immortality/Indestructible champs (instant SP3)."
+          },
+          {
+           "phase": 2,
+           "name": "For Vengeance",
+           "hpRange": "Full HP reset",
+           "mechanics": "Rapidly surges to 2 Bars after Specials and picks SP1 (grants Unstoppable) or SP2 (grants Unblockable) randomly. Durations are 16s after final hit (-4s per missed/blocked hit).",
+           "strategy": "Dex his SP1/SP2 cleanly to shrink the 16s Unstoppable/Unblockable window to 0s, then punish with a combo + Special."
+          },
+          {
+           "phase": 3,
+           "name": "For Ouroboros",
+           "hpRange": "Full HP reset",
+           "mechanics": "Starts with all Divine Punishments at max stacks. Triggering them removes stacks and grants Prowess (reapplied after your next damaging combo). Grants 0.75s Never Back Down Passive when Specials/Heavy start in range. Once per fight at lethal blow: 99.96% chance for 16s Indestructible Passive (more aggressive, any hit is instant K.O.).",
+           "strategy": "Clear max Punishment stacks safely to build Prowess, chain clean Special punishes, and play strictly defensive/dex-only for the final 16s Indestructible stand."
+          }
+         ],
+         "suicideFriendly": false,
+         "suicideNotes": "Zero damage outside Heavy/Special punish windows, Wound of Defiance bypasses immunities, and Punishment of Obliqueness drains Power on Special activation.",
+         "chapterBoss": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "act": 9,
+   "title": "Revelation",
+   "releaseDate": "2024-09-11",
+   "energyPerTile": 3,
+   "progressionUnlock": "Completing Act 9 (plus owning 3x 7-Star Rank 5 Champions) unlocks the Elder title.",
+   "actMechanics": {
+    "scourgeSystem": "Scourge Nodes grant defenders escalating threats/benefits scaling with Scourge Charges. Proliferate Nodes add Scourge Charges over time (paused briefly by specific player actions). Clarify Nodes remove Scourge Charges when performing specific actions.",
+    "choiceNodes": "1-3 Choice Nodes sit before the Final Bosses in every quest, letting you swap a non-KO'd 5, 6, or 7-Star Champion for a full-HP counter from your roster.",
+    "classGates": "Present at path starts (documented in Kabam Act 9.4 summary: 3 Class Gates per quest ensuring you bring a matching class counter)."
+   },
+   "globalNodes": [
+    {
+     "name": "Adrenaline Rush",
+     "effect": "Attacker gains up to 100% Damage Reduction at all times, scaling with current Adrenaline (gained after being struck)."
+    },
+    {
+     "name": "Hold the Line",
+     "effect": "Attacker gains up to +80% Block Proficiency at all times, scaling with current Adrenaline."
+    },
+    {
+     "name": "Pulling Rank – 7-Stars",
+     "effect": "7-Star Attackers gain a permanent Attack Bonus based on Rank (+800 to +2800). Pulling Rank – 6-Stars removed starting in Act 9.1."
+    },
+    {
+     "name": "Free Spirited – 3",
+     "effect": "Attacker Spirit Gain Rate increased by 100%."
+    }
+   ],
+   "energyPerChapterCompletion": 414,
+   "energyPerChapterExploration": 1242,
+   "chapters": [
+    {
+     "id": "9-1",
+     "chapter": 1,
+     "title": "The Reckoning",
+     "releaseDate": "2024-09-11",
+     "rewards": {
+      "completion": [
+       "57,000x T4 Alpha Catalyst Fragments",
+       "5,000x 7-Star Titan Crystal Shards",
+       "1x 6-Star Relic Shard Crystal",
+       "15,000x 7-Star Hero Crystal Shards",
+       "12x T6 Class Catalyst Fragment Crystals 25%",
+       "10x T3 Alpha Catalysts",
+       "10x T6 Basic Catalysts",
+       "2,000,000x Gold"
+      ],
+      "exploration": [
+       "2x 7-Star Rank Up Gem 1 to 2",
+       "1x 7-Star Class Hero Crystal",
+       "3x T6 Class Catalyst Selector",
+       "1x Nexus 6-Star Relic Crystal",
+       "10,000x 7-Star Titan Crystal Shards",
+       "85,500x T4 Alpha Catalyst Fragments",
+       "20x 7-Star Signature Stones",
+       "5,000,000x Gold"
+      ],
+      "pathRewards": [
+       "1,000,000x Gold",
+       "5x T6 Class Catalyst Fragment Crystal 25%",
+       "5,700x T4 Alpha Catalyst Fragments",
+       "2,500x 7-Star Hero Crystal Shards",
+       "1,000x 7-Star Titan Crystal Shards",
+       "90x Units"
+      ]
+     },
+     "quests": [
+      {
+       "id": "9-1-1",
+       "act": 9,
+       "chapter": 1,
+       "questNumber": 1,
+       "title": "Party Crashers",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Hulk (Ragnarok)",
+         "chapterBoss": false
+        },
+        {
+         "name": "Longshot",
+         "chapterBoss": false
+        },
+        {
+         "name": "Silver Surfer",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "9-1-2",
+       "act": 9,
+       "chapter": 1,
+       "questNumber": 2,
+       "title": "Welcome Wagon",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Storm (Pyramid X)",
+         "chapterBoss": false
+        },
+        {
+         "name": "Silver Centurion",
+         "chapterBoss": false
+        },
+        {
+         "name": "Jabari Panther",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "9-1-3",
+       "act": 9,
+       "chapter": 1,
+       "questNumber": 3,
+       "title": "No Stone Unturned",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "The Overseer",
+         "chapterBoss": false
+        },
+        {
+         "name": "Sauron",
+         "chapterBoss": false
+        },
+        {
+         "name": "Galan",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "9-1-4",
+       "act": 9,
+       "chapter": 1,
+       "questNumber": 4,
+       "title": "Misery Loves Company",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Vox",
+         "chapterBoss": false
+        },
+        {
+         "name": "Lady Deathstrike",
+         "chapterBoss": false
+        },
+        {
+         "name": "Black Widow (Claire Voyant)",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "9-1-5",
+       "act": 9,
+       "chapter": 1,
+       "questNumber": 5,
+       "title": "Free For All",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Sandman",
+         "chapterBoss": false
+        },
+        {
+         "name": "Kraven",
+         "chapterBoss": false
+        },
+        {
+         "name": "Shocker",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "9-1-6",
+       "act": 9,
+       "chapter": 1,
+       "questNumber": 6,
+       "title": "Sow the Wind",
+       "energyPerTile": 3,
+       "questType": "chapter-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "championId": "x-23-orochi",
+         "name": "X-23 (Orochi)",
+         "class": "Mutant",
+         "tags": [
+          "Unplayable",
+          "Offensive: Damage Over Time",
+          "Metal",
+          "Shattered Glass",
+          "Villain",
+          "Size: S",
+          "2024"
+         ],
+         "keyImmunitiesAndResistances": {
+          "immunities": [
+           "Stun",
+           "Bleed",
+           "Heal Block",
+           "Petrify",
+           "Spectre"
+          ],
+          "resistances": [
+           "100% Perfect Block Chance",
+           "Cannot be Evaded",
+           "Non-instant DoT potency reduced 50% (duration +100%)"
+          ]
+         },
+         "coreMechanicsSummary": {
+          "ultimateXGene": "Instantly heals back 95% of incoming damage, reduced by 5% flat per non-instant DoT on her (min 50%). Healing cannot be prevented or modified by other means.",
+          "underlyingCorruption": "Intercepting Orochi, hitting her with a Striker, or triggering Heal Block immunity inflicts a Poison Passive on her (1780.1 Direct Damage over 20s).",
+          "violentPurge": "At 10+ DoT effects, starts a 10s Violent Purge timer (paused during her attacks). DoTs pause and stop reducing her healing. When it expires, removes all DoTs and applies one Degen Passive per effect removed (5340.3 Direct Damage over 6s each).",
+          "violentPurgeBackfire": "While Violent Purge is active, intercepting her Heavy Attack with a Special causes Backfire: blocks her healing, strips all DoTs, prevents new ones, and deals 40% Attack Rating burst Direct Damage per effect removed/prevented on the final Special hit.",
+          "celestialBlight": "All attacks apply Poison and Bleed Passives (890.05 Direct Damage over 3s each), including through non-Well-Timed Blocks (chance reduced 25% flat per Armor Up on Attacker)."
+         },
+         "phases": [
+          {
+           "phase": 1,
+           "name": "Aspect of Patience",
+           "mechanics": "No extra phase modifiers. Cumulative across phases: each subsequent phase grants -5% incoming damage, -5% Special Power cost, and +15% aggression.",
+           "strategy": "Use Tech attackers for Class Bonus. Stack DoTs via Intercepts/Strikers/Heal Block immunity to push down healing, then Backfire Violent Purge by intercepting her Heavy with a Special."
+          },
+          {
+           "phase": 2,
+           "name": "Aspect of Guile",
+           "mechanics": "Specials grant non-stacking 20% Inexorable Passive for 1s after the Special (removed by Heavy Attack). Charging Heavy grants +10% Spirit Gauge/sec.",
+           "strategy": "Bait Specials and punish with a Heavy Attack or charge Heavy briefly to build Striker gauge safely."
+          },
+          {
+           "phase": 3,
+           "name": "Aspect of Strength",
+           "mechanics": "Inexorable lasts 5s after Specials.",
+           "strategy": "Avoid passive blocking after her Specials; knock down with Heavy Attack to drop Inexorable."
+          },
+          {
+           "phase": 4,
+           "name": "Aspect of Malice",
+           "mechanics": "Special Attacks are Passively Unblockable.",
+           "strategy": "Dex all Specials cleanly; Armor Up stacks mitigate Celestial Blight chip on non-parry blocks."
+          },
+          {
+           "phase": 5,
+           "name": "Aspect of Violence",
+           "mechanics": "Gains indefinite Fury Passive (+17801 Attack Rating).",
+           "strategy": "Tighten Dex/intercept discipline — blocked mistakes hit much harder."
+          },
+          {
+           "phase": 6,
+           "name": "Aspect of Rage",
+           "mechanics": "Starts with 1.5 Bars, Specials cost 0 Power, capped below 2 Bars. Attacking within striking distance during/right after her Specials drains 50% of a Bar. Healing factor overwhelmed: no healing, Violent Purge disabled, no Inexorable on her first 2 Specials.",
+           "strategy": "Stay close and punish right after her Specials to control Power and finish the fight without healing pushback."
+          }
+         ],
+         "suicideFriendly": false,
+         "suicideNotes": "High DoT/Poison/Bleed pressure and frequent Special/Heavy Backfire interactions punish passive Recoil builds; Bleed/Poison immune Tech attackers excel.",
+         "chapterBoss": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "9-2",
+     "chapter": 2,
+     "title": "Inquisition",
+     "releaseDate": "2025-04-16",
+     "rewards": {
+      "completion": [
+       "2x T4 Alpha Catalyst",
+       "5,000x 7-Star Titan Crystal Shards",
+       "1x 6-Star Relic",
+       "15,000x 7-Star Hero Crystal Shards",
+       "16x T6 Class Catalyst Fragment Crystal 25%",
+       "12x T3 Alpha Catalysts",
+       "12x T6 Basic Catalysts",
+       "1x T7 Basic Catalyst",
+       "2,500,000x Gold"
+      ],
+      "exploration": [
+       "2x 7-Star Rank Up Gem 1 to 2",
+       "1x 7-Star Class Hero Crystal",
+       "4x T6 Class Catalyst Selector",
+       "1x Nexus 6-Star Relic Crystal",
+       "15,000x 7-Star Titan Crystal Shards",
+       "2x T4 Alpha Catalysts",
+       "30x 7-Star Signature Stones",
+       "2x T7 Basic Catalysts",
+       "8,000,000x Gold"
+      ],
+      "pathRewards": [
+       "1,100,000x Gold",
+       "8x T6 Class Catalyst Fragment Crystal 25%",
+       "13,000x T4 Alpha Catalyst Fragments",
+       "2,500x 7-Star Hero Crystal Shards",
+       "1,000x 7-Star Titan Crystal Shards",
+       "90x Units"
+      ]
+     },
+     "quests": [
+      {
+       "id": "9-2-1",
+       "act": 9,
+       "chapter": 2,
+       "questNumber": 1,
+       "title": "Penance",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Kate Bishop",
+         "chapterBoss": false
+        },
+        {
+         "name": "Rintrah",
+         "chapterBoss": false
+        },
+        {
+         "name": "Toad",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "9-2-2",
+       "act": 9,
+       "chapter": 2,
+       "questNumber": 2,
+       "title": "Signs and Portents",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Cassie Lang",
+         "chapterBoss": false
+        },
+        {
+         "name": "Shuri",
+         "chapterBoss": false
+        },
+        {
+         "name": "Nightcrawler",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "9-2-3",
+       "act": 9,
+       "chapter": 2,
+       "questNumber": 3,
+       "title": "Heresy",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Spider-Man (Classic)",
+         "chapterBoss": false
+        },
+        {
+         "name": "Iron Man (Infamous)",
+         "chapterBoss": false
+        },
+        {
+         "name": "Storm",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "9-2-4",
+       "act": 9,
+       "chapter": 2,
+       "questNumber": 4,
+       "title": "Apostasy",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Baron Zemo",
+         "chapterBoss": false
+        },
+        {
+         "name": "Absorbing Man",
+         "chapterBoss": false
+        },
+        {
+         "name": "Titania",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "9-2-5",
+       "act": 9,
+       "chapter": 2,
+       "questNumber": 5,
+       "title": "Blasphemy",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Medusa",
+         "chapterBoss": false
+        },
+        {
+         "name": "Black Bolt",
+         "chapterBoss": false
+        },
+        {
+         "name": "Karnak",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "9-2-6",
+       "act": 9,
+       "chapter": 2,
+       "questNumber": 6,
+       "title": "Excommunication",
+       "energyPerTile": 3,
+       "questType": "chapter-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "championId": "jane-foster-lotan",
+         "name": "Jane Foster (Lotan)",
+         "class": "Mystic",
+         "tags": [
+          "Unplayable",
+          "Offensive: Damage Over Time",
+          "Metal",
+          "Villain",
+          "Shattered Glass",
+          "Size: M",
+          "2025",
+          "God"
+         ],
+         "keyImmunitiesAndResistances": {
+          "immunities": [
+           "Power Lock",
+           "Power Drain",
+           "Power Burn",
+           "Power Steal",
+           "Armor Break",
+           "Armor Shattered"
+          ],
+          "resistances": [
+           "Non-Science Champions suffer -90% Ability Accuracy on incoming Damaging effects"
+          ]
+         },
+         "coreMechanicsSummary": {
+          "maelstrom": "Stage-center zone boosts Lotan's Combat Power Rate +50% and turns basics into Energy Damage. Entering starts a 5s Degeneration timer (paused during Lotan's blocks, Heavy charge, Specials, and 0.5s per basic start). Expiry applies 15258 Direct Damage over 10s (non-modifiable, stacks every second while unpaused). Exiting clears timer and Degens. Outside Maelstrom gives Attacker +25% Spirit Gain.",
+          "desecratedAndSanctified": "Starts with 20 Desecrated Charges (80% DR). Gains 1 charge every 5s (paused 1s on hit, 3s on combo ender/knockdown). Reaching 0 triggers Sanctified for 10s (paused during Specials/Strikers): Lotan cannot move/gain power/charges, takes +150% damage (140,000 cap per hit), non-damaging non-Stun debuffs pause, and taking >33% Max HP accelerates expiry by 400%.",
+          "corruptedSeals": "Starts with 1 Corrupted Seal (max 5, persistent across fights). Each new seal shrinks Maelstrom, trims Degen timer by 0.5s, adds +10% flat Power Steal potency, and lowers max Desecrated Charges by 2. K.O. below 5 seals restores full HP, resets Power, and advances phase.",
+          "banish": "Removing Banished effects instantly grants Lotan 12% missing Power."
+         },
+         "specials": {
+          "sp1": "Desecrated Edge: Final hit adds 2 Desecrated Charges (even through non-parry block) and Power Steals 10% of a Bar on hit or block.",
+          "sp2": "Ride the Thunder: Final hit adds 4 Desecrated Charges (even through non-parry block) and inflicts 100% Overload Passive (30s).",
+          "sp3": "Leviathan Install: Disabled while Lotan is outside the Maelstrom."
+         },
+         "phases": [
+          {
+           "phase": 1,
+           "name": "Corrupted Seal of Form",
+           "mechanics": "Keep Lotan backed against the wall for Smite Charge. Smite Commands: M2 first hit (-4 charges), SP1 any hit (-4 charges once/SP). Slow/Trauma adds -1 extra charge. Banishes Immortality, Death Immunity, Undying.",
+           "strategy": "Use Science attackers. Push Lotan to the wall, alternate M2 openers and SP1s while applying Slow or Trauma to break into Sanctified."
+          },
+          {
+           "phase": 2,
+           "name": "Corrupted Seal of Mind",
+           "mechanics": "Keep Attacker's back to the wall for Smite Charge. Smite Commands: L1 & L4 (-2 charges), Striker hit (-4 once/activation). Suppression/Weakness adds -2 extra. Lotan is Unstoppable on Heavy. Banishes True Damage/Strike/Accuracy/Sense/Focus.",
+           "strategy": "Hold ground near your own wall, intercept/dodge carefully, and cycle L1/L4 and Strikers."
+          },
+          {
+           "phase": 3,
+           "name": "Corrupted Seal of Direction",
+           "mechanics": "Keep both Champions outside Maelstrom and off walls for Smite. Smite Commands: Well-Timed Block (-2), SP2 (-6 once/SP). Taunt/Exhaustion adds -2 extra. Stun Immune. Banishes Unblockable, Unstoppable, Indestructible.",
+           "strategy": "Stay in the neutral gap between Maelstrom and walls; parry and throw SP2s while applying Taunt or Exhaustion."
+          },
+          {
+           "phase": 4,
+           "name": "Corrupted Seal of Luck",
+           "mechanics": "At least one Champion in Maelstrom gives Smite. Smite Commands: Dodge an attack (-2), Heavy hit (-6 once/Heavy). Physical Vulnerability/Petrify adds -2 extra. SP1 is Passively Unblockable. Banishes Regeneration, Power Gain, Energize.",
+           "strategy": "Dip in/out of Maelstrom to reset Degen timer while dodging attacks and landing Heavy hits."
+          },
+          {
+           "phase": 5,
+           "name": "Corrupted Seal of Soul",
+           "mechanics": "Maelstrom fills the full stage. Hits refresh Degen timer and clear 1 personal Degen (Lotan gains 5% Bar). Dodging the second-to-last hit of SP1/SP2 grants Smite + Untouchable; dashing forward into the final hit triggers Miss (-3 charges per Bar spent). SP2 is Passively Unblockable. Banishes Fury, Armor Up, Precision, Cruelty.",
+           "strategy": "Stay aggressive to refresh the Degen timer and practice dodging the penultimate hit of SP1/SP2 then dashing in to trigger Miss."
+          }
+         ],
+         "suicideFriendly": false,
+         "suicideNotes": "Heavy Special rotation (SP1/SP2 phase commands), Overload/Power Steal pressure, and banned healing in Phase 4 make Recoil risky.",
+         "chapterBoss": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "9-3",
+     "chapter": 3,
+     "title": "Vengeance",
+     "releaseDate": "2025-09-10",
+     "quests": [
+      {
+       "id": "9-3-1",
+       "act": 9,
+       "chapter": 3,
+       "questNumber": 1,
+       "title": "Baron",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Loki",
+         "chapterBoss": false
+        },
+        {
+         "name": "Korg",
+         "chapterBoss": false
+        },
+        {
+         "name": "Heimdall",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "9-3-2",
+       "act": 9,
+       "chapter": 3,
+       "questNumber": 2,
+       "title": "Lord",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Cyclops (Blue Team)",
+         "chapterBoss": false
+        },
+        {
+         "name": "Captain America (Infinity War)",
+         "chapterBoss": false
+        },
+        {
+         "name": "Iron Man (Infinity War)",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "9-3-3",
+       "act": 9,
+       "chapter": 3,
+       "questNumber": 3,
+       "title": "Consul",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Doctor Octopus",
+         "chapterBoss": false
+        },
+        {
+         "name": "Purgatory",
+         "chapterBoss": false
+        },
+        {
+         "name": "Mister Sinister",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "9-3-4",
+       "act": 9,
+       "chapter": 3,
+       "questNumber": 4,
+       "title": "Governor",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Red Goblin",
+         "chapterBoss": false
+        },
+        {
+         "name": "Mister Negative",
+         "chapterBoss": false
+        },
+        {
+         "name": "Namor",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "9-3-5",
+       "act": 9,
+       "chapter": 3,
+       "questNumber": 5,
+       "title": "Elector",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Silver Sable",
+         "chapterBoss": false
+        },
+        {
+         "name": "The Leader",
+         "chapterBoss": false
+        },
+        {
+         "name": "Super-Skrull",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "9-3-6",
+       "act": 9,
+       "chapter": 3,
+       "questNumber": 6,
+       "title": "Emperor",
+       "energyPerTile": 3,
+       "questType": "chapter-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "championId": "dread-emperor-doom",
+         "name": "Dread Emperor Doom",
+         "class": "Superior",
+         "tags": [
+          "Unplayable",
+          "2025"
+         ],
+         "keyImmunitiesAndResistances": {
+          "immunities": [
+           "Stun",
+           "Special Lock",
+           "Power Manipulation (except Petrify and Amplify)",
+           "Ability Accuracy reduction"
+          ],
+          "resistances": [
+           "99% damage reduction from all sources",
+           "Other attributes cannot drop below 50% starting value"
+          ]
+         },
+         "coreMechanicsSummary": {
+          "cageAndPower": "Steals 1% of Attacker Max Power/sec (or gains it if Attacker is Power Steal immune). Below 3 Bars, Attacker gains +300% Spirit Gain Rate. Indefinite 30% Amplify Passives stack via phases.",
+          "willSystem": "Starts with 99 Will (persistent across fights). Final hit of Attacker's Special removes 4 Will. Hitting Doom during his own Specials consumes 1 Amplify Passive to remove 3 Will. Lower rarity attackers lose 2 less Will per rarity step below Doom (min 1). Depleting Will above 1% HP triggers an explosion costing Doom 33% Max HP, all Power, and personal effects, then restores Will.",
+          "baptismAndBlessing": "Baptism of Doom prevents actions and guarantees next hit is lethal. K.O. converts Baptism into Cross-Fight Doom's Blessing (+1 Will removed per hit & -1 Will at fight start per Blessing). Blessings reset between phases.",
+          "heavyAndSp3": "Heavy and SP3 are guaranteed K.O.s. Heavy is unstoppable/uninterruptible but punishable."
+         },
+         "specials": {
+          "sp1": "Aura of Ouroboros (9s, -1s while Slowed and -1s while Petrified): attacks cannot be Blocked/Evaded/Missed, force reactions through Unstoppable, and prevent knockdowns except SP3.",
+          "sp2": "Countdown of Doom: starts with 5 Charges per fight/phase. Each SP2 consumes 1 Charge; losing the last instantly grants 3 Bars of Power."
+         },
+         "phases": [
+          {
+           "phase": 1,
+           "name": "God of Serpent",
+           "hpRange": "100% to 67%",
+           "mechanics": "Activating a Special grants 2 Amplify Passives (+1 if he had none). Lethal damage applies Baptism of Doom.",
+           "strategy": "Spam final-hit Specials and punish Amplify stacks during his Specials to drain 99 Will and force the 33% HP explosion."
+          },
+          {
+           "phase": 2,
+           "name": "King of Serpent",
+           "hpRange": "66% to 34%",
+           "mechanics": "Knockdowns grant 4 Amplify Passives. SP1 inflicts Baptism of Doom on hit.",
+           "strategy": "Dex SP1 cleanly and use the 300% Spirit Gain to chain Specials/Strikers into Will breaks."
+          },
+          {
+           "phase": 3,
+           "name": "Master of Serpent",
+           "hpRange": "33% to 1%",
+           "mechanics": "Each lost Countdown Charge grants 3 Amplify Passives per missing Charge. SP2 inflicts Baptism of Doom on hit.",
+           "strategy": "Track the 5-charge SP2 countdown so he doesn't surprise-jump to SP3. Push Will to 0 before the 5th SP2."
+          },
+          {
+           "phase": 4,
+           "name": "Slave of Serpent",
+           "hpRange": "1% Health",
+           "mechanics": "Gains 1 Amplify Passive every 2.50s. Light and Medium attacks inflict Baptism of Doom on hit. Can ONLY be K.O.'d by a Heavy Attack after Will reaches 0.",
+           "strategy": "Play cleanly without getting clipped by Lights/Mediums, drain the final Will bar to 0, then land a Heavy Attack to finish."
+          }
+         ],
+         "suicideFriendly": false,
+         "suicideNotes": "Victory hinges on repeatedly throwing final hits of Specials to strip Will (99% DR makes raw damage irrelevant) and punishing SP1/SP2 openings.",
+         "chapterBoss": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "9-4",
+     "chapter": 4,
+     "title": "Redemption",
+     "releaseDate": "2026-04-16",
+     "rewards": {
+      "completion": [
+       "4x T4 Alpha Catalyst",
+       "10,000x 7-Star Titan Crystal Shards",
+       "1x 6-Star Statcast Relic",
+       "20,000x 7-Star Hero Crystal Shards",
+       "10x T6 Class Catalyst",
+       "18x T3 Alpha Catalyst",
+       "18x T6 Basic Catalyst",
+       "2x T7 Basic Catalyst",
+       "25x T6 Generic Ember",
+       "4,000,000x Gold"
+      ],
+      "exploration": [
+       "2x 7-Star Rank Up Gem 1 to 2",
+       "1x 7-Star Rank Up Gem Crystal 2 to 3",
+       "2x 7-Star Class Hero Crystal",
+       "12x T6 Class Catalyst",
+       "1x 7-Star Statcast Relic",
+       "1x 7-Star Titan Crystal",
+       "4x T4 Alpha Catalyst",
+       "60x 7-Star Signature Stones",
+       "3x T7 Basic Catalyst",
+       "10x Class Ascension Token Crystal",
+       "14,000,000x Gold"
+      ],
+      "pathRewards": [
+       "1,400,000x Gold",
+       "12x T6 Class Catalyst Fragment Crystal 25%",
+       "22,500x T4 Alpha Catalyst Fragments",
+       "3,200x 7-Star Hero Crystal Shards",
+       "1,650x 7-Star Titan Crystal Shards",
+       "90x Units"
+      ]
+     },
+     "quests": [
+      {
+       "id": "9-4-1",
+       "act": 9,
+       "chapter": 4,
+       "questNumber": 1,
+       "title": "Harm",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Moondragon",
+         "chapterBoss": false
+        },
+        {
+         "name": "Shathra",
+         "chapterBoss": false
+        },
+        {
+         "name": "Joe Fixit",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "9-4-2",
+       "act": 9,
+       "chapter": 4,
+       "questNumber": 2,
+       "title": "Regret",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Spider-Woman (Jessica Drew)",
+         "chapterBoss": false
+        },
+        {
+         "name": "Arnim Zola",
+         "chapterBoss": false
+        },
+        {
+         "name": "Crossbones",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "9-4-3",
+       "act": 9,
+       "chapter": 4,
+       "questNumber": 3,
+       "title": "Responsibility",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Apocalypse",
+         "chapterBoss": false
+        },
+        {
+         "name": "Count Nefaria",
+         "chapterBoss": false
+        },
+        {
+         "name": "Arcade",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "9-4-4",
+       "act": 9,
+       "chapter": 4,
+       "questNumber": 4,
+       "title": "Repair",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Phoenix",
+         "chapterBoss": false
+        },
+        {
+         "name": "Jean Grey",
+         "chapterBoss": false
+        },
+        {
+         "name": "Dark Phoenix",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "9-4-5",
+       "act": 9,
+       "chapter": 4,
+       "questNumber": 5,
+       "title": "Forgiveness",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "name": "Civil Warrior",
+         "chapterBoss": false
+        },
+        {
+         "name": "Ægon",
+         "chapterBoss": false
+        },
+        {
+         "name": "Guillotine",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "9-4-6",
+       "act": 9,
+       "chapter": 4,
+       "questNumber": 6,
+       "title": "Change",
+       "energyPerTile": 3,
+       "questType": "chapter-boss",
+       "choiceNodeBeforeBoss": true,
+       "bosses": [
+        {
+         "championId": "carina-chronoserpent",
+         "name": "Carina (Chronoserpent)",
+         "class": "Superior",
+         "tags": [
+          "Unplayable",
+          "Villain",
+          "Villain of the Contest",
+          "Elder",
+          "Size: S",
+          "2026"
+         ],
+         "keyImmunitiesAndResistances": {
+          "immunities": [
+           "Special Lock",
+           "Neutralize",
+           "Power Drain during Specials"
+          ],
+          "resistances": [
+           "90% damage reduction from all sources except Chrono Corruption",
+           "Combat Power Rate cannot drop below 50%"
+          ]
+         },
+         "coreMechanicsSummary": {
+          "chronoCorruption": "Max 35 (Cross-Fight). Carina's SP1 costs +50% Power. Below 15 Corruption, SP2 is locked; at 15+ Corruption, SP1 is locked. Her SP2 removes 1% Max HP per Chrono Corruption (cannot K.O.) then clears them — decreased 30% per 50 Challenge Rating attacker is below Carina.",
+          "eldersResistance": "Max 8 (Cross-Fight). During Carina's SP2, each stack passively regenerates 10% of blocked damage and 5% of hit damage over 0.5s, then removes all stacks.",
+          "cumulativeForms": "Three cumulative form mechanics across the encounter, each with 2 phases (Phase 2 triggers at 50% HP) and specific class-pair Vulnerability bonuses (+5% flat extra Regen from Elder's Resistance)."
+         },
+         "forms": [
+          {
+           "name": "Form 1 — Encroaching ISO Infection (Mutant & Mystic Vulnerability)",
+           "treatedAs": "Skill & Cosmic (+ Superior)",
+           "mechanics": "Gain 1 Encroaching ISO Infection Passive (12s) every 4.5s in striking distance. Basic hits pause/refresh it; Specials and Strikers pause it. SP3 removes 2 safely. If an Infection expires during your Special or Striker, you dodge Direct Damage and inflict 3 Chrono Corruption (+up to 5 more per other active Infection). Phase 1 rotates Guaranteed Crit / Cruelty / 70% Cunning buffs (critting through block). Phase 2 (50% HP) alternates Special Lock and Striker Lock every 10s.",
+           "strategy": "Bring Mutant or Mystic attackers (avoid Cosmic: -80% Ability Power Rate). Time Specials/Strikers right as Infections expire to dump big Chrono Corruption stacks onto Carina, then push her to 15+ Corruption and bait SP2."
+          },
+          {
+           "name": "Form 2 — Corrupted ISO Blast (Science & Tech Vulnerability)",
+           "treatedAs": "Mutant & Mystic (+ Superior)",
+           "mechanics": "Non-M1 Well-Timed Blocks add 20 Blast Energy (also builds over time). At 100, Carina fires a Corrupted ISO Blast projectile (Unblockable except Parry/Auto-Block). Reflect it with Parry, Auto-Block, or Heavy Attack to apply 5 Chrono Corruption (+2 per Heavy reflect). Phase 1 gives Power Gain (100% Bar/sec, 2s cooldown on hit) and +5% Prowess on crits/Buff ends (5+ makes SP1 Unblockable). Phase 2 (50% HP) gives 95% chance to reflect Blasts back (-15% per Block) and applies a 7s dormant Root timer after Specials (4s Passive Root).",
+           "strategy": "Bring Science or Tech attackers. Stay active hitting her to keep her Power Gain on cooldown, and reflect ISO Blasts with Heavy or Parry to stack Chrono Corruption."
+          },
+          {
+           "name": "Form 3 — Corrupted ISO Traps (Skill & Cosmic Vulnerability)",
+           "treatedAs": "Science & Tech (+ Superior)",
+           "mechanics": "Places a Trap in your corner at start (12s cooldown) and under herself after Heavy/SP1 (20s duration). While active, varying actions (L, M, H, Dodge, Block — no repeats) stores up to 10 Bonus Corruption. Knocking Carina into a Trap via Heavy/Reversal inflicts 3 Chrono Corruption (+1 per 2 Bonus Corruption). Phase 1 reduces Willpower 50% and gives 3 Armor Ups (power gain on non-crits). Phase 2 (50% HP) cuts non-crit Offensive Combat Power Rate by 90% (Mystic -150% Ability Power Rate) and cycles 5% Inexorable every 10s.",
+           "strategy": "Bring Skill or Cosmic attackers. Alternate actions while her Trap is down to build Bonus Corruption, then Heavy/reverse her onto the Trap before pushing SP2."
+          }
+         ],
+         "suicideFriendly": false,
+         "suicideNotes": "Relies heavily on timed Specials, Heavy/Parry reflects, and reduced Willpower in Form 3.",
+         "chapterBoss": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "act": 10,
+   "title": "The Epilogue",
+   "energyPerTile": 3,
+   "progressionUnlock": "Elder (per Kabam V57.1 Release Notes)",
+   "summary": "First chapter of Book 2 Epilogue ('mini Act' conclusion to Acts 8 and 9). Each quest contains either a choice between 1 of 3 bosses with unique gates, or a Chapter boss from a previous Act with additional Nodes. Headline Epilogue exploration reward is a 7-Star Carina Tivan (per Kabam V57.1 Release Notes).",
+   "chapters": [
+    {
+     "id": "e-1",
+     "chapter": 1,
+     "title": "Vengeance Assembled",
+     "releaseDate": "2026-07-18",
+     "quests": [
+      {
+       "id": "e-1-1",
+       "act": "E",
+       "chapter": 1,
+       "questNumber": 1,
+       "title": "Spell and Warrior",
+       "releaseDate": "2026-07-18",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "bosses": [
+        {
+         "championId": "hulkbuster",
+         "name": "Hulkbuster",
+         "class": "Tech",
+         "chapterBoss": false
+        },
+        {
+         "championId": "scarlet-witch",
+         "name": "Scarlet Witch",
+         "class": "Mystic",
+         "chapterBoss": false
+        },
+        {
+         "championId": "hulk-ragnarok",
+         "name": "Hulk (Ragnarok)",
+         "class": "Science",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "e-1-2",
+       "act": "E",
+       "chapter": 1,
+       "questNumber": 2,
+       "title": "Twisting Form",
+       "releaseDate": "2026-07-18",
+       "energyPerTile": 3,
+       "questType": "returning-chapter-boss",
+       "bosses": [
+        {
+         "championId": "black-widow-scytalis",
+         "name": "Black Widow (Scytalis)",
+         "class": "Skill",
+         "tags": [
+          "Unplayable",
+          "Offensive: Burst",
+          "Control: Counter",
+          "Villain",
+          "Mercenary",
+          "Size: S"
+         ],
+         "originalAppearance": "Act 8 Chapter 1 (8.1.6 Pitch Black)",
+         "coreAbilities": [
+          {
+           "name": "Corrupted Armor - Always Active",
+           "effect": "Reduce damage from all sources by 85% while Corrupted Armor is active. Corrupted Armor is not affected by True Strike or True Damage. Scytalis is immune to all effects that would alter her Ability Accuracy and Opponents suffer -200% True Strike, True Accuracy Ability Accuracy."
+          },
+          {
+           "name": "Widow's Bite - Counter-Attack Evade",
+           "effect": "When triggering an Evade, Scytalis maneuvers backwards and Counter-Attacks with a pair of energy blasts. This attack cannot Miss and does not generate Power for the Opponent on the first hit. Scytalis is Stun Immune during this Evade. When the final energy blast makes contact, Scytalis gains 38% of a Bar of Power. Blocking the final blast grants the same amount of Power to the Attacker. If Scytalis is Struck by a Special Attack while Evading, the Attacker gains 38% of a Bar of Power."
+          },
+          {
+           "name": "Widow's Ambush",
+           "effect": "After a Special Attack, Scytalis sets a Trap at her feet, replacing any existing Trap. The Trap is inactive for 1.5 seconds before the Trap becomes active. This Trap lasts for 20 seconds after being activated. Traps are not affected by Ability Accuracy. When the Attacker steps over this Trap, Scytalis has a 100% chance to inflict a Root Passive for 4.50 second(s). Scytalis cannot Miss or be Evaded while striking an Opponent who is Rooted in a Trap. Scytalis becomes vulnerable to Widow's Ambush Traps while being Struck or when she is knocked down by Heavy and Special Attacks. Traps do not trigger on Scytalis while she is Blocking."
+          },
+          {
+           "name": "Triggering Widow's Ambush",
+           "effect": "Scytalis gains an Unblockable Passive for 4.50 seconds when the Attacker triggers a Trap. When triggering her own Trap, Scytalis is Stunned for 7 seconds, loses the effects of Corrupted Armor for 15 seconds and the Attacker gains an indefinite Prowess Passive increasing Special Attack Damage by 10%. Any Prowess Passives gained by triggering Widow's Ambush persist between fights."
+          },
+          {
+           "name": "Escaping Widow's Ambush - Special Attacks",
+           "effect": "If a Widow's Ambush Trap is triggered by the Attacker during their Special Attack, the Trap fails and grants the Attacker an indefinite Prowess Passive. Activating a Special Attack while Rooted in a Trap breaks the Rooted effect and grants the Attacker an indefinite Prowess Passive."
+          },
+          {
+           "name": "While Corrupted Armor is Removed",
+           "effect": "Scytalis takes +600% damage, does not gain power from being Struck, and will fight more aggressively. The Attacker gains +50% Combat Power Rate. When Scytalis takes more than 5% of her Max Health from a single damage source, Corrupted Armor's cooldown begins to expire 100% faster."
+          }
+         ],
+         "specials": {
+          "sp1": "Inflicts a Sabotage Debuff for 12 seconds, reducing Defensive Ability Accuracy by 70% and dealing 1255.8 Direct Damage whenever an Opponent's Defensive Abilities fail to trigger.",
+          "sp2": "Scytalis gains a Precision Passive increasing Critical Rating by 8600 for 18 seconds. Scytalis gains a Cruelty Passive increasing Critical Damage Rating by 1689.29 for 18 seconds.",
+          "sp3": "Instantly K.O. the Opponent. This damage cannot be prevented or reduced."
+         },
+         "phases": [
+          {
+           "phase": 1,
+           "name": "Target Acquired",
+           "hpRange": "100% to 81%",
+           "healthCap": "Cannot fall below 80% in a single attack.",
+           "mechanics": "For the rest of the fight, Scytalis has a 100% chance to Evade Medium Combo Enders. Traps only arm themselves after 1.50 seconds at the end of Special Attack 1.",
+           "strategy": "End combos with Light attacks (MLLL or MLLLL) to avoid triggering Widow's Bite Evade. Bait SP1, wait 1.50 seconds for the Trap to arm, then push or knock Scytalis into her Trap to stun her for 7s, strip Corrupted Armor for 15s, and burst her down (+600% damage taken)."
+          },
+          {
+           "phase": 2,
+           "name": "Commence Operation",
+           "hpRange": "80% to 41%",
+           "healthCap": "Cannot fall below 40% in a single attack.",
+           "mechanics": "At phase start, Scytalis Purifies all Debuffs and gains Corrupted Armor. For the rest of the fight, Scytalis is no longer vulnerable to Traps when being Struck (must knock her down with Heavy or Special Attacks). Traps only arm themselves after 3.50 seconds at the end of Special Attack 2.",
+           "strategy": "Push her to SP2, evade it, wait 3.50 seconds for the Trap to arm, then parry/knock her down with a Heavy or Special Attack onto the Trap to remove Corrupted Armor and gain another persistent +10% Prowess Passive."
+          },
+          {
+           "phase": 3,
+           "name": "Agent Provocateur",
+           "hpRange": "40% to 6%",
+           "healthCap": "Cannot fall below 5% in a single attack.",
+           "mechanics": "At phase start, Scytalis Purifies all Debuffs and gains Corrupted Armor. Traps only arm themselves after 5.50 seconds at the end of Special Attack 1.",
+           "strategy": "Bait SP1, stall carefully for 5.50 seconds until the Trap arms, and knock her down with a Heavy or Special Attack onto it. Remember you can throw a Special Attack while Rooted to break Root and earn a Prowess Passive if you accidentally step on the Trap."
+          },
+          {
+           "phase": 4,
+           "name": "Final Objective",
+           "hpRange": "5% Health and Below",
+           "healthCap": "None",
+           "mechanics": "At phase start, Scytalis Purifies all Debuffs and gains Corrupted Armor. For the rest of the fight Scytalis has a 100% chance to Evade Heavy Attacks even while Stunned. Traps only arm themselves after 7.50 seconds at the end of Special Attack 2. Corrupted Armor can no longer be removed by Traps. Knocking Scytalis into her own Traps grants a Prowess Passive (+10% Special Attack Damage). Cracks form on Corrupted Armor allowing each hit of a Special Attack to remove 10% damage reduction while a Prowess is active. Each Special Attack hit consumes a Prowess effect.",
+           "strategy": "Stop throwing Heavy Attacks (100% Evade even while Stunned). Bait SP2, wait 7.50s, knock her into her Trap using a Special Attack to gain Prowess Passives, then finish her with a multi-hit Special Attack to crack and strip Corrupted Armor (10% DR removed per hit per Prowess consumed)."
+          }
+         ],
+         "chapterBoss": true
+        }
+       ]
+      },
+      {
+       "id": "e-1-3",
+       "act": "E",
+       "chapter": 1,
+       "questNumber": 3,
+       "title": "Wing and Sting",
+       "releaseDate": "2026-07-18",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "bosses": [
+        {
+         "championId": "superior-iron-man",
+         "name": "Superior Iron Man",
+         "class": "Cosmic",
+         "chapterBoss": false
+        },
+        {
+         "championId": "captain-america-sam-wilson",
+         "name": "Captain America (Sam Wilson)",
+         "class": "Tech",
+         "chapterBoss": false
+        },
+        {
+         "championId": "black-widow-deadly-origin",
+         "name": "Black Widow (Deadly Origin)",
+         "class": "Skill",
+         "chapterBoss": false
+        }
+       ]
+      },
+      {
+       "id": "e-1-4",
+       "act": "E",
+       "chapter": 1,
+       "questNumber": 4,
+       "title": "Deep Below",
+       "releaseDate": "2026-07-18",
+       "energyPerTile": 3,
+       "questType": "returning-chapter-boss",
+       "bosses": [
+        {
+         "championId": "hulk-bahamet",
+         "name": "Hulk (Bahamet)",
+         "class": "Science",
+         "tags": [
+          "Unplayable",
+          "Defensive: Tank",
+          "Gamma",
+          "Villain",
+          "Villain of the Contest",
+          "Size: XL"
+         ],
+         "originalAppearance": "Act 8 Chapter 2 (8.2.6 Superposition)",
+         "keyImmunitiesAndResistances": {
+          "immunities": [
+           "Poison",
+           "Intimidate",
+           "Enervate",
+           "Power Lock",
+           "Special Lock",
+           "Ability Accuracy modification"
+          ],
+          "resistances": [
+           "Reduces Power Steal, Power Drain, and Power Burn potency by 60%",
+           "Reduces Attacker Willpower potency by 75%"
+          ]
+         },
+         "coreMechanicsSummary": {
+          "corruptedArmor": "Reduces incoming damage by 85%, blocks True Strike/True Accuracy/True Sense on the Attacker, and lets Bahamet block Unblockable attacks.",
+          "gammaBuildUp": "Every 8s (paused during Specials), Bahamet gains X-Gamma Charge if the Attacker is far away or Volatility Charge if within striking distance. Purifying a debuff grants Bahamet a Volatility Charge and re-applies the debuff as a Passive. Nullify/Stagger/Fate Seal grants an X-Gamma Charge. At 3 X-Gamma Charges he enters Gamma Reactor (10s, 70% burst Energy Damage on basics, Incinerate for 9161 Energy Damage over 10s if close for 1.5s). Throwing a Special at 3+ Volatility converts charges into Radiation (0.7s, fires 4580.5 Energy Damage Radiation Blast).",
+          "removalChargesAndWindow": "Throwing a Special into the Radiation Blast grants +1 Bar of Power, Unstoppable/Indestructible for the Special +1s, and 1 Removal Charge. Removing Corrupted Armor awards a persistent indefinite Cruelty Passive (+93.75 Critical Damage) and opens an 18s window (+500% damage taken, +50% attacker Combat Power Rate, no power from being struck, no Auto-Block or Specials). Taking more than 5% Max Health from one hit speeds cooldown expiration by 100%.",
+          "keenMind": "Using the same Special twice in a row triggers 100% Auto-Block against it. Striking Bahamet's block starts Counter-Block Mode (6s, grants 0.75s Unstoppable when blocking basic attacks)."
+         },
+         "specials": {
+          "sp1": "Applies 25% Disorient (10s) on activation and Incinerate on final hit (9161 Energy Damage over 10s).",
+          "sp2": "Applies 80% Wither and 33% Suppression (both 10s) on activation.",
+          "sp3": "Guaranteed instant K.O."
+         },
+         "phases": [
+          {
+           "phase": 1,
+           "name": "In Control",
+           "hpRange": "100% to 81%",
+           "healthCap": "80%",
+           "removalRule": "Knock Bahamet down while holding a Removal Charge.",
+           "strategy": "Stay close for Volatility Charges, bait SP1/SP2 at 3+ Volatility, throw a Special into the Radiation Blast to gain a Removal Charge, then parry-heavy or Special knock him down to open the burst window."
+          },
+          {
+           "phase": 2,
+           "name": "Rage Build Up",
+           "hpRange": "80% to 41%",
+           "healthCap": "40%",
+           "removalRule": "With a Removal Charge active, reflect the Radiation Blast with a Heavy Attack or Well-Timed Block (Parry).",
+           "strategy": "Gain a Removal Charge first, then reflect the next Radiation Blast. Using a Well-Timed Block empowers the reflection and keeps Corrupted Armor down 25% longer. Alternate SP1 and SP2 to avoid Keen Mind Auto-Block."
+          },
+          {
+           "phase": 3,
+           "name": "Gamma Release",
+           "hpRange": "40% to 11%",
+           "healthCap": "10%",
+           "removalRule": "Same reflection rule as Phase 2, but 25% of Radiation Blasts become red Fire Blasts.",
+           "strategy": "Do not try to reflect red Fire Blasts — they cannot be reflected, give no Removal Charge, and apply Incinerate (9161 over 10s) even through block or Specials. Dodge Fire Blasts and wait for green Radiation Blasts to reflect."
+          },
+          {
+           "phase": 4,
+           "name": "Gamma Meltdown",
+           "hpRange": "10% Health and Below",
+           "healthCap": "None",
+           "removalRule": "No Removal Charge required. Each reflected Radiation Blast strips 20% of Corrupted Armor's damage reduction (increased by +5% per Well-Timed Block reflection).",
+           "strategy": "Reflect Radiation Blasts back and forth — Bahamet can Auto-Block and return reflected blasts, though each Auto-Block lowers its Ability Accuracy by 25% (resetting when a blast hits either fighter). Once damage reduction reaches 0%, finish him cleanly."
+          }
+         ],
+         "chapterBoss": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

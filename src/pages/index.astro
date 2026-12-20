@@ -2,6 +2,8 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { STORY_ACTS } from '../data/storyMenu';
+import { storyCount, getAct } from '../data/story';
+const storyTotal = STORY_ACTS.reduce((n, a) => n + storyCount(a.act), 0);
 import { SPECIAL_QUESTS } from '../data/specialQuests';
 import { carinaVolumes, carinaChallenges } from '../data/carina';
 import MasteryToggle from '../components/MasteryToggle.astro';
@@ -71,7 +73,7 @@ const sortedEverest = [...everestGuides].sort((a, b) =>
           <span class="text-xs uppercase tracking-wider text-emerald-400 font-semibold">Progression</span>
           <div class="mt-1 flex items-baseline justify-between gap-2">
             <span class="font-semibold text-zinc-100 group-hover:text-emerald-300">Story</span>
-            <span class="text-xs text-zinc-400">{storyQuests.length + sortedEpilogue.length}</span>
+            <span class="text-xs text-zinc-400">{storyQuests.length + sortedEpilogue.length + storyTotal}</span>
           </div>
           <p class="text-xs text-zinc-500 mt-1">Acts 6–9 & Epilogue paths, boss phases.</p>
         </a>
@@ -99,13 +101,13 @@ const sortedEverest = [...everestGuides].sort((a, b) =>
     <section id="story" class="space-y-5 scroll-mt-24">
       <div class="flex items-center justify-between border-b border-zinc-800 pb-3">
         <h2 class="text-2xl font-bold">Story Quests</h2>
-        <a href="/story" class="text-xs text-zinc-400 hover:text-zinc-200">{storyQuests.length + sortedEpilogue.length} published</a>
+        <a href="/story" class="text-xs text-zinc-400 hover:text-zinc-200">{storyQuests.length + sortedEpilogue.length + storyTotal} quests</a>
       </div>
       <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-3">
         {STORY_ACTS.map((a) => (
           <a href={`/story/act/${a.act}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-emerald-500/50 transition">
             <div class="font-semibold text-zinc-100">{a.label}</div>
-            <div class="text-xs text-zinc-400">{a.note || 'Story'}</div>
+            <div class="text-xs text-zinc-400">{getAct(a.act)?.title ?? a.note ?? 'Story'}</div>
           </a>
         ))}
       </div>

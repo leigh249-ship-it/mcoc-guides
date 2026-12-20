@@ -1,0 +1,56 @@
+---
+import { pretty, type Boss } from '../data/story';
+interface Props { boss: Boss; champSlug?: string | null; }
+const { boss, champSlug } = Astro.props;
+const imm = boss.keyImmunitiesAndResistances;
+const hasDetail = !!(boss.class || boss.tags || imm || boss.coreMechanicsSummary || boss.coreAbilities || boss.specials || boss.phases || boss.forms);
+---
+<div class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-5 space-y-4">
+  <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+    <h3 class="text-lg font-semibold text-zinc-100">
+      {champSlug ? <a href={`/champions/${champSlug}`} class="hover:text-emerald-300 hover:underline">{boss.name}</a> : boss.name}
+    </h3>
+    {boss.class && <span class="text-xs text-emerald-400 font-medium">{boss.class}</span>}
+    {boss.chapterBoss && <span class="text-xs text-amber-300 border border-amber-500/40 bg-amber-500/10 rounded px-1.5 py-0.5">Chapter boss</span>}
+  </div>
+  {boss.originalAppearance && <p class="text-xs text-zinc-500">First appeared: {boss.originalAppearance}</p>}
+  {boss.tags && <div class="flex flex-wrap gap-1.5">{boss.tags.map((t) => <span class="text-[11px] text-zinc-300 bg-zinc-800 rounded px-2 py-0.5">{t}</span>)}</div>}
+
+  {imm && (
+    <div class="grid sm:grid-cols-2 gap-4 text-sm">
+      {imm.immunities && <div><h4 class="text-xs uppercase tracking-wider text-zinc-500 mb-1">Immunities</h4><ul class="space-y-0.5 text-zinc-300">{imm.immunities.map((i) => <li>{i}</li>)}</ul></div>}
+      {imm.resistances && <div><h4 class="text-xs uppercase tracking-wider text-zinc-500 mb-1">Resistances</h4><ul class="space-y-0.5 text-zinc-300">{imm.resistances.map((i) => <li>{i}</li>)}</ul></div>}
+    </div>
+  )}
+
+  {boss.coreAbilities && (
+    <div class="space-y-2 text-sm"><h4 class="text-xs uppercase tracking-wider text-zinc-500">Core abilities</h4>
+      {boss.coreAbilities.map((a) => <p class="text-zinc-300"><strong class="text-zinc-100">{a.name}.</strong> {a.effect}</p>)}</div>
+  )}
+  {boss.coreMechanicsSummary && (
+    <div class="space-y-2 text-sm"><h4 class="text-xs uppercase tracking-wider text-zinc-500">Core mechanics</h4>
+      {Object.entries(boss.coreMechanicsSummary).map(([k, v]) => <p class="text-zinc-300"><strong class="text-zinc-100">{pretty(k)}.</strong> {v}</p>)}</div>
+  )}
+  {boss.specials && (
+    <div class="space-y-1 text-sm"><h4 class="text-xs uppercase tracking-wider text-zinc-500">Special attacks</h4>
+      {Object.entries(boss.specials).map(([k, v]) => <p class="text-zinc-300"><strong class="text-zinc-100">{k.toUpperCase().replace('SP', 'Special ')}.</strong> {v}</p>)}</div>
+  )}
+  {boss.forms && (
+    <div class="space-y-2 text-sm"><h4 class="text-xs uppercase tracking-wider text-zinc-500">Forms</h4>
+      {boss.forms.map((f) => <p class="text-zinc-300"><strong class="text-zinc-100">{f.name}.</strong>{f.treatedAs ? ` Treated as ${f.treatedAs}.` : ''} {f.mechanics}</p>)}</div>
+  )}
+  {boss.phases && (
+    <div class="space-y-3"><h4 class="text-xs uppercase tracking-wider text-zinc-500">Phases</h4>
+      {boss.phases.map((p) => (
+        <div class="rounded-lg bg-zinc-950/60 border border-zinc-800 p-3 text-sm space-y-1">
+          <div class="font-medium text-zinc-100">Phase {p.phase}{p.name ? ` · ${p.name}` : ''}{p.hpRange ? <span class="text-zinc-500 font-normal"> ({p.hpRange})</span> : ''}</div>
+          {p.healthCap && <p class="text-zinc-400"><span class="text-zinc-500">Health cap:</span> {p.healthCap}</p>}
+          {p.mechanics && <p class="text-zinc-300">{p.mechanics}</p>}
+          {p.removalRule && <p class="text-zinc-300"><span class="text-zinc-500">Removal rule:</span> {p.removalRule}</p>}
+          {p.strategy && <p class="text-emerald-200/90"><span class="text-emerald-400 font-medium">Strategy:</span> {p.strategy}</p>}
+        </div>
+      ))}
+    </div>
+  )}
+  {boss.suicideNotes && <p class="text-sm text-zinc-300"><span class="text-zinc-500">Suicides:</span> {boss.suicideFriendly === true ? 'Friendly. ' : boss.suicideFriendly === false ? 'Not friendly. ' : ''}{boss.suicideNotes}</p>}
+</div>

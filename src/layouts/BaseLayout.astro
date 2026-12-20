@@ -353,7 +353,7 @@ const currentPath = Astro.url.pathname;
             el.textContent = n + '/' + ids.length + ' done';
           });
           document.querySelectorAll('[data-all-done]').forEach(function (msg) {
-            var list = msg.previousElementSibling;
+            var list = msg.parentElement;
             var items = list ? list.querySelectorAll('[data-complete-item]') : [];
             var allHidden = items.length > 0 && Array.prototype.every.call(items, function (i) { return i.classList.contains('hidden'); });
             msg.classList.toggle('hidden', !allHidden);
