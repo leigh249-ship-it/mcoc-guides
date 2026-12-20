@@ -76,10 +76,22 @@ const classColors: Record<string, string> = {
             <button type="button" id="immunity-clear" class="mt-1 w-full text-left px-2 py-1.5 text-xs text-zinc-400 hover:text-zinc-200 underline">Clear immunities</button>
           </div>
         </details>
-        <select id="filter-utility" class="w-full rounded-lg bg-zinc-950 border border-zinc-800 px-3 py-2 text-sm text-zinc-100 focus:outline-none focus:border-blue-500">
-          <option value="">All Utility</option>
-          {UTILITY_FILTERS.map((util) => <option value={util.toLowerCase()}>{util}</option>)}
-        </select>
+        <details id="utility-dropdown" class="relative">
+          <summary class="list-none cursor-pointer w-full rounded-lg bg-zinc-950 border border-zinc-800 px-3 py-2 text-sm text-zinc-100 flex items-center justify-between gap-2 select-none hover:border-zinc-700">
+            <span id="utility-label">All Utility</span>
+            <svg class="w-3 h-3 opacity-70" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+          </summary>
+          <div class="absolute z-30 mt-1 w-64 max-h-80 overflow-y-auto rounded-lg border border-zinc-800 bg-zinc-950 shadow-xl p-2">
+            <p class="px-2 pb-2 text-[11px] text-zinc-500">Tick several to find champions that have all of them.</p>
+            {UTILITY_FILTERS.map((util) => (
+              <label class="flex items-center gap-2 px-2 py-1.5 rounded-md text-sm text-zinc-300 hover:bg-zinc-900 cursor-pointer select-none">
+                <input type="checkbox" data-utility-filter value={util.toLowerCase()} data-name={util} class="rounded bg-zinc-950 border-zinc-700 text-blue-500 focus:ring-0" />
+                <span>{util}</span>
+              </label>
+            ))}
+            <button type="button" id="utility-clear" class="mt-1 w-full text-left px-2 py-1.5 text-xs text-zinc-400 hover:text-zinc-200 underline">Clear utility</button>
+          </div>
+        </details>
       </div>
 
       <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-zinc-800">
@@ -158,9 +170,20 @@ const classColors: Record<string, string> = {
       immunityLabel.textContent = names.length === 0 ? 'All Immunities' : names.length <= 2 ? names.join(' + ') : names.length + ' immunities selected';
     }
     document.addEventListener('click', (e) => { if (!immunityDropdown.contains(e.target)) immunityDropdown.open = false; });
+    immunityDropdown.addEventListener('toggle', () => { if (immunityDropdown.open) document.getElementById('utility-dropdown').open = false; });
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape') immunityDropdown.open = false; });
     document.getElementById('immunity-clear').addEventListener('click', () => { immunityBoxes.forEach((b) => { b.checked = false; }); updateImmunityLabel(); applyFilters(); });
-    const utilitySelect = document.getElementById('filter-utility');
+    const utilityBoxes = document.querySelectorAll('[data-utility-filter]');
+    const utilityDropdown = document.getElementById('utility-dropdown');
+    const utilityLabel = document.getElementById('utility-label');
+    function updateUtilityLabel() {
+      const names = Array.from(utilityBoxes).filter((b) => b.checked).map((b) => b.dataset.name);
+      utilityLabel.textContent = names.length === 0 ? 'All Utility' : names.length <= 2 ? names.join(' + ') : names.length + ' utilities selected';
+    }
+    document.addEventListener('click', (e) => { if (!utilityDropdown.contains(e.target)) utilityDropdown.open = false; });
+    utilityDropdown.addEventListener('toggle', () => { if (utilityDropdown.open) immunityDropdown.open = false; });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') utilityDropdown.open = false; });
+    document.getElementById('utility-clear').addEventListener('click', () => { utilityBoxes.forEach((b) => { b.checked = false; }); updateUtilityLabel(); applyFilters(); });
     const suicideCheckbox = document.getElementById('filter-suicides');
     const resetBtn = document.getElementById('reset-filters');
     const classButtons = document.querySelectorAll('[data-class-btn]');
@@ -172,7 +195,7 @@ const classColors: Record<string, string> = {
     function applyFilters() {
       const query = searchInput.value.trim().toLowerCase();
       const imms = Array.from(immunityBoxes).filter((b) => b.checked).map((b) => b.value);
-      const util = utilitySelect.value;
+      const utils = Array.from(utilityBoxes).filter((b) => b.checked).map((b) => b.value);
       const suicidesOnly = suicideCheckbox.checked;
       let visible = 0;
       cards.forEach((card) => {
@@ -180,7 +203,7 @@ const classColors: Record<string, string> = {
           (!query || card.dataset.search.includes(query)) &&
           (!activeClass || card.dataset.class === activeClass) &&
           imms.every((i) => card.dataset.immunities.split('|').includes(i)) &&
-          (!util || card.dataset.utility.includes(util)) &&
+          utils.every((u) => card.dataset.utility.includes(u)) &&
           (!suicidesOnly || card.dataset.suicide === 'Friendly');
         card.classList.toggle('hidden', !show);
         if (show) visible++;
@@ -204,13 +227,14 @@ const classColors: Record<string, string> = {
 
     searchInput.addEventListener('input', applyFilters);
     immunityBoxes.forEach((b) => b.addEventListener('change', () => { updateImmunityLabel(); applyFilters(); }));
-    utilitySelect.addEventListener('change', applyFilters);
+    utilityBoxes.forEach((b) => b.addEventListener('change', () => { updateUtilityLabel(); applyFilters(); }));
     suicideCheckbox.addEventListener('change', applyFilters);
     resetBtn.addEventListener('click', () => {
       searchInput.value = '';
       immunityBoxes.forEach((b) => { b.checked = false; });
       updateImmunityLabel();
-      utilitySelect.value = '';
+      utilityBoxes.forEach((b) => { b.checked = false; });
+      updateUtilityLabel();
       suicideCheckbox.checked = false;
       classButtons[0].click();
     });
