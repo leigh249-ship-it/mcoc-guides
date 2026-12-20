@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { STORY_ACTS } from '../../data/storyMenu';
 
 const storyQuests = await getCollection('story');
 const epilogueQuests = (await getCollection('epilogue')).sort(
@@ -14,14 +15,13 @@ for (const q of storyQuests) {
   storyByAct.get(act)!.push(q);
 }
 
-const sortedActs = Array.from(storyByAct.entries())
-  .sort((a, b) => b[0] - a[0])
-  .map(([act, quests]) => ({
-    act,
-    quests: quests.sort(
-      (a, b) => a.data.chapter - b.data.chapter || a.data.quest - b.data.quest
-    ),
-  }));
+const allActs = Array.from(new Set([...STORY_ACTS, ...storyByAct.keys()])).sort((a, b) => b - a);
+const sortedActs = allActs.map((act) => ({
+  act,
+  quests: (storyByAct.get(act) ?? []).sort(
+    (a, b) => a.data.chapter - b.data.chapter || a.data.quest - b.data.quest
+  ),
+}));
 ---
 
 <BaseLayout title="Story Quests" description="Completion guides, path breakdowns, and boss phases for MCOC Story Quests." maxWidth="max-w-6xl">
@@ -35,11 +35,11 @@ const sortedActs = Array.from(storyByAct.entries())
       <span class="text-sm text-zinc-400">{storyQuests.length + epilogueQuests.length} quests published</span>
     </header>
 
-    {sortedActs.length > 0 || epilogueQuests.length > 0 ? (
-      <div class="space-y-8">
-        {sortedActs.map(({ act, quests }) => (
-          <section class="space-y-3">
-            <h2 class="text-lg font-semibold text-zinc-200 border-b border-zinc-900 pb-2">Act {act}</h2>
+    <div class="space-y-8">
+      {sortedActs.map(({ act, quests }) => (
+        <section id={`act-${act}`} class="space-y-3 scroll-mt-24">
+          <h2 class="text-lg font-semibold text-zinc-200 border-b border-zinc-900 pb-2">Act {act}</h2>
+          {quests.length > 0 ? (
             <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
               {quests.map((q) => (
                 <a href={`/story/${q.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-emerald-500/50 transition space-y-1.5">
@@ -52,31 +52,34 @@ const sortedActs = Array.from(storyByAct.entries())
                 </a>
               ))}
             </div>
-          </section>
-        ))}
-        {epilogueQuests.length > 0 && (
-          <section id="epilogue" class="space-y-3 scroll-mt-24">
-            <h2 class="text-lg font-semibold text-zinc-200 border-b border-zinc-900 pb-2">The Epilogue <span class="text-xs font-normal text-zinc-500">Post-Act 9</span></h2>
-            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
-              {epilogueQuests.map((q) => {
-                const partLabel = q.data.quest ? `Part ${q.data.part}.${q.data.quest}` : `Part ${q.data.part}`;
-                return (
-                  <a href={`/epilogue/${q.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-emerald-500/50 transition space-y-1.5">
-                    <div class="flex items-center justify-between text-xs text-emerald-400 font-medium">
-                      <span>Epilogue {partLabel}</span>
-                      <span class="text-zinc-500">{q.data.paths.length} paths</span>
-                    </div>
-                    <div class="font-semibold text-zinc-100">{q.data.title}</div>
-                    {q.data.overview && <p class="text-xs text-zinc-400 line-clamp-2">{q.data.overview}</p>}
-                  </a>
-                );
-              })}
-            </div>
-          </section>
+          ) : (
+            <p class="text-sm text-zinc-500">No Act {act} guides yet.</p>
+          )}
+        </section>
+      ))}
+
+      <section id="epilogue" class="space-y-3 scroll-mt-24">
+        <h2 class="text-lg font-semibold text-zinc-200 border-b border-zinc-900 pb-2">The Epilogue <span class="text-xs font-normal text-zinc-500">Post-Act 9</span></h2>
+        {epilogueQuests.length > 0 ? (
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+            {epilogueQuests.map((q) => {
+              const partLabel = q.data.quest ? `Part ${q.data.part}.${q.data.quest}` : `Part ${q.data.part}`;
+              return (
+                <a href={`/epilogue/${q.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-emerald-500/50 transition space-y-1.5">
+                  <div class="flex items-center justify-between text-xs text-emerald-400 font-medium">
+                    <span>Epilogue {partLabel}</span>
+                    <span class="text-zinc-500">{q.data.paths.length} paths</span>
+                  </div>
+                  <div class="font-semibold text-zinc-100">{q.data.title}</div>
+                  {q.data.overview && <p class="text-xs text-zinc-400 line-clamp-2">{q.data.overview}</p>}
+                </a>
+              );
+            })}
+          </div>
+        ) : (
+          <p class="text-sm text-zinc-500">No Epilogue guides yet.</p>
         )}
-      </div>
-    ) : (
-      <p class="text-sm text-zinc-500">No story guides added yet.</p>
-    )}
+      </section>
+    </div>
   </div>
 </BaseLayout>
