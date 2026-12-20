@@ -27,8 +27,6 @@
     "Special 3 (By the Power of Excelsior): pauses 2 Bulwark Buffs for the rest of the fight (then Aptitude, then Pierce), or refills Shapeshift Charges"
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "King of Space: personal Bulwark and Fury Buffs last longer, and he gains Armor Penetration for each active Pierce Buff."
   },
   "rotations": {

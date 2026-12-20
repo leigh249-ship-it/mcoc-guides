@@ -18,8 +18,6 @@
     "Special 3 (Epicenter) adds 6 points to the Aftershock Scale and has a 100% chance to Stun for 3 seconds."
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "Ricochet Pulse allows Quake to Block an additional percentage of Damage (by tier) and redirect it back to the opponent as a pulse of Physical Damage."
   },
   "rotations": {

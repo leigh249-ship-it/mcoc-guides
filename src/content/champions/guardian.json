@@ -20,8 +20,6 @@
     "Special 3 (Striking Oil) grants 6 indefinite Force Field Charges on activation and inflicts a 20-second Shock Debuff dealing X Energy Damage."
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "Weapon Alpha passively grants Block Proficiency, Energy Resistance, Bleed Resistance and Critical Damage Resistance while Guardian has an Armor Up effect."
   },
   "rotations": {

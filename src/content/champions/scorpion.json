@@ -21,8 +21,6 @@
     "Special 3: 3 second Stun, 10 Torments, and Fury from Heavy charges"
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "Cybernetically Enhanced Armor: he can block Unblockable Specials while the opponent is Taunted (not against Skill), and heals against a Petrified opponent who tries to Heal."
   },
   "rotations": {

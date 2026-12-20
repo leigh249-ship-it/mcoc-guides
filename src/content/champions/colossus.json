@@ -26,8 +26,6 @@
     "Special 3 (Utterly Unbreakable) inflicts an indefinite Passive Fatigue (-X Critical Rating) and activates Organic Steel, increasing damage reduced by Armor and Resistances by 2% per Armor Up Buff and making Colossus Unstoppable while Blocking."
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "The Mighty Colossus! gives a chance (by tier) to gain a 15-second Armor Up Buff whenever one of his Immunities protects him, and a chance to convert an expiring Armor Up Buff into a permanent one."
   },
   "rotations": {

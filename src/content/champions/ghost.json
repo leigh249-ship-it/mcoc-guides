@@ -19,8 +19,6 @@
     "Special 3: Cruelty Buffs become permanent Cruelty Passives"
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "Quantum Augmentation: she starts the fight Phasing for 2 seconds and generates Power each time an opponent Misses."
   },
   "rotations": {

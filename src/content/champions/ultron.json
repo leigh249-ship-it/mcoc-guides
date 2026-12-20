@@ -26,8 +26,6 @@
     "Special 3 (Eradication) inflicts a 3.5-second Stun Debuff and Power Burns 2 bars of Power, dealing direct damage proportional to Power drained."
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "Absorption causes Energy Damage attacks to Regenerate part of the damage dealt to Ultron and grant a burst of Power, while reducing incoming Incinerate and Shock durations (by tier)."
   },
   "rotations": {

@@ -27,8 +27,6 @@
     "Special 3: True Damage, converts every Corrupted Buff into Corrupted Intensifies, and permanently Neutralizes #Inhuman opponents"
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "Lethal Edge: scythe contact increases the damage of his active Degenerations, and his Degenerations pause when he strikes Block."
   },
   "rotations": {

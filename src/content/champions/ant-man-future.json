@@ -23,8 +23,6 @@
     "Special 3 (Nano-ant Swarm): 10 Nano-Armor Up Buffs and a 15% Disintegration for 60 seconds"
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "Swarm Accelerator shortens incoming Bleed and Incinerate, gives a Self-Repair Buff when one expires on him, and caps any single hit (other than a Special 3) at 10% of his Max Health while healing him over 12 seconds."
   },
   "rotations": {

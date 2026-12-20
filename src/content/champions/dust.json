@@ -27,8 +27,6 @@
     "Special 1: Sand through Block. Special 2: Physical Vulnerability and a 2 second Stun in Sandstorm. Special 3: starts a 22 second Sandstorm for no Power"
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "Turaab gives a chance to inflict Sand whenever either Champion's Combo reaches a multiple of 10 or her Bleed immunity triggers, and a Steadfast Passive against Skill Champions and during Sandstorm."
   },
   "rotations": {

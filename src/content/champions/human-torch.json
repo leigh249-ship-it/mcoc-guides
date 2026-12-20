@@ -22,8 +22,6 @@
     "His basic attacks deal Energy Damage"
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "The wiki lists his Signature Ability as a way to regain the Persistent Charge used by Flame On!."
   },
   "rotations": {

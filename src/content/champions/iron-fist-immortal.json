@@ -15,8 +15,6 @@
     "Concentration (Signature Ability): 21% chance to reduce Armor Rating for 14 seconds; the effect is lost if incoming attacks break his concentration"
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "Concentration reduces enemy Armor Rating, and the wiki's dev notes say it helps most when the opponent has a lot of Armor Buffs."
   },
   "rotations": {

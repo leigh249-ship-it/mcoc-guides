@@ -21,8 +21,6 @@
     "Horseman of Apocalypse: spends 4 Genetic Code to turn the next Mutant teammate into a Horseman for the quest"
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "Survival Of The Fittest: when he sits out a fight, he regenerates Health for each fight his teammates win while he sleeps (stacks up to 2)."
   },
   "rotations": {

@@ -26,8 +26,6 @@
     "Special 1 (Light is Faster Still): Overload, and an Unblockable final hit in Pure Light Form. Special 2 (Letting Loose): Taunt, and Unblockable with a 3 second Untouchable in Pure Light Form. Special 3 (Microwave Burst Barrage): +5 max Charges (3 times) and Regeneration at 20+ Charges"
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "The Full Spectrum makes her immune to Neutralize, lowers the opponent's Block Proficiency for every Debuff on them (and raises hers by half as much), and gives a chance to inflict Energy Vulnerability when she is struck by or blocks a Light Attack."
   },
   "rotations": {

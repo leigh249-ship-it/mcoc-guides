@@ -19,8 +19,6 @@
     "Special 3: Poison, Bleed and a 5 second Stun, all at 100%"
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "Increased Toxicity: each Neurotoxin Passive reduces the opponent's Ability Accuracy and prevents them gaining Health."
   },
   "rotations": {

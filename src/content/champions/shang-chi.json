@@ -17,8 +17,6 @@
     "Special 3 (Total Focus) permanently grants +X Critical Damage Rating for the rest of the fight and grants 4 Chi Charges."
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "Master of Kung Fu makes Critical Hits deal a percentage of hit damage (by tier, before Block Proficiency, Armor, and Resistances) as a burst of Physical Damage, and allows Shang-Chi to land Critical Hits and trigger on-Crit personal abilities through Block."
   },
   "rotations": {

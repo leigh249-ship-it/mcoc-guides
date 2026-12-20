@@ -19,8 +19,6 @@
     "Special 3 (Conquer the Void) grants a passive Fury based on unique Debuff types active on the opponent: +20% (1–2), +50% (3–4), or +250% (5+)."
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "Fear of the Void converts max-stack Intimidating Presence Debuffs into a 40-second Passive Fear of the Void (max 2 stacks) that combines their effects, grants +X Attack Rating, and speeds up Intimidating Presence Debuff generation (by tier)."
   },
   "rotations": {

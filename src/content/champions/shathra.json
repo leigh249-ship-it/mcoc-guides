@@ -20,8 +20,6 @@
     "Special 1: Atrophy and 300-350 Eggs. Special 2: Vulnerability Passives (Unblockable during a Heavy). Special 3: Regeneration, usable only while charging a Heavy, and a 3.5 second Stun"
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "Live and Die for your Ideals: as an Attacker she starts each fight with a Regeneration Passive per Vengeance, has a chance to inflict a Vulnerability whenever a Buff expires, and gains an extra Vengeance if she is defeated with any."
   },
   "rotations": {

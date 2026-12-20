@@ -25,8 +25,6 @@
     "As a defender, filling a Power bar inflicts a 1.5 second Special Lock"
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "Zero Tolerance makes his Special Attacks Unblockable during ERADICATE, increases their potency and duration, and gives extra Armor Ups against Mutants."
   },
   "rotations": {

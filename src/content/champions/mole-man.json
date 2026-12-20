@@ -21,8 +21,6 @@
     "Special 3 (Subterranean Frenzy) grants 10 Monster Mass and triggers Frenzy if not on cooldown."
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "Giganto Jr.'s Revenge grants up to +X Critical Damage Rating on all attacks based on missing Health, and up to +X Attack Rating while Unstoppable based on missing Health."
   },
   "rotations": {

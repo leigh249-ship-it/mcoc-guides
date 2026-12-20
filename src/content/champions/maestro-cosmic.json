@@ -22,8 +22,6 @@
     "Special 1: bursts of Energy Damage per Fury. Special 2: Furies per ISO-8 Buff. Special 3: 20 Neutronium, and a 4 second Stun during Superior Rage"
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "Neutronium Might: each Special Attack gives 3 extra Neutronium and refreshes personal Furies, and each Neutronium adds Block Penetration."
   },
   "rotations": {

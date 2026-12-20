@@ -25,8 +25,6 @@
     "Special 2: a short 8 second Fury. Special 3: a 30 second Fury and 4 Shocks. Both Furies can be active together"
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "Renewed Spark: each Shock Debuff on the opponent lowers their Defensive Ability Accuracy by 25% (up to 150%), and his Combo Shield returns after a cooldown once it is removed (about 19.7 seconds at Sig 80, 10 seconds at Sig 200)."
   },
   "rotations": {

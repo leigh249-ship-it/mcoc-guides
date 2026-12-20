@@ -22,8 +22,6 @@
     "Special 1 (Swarm): an Encroaching Corruption for 10 seconds that becomes Corruption for 10 seconds. Special 2 (Cull): 10 Armor Breaks. Special 3 (Rend): Corruption for 25 seconds"
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "King in Black inflicts extra Living Abyss at the start of the fight, grants Unstoppable and Unblockable when Corruption activates, and replaces their Regeneration with Degeneration at low Health."
   },
   "rotations": {

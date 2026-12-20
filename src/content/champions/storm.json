@@ -21,8 +21,6 @@
     "Special 3: Precision Buff for 45 seconds"
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "Conduit grants a Prowess Buff per level of Special Attack used, and each Prowess (up to 10) raises the potency of her Shock Debuffs."
   },
   "rotations": {

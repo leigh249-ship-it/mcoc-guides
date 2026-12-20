@@ -21,8 +21,6 @@
     "Special 3: Incinerate for 30 seconds, then Phasing"
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "Black Vortex Empowerment: while Phased she takes no damage, and her Incinerates can retrigger themselves once."
   },
   "rotations": {

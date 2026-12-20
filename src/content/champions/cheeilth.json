@@ -19,8 +19,6 @@
     "Special 1: Grizzly's Grit and a 50% Bleed chance. Special 2: Tranquilize. Special 3 (once per fight): Vicious and a large Regeneration"
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "Claw of the Bear gives a Precision Passive whenever the opponent is Immune to Bleed, and lets her land Critical Hits through Block. Sister Eagle also heals her from Physical Damage effects."
   },
   "rotations": {

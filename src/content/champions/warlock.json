@@ -25,8 +25,6 @@
     "Special 3: Power Burn and regenerates Health for each Infection"
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "Child of Kvch inflicts a Degeneration Passive whenever the opponent's Power is Drained or Burned."
   },
   "rotations": {

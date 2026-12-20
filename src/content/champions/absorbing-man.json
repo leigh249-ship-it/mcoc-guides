@@ -27,8 +27,6 @@
     "Special 3 (Forbidden Fruit): an indefinite Cruelty Passive (a second if a Refined Form is active, max 5), then activates the latest Form Refined and pauses it for 15 seconds with bonus Critical Rating"
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "Breaker of Wills makes his Omni-Morph Forms last longer and gives a Regeneration Passive over 12 seconds when he consumes Morph Charges. As a Defender it also triggers whenever he enters or refreshes any Form. Regeneration pauses for 3 seconds when he is struck with True Damage."
   },
   "rotations": {

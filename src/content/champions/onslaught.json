@@ -21,8 +21,6 @@
     "Special 3: a 3 second Stun and 20 Neuroshocks"
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "Pure Psionic Entity lets him block Unblockable Specials from Skill Champions, increases Daunted potency, and gives his Specials Block Penetration per non-damaging Debuff."
   },
   "rotations": {

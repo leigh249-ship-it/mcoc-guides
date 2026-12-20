@@ -19,8 +19,6 @@
     "Special 1: Debilitate and Weakness. Special 2: Physical Vulnerability. Special 3: triggers Haymakers and inflicts ten different Debuffs"
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "Grudge Match gives a chance for her stackable Debuffs to apply twice, and stronger Fury against #L and #XL opponents."
   },
   "rotations": {

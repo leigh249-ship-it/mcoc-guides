@@ -19,8 +19,6 @@
     "Special 1 (Back Up So I Can Hit You): the final hit is a Trick Arrow. Special 2 (Stand Right… There): a Trick Arrow through Block and a 3.5 second Passive Stun. Special 3 (Watch This!): Cruelty, and Precision on a Perfect Release"
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "World's Greatest Archer raises the max Dialed In stacks (+1, plus 1 per 100 signature levels), makes each Dialed In increase Trick Arrow potency, and pauses Trick Arrows when she strikes the opponent's Block."
   },
   "rotations": {

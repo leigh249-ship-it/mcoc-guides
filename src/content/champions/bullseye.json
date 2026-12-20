@@ -22,8 +22,6 @@
     "Special 1 (Time to Deal): True Accuracy and 2 extra Bleeds. Special 2 (Old Friends): Impact and Bleed Vulnerability, then a 1.5 second Stun. Special 3 (Foul Ball): 45 second Disorient"
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "Heightened Concentration: activating a Special briefly reduces the damage the opponent deals, and he has a chance to Purify half of his Debuffs (up to 10) whenever either Champion is Stunned or struck by a Heavy Attack. He also ignores nearly all damage from effects like Power Sting."
   },
   "rotations": {

@@ -21,8 +21,6 @@
     "Special 3: 4 Rage, refreshes Overpower, and a 3.5 second Stun"
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "True Nature starts the fight with 2-4 Rages active, and when Overpower ends he has a chance to gain up to 5 more."
   },
   "rotations": {

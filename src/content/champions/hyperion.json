@@ -20,8 +20,6 @@
     "Special 3: gains up to 3 Cosmic Charges, or a Cosmic Overcharge at 3 charges"
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "Cosmic Potential increases the duration of his Fury, Precision, Power Gain and Regeneration Buffs."
   },
   "rotations": {

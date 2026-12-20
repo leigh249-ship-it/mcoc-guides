@@ -18,8 +18,6 @@
     "Special 3 (Lead from the Front) grants +X Attack per different Class on Cap's team (up to 2) if Kinetically Charged, plus 1 Non-Consumable Kinetic Potential charge lasting 30 seconds (allowing an effective 6 charges)."
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "Leadership grants a chance (by tier) for a unique passive effect while Kinetically Charged for each teammate Class (excluding himself): Mutant (+1 Kinetic Potential on Special), Skill (consume 1 Kinetic Potential to Purify a Debuff), Science (10% Weakness on Well-Timed Block), Mystic (+1 Kinetic Potential when opponent Buff expires/is Nullified), Cosmic (Armor Break on Well-Timed Block), and Tech (25% Petrify on Well-Timed Block)."
   },
   "rotations": {

@@ -21,8 +21,6 @@
     "Special 3 (SPF 10,000) restores Sunspot to maximum Solar Charges and inflicts 1 Incinerate Debuff (X Energy Damage over 12 seconds) for every 20 Solar Charges recovered."
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "Gideon's Experiments passively increases Sunspot's maximum number of Solar Charges."
   },
   "rotations": {

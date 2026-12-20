@@ -24,8 +24,6 @@
     "As a Defender: 20% incoming damage prevented per active Spell and returned on her next Special"
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "Take Your Heart adds the Charm Champion Enchantment Spell, makes Enchantment Spells last longer, and Power Steals when a Buff fails to activate or the opponent is immune to a Damaging effect (reduced by 75% as an Attacker)."
   },
   "rotations": {

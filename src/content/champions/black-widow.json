@@ -18,8 +18,6 @@
     "Subtlety (Signature Ability): reduces the chance of triggering the opponent's abilities (more against Science, less against Mutants)"
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "Subtlety reduces the chance of triggering the opponent's abilities, by 15% more against Science Champions and 15% less against Mutants."
   },
   "rotations": {

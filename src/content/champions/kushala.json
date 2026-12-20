@@ -20,8 +20,6 @@
     "Special 1: may Nullify Buffs and inflicts an Incinerate for each. Special 2: Soul Barb. Special 3: a stack of every Blessing and Degeneration"
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "Spirit Rider lengthens the pause on activating her weakest Blessing, gives her Damaging Debuffs a chance to become stronger Passives per active Blessing, and replaces the Despair Mastery with a Regeneration reduction that scales with her Passives."
   },
   "rotations": {

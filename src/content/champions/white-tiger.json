@@ -23,8 +23,6 @@
     "Special 2: Bleed that stops healing and transfers it to her. Special 3: Fear for 40 seconds and 2 extra Furies"
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "The Darkness Outside the Cave: starts every fight with a Fear Passive that removes Unblockable Ability Accuracy and Perfect Block Chance, and once per fight, at 15% Health, she gains a Power Gain Buff for her full Power."
   },
   "rotations": {

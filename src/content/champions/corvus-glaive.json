@@ -21,8 +21,6 @@
     "Special 3: bonus Attack with a Glaive charge, doubled below 10% Health"
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "Glaive of Immortality: while Glaive's Immunity is active he cannot die (it removes 4 charges instead, 2 after a Well-Timed Block), and spending all charges quickly shortens the cooldown."
   },
   "rotations": {

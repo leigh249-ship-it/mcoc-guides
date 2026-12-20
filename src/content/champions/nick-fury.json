@@ -20,8 +20,6 @@
     "Special 2: up to 4 Bleeds and a Stun (50% plus 10% per charge)"
   ],
   "awakening": {
-    "needed": "Nice to Have",
-    "sigLevel": "Unawakened is workable",
     "summary": "Life Model Decoy lets him return after being knocked out with a permanent Fury's Fury and Stun Immunity, at the cost of his Infinity Formula (he then takes Direct Damage over time)."
   },
   "rotations": {
