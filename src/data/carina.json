@@ -2300,11 +2300,11 @@
       }
     },
     {
-      "id": "vol-3-eop-jan-2023-1-eop-acceptance-robot",
+      "id": "vol-3-eop-jan-2023-1-machine-learning",
       "volumeId": "vol-3-eop-jan-2023",
       "volume": "Vol 3 - EoP (Jan 2023)",
       "number": 1,
-      "name": "EoP Acceptance: #Robot",
+      "name": "Machine Learning",
       "releaseDate": "2023-01",
       "releaseDateLabel": "Jan 2023",
       "progressionReq": "Thronebreaker+",
@@ -2522,11 +2522,11 @@
       }
     },
     {
-      "id": "vol-3-eop-jan-2023-3-eop-acceptance-brotherhood-of-mutants",
+      "id": "vol-3-eop-jan-2023-3-band-of-mutants",
       "volumeId": "vol-3-eop-jan-2023",
       "volume": "Vol 3 - EoP (Jan 2023)",
       "number": 3,
-      "name": "EoP Acceptance: #Brotherhood of Mutants",
+      "name": "Band of Mutants",
       "releaseDate": "2023-01",
       "releaseDateLabel": "Jan 2023",
       "progressionReq": "Thronebreaker+",
@@ -2633,11 +2633,11 @@
       }
     },
     {
-      "id": "vol-3-eop-jan-2023-4-eop-acceptance-dimensional-being",
+      "id": "vol-3-eop-jan-2023-4-thinking-with-portals",
       "volumeId": "vol-3-eop-jan-2023",
       "volume": "Vol 3 - EoP (Jan 2023)",
       "number": 4,
-      "name": "EoP Acceptance: #Dimensional Being",
+      "name": "Thinking with Portals",
       "releaseDate": "2023-01",
       "releaseDateLabel": "Jan 2023",
       "progressionReq": "Thronebreaker+",
