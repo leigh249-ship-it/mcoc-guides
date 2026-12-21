@@ -1,14 +1,268 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { pointSources } from '../data/masteries';
 ---
 
-<BaseLayout title="Mastery Guide" description="Which masteries to run in MCOC, and when to use Suicides." maxWidth="max-w-4xl">
-  <div class="space-y-8">
-    <header class="border-b border-zinc-800 pb-6">
-      <p class="text-xs uppercase tracking-wider text-blue-400 font-semibold">Reference</p>
-      <h1 class="text-3xl font-bold mt-1">Mastery Guide</h1>
-      <p class="text-sm text-zinc-400 mt-1">Mastery setups for different content.</p>
+<BaseLayout
+  title="Mastery Setup Simulator"
+  description="Interactive MCOC mastery tree builder: up to 63 mastery points, prerequisite and tree-gate checks, unlock core totals and shareable builds."
+  maxWidth="max-w-6xl"
+>
+  <div class="space-y-6" id="ms-root">
+    <header class="border-b border-zinc-800 pb-6 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
+      <div>
+        <p class="text-xs uppercase tracking-wider text-blue-400 font-semibold">Reference</p>
+        <h1 class="text-3xl font-bold mt-1">Mastery Setup Simulator</h1>
+        <p class="text-sm text-zinc-400 mt-1">Click a node to add a rank, right-click (or Shift-click) to remove one. Names, requirements, costs and effects are from the MCOC wiki; ranks and layout match the in-game trees.</p>
+      </div>
+      <div class="flex gap-2">
+        <button type="button" id="btn-share" class="px-3 py-1.5 rounded-lg border border-zinc-700 text-sm text-zinc-200 hover:border-blue-400">Copy build link</button>
+        <button type="button" id="btn-clear" class="px-3 py-1.5 rounded-lg border border-zinc-700 text-sm text-zinc-300 hover:border-red-400">Clear all</button>
+      </div>
     </header>
-    <p class="text-sm text-zinc-500">No mastery guides yet.</p>
+
+    <section class="grid lg:grid-cols-2 gap-4">
+      <div class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 space-y-3">
+        <div class="flex items-center justify-between text-sm">
+          <label for="cap" class="text-zinc-300 font-medium">Total mastery points</label>
+          <span class="text-zinc-300"><strong id="spent" class="text-zinc-100">0</strong> used · <strong id="left" class="text-emerald-400">63</strong> left</span>
+        </div>
+        <div class="flex items-center gap-3">
+          <input id="cap-range" type="range" min="1" max="63" value="63" class="flex-1" />
+          <input id="cap" type="number" min="1" max="63" value="63" class="w-16 rounded bg-zinc-950 border border-zinc-700 px-2 py-1 text-sm text-zinc-100" />
+        </div>
+        <details class="text-xs text-zinc-400">
+          <summary class="cursor-pointer text-zinc-300">How points are earned (up to 63)</summary>
+          <ul class="list-disc ml-5 mt-2 space-y-1">
+            {pointSources.map((s) => <li>{s}</li>)}
+          </ul>
+        </details>
+      </div>
+      <div class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 space-y-3">
+        <div class="text-sm text-zinc-300 font-medium">Loadout</div>
+        <button type="button" id="btn-suicides" class="w-full text-left rounded-lg border border-zinc-700 hover:border-amber-500/60 p-3">
+          <span class="block text-sm font-semibold text-zinc-100">Suicides (Recoil) setup</span>
+          <span class="block text-xs text-zinc-400">Glass Cannon, Recoil, Liquid Courage, Double Edge with Willpower and Coagulate. Uses 60 points.</span>
+        </button>
+      </div>
+    </section>
+
+    <nav class="flex flex-wrap gap-2" role="tablist" aria-label="Mastery trees" id="tabs"></nav>
+
+    <div class="grid lg:grid-cols-[1fr_320px] gap-4">
+      <div class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-3 min-w-0">
+        <div class="flex items-center justify-between text-sm mb-2 px-1">
+          <span id="tree-title" class="font-semibold text-zinc-100"></span>
+          <button type="button" id="btn-clear-tree" class="text-xs text-zinc-400 hover:text-zinc-100">Clear this tree</button>
+        </div>
+        <div class="overflow-x-auto">
+          <div id="stage" class="relative mx-auto"></div>
+        </div>
+        <p id="msg" class="text-xs text-amber-300 min-h-[1rem] mt-2 px-1" role="status" aria-live="polite"></p>
+      </div>
+
+      <aside class="space-y-4">
+        <section class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 space-y-3" id="inspector">
+          <div class="flex items-start justify-between gap-3">
+            <h2 id="i-name" class="text-lg font-semibold text-zinc-100">Select a mastery</h2>
+            <span id="i-rank" class="text-xs px-2 py-1 rounded bg-zinc-800 text-zinc-300 shrink-0"></span>
+          </div>
+          <p id="i-desc" class="text-sm text-zinc-400">Click any node to see what it does, what it needs and what it costs to unlock.</p>
+          <div id="i-controls" class="hidden flex gap-2">
+            <button type="button" id="i-dec" class="px-3 py-1.5 rounded border border-zinc-700 text-sm">-1 rank</button>
+            <button type="button" id="i-inc" class="px-3 py-1.5 rounded border border-zinc-700 text-sm">+1 rank</button>
+            <button type="button" id="i-max" class="px-3 py-1.5 rounded border border-zinc-700 text-sm">Max</button>
+          </div>
+          <dl id="i-meta" class="hidden text-sm space-y-2"></dl>
+        </section>
+
+        <section class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 space-y-3">
+          <h2 class="text-lg font-semibold text-zinc-100">Build summary</h2>
+          <div class="text-sm space-y-1">
+            <div class="flex justify-between"><span class="text-zinc-400">Offense</span><strong id="s-offense">0</strong></div>
+            <div class="flex justify-between"><span class="text-zinc-400">Defense</span><strong id="s-defense">0</strong></div>
+            <div class="flex justify-between"><span class="text-zinc-400">Proficiencies</span><strong id="s-proficiencies">0</strong></div>
+          </div>
+          <div class="border-t border-zinc-800 pt-3">
+            <div class="text-xs uppercase tracking-wider text-zinc-500 mb-1">Unlock cores needed</div>
+            <ul id="s-cores" class="text-sm space-y-1"></ul>
+          </div>
+        </section>
+      </aside>
+    </div>
+
+    <p class="text-xs text-zinc-500">Unlock cores are spent once per mastery, when you first put a point in it. Summoner level requirements are shown on each node but are not enforced here.</p>
   </div>
+
+  <style is:global>
+    .ms-node { position: absolute; width: 52px; height: 52px; margin: -26px 0 0 -26px; border-radius: 9999px; border: 2px solid #3f3f46; background: #18181b; color: #a1a1aa; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: border-color .15s, background .15s; }
+    .ms-node:hover { border-color: #60a5fa; }
+    .ms-node[data-state="locked"] { opacity: .45; }
+    .ms-node[data-state="active"] { border-color: #34d399; color: #ecfdf5; background: #064e3b; }
+    .ms-node[data-state="maxed"] { border-color: #fbbf24; color: #fffbeb; background: #78350f; }
+    .ms-node[data-sel="1"] { box-shadow: 0 0 0 3px rgba(96,165,250,.6); }
+    .ms-rank { position: absolute; bottom: -18px; left: 50%; transform: translateX(-50%); font-size: 11px; font-weight: 600; color: #d4d4d8; white-space: nowrap; }
+    .ms-line { stroke: #3f3f46; stroke-width: 3; }
+    .ms-line.on { stroke: #34d399; }
+    .ms-tab { padding: .4rem .9rem; border-radius: .5rem; border: 1px solid #3f3f46; font-size: .875rem; color: #d4d4d8; }
+    .ms-tab[aria-selected="true"] { background: rgba(59,130,246,.15); border-color: #3b82f6; color: #93c5fd; }
+  </style>
+
+  <script>
+    import { masteries, treeInfo, suicidesLoadout, type Tree, type Mastery } from '../data/masteries';
+
+    const byId = new Map(masteries.map((m) => [m.id, m]));
+    const trees: Tree[] = ['offense', 'defense', 'proficiencies'];
+    const rank: Record<string, number> = {};
+    let cap = 63;
+    let active: Tree = 'offense';
+    let selected: string | null = null;
+    const $ = (id: string) => document.getElementById(id)!;
+
+    const treePts = (t: Tree, skip?: string) => masteries.filter((m) => m.tree === t && m.id !== skip).reduce((a, m) => a + (rank[m.id] || 0), 0);
+    const spent = () => masteries.reduce((a, m) => a + (rank[m.id] || 0), 0);
+    const maxOf = (m: Mastery) => m.max ?? 0;
+
+    function whyNotAdd(m: Mastery): string | null {
+      if ((rank[m.id] || 0) >= maxOf(m)) return m.name + ' is already at max rank.';
+      if (spent() >= cap) return 'No mastery points left. Raise the total or remove a rank.';
+      if ((rank[m.id] || 0) === 0) {
+        if (m.req && !(rank[m.req] > 0)) return m.name + ' needs ' + byId.get(m.req)!.name + ' rank 1 first.';
+        if (m.gate && treePts(m.tree, m.id) < m.gate) return m.name + ' needs ' + m.gate + ' points in ' + treeInfo[m.tree].label + ' first (you have ' + treePts(m.tree, m.id) + ').';
+      }
+      return null;
+    }
+    function whyNotRemove(m: Mastery): string | null {
+      const r = rank[m.id] || 0;
+      if (r === 0) return null;
+      if (r === 1) {
+        const dep = masteries.find((d) => d.req === m.id && (rank[d.id] || 0) > 0);
+        if (dep) return 'Remove ' + dep.name + ' first; it needs ' + m.name + '.';
+      }
+      const gated = masteries.find((g) => g.tree === m.tree && g.gate && (rank[g.id] || 0) > 0 && g.id !== m.id && treePts(m.tree, g.id) - 1 < g.gate);
+      if (gated) return gated.name + ' needs ' + gated.gate + ' points in ' + treeInfo[m.tree].label + '; removing this would drop below that.';
+      return null;
+    }
+    function setMsg(t: string) { $('msg').textContent = t; }
+    function add(id: string) { const m = byId.get(id)!; const w = whyNotAdd(m); if (w) return setMsg(w); rank[id] = (rank[id] || 0) + 1; setMsg(''); render(); }
+    function sub(id: string) { const m = byId.get(id)!; const w = whyNotRemove(m); if (w) return setMsg(w); if (rank[id]) rank[id]--; setMsg(''); render(); }
+    function toMax(id: string) { const m = byId.get(id)!; let guard = 0; while (!whyNotAdd(m) && guard++ < 20) rank[id] = (rank[id] || 0) + 1; const w = whyNotAdd(m); setMsg((rank[id] || 0) < maxOf(m) && w ? w : ''); render(); }
+
+    function nodeState(m: Mastery) {
+      const r = rank[m.id] || 0;
+      if (r >= maxOf(m)) return 'maxed';
+      if (r > 0) return 'active';
+      return whyNotAdd(m) ? 'locked' : 'idle';
+    }
+
+    function coresText(m: Mastery) {
+      const p: string[] = [];
+      if (m.cores.carbo) p.push(m.cores.carbo + 'x Carbonadium Core');
+      if (m.cores.stony) p.push(m.cores.stony + 'x Stony Core');
+      if (m.cores.cls) p.push(m.cores.cls.n + 'x ' + m.cores.cls.name + ' Core');
+      return p.length ? p.join(', ') : 'None';
+    }
+    function reqText(m: Mastery) {
+      const p = ['Summoner Level ' + m.level];
+      if (m.req) p.push(byId.get(m.req)!.name + ' Rank 1');
+      if (m.gate) p.push(m.gate + ' points in ' + treeInfo[m.tree].label);
+      return p.join(' · ');
+    }
+
+    function renderTabs() {
+      const tabs = $('tabs'); tabs.innerHTML = '';
+      trees.forEach((t) => {
+        const b = document.createElement('button'); b.type = 'button'; b.className = 'ms-tab'; b.setAttribute('role', 'tab');
+        b.setAttribute('aria-selected', String(t === active));
+        b.textContent = treeInfo[t].label + ' (' + treePts(t) + ')';
+        b.onclick = () => { active = t; selected = null; setMsg(''); render(); };
+        tabs.appendChild(b);
+      });
+    }
+
+    function renderStage() {
+      const info = treeInfo[active]; const stage = $('stage');
+      stage.style.width = info.width + 'px'; stage.style.height = info.height + 'px';
+      stage.innerHTML = '';
+      const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+      svg.setAttribute('width', String(info.width)); svg.setAttribute('height', String(info.height));
+      svg.style.position = 'absolute'; svg.style.left = '0'; svg.style.top = '0';
+      const list = masteries.filter((m) => m.tree === active);
+      list.forEach((m) => {
+        if (!m.req) return; const p = byId.get(m.req)!;
+        const l = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+        l.setAttribute('x1', String(p.x)); l.setAttribute('y1', String(p.y)); l.setAttribute('x2', String(m.x)); l.setAttribute('y2', String(m.y));
+        l.setAttribute('class', 'ms-line' + ((rank[m.id] || 0) > 0 ? ' on' : ''));
+        svg.appendChild(l);
+      });
+      stage.appendChild(svg);
+      list.forEach((m) => {
+        const d = document.createElement('button'); d.type = 'button'; d.className = 'ms-node';
+        d.style.left = m.x + 'px'; d.style.top = m.y + 'px';
+        d.setAttribute('data-state', nodeState(m)); d.setAttribute('data-sel', selected === m.id ? '1' : '0');
+        d.setAttribute('aria-label', m.name + ' ' + (rank[m.id] || 0) + ' of ' + maxOf(m));
+        d.title = m.name;
+        d.innerHTML = '<span>' + m.short + '</span><span class="ms-rank">' + (rank[m.id] || 0) + '/' + maxOf(m) + '</span>';
+        d.onclick = (e) => { selected = m.id; if (e.shiftKey) sub(m.id); else add(m.id); };
+        d.oncontextmenu = (e) => { e.preventDefault(); selected = m.id; sub(m.id); };
+        stage.appendChild(d);
+      });
+      $('tree-title').textContent = info.label + ' tree · ' + treePts(active) + ' points';
+    }
+
+    function renderInspector() {
+      const m = selected ? byId.get(selected)! : null;
+      const meta = $('i-meta'), ctl = $('i-controls');
+      if (!m) { $('i-name').textContent = 'Select a mastery'; $('i-rank').textContent = ''; $('i-desc').textContent = 'Click any node to see what it does, what it needs and what it costs to unlock.'; meta.classList.add('hidden'); ctl.classList.add('hidden'); return; }
+      $('i-name').textContent = m.name; $('i-rank').textContent = (rank[m.id] || 0) + ' / ' + maxOf(m);
+      $('i-desc').textContent = m.effect;
+      ctl.classList.remove('hidden'); meta.classList.remove('hidden');
+      const rows: [string, string][] = [['Requirements', reqText(m)], ['Unlock cost', coresText(m)]];
+      if (m.maxEffect) rows.push(['At max rank', m.maxEffect]);
+      meta.innerHTML = rows.map(([k, v]) => '<div><dt class="text-xs uppercase tracking-wider text-zinc-500">' + k + '</dt><dd class="text-zinc-200"></dd></div>').join('');
+      meta.querySelectorAll('dd').forEach((dd, i) => { dd.textContent = rows[i][1]; });
+    }
+
+    function renderSummary() {
+      const s = spent();
+      $('spent').textContent = String(s); $('left').textContent = String(cap - s);
+      $('left').className = cap - s < 0 ? 'text-red-400' : 'text-emerald-400';
+      trees.forEach((t) => ($('s-' + t).textContent = String(treePts(t))));
+      let stony = 0, carbo = 0; const cls: Record<string, number> = {};
+      masteries.forEach((m) => { if ((rank[m.id] || 0) > 0) { stony += m.cores.stony || 0; carbo += m.cores.carbo || 0; if (m.cores.cls) cls[m.cores.cls.name] = (cls[m.cores.cls.name] || 0) + m.cores.cls.n; } });
+      const items: [string, number][] = [['Stony Cores', stony], ['Carbonadium Cores', carbo], ...Object.entries(cls).map(([k, v]) => [k + ' Cores', v] as [string, number])];
+      $('s-cores').innerHTML = items.map(([k, v]) => '<li class="flex justify-between"><span class="text-zinc-400">' + k + '</span><strong>' + v + '</strong></li>').join('');
+    }
+
+    function render() {
+      (document.getElementById('cap') as HTMLInputElement).value = String(cap);
+      (document.getElementById('cap-range') as HTMLInputElement).value = String(cap);
+      renderTabs(); renderStage(); renderInspector(); renderSummary();
+    }
+
+    // share / load
+    function encode() { return masteries.map((m, i) => (rank[m.id] ? i + '.' + rank[m.id] : '')).filter(Boolean).join(',') + '|' + cap; }
+    function decode(h: string) {
+      const [b, c] = h.split('|'); const n = Number(c); if (n >= 1 && n <= 63) cap = n;
+      b.split(',').filter(Boolean).forEach((p) => { const [i, r] = p.split('.').map(Number); const m = masteries[i]; if (m && r > 0) rank[m.id] = Math.min(r, maxOf(m)); });
+    }
+
+    $('btn-share').onclick = async () => {
+      const url = location.origin + location.pathname + '#b=' + encode();
+      try { await navigator.clipboard.writeText(url); setMsg('Build link copied.'); } catch { setMsg(url); }
+      history.replaceState(null, '', '#b=' + encode());
+    };
+    $('btn-clear').onclick = () => { Object.keys(rank).forEach((k) => delete rank[k]); selected = null; setMsg(''); render(); };
+    $('btn-clear-tree').onclick = () => { masteries.filter((m) => m.tree === active).forEach((m) => delete rank[m.id]); setMsg(''); render(); };
+    $('btn-suicides').onclick = () => { Object.keys(rank).forEach((k) => delete rank[k]); Object.assign(rank, suicidesLoadout); if (cap < spent()) cap = spent(); setMsg(''); render(); };
+    const setCap = (v: number) => { cap = Math.min(63, Math.max(1, Math.round(v) || 1)); setMsg(spent() > cap ? 'You have more ranks placed than points. Remove ' + (spent() - cap) + ' rank(s).' : ''); render(); };
+    $('cap').addEventListener('change', (e) => setCap(Number((e.target as HTMLInputElement).value)));
+    $('cap-range').addEventListener('input', (e) => setCap(Number((e.target as HTMLInputElement).value)));
+    $('i-inc').onclick = () => selected && add(selected);
+    $('i-dec').onclick = () => selected && sub(selected);
+    $('i-max').onclick = () => selected && toMax(selected);
+
+    const h = location.hash.match(/^#b=(.*)$/); if (h) decode(h[1]);
+    render();
+  </script>
 </BaseLayout>
