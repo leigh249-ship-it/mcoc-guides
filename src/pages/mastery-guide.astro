@@ -47,7 +47,7 @@ import { pointSources } from '../data/masteries';
         <div class="text-sm text-zinc-300 font-medium pt-1">Loadout</div>
         <button type="button" id="btn-suicides" class="w-full text-left rounded-lg border border-zinc-700 hover:border-amber-500/60 p-3">
           <span class="block text-sm font-semibold text-zinc-100">Suicides (Recoil) setup</span>
-          <span class="block text-xs text-zinc-400">Glass Cannon, Recoil, Liquid Courage, Double Edge with Willpower and Coagulate. Spends all of your available points.</span>
+          <span class="block text-xs text-zinc-400">Glass Cannon, Recoil, Liquid Courage, Double Edge with Willpower and Coagulate. Spends any spare points where they add the most PI.</span>
         </button>
       </div>
     </section>
@@ -149,6 +149,7 @@ import { pointSources } from '../data/masteries';
 
   <script>
     import builds from '../data/masteryBuilds.json';
+    import { masteryPI } from '../data/masteryPI';
     import { masteries, treeInfo, suicidesLoadout, type Tree, type Mastery } from '../data/masteries';
 
     const byId = new Map(masteries.map((m) => [m.id, m]));
@@ -319,16 +320,26 @@ import { pointSources } from '../data/masteries';
     $('btn-clear-tree').onclick = () => { masteries.filter((m) => m.tree === active).forEach((m) => delete rank[m.id]); setMsg(''); render(); };
     $('btn-suicides').onclick = () => {
       Object.keys(rank).forEach((k) => delete rank[k]); Object.assign(rank, suicidesLoadout); if (cap < spent()) cap = spent();
-      // spend any leftover points using the Arena / Full Recoil sample build's priority order
-      const arena: any = builds.builds.find((x: any) => x.id === 'arena');
-      const extra: string[] = [];
-      for (const [id, target] of arena.allocationOrder as [string, number][]) {
-        const m = byId.get(id); if (!m) continue;
-        while ((rank[id] || 0) < Math.min(target, maxOf(m)) && spent() < cap) { if (whyNotAdd(m)) break; rank[id] = (rank[id] || 0) + 1; extra.push(m.name); }
-        if (spent() >= cap) break;
+      // spend leftover points where they add the most PI (community PI data)
+      const extra: string[] = []; let gain = 0;
+      while (spent() < cap) {
+        let best: { id: string; k: number; ratio: number; g: number } | null = null;
+        for (const m of masteries) {
+          const table = masteryPI[m.id]; if (!table) continue;
+          const start = rank[m.id] || 0; let g = 0, k = 0;
+          while (spent() + k < cap && start + k < maxOf(m)) {
+            rank[m.id] = start + k; if (whyNotAdd(m)) break; rank[m.id] = start + k + 1; k++; g += table[start + k - 1] || 0;
+            if (spent() > cap) break;
+            if (!best || g / k > best.ratio + 1e-9) best = { id: m.id, k, ratio: g / k, g };
+          }
+          rank[m.id] = start;
+        }
+        if (!best || best.ratio <= 0) break;
+        const m = byId.get(best.id)!;
+        rank[best.id] = (rank[best.id] || 0) + 1; extra.push(m.name); gain += (masteryPI[best.id][rank[best.id] - 1] || 0);
       }
       bsel.value = ''; binfo.classList.add('hidden'); selected = null;
-      setMsg(extra.length ? 'Used the remaining ' + extra.length + ' point(s) on: ' + [...new Set(extra)].join(', ') + '.' : ''); render();
+      setMsg(extra.length ? 'Spent the remaining ' + extra.length + ' point(s) on the biggest PI gains: ' + [...new Set(extra)].join(', ') + ' (about +' + gain.toFixed(2) + '% PI).' : ''); render();
     };
     const setCap = (v: number) => { cap = Math.min(63, Math.max(1, Math.round(v) || 1)); if (bsel.value) { applyBuild(); return; } setMsg(spent() > cap ? 'You have more ranks placed than points. Remove ' + (spent() - cap) + ' rank(s).' : ''); render(); };
     $('cap').addEventListener('change', (e) => setCap(Number((e.target as HTMLInputElement).value)));

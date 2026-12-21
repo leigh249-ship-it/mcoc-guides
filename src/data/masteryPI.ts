@@ -1,0 +1,32 @@
+// PI gain (% of a champion's PI) for each rank of a mastery, from the community "MCoC Masteries PI Increases"
+// sheets compiled by vrto (Offense and Defense). A rank missing from an array has no recorded value.
+// Measured in 2015, so treat as a guide for relative value, not exact current numbers.
+export const masteryPI: Record<string, number[]> = {
+  strength: [0.55, 0.20, 0.21, 0.20],
+  'greater-strength': [0.56, 0.16, 0.13, 0.15, 0.29, 0.30, 0.29, 0.44, 0.57],
+  pierce: [0.39, 0.39, 0.38],
+  'lesser-precision': [0.15],
+  precision: [0.50, 0.50, 0.50, 0.50, 0.49],
+  'lesser-cruelty': [0.15],
+  cruelty: [0.97, 0.96, 0.95, 0.94, 0.93],
+  courage: [2.26, 0, 0],
+  'extended-fury': [0.21, 0.21, 0.21, 0.21],
+  'enhanced-fury': [0.21, 0.21, 0.21, 0.21],
+  'glass-cannon': [0.60, 0.50, 0.46],
+  recoil: [0.50],
+  'liquid-courage': [3.37, 3.65, 3.50],
+  'double-edge': [0.52, 2.28, 0.51],
+  vitality: [0.17],
+  'greater-vitality': [0.63, 0.15, 0.14, 0.14, 0.28, 0.28, 0.27, 0.42, 0.55],
+  salve: [1.10, 0.53, 1.06],
+  recovery: [0.22, 0.21, 0.21],
+  'energy-resistance': [0.14, 0.14, 0.14, 0.14],
+  'physical-resistance': [0.36, 0.35, 0.34, 0.34],
+  'block-proficiency': [0.45, 0.42, 0.42, 0.42],
+  'perfect-block': [0.45, 0.41, 0, 0.42],
+  'stand-your-ground': [0.22, 1.74, 0, 0, 0],
+  willpower: [0.38, 0.36, 0.36],
+  coagulate: [0.49, 0.49, 0.49],
+  suture: [0.99],
+  inequity: [0.69, 0.68, 0.68],
+};
