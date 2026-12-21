@@ -1,0 +1,980 @@
+{
+ "slug": "abyss-of-legends",
+ "title": "Abyss of Legends",
+ "subtitle": "Despair Given Form",
+ "unlock": "Cavalier Story Milestone (Act 6.1 Completion)",
+ "stats": [
+  "5 exploration paths",
+  "Path 1: 20 fights",
+  "5 Abyssal Chests"
+ ],
+ "mechanics": [
+  {
+   "rule": "Brand of the Abyss I & II (Evade & Stun)",
+   "details": "Defenders have a global 1% chance to Evade any attack (careful vs. Mordo—it triggers Astral Evade!), a 10% chance to Stun on Basic attacks, and a 100% chance to Stun for 2 seconds on Special attacks."
+  },
+  {
+   "rule": "Brand of the Abyss III (Lethal SP3)",
+   "details": "Special 3 is unlocked on all defenders and gains +800% Attack Rating (instant KO on nearly every champion—always bait SP1/SP2 or bring Kitty Pryde/Heimdall)."
+  },
+  {
+   "rule": "Brand of the Abyss IV (Class Advantage Penalty)",
+   "details": "Whenever the Defender has Class Advantage over you, they gain +20% Combat & Ability Power Rate, +1,000 Block Penetration, AND your single-hit damage cap drops to 50,000 per hit! (Nameless Collector is Superior Class, so he ALWAYS has Class Advantage over all 6 classes!)"
+  },
+  {
+   "rule": "Brand of the Abyss V & VI (Skirmish -> Warfare Charges)",
+   "details": "Replaces Labyrinth's Enrage timer with a HIT-COUNT cap! Defenders start with Skirmish Charges based on your Challenge Rating (1 strike/block/hit received = -1 charge). When Skirmish hits 0, Defender fights erratically with +100% Attack & AAR and switches to Warfare Charges; when Warfare runs out, Enrage/instant-KO pressure takes over. Maximizing damage per hit is EVERYTHING."
+  },
+  {
+   "rule": "Brand of the Abyss VII (Rampage Anti-Stall)",
+   "details": "If you go 8 seconds without landing an attack, Defender gains Rampage (+100% Attack, aggressive AI, and passively drains your Skirmish/Warfare Charges!)."
+  },
+  {
+   "rule": "6 Abyssal Class Enhancements (Standard Defenders)",
+   "details": "Cosmic = 15s Unstoppable every 30s (Nullify resets timer); Tech = Starts w/ Armor Up (10 hits into Armor Up steals all Power; AAR/Nullify immune unless Armor Broken); Mystic = 15s Fate Seal every 10 expired/nullified buffs on you; Science = Power Sting/Debuff traps; Mutant = Prowess/Special scaling; Skill = Tenacity/Crit scaling."
+  }
+ ],
+ "rewards": [
+  {
+   "item": "Tier 5 Class Catalyst Crystal (Full)",
+   "first": "1x Random T5CC",
+   "full": "2x Random T5CC + 1x T5CC Selector",
+   "notes": "Historically the primary Thronebreaker unlock source"
+  },
+  {
+   "item": "6-Star Hero Crystal Shards",
+   "first": "10,000",
+   "full": "50,000 (Nexus/Basic value)",
+   "notes": "Plus 5-Star Shards & Abyssal Chest drops"
+  },
+  {
+   "item": "6-Star Awakening Gem Crystal",
+   "first": "0",
+   "full": "1x 6-Star Class AG Crystal",
+   "notes": "100% Exploration milestone"
+  },
+  {
+   "item": "6-Star Generic Signature Stones",
+   "first": "0",
+   "full": "20x (plus Class Sig Crystals)",
+   "notes": "100% Exploration milestone"
+  },
+  {
+   "item": "Tier 5 Basic & Tier 2 Alpha Catalysts",
+   "first": "4x T5B, 6x T2A",
+   "full": "8x T5B, 12x T2A",
+   "notes": "Major 6-Star rank-up bundle"
+  },
+  {
+   "item": "5 One-Time Abyssal Chests (On Map)",
+   "first": "1 Chest on Path 1",
+   "full": "All 5 Unique Map Chests",
+   "notes": "Fixed path locations; once claimed they do not respawn"
+  }
+ ],
+ "team": [
+  {
+   "slot": "1. Main High-DPS / Skirmish Carry",
+   "role": "Maximizes damage per Skirmish/Warfare hit across 2.6M–5.8M HP fights and carries Nameless Collector.",
+   "topPicks": "Classic: Ægon (999 Combo MVP), Stryfe | Modern 6*/7*: Kate Bishop, Mister Sinister, Onslaught, Serpent, Deathless Thanos, Sentry"
+  },
+  {
+   "slot": "2. Mystic Buff Controller (Cosmic Fights)",
+   "role": "Nullifies Medusa, CMM, Venom the Duck, Hyperion, The Champion, and Cull Obsidian while resetting the Cosmic Unstoppable timer.",
+   "topPicks": "Doctor Doom, Symbiote Supreme, Nico Minoru, Kushala, Shathra, Wong, Longshot, Claire Voyant"
+  },
+  {
+   "slot": "3. Mystic / Heal-Reversal Specialist (Mephisto, Mordo, Joe Fixit, Deadpool)",
+   "role": "Deletes Mephisto/Dormammu/Dr. Strange/Sinister and stops massive Regen fights.",
+   "topPicks": "Human Torch (Nova Flame MVP!), Void (Heal Reversal MVP!), Purgatory (captures Ægon Soul for Collector!), Warlock"
+  },
+  {
+   "slot": "4. Tech / Armor Break & Collector Specialist",
+   "role": "Shuts down IMIW <15%, Ghost, Howard, Darkhawk, AND cuts revives on Nameless Collector.",
+   "topPicks": "Medusa (Armor Shattered MVP!), Magneto (Red — #Metal!), Northstar (Collector Passive Slow), Beta Ray Bill / Chee'ilth (Grit), Nick Fury (IW + Synergy)"
+  },
+  {
+   "slot": "5. Path Utility / Safety Net",
+   "role": "Solves specific path gates (Slow for Luke Cage, Double-Immune for Hood, Passive Stun for Mordo) or saves revives.",
+   "topPicks": "Heimdall (Cheat-Death!), White Magneto (Mordo & Collector Passive Stun prefight!), Stealth Spidey / She-Hulk (Luke Cage Slow), Proxima Midnight (Ægon Combo Shield)"
+  }
+ ],
+ "fightsTitle": "Path 1, fight by fight",
+ "fights": [
+  {
+   "n": 1,
+   "defender": "Thing",
+   "cls": "Science",
+   "hp": "2.66M",
+   "ability": "Science Class Enhancement (Power Sting/Debuff interaction) + Standard Thing 15 Rock Stacks -> Unstoppable.",
+   "hazards": "15 Rock Stacks trigger Unstoppable; great fight to ramp Ægon/Stryfe/Kate early (and test rhythm).",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "2/5 - Moderate",
+    "score": 2
+   },
+   "standard": {
+    "primaryChamps": "Ægon (ramp opener), Kate Bishop, Mister Sinister, Nick Fury, Falcon, Shang-Chi, Northstar, Sentry",
+    "backupChamps": "Stryfe, Deathless She-Hulk, Onslaught, Hit-Monkey, Chee'ilth",
+    "strategy": "Ideal opening ramp fight! Count Rock Stacks cleanly to 15 and bait SP1/SP2 (or push Bleeds via Nick Fury/Kate to keep Rock Stacks low). Don't hit into Unstoppable."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "key": "optimal",
+    "teams": "Ægon, Mister Sinister, Kitty Pryde, Omega Red, Warlock, Deathless Thanos, Medusa",
+    "strategy": "+60% attack helps burn through 2.66M HP well inside Skirmish charges; Ægon ramps fast and shrugs Suicides past 100 combo."
+   }
+  },
+  {
+   "n": 2,
+   "defender": "Omega Red",
+   "cls": "Mutant",
+   "hp": "2.66M",
+   "ability": "Mutant Class Enhancement + Death Spores buildup whenever standing close (inflicts massive Degeneration at 10+ Spores).",
+   "hazards": "Death Spores drain HP fast if you stay close or trigger Bleeds on him (triggers Death Field!).",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "2/5 - Moderate",
+    "score": 2
+   },
+   "standard": {
+    "primaryChamps": "Warlock, Shuri (non-contact!), Ægon, Onslaught, Mister Sinister, Northstar, Hulkling, Sentinel",
+    "backupChamps": "Kate Bishop, Stryfe, Apocalypse, Colossus, Deathless Thanos, Bastion",
+    "strategy": "Avoid Bleed-heavy attackers (activating his Death Field accelerates Spores) and back off briefly every combo to shed Spores. Non-contact or #Robot carries ignore Spores cleanly."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "key": "optimal",
+    "teams": "Warlock, Guillotine 2099, Deathless Thanos, Bastion, Mister Sinister, Colossus, Kitty Pryde, Ægon",
+    "strategy": "Double-immune #Robots & Bleed-immune Mutants take minimal spore pressure while melting his 2.66M HP inside Skirmish limits."
+   }
+  },
+  {
+   "n": 3,
+   "defender": "Quake",
+   "cls": "Science",
+   "hp": "5.77M",
+   "ability": "Unique 5.77M HP Fight + periodic Concussion/Aftershock hazards if she holds Heavy.",
+   "hazards": "Huge 5.77M HP endurance fight (watch Skirmish/Warfare hit limits!); triggers Concussion if allowed to charge Heavy.",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "2/5 - Moderate",
+    "score": 2
+   },
+   "standard": {
+    "primaryChamps": "Ægon (high-combo ramp!), Kate Bishop, Mister Sinister, Shathra, Stryfe, Onslaught, Chee'ilth, Okoye",
+    "backupChamps": "Serpent, Nick Fury, Sentry, Medusa, Shuri, Kitty Pryde",
+    "strategy": "Punching bag to finish ramping Ægon to 700–999 hits or build persistent charges! Punish her Heavy charge immediately and bait SP1 cleanly."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "key": "optimal",
+    "teams": "Ægon, Mister Sinister, Kitty Pryde, Deathless Thanos, Medusa, Hulkling, Warlock, Onslaught",
+    "strategy": "Huge +60% attack saves revives by maximizing damage per Skirmish/Warfare charge across 5.77M HP."
+   }
+  },
+  {
+   "n": 4,
+   "defender": "Medusa",
+   "cls": "Cosmic",
+   "hp": "2.65M",
+   "ability": "Cosmic Class Enhancement: Gains a 15-second Unstoppable Buff every 30s (nullifying ANY buff resets the 30s Unstoppable timer!).",
+   "hazards": "Auto-Block at 3 Fury buffs + periodic Unstoppable if you don't nullify her buffs.",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "3/5 - Hard",
+    "score": 3
+   },
+   "standard": {
+    "primaryChamps": "Symbiote Supreme (MVP), Doctor Doom (MVP), Nico Minoru, Kushala, Wong, Longshot, Shathra",
+    "backupChamps": "Claire Voyant, Purgatory, Onslaught, Stryfe, Kate Bishop",
+    "strategy": "Bring a Mystic nullifier! Nullifying her Furies disables Auto-Block AND continuously resets the Cosmic Class Unstoppable timer so she never goes Unstoppable."
+   },
+   "suicides": {
+    "verdict": "Viable (Watch Recoil)",
+    "key": "viable",
+    "teams": "Purgatory, Onslaught, Mister Sinister, Claire Voyant, Diablo, Kushala, Serpent, Ægon",
+    "strategy": "Mystic SP1/SP2 nullifiers (Doom/Sym Supreme/Nico) take Recoil chip if spamming specials—favor SP3 loops or use non-contact/True Focus Suicides carries (Onslaught, Serpent, Purgatory)."
+   }
+  },
+  {
+   "n": 5,
+   "defender": "Mephisto",
+   "cls": "Mystic",
+   "hp": "2.65M",
+   "ability": "Mystic Class Enhancement: Every 10 Buffs that expire or are nullified on YOU inflicts a 15s Fate Seal (removing it early deals 100% of his Attack as direct damage!).",
+   "hazards": "Aura of Incineration shreds non-Incinerate-immune champs AND Soul Imprisonment blocks buffs at fight start + massive Regen below 30% HP.",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "4/5 - Very Hard",
+    "score": 4
+   },
+   "standard": {
+    "primaryChamps": "Human Torch (Nova Flame Prefight — 1-Shot MVP!), Void, Purgatory (captures Mystic Soul!), Nico Minoru, Hulkling, Onslaught, Kitty Pryde",
+    "backupChamps": "Colossus, Wong, Shuri, Sunspot, Red Hulk, Mister Sinister",
+    "strategy": "Human Torch with Nova Flame pre-fight melts Mephisto in under 2 minutes! Without Torch, bring an Incinerate-immune carry (Purgatory, Hulkling, Colossus, Kitty, Onslaught) or Void (reverses his <30% Regen)."
+   },
+   "suicides": {
+    "verdict": "Viable (Watch Recoil)",
+    "key": "viable",
+    "teams": "Purgatory (Incinerate immune!), Colossus, Kitty Pryde, Hulkling, Onslaught, Mister Sinister, Red Hulk",
+    "strategy": "Skip Human Torch under Suicides unless turning them off—use Incinerate-immune Suicides gods (Purgatory, Colossus, Kitty, Hulkling, Onslaught) and watch Fate Seal buff expirations."
+   }
+  },
+  {
+   "n": 6,
+   "defender": "Captain Marvel (Movie)",
+   "cls": "Cosmic",
+   "hp": "5.77M",
+   "ability": "Cosmic Class Enhancement (Unstoppable every 30s; Nullify resets timer) + Binary Ignition & Indestructible.",
+   "hazards": "5.77M HP + massive Energy damage and Indestructible when reaching 25 Binary charges; Unstoppable if buffs aren't nullified.",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "3/5 - Hard",
+    "score": 3
+   },
+   "standard": {
+    "primaryChamps": "Symbiote Supreme (MVP), Doctor Doom (MVP), Nico Minoru, Kushala, Wong, Longshot, Shathra, Claire Voyant",
+    "backupChamps": "Purgatory, Onslaught, Stryfe, Kate Bishop",
+    "strategy": "Mystic buffet! Symbiote Supreme, Doom, Nico Minoru, and Kushala continuously nullify her Binary Furies/Indestructible and reset the Cosmic Unstoppable timer for clean 1–2 shot kills."
+   },
+   "suicides": {
+    "verdict": "Viable (Watch Recoil)",
+    "key": "viable",
+    "teams": "Purgatory, Diablo, Claire Voyant, Onslaught, Serpent, Kitty Pryde, Ægon",
+    "strategy": "5.77M HP fight punishes SP1/SP2 spam on Doom/Sym Supreme under Recoil—favor SP3 rotations or high-sustain/non-recoil carries (Diablo, Purgatory, Onslaught, Kitty)."
+   }
+  },
+  {
+   "n": 7,
+   "defender": "Ghost",
+   "cls": "Tech",
+   "hp": "2.65M",
+   "ability": "Tech Class Enhancement: Starts with Armor Up (reforms 15s after removal unless Armor Broken); Tech defenders are Immune to AAR & Nullify unless Armor Broken; striking while Armor Up builds 10 Charges -> Steals ALL your Power!",
+   "hazards": "Constant Phasing + Tech Armor Up power steal at 10 charges if not Armor Broken.",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "3/5 - Hard",
+    "score": 3
+   },
+   "standard": {
+    "primaryChamps": "Medusa (Armor Shattered MVP!), Serpent (True Focus!), Corvus Glaive, Cosmic Ghost Rider, Scream, Knull, Falcon, Ægon (999 combo)",
+    "backupChamps": "Venom, Kitty Pryde, Onslaught, Kate Bishop, Hulkling",
+    "strategy": "Bring an Armor Break carry (Medusa's Armor Shattered turns off Tech Armor Up & Ghost's Phase completely!) or wait out Phase/use True Focus (Serpent) and watch the 10-charge Power Steal counter."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "key": "optimal",
+    "teams": "Medusa (MVP), Corvus Glaive, Serpent, Kitty Pryde, Ægon, Hulkling, Onslaught",
+    "strategy": "Medusa (Poison immune + SP3 Armor Shattered), Corvus, Serpent, and Kitty shred Ghost cleanly with Suicides ON."
+   }
+  },
+  {
+   "n": 8,
+   "defender": "Iron Man (Infinity War)",
+   "cls": "Tech",
+   "hp": "2.65M",
+   "ability": "Tech Class Enhancement (Armor Up Power Steal at 10 charges; AAR/Nullify immune unless Armor Broken) + brutal <15% HP Auto-Block & Power Gain.",
+   "hazards": "Final 15% HP is a notorious revive sink if you lack Armor Break, True Strike/Focus, or Heavy-counter spacing (Auto-Blocks everything + nonstop Power Gain!).",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "4/5 - Very Hard",
+    "score": 4
+   },
+   "standard": {
+    "primaryChamps": "Medusa (Armor Shattered MVP!), Magneto (Red — #Metal MVP!), Corvus Glaive, Scream, Venom (<18% True Strike!), Ægon (999 combo Heavy/True Accuracy), Serpent",
+    "backupChamps": "Human Torch (w/ Nova Flame), Void (<15% Petrify!), Shuri, Bastion, Deathless Thanos",
+    "strategy": "Medusa (Armor Shattered) and Red Magneto (#Metal SP3) completely delete IMIW's final 15% phase! Without them, use Ægon's True Accuracy / Heavy-intercepts, Venom (<18% True Strike), or Void to stop Power Gain."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "key": "optimal",
+    "teams": "Medusa (MVP), Magneto (Red — SP3 nuke), Corvus Glaive, Ægon, Serpent, Deathless Thanos, Bastion",
+    "strategy": "Medusa SP3, Magneto SP3, Corvus, and ramped Ægon blow through his final 15% Auto-Block cleanly with zero Recoil trouble."
+   }
+  },
+  {
+   "n": 9,
+   "defender": "Joe Fixit",
+   "cls": "Science",
+   "hp": "5.78M",
+   "ability": "Unique Abyssal Enhancement: Every 10 seconds, Joe Fixit gains a random Buff OR you suffer a random Debuff. Striking him with SP3 removes all his Abyssal Buffs.",
+   "hazards": "5.78M HP + RNG Hearts Regeneration (can heal back millions if you don't quit out, Heal Block, or out-DPS!) + Unblockable SP1.",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "3/5 - Hard",
+    "score": 3
+   },
+   "standard": {
+    "primaryChamps": "Ægon (999 combo), Mister Sinister, Void (reverses Hearts!), Kate Bishop, Miles Morales (Camouflage!), Nico Minoru, Chee'ilth, Stryfe",
+    "backupChamps": "Warlock, Human Torch, Deathless She-Hulk, Onslaught, Sentry",
+    "strategy": "Bring Heal Reversal/Control (Void, Warlock, Despair) OR massive DPS (999 Ægon, Mister Sinister, Kate Bishop) and use SP3 to strip stacked Abyssal Buffs. If he rolls massive Hearts Regen early without a counter, quit immediately before losing progress!"
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "key": "optimal",
+    "teams": "Ægon, Mister Sinister, Warlock, Deathless She-Hulk, Onslaught, Kitty Pryde, Medusa",
+    "strategy": "5.78M HP rewards +60% attack heavily—Ægon SP3 & Sinister Degen loops melt him well inside Skirmish limits."
+   }
+  },
+  {
+   "n": 10,
+   "defender": "Mordo",
+   "cls": "Mystic",
+   "hp": "2.65M",
+   "ability": "Mystic Class Enhancement (15s Fate Seal every 10 expired/nullified buffs on you) + Astral Evade triggers even off the global 1% Abyss Evade!",
+   "hazards": "MOST ANNOYING MANDATORY FIGHT (on every path!): Global 1% Evade triggers Astral Evade + Degen; Power Gain pushes him to SP3 while holding block.",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "4/5 - Very Hard",
+    "score": 4
+   },
+   "standard": {
+    "primaryChamps": "Human Torch (Nova Flame / Heavy into block), White Magneto (Passive Stun prefight!), Void, Serpent (True Focus), Falcon (Lock-On), Ægon (Heavy-charge into block!), Knull",
+    "backupChamps": "Mister Sinister, Spider-Gwen (Slow), Professor X, Stryfe, Northstar",
+    "strategy": "Never hit into Parry-stun! Bait Heavies or tap his block while Power Gain is active to force an aggressive rush/special. White Magneto's Passive Stun prefight, Serpent True Focus, Falcon Lock-On, or Human Torch Heavy-into-block trivialize him."
+   },
+   "suicides": {
+    "verdict": "Viable (Watch Recoil)",
+    "key": "viable",
+    "teams": "Serpent, Mister Sinister, Ægon, White Magneto (prefight) + Medusa/Hulkling, Warlock, Kitty Pryde",
+    "strategy": "Watch Fate Seal from expiring buffs (avoid heavy-buff champs); keep HP topped up in case the 1% global Evade triggers Astral Evade Degen."
+   }
+  },
+  {
+   "n": 11,
+   "defender": "Venom the Duck",
+   "cls": "Cosmic",
+   "hp": "5.78M",
+   "ability": "Cosmic Class Enhancement (15s Unstoppable every 30s; Nullifying a buff resets timer) + rapid Toxic Armor & RNA Bank buffs.",
+   "hazards": "5.78M HP + rapid buff stacking (Regen, Fury, Power Gain) and periodic Unstoppable if buffs aren't nullified.",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "3/5 - Hard",
+    "score": 3
+   },
+   "standard": {
+    "primaryChamps": "Symbiote Supreme (MVP!), Doctor Doom (MVP!), Nico Minoru, Kushala, Longshot (SP2 melt!), Shathra, Wong, Claire Voyant",
+    "backupChamps": "Mister Sinister, Purgatory, Stryfe, Ægon, Onslaught",
+    "strategy": "Dream Mystic matchup! Symbiote Supreme, Doom, Longshot, Nico Minoru, and Shathra feast on his constant RNA Bank buffs while permanently resetting his Cosmic Unstoppable timer."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "key": "optimal",
+    "teams": "Mister Sinister, Purgatory, Diablo, Claire Voyant, Ægon, Onslaught, Kitty Pryde",
+    "strategy": "Mister Sinister, Purgatory, and ramped Ægon power straight through 5.78M HP with +60% attack; watch Recoil if using SP2-heavy Mystics."
+   }
+  },
+  {
+   "n": 12,
+   "defender": "Howard the Duck",
+   "cls": "Tech",
+   "hp": "5.78M",
+   "ability": "Tech Class Enhancement (Armor Up Power Steal at 10 charges; AAR/Nullify immune unless Armor Broken) + massive ISO-Loader Armor Ups & Thunderquack.",
+   "hazards": "5.78M HP + heavy Armor Up stacks + occasional ISO-Loader Regeneration.",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "2/5 - Moderate",
+    "score": 2
+   },
+   "standard": {
+    "primaryChamps": "Magneto (Red — #Metal MVP!), Medusa (Armor Shattered), Ægon (999 combo), Scream, Serpent, Corvus Glaive, Kate Bishop",
+    "backupChamps": "Knull, Venom, Deathless Thanos, Bastion, Shuri, Hulkling",
+    "strategy": "Strip ISO-Loader Armor Ups early (Medusa Armor Shattered, Magneto #Metal SP3, Scream/Venom/Knull) to shut down Tech Power Steal and melt his 5.78M HP."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "key": "optimal",
+    "teams": "Magneto (Red — SP3), Medusa, Ægon, Corvus Glaive, Serpent, Deathless Thanos, Hulkling",
+    "strategy": "Clean +60% attack melt; Magneto SP3 and Medusa SP3 take zero Recoil across 5.78M HP."
+   }
+  },
+  {
+   "n": 13,
+   "defender": "Hyperion",
+   "cls": "Cosmic",
+   "hp": "2.66M",
+   "ability": "Cosmic Class Enhancement (15s Unstoppable every 30s; Nullifying a buff resets timer) + relentless Cosmic Power Gain.",
+   "hazards": "Fast Power Gain pushes him to lethal +800% Attack SP3 rapidly if you don't nullify Power Gain or bait specials constantly.",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "3/5 - Hard",
+    "score": 3
+   },
+   "standard": {
+    "primaryChamps": "Doctor Doom (MVP!), Symbiote Supreme (MVP!), Nico Minoru, Kushala, Longshot, Shathra, Wong, Claire Voyant",
+    "backupChamps": "Purgatory, Kitty Pryde (Phases SP3!), Miles Morales, Serpent, Onslaught",
+    "strategy": "Doctor Doom, Symbiote Supreme, Nico Minoru, and Kushala keep Power Gain nullified AND reset his Cosmic Unstoppable timer. Always bait SP1/SP2 aggressively!"
+   },
+   "suicides": {
+    "verdict": "Viable (Watch Recoil)",
+    "key": "viable",
+    "teams": "Kitty Pryde (Phases SP3!), Purgatory, Diablo, Claire Voyant, Onslaught, Serpent, Ægon",
+    "strategy": "Kitty Pryde can Phase his SP3 with zero Recoil; otherwise use SP3 Mystic rotations or fast burst carries."
+   }
+  },
+  {
+   "n": 14,
+   "defender": "The Champion",
+   "cls": "Cosmic",
+   "hp": "2.66M",
+   "ability": "Cosmic Class Enhancement (15s Unstoppable every 30s; Nullifying resets timer) + native Unstoppable & Regeneration bursts.",
+   "hazards": "Constant Unstoppable buffs eat Skirmish charges and trap you in the corner if you lack Nullify, Stagger, or Slow.",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "3/5 - Hard",
+    "score": 3
+   },
+   "standard": {
+    "primaryChamps": "Doctor Doom (MVP!), Symbiote Supreme (MVP!), Nico Minoru, Kushala, She-Hulk (Slow), Deathless She-Hulk (Slow), Shathra, Wong",
+    "backupChamps": "Claire Voyant, Purgatory, Mister Sinister, Stryfe, Onslaught",
+    "strategy": "Nullify/Stagger (Doom, Sym Supreme, Nico, Kushala, Shathra) or Slow (She-Hulk / Deathless She-Hulk) shuts down both his native Unstoppable and the Cosmic Class timer completely."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "key": "optimal",
+    "teams": "Deathless She-Hulk (Poison immune + Slow), She-Hulk (Poison immune), Mister Sinister, Purgatory, Onslaught, Kitty Pryde",
+    "strategy": "Poison-immune Slow carries (She-Hulk / Deathless She-Hulk) and Sinister/Onslaught cruise with Suicides ON."
+   }
+  },
+  {
+   "n": 15,
+   "defender": "Cyclops (Blue Team)",
+   "cls": "Mutant",
+   "hp": "5.78M",
+   "ability": "Unique 2-Mode Abyssal Enhancement: Gains 1 bar every 10s (no hit power). Starts in SPREADSHOT MODE (Dexterity disabled, Evade/Auto-Block -100% AAR, Parry grants 100% Perfect Block carrying through whole special!). Switches after every Special to OVERCHARGED MODE (Specials are Unblockable & cannot Miss — MUST DEX!).",
+   "hazards": "5.78M HP + strict rhythm test: PARRY Spreadshot specials, DEX Overcharged specials—mixing them up is an instant KO!",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "4/5 - Very Hard",
+    "score": 4
+   },
+   "standard": {
+    "primaryChamps": "Ægon (999 combo — MVP), Mister Sinister, Onslaught, Kate Bishop, Stryfe, Sentry, Okoye, Medusa",
+    "backupChamps": "Deathless Thanos, Serpent, Kitty Pryde, Nick Fury, Chee'ilth",
+    "strategy": "Rhythm minigame: 1st Special = SPREADSHOT (Parry the beam—takes ZERO damage!), 2nd Special = OVERCHARGED (Dex the beam—Unblockable!), then repeat! Keep track of the mode icon every single special."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "key": "optimal",
+    "teams": "Ægon, Mister Sinister, Onslaught, Deathless Thanos, Medusa, Kitty Pryde, Colossus",
+    "strategy": "+60% attack massively reduces how many Spreadshot/Overcharged cycles you must survive across 5.78M HP!"
+   }
+  },
+  {
+   "n": 16,
+   "defender": "Loki",
+   "cls": "Mystic",
+   "hp": "5.78M",
+   "ability": "Unique Abyssal Enhancement: Standing near Loki constantly drains your Power; staying at 0 Power for >4 seconds deals 35% of your Max HP as unavoidable direct damage!",
+   "hazards": "5.78M HP + proximity Power Drain punishment (35% max HP nuke if left at 0 Power for 4s!) + Buff Steal on SP1/SP3.",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "3/5 - Hard",
+    "score": 3
+   },
+   "standard": {
+    "primaryChamps": "Ægon (999 combo), Mister Sinister, Deathless She-Hulk, Kate Bishop, Chee'ilth, Okoye, Sentry, Northstar",
+    "backupChamps": "Onslaught, Serpent, Stryfe, Shuri, Void, Human Torch",
+    "strategy": "Keep >0 Power at all times—after launching a special, immediately land a combo to get off 0 Power (and never hold SP3 if you'll drop to 0 and get pushed back). Low-buff champs prevent Loki from stealing big Furys."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "key": "optimal",
+    "teams": "Ægon, Mister Sinister, Deathless She-Hulk, Onslaught, Kitty Pryde, Warlock, Colossus",
+    "strategy": "Avoid dumping SP1/SP2 to 0 Power right as Loki drains you—favor basic/heavy combos and SP3 only when ready to dash right back in."
+   }
+  },
+  {
+   "n": 17,
+   "defender": "Ægon",
+   "cls": "Skill",
+   "hp": "2.65M",
+   "ability": "Skill Class Enhancement + native Tenacity shrugs debuffs and scales Fury when struck.",
+   "hazards": "Shorter 2.65M HP fight—NOTE for 7* Abyss Villains Carina's Challenge: FINISH Ægon with Purgatory so she captures his Skill Soul for Nameless Collector!",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "2/5 - Moderate",
+    "score": 2
+   },
+   "standard": {
+    "primaryChamps": "Purgatory (MUST capture Skill Soul for Villains Carina!), Ægon, Kate Bishop, Mister Sinister, Medusa, Sentry, Onslaught, Stryfe",
+    "backupChamps": "Chee'ilth, Okoye, Kitty Pryde, Serpent, Shang-Chi",
+    "strategy": "Straightforward 2.65M HP breather before Invisible Woman and Collector. Bait SP1 cleanly and expect debuffs to be purified."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "key": "optimal",
+    "teams": "Purgatory, Ægon, Mister Sinister, Medusa, Onslaught, Kitty Pryde, Deathless Thanos",
+    "strategy": "Fast Suicides clear—great spot to stay topped up before the final 3 fights."
+   }
+  },
+  {
+   "n": 18,
+   "defender": "Invisible Woman",
+   "cls": "Science",
+   "hp": "2.13M",
+   "ability": "Unique Abyssal Enhancement: Whenever EITHER champion fills a Bar of Power, you suffer a 15-second Passive Power Sting (deals 600 direct damage if you launch a Special; expires into a 5-second STUN unless Invisible Woman has a Debuff on her!).",
+   "hazards": "Force Field absorbs damage, Invisibility causes Miss, and Power Sting expires into a lethal 5s STUN unless you keep a Debuff on her!",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "4/5 - Very Hard",
+    "score": 4
+   },
+   "standard": {
+    "primaryChamps": "Nick Fury (MVP — Bleeds stop 5s Stun!), Serpent (True Focus ignores Invisibility!), Falcon (Lock-On!), Kate Bishop, Chee'ilth, Northstar, Ægon (999 combo shrugs Stun!)",
+    "backupChamps": "Mister Sinister, Onslaught, Shuri, Medusa, Stryfe",
+    "strategy": "ALWAYS keep at least 1 Debuff on Invisible Woman (Bleed, Armor Break, Fatigue, etc.) so Power Sting never expires into a 5s Stun—or use 999 Ægon (Tenacity shrugs the Stun!) or Serpent/Falcon to bypass Invisibility completely."
+   },
+   "suicides": {
+    "verdict": "Viable (Watch Recoil)",
+    "key": "viable",
+    "teams": "Ægon (999 combo), Serpent, Mister Sinister, Deathless She-Hulk, Medusa, Onslaught, Kitty Pryde",
+    "strategy": "Avoid throwing Specials while Power Sting is active (combines Power Sting + Recoil); basic/heavy/SP3-timed rotations melt her 2.13M HP fast."
+   }
+  },
+  {
+   "n": 19,
+   "defender": "Cull Obsidian",
+   "cls": "Cosmic",
+   "hp": "5.78M",
+   "ability": "Cosmic Class Enhancement (15s Unstoppable every 30s; Nullifying a buff resets timer) + Rout True Accuracy & Unblockable bursts.",
+   "hazards": "5.78M HP + huge Rout damage and periodic Unstoppable if you don't nullify his buffs.",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "3/5 - Hard",
+    "score": 3
+   },
+   "standard": {
+    "primaryChamps": "Doctor Doom (MVP!), Symbiote Supreme (MVP!), Nico Minoru, Kushala, Shathra, Longshot, Wong, Ægon (999 combo)",
+    "backupChamps": "Mister Sinister, Deathless Thanos, Serpent, Stryfe, Kitty Pryde",
+    "strategy": "Final path fight before Collector! Mystic nullifiers feast on Cull's stacked Thanos's Favor buffs and reset the Cosmic Unstoppable timer—bait SP1 strictly (watch Rout Unblockable!)."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "key": "optimal",
+    "teams": "Ægon (999 combo), Mister Sinister, Deathless Thanos, Purgatory, Serpent, Kitty Pryde, Onslaught",
+    "strategy": "999 Ægon and 7* Sinister/D-Thanos shred Cull's 5.78M HP fast; avoid SP1/SP2 Recoil spam on squishy Mystics."
+   }
+  },
+  {
+   "n": 20,
+   "defender": "Nameless Collector (Final Boss)",
+   "cls": "Superior / Boss",
+   "hp": "4.21M",
+   "ability": "SUPERIOR CLASS (Class Advantage over ALL 6 classes!) + 1% Max HP Damage Cap (<85% HP) + Abyss Fractures (<85% Protection, <70% +2,250 Crit/Armor, <55% Specials cannot Miss/Evade/Auto-Block & ignore 25% Block Prof, <40%/<25% Unblockable/AAR escalation, <10% Displacement 20 stacks = unstoppable KO!) + 20s Time Warp on every Fracture (removed ONLY by Knockdown!) + 55% Unending Tenacity + Instant-KO SP3!",
+   "hazards": "ULTIMATE REVIVE SINK: 1% damage cap (<85%), 55% Tenacity, unavoidable Special chip/Unblockables, Time Warp (50% current HP + all Power loss if you don't knock him down!), and Displacement instant-KO below 10% HP!",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "5/5 - Roadblock",
+    "score": 5
+   },
+   "standard": {
+    "primaryChamps": "Ægon (999 Combo — All-Time MVP!), Purgatory (w/ Ægon Skill Soul — 7* Villain MVP!), Northstar (Passive Slow), Beta Ray Bill / Chee'ilth (Grit), Sentry (Halt), White Magneto (Prefight), Stryfe, Kate Bishop",
+    "backupChamps": "Shang-Chi (Slow), Falcon (Lock-On), Corvus Glaive, Kitty Pryde, Deathless Thanos, Mister Sinister",
+    "strategy": "Expect ~10–25 revives with 5*/6* Ægon (far fewer with modern 7* R3/R4 counters!). Knock him down with a Heavy or Special whenever a Fracture triggers Time Warp, push maximum hits before his lethal SP1/SP2/SP3, and use Grit/Passive Slow/True Accuracy/Heimdall safety to survive the brutal final 10% Displacement phase!"
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "key": "optimal",
+    "teams": "Ægon (999 Combo — MVP), Purgatory (w/ Ægon Soul), Deathless Thanos, Mister Sinister, Corvus Glaive, Kitty Pryde, Warlock",
+    "strategy": "Suicides are GREAT on Nameless Collector because fights are short revive-burst sprints (you die to Unblockables/SP3/Displacement anyway)—+60% attack maximizes damage per revive! Rely on basic/heavy combos and SP3 rather than SP1/SP2 Recoil."
+   }
+  }
+ ],
+ "paths": [
+  {
+   "name": "Path 1 — Easy Path (First-Time Completion)",
+   "count": 20,
+   "roadblocks": "Mephisto, Iron Man (IW) <15%, Mordo, Cyclops (Blue Team), Invisible Woman, Nameless Collector",
+   "order": "Thing -> Omega Red -> Quake -> Medusa -> Mephisto -> Captain Marvel (Movie) -> Ghost -> Iron Man (IW) -> Joe Fixit -> Mordo -> Venom the Duck -> Howard the Duck -> Hyperion -> The Champion -> Cyclops (Blue Team) -> Loki -> Ægon -> Invisible Woman -> Cull Obsidian -> Nameless Collector",
+   "strategy": "First-time completion, Mutant Domination, Carina's Challengers, and Vol. 4 Hero/Villain Abyss runs.",
+   "difficulty": {
+    "rating": "4/5 - Very Hard",
+    "score": 4
+   }
+  },
+  {
+   "name": "Path 3/1 Short Hybrid (Modern Carina Shortcut — 17 Fights)",
+   "count": 17,
+   "roadblocks": "Darkhawk, Luke Cage (Unblockable/Unstoppable Intercept), Old Man Logan, Havok, Dormammu, Nameless Collector",
+   "order": "Darkhawk -> Luke Cage -> [Turn Down] Old Man Logan -> Havok -> Dormammu -> [Merge onto Path 1] Joe Fixit -> Mordo -> Venom the Duck -> Howard the Duck -> Hyperion -> The Champion -> Cyclops (Blue Team) -> Loki -> Ægon -> Invisible Woman -> Cull Obsidian -> Nameless Collector",
+   "strategy": "Modern 7-Star Vol. 4 Carina's Challenges (skips 8 Path 1 fights including Omega Red, Mephisto, Ghost, IMIW for 5 fights!).",
+   "difficulty": {
+    "rating": "4/5 - Very Hard",
+    "score": 4
+   }
+  },
+  {
+   "name": "Path 2 — Darkhawk / Luke Cage / Dormammu / Deadpool / Korg",
+   "count": 20,
+   "roadblocks": "Darkhawk, Luke Cage (Slow/Intercept mandatory!), Dormammu, Mister Sinister, Deadpool (Classic — massive Regen!), Korg, Green Goblin, Nameless Collector",
+   "order": "Darkhawk -> Luke Cage -> Dormammu -> Mephisto -> Captain Marvel (Movie) -> Ghost -> Iron Man (IW) -> Joe Fixit -> Mordo -> Mister Sinister -> Deadpool (Classic) -> Korg -> Howard the Duck -> Hyperion -> The Champion -> Green Goblin -> Loki -> Ægon -> Invisible Woman -> Cull Obsidian -> Nameless Collector",
+   "strategy": "100% Exploration (Run 2). Also used as Path 2/1 Hybrid if skipping Thing/OR.",
+   "difficulty": {
+    "rating": "4/5 - Very Hard",
+    "score": 4
+   }
+  },
+  {
+   "name": "Path 3 — Dual Havok / Old Man Logan / Bishop / Morningstar",
+   "count": 19,
+   "roadblocks": "Darkhawk, Luke Cage, Old Man Logan, Havok (x2!), Bishop, Morningstar (every 10th hit MUST be Heavy!), Green Goblin, Nameless Collector",
+   "order": "Darkhawk -> Luke Cage -> Old Man Logan -> Havok #1 -> Dormammu -> Bishop -> Havok #2 -> Mordo -> Venom the Duck -> Howard the Duck -> Hyperion -> The Champion -> Morningstar -> Green Goblin -> Loki -> Ægon -> Invisible Woman -> Cull Obsidian -> Nameless Collector",
+   "strategy": "100% Exploration (Run 3). Note: Path 3 hits Havok TWICE (bring an Armor Up counter like Warlock, Colossus, or Red Skull/Bastion!).",
+   "difficulty": {
+    "rating": "4/5 - Very Hard",
+    "score": 4
+   }
+  },
+  {
+   "name": "Path 4 — Killmonger / Hulk Ragnarok / Yellowjacket / Masacre / Symbiote Supreme (Hardest Path!)",
+   "count": 18,
+   "roadblocks": "Darkhawk, Luke Cage, Killmonger, Hulk (Ragnarok — Heal Reversal!), Yellowjacket (Efficiency + Power Sting!), Red Skull, Symbiote Supreme (20 Crit Mana Burn!), Masacre (Indestructible unless Blocking!), The Hood (20s Bleed+Poison!), Nameless Collector",
+   "order": "Darkhawk -> Luke Cage -> Killmonger -> Hulk (Ragnarok) -> Yellowjacket -> Red Skull -> Mordo -> Symbiote Supreme -> Masacre -> The Hood -> Karnak -> [Final Stretch] -> Nameless Collector",
+   "strategy": "100% Exploration (Run 4 — widely considered the HARDEST & most expensive path in Abyss!).",
+   "difficulty": {
+    "rating": "5/5 - Roadblock",
+    "score": 5
+   }
+  },
+  {
+   "name": "Path 5 — IMIW / Invisible Woman / Hulk Ragnarok / Yellowjacket / Karnak / Masacre",
+   "count": 18,
+   "roadblocks": "Iron Man (IW) early, Invisible Woman, Hulk (Ragnarok), Yellowjacket, Red Skull, Symbiote Supreme, Masacre, The Hood, Karnak (No Parry/Dex + Power Locked!), Nameless Collector",
+   "order": "Iron Man (IW) -> Invisible Woman -> Hulk (Ragnarok) -> Yellowjacket -> Red Skull -> Mordo -> Symbiote Supreme -> Masacre -> The Hood -> Karnak -> [Final Stretch] -> Nameless Collector",
+   "strategy": "100% Exploration (Run 5 — finishes all remaining inner-right fights & Abyssal Chests).",
+   "difficulty": {
+    "rating": "5/5 - Roadblock",
+    "score": 5
+   }
+  }
+ ],
+ "phases": [
+  {
+   "threshold": "100% -> 85% HP",
+   "fractureName": "Base Phase + Superior Class",
+   "mechanic": "Superior Class gives Collector Class Advantage over ALL 6 classes (+20% Power Rate, +1,000 Block Pen). Unending Tenacity gives 55% chance to Purify any Debuff (cannot be reduced). SP1 stuns 3.5s & siphons 100% Power over 10s; SP2 Power Locks 50s; SP3 is unblockable instant KO.",
+   "howToPlay": "Push your hardest burst damage right here BEFORE the 1% damage cap turns on at 85% HP!"
+  },
+  {
+   "threshold": "Below 85% HP",
+   "fractureName": "Fracture 1: Protection",
+   "mechanic": "Nameless Collector can NO LONGER take more than 1% of his Max Health (~42,100) from any single damage source (10s internal mechanics). Triggers 20s Time Warp (50% current HP + all Power lost if expired; KNOCK HIM DOWN to clear!) and sets Collector to >=1 Bar of Power.",
+   "howToPlay": "Knock him down (Heavy or Special) immediately to clear Time Warp! Multi-hit specials, basic crits (Ægon), and passive DoT shine past the 1% cap."
+  },
+  {
+   "threshold": "Below 70% HP",
+   "fractureName": "Fracture 2: Offense",
+   "mechanic": "Gains permanent +2,250 Critical Rating and +2,250 Armor Rating. Triggers 20s Time Warp + sets to >=1 Bar of Power.",
+   "howToPlay": "Knock him down to clear Time Warp; avoid blocking combos and keep aggressive pressure up."
+  },
+  {
+   "threshold": "Below 55% HP",
+   "fractureName": "Fracture 3: Shatter",
+   "mechanic": "Special Attacks CANNOT Miss, be Evaded, or be Auto-Blocked, and ignore 25% of your Block Proficiency. Triggers 20s Time Warp.",
+   "howToPlay": "Phase/Miss/Auto-Block cheese stops working on specials here—commit to raw burst revive-sprints and clear Time Warp with knockdowns."
+  },
+  {
+   "threshold": "Below 40% & 25% HP",
+   "fractureName": "Fractures 4 & 5: Escalation",
+   "mechanic": "Specials become Unblockable and Ability Accuracy/Unstoppable pressure escalates rapidly alongside repeated Time Warp triggers (knockdown to remove).",
+   "howToPlay": "Use Passive Slow (Northstar, Purgatory w/ Ægon Soul), Grit (Beta Ray Bill, Chee'ilth), Sentry Halt, or 999 Ægon / White Magneto prefight to maximize hits per revive."
+  },
+  {
+   "threshold": "Below 10% HP",
+   "fractureName": "Fracture 6: Displacement",
+   "mechanic": "Landed strikes inflict 2 Displacement stacks; non-well-timed Blocked strikes inflict 1 stack. Reaching 20+ stacks INSTANTLY KOs you (cannot be prevented by Immortality or Heimdall!).",
+   "howToPlay": "Final sprint! Heal up if needed, avoid blocking non-parry hits, and dump your highest burst (Ægon SP2/SP3, Purgatory, Sentry) before hitting 20 Displacement stacks."
+  }
+ ],
+ "phasesTitle": "Nameless Collector phases",
+ "defendersTitle": "Unique defenders",
+ "defenders": [
+  {
+   "name": "Ex. Luke Cage",
+   "cls": "Science",
+   "hp": "~5.8M",
+   "ability": "Every 20 seconds, gains BOTH an Unstoppable Buff AND an Unblockable Buff lasting indefinitely until you successfully INTERCEPT him!",
+   "counters": "Spider-Man (Stealth Suit — Slow MVP!), She-Hulk (Slow!), Spider-Gwen (Slow!), Deathless She-Hulk, Ægon (Heavy-counter), Doctor Doom",
+   "strategy": "Widely ranked top-3 worst Abyss fight without Slow! Keep Slow active permanently so Unstoppable never triggers—otherwise time dash-intercepts strictly every 20s.",
+   "threat": {
+    "rating": "5/5 - Roadblock",
+    "score": 5
+   },
+   "paths": "Paths 2, 3, 4 & 3/1"
+  },
+  {
+   "name": "Ex. Hulk (Ragnarok)",
+   "cls": "Science",
+   "hp": "~5.8M",
+   "ability": "Massive passive Regeneration & Fury scaling; last 25% HP takes heavily reduced direct damage without DoT/high hit counts.",
+   "counters": "Void (Heal Reversal MVP for 100%->25%!), Human Torch (Nova Flame + Despair), Nick Fury (Bleeds for <25%!), Ægon (999 combo)",
+   "strategy": "Use Void (or Human Torch w/ Despair) to reverse/melt his first 75%, then swap to Nick Fury / Bleed / DoT or 999 Ægon to chew through the final 25%.",
+   "threat": {
+    "rating": "5/5 - Roadblock",
+    "score": 5
+   },
+   "paths": "Paths 4 & 5"
+  },
+  {
+   "name": "Ex. Yellowjacket",
+   "cls": "Science",
+   "hp": "~5.8M",
+   "ability": "Power Locked above 2 bars; gains Efficiency Charges (-5% special cost each time he throws a special). SP1 is UNBLOCKABLE + inflicts 3s Passive Power Sting (5,589 dmg); SP2 inflicts 45s Passive Power Sting (7,621 dmg)!",
+   "counters": "Nick Fury (MVP!), Magneto (Red — Block/Reparry!), Ægon (999 combo), Ghost (Phases Power Sting!), Kitty Pryde",
+   "strategy": "Dex SP1 cleanly (wait 3s before using specials!)—never let him spam SP2's 45-second Power Sting. Nick Fury and 999 Ægon push him down cleanly.",
+   "threat": {
+    "rating": "5/5 - Roadblock",
+    "score": 5
+   },
+   "paths": "Paths 4 & 5"
+  },
+  {
+   "name": "Ex. Masacre",
+   "cls": "Skill",
+   "hp": "~5.8M",
+   "ability": "Indestructible whenever he is NOT Blocking! Striking him while HE blocks gives you +100% Attack. Both champs inflict Fracture Charges on landed hits (-400 Block Proficiency, eventually inverting block damage!).",
+   "counters": "Corvus Glaive (MVP — crits through block!), Omega Red (Death Field + Tentacles!), Nick Fury, Ægon, Human Torch, Valkyrie",
+   "strategy": "Hit INTO his block to deal damage (he is Indestructible when unblocked!)—bring block-penetration or DoT carries (Corvus, Valkyrie, Omega Red, Nick Fury) and avoid letting him hit your block.",
+   "threat": {
+    "rating": "4/5 - Very Hard",
+    "score": 4
+   },
+   "paths": "Paths 4 & 5"
+  },
+  {
+   "name": "Ex. Symbiote Supreme",
+   "cls": "Mystic",
+   "hp": "~5.8M",
+   "ability": "Striking him with a Critical Hit grants a Mana Burn charge. At 20 charges -> gains Power Flood (1.5 bars over 25s) AND deals 1,270 direct damage/sec to you unless he is Power Locked!",
+   "counters": "Human Torch (Nova Flame MVP — turn OFF Dexterity!), Void, Guillotine 2099 (zero crits!), Crossbones (zero crits!), Guardian (zero crits!), Doctor Doom",
+   "strategy": "Turn OFF Dexterity if using Human Torch so Nullify doesn't trigger Mystic Dispersion/Fate Seal! Non-critting carries (G2099, Guardian, Crossbones) never build Mana Burn charges at all!",
+   "threat": {
+    "rating": "5/5 - Roadblock",
+    "score": 5
+   },
+   "paths": "Paths 4 & 5"
+  },
+  {
+   "name": "Ex. The Hood",
+   "cls": "Mystic",
+   "hp": "~5.8M",
+   "ability": "At fight start and every 20 seconds, inflicts BOTH a Poison AND a Bleed Debuff (each dealing 50% Max HP over 15s!). Heavily biased to SP2/SP3.",
+   "counters": "Warlock (Double Immune MVP!), Guillotine 2099 (Double Immune!), Deathless Thanos, Bastion, Ghost (Phases both into Fury!), Ægon (shrugs at 100+ combo), Human Torch (Nova burst)",
+   "strategy": "Mandatory Double-Immune or shrug attacker (Warlock, G2099, Ghost, Ægon)! Track the 20-second timer strictly and bait SP1/SP2 before Invisibility/Stagger snowballs.",
+   "threat": {
+    "rating": "4/5 - Very Hard",
+    "score": 4
+   },
+   "paths": "Paths 4 & 5"
+  },
+  {
+   "name": "Ex. Karnak",
+   "cls": "Skill",
+   "hp": "~5.8M",
+   "ability": "DEXTERITY and PARRY masteries DO NOT FUNCTION, and both champions are PERMANENTLY POWER LOCKED! You start at -50% Attack and gain +2% Attack per hit of your Combo Meter.",
+   "counters": "Ægon (999 combo MVP!), Nick Fury, Corvus Glaive, Hercules, Guillotine 2099 (starts at 100 combo!), Kitty Pryde",
+   "strategy": "Pure old-school bare-knuckle intercept fight! No Parry, no Dexterity, no Specials—hold high combo streaks to scale past -50% Attack into huge DPS.",
+   "threat": {
+    "rating": "4/5 - Very Hard",
+    "score": 4
+   },
+   "paths": "Paths 4 & 5"
+  },
+  {
+   "name": "Ex. Morningstar",
+   "cls": "Mystic",
+   "hp": "~5.8M",
+   "ability": "Every 10th hit on your Combo Meter MUST be a Heavy Attack—if it isn't, she gains an 8-second Passive Unstoppable! Plus native Bleed on contact.",
+   "counters": "Human Torch (Nova Flame!), Colossus (Bleed immune + natural Parry-Heavy!), Doctor Doom, Warlock, Guillotine 2099, Ægon (Bleed shrug)",
+   "strategy": "Count your combo strictly: hit #10, #20, #30, #40 MUST be a Heavy Attack! Bleed-immune Heavy-weavers (Colossus, Warlock, G2099) or Human Torch dominate.",
+   "threat": {
+    "rating": "4/5 - Very Hard",
+    "score": 4
+   },
+   "paths": "Path 3"
+  },
+  {
+   "name": "Ex. Deadpool (Classic)",
+   "cls": "Mutant",
+   "hp": "~5.8M",
+   "ability": "Massive permanent Power-scaled Regeneration + Abyss Enervate/Petrify interactions.",
+   "counters": "Human Torch (Nova Flame — even 4* works!), Void (Heal Reversal MVP!), Warlock (Infection), Nimrod, Guillotine 2099 (SP2 Spectre)",
+   "strategy": "Mandatory Heal Reversal or Heal Block! Human Torch (Nova Flame + Despair) or Void reverses his massive Regen into a rapid kill.",
+   "threat": {
+    "rating": "4/5 - Very Hard",
+    "score": 4
+   },
+   "paths": "Path 2"
+  },
+  {
+   "name": "Ex. Darkhawk",
+   "cls": "Tech",
+   "hp": "~2.65M",
+   "ability": "Tech Class Enhancement (10-hit Power Steal while Armor Up) + Null Mode Auto-Block/Unblockable + Shield Mode Healing.",
+   "counters": "Magneto (Red — #Metal MVP!), Medusa (Armor Shattered!), Human Torch (w/ 3/3 Despair!), Ægon (ramp!), Corvus Glaive",
+   "strategy": "Red Magneto (#Metal SP3) or Medusa (Armor Shattered) shuts down Darkhawk's modes and Tech Power Steal cleanly; if using Torch, 3/3 Despair is mandatory.",
+   "threat": {
+    "rating": "3/5 - Hard",
+    "score": 3
+   },
+   "paths": "Paths 2, 3, 4 & 3/1"
+  },
+  {
+   "name": "Ex. Havok",
+   "cls": "Mutant",
+   "hp": "~2.66M",
+   "ability": "Mutant Class Enhancement + Plasma Detonation if you lack an Armor Up Buff.",
+   "counters": "Warlock (MVP — permanent Armor Up!), Colossus (permanent Armor Up!), Nimrod, Bastion, Guillotine 2099, Red Skull, Angela",
+   "strategy": "Bring a permanent Armor Up counter since Path 3 forces you to fight Havok TWICE—Warlock, Colossus, and Nimrod trivialize both fights.",
+   "threat": {
+    "rating": "3/5 - Hard",
+    "score": 3
+   },
+   "paths": "Path 3 (Appears TWICE!)"
+  },
+  {
+   "name": "Ex. Red Skull",
+   "cls": "Tech",
+   "hp": "~5.8M",
+   "ability": "Tech Class Enhancement (Armor Up Power Steal at 10 charges!) + Power Drain on hitting his block + massive Armor Ups.",
+   "counters": "Magneto (Red — #Metal MVP!), Doctor Doom, Medusa (Armor Shattered!), Corvus Glaive, Cosmic Ghost Rider",
+   "strategy": "Long fight if you don't strip Armor Ups—Magneto (#Metal) and Medusa (Armor Shattered) delete his Armor Ups and Tech Power Steal; Doom also solos smoothly.",
+   "threat": {
+    "rating": "3/5 - Hard",
+    "score": 3
+   },
+   "paths": "Paths 4 & 5"
+  },
+  {
+   "name": "Ex. Mister Sinister",
+   "cls": "Mutant",
+   "hp": "~2.66M",
+   "ability": "Regenerates Critical Hit damage + transfers damaging Debuffs back onto you via SP1.",
+   "counters": "Human Torch (loves Incinerate transfer!), Warlock (Infection stops Regen!), Guillotine 2099 (zero crits!), Crossbones (zero crits!), Nimrod",
+   "strategy": "Human Torch turns Sinister's SP1 debuff-transfer into free Smolder temperature for a blazing fast solo; Warlock and G2099 also shut down his Regen completely.",
+   "threat": {
+    "rating": "3/5 - Hard",
+    "score": 3
+   },
+   "paths": "Path 2"
+  },
+  {
+   "name": "Ex. Korg",
+   "cls": "Skill",
+   "hp": "~2.66M",
+   "ability": "Rock Shield Thorns damage on Medium hits + Unblockable SP1.",
+   "counters": "Doctor Doom (Energy lights/slaps!), Onslaught (non-contact!), Ægon (999 combo), Storm (Pyramid X), White Magneto (Prefight), Kitty Pryde",
+   "strategy": "Use Light attacks to strip Rock Shield (or Energy/non-contact hitters like Doom & Onslaught to bypass Thorns completely) and dex SP1 cleanly.",
+   "threat": {
+    "rating": "3/5 - Hard",
+    "score": 3
+   },
+   "paths": "Path 2"
+  },
+  {
+   "name": "Ex. Green Goblin",
+   "cls": "Tech",
+   "hp": "~2.65M",
+   "ability": "Tech Class Enhancement (Armor Up Power Steal) + Cunning/Madness charges + Bag of Tricks DoT + Regen.",
+   "counters": "Knull (Vol. 2 MVP!), Mysterio (Vol. 2 Poison MVP!), Medusa, Magneto (Red), Peni Parker, Anti-Venom, Scorpion",
+   "strategy": "Target for Vol. 2 Carina's Challenge 'Come Out to Play?' (quit right after beating him!). Armor Break/Poison/Heal Block controls his shields and healing.",
+   "threat": {
+    "rating": "3/5 - Hard",
+    "score": 3
+   },
+   "paths": "Paths 2 & 3 (Carina Vol. 2 Target!)"
+  }
+ ],
+ "suicides": {
+  "summary": {
+   "path1TotalFights": 20,
+   "optimal": 14,
+   "viable": 6,
+   "caution": 0,
+   "notRecommended": 0
+  },
+  "setup": [
+   {
+    "topic": "Why Suicides Shine in Abyss",
+    "recommendedRankOrRule": "Liquid Courage 3/3 + Double Edge 3/3 + Coagulate 3/3 + Willpower 3/3",
+    "whyItMatters": "Because Abyss limits you by HIT COUNT (Skirmish/Warfare Charges) rather than a strict clock, +60% Attack directly converts into 40–60% MORE damage per Skirmish cap—saving huge revives on 5.78M HP fights and Nameless Collector!"
+   },
+   {
+    "topic": "Recoil",
+    "recommendedRankOrRule": "1/3 ONLY (Never 3/3)",
+    "whyItMatters": "5.78M HP fights punish SP1/SP2 spam on non-immune Mystics (Doom/Sym Supreme/Nico)—favor SP3 rotations, basic/heavy carries (Ægon, Sinister, Medusa), or Phase-immune specials (Kitty Pryde)!"
+   },
+   {
+    "topic": "Despair & Mystic Dispersion",
+    "recommendedRankOrRule": "3/3 Despair (Mandatory for Torch/Void/Regen fights); 3–4/5 MD if running Mystics",
+    "whyItMatters": "Despair is critical for shutting down Darkhawk, Joe Fixit, Mephisto, and Deadpool healing; MD helps Mystic nullifiers cycle SP3 on Cosmic fights without Recoil."
+   },
+   {
+    "topic": "When to Turn Suicides OFF",
+    "recommendedRankOrRule": "Path 4–5 Human Torch / Void / Doom-heavy exploration runs",
+    "whyItMatters": "If your team relies heavily on Human Torch (Mephisto, Dormammu, Sinister, Sym Supreme), Void, or Kate Bishop SP1 spam, turning Suicides OFF saves health potions on non-immune carries."
+   }
+  ],
+  "teams": [
+   {
+    "teamName": "7-Star Abyss Villains Suicides Dream Team (Vol. 4 Carina!)",
+    "roster": "7* Mister Sinister (MVP), Purgatory (Collector MVP w/ Ægon Soul), Deathless Thanos, Deathless She-Hulk, Onslaught / Serpent",
+    "whyItWorks": "Sinister clears almost every path fight at 100% HP via Willpower + Regen; D-Thanos is double-immune; D-She-Hulk ignores Poison; Purgatory captures Ægon's Skill Soul and shreds Collector with +60% attack!"
+   },
+   {
+    "teamName": "Classic Ægon 999 + Double-Immune / Mystic Hybrid",
+    "roster": "Ægon (999 MVP), Warlock / Guillotine 2099, Diablo (heals off Poison!) or Claire Voyant, Heimdall, Nick Fury / Proxima",
+    "whyItWorks": "Ramped Ægon shrugs Double Edge & Liquid Courage on crits and obliterates Skirmish caps and Nameless Collector; Diablo heals infinitely off Liquid Courage while melting Cosmic fights!"
+   },
+   {
+    "teamName": "Mutant Domination Suicides Squad (Vol. 2 Carina!)",
+    "roster": "Kitty Pryde (Zero Recoil!), Mister Sinister, Onslaught, Apocalypse + Cable (Heavy Degens!), Magneto (Red — #Metal SP3!)",
+    "whyItWorks": "Kitty Phases Recoil & Hyperion SP3s, Magneto SP3 nukes IMIW/Howard/Darkhawk, Sinister out-heals everything, and Horseman Cable melts 5.78M HP with zero Recoil!"
+   }
+  ]
+ },
+ "related": [
+  {
+   "id": "vol-2-mar-2022-7-come-out-to-play",
+   "name": "Come Out to Play?",
+   "roster": "#Spider-Verse Heroes, #Symbiote, and/or #Sinister Six (any rarity) — Defeat Green Goblin only (quit after!)",
+   "bestTeam": "Knull, Symbiote Supreme, Miles Morales, Mysterio, Scorpion, Anti-Venom",
+   "difficulty": "2/5 - Moderate",
+   "verdict": "Viable (Alt Team / Partial)"
+  },
+  {
+   "id": "vol-2-mar-2022-8-mutant-domination",
+   "name": "Mutant Domination",
+   "roster": "Mutant Class Champions only (any rarity) — Any full path",
+   "bestTeam": "Stryfe, Apocalypse, Onslaught, Magneto (Red), Kitty Pryde, Mister Sinister",
+   "difficulty": "4/5 - Very Hard",
+   "verdict": "Optimal (Keep ON)"
+  },
+  {
+   "id": "vol-2-mar-2022-9-carina-s-challengers",
+   "name": "Carina's Challengers",
+   "roster": "#Carina's Challengers only (any rarity) — Any full path",
+   "bestTeam": "Ægon, Kate Bishop, Wong, Shuri, Void, Falcon, Longshot",
+   "difficulty": "4/5 - Very Hard",
+   "verdict": "Optimal (Keep ON)"
+  },
+  {
+   "id": "vol-4-mar-2026-3-gaze-into-the-abyss-abyss-heroes",
+   "name": "Gaze Into The Abyss…",
+   "roster": "7-Star #Hero Champions only — Any full path",
+   "bestTeam": "7* Nico Minoru / Kushala, Medusa, Northstar / Sentry / Beta Ray Bill, Chee'ilth, White Magneto (Prefight)",
+   "difficulty": "3/5 - Hard",
+   "verdict": "Optimal (Keep ON)"
+  },
+  {
+   "id": "vol-4-mar-2026-4-and-it-gazes-back-abyss-villains",
+   "name": "…And It Gazes Back",
+   "roster": "7-Star #Villain Champions only — Any full path",
+   "bestTeam": "7* Purgatory (capture Ægon Soul!), Mister Sinister, Serpent, Onslaught, Deathless She-Hulk, Deathless Thanos, Shathra",
+   "difficulty": "3/5 - Hard",
+   "verdict": "Optimal (Keep ON)"
+  }
+ ]
+}

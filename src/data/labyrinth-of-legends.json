@@ -1,0 +1,1007 @@
+{
+ "slug": "labyrinth-of-legends",
+ "title": "Labyrinth of Legends",
+ "subtitle": "Beyond All Hope",
+ "unlock": "Uncollected Story Milestone (Key to the Labyrinth removed Jan 21, 2020)",
+ "stats": [
+  "7 exploration paths",
+  "Easy path: 17 fights",
+  "26 Enigmatic defenders",
+  "50,000 damage cap per hit"
+ ],
+ "mechanics": [
+  {
+   "rule": "Quest Name & Unlock",
+   "details": "Labyrinth of Legends (\"Beyond All Hope\") — Permanent Everest Special Quest; unlocked at Uncollected (Key to the Labyrinth removed Jan 21, 2020)"
+  },
+  {
+   "rule": "Total Paths / Fights",
+   "details": "7 Paths for 100% Exploration | Easy Path (Path 1) = 17 Fights via Colossus shortcut"
+  },
+  {
+   "rule": "Enrage Timer (CRITICAL)",
+   "details": "Defenders enter Enrage 1 then Enrage 2 (Unstoppable/Unblockable KO). Timer scales ONLY with Base Attack + Synergy Attack (Masteries & Boosts do NOT count!): <1,000 = Short; 1,000–1,999 = Medium; >=2,000 Base Attack = Long Timer!"
+  },
+  {
+   "rule": "50,000 Damage Cap",
+   "details": "Mark of the Labyrinth caps any single hit at 50,000 damage; multi-hit specials, red bonus damage, and stacking DoT bypass single-hit cap bottlenecks."
+  },
+  {
+   "rule": "Limber - 1",
+   "details": "Each Stun Debuff reduces future Stun duration by 10% until Stun Immune. Practice intercepting or bring White Magneto's Passive Stun prefight!"
+  },
+  {
+   "rule": "Mark of the Labyrinth",
+   "details": "SP3 IS ACTIVE (unlike RoL!), global chance to Evade when attacked, chance to Stun on hits, and starting Attack increases the lower YOUR HP is when entering the fight."
+  },
+  {
+   "rule": "Outer vs. Inner & Ambushes",
+   "details": "Outer fights = ~1.55M HP (no Enigmatic). Inner fights & Maestro = ~3.3M HP WITH unique Enigmatic abilities (\"Ex.\"). Random Golden Adaptoid ambushes (~329K HP, Juggernaut specials, no Unstoppable) drop a bonus 5* Generic Sig Stone."
+  }
+ ],
+ "rewards": [
+  {
+   "item": "Exclusive Trophy Champ",
+   "first": "1x 4-Star Ultron (Classic)",
+   "full": "1x 5-Star Ultron (Classic)"
+  },
+  {
+   "item": "5-Star Hero Crystal Shards",
+   "first": "20000",
+   "full": "45000"
+  },
+  {
+   "item": "Tier 2 Alpha Catalysts",
+   "first": "4",
+   "full": "8"
+  },
+  {
+   "item": "Tier 4 Class Catalyst Crystals",
+   "first": "3",
+   "full": "6"
+  },
+  {
+   "item": "5-Star Awakening Gem Crystals",
+   "first": "1",
+   "full": "1"
+  },
+  {
+   "item": "5-Star Generic Sig Stones",
+   "first": "20",
+   "full": "80"
+  },
+  {
+   "item": "Gold",
+   "first": "200000",
+   "full": "500000"
+  }
+ ],
+ "team": [
+  {
+   "slot": "1. Main Carry (>=2,000 Base Attack)",
+   "role": "Clears 90%+ of every path inside Long Enrage timer",
+   "topPicks": "Ægon (#1 All-Time Exploration MVP), Colossus (w/ Omega Red + Prof X), Ghost, Guillotine 2099, Stryfe, Kate Bishop, Onslaught, Hercules, Kitty Pryde, Nick Fury"
+  },
+  {
+   "slot": "2. Magik / Hazard Specialist",
+   "role": "Shuts down Easy Path Magik's Limbo & War Machine chip",
+   "topPicks": "Archangel (duped), Blade (w/ Ghost Rider), Ghost, Human Torch, Quake, Void, Mister Sinister"
+  },
+  {
+   "slot": "3. Enigmatic Roadblock Counter",
+   "role": "Solves path-specific Enigmatics (Abom, Guillotine, X-23, OG Spidey, Magneto)",
+   "topPicks": "Void (X-23 & Dr. Strange MVP), Venom (OG Spider-Man MVP), Warlock / G2099 (Abom & Guillotine), Falcon"
+  },
+  {
+   "slot": "4. Synergy / Limber Bypass",
+   "role": "Hits 2,000 Base Attack threshold, Combo Shield, or Passive Stuns",
+   "topPicks": "White Magneto (Passive Stun bypasses Limber!), Proxima Midnight (Ægon), Wasp (Ghost), Omega Red + Prof X + Emma (Colossus)"
+  },
+  {
+   "slot": "5. Safety Net / Cheat-Death",
+   "role": "Saves revives vs. global Evades, Maestro SP1, Blue Cyclops",
+   "topPicks": "Heimdall (Indestructible cheat-death + Regen), Nick Fury (+20% Attack + Quake Evades)"
+  }
+ ],
+ "fightsTitle": "Easy path, fight by fight",
+ "fights": [
+  {
+   "n": 1,
+   "defender": "Red Hulk",
+   "cls": "Science",
+   "hp": "1,558,001",
+   "attack": "2,910",
+   "ability": null,
+   "hazards": "High Physical Resistance as Heat Charges stack; great readiness benchmark",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "1/5 - Easy",
+    "score": 1
+   },
+   "standard": {
+    "primaryChamps": "Ægon (ramp), Colossus, Ghost, G2099, Kate Bishop, Onslaught, Hercules, Kitty Pryde",
+    "backupChamps": "Nick Fury, Stryfe, Archangel (Bleed only), Vox",
+    "strategy": "Ideal ramp fight (ramp Ægon or G2099 to 100 hits + SP3 finish); bait SP1 & watch global Evade."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "key": "optimal",
+    "teams": "Ægon, Ghost, Colossus (w/ Prof X), G2099, Kitty Pryde, Omega Red, Corvus",
+    "strategy": "+60% attack speeds up opening ramp; G2099/Colossus/Ghost solo at 100% HP."
+   }
+  },
+  {
+   "n": 2,
+   "defender": "Old Man Logan",
+   "cls": "Mutant",
+   "hp": "1,555,562",
+   "attack": "2,865",
+   "ability": null,
+   "hazards": "Mild constant Regen; clean combo-ramping warm-up",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "1/5 - Easy",
+    "score": 1
+   },
+   "standard": {
+    "primaryChamps": "Ægon, Colossus, Ghost, G2099, Nimrod, Kate Bishop, Hercules, Kitty Pryde",
+    "backupChamps": "Warlock, Onslaught, Stryfe, Star-Lord",
+    "strategy": "Continue ramping Ægon/Stryfe/Hercules; easy SP1 baiting & clean intercepts."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "key": "optimal",
+    "teams": "Ægon, Ghost, G2099, Nimrod, Colossus, Kitty Pryde, Warlock",
+    "strategy": "Zero Suicides hazards; finish with G2099 SP3 to carry 100 combo forward."
+   }
+  },
+  {
+   "n": 3,
+   "defender": "Elektra",
+   "cls": "Skill",
+   "hp": "1,553,428",
+   "attack": "3,001",
+   "ability": null,
+   "hazards": "Guaranteed Crits <25% HP (even through block!); multi-hit SP1 sai projectiles",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "2/5 - Moderate",
+    "score": 2
+   },
+   "standard": {
+    "primaryChamps": "Ægon, Colossus, Ghost, G2099, Onslaught, Kitty Pryde, Hercules, Kate Bishop",
+    "backupChamps": "Archangel, Nick Fury, Stryfe, Apocalypse",
+    "strategy": "Practice SP1 dex (dex dash, block/dex sai 1, dex sai 2); avoid blocking <25% HP."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "key": "optimal",
+    "teams": "Ægon, Ghost, Colossus, G2099, Kitty Pryde, Omega Red, Onslaught",
+    "strategy": "High burst clears <25% Final Strike window fast before block crits hurt."
+   }
+  },
+  {
+   "n": 4,
+   "defender": "Ms. Marvel (Carol Danvers)",
+   "cls": "Cosmic",
+   "hp": "1,553,428",
+   "attack": "3,001",
+   "ability": null,
+   "hazards": "Outer-path version (NO Enigmatic); Poison-immune; scales Attack with Power",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "1/5 - Easy",
+    "score": 1
+   },
+   "standard": {
+    "primaryChamps": "Ægon, Colossus, Ghost, G2099, Hercules, Kushala, Doctor Doom, Kitty Pryde",
+    "backupChamps": "Symbiote Supreme, Longshot, Stryfe, Kate Bishop",
+    "strategy": "Bait SP1 all fight (easy 1-step dex) so Energy Absorption never spikes her attack."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "key": "optimal",
+    "teams": "Ægon, Ghost, Colossus, G2099, Kitty Pryde, Corvus, Warlock",
+    "strategy": "Clean punching bag under Suicides—watch fast recovery after her SP2."
+   }
+  },
+  {
+   "n": 5,
+   "defender": "Unstoppable Colossus",
+   "cls": "Mystic",
+   "hp": "1,557,391",
+   "attack": "2,888",
+   "ability": null,
+   "hazards": "Bleed-immune & Unstoppable on specials; TURN LEFT THEN RIGHT after this fight for Colossus shortcut!",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "2/5 - Moderate",
+    "score": 2
+   },
+   "standard": {
+    "primaryChamps": "Ægon, She-Hulk (Slow), Silk (Slow), Human Torch, Ghost, G2099, Colossus, Hercules",
+    "backupChamps": "Shang-Chi, Spider-Gwen, Quake, Kitty Pryde, Deathless She-Hulk",
+    "strategy": "Slow skips Unstoppable; otherwise bait SP1, wait 3s, punish. Turn LEFT then RIGHT after KO!"
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "key": "optimal",
+    "teams": "Ægon, Ghost, G2099, Colossus, Kitty Pryde, She-Hulk / D-She-Hulk",
+    "strategy": "+60% attack offsets time lost waiting out Unstoppable timers."
+   }
+  },
+  {
+   "n": 6,
+   "defender": "Ex. Colossus (Shortcut)",
+   "cls": "Mutant",
+   "hp": "3,386,388",
+   "attack": "2,888",
+   "ability": null,
+   "hazards": "ENIGMATIC: Blocking SP1/SP2 reflects your Attack back; Heavy deals 100% max HP (instant KO)! Bleed-immune + huge Armor",
+   "enigmatic": true,
+   "difficulty": {
+    "rating": "3/5 - Hard",
+    "score": 3
+   },
+   "standard": {
+    "primaryChamps": "Ægon (999 combo), Ghost, Nimrod, G2099, Hercules, Kate Bishop, Kitty Pryde, Colossus",
+    "backupChamps": "CGR, Vox, Warlock, Guardian, Magneto (Red — #Metal!)",
+    "strategy": "NEVER block SP1/SP2 and NEVER eat a Heavy! Armor Break, Shock, Degen, or Magneto SP3 melt 3.38M HP. Skips Spider-Gwen/Vision/Red Cyclops!"
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "key": "optimal",
+    "teams": "Ægon, Ghost, Nimrod, G2099, Magneto (Red — SP3), Colossus, Kitty Pryde",
+    "strategy": "Long 3.38M HP fight favors SP3/basic/Phase carries (Ægon, Ghost, G2099, Kitty, Magneto)."
+   }
+  },
+  {
+   "n": 7,
+   "defender": "Falcon",
+   "cls": "Skill",
+   "hp": "1,555,562",
+   "attack": "2,865",
+   "ability": null,
+   "hazards": "SP1 gunfire deals brutal block chip; Lock-On reduces Defensive AAR",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "2/5 - Moderate",
+    "score": 2
+   },
+   "standard": {
+    "primaryChamps": "Ægon, Ghost, Colossus, G2099, Kitty Pryde, Onslaught, Hercules, Quake",
+    "backupChamps": "Guardian, Archangel, Stryfe, Kate Bishop",
+    "strategy": "Push strictly to SP2 (easy dex!) to avoid SP1 chip; Ghost Phases SP1 & Quake skips specials."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "key": "optimal",
+    "teams": "Ægon, Ghost, Colossus, G2099, Kitty Pryde, Omega Red",
+    "strategy": "Push strictly to SP2 so SP1 chip doesn't stack with Recoil."
+   }
+  },
+  {
+   "n": 8,
+   "defender": "Gamora",
+   "cls": "Cosmic",
+   "hp": "1,553,428",
+   "attack": "3,001",
+   "ability": null,
+   "hazards": "Assassination deals huge burst + Bleed if clipped; breather fight before Magik",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "1/5 - Easy",
+    "score": 1
+   },
+   "standard": {
+    "primaryChamps": "Ægon, Colossus, Ghost, G2099, Hercules, Doctor Doom, Kushala, Kitty Pryde",
+    "backupChamps": "Kate Bishop, Stryfe, Archangel, Symbiote Supreme",
+    "strategy": "Clean breather before Magik—heal up if needed, bait easy SP1, never get clipped."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "key": "optimal",
+    "teams": "Ægon, Ghost, Colossus, G2099, Kitty Pryde, Corvus, Warlock",
+    "strategy": "Clean speed-clear before Magik & War Machine."
+   }
+  },
+  {
+   "n": 9,
+   "defender": "Magik",
+   "cls": "Mystic",
+   "hp": "1,553,428",
+   "attack": "3,001",
+   "ability": null,
+   "hazards": "HARDEST PATH 1 FIGHT! Unavoidable Limbo (~1,400+/sec) on every power bar rewinds damage",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "4/5 - Very Hard",
+    "score": 4
+   },
+   "standard": {
+    "primaryChamps": "Archangel (Duped MVP), Blade (w/ GR), Ghost (Phases Limbo!), Human Torch, Quake, Void",
+    "backupChamps": "Ægon (750+ combo AAR), Hercules, Warlock, Mister Sinister, Onslaught",
+    "strategy": "Dedicated counter saves tons of revives: duped Archangel (3+ Neuros), 750+ combo Ægon, Blade (Danger Sense), Ghost (Phase), or Quake shut down/bypass Limbo!"
+   },
+   "suicides": {
+    "verdict": "Caution (Limbo / Boss)",
+    "key": "caution",
+    "teams": "Ghost (MVP), Ægon (750+ combo), Colossus (w/ Prof X), Mister Sinister, Omega Red, G2099",
+    "strategy": "Limbo + Recoil + Liquid Courage melts non-immunes; use Ghost Phase, high-combo Ægon AAR, or Prof X Colossus heal."
+   }
+  },
+  {
+   "n": 10,
+   "defender": "War Machine",
+   "cls": "Tech",
+   "hp": "1,555,562",
+   "attack": "2,865",
+   "ability": null,
+   "hazards": "SP1 minigun unavoidable block chip; <15% HP Empty the Clip spikes Armor/Fury/SP1 spam",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "3/5 - Hard",
+    "score": 3
+   },
+   "standard": {
+    "primaryChamps": "Magneto (Red — #Metal MVP), Ghost, Ægon, Medusa, Colossus, G2099, Kitty Pryde",
+    "backupChamps": "Hercules, Quake, Corvus, CGR, Kate Bishop",
+    "strategy": "Push strictly to SP2 (never bait SP1!); save a big burst to blow past his final 15% HP in one shot."
+   },
+   "suicides": {
+    "verdict": "Viable (Watch Recoil)",
+    "key": "viable",
+    "teams": "Magneto (Red — SP3), Ghost, Ægon, Medusa, Colossus, G2099, Kitty Pryde",
+    "strategy": "Push to SP2 to avoid SP1 chip on top of Recoil; Magneto SP3 or Medusa shreds him."
+   }
+  },
+  {
+   "n": 11,
+   "defender": "Ant-Man",
+   "cls": "Science",
+   "hp": "1,555,562",
+   "attack": "2,865",
+   "ability": null,
+   "hazards": "Constant Glancing cuts crits/damage by 50% & AAR—drags standard crit champs into Enrage",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "3/5 - Hard",
+    "score": 3
+   },
+   "standard": {
+    "primaryChamps": "Ægon, Ghost, Nick Fury, Kate Bishop, Onslaught, Kitty Pryde, Vox, Quake",
+    "backupChamps": "Colossus, G2099, Hercules, Shang-Chi, Archangel (Bleed only)",
+    "strategy": "Passive DoT (Onslaught, Vox, Kate), huge crits/fury (Ægon, Ghost), or Quake bypass Glancing before Enrage."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "key": "optimal",
+    "teams": "Ægon, Ghost, Kitty Pryde, G2099, Colossus, Omega Red, Onslaught",
+    "strategy": "+60% attack beats Enrage timers despite Glancing; avoid SP1/SP2 Recoil on long fights."
+   }
+  },
+  {
+   "n": 12,
+   "defender": "Deadpool (X-Force)",
+   "cls": "Mutant",
+   "hp": "1,555,562",
+   "attack": "2,865",
+   "ability": null,
+   "hazards": "Pure breather fight; watch Bleed on specials & global random Evade",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "1/5 - Easy",
+    "score": 1
+   },
+   "standard": {
+    "primaryChamps": "Any Main Carry (Ægon, Ghost, Colossus, G2099, Nimrod, Hercules, Kitty Pryde, Kate)",
+    "backupChamps": "Warlock, Ultron, Stryfe, Star-Lord",
+    "strategy": "Fast breather fight; bait SP1 cleanly and keep combo rolling."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "key": "optimal",
+    "teams": "Ægon, Ghost, G2099, Nimrod, Colossus, Kitty Pryde, Warlock",
+    "strategy": "Zero Suicides hazards—quick solo."
+   }
+  },
+  {
+   "n": 13,
+   "defender": "Daredevil (Classic)",
+   "cls": "Skill",
+   "hp": "1,555,562",
+   "attack": "2,865",
+   "ability": null,
+   "hazards": "Auto-evades projectile SP1/SP2 (beams, bullets, arrows) at high sig",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "2/5 - Moderate",
+    "score": 2
+   },
+   "standard": {
+    "primaryChamps": "Ægon (150+ combo True Accuracy), Colossus (melee SP2), Ghost (melee SP2), G2099 (SP3), Kitty Pryde, Hercules",
+    "backupChamps": "Falcon, Mole Man, Venom, Onslaught",
+    "strategy": "Never throw projectile SP1/SP2 without True Accuracy/Slow—use melee specials, basic combos, or SP3."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "key": "optimal",
+    "teams": "Ægon, Ghost, Colossus, G2099 (SP3), Kitty Pryde, Omega Red",
+    "strategy": "Perfect for SP3/basic Suicides carries—zero projectile evasion risk!"
+   }
+  },
+  {
+   "n": 14,
+   "defender": "Venom",
+   "cls": "Cosmic",
+   "hp": "1,558,001",
+   "attack": "2,910",
+   "ability": null,
+   "hazards": "Very aggressive AI with fast SP2 lunge; stacks Fury/Precision rapidly",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "2/5 - Moderate",
+    "score": 2
+   },
+   "standard": {
+    "primaryChamps": "Ægon, Ghost, Colossus, G2099, Doctor Doom, Kushala, Symbiote Supreme, Hercules, Kitty",
+    "backupChamps": "Claire Voyant, Longshot, Kate Bishop, Archangel",
+    "strategy": "Strictly bait SP1 (easy dex!) so fast SP2 never clips you; Mystics feast on his buffs."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "key": "optimal",
+    "teams": "Ægon, Ghost, Colossus, G2099, Kitty Pryde, Corvus, Warlock",
+    "strategy": "Aggressive AI makes intercepting easy for Ghost, Ægon, and Kitty under Suicides."
+   }
+  },
+  {
+   "n": 15,
+   "defender": "Iron Fist",
+   "cls": "Mystic",
+   "hp": "1,549,770",
+   "attack": "3,091",
+   "ability": null,
+   "hazards": "Paper-thin armor (melts fastest on path), though Armor Breaks punish getting clipped",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "1/5 - Easy",
+    "score": 1
+   },
+   "standard": {
+    "primaryChamps": "Any Main Carry (Ægon, Ghost, Colossus, G2099, Human Torch, Hercules, Kitty, Kate)",
+    "backupChamps": "She-Hulk, Spider-Ham, Silk, Stryfe",
+    "strategy": "Fastest breather fight on Easy Path—easy SP1/SP2 dexes."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "key": "optimal",
+    "teams": "Ægon, Ghost, Colossus, G2099, Kitty Pryde, Omega Red, Corvus",
+    "strategy": "Fastest solo on the path with +60% Suicides attack."
+   }
+  },
+  {
+   "n": 16,
+   "defender": "Civil Warrior",
+   "cls": "Tech",
+   "hp": "1,555,562",
+   "attack": "2,865",
+   "ability": null,
+   "hazards": "Heavy Armor Ups, Power Drain specials, Heal Block Heavy; heal up after for Maestro!",
+   "enigmatic": false,
+   "difficulty": {
+    "rating": "2/5 - Moderate",
+    "score": 2
+   },
+   "standard": {
+    "primaryChamps": "Magneto (Red — #Metal), Medusa (Armor Shattered), Ægon, Ghost, Colossus, G2099, Hercules",
+    "backupChamps": "CGR, Hulkling, Vox, Kitty Pryde",
+    "strategy": "Armor Break / #Metal counters shred him fast. Heal up afterward so Maestro's starting attack doesn't spike!"
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "key": "optimal",
+    "teams": "Ægon, Ghost, Magneto (Red — SP3), Medusa, Colossus, G2099, Corvus",
+    "strategy": "Watch Heavy Heal Block pausing Willpower briefly; otherwise clean Suicides clear."
+   }
+  },
+  {
+   "n": 17,
+   "defender": "Ex. Maestro (Final Boss)",
+   "cls": "Boss",
+   "hp": "3,386,998",
+   "attack": "2,910",
+   "ability": null,
+   "hazards": "ENIGMATIC CLASS NODES: Tech=Random Buffs (Regen!); Mystic=Debuffs; Cosmic=Nullify on SP; Mutant=Block Power Drain + Armor on SP; Skill=Reduced AAR; Science=Shrugs Debuffs. Combo Shield <75% HP!",
+   "enigmatic": true,
+   "difficulty": {
+    "rating": "4/5 - Very Hard",
+    "score": 4
+   },
+   "standard": {
+    "primaryChamps": "Ægon (999 combo — Skill MVP), Ghost, Hercules, Colossus, G2099 (SP2 Spectre), Kitty Pryde, Kate Bishop",
+    "backupChamps": "Nick Fury, Shang-Chi, Medusa, Stryfe, Star-Lord",
+    "strategy": "Master SP1 dex (beam 1, pause, beams 2–3)! Bait SP1 strictly. Skill/Mutant have cleanest class nodes; Tech carries need Heal Block or restart if big Regen triggers."
+   },
+   "suicides": {
+    "verdict": "Viable (Watch Recoil)",
+    "key": "viable",
+    "teams": "Ægon (999 combo — MVP), Ghost, Colossus (w/ Prof X), G2099, Kitty Pryde, Hercules",
+    "strategy": "Enter at high HP (starting attack scales with missing HP!); ramped Ægon & Ghost/Kitty solo cleanly."
+   }
+  }
+ ],
+ "paths": [
+  {
+   "name": "Path 1 — Easy Path (First-Time Completion)",
+   "count": 17,
+   "roadblocks": "Ex. Colossus (Shortcut), Ex. Maestro (plus Magik, War Machine, Ant-Man)",
+   "order": "Red Hulk -> OML -> Elektra -> Ms. Marvel -> Unst. Colossus -> [Left-Right] Ex. Colossus -> Falcon -> Gamora -> Magik -> War Machine -> Ant-Man -> DPX -> Daredevil -> Venom -> Iron Fist -> Civil Warrior -> Ex. Maestro",
+   "strategy": "Best path for completion & all 3 Vol. 1 Carina's Challenges; Colossus shortcut skips Spider-Gwen, Vision & Red Cyclops.",
+   "difficulty": {
+    "rating": "3/5 - Hard",
+    "score": 3
+   }
+  },
+  {
+   "name": "Path 2 — Inner Short Path (Star-Lord -> Rocket)",
+   "count": 14,
+   "roadblocks": "Ex. Star-Lord, Ex. Jane Foster, Ex. Daredevil (HK), Ex. Venompool, Ex. Dr. Strange, Ex. Ms. Marvel, Ex. Rocket, Ex. Maestro",
+   "order": "Red Hulk -> OML -> Elektra -> Ex. Star-Lord -> Ex. Thor (JF) -> Ex. Daredevil (HK) -> Ex. Venompool -> Ex. Dr. Strange -> Ex. Ms. Marvel -> Ex. Rocket Raccoon -> Venom -> Iron Fist -> Civil Warrior -> Ex. Maestro",
+   "strategy": "Bring Void/Human Torch for Dr. Strange, avoid blocking on Star-Lord & DD (HK), and bring buff-free raw DPS for Venompool.",
+   "difficulty": {
+    "rating": "4/5 - Very Hard",
+    "score": 4
+   }
+  },
+  {
+   "name": "Path 3 — Abomination / Guillotine / Magneto / Vision",
+   "count": 17,
+   "roadblocks": "Ex. Abomination (Perm Poison), Ex. Guillotine (Perm Bleed), Ex. Magneto (#Metal stun), Ex. Vision (Dash Power Drain), Ex. Black Widow, Ex. Maestro",
+   "order": "Outer start -> Ex. Abomination -> Ex. Guillotine -> Ex. Magneto -> Ex. Vision -> Ex. Black Widow -> Ex. Dr. Strange -> outer exit -> Ex. Maestro",
+   "strategy": "Mandatory Double-Immune (Warlock, G2099, or ramped Ægon) for Abom & Guillotine; NEVER bring #Metal champs vs. Magneto!",
+   "difficulty": {
+    "rating": "5/5 - Roadblock",
+    "score": 5
+   }
+  },
+  {
+   "name": "Path 4 — Electro / Blue Cyclops / Rhino (Hardest Path)",
+   "count": 19,
+   "roadblocks": "Ex. Red Cyclops, Ex. Vision, Ex. Thor, Ex. Electro, Ex. Blue Cyclops (Hardest Fight!), Ex. Rhino (90% Phys Resist), Ex. Maestro",
+   "order": "Outer start -> Ex. Cyclops (New Xavier) -> Ex. Vision -> Ex. Thor -> Ex. Electro -> Ex. Cyclops (Blue Team) -> Ex. Rhino -> Venom -> Iron Fist -> Civil Warrior -> Ex. Maestro",
+   "strategy": "Hardest exploration lane! Bring AAR/non-contact for Electro (Ægon, Omega Red, Namor), Energy/SP3 for Rhino, and Ghost/Kitty/Ægon for Blue Cyclops.",
+   "difficulty": {
+    "rating": "5/5 - Roadblock",
+    "score": 5
+   }
+  },
+  {
+   "name": "Path 5 — Groot / Juggernaut / Hulkbuster / Black Widow",
+   "count": 14,
+   "roadblocks": "Ex. Groot, Ex. BPCW, Ex. Juggernaut (Infinite Unstoppable), Ex. Hulkbuster (Block Reflect), Ex. Black Widow, Ex. Maestro",
+   "order": "Outer start -> Ex. Groot -> Ex. BPCW -> Ex. Juggernaut -> Ex. Hulkbuster -> Ex. Black Widow -> Ex. Dr. Strange -> Ex. Maestro",
+   "strategy": "Bait/counter-Heavy Juggernaut (or bring Slow!), NEVER hit Hulkbuster's block, and wait 3s after Black Widow's specials.",
+   "difficulty": {
+    "rating": "4/5 - Very Hard",
+    "score": 4
+   }
+  },
+  {
+   "name": "Path 6 — Agent Venom / Miles / Blue Cyclops / Ultron",
+   "count": 10,
+   "roadblocks": "Ex. Agent Venom (3s Incinerate), Ex. DD (HK), Ex. Miles Morales, Ex. Venompool, Ex. Blue Cyclops, Ex. Ultron, Ex. Maestro",
+   "order": "Inner start -> Ex. Agent Venom -> Ex. DD (HK) -> Ex. Miles Morales -> Ex. Venompool -> Ex. Cyclops (Blue Team) -> Ex. Ultron (AoU) -> Venom -> Iron Fist -> Civil Warrior -> Ex. Maestro",
+   "strategy": "Short fight count, brutal Enigmatics: stay aggressive on Agent Venom to pass the 3s timer, use SP1/SP2 to clear Miles buffs, Medusa/Magneto for Ultron.",
+   "difficulty": {
+    "rating": "5/5 - Roadblock",
+    "score": 5
+   }
+  },
+  {
+   "name": "Path 7 — Outer-Right Detour (OG Spider-Man / X-23)",
+   "count": 19,
+   "roadblocks": "Ex. Spider-Gwen, Ex. Vision, Ex. Moon Knight, Ex. OG Spider-Man (100% Evade!), Ex. Wolverine X-23 (Massive Regen!), Ex. Maestro",
+   "order": "Easy Path start -> Unst. Colossus -> Ex. Spider-Gwen -> Ex. Vision -> Ex. Moon Knight -> Ex. OG Spider-Man -> Ex. X-23 -> Falcon -> War Machine -> Ant-Man -> Daredevil -> Venom -> Iron Fist -> Civil Warrior -> Ex. Maestro",
+   "strategy": "Mandatory Evade counter for OG Spider-Man (Venom solos!) and Heal Reversal for X-23 (Void solos in ~140 hits!). Avoid New Moon phase for Moon Knight.",
+   "difficulty": {
+    "rating": "4/5 - Very Hard",
+    "score": 4
+   }
+  }
+ ],
+ "defendersTitle": "Enigmatic defenders",
+ "defenders": [
+  {
+   "name": "Ex. Abomination",
+   "cls": "Science",
+   "hp": "~3.3M",
+   "ability": "Permanent Poison at fight start dealing 25% of his Attack per second.",
+   "counters": "Warlock, G2099, Colossus (w/ Prof X), Hercules, Medusa, Hulkling, Ægon (100+ combo), Ghost",
+   "strategy": "Mandatory Poison-immune or debuff-shrugging carry (Ghost turns Poison into permanent Fury!).",
+   "threat": {
+    "rating": "4/5 - Very Hard",
+    "score": 4
+   }
+  },
+  {
+   "name": "Ex. Agent Venom",
+   "cls": "Skill",
+   "hp": "~3.3M",
+   "ability": "Striking transfers a 3s timer; holder at expiration suffers 25% max HP Incinerate over 3s. Tenacity shrugs Parries.",
+   "counters": "Colossus, Human Torch, Mephisto, Onslaught, Kitty Pryde, Ghost, Ægon",
+   "strategy": "Play aggressively to pass the 3s timer back, or bring an Incinerate-immune carry to ignore it completely.",
+   "threat": {
+    "rating": "4/5 - Very Hard",
+    "score": 4
+   }
+  },
+  {
+   "name": "Ex. Black Panther (CW)",
+   "cls": "Skill",
+   "hp": "~3.3M",
+   "ability": "Starts with Reflective Armor; parry-stunning while Reflective Armor is active reflects Stun back at you.",
+   "counters": "Ægon, Ghost, Colossus (White Mags prefight), CGR, Corvus, Hercules, Medusa",
+   "strategy": "Never parry into Reflective Armor—intercept, punish Heavies, or use Armor Break / White Mags Passive Stun.",
+   "threat": {
+    "rating": "3/5 - Hard",
+    "score": 3
+   }
+  },
+  {
+   "name": "Ex. Black Widow",
+   "cls": "Skill",
+   "hp": "~3.3M",
+   "ability": "SP1/SP2 grants a 3s Electric Barrier; attacking her while active Stuns you for 2s. Subtlety AAR.",
+   "counters": "Ægon (Tenacity shrugs Stun), Colossus, Ghost, G2099, Kitty Pryde, Hercules, Mole Man",
+   "strategy": "Wait 3 full seconds after SP1/SP2 for Electric Barrier to expire before attacking—easy solo once disciplined.",
+   "threat": {
+    "rating": "3/5 - Hard",
+    "score": 3
+   }
+  },
+  {
+   "name": "Ex. Colossus",
+   "cls": "Mutant",
+   "hp": "3,386,388",
+   "ability": "Blocking SP1/SP2 reflects your Attack back; Heavy deals 100% max HP (instant KO).",
+   "counters": "Ægon, Ghost, Nimrod, Magneto (Red — #Metal!), G2099, Kitty Pryde, Hercules, Vox",
+   "strategy": "Dex SP1/SP2 cleanly (never block!) and never eat a Heavy. Armor Break, Shock, Degen, or Magneto SP3 melt him.",
+   "threat": {
+    "rating": "3/5 - Hard",
+    "score": 3
+   }
+  },
+  {
+   "name": "Ex. Cyclops (Blue Team)",
+   "cls": "Mutant",
+   "hp": "~3.3M",
+   "ability": "Upon reaching 1 bar of Power, becomes 100% UNBLOCKABLE until he hits you or reaches 2 bars of Power!",
+   "counters": "Ghost (MVP — Phases Unblockables!), Kitty Pryde (MVP), Ægon, Nimrod, Hercules, Colossus",
+   "strategy": "HARDEST FIGHT IN LABYRINTH! Push him straight past 1 bar to 2 bars in one combo, or Phase through Unblockables with Ghost/Kitty!",
+   "threat": {
+    "rating": "5/5 - Roadblock",
+    "score": 5
+   }
+  },
+  {
+   "name": "Ex. Daredevil (HK)",
+   "cls": "Skill",
+   "hp": "~3.3M",
+   "ability": "While Blocking, you suffer Degeneration/sec equal to % of your missing Health.",
+   "counters": "Ghost, Kitty Pryde, Ægon, Colossus (w/ Prof X heal), Hercules, Onslaught",
+   "strategy": "Stay near 100% HP (low missing HP = minimal Degen) and intercept/dex instead of holding block.",
+   "threat": {
+    "rating": "3/5 - Hard",
+    "score": 3
+   }
+  },
+  {
+   "name": "Ex. Doctor Strange",
+   "cls": "Mystic",
+   "hp": "~3.3M",
+   "ability": "Periodically steals 5% Power & Buff duration increased by 100% (amplified Power Gain, Armor, Life Steal + Counterspell).",
+   "counters": "Void (MVP!), Human Torch (Nova Flame MVP!), Ægon, Ghost, Kate Bishop, Hercules",
+   "strategy": "Void reverses his Life Steal & shuts down buffs; Human Torch shreds him. Burst hard outside Armor phases.",
+   "threat": {
+    "rating": "4/5 - Very Hard",
+    "score": 4
+   }
+  },
+  {
+   "name": "Ex. Electro",
+   "cls": "Science",
+   "hp": "~3.3M",
+   "ability": "Every 15 seconds, Static Shock damage-reflect is massively enhanced for 5 seconds (black timer).",
+   "counters": "Namor (Max Sig!), Omega Red (Tentacles!), Falcon (Lock-On), Ægon (750+ combo), Onslaught, Quake, Archangel",
+   "strategy": "Stop hitting during the 5s enhanced Static Shock timer, or use Max-Sig Namor, Omega Red, Falcon, Onslaught, or ramped Ægon!",
+   "threat": {
+    "rating": "5/5 - Roadblock",
+    "score": 5
+   }
+  },
+  {
+   "name": "Ex. Groot",
+   "cls": "Cosmic",
+   "hp": "~3.3M",
+   "ability": "Triggers strong 3s Regeneration whenever YOU activate a Regeneration buff (incl. Willpower!), scaling stronger at low HP.",
+   "counters": "Warlock (Infection), G2099 (SP2 Spectre), Void, Ægon, Ghost, Hercules, Kushala",
+   "strategy": "Avoid Willpower/Regen triggers (watch out with Suicides!) or shut down his healing with Warlock/Void/G2099.",
+   "threat": {
+    "rating": "3/5 - Hard",
+    "score": 3
+   }
+  },
+  {
+   "name": "Ex. Guillotine",
+   "cls": "Mystic",
+   "hp": "~3.3M",
+   "ability": "Permanent Bleed at fight start dealing 25% of her Attack per second.",
+   "counters": "Colossus, Ghost (Phases Bleed into Fury!), Warlock, G2099, Kitty Pryde, Onslaught, Ægon (100+ combo), Omega Red",
+   "strategy": "Mandatory Bleed-immune or debuff-shrugging carry; watch out for her SP2 Heal Reversal!",
+   "threat": {
+    "rating": "4/5 - Very Hard",
+    "score": 4
+   }
+  },
+  {
+   "name": "Ex. Hulkbuster",
+   "cls": "Tech",
+   "hp": "~3.3M",
+   "ability": "While Blocking, reflects direct damage increasing EXPONENTIALLY with every blocked hit.",
+   "counters": "Magneto (Red — #Metal!), Medusa (Armor Shattered), Ægon, Ghost, Colossus, Corvus, Hercules",
+   "strategy": "NEVER hit into Hulkbuster's block! Only punish clean openings; Magneto (#Metal!) destroys him in 1–2 SP3s.",
+   "threat": {
+    "rating": "3/5 - Hard",
+    "score": 3
+   }
+  },
+  {
+   "name": "Ex. Juggernaut",
+   "cls": "Mystic",
+   "hp": "~3.3M",
+   "ability": "Unstoppable after specials lasts INDEFINITELY until you strike him with a Heavy Attack (or he hits you).",
+   "counters": "She-Hulk (Slow!), Silk (Slow!), Shang-Chi, Spider-Gwen, D-She-Hulk, Ægon, Stark Spidey, Human Torch",
+   "strategy": "Bring Slow to prevent Unstoppable entirely, OR bait his Heavy and counter-Heavy immediately to remove it!",
+   "threat": {
+    "rating": "4/5 - Very Hard",
+    "score": 4
+   }
+  },
+  {
+   "name": "Ex. Magneto (Classic)",
+   "cls": "Mutant",
+   "hp": "~3.3M",
+   "ability": "Starts with 1 bar of Power; #Metal champs suffer -100% Ability Accuracy & a 5s Stun when Magnetized!",
+   "counters": "Non-#Metal ONLY: Ægon, Hercules, Kate Bishop, Onslaught, Kitty Pryde, Venom, Iceman, Human Torch, Nick Fury",
+   "strategy": "NEVER use #Metal champs (Colossus/Ghost/Robots get stun-locked!). Push to SP2 or dex SP1 cleanly with non-#Metal carries.",
+   "threat": {
+    "rating": "4/5 - Very Hard",
+    "score": 4
+   }
+  },
+  {
+   "name": "Ex. Moon Knight",
+   "cls": "Skill",
+   "hp": "~3.3M",
+   "ability": "Contacting hits of his Specials apply stacking Degen (0.1%/sec, up to 4) removed only by hitting him with a Special.",
+   "counters": "Ægon, Ghost, Colossus, G2099, Kitty Pryde, Hercules, Falcon",
+   "strategy": "Avoid New Moon real-world evade phase! Dex specials cleanly; if clipped, fire a Special immediately to clear Degen.",
+   "threat": {
+    "rating": "3/5 - Hard",
+    "score": 3
+   }
+  },
+  {
+   "name": "Ex. Ms. Marvel (Inner)",
+   "cls": "Cosmic",
+   "hp": "~3.3M",
+   "ability": "100% chance to convert any Debuff into a permanent +10% Attack Fury; attacking with a Special removes 1 Fury.",
+   "counters": "Ghost (no debuffs), Ægon, Hercules, Colossus (minimal parries), Doctor Doom, Kushala",
+   "strategy": "Avoid debuff-heavy attackers and Parry spam so Fury stacks don't spiral; fire Specials periodically to trim stacks.",
+   "threat": {
+    "rating": "3/5 - Hard",
+    "score": 3
+   }
+  },
+  {
+   "name": "Ex. Rhino",
+   "cls": "Science",
+   "hp": "~3.3M",
+   "ability": "90% Physical Resistance and takes ZERO damage from Physical-based SP1 & SP2 attacks!",
+   "counters": "Onslaught (Energy/Neuroshock!), Human Torch, Kate Bishop (Coldsnap), Ægon, Colossus (SP3 spam), Vox",
+   "strategy": "Bring Energy damage, DoT (Bleed/Shock/Coldsnap/Neuroshock/Degen), or SP3-focused carries—physical SP1/SP2 deal 0!",
+   "threat": {
+    "rating": "4/5 - Very Hard",
+    "score": 4
+   }
+  },
+  {
+   "name": "Ex. Rocket Raccoon",
+   "cls": "Tech",
+   "hp": "~3.3M",
+   "ability": "Enhanced Shield & high Crit burst scaling on specials (tiny base Armor means fast kills).",
+   "counters": "Magneto (Red — #Metal!), Medusa, Ægon, Ghost, Colossus, Hercules, Corvus",
+   "strategy": "Dex SP1/SP2 cleanly—low armor lets top carries melt his 3.3M HP rapidly.",
+   "threat": {
+    "rating": "2/5 - Moderate",
+    "score": 2
+   }
+  },
+  {
+   "name": "Ex. Spider-Man (Classic)",
+   "cls": "Science",
+   "hp": "~3.3M",
+   "ability": "100% passive Evade chance disabled ONLY by Stunning him; returns to 100% whenever he uses SP2!",
+   "counters": "Venom (MVP — ignores Spider-Verse Evade!), Ægon (150+ combo True Accuracy!), Falcon, Mole Man, Nick Fury, Silk/She-Hulk",
+   "strategy": "Mandatory Evade counter! Venom makes this an easy solo; ramped Ægon ignores Evade completely.",
+   "threat": {
+    "rating": "5/5 - Roadblock",
+    "score": 5
+   }
+  },
+  {
+   "name": "Ex. Spider-Man (Miles)",
+   "cls": "Science",
+   "hp": "~3.3M",
+   "ability": "Losing all Evade charges grants Fury, Cruelty, Precision & Resistances until you activate SP1 or SP2.",
+   "counters": "Venom, Ægon, Falcon, Mole Man, Ghost, Hercules, Nick Fury",
+   "strategy": "Burn Evade charges safely with 4-hit combos or an Evade counter, then fire SP1/SP2 immediately to wipe his buff burst.",
+   "threat": {
+    "rating": "3/5 - Hard",
+    "score": 3
+   }
+  },
+  {
+   "name": "Ex. Star-Lord",
+   "cls": "Tech",
+   "hp": "~3.3M",
+   "ability": "Every 15 Blocked attacks grants a permanent +100% Attack Fury stack!",
+   "counters": "Magneto (Red — #Metal!), Medusa, Ghost (Phases!), Kitty Pryde, Ægon, Hercules",
+   "strategy": "Minimize blocking (intercept & dex specials instead) so he never stacks permanent +100% Furies.",
+   "threat": {
+    "rating": "3/5 - Hard",
+    "score": 3
+   }
+  },
+  {
+   "name": "Ex. Thor (Classic)",
+   "cls": "Cosmic",
+   "hp": "~3.3M",
+   "ability": "5% chance when struck to apply a 30s Stun timer (up to 3) that stuns you for 2s unless cleared with a Heavy Attack.",
+   "counters": "Ægon (Tenacity), Colossus (Parry-Heavy clears timer), Ghost, Kitty Pryde, Doctor Doom, Kushala, Hercules",
+   "strategy": "Land a Heavy attack whenever a Stun timer appears—natural Heavy-weavers barely notice this node.",
+   "threat": {
+    "rating": "3/5 - Hard",
+    "score": 3
+   }
+  },
+  {
+   "name": "Ex. Venompool",
+   "cls": "Cosmic",
+   "hp": "~3.3M",
+   "ability": "Copies EVERY Buff you activate AND immediately shrugs/removes ANY Debuff applied to him!",
+   "counters": "Ægon (raw crits), Spider-Man 2099, Onslaught (passive Neuroshocks), Kitty Pryde, Ghost, Nick Fury",
+   "strategy": "Avoid heavy-buff or debuff-reliant champs (even Dexterity gets copied!); passive DoT & raw crits shine.",
+   "threat": {
+    "rating": "4/5 - Very Hard",
+    "score": 4
+   }
+  },
+  {
+   "name": "Ex. Vision (Classic)",
+   "cls": "Tech",
+   "hp": "~3.3M",
+   "ability": "Dashing back drains 5% Power; dashing back at 0 Power Stuns you for 1s! Unblockable SP2!",
+   "counters": "Magneto (Red — #Metal!), Medusa, Ægon (Tenacity), Corvus, Hercules, Ghost",
+   "strategy": "Never dash back at 0 Power! Keep ~0.5+ bars in reserve before firing specials and bait SP1 strictly (SP2 is Unblockable!).",
+   "threat": {
+    "rating": "4/5 - Very Hard",
+    "score": 4
+   }
+  },
+  {
+   "name": "Ex. Wolverine (X-23)",
+   "cls": "Mutant",
+   "hp": "~3.3M",
+   "ability": "Massive enhanced Regeneration triggers frequently—standard crit attackers cannot out-damage 3.3M HP.",
+   "counters": "Void (MVP — 1-shots via Heal Reversal!), Warlock, Nimrod, Archangel (duped), G2099 (SP2 Spectre), Omega Sentinel, Leader",
+   "strategy": "Void melts her in ~140 hits via Heal Reversal; Warlock, Nimrod & G2099 shut down Regen cleanly!",
+   "threat": {
+    "rating": "4/5 - Very Hard",
+    "score": 4
+   }
+  },
+  {
+   "name": "Ex. Maestro (Final Boss)",
+   "cls": "Boss",
+   "hp": "3,386,998",
+   "ability": "Class-specific Enigmatic (Tech=Random Buffs/Regen, Mystic=Debuffs, Cosmic=Nullify on SP, Mutant=Block Drain+Armor, Skill=Reduced AAR, Science=Shrug) + Combo Shield <75% HP.",
+   "counters": "Ægon (999 combo — Skill MVP), Colossus, Ghost, G2099 (SP2 Spectre), Hercules, Kitty Pryde, Kate Bishop",
+   "strategy": "Master SP1 dex (beam 1, pause, beams 2–3)! Bait SP1 strictly; Tech carries need Heal Block or restart if big Regen procs.",
+   "threat": {
+    "rating": "4/5 - Very Hard",
+    "score": 4
+   }
+  }
+ ],
+ "suicides": {
+  "summary": {
+   "easyPathTotalFights": 17,
+   "optimal": 14,
+   "viable": 2,
+   "caution": 1,
+   "notRecommended": 0
+  },
+  "setup": [
+   {
+    "topic": "Enrage Timer Warning (CRITICAL!)",
+    "recommendedRankOrRule": "Base Attack + Synergies >= 2,000 (Masteries Do NOT Count)",
+    "whyItMatters": "Liquid Courage & Double Edge do NOT extend Enrage timers—only raw Base Attack + Attack Synergies count toward the 2,000 threshold. However, +60% Attack lets you deal far more damage before Enrage hits!"
+   },
+   {
+    "topic": "Liquid Courage & Double Edge",
+    "recommendedRankOrRule": "3/3 Each (with 3/3 Coagulate & 3/3 Willpower)",
+    "whyItMatters": "Huge DPS multiplier across 1.5M–3.3M HP fights; dramatically cuts revives for Ægon, Ghost, Colossus (+Prof X), G2099, Kitty Pryde, and Omega Red."
+   },
+   {
+    "topic": "Recoil",
+    "recommendedRankOrRule": "1/3 ONLY (Never 3/3)",
+    "whyItMatters": "5% self-damage adds up fast over 3.3M HP fights—favor SP3 loops (G2099, Magneto, Colossus), Phase-immune specials (Kitty Pryde!), or basic/heavy carries (Ægon)."
+   },
+   {
+    "topic": "Colossus + Prof X Cheat Code",
+    "recommendedRankOrRule": "Colossus + Prof X (3–4 Charges) + Omega Red + White Mags",
+    "whyItMatters": "Prof X gives +18% Poison Resist per Cerebro charge—at 3–4 charges Bleed-immune Colossus NET-HEALS continuously off Liquid Courage via Willpower!"
+   },
+   {
+    "topic": "Exploration Suicides Traps",
+    "recommendedRankOrRule": "Watch Ex. Groot (Willpower heals him!), Easy Path Magik & Ex. Venompool",
+    "whyItMatters": "Non-immune champs triggering Willpower vs. Ex. Groot heal him rapidly—use Warlock/G2099! On Magik, use Ghost (Phases Limbo) or 750+ combo Ægon."
+   }
+  ],
+  "teams": [
+   {
+    "teamName": "Ægon 999-Combo Exploration King",
+    "roster": "Ægon (Awakened MVP), Nick Fury, Quake (3 Evades), Proxima Midnight (Combo Shield), Heimdall (Cheat-Death + Regen)",
+    "whyItWorks": "Above 100 combo Ægon purifies Suicides on crits; at 750+ combo Defensive AAR shuts off Magik Limbo, Electro Static Shock, & Evades, while True Accuracy deletes OG Spider-Man & Daredevil!"
+   },
+   {
+    "teamName": "Colossus Infinite-Heal Suicides Squad",
+    "roster": "Colossus (MVP), Omega Red, Professor X (Poison Resist), Emma Frost / Archangel, White Magneto (Passive Stun prefight!)",
+    "whyItWorks": "Ramp Prof X to 3–4 charges so Colossus net-heals from Liquid Courage via Willpower; White Mags prefight gives unlimited Passive Parry-Heavies ignoring Limber (3–7 revives/path)!"
+   },
+   {
+    "teamName": "Ghost + Kitty Pryde Zero-Recoil Phase Squad",
+    "roster": "Ghost, Wasp, Hood, Kitty Pryde (Phases Recoil & Blue Cyclops!), Heimdall / Void (X-23 & Strange)",
+    "whyItWorks": "Ghost turns Abomination Poison, Guillotine Bleed & Suicides into Furies and Phases Magik Limbo; Kitty takes ZERO Recoil while Phased and trivializes Ex. Blue Cyclops!"
+   }
+  ]
+ },
+ "related": [
+  {
+   "id": "vol-1-may-2021-7-o-canada",
+   "name": "O Canada",
+   "roster": "4-Star #Canadian Champions only",
+   "bestTeam": "4* Guardian (MVP), Sasquatch, Sabretooth, Old Man Logan, Weapon X / Squirrel Girl",
+   "difficulty": "4/5 - Very Hard",
+   "verdict": "Viable (Alt Team / Partial)"
+  },
+  {
+   "id": "vol-1-may-2021-8-inhuman-stamina",
+   "name": "Inhuman Stamina",
+   "roster": "4-Star #Inhuman Champions only (Black Bolt, Kamala, Karnak, Medusa, Quake, Vox)",
+   "bestTeam": "4* Medusa, 4* Vox (Modern MVP), 4* Quake, 4* Black Bolt, 4* Karnak",
+   "difficulty": "4/5 - Very Hard",
+   "verdict": "Optimal (Keep ON)"
+  },
+  {
+   "id": "vol-1-may-2021-9-dance-off",
+   "name": "Dance Off",
+   "roster": "4-Star Star-Lord only",
+   "bestTeam": "4* Star-Lord solo (high sig)",
+   "difficulty": "4/5 - Very Hard",
+   "verdict": "Not Recommended (Turn OFF)"
+  }
+ ]
+}
