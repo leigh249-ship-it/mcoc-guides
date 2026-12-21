@@ -2,12 +2,13 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { SPECIAL_QUESTS } from '../../data/specialQuests';
+import { dataGuides } from '../../data/specialGuides';
 
 const guides = await getCollection('everest');
 const known = new Set(SPECIAL_QUESTS.map((q) => q.id));
 const sections = SPECIAL_QUESTS.map((q) => ({
   ...q,
-  count: guides.filter((g) => g.data.category === q.id).length,
+  count: guides.filter((g) => g.data.category === q.id).length + dataGuides.filter((g) => g.category === q.id).length,
 }));
 const other = guides.filter((g) => !g.data.category || !known.has(g.data.category))
   .sort((a, b) => a.data.title.localeCompare(b.data.title));
@@ -21,7 +22,7 @@ const other = guides.filter((g) => !g.data.category || !known.has(g.data.categor
         <h1 class="text-3xl font-bold mt-1">Special Quests</h1>
         <p class="text-sm text-zinc-400 mt-1">Pick a quest for its guides, revive estimates, restrictions and boss breakdowns.</p>
       </div>
-      <span class="text-sm text-zinc-400">{guides.length} guides published</span>
+      <span class="text-sm text-zinc-400">{guides.length + dataGuides.length} guides published</span>
     </header>
 
     <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">

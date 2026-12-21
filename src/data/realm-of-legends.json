@@ -1,0 +1,662 @@
+{
+ "title": "Realm of Legends",
+ "subtitle": "Beyond Hope",
+ "energyPerTile": 1,
+ "totalFights": 11,
+ "totalEnergyFullClear": 22,
+ "globalMechanics": [
+  {
+   "rule": "No Special 3 Attacks",
+   "details": "None of the 11 Realm of Legends defenders have their SP3 unlocked. You can safely push defenders to 3 bars of power without worrying about instant-KO SP3s (baiting SP1/SP2 is optional except where noted)."
+  },
+  {
+   "rule": "Zero Global or Local Nodes",
+   "details": "There are no global, local, or linked buff nodes—only massively inflated health pools (~540K–575K HP) and high base attack ratings."
+  },
+  {
+   "rule": "Outdated Pre-12.0 Champion Kits",
+   "details": "All 11 defenders use legacy versions of their kits (e.g., Winter Soldier lacks his modern ammo cycling; Juggernaut does not start Unstoppable and can be Parry-stunned while Unstoppable; Storm has no Shock; Wolverine's massive Regen is NOT tied to his power bar; Black Bolt takes self-recoil damage on SP2)."
+  },
+  {
+   "rule": "No Enrage Timer or Damage Cap",
+   "details": "Unlike Labyrinth of Legends or Abyss of Legends, there is no Enrage timer, no Skirmish charge limit, and no per-hit damage cap—making RoL the premier damage-testing sandbox and Health Potion farm."
+  },
+  {
+   "rule": "1 Energy Per Tile",
+   "details": "Each step costs 1 Energy (2 Energy to reach Winter Soldier; 22 Energy for a full 11-fight clear)."
+  }
+ ],
+ "completionRewards": [
+  {
+   "item": "4-Star Cyclops (New Xavier School)",
+   "quantity": 1,
+   "notes": "Exclusive Realm of Legends trophy champion"
+  },
+  {
+   "item": "4-Star Rhino",
+   "quantity": 1,
+   "notes": "Exclusive Realm of Legends trophy champion"
+  },
+  {
+   "item": "4-Star Ronan",
+   "quantity": 1,
+   "notes": "Exclusive Realm of Legends trophy champion (classic cheese stun-locker when awakened)"
+  },
+  {
+   "item": "Tier 4 Basic Catalyst",
+   "quantity": 3,
+   "notes": "One-time completion reward"
+  },
+  {
+   "item": "Tier 1 Alpha Catalyst",
+   "quantity": 1,
+   "notes": "One-time completion reward"
+  },
+  {
+   "item": "Gold",
+   "quantity": 10000,
+   "notes": "One-time completion reward"
+  },
+  {
+   "item": "XP",
+   "quantity": 1000,
+   "notes": "One-time completion reward"
+  }
+ ],
+ "teamBlueprint": [
+  {
+   "slot": "1. Main Path Carry (High DPS / Ramp)",
+   "role": "Clears 9 of the 11 fights quickly (Winter Soldier through Hulk, minus Wolverine and optionally Scarlet Witch).",
+   "topPicks": "Hercules, Cosmic Ghost Rider, Ægon, Guillotine 2099, Kitty Pryde, Onslaught, Serpent, Kate Bishop, Ghost, Archangel (for non-immunes), Star-Lord (budget)"
+  },
+  {
+   "slot": "2. Dedicated Wolverine Counter (Mandatory)",
+   "role": "Stops, reverses, or out-damages Wolverine's massive stacking Regeneration (up to ~30K HP/tick when crit).",
+   "topPicks": "Warlock, Void, Archangel, Guillotine 2099, Guillotine (classic), Mr. Fantastic, Human Torch, Nimrod, Leader, Count Nefaria, Magneto (Red), Apocalypse, Omega Sentinel"
+  },
+  {
+   "slot": "3. Poison-Immune / Scarlet Witch Counter",
+   "role": "Safely handles Scarlet Witch's Veil of Fortune (random Poison, Heal Block, Weakness, Power Drain on crits).",
+   "topPicks": "Warlock, Guillotine 2099, Hercules (high sig/burst), Ghost, Crossbones (no crits!), Hyperion, Medusa, Hulkling, King Groot, She-Hulk, Mister Sinister"
+  },
+  {
+   "slot": "4. Juggernaut / Unstoppable Counter (Optional)",
+   "role": "Shuts down Juggernaut's post-special Unstoppable or Rhino's Unstoppable dash if not using a general carry.",
+   "topPicks": "She-Hulk, Shang-Chi, Spider-Gwen, Silk, Deathless She-Hulk, Clair Voyant, Doom, Rintrah"
+  },
+  {
+   "slot": "5. Synergy / Backup Slot",
+   "role": "Boosts your main carry (e.g., Heimdall cheat-death, White Magneto prefight, Nick Fury +20% attack, Apoc/Wasp/Odin synergies).",
+   "topPicks": "Heimdall, Nick Fury, Odin (prefights), Wasp (for Ghost), Apocalypse (Horseman), Mr. Fantastic (prefights)"
+  }
+ ],
+ "masteries": [
+  {
+   "mastery": "Parry & Stupefy",
+   "rank": "3/3 Parry, 3/3 Stupefy",
+   "reason": "All 11 RoL defenders (even Unstoppable Juggernaut) can be Parry-stunned cleanly."
+  },
+  {
+   "mastery": "Dexterity",
+   "rank": "1/3",
+   "reason": "Essential for dodging Storm's deadly SP2, Scarlet Witch's specials, and Hulk's SP1/SP2."
+  },
+  {
+   "mastery": "Despair",
+   "rank": "3/3 (Highly Recommended)",
+   "reason": "Reduces defender healing by 15% per debuff—critical if out-damaging Wolverine with debuff-heavy champs."
+  },
+  {
+   "mastery": "Willpower & Recovery",
+   "rank": "3/3 Willpower, 3/3 Recovery",
+   "reason": "Free healing from Winter Soldier/Black Panther Bleeds and Scarlet Witch's Weakness/Armor Break/Poison procs."
+  },
+  {
+   "mastery": "Block Proficiency & Perfect Block",
+   "rank": "4/4 Block Proficiency",
+   "reason": "Cuts chip damage over long fights for lower-tier 3*/4* progression rosters."
+  },
+  {
+   "mastery": "Mystic Dispersion (Optional)",
+   "rank": "3/5 to 5/5",
+   "reason": "Great if using classic Guillotine SP2 Heal Reversal or Mystic carries against Juggernaut/Scarlet Witch."
+  }
+ ],
+ "fights": [
+  {
+   "fightNumber": 1,
+   "defender": "Winter Soldier",
+   "class": "Skill",
+   "approxHp": "~545,000",
+   "approxPi": "~94,070",
+   "energyToReach": 2,
+   "outdatedKitQuirks": "Legacy pre-rework kit: does NOT cycle special ammo types (Incinerate/Hollow Point). Has a 7% chance to Stun on attacks, 11% Fury proc, Bleed on SP1/SP2, and Signature EMP Upgrade (15% chance on Crits to Power Drain 25%). No SP3.",
+   "keyHazards": "SP1 gunfire (easy to dex once practiced; deals Bleed if clipped); SP2 deals heavy Bleed if unblocked/clipped. Widely used as MCOC's #1 testing dummy and Level 3 Health Potion farm.",
+   "difficulty": {
+    "score": 1,
+    "label": "Easy",
+    "rating": "1/5 - Easy"
+   },
+   "standard": {
+    "primaryChamps": "Any Main Carry (Hercules, CGR, Ægon, Guillotine 2099, Kitty Pryde, Ghost, Onslaught, Kate Bishop, Archangel)",
+    "backupChamps": "Star-Lord, Hyperion, Shang-Chi, Serpent, Scorpion",
+    "strategy": "Ideal warm-up and ramp fight. Ramp Ægon's combo, build Guillotine 2099 to 100 hits (finish with SP3), or build Hercules's Feats of Strength. Bait SP1 (easy 2-step dex) or push safely to SP2 (single dash-back dex)."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "teams": "Ghost, Corvus Glaive, Guillotine 2099, Kitty Pryde, Omega Red, Hercules, Ægon, Colossus, Warlock",
+    "strategy": "Fastest way to melt Winter Soldier (especially for Level 3 Health Potion farming). Double-immunes (G2099, Warlock, Ultron) and Ghost/Kitty/Corvus clear him in 25–45 seconds with +60% attack.",
+    "hazards": "None—just avoid unnecessary SP1/SP2 spam on non-immune ramp champs."
+   }
+  },
+  {
+   "fightNumber": 2,
+   "defender": "Captain Marvel (Classic)",
+   "class": "Cosmic",
+   "approxHp": "~550,000",
+   "approxPi": "~55,840",
+   "energyToReach": 4,
+   "outdatedKitQuirks": "Legacy kit: Poison-immune; gains Fury buffs and increased Attack as her Power Meter fills (Energy Absorption sig). Does NOT have Binary Ignition or Indestructible (that is Captain Marvel Movie). No SP3.",
+   "keyHazards": "High attack scaling when sitting at 2–3 bars of power; fast recovery after SP2 (don't dash in late or she will counter-intercept you).",
+   "difficulty": {
+    "score": 1,
+    "label": "Easy",
+    "rating": "1/5 - Easy"
+   },
+   "standard": {
+    "primaryChamps": "Any Main Carry (Hercules, CGR, Guillotine 2099, Ægon, Ghost, Kitty Pryde, Doctor Doom, Kushala, Onslaught)",
+    "backupChamps": "Longshot, Symbiote Supreme, Claire Voyant, Archangel (note: Poison-immune, Bleeds still work)",
+    "strategy": "Straightforward punching bag—second stop in Potion Farming loops. Bait SP1 (single clean dash back) to keep her Energy Absorption attack bonus low. Note she is Poison-immune, so Archangel cannot land Neurotoxins."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "teams": "Ghost, Corvus Glaive, Guillotine 2099, Kitty Pryde, Omega Red, Hercules, Ægon, Warlock",
+    "strategy": "Zero Suicides hazards; +60% attack speeds up both full clears and WS -> CM potion farming loops. Finish with G2099 SP3 if carrying combo forward.",
+    "hazards": "None (Poison immunity only affects Poison attackers, not your Suicides)."
+   }
+  },
+  {
+   "fightNumber": 3,
+   "defender": "Juggernaut",
+   "class": "Mystic",
+   "approxHp": "~570,000",
+   "approxPi": "~61,150",
+   "energyToReach": 6,
+   "outdatedKitQuirks": "Legacy pre-buff kit: does NOT start the fight Unstoppable and has NO Gem of Cyttorak / stagger-reversal mechanics. Only goes Unstoppable briefly after activating SP1/SP2—AND crucially CAN BE PARRY-STUNNED while Unstoppable! No SP3.",
+   "keyHazards": "Corner pressure when Unstoppable activates after specials; high block chip on lower-star rosters if pinned against the wall.",
+   "difficulty": {
+    "score": 2,
+    "label": "Moderate",
+    "rating": "2/5 - Moderate"
+   },
+   "standard": {
+    "primaryChamps": "She-Hulk, Silk, Shang-Chi, Spider-Gwen, Deathless She-Hulk, Hercules, Human Torch, Scorpion",
+    "backupChamps": "Guillotine 2099, Ægon, Archangel, Ghost, Cap IW, Quake",
+    "strategy": "Keep him away from your back wall—if pinned, launch SP3 to reset spacing. Slow champs (She-Hulk, Silk, Shang-Chi, Spider-Gwen) completely disable his Unstoppable; otherwise simply Parry-stun him through Unstoppable or back off for 3 seconds until it expires."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "teams": "Ghost, Kitty Pryde, Guillotine 2099, Ægon, Omega Red, She-Hulk (SP3/Heavy), Deathless She-Hulk, Warlock",
+    "strategy": "No special Suicides hazards. Slow carries like She-Hulk/Deathless She-Hulk are Poison-immune (stick to Heavy/SP3 to dodge Recoil); Ghost & Kitty shred him quickly.",
+    "hazards": "Watch Recoil chip if repeatedly throwing SP1/SP2 while backed into the corner."
+   }
+  },
+  {
+   "fightNumber": 4,
+   "defender": "Rhino",
+   "class": "Science",
+   "approxHp": "~575,000",
+   "approxPi": "~55,000+",
+   "energyToReach": 8,
+   "outdatedKitQuirks": "Legacy kit: high Physical Resistance & Armor; has a chance to go Unstoppable/Unblockable ONLY when dashing forward (scales down vs. #Large/#XL champs). Easy-to-dex SP1 and SP2, though his Heavy attack has surprising forward reach. No SP3.",
+   "keyHazards": "Never try to intercept his forward dash (risk of Unblockable/Unstoppable clip); high Physical Resistance drags out pure physical non-crit attackers.",
+   "difficulty": {
+    "score": 2,
+    "label": "Moderate",
+    "rating": "2/5 - Moderate"
+   },
+   "standard": {
+    "primaryChamps": "Nick Fury, Kate Bishop, Kingpin, Shang-Chi, Ægon, Hercules, Guillotine 2099, Archangel, Kitty Pryde",
+    "backupChamps": "She-Hulk (Slow), Corvus Glaive, Cosmic Ghost Rider, Onslaught, Baron Zemo",
+    "strategy": "Play strictly Parry-Combo rather than dash-intercepting so his Unstoppable/Unblockable dash never clips you. Bleed, Energy/DoT, Armor Break, or Slow champions slice straight through his Physical Resistance."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "teams": "Ghost, Kitty Pryde, Guillotine 2099, Ægon, Kingpin, Omega Red, Corvus Glaive, Warlock",
+    "strategy": "Strong with Suicides—+60% attack easily powers through Rhino's Physical Resistance. Kingpin shrugs Suicides into instant Rage + Willpower heals; Ghost phases cleanly.",
+    "hazards": "Avoid dashing into Rhino's Unblockable dash if running low HP from Recoil."
+   }
+  },
+  {
+   "fightNumber": 5,
+   "defender": "Storm (Classic)",
+   "class": "Mutant",
+   "approxHp": "~555,000",
+   "approxPi": "~55,000+",
+   "energyToReach": 10,
+   "outdatedKitQuirks": "Legacy pre-buff kit: does NOT inflict Shock debuffs or Prowess stacks. Her Signature scales Special Attack damage massively based on how much Power YOU currently hold, and both specials can Stun. No SP3.",
+   "keyHazards": "Lethal SP2 (instant KO on lower-star/lower-HP attackers if you miss the dex timing, especially while holding 2–3 bars of power!).",
+   "difficulty": {
+    "score": 2,
+    "label": "Moderate",
+    "rating": "2/5 - Moderate"
+   },
+   "standard": {
+    "primaryChamps": "Nimrod, Ghost, Warlock, Bastion, Guillotine 2099, Hercules, Archangel, Human Torch, Fantman",
+    "backupChamps": "Ægon, Kitty Pryde, Cosmic Ghost Rider, Stark Spidey, Ultron",
+    "strategy": "Easy fight as long as you respect her specials: bait SP1 (two quick dashes back) or practice her SP2 delay dex. Keep your own power bar low before baiting her specials so her sig doesn't turn a clipped SP2 into an instant KO. Tech counters (Nimrod/Bastion/Warlock) destroy her."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "teams": "Nimrod, Bastion, Ghost, Warlock, Guillotine 2099, Ultron, Omega Red, Kitty Pryde, Ægon",
+    "strategy": "Elite Suicides matchup—#Robot Techs (Nimrod, Bastion, Warlock, G2099, Ultron) have class advantage + double immunity and delete her fast.",
+    "hazards": "Don't hold full power while baiting SP2, and don't let Recoil drop you into block-KO range."
+   }
+  },
+  {
+   "fightNumber": 6,
+   "defender": "Vision (Classic)",
+   "class": "Tech",
+   "approxHp": "~540,000",
+   "approxPi": "~55,000+",
+   "energyToReach": 12,
+   "outdatedKitQuirks": "Legacy kit: Double-immune to Bleed & Poison (#Robot) with passive Synthesis Power Gain. Uniquely in RoL, his SP1 and SP2 deal ZERO damage through block if you block them (just watch Power Burn if unblocked!). No SP3.",
+   "keyHazards": "Bleed & Poison immunity shuts down Archangel and pure Bleed/Poison carries; passive Synthesis Power Gain can push him to SP2 quickly.",
+   "difficulty": {
+    "score": 1,
+    "label": "Easy",
+    "rating": "1/5 - Easy"
+   },
+   "standard": {
+    "primaryChamps": "Magneto (Red — #Metal MVP), Medusa (Armor Shattered MVP), Hercules, Corvus Glaive, Cosmic Ghost Rider, Hulkling, Guillotine 2099",
+    "backupChamps": "Hyperion, Serpent, Ghost, Kitty Pryde, Ægon, Stark Spidey (double Shock vs. Robot)",
+    "strategy": "Easiest mid-quest breather if you bring a non-Bleed/Poison hitter. Magneto (#Metal SP3 nuke) and Medusa (Armor Shattered shuts down Synthesis Power Gain completely) trivialize him. Blocking his SP1/SP2 is completely safe if you mistime a dex."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "teams": "Corvus Glaive, Medusa, Magneto (Red — SP3 nuke), Ghost, Guillotine 2099, Warlock, Hulkling, Ægon",
+    "strategy": "Free Suicides melt—Magneto SP3 ignores Recoil, Corvus gains a Tech charge & bursts fast, and Medusa/Hulkling ignore Poison.",
+    "hazards": "None (double immunity only blocks Bleed/Poison damage, not your Suicides)."
+   }
+  },
+  {
+   "fightNumber": 7,
+   "defender": "Black Panther (Classic)",
+   "class": "Skill",
+   "approxHp": "~550,000",
+   "approxPi": "~55,070",
+   "energyToReach": 14,
+   "outdatedKitQuirks": "Legacy pre-buff kit: NO Panther's Might, NO Reflective Armor, NO Intercept-crit scaling. Strictly a straightforward melee defender who stacks heavy Bleeds if he hits you (and triggers Cruelty/Bleed on specials). No SP3.",
+   "keyHazards": "Getting clipped applies heavy stacking Bleeds that can quickly drain non-Bleed-immune champs.",
+   "difficulty": {
+    "score": 1,
+    "label": "Easy",
+    "rating": "1/5 - Easy"
+   },
+   "standard": {
+    "primaryChamps": "Any Main Carry (Kitty Pryde, Onslaught, Archangel, Colossus, Apoc, Hercules, Guillotine 2099, Ghost, Ægon)",
+    "backupChamps": "Warlock, Ultron, Omega Red, Magneto (Red), Mister Sinister",
+    "strategy": "Pure breather fight right before the Scarlet Witch / Wolverine gauntlet. Bait SP1 (simple single dash back) and Parry-Combo cleanly; Bleed-immune Mutants (Colossus, Onslaught, Apoc, Omega Red) have zero risk."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "teams": "Omega Red, Colossus, Kitty Pryde, Ghost, Guillotine 2099, Warlock, Ultron, Ægon, Onslaught",
+    "strategy": "Complete punching bag under Suicides—especially for Bleed-immune Mutants & #Robots.",
+    "hazards": "None."
+   }
+  },
+  {
+   "fightNumber": 8,
+   "defender": "Scarlet Witch (Classic)",
+   "class": "Mystic",
+   "approxHp": "~550,000",
+   "approxPi": "~85,800",
+   "energyToReach": 16,
+   "outdatedKitQuirks": "Legacy pre-12.0 Veil of Fortune! Every Critical Hit (by EITHER champion!) has a high chance to trigger random Buffs on her (Fury, Cruelty, Power Lock, massive Regeneration!) or random Debuffs on YOU (Poison, Heal Block, Weakness, Power Drain, Stun). No SP3.",
+   "keyHazards": "Second hardest fight in RoL: landing Crits inflicts unpredictable Poison + Heal Block combos (deadly under Suicides!) and can occasionally proc massive Regeneration on her if unlucky.",
+   "difficulty": {
+    "score": 3,
+    "label": "Hard",
+    "rating": "3/5 - Hard"
+   },
+   "standard": {
+    "primaryChamps": "Crossbones (Zero Crits = Zero Veil procs!), Guillotine 2099 (Guaranteed non-crits / double immune), Warlock, Hulkling, Medusa, King Groot, She-Hulk",
+    "backupChamps": "Hercules, Ghost, Captain Marvel (Movie), Mister Sinister, Human Torch, Void, Guardian (no crits!)",
+    "strategy": "Bring either a non-critting champion (Crossbones, Guardian, Guillotine 2099, Silk/sparingly) so Veil of Fortune NEVER triggers, OR a Poison-immune / shrug champ (Warlock, Hulkling, Medusa, King Groot, She-Hulk, Ghost) to ignore her Poisons. Bait SP1 cleanly."
+   },
+   "suicides": {
+    "verdict": "Caution (Heal Block / Poison)",
+    "verdictKey": "caution",
+    "teams": "Guillotine 2099 (MVP — Double Immune + No Crits), Warlock (Double Immune), Crossbones (Shrugs + No Crits), Ultron, Hulkling, Medusa, Ghost, King Groot",
+    "strategy": "CRITICAL SUICIDES TRAP: If a non-Poison-immune champ crits Scarlet Witch and triggers Heal Block, Willpower shuts off while Liquid Courage + her Poison melt you instantly! Use Double-Immune #Robots (G2099, Warlock, Ultron) or Poison-immunes (Medusa, Hulkling, She-Hulk) or Crossbones.",
+    "hazards": "Veil of Fortune Heal Block shuts off Willpower healing while Liquid Courage + random Poisons drain HP rapidly!"
+   }
+  },
+  {
+   "fightNumber": 9,
+   "defender": "Wolverine",
+   "class": "Mutant",
+   "approxHp": "~550,000",
+   "approxPi": "~55,000+",
+   "energyToReach": 18,
+   "outdatedKitQuirks": "TRUE BOSS OF REALM OF LEGENDS! Legacy pre-nerf Cellular Regeneration is NOT tied to his power bar: he triggers stacking massive Regeneration buffs (up to ~15,000–30,000+ HP per tick!) whenever struck—especially on Critical Hits! No SP3.",
+   "keyHazards": "Standard crit-based attackers without Heal Block, Heal Reversal, Petrify, or massive AAR will literally heal him back to 100% HP forever. You MUST bring a dedicated Wolverine counter.",
+   "difficulty": {
+    "score": 5,
+    "label": "Roadblock",
+    "rating": "5/5 - Roadblock"
+   },
+   "standard": {
+    "primaryChamps": "Warlock (Infection), Void (Petrify Reversal), Archangel (Neurotoxin AAR + Heal Block), Guillotine 2099 (SP2 Spectre), Guillotine Classic (SP2 Reversal), Nimrod, Mr. Fantastic, Leader",
+    "backupChamps": "Human Torch (Nova Flame/Despair), Count Nefaria, Magneto (Red), Omega Sentinel, Apocalypse, Ghost (w/ Hood/Despair), Ægon (500+ combo + Despair), Star-Lord (400+ combo)",
+    "strategy": "DO NOT try to brute-force with random crit champs. Use Heal Reversal (Void 2x Fear of the Void + Petrify, Guillotine SP2 Soul Reversal, Leader, Count Nefaria, Mr. Fantastic 3x Petrify + Despair) to watch him melt himself in 20–45 seconds, OR permanent Heal Block/AAR (Warlock Infection, Archangel 3+ Neurotoxins, Guillotine 2099 SP2 Spectre, Nimrod/Omega Sentinel)."
+   },
+   "suicides": {
+    "verdict": "Viable (Watch Recoil)",
+    "verdictKey": "viable",
+    "teams": "Warlock (MVP — Double Immune + Infection), Guillotine 2099 (Double Immune + SP2 Spectre), Nimrod (Double Immune), Omega Sentinel (Double Immune), Void (use SP1/SP3 cautiously), Ægon (500+ combo)",
+    "strategy": "Double-immune Techs (Warlock, Guillotine 2099, Nimrod, Omega Sentinel) trivialize Wolverine even with full Suicides ON! If using Void, Guillotine Classic, or Mr. Fantastic, watch SP1/SP2 Recoil carefully (or turn Suicides off if using a low-star budget counter).",
+    "hazards": "Spamming SP1/SP2 on non-immune counters (Void, Mr. Fantastic, classic Guillotine) causes heavy Recoil chip if the fight drags out."
+   }
+  },
+  {
+   "fightNumber": 10,
+   "defender": "Black Bolt",
+   "class": "Cosmic",
+   "approxHp": "~560,000",
+   "approxPi": "~55,000+",
+   "energyToReach": 20,
+   "outdatedKitQuirks": "Legacy kit: Poison-immune; his SP1 has a chance to Stun; AND UNIQUELY his SP2 deals ~5% (~13,000–27,000+) RECOIL SELF-DAMAGE to himself every time he uses it! No SP3.",
+   "keyHazards": "Easy victory lap after Wolverine—just don't eat a blocked/unblocked SP1 Stun combo.",
+   "difficulty": {
+    "score": 1,
+    "label": "Easy",
+    "rating": "1/5 - Easy"
+   },
+   "standard": {
+    "primaryChamps": "Any Main Carry (Hercules, CGR, Ægon, Guillotine 2099, Ghost, Kitty Pryde, Doctor Doom, Kushala, Onslaught)",
+    "backupChamps": "Any healthy surviving champion (even low-damage champs can bait SP2 repeatedly so he KOs himself!)",
+    "strategy": "Victory lap! Push Black Bolt to SP2 and dex it cleanly (single dash back as he fires the beam)—he hurts himself massively every time he launches SP2. Note he is Poison-immune."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "teams": "Any Suicides Carry (Ghost, Corvus, G2099, Kitty, Ægon, Hercules, Warlock, Omega Red)",
+    "strategy": "Free speed-clear—push to SP2 so his own self-damage stacks on top of your +60% Suicides attack.",
+    "hazards": "None."
+   }
+  },
+  {
+   "fightNumber": 11,
+   "defender": "Hulk (Classic) — Final Boss",
+   "class": "Science",
+   "approxHp": "~575,000",
+   "approxPi": "~55,000+",
+   "energyToReach": 22,
+   "outdatedKitQuirks": "Legacy pre-buff kit: Poison-immune; gains massive Passive Fury / Attack scaling as his health drops (Rage below 25% HP hits brutally hard even through block!), and both SP1 and SP2 can Stun. No SP3.",
+   "keyHazards": "Below 25% HP his attack spikes enormously—blocking combos or getting clipped by SP2 will delete 3*/4*/5* champs instantly. Never get sloppy on the final 20%!",
+   "difficulty": {
+    "score": 2,
+    "label": "Moderate",
+    "rating": "2/5 - Moderate"
+   },
+   "standard": {
+    "primaryChamps": "Any Main Carry (Nick Fury, Kate Bishop, Kingpin, Shang-Chi, Hercules, Ægon, Guillotine 2099, Ghost, Kitty Pryde)",
+    "backupChamps": "Any surviving team member (clean SP1/SP2 dexes finish him cleanly)",
+    "strategy": "Play clean Parry-Combo and bait SP1 (easy 1-step dex) all fight—do NOT block full combos below 25% HP when his low-HP Fury spikes. Save a big SP2/SP3 burst to close out his last 25% quickly and claim your 4-Star Cyclops, Rhino, and Ronan!"
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "teams": "Ghost, Kitty Pryde, Guillotine 2099, Ægon, Kingpin, Corvus Glaive, Warlock, Omega Red",
+    "strategy": "Suicides +60% attack lets you burst right through Hulk's dangerous final 25% HP window before he gets a chance to clip you.",
+    "hazards": "Don't enter the final 25% HP phase at low health from Recoil—one clipped hit or heavy block damage can KO you."
+   }
+  }
+ ],
+ "wolverineCounters": [
+  {
+   "champion": "Warlock",
+   "class": "Tech",
+   "counterType": "Heal Block / Anti-Regen",
+   "minStarViable": "3-Star+",
+   "suicidesFriendly": true,
+   "rotation": "Build 20 Techno-Virus charges (Parry-combo + SP1) to trigger Infection—completely shuts down ALL Regeneration passively with zero RNG and drains his power while healing is blocked. Also double-immune for Scarlet Witch!"
+  },
+  {
+   "champion": "Void",
+   "class": "Science",
+   "counterType": "Heal Reversal",
+   "minStarViable": "3-Star+ (Awakened ideal, works unawakened w/ Despair)",
+   "suicidesFriendly": false,
+   "rotation": "Simply play Parry-Combo and spam SP1 until 2 Petrifies + Fear of the Void are active (>100% Regen Reduction). Every time Wolverine triggers Regen, he MELTS himself for 15K–30K/tick!"
+  },
+  {
+   "champion": "Archangel",
+   "class": "Mutant",
+   "counterType": "Ability Accuracy Reduction",
+   "minStarViable": "3-Star+ (Awakened required!)",
+   "suicidesFriendly": false,
+   "rotation": "Parry-Heavy spam to stack 3–4 Neurotoxins. Awakened Archangel reduces Ability Accuracy & completely blocks healing at 3+ Neurotoxins—Wolverine dies in under 45 seconds (works even as a 3*!)."
+  },
+  {
+   "champion": "Guillotine 2099",
+   "class": "Tech",
+   "counterType": "Heal Block / Anti-Regen",
+   "minStarViable": "3-Star+",
+   "suicidesFriendly": true,
+   "rotation": "Enter at 100 combo from Black Panther (SP3 finish) and launch SP2 to inflict Spectre (reverses/blocks healing) while her non-crit degens/digisoul never spike his crit-triggered Regen! Also solos Scarlet Witch."
+  },
+  {
+   "champion": "Guillotine (Classic)",
+   "class": "Mystic",
+   "counterType": "Heal Reversal",
+   "minStarViable": "2-Star / 3-Star+ (Classic budget cheese)",
+   "suicidesFriendly": false,
+   "rotation": "The original RoL cheese! Build 2+ Souls quickly, reach SP2 before Souls expire, and land SP2 (Phantasm reverses healing). Hit aggressively—if Wolverine procs 2+ Regens during SP2, he deletes himself in seconds (restart if RNG whiffs)."
+  },
+  {
+   "champion": "Mr. Fantastic",
+   "class": "Science",
+   "counterType": "Petrify / Regen Reduction",
+   "minStarViable": "3-Star+ (MVP for Teams Aplenty)",
+   "suicidesFriendly": false,
+   "rotation": "Apply Petrify pre-fight + launch SP2 to stack 3 Petrify debuffs, then keep refreshing them with Heavy attacks. With 3/3 Despair or stacked Petrifies, Wolverine reverses his own massive Regen!"
+  },
+  {
+   "champion": "The Leader",
+   "class": "Science",
+   "counterType": "Heal Reversal",
+   "minStarViable": "5-Star / 6-Star / 7-Star",
+   "suicidesFriendly": false,
+   "rotation": "Build Green Door / Specter debuffs and let Wolverine trigger Regeneration—The Leader reverses all healing straight into massive green burst damage effortlessly."
+  },
+  {
+   "champion": "Count Nefaria",
+   "class": "Science",
+   "counterType": "Petrify / Regen Reduction",
+   "minStarViable": "5-Star / 6-Star / 7-Star",
+   "suicidesFriendly": false,
+   "rotation": "Steals and reduces Wolverine's Regeneration potency while building Ionic Charges—turns Wolverine's healing into free healing and huge damage for Nefaria."
+  },
+  {
+   "champion": "Human Torch",
+   "class": "Science",
+   "counterType": "Petrify / Regen Reduction",
+   "minStarViable": "4-Star+",
+   "suicidesFriendly": false,
+   "rotation": "Activate Pre-Fight (Nova Flame) + run 3/3 Despair; stack 7+ Nova Flames/Incinerates to completely shut down Wolverine's healing and melt him rapidly."
+  },
+  {
+   "champion": "Nimrod / Omega Sentinel",
+   "class": "Tech",
+   "counterType": "Heal Block / Anti-Regen",
+   "minStarViable": "3-Star+",
+   "suicidesFriendly": true,
+   "rotation": "Double-immune #Robots with class advantage. Omega Sentinel places easy Heal Blocks via SP1/Mediums; Nimrod deletes Mutant Regen buffs into huge Shock bursts via Protocol Eradicate + SP2."
+  },
+  {
+   "champion": "Magneto (Red) / Apocalypse",
+   "class": "Mutant",
+   "counterType": "Ability Accuracy Reduction",
+   "minStarViable": "4-Star+",
+   "suicidesFriendly": true,
+   "rotation": "Wolverine is #Metal! Magneto shuts down 70% of his Regen triggers and one-shots him with a 40+ Prowess SP3 nuke. Apocalypse (w/ 4 Genetic Code + Despair) stacks Concussion/Debuffs to curb healing and bursts through."
+  },
+  {
+   "champion": "Ægon / Star-Lord (High Sig)",
+   "class": "Skill / Tech",
+   "counterType": "Raw Out-Damage / Despair",
+   "minStarViable": "3-Star+ (High Sig required)",
+   "suicidesFriendly": true,
+   "rotation": "Ramp to 500–999 combo (Ægon) or 400+ combo (Star-Lord) on prior fights. At 500+ combo Ægon's Defensive AAR + Despair + Heavy Fury chains overpower Wolverine's Regen cleanly."
+  }
+ ],
+ "suicidesGuide": {
+  "summary": {
+   "totalFights": 11,
+   "optimal": 9,
+   "viable": 1,
+   "caution": 1
+  },
+  "masterySetup": [
+   {
+    "topic": "Liquid Courage",
+    "recommendedRankOrRule": "3/3 (Max)",
+    "whyItMatters": "Permanent +30% Attack; speeds up all 11 fights and dramatically cuts Winter Soldier / Captain Marvel potion-farming times."
+   },
+   {
+    "topic": "Double Edge",
+    "recommendedRankOrRule": "3/3 (Max)",
+    "whyItMatters": "Permanent +30% Attack; Bleed ends after 16 seconds and heals Bleed-susceptible champs via Willpower + Coagulate."
+   },
+   {
+    "topic": "Recoil",
+    "recommendedRankOrRule": "1/3 ONLY (Never 3/3)",
+    "whyItMatters": "Since RoL defenders have NO SP3 and NO timers, you can spam basic combos or SP3 rotations (zero Recoil!) cleanly across the entire quest."
+   },
+   {
+    "topic": "Willpower & Recovery",
+    "recommendedRankOrRule": "3/3 Willpower, 3/3 Recovery",
+    "whyItMatters": "Turns Double Edge/Liquid Courage into free healing on 9 of 11 fights—just watch out for Scarlet Witch's Heal Block!"
+   },
+   {
+    "topic": "Coagulate",
+    "recommendedRankOrRule": "3/3 (Recommended)",
+    "whyItMatters": "Cuts Double Edge Bleed by 30%, keeping Poison-immune carries topped up at 100% HP."
+   },
+   {
+    "topic": "The One RoL Suicides Trap",
+    "recommendedRankOrRule": "Bring Double-Immune / No-Crit for Scarlet Witch",
+    "whyItMatters": "Scarlet Witch's Veil of Fortune can inflict Heal Block + Poison on Crits, shutting off Willpower while Liquid Courage ticks. Bring Warlock, Guillotine 2099, Crossbones, or Ultron for Fight 8!"
+   }
+  ],
+  "bestFullRunSuicidesTeams": [
+   {
+    "teamName": "Double-Immune #Robot Speed Squad",
+    "roster": "Guillotine 2099, Warlock, Nimrod, Ultron, Omega Sentinel",
+    "whyItWorks": "Zero Bleed/Poison damage on every fight; G2099 SP3 sweeps the lane and Warlock/G2099/Nimrod handle both Scarlet Witch and Wolverine effortlessly."
+   },
+   {
+    "teamName": "Ghost + Synergy Nuke Squad",
+    "roster": "Ghost, Wasp, Hood, Warlock (Wolverine/SW), Ant-Man (or Nick Fury)",
+    "whyItWorks": "Ghost converts Suicides into massive Furies and solos 9–10 fights in seconds; Warlock handles Scarlet Witch & Wolverine with zero risk."
+   },
+   {
+    "teamName": "Ægon 999-Combo Solo / Carry",
+    "roster": "Ægon, Proxima Midnight, Heimdall, Nick Fury, Warlock (optional SW/Wolvie backup)",
+    "whyItWorks": "Above 100 combo Ægon purifies Double Edge & Liquid Courage on crits and shreds every defender with +60% attack."
+   }
+  ]
+ },
+ "potionFarming": {
+  "whyFarmRoL": "Realm of Legends is MCOC's most energy-efficient permanent source of Level 3 Health Potions (1,750 HP) and Level 3 Team Health Potions (700 HP each). Note: Kabam removed Revive drops from RoL years ago—it drops Health Potions ONLY.",
+  "dropMechanics": [
+   {
+    "item": "Level 3 Health Potion",
+    "dropRate": "Common (~70–75% of fights)",
+    "notes": "Primary drop from every RoL fight; great for stocking up before Everest content or War."
+   },
+   {
+    "item": "Level 3 Team Health Potion",
+    "dropRate": "Uncommon (~15–20% of fights)",
+    "notes": "High-value team healing drop from any RoL defender."
+   },
+   {
+    "item": "Nothing / Gold Only",
+    "dropRate": "Rare (~5–10% of fights)",
+    "notes": "Occasional fight drops no potion—simply move to the next fight or restart."
+   },
+   {
+    "item": "Revives",
+    "dropRate": "0% (Removed)",
+    "notes": "RoL no longer drops Revives. Farm Revives via the Daily Apothecary instead."
+   }
+  ],
+  "farmingRoutes": [
+   {
+    "route": "Winter Soldier Only (Reset Loop)",
+    "fights": "Winter Soldier",
+    "energyCost": 2,
+    "energyPerFight": 2,
+    "bestFor": "Fastest single-fight manual clears (20–35 seconds with 6*/7* burst carries) and testing new champions."
+   },
+   {
+    "route": "Winter Soldier -> Captain Marvel (Reset Loop)",
+    "fights": "Winter Soldier, Captain Marvel",
+    "energyCost": 4,
+    "energyPerFight": 2,
+    "bestFor": "Most popular Auto-Fight loop (zero Unstoppable, zero annoying mechanics—set Auto-Fight and walk away)."
+   },
+   {
+    "route": "Winter Soldier -> Captain Marvel -> Juggernaut -> Rhino (Reset Loop)",
+    "fights": "WS, CM, Juggernaut, Rhino (stop before Storm SP2)",
+    "energyCost": 8,
+    "energyPerFight": 2,
+    "bestFor": "Longer hands-free Auto-Fight sessions for high-rank 7* teams (stop before Storm so Auto-Fight doesn't eat a lethal SP2)."
+   }
+  ],
+  "bestFarmingTeams": [
+   {
+    "category": "Fastest Manual Speed-Clears (20–35s vs. WS)",
+    "champions": "7*/6* Cosmic Ghost Rider, Hercules, Ghost (w/ Wasp/Hood), Kitty Pryde, Hulking, Kate Bishop, Bullseye, Serpent, Hit-Monkey, Gamora, Sunspot",
+    "notes": "With Suicides + Attack Boosts, CGR (SP2 nuke) or Ghost/Hulkling clear Winter Soldier in ~20–30 seconds."
+   },
+   {
+    "category": "Best 100% Hands-Free Auto-Fight Teams (WS -> CM)",
+    "champions": "7*/6* King Groot (MVP — infinite Regen), Wolverine (Weapon X), Mister Sinister, Hercules, Juggernaut, Kingpin, Absorbing Man, Immortal Hulk, Sasquatch",
+    "notes": "King Groot, Mister Sinister, and Kingpin can Auto-Fight Winter Soldier and Captain Marvel endlessly at 100% HP with zero manual input."
+   }
+  ]
+ },
+ "relatedCarinasChallenges": [
+  {
+   "id": "vol-2-mar-2022-1-hunk-of-junk",
+   "name": "Hunk of Junk",
+   "rosterRestriction": "3-Star #Robot Champions only",
+   "bestTeam": "3* Guillotine 2099 (MVP), Warlock (Wolverine MVP), Nimrod, Ultron, Dragon Man",
+   "difficulty": "1/5 - Easy"
+  },
+  {
+   "id": "vol-2-mar-2022-2-king-of-the-combo",
+   "name": "King of the Combo",
+   "rosterRestriction": "3-Star Ægon only",
+   "bestTeam": "3* Ægon solo (high sig strongly recommended + 3/3 Despair for Wolverine)",
+   "difficulty": "2/5 - Moderate"
+  },
+  {
+   "id": "vol-2-mar-2022-3-teams-aplenty",
+   "name": "Teams Aplenty",
+   "rosterRestriction": "3-Star #A-Force and/or #Illuminati Champions only",
+   "bestTeam": "3* She-Hulk (MVP), Mr. Fantastic (Wolverine MVP), Magneto (Red), Medusa (or CMM), Scarlet Witch",
+   "difficulty": "2/5 - Moderate"
+  }
+ ]
+}
