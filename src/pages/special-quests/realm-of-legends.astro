@@ -150,7 +150,7 @@ const label = 'text-xs uppercase tracking-wider text-zinc-500';
       <p class="text-sm text-zinc-400">These Carina's Challenges use Realm of Legends.</p>
       <div class="grid sm:grid-cols-3 gap-3">
         {data.relatedCarinasChallenges.map((c) => (
-          <a href={`/carina/${c.id}`} class="rounded-lg bg-zinc-900/70 border border-zinc-800 p-4 text-sm space-y-1 hover:border-amber-500/50 transition">
+          <a href={`/carina/${c.id}/`} class="rounded-lg bg-zinc-900/70 border border-zinc-800 p-4 text-sm space-y-1 hover:border-amber-500/50 transition">
             <strong class="text-zinc-100">{c.name}</strong>
             <p class="text-xs text-zinc-400">{c.rosterRestriction} · {c.difficulty}</p>
             <p class="text-zinc-300">{c.bestTeam}</p>

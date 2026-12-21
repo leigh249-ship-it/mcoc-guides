@@ -19,36 +19,65 @@ const list = volume ? carinaChallenges.filter((c) => c.volumeId === volume.id) :
 const siblings = challenge ? carinaChallenges.filter((c) => c.volumeId === challenge.volumeId) : [];
 const idx = challenge ? siblings.findIndex((c) => c.id === challenge.id) : -1;
 const title = volume ? volume.name : `${challenge!.name} · ${challenge!.volume}`;
-const desc = volume ? `Carina's Challenges: ${volume.name}.` : `${challenge!.name}: teams, strategy and Suicides verdict.`;
+const questShort = (q: string) => q.split(/ [(–—-] ?/)[0].replace(/^Act (\d\.\d)\.\d.*/, 'Act $1').replace(/^Epilogue (E-\d).*/, 'Epilogue $1');
+const quests = [...new Set(list.map((c) => questShort(c.questPath)))];
+const desc = volume ? `Carina's Challenges ${volume.name}: all ${volume.challengeCount} ${volume.progressionMin} challenges with recommended teams, strategy and Suicides mastery verdicts.` : `${challenge!.name}: teams, strategy and Suicides verdict.`;
 ---
 
 <BaseLayout title={title} description={desc} maxWidth={volume ? 'max-w-6xl' : 'max-w-4xl'}>
   {volume && (
     <div class="space-y-8">
       <header class="border-b border-zinc-800 pb-6 space-y-2">
-        <p class="text-xs uppercase tracking-wider text-amber-400 font-semibold"><a href="/carina" class="hover:underline">Carina's Challenges</a></p>
+        <p class="text-xs uppercase tracking-wider text-amber-400 font-semibold"><a href="/carina/" class="hover:underline">Carina's Challenges</a></p>
         <h1 class="text-3xl font-bold">{volume.name}</h1>
         <p class="text-sm text-zinc-400">{volume.challengeCount} challenges · {volume.progressionMin}</p>
         {volume.milestonesNote && <p class="text-sm text-zinc-300 bg-zinc-900/60 border border-zinc-800 rounded-lg p-3">{volume.milestonesNote}</p>}
       </header>
-      <div class="flex items-center justify-between gap-3">
+      <div class="flex flex-wrap items-center justify-between gap-3">
         <span class="text-sm text-zinc-400" data-progress-ids={list.map((c) => c.id).join(',')}></span>
         <ShowCompleted />
       </div>
+      <div class="flex flex-wrap items-center gap-2 text-xs" data-filter-bar>
+        <span class="text-zinc-500">Filter:</span>
+        <button type="button" data-filter="all" aria-pressed="true" class="px-2.5 py-1 rounded-full border border-zinc-700 text-zinc-300 hover:border-amber-500/60 aria-pressed:bg-amber-500/15 aria-pressed:border-amber-500 aria-pressed:text-amber-300">All</button>
+        <button type="button" data-filter="suicides" aria-pressed="false" class="px-2.5 py-1 rounded-full border border-zinc-700 text-zinc-300 hover:border-amber-500/60 aria-pressed:bg-amber-500/15 aria-pressed:border-amber-500 aria-pressed:text-amber-300">Suicides-friendly</button>
+        {quests.length > 1 && quests.map((q) => (
+          <button type="button" data-filter={'q:' + q} aria-pressed="false" class="px-2.5 py-1 rounded-full border border-zinc-700 text-zinc-300 hover:border-amber-500/60 aria-pressed:bg-amber-500/15 aria-pressed:border-amber-500 aria-pressed:text-amber-300">{q}</button>
+        ))}
+      </div>
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
         {list.map((c) => (
-          <div class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-amber-500/50 transition flex flex-col" data-complete-item={c.id}><a href={`/carina/${c.id}`} class="block flex-1 space-y-2">
+          <div class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-amber-500/50 transition flex flex-col" data-complete-item={c.id} data-verdict={c.suicides.verdictKey} data-quest={questShort(c.questPath)}><a href={`/carina/${c.id}/`} class="block flex-1 space-y-2">
             <div class="flex items-center justify-between text-xs text-amber-400 font-medium">
               <span>#{c.number}</span>
               <span class="text-zinc-400">{c.difficulty.rating}</span>
             </div>
-            <div class="font-semibold text-zinc-100">{c.name}</div>
+            <h2 class="font-semibold text-zinc-100 text-base">{c.name}</h2>
+            <span class="inline-block text-[11px] px-2 py-0.5 rounded bg-zinc-800 text-zinc-300">{questShort(c.questPath)}</span>
             <p class="text-xs text-zinc-400 line-clamp-2">{c.rosterRestriction}</p>
+            {c.rewardsSummary && <p class="text-xs text-zinc-500 line-clamp-2">Reward: {c.rewardsSummary}</p>}
             <span class={`inline-block text-[11px] px-2 py-0.5 rounded border ${verdictStyle[c.suicides.verdictKey] ?? ''}`}>Suicides: {c.suicides.verdict}</span>
           </a><CompleteToggle id={c.id} /></div>
         ))}
       </div>
       <p data-all-done class="hidden text-sm text-zinc-500">All challenges in this volume are completed. Tick "Show completed" to see them.</p>
+      <p class="text-xs text-zinc-500 border-t border-zinc-800 pt-4">Your completion ticks are saved in this browser only. Use the same browser and device to keep them; clearing site data resets them.</p>
+      <style is:global>[data-filtered="1"]{display:none}</style>
+      <script is:inline>
+        (function () {
+          var bar = document.querySelector('[data-filter-bar]'); if (!bar) return;
+          bar.addEventListener('click', function (e) {
+            var b = e.target.closest('[data-filter]'); if (!b) return;
+            bar.querySelectorAll('[data-filter]').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+            var f = b.getAttribute('data-filter');
+            document.querySelectorAll('[data-complete-item]').forEach(function (el) {
+              var v = el.getAttribute('data-verdict'), q = el.getAttribute('data-quest');
+              var ok = f === 'all' || (f === 'suicides' && (v === 'optimal' || v === 'viable')) || (f.indexOf('q:') === 0 && q === f.slice(2));
+              el.setAttribute('data-filtered', ok ? '0' : '1');
+            });
+          });
+        })();
+      </script>
     </div>
   )}
 
@@ -56,8 +85,8 @@ const desc = volume ? `Carina's Challenges: ${volume.name}.` : `${challenge!.nam
     <div class="space-y-8">
       <header class="border-b border-zinc-800 pb-6 space-y-2">
         <p class="text-xs uppercase tracking-wider text-amber-400 font-semibold">
-          <a href="/carina" class="hover:underline">Carina's Challenges</a> ·
-          <a href={`/carina/${volumeOfChallenge!.id}`} class="hover:underline"> {challenge.volume}</a> · #{challenge.number}
+          <a href="/carina/" class="hover:underline">Carina's Challenges</a> ·
+          <a href={`/carina/${volumeOfChallenge!.id}/`} class="hover:underline"> {challenge.volume}</a> · #{challenge.number}
         </p>
         <h1 class="text-3xl font-bold">{challenge.name}</h1>
         <p class="text-sm text-zinc-400">{challenge.difficulty.rating} · {challenge.progressionReq}</p>
@@ -117,8 +146,8 @@ const desc = volume ? `Carina's Challenges: ${volume.name}.` : `${challenge!.nam
       )}
 
       <nav class="flex justify-between text-sm border-t border-zinc-800 pt-4">
-        {idx > 0 ? <a href={`/carina/${siblings[idx - 1].id}`} class="text-zinc-400 hover:text-zinc-100">← {siblings[idx - 1].name}</a> : <span />}
-        {idx < siblings.length - 1 ? <a href={`/carina/${siblings[idx + 1].id}`} class="text-zinc-400 hover:text-zinc-100">{siblings[idx + 1].name} →</a> : <span />}
+        {idx > 0 ? <a href={`/carina/${siblings[idx - 1].id}/`} class="text-zinc-400 hover:text-zinc-100">← {siblings[idx - 1].name}</a> : <span />}
+        {idx < siblings.length - 1 ? <a href={`/carina/${siblings[idx + 1].id}/`} class="text-zinc-400 hover:text-zinc-100">{siblings[idx + 1].name} →</a> : <span />}
       </nav>
     </div>
   )}

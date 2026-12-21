@@ -101,15 +101,15 @@ const currentPath = Astro.url.pathname;
         <button
           id="open-search"
           type="button"
-          class="flex items-center gap-3 px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-800 text-sm text-zinc-400 hover:text-zinc-200 hover:border-zinc-700 transition"
+          class="flex items-center gap-3 px-3 py-1.5 whitespace-nowrap shrink-0 rounded-lg bg-zinc-900 border border-zinc-800 text-sm text-zinc-400 hover:text-zinc-200 hover:border-zinc-700 transition"
           aria-label="Search site"
         >
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
           </svg>
-          <span class="hidden sm:inline">Search quests, bosses, champs...</span>
+          <span class="hidden sm:inline whitespace-nowrap">Search quests, bosses, champs...</span>
           <span class="sm:hidden">Search</span>
-          <kbd class="hidden lg:inline-block px-1.5 py-0.5 text-[11px] font-mono rounded bg-zinc-950 border border-zinc-800 text-zinc-400">
+          <kbd class="hidden lg:inline-block whitespace-nowrap px-1.5 py-0.5 text-[11px] font-mono rounded bg-zinc-950 border border-zinc-800 text-zinc-400">
             Ctrl K
           </kbd>
         </button>
@@ -153,8 +153,16 @@ const currentPath = Astro.url.pathname;
     </main>
 
     <footer class="border-t border-zinc-900 py-6 text-center text-xs text-zinc-500">
-      <div class="max-w-6xl mx-auto px-4">
-        MCOC Guides — Unofficial community resource. Not affiliated with Kabam.
+      <div class="max-w-6xl mx-auto px-4 space-y-3">
+        <nav class="flex flex-wrap justify-center gap-x-5 gap-y-1 text-zinc-400" aria-label="Footer">
+          <a href="/" class="hover:text-zinc-100">Home</a>
+          <a href="/story/" class="hover:text-zinc-100">Story</a>
+          <a href="/special-quests/" class="hover:text-zinc-100">Special Quests</a>
+          <a href="/carina/" class="hover:text-zinc-100">Carina's Challenges</a>
+          <a href="/carina/suicides-guide/" class="hover:text-zinc-100">Suicides Guide</a>
+          <a href="https://github.com/leigh249-ship-it/mcoc-guides/issues" rel="noopener" class="hover:text-zinc-100">Report an error</a>
+        </nav>
+        <p>MCOC Guides — Unofficial community resource. Not affiliated with Kabam.</p>
       </div>
     </footer>
 
@@ -179,6 +187,7 @@ const currentPath = Astro.url.pathname;
 
     <style is:global>
       :root {
+        color-scheme: dark;
         --pagefind-ui-scale: 0.9;
         --pagefind-ui-primary: #3b82f6;
         --pagefind-ui-text: #f4f4f5;
@@ -345,7 +354,8 @@ const currentPath = Astro.url.pathname;
             var d = done.has(b.getAttribute('data-complete-toggle'));
             b.setAttribute('aria-pressed', d ? 'true' : 'false');
             if (b.type === 'checkbox') b.checked = d;
-            if (b.hasAttribute('data-text')) b.textContent = d ? 'Completed \u2713 (click to undo)' : 'Mark as completed';
+            if (b.hasAttribute('data-text')) b.textContent = d ? 'Completed \u2713' : 'Mark complete';
+            var lbl = b.parentElement && b.parentElement.querySelector('[data-complete-label]'); if (lbl) lbl.textContent = d ? 'Completed' : 'Mark complete';
           });
           document.querySelectorAll('[data-progress-ids]').forEach(function (el) {
             var ids = el.getAttribute('data-progress-ids').split(',');

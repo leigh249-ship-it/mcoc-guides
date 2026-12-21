@@ -155,7 +155,7 @@ const hasNotes = data.rewards.some((r: any) => r.notes);
       <h2 class="text-xl font-bold border-b border-zinc-800 pb-2">Related Carina's Challenges</h2>
       <div class="grid sm:grid-cols-3 gap-3">
         {data.related.map((c: any) => (
-          <a href={`/carina/${c.id}`} class="rounded-lg bg-zinc-900/70 border border-zinc-800 p-4 text-sm space-y-1 hover:border-amber-500/50 transition">
+          <a href={`/carina/${c.id}/`} class="rounded-lg bg-zinc-900/70 border border-zinc-800 p-4 text-sm space-y-1 hover:border-amber-500/50 transition">
             <strong class="text-zinc-100">{c.name}</strong>
             <p class="text-xs text-zinc-400">{c.roster} · {c.difficulty}</p>
             <p class="text-zinc-300">{c.bestTeam}</p>

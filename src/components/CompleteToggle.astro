@@ -7,9 +7,9 @@ const { id, variant = 'card' } = Astro.props;
 {variant === 'card' ? (
   <label class="flex items-center gap-2 mt-3 pt-3 border-t border-zinc-800 text-xs text-zinc-300 cursor-pointer select-none">
     <input type="checkbox" data-complete-toggle={id} class="accent-emerald-500 w-4 h-4 cursor-pointer" />
-    Mark complete
+    <span data-complete-label>Mark complete</span>
   </label>
 ) : (
   <button type="button" data-complete-toggle={id} data-text aria-pressed="false"
-    class="px-3 py-1.5 rounded-lg border border-zinc-700 text-sm text-zinc-300 hover:border-emerald-400 aria-pressed:bg-emerald-500/15 aria-pressed:border-emerald-500 aria-pressed:text-emerald-300">Mark as completed</button>
+    class="px-3 py-1.5 rounded-lg border border-zinc-700 text-sm text-zinc-300 hover:border-emerald-400 aria-pressed:bg-emerald-500/15 aria-pressed:border-emerald-500 aria-pressed:text-emerald-300">Mark complete</button>
 )}
