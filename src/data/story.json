@@ -8082,17 +8082,103 @@
        "bosses": [
         {
          "name": "Scarlet Witch",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Mystic",
+         "coreMechanics": "Reported as the most straightforward of the three 8-2-1 bosses.",
+         "recommendedCounters": [
+          {
+           "champion": "Human Torch",
+           "why": "Melts Mystic defenders rapidly."
+          },
+          {
+           "champion": "Spider-Man 2099",
+           "why": "Buff-immune Science counter."
+          },
+          {
+           "champion": "Hercules",
+           "why": "Fast high-damage clear."
+          },
+          {
+           "champion": "Cosmic Ghost Rider",
+           "why": "Quick burst rotation."
+          }
+         ],
+         "weakness": "Science Mystic-killers and raw burst damage."
         },
         {
          "name": "Vision",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Tech",
+         "coreMechanics": "Tech boss option; manageable but slower with Galan.",
+         "recommendedCounters": [
+          {
+           "champion": "Magneto",
+           "why": "#Metal magnetization shuts Vision down."
+          },
+          {
+           "champion": "Hercules",
+           "why": "Reliable high-output clear."
+          },
+          {
+           "champion": "Galan",
+           "why": "Effective Cosmic counter (longer fight)."
+          }
+         ],
+         "weakness": "#Metal magnetization and high burst."
         },
         {
          "name": "Black Panther",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Skill",
+         "coreMechanics": "Do not over-rely on the SP2 bias node; champions that ignore nodes or stack rapid Whiplash/Shock excel.",
+         "recommendedCounters": [
+          {
+           "champion": "Valkyrie",
+           "why": "Ignores defensive nodes by hitting into block."
+          },
+          {
+           "champion": "Kitty Pryde",
+           "why": "Safe phasing and Prowess burst."
+          },
+          {
+           "champion": "Quicksilver",
+           "why": "Rapid Whiplash stacking."
+          },
+          {
+           "champion": "Omega Sentinel",
+           "why": "Tech class advantage and utility."
+          },
+          {
+           "champion": "Black Widow (Deadly Origin)",
+           "why": "Fast Shock DPS."
+          },
+          {
+           "champion": "Hulkbuster",
+           "why": "Heavy Tech burst and control."
+          },
+          {
+           "champion": "Peni Parker",
+           "why": "Auto-block safety and burst."
+          }
+         ],
+         "weakness": "Node-bypassing attackers (Valkyrie) and high-tempo Tech/Mutant burst."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 2,
+        "label": "Easy",
+        "why": "Introduces Capture Nodes with generous attacker buffs and a straightforward Scarlet Witch boss option."
+       },
+       "keyNotes": "Introduces Capture Nodes (steal a Disarmed Weapon Node's effects temporarily for your Attacker). 6 paths, 6 fights per path, 1-3 Choice Nodes before 3 non-path-dependent bosses.",
+       "standard": {
+        "teams": "Hercules, Doctor Doom, Scorpion, Human Torch",
+        "strategy": "Take the Ægon Power Shield lane with Hercules/Apocalypse or Venompool lane with Doom, then defeat Scarlet Witch with Human Torch or Hercules."
+       },
+       "pathGuide": {
+        "recommendedTeam": "Doctor Doom, Hercules, Scorpion, Kingpin (Hood synergy), Human Torch, Valkyrie, Magneto",
+        "globalNotes": "Pulling Rank - 6-Stars, Adrenaline Rush, Hold the Line, plus Weapon/Disarm/Unarmed/Capture nodes.",
+        "paths": []
+       }
       },
       {
        "id": "8-2-2",
@@ -8106,17 +8192,60 @@
        "bosses": [
         {
          "name": "Elektra",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Skill",
+         "coreMechanics": "Skill boss option in the 8-2-2 trio."
         },
         {
          "name": "Domino",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Mutant",
+         "coreMechanics": "Ability Accuracy reduction triggers Guardian's permanent Shock; avoid parrying and throwing SP1 (Taunt/Unblockable) and watch Unblockable windows.",
+         "recommendedCounters": [
+          {
+           "champion": "Guardian",
+           "why": "Domino's AAR triggers permanent Shocks; massive SP2 burst."
+          },
+          {
+           "champion": "Omega Sentinel",
+           "why": "Tech Mutant-counter with reliable utility."
+          },
+          {
+           "champion": "Nimrod",
+           "why": "Tech Mutant-killer that shuts down Domino's kit."
+          }
+         ],
+         "weakness": "Tech Mutant-killers (Guardian, Nimrod, Omega Sentinel) and avoiding parry/SP1."
         },
         {
          "name": "Deadpool (X-Force)",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Mutant",
+         "coreMechanics": "Mutant boss option that Warlock can solo cleanly.",
+         "recommendedCounters": [
+          {
+           "champion": "Warlock",
+           "why": "Bleed-immune Tech counter capable of a clean one-shot."
+          }
+         ],
+         "weakness": "Bleed-immune Tech attackers (Warlock)."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 2,
+        "label": "Easy",
+        "why": "Ronan cheeses 5 of 6 fights on the Hela lane and Warlock can one-shot Deadpool (X-Force)."
+       },
+       "keyNotes": "Hela lane can be stun-locked by Awakened Ronan on 5 of 6 fights (avoid risking Nova); Domino boss punishes parry/SP1 and has unblockable windows.",
+       "standard": {
+        "teams": "Ronan, Rintrah, Warlock, Guardian, Nimrod",
+        "strategy": "Use Ronan/Rintrah on the Hela lane and finish Deadpool (X-Force) with Warlock or Domino with Guardian/Nimrod."
+       },
+       "pathGuide": {
+        "recommendedTeam": "Ronan (awakened), Rintrah, Scorpion, Warlock, Guardian, Omega Sentinel, Nimrod",
+        "globalNotes": "Pulling Rank - 6-Stars, Adrenaline Rush, Hold the Line, plus Weapon/Disarm/Unarmed/Capture nodes.",
+        "paths": []
+       }
       },
       {
        "id": "8-2-3",
@@ -8130,17 +8259,60 @@
        "bosses": [
         {
          "name": "Nimrod",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Tech",
+         "coreMechanics": "Tech boss option frequently picked as an easy boss route in community walkthroughs."
         },
         {
          "name": "Joe Fixit",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Science",
+         "coreMechanics": "Avoid SP1/SP2 Weakness reflection—damage is reflected back to you while suffering from Weakness.",
+         "recommendedCounters": [
+          {
+           "champion": "Falcon",
+           "why": "Lock On shuts down defensive triggers and deals clean damage."
+          },
+          {
+           "champion": "Mole Man",
+           "why": "Shrugs debuffs and delivers fast Skill burst."
+          },
+          {
+           "champion": "Nick Fury",
+           "why": "High bleed DPS while managing Specials."
+          }
+         ],
+         "weakness": "Debuff shrug-off, Ability Accuracy reduction, and avoiding Weakness reflection."
         },
         {
          "name": "Ronan",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Cosmic",
+         "coreMechanics": "Confirmed Ronan (Cosmic), not Ronin.",
+         "recommendedCounters": [
+          {
+           "champion": "Odin",
+           "why": "High SP2 burst damage scales through Ronan's health pool."
+          }
+         ],
+         "weakness": "High Special burst damage."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 2,
+        "label": "Easy",
+        "why": "Bleed Vulnerability and Weapon lanes melt fast to Nick Fury, Mole Man, Galan, or Silk."
+       },
+       "keyNotes": "Confirmed third boss is Ronan (Cosmic, 101,600 PI)—not Ronin. Joe Fixit reflects damage back while Weakened, so avoid triggering Weakness via SP1/SP2.",
+       "standard": {
+        "teams": "Nick Fury, Mole Man, Galan, Falcon, Odin",
+        "strategy": "Clear the Sentry Bleed Vulnerability lane with Nick Fury or Mole Man, then take Joe Fixit with Falcon/Mole Man or Ronan with Odin."
+       },
+       "pathGuide": {
+        "recommendedTeam": "Nick Fury, Mole Man, Archangel, Galan, Nimrod, Falcon, Odin, Silk",
+        "globalNotes": "Pulling Rank - 6-Stars, Adrenaline Rush, Hold the Line, plus Weapon/Disarm/Unarmed/Capture nodes.",
+        "paths": []
+       }
       },
       {
        "id": "8-2-4",
@@ -8154,17 +8326,68 @@
        "bosses": [
         {
          "name": "Morningstar",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Mystic",
+         "coreMechanics": "Widely cited as the easiest 8-2-4 boss; bring a Bleed-immune attacker and avoid hitting into her block.",
+         "recommendedCounters": [
+          {
+           "champion": "Warlock",
+           "why": "Bleed immune with Power Drain and Infection."
+          },
+          {
+           "champion": "Magneto",
+           "why": "High burst and #Metal/utility control."
+          },
+          {
+           "champion": "Cable",
+           "why": "Horseman Cable bypasses Bleed risk with heavy degen."
+          },
+          {
+           "champion": "Omega Sentinel",
+           "why": "Bleed immune with strong utility."
+          }
+         ],
+         "weakness": "Bleed immunity and avoiding blocked hits."
         },
         {
          "name": "Scorpion",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Science",
+         "coreMechanics": "Harder boss option in the trio with Scorpion's Evade/Sting threats.",
+         "recommendedCounters": [
+          {
+           "champion": "Falcon",
+           "why": "Lock On shuts down Evade and defensive triggers."
+          },
+          {
+           "champion": "Shang-Chi",
+           "why": "Slow and Cleanse handle Scorpion's kit cleanly."
+          }
+         ],
+         "weakness": "Ability Accuracy reduction (Falcon) and Slow/Cleanse (Shang-Chi)."
         },
         {
          "name": "Masacre",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Skill",
+         "coreMechanics": "Skill boss option in the 8-2-4 trio."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 2,
+        "label": "Easy",
+        "why": "Titania easily captures the 6-Star Shard lane Weapon Node in one combo, and Morningstar is a clean Bleed-immune boss fight."
+       },
+       "keyNotes": "Titania applies 4 debuffs in her opening combo on the 6-Star Shard lane to Disarm, then intercepts to Capture. Morningstar is widely cited as the easiest boss.",
+       "standard": {
+        "teams": "Titania, Warlock, Omega Sentinel, Falcon",
+        "strategy": "Take the 6-Star Shard lane with Titania, then solo Morningstar using Warlock or Omega Sentinel."
+       },
+       "pathGuide": {
+        "recommendedTeam": "Titania, Captain America (Infinity War), Warlock, Magneto, Omega Sentinel, Falcon, Shang-Chi",
+        "globalNotes": "Pulling Rank - 6-Stars, Adrenaline Rush, Hold the Line, plus Weapon/Disarm/Unarmed/Capture nodes.",
+        "paths": []
+       }
       },
       {
        "id": "8-2-5",
@@ -8178,17 +8401,61 @@
        "bosses": [
         {
          "name": "Sersi",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Cosmic",
+         "coreMechanics": "Reported as the hardest mini-boss in Chapter 8-2; apply Stagger or Neutralize before her first Glancing/Heavy charge to prevent her Regeneration and Buff spiral.",
+         "recommendedCounters": [
+          {
+           "champion": "Kushala",
+           "why": "Shuts down Sersi's buffs and melts her."
+          },
+          {
+           "champion": "Wiccan",
+           "why": "Neutralize stops her buff/regen loop immediately."
+          },
+          {
+           "champion": "Tigra",
+           "why": "Neutralize prevents buffs from triggering."
+          },
+          {
+           "champion": "Rintrah",
+           "why": "Neutralize and massive SP2 rupture burst."
+          },
+          {
+           "champion": "Doctor Doom",
+           "why": "Stagger and power control keep Sersi locked down."
+          }
+         ],
+         "weakness": "Immediate Neutralize or Stagger before her first Heavy/Glancing cycle."
         },
         {
          "name": "Peni Parker",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Tech",
+         "coreMechanics": "Tech boss option frequently chosen as an easier alternative to Sersi."
         },
         {
          "name": "Kitty Pryde",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Mutant",
+         "coreMechanics": "Mutant boss option with Phasing/Prowess threats."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 3,
+        "label": "Moderate",
+        "why": "Sersi is widely flagged as the toughest non-chapter boss in 8-2 without Neutralize/Stagger, though Peni Parker and Kitty Pryde offer alternative routes."
+       },
+       "keyNotes": "Choose carefully among Sersi (requires immediate Stagger/Neutralize before her glancing/regen spiral), Peni Parker, and Kitty Pryde.",
+       "standard": {
+        "teams": "Kushala, Wiccan, Tigra, Rintrah, Doctor Doom",
+        "strategy": "If taking Sersi, swap in a Neutralize or Stagger Mystic (Kushala, Wiccan, Tigra, Rintrah, or Doom) at the Choice Node and keep buffs shut down from the opening exchange."
+       },
+       "pathGuide": {
+        "recommendedTeam": "Kushala, Wiccan, Tigra, Rintrah, Doctor Doom",
+        "globalNotes": "Pulling Rank - 6-Stars, Adrenaline Rush, Hold the Line, plus Weapon/Disarm/Unarmed/Capture nodes.",
+        "paths": []
+       }
       },
       {
        "id": "8-2-6",
@@ -8242,35 +8509,89 @@
            "name": "In Control",
            "hpRange": "100% to 81%",
            "mechanics": "Remove Corrupted Armor by knocking Bahamet down while holding a Removal Charge.",
-           "strategy": "Stay close for Volatility, bait Special -> Special into Blast -> knockdown."
+           "strategy": "Stay close (or Purify debuffs with Shang-Chi/Kingpin/Chee'ilth) to build 3 Volatility Charges, throw a Special into his Radiation Blast to gain a Removal Charge, then knock him down with a Heavy or Special to shatter Corrupted Armor."
           },
           {
            "phase": 2,
            "name": "Rage Build Up",
            "hpRange": "80% to 41%",
            "mechanics": "With Removal Charge active, reflect Radiation Blast with Heavy Attack or Well-Timed Block (+25% longer window on Parry).",
-           "strategy": "Alternate SP1/SP2 to avoid Keen Mind Auto-Block; Parry-reflect Radiation Blasts."
+           "strategy": "First throw a Special into a Radiation Blast to earn a Removal Charge (watch for the green icon), then Parry or Heavy his next Radiation Blast back into him to strip Corrupted Armor. Alternate SP1 and SP2 to avoid Keen Mind Auto-Block."
           },
           {
            "phase": 3,
            "name": "Gamma Release",
            "hpRange": "40% to 11%",
            "mechanics": "25% chance Radiation Blast is a red Fire Blast (cannot be reflected, applies Incinerate 9161 over 10s through block/Specials).",
-           "strategy": "Dodge red Fire Blasts; only reflect green Radiation Blasts."
+           "strategy": "Same Removal Charge + Parry/Heavy reflection loop as Phase 2, but dex/avoid red Fire Blasts instead of reflecting them (or bring Incinerate-immune attackers like Human Torch)."
           },
           {
            "phase": 4,
            "name": "Gamma Meltdown",
            "hpRange": "10% and Below",
            "mechanics": "No Removal Charge needed. Each reflected Blast strips 20% DR (+5% per Parry reflect). Bahamet can Auto-Block reflected blasts (-25% AA per Auto-Block, resets on hit).",
-           "strategy": "Bounce green Radiation Blasts back and forth until DR hits 0%, then K.O."
+           "strategy": "Play parry 'tennis'—reflect the Radiation Blast back and forth with Well-Timed Blocks until his Auto-Block fails and the blast hits him, peeling his Damage Reduction to 0% for the finish."
           }
          ],
          "suicideFriendly": false,
          "suicideNotes": "Willpower reduced 75%, purifying hurts you, and Keen Mind forces alternating SP1/SP2.",
-         "chapterBoss": true
+         "chapterBoss": true,
+         "recommendedCounters": [
+          {
+           "champion": "Shang-Chi",
+           "why": "Cleanse charges trigger rapid Volatility buildup for fast, consistent solos."
+          },
+          {
+           "champion": "Chee'ilth",
+           "why": "Widely rated a top Bahamet counter with Purify, Gamma interaction, and big Bleed/burst."
+          },
+          {
+           "champion": "Kingpin",
+           "why": "Tanky Rageless/Purify loops feed Volatility effortlessly and absorb special chip."
+          },
+          {
+           "champion": "Baron Zemo",
+           "why": "Cleanse/Purify utility enables smooth solos."
+          },
+          {
+           "champion": "Crossbones",
+           "why": "Purify loops build Volatility quickly (when awakened)."
+          },
+          {
+           "champion": "Ægon",
+           "why": "At 100+ combo, Purifying on crits feeds Volatility constantly and melts phases."
+          },
+          {
+           "champion": "Human Torch",
+           "why": "Incinerate immunity shuts down Phase 3 Fire Blasts and builds massive Smolder from energy damage."
+          },
+          {
+           "champion": "Nick Fury",
+           "why": "Purify and strong Skill burst."
+          },
+          {
+           "champion": "King Groot",
+           "why": "High sustain makes itemless endurance clears forgiving."
+          }
+         ],
+         "weakness": "Skill class advantage, Purify/Cleanse mechanics (instant Volatility generation), and alternating SP1/SP2."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 4,
+        "label": "Hard",
+        "why": "Four-phase Chapter Boss Hulk (Bahamet) demands close-range Volatility management, Special-into-Radiation-Blast timing, and Phase 4 ping-pong parry reflections."
+       },
+       "keyNotes": "Chapter 8-2 finale against Hulk (Bahamet). Bring a champion who Purifies/Cleanses debuffs (Shang-Chi, Kingpin, Chee'ilth, Baron Zemo, Crossbones) to build Volatility Charges rapidly; pack health potions for unavoidable special chip.",
+       "standard": {
+        "teams": "Shang-Chi, Kingpin, Chee'ilth, Ægon, Human Torch",
+        "strategy": "Stay close or Purify debuffs to build 3 Volatility Charges, Special into the Radiation Blast for Removal Charges, alternate SP1/SP2, and parry-reflect blasts in Phases 2–4."
+       },
+       "pathGuide": {
+        "recommendedTeam": "Shang-Chi, Kingpin, Chee'ilth, Baron Zemo, Ægon, Nick Fury, Human Torch, Mole Man, Hercules",
+        "globalNotes": "Pulling Rank - 6-Stars, Adrenaline Rush, Hold the Line, plus pre-boss Choice Nodes to swap in Skill Purify counters for Bahamet.",
+        "paths": []
+       }
       }
      ]
     },
@@ -8292,17 +8613,169 @@
        "bosses": [
         {
          "name": "Gorr",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Cosmic",
+         "coreMechanics": "Buff-heavy Cosmic boss (Foresight noted); Neutralize, Nullify, or Ronan stun-lock completely shuts down his buff/regen loop.",
+         "recommendedCounters": [
+          {
+           "champion": "Longshot",
+           "why": "Ignores Foresight/buffs and nukes Gorr with SP2 Incinerate."
+          },
+          {
+           "champion": "Wiccan",
+           "why": "Neutralize shuts down Gorr's buff/regen loop immediately."
+          },
+          {
+           "champion": "Ronan",
+           "why": "5-Star Sig 200 permanent SP1 stun-lock cheese."
+          },
+          {
+           "champion": "Rintrah",
+           "why": "Neutralize and massive SP2 rupture burst."
+          },
+          {
+           "champion": "Tigra",
+           "why": "Neutralize prevents Gorr's buffs from sticking."
+          },
+          {
+           "champion": "Black Widow (Claire Voyant)",
+           "why": "Buff Immunity controls regen/buffs."
+          }
+         ],
+         "weakness": "Nullify, Neutralize, and Ronan buff-scaling stun-lock."
         },
         {
          "name": "Vulture",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Tech",
+         "coreMechanics": "Heavy Armor Up presence; Cosmic Armor-Break and Buff-eating champions shred him.",
+         "recommendedCounters": [
+          {
+           "champion": "Galan",
+           "why": "Massive Harvest burst scales off Tech Armor Ups."
+          },
+          {
+           "champion": "Hulkling",
+           "why": "High Cosmic burst and survivability."
+          },
+          {
+           "champion": "Venompool",
+           "why": "Eats Armor Ups into rapid regeneration and damage."
+          },
+          {
+           "champion": "Venom",
+           "why": "Ignores Tech evade/utility and breaks Armor."
+          },
+          {
+           "champion": "Terrax",
+           "why": "Strong Armor Break and Cosmic damage."
+          }
+         ],
+         "weakness": "Armor Break, Buff-eating, and Cosmic Harvest burst."
         },
         {
          "name": "Omega Sentinel",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Tech",
+         "coreMechanics": "Tech defensive Armor Up mechanics; Cosmic Armor Shatter and Harvest champs melt her.",
+         "recommendedCounters": [
+          {
+           "champion": "Galan",
+           "why": "Harvest nukes through Armor Ups."
+          },
+          {
+           "champion": "Hulkling",
+           "why": "Fast Cosmic burst."
+          },
+          {
+           "champion": "Medusa",
+           "why": "Armor Shatter shuts down her Tech kit."
+          },
+          {
+           "champion": "Cosmic Ghost Rider",
+           "why": "Armor Break into massive SP2 burst."
+          },
+          {
+           "champion": "Venompool",
+           "why": "Eats Armor Ups for sustain."
+          }
+         ],
+         "weakness": "Armor Shatter, Armor-eating, and Cosmic burst."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 2,
+        "label": "Easy",
+        "why": "Halves exploration to 3 paths per quest with strong boss cheeses (Galan for Vulture/Omega Sentinel; Longshot/Wiccan/Ronan for Gorr)."
+       },
+       "keyNotes": "First Story Chapter with 3 paths per quest (1,242 exploration energy instead of 2,484) and +200% Spirit Gain Rate (Free Spirited - 4) emphasizing Relics/Strikers. Note: Choice Nodes swap non-KO'd 5- or 6-Star champions (7-Stars excluded per official 8.3 announcement).",
+       "standard": {
+        "teams": "Hulk, Titania, Human Torch, Longshot/Wiccan/Ronan or Galan",
+        "strategy": "Run the Gamora SP2-bias lane with Hulk and Titania, then cheese Gorr with Longshot/Wiccan/Ronan or nuke Vulture/Omega Sentinel with Galan."
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "strategy": "Recoil/Suicide masteries are confirmed viable across 8-3-1 runs with appropriate lane/boss counters."
+       },
+       "pathGuide": {
+        "recommendedTeam": "Hulk, Titania, Scorpion (Venom synergy), Overseer, Human Torch, Galan, Longshot, Wiccan, Ronan",
+        "globalNotes": "Adrenaline Rush, Hold the Line, Pulling Rank - 6-Stars (+100 to +2,000), Pulling Rank - 7-Stars (+800 to +2,800), Free Spirited - 4 (+200% Spirit Gain Rate).",
+        "paths": [
+         {
+          "name": "Easy Path (Gamora / SP2 Bias / Fury Unstoppable Path)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Sorcerer Supreme",
+            "classes": "Mystic",
+            "primaryChamp": "Hulk",
+            "backupChamp": "Titania",
+            "notes": "Furies keep Hulk and Titania Unstoppable under the Fury/Unstoppable lane mechanic."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Gamora",
+            "classes": "Cosmic",
+            "primaryChamp": "Titania",
+            "backupChamp": "Hulk",
+            "notes": "Push through with SP2 bias and Fury momentum."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Symbiote Supreme",
+            "classes": "Mystic",
+            "primaryChamp": "Hulk",
+            "backupChamp": "Titania",
+            "notes": "Science advantage with fast Fury burst."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Odin",
+            "classes": "Cosmic",
+            "primaryChamp": "Titania",
+            "backupChamp": "Hulk",
+            "notes": "Fast lane clear."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Green Goblin",
+            "classes": "Tech",
+            "primaryChamp": "Hulk",
+            "backupChamp": "Scorpion",
+            "notes": "Watch SP1/SP2 evasion and finish quickly."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Spider-Man (Supreme)",
+            "classes": "Mystic",
+            "primaryChamp": "Human Torch",
+            "backupChamp": "Hulk",
+            "notes": "Bring Human Torch, Hulk, Scorpion (Venom synergy), or Overseer to handle his Mystic kit."
+           }
+          ]
+         }
+        ]
+       }
       },
       {
        "id": "8-3-2",
@@ -8316,17 +8789,153 @@
        "bosses": [
         {
          "name": "Mephisto",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Mystic",
+         "coreMechanics": "Aura of Incineration; Incinerates applied to Mephisto do not damage him and grant him Power.",
+         "recommendedCounters": [
+          {
+           "champion": "Human Torch",
+           "why": "Incinerate-immune; Nova Flames bypass Mephisto's Incinerate immunity."
+          },
+          {
+           "champion": "Void",
+           "why": "Incinerate-immune and reverses Soul Imprisonment healing."
+          },
+          {
+           "champion": "Sunspot",
+           "why": "Incinerate-immune and absorbs Aura into Solar Charges."
+          },
+          {
+           "champion": "Storm",
+           "why": "With Storm (Pyramid X) synergy, massive non-Incinerate Special burst."
+          }
+         ],
+         "weakness": "Incinerate immunity plus non-Incinerate burst or heal reversal."
         },
         {
          "name": "Dormammu",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Mystic",
+         "coreMechanics": "Standard Dormammu Degeneration risk on Dexterity/buff expiration; stay close and aggressive without Dexing.",
+         "recommendedCounters": [
+          {
+           "champion": "Spider-Ham",
+           "why": "Crucible/community MVP with Power Sting burst and no-Dex play."
+          },
+          {
+           "champion": "Human Torch",
+           "why": "Rapid Science burst."
+          },
+          {
+           "champion": "Hulk",
+           "why": "High Science stun-chain burst."
+          }
+         ],
+         "weakness": "Science burst and no-Dexterity aggression."
         },
         {
          "name": "Attuma",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Skill",
+         "coreMechanics": "Standard Attuma Thorns and Hydration power gain can surprise players who don't bring non-contact or high-DPS counters.",
+         "recommendedCounters": [
+          {
+           "champion": "Shuri",
+           "why": "Non-contact critical Shocks completely bypass Attuma's Thorns."
+          },
+          {
+           "champion": "Stryfe",
+           "why": "Non-contact medium attacks avoid Thorns."
+          },
+          {
+           "champion": "Omega Sentinel",
+           "why": "Passive Shocks and Mutant/Skill control."
+          },
+          {
+           "champion": "Infamous Iron Man",
+           "why": "High armor and Shock burst."
+          },
+          {
+           "champion": "Black Widow (Deadly Origin)",
+           "why": "Out-damages Thorns rapidly."
+          }
+         ],
+         "weakness": "Non-contact attacks (Shuri/Stryfe) and passive Shock DPS."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 2,
+        "label": "Easy",
+        "why": "Straightforward Cosmic Gambit lane and accessible Dormammu/Mephisto bosses, though Attuma punishes unread thorns/power gain."
+       },
+       "keyNotes": "Three paths: Gambit (Cosmic Easy Path—swap off Hercules for Namor), Kitty Pryde (Tech/Nimrod), and Superior Iron Man (prematurely ending Attacker buffs inflicts passive Bleed).",
+       "standard": {
+        "teams": "Hercules, Hulkling, Cosmic Ghost Rider, Human Torch, Spider-Ham",
+        "strategy": "Clear the Gambit lane with Hercules/Hulkling (use Hulkling/CGR for Namor), then melt Mephisto with Human Torch/Void or Dormammu with Spider-Ham."
+       },
+       "suicides": {
+        "verdict": "Viable (Alt Team / Partial)",
+        "strategy": "Viable across 8-3 overall, though Bleed/Incinerate nuances on the Superior Iron Man path and Mephisto favor immune or SP3 attackers."
+       },
+       "pathGuide": {
+        "recommendedTeam": "Hercules, Cosmic Ghost Rider, Hulkling, Human Torch, Void, Spider-Ham, Shuri",
+        "globalNotes": "Adrenaline Rush, Hold the Line, Pulling Rank (6-Star & 7-Star), Free Spirited - 4.",
+        "paths": [
+         {
+          "name": "Easy Path (Gambit Cosmic Path)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Gambit",
+            "classes": "Mutant",
+            "primaryChamp": "Hercules",
+            "backupChamp": "Cosmic Ghost Rider",
+            "notes": "Fast Cosmic clear."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Warlock",
+            "classes": "Tech",
+            "primaryChamp": "Hercules",
+            "backupChamp": "Hulkling",
+            "notes": "Burst down quickly with Cosmic class advantage."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Namor",
+            "classes": "Mutant",
+            "primaryChamp": "Hulkling",
+            "backupChamp": "Cosmic Ghost Rider",
+            "notes": "Avoid soloing with Hercules here due to Namor's damage reflection."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Guillotine 2099",
+            "classes": "Tech",
+            "primaryChamp": "Hercules",
+            "backupChamp": "Cosmic Ghost Rider",
+            "notes": "Cosmic burst through Tech armor."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Kraven",
+            "classes": "Skill",
+            "primaryChamp": "Hercules",
+            "backupChamp": "Hulkling",
+            "notes": "Manage traps and burst down."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Ultron",
+            "classes": "Tech",
+            "primaryChamp": "Hercules",
+            "backupChamp": "Cosmic Ghost Rider",
+            "notes": "Cosmic class advantage finishes the lane."
+           }
+          ]
+         }
+        ]
+       }
       },
       {
        "id": "8-3-3",
@@ -8340,17 +8949,87 @@
        "bosses": [
         {
          "name": "Knull",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Cosmic",
+         "coreMechanics": "Power Reserve makes baiting SP2 (instead of SP1) easier; Absorbing Man is the standout MVP by baiting SP2 and blocking hits.",
+         "recommendedCounters": [
+          {
+           "champion": "Absorbing Man",
+           "why": "MVP—bait SP2 and block hits to sustain and melt Knull."
+          },
+          {
+           "champion": "Doctor Doom",
+           "why": "Mystic power control and durability."
+          },
+          {
+           "champion": "Sasquatch",
+           "why": "High health pool and Mystic burst."
+          }
+         ],
+         "weakness": "Mystic control and baiting SP2 under Power Reserve."
         },
         {
          "name": "Venompool",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Cosmic",
+         "coreMechanics": "Starts and phases with Stun Immunity + Armor Up; wait out Stun Immune windows before parrying.",
+         "recommendedCounters": [
+          {
+           "champion": "Absorbing Man",
+           "why": "Armor Breaks feed Morph charges for huge damage."
+          },
+          {
+           "champion": "Hercules",
+           "why": "High intercept burst ignores Stun Immunity."
+          }
+         ],
+         "weakness": "Armor Break and Mystic control."
         },
         {
          "name": "Anti-Venom",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Science",
+         "coreMechanics": "Bleed-vulnerable boss (Baron Zemo maintains near-100% Bleed uptime; Nick Fury constantly heals in the fight interaction).",
+         "recommendedCounters": [
+          {
+           "champion": "Nick Fury",
+           "why": "Sustains continuously and melts Anti-Venom with Bleeds."
+          },
+          {
+           "champion": "Baron Zemo",
+           "why": "Maintains 100% Bleed uptime and locks down the fight."
+          },
+          {
+           "champion": "Mole Man",
+           "why": "Purify and high Bleed DPS."
+          },
+          {
+           "champion": "Black Widow (Deadly Origin)",
+           "why": "High-tempo Skill damage."
+          },
+          {
+           "champion": "Chee'ilth",
+           "why": "Heavy Bleed stacking."
+          }
+         ],
+         "weakness": "Bleed stacking and high-tempo Skill Purify attackers."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 3,
+        "label": "Moderate",
+        "why": "The Kingpin Tenacity/Prowess lane is widely flagged as one of 8-3's most annoying lanes without Bishop or Storm, though the Doc Ock lane and bosses are very manageable."
+       },
+       "keyNotes": "Doc Ock middle path is cleared rapidly by Hercules (+ Cap IW synergy), Cosmic Ghost Rider, or Striker knockdown play; Kingpin lane inflicts passive stuns on purify unless countered by Bishop, Storm, or Captain Britain.",
+       "standard": {
+        "teams": "Hercules, Cosmic Ghost Rider, Absorbing Man, Nick Fury, Baron Zemo",
+        "strategy": "Take the Doctor Octopus lane with Hercules/CGR, then solo Knull or Venompool with Absorbing Man (or Anti-Venom with Nick Fury/Zemo)."
+       },
+       "pathGuide": {
+        "recommendedTeam": "Hercules (Cap IW synergy), Cosmic Ghost Rider, Absorbing Man, Doctor Doom, Nick Fury, Baron Zemo, Bishop",
+        "globalNotes": "Adrenaline Rush, Hold the Line, Pulling Rank (6-Star & 7-Star), Free Spirited - 4.",
+        "paths": []
+       }
       },
       {
        "id": "8-3-4",
@@ -8364,17 +9043,145 @@
        "bosses": [
         {
          "name": "Wong",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Mystic",
+         "coreMechanics": "Plays like a standard Wong fight with no tricky surprise mechanics.",
+         "recommendedCounters": [
+          {
+           "champion": "Scorpion",
+           "why": "Science Power Sting and DoT melt Wong."
+          },
+          {
+           "champion": "Human Torch",
+           "why": "Classic Mystic destroyer."
+          }
+         ],
+         "weakness": "Science DoT, Power Sting, and high burst."
         },
         {
          "name": "Thing",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Science",
+         "coreMechanics": "Unawakened (no Protection); treat as Stun Immune (avoid parrying). Incinerate/Bleed attack bonus interaction noted.",
+         "recommendedCounters": [
+          {
+           "champion": "Valkyrie",
+           "why": "Ignores Unstoppable when awakened by hitting into block."
+          },
+          {
+           "champion": "Falcon",
+           "why": "Lock On turns off Rock Stacks completely."
+          },
+          {
+           "champion": "Black Cat",
+           "why": "Sabotage shuts down Rock Stacks and deals massive burst."
+          },
+          {
+           "champion": "Crossbones",
+           "why": "Ability Accuracy reduction prevents Rock Stacks."
+          },
+          {
+           "champion": "Immortal Abomination",
+           "why": "High Acid Burn damage."
+          }
+         ],
+         "weakness": "Ability Accuracy reduction, Slow/Decelerate, and Valkyrie block-hitting."
         },
         {
          "name": "Misty Knight",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Skill",
+         "coreMechanics": "Standard Skill boss encounter vulnerable to Neurotoxins and DoT before ramping.",
+         "recommendedCounters": [
+          {
+           "champion": "Archangel",
+           "why": "Melts Misty Knight after ~1 Special cycle."
+          },
+          {
+           "champion": "Bishop",
+           "why": "Prowess burst with Mutant advantage."
+          },
+          {
+           "champion": "Sunspot",
+           "why": "Fast SP2 Incinerate nuke."
+          },
+          {
+           "champion": "Diablo",
+           "why": "High sustain and Poison DPS."
+          }
+         ],
+         "weakness": "Bleed/Poison into Neurotoxins (Archangel) and Mutant Prowess burst."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 2,
+        "label": "Easy",
+        "why": "Nick Fury and Hawkeye shred the Hulk lane, Thing is unawakened, Misty Knight melts to Archangel, and Wong plays like a normal fight."
+       },
+       "keyNotes": "Three paths: Hulk (Skill Easy Path), Masacre (Rupture/Power Drain—Scorpion Rupture pre-fight), and Elsa Bloodstone (Mutant/Apocalypse/Kitty Pryde). Thing boss is unawakened.",
+       "standard": {
+        "teams": "Nick Fury, Hawkeye, Valkyrie, Archangel, Scorpion",
+        "strategy": "Clear the Hulk lane with Nick Fury or Hawkeye, then take Thing (Valkyrie/Falcon), Misty Knight (Archangel), or Wong (Scorpion/Human Torch)."
+       },
+       "pathGuide": {
+        "recommendedTeam": "Nick Fury, Hawkeye, Valkyrie, Falcon, Archangel, Scorpion, Human Torch",
+        "globalNotes": "Adrenaline Rush, Hold the Line, Pulling Rank (6-Star & 7-Star), Free Spirited - 4.",
+        "paths": [
+         {
+          "name": "Easy Path (Hulk Skill Path)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Hulk (Ragnarok)",
+            "classes": "Science",
+            "primaryChamp": "Nick Fury",
+            "backupChamp": "Hawkeye",
+            "notes": "Skill class advantage and Bleeds shred the opener."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Diablo",
+            "classes": "Mystic",
+            "primaryChamp": "Nick Fury",
+            "backupChamp": "Hawkeye",
+            "notes": "Fast Bleed clear."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Hela",
+            "classes": "Cosmic",
+            "primaryChamp": "Nick Fury",
+            "backupChamp": "Hawkeye",
+            "notes": "Finish cleanly through Bleed damage."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Hulk",
+            "classes": "Science",
+            "primaryChamp": "Nick Fury",
+            "backupChamp": "Hawkeye",
+            "notes": "Skill class advantage melts Hulk."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Juggernaut",
+            "classes": "Mystic",
+            "primaryChamp": "Nick Fury",
+            "backupChamp": "Hawkeye",
+            "notes": "Keep Bleeds up and manage Unstoppable."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Immortal Hulk",
+            "classes": "Science",
+            "primaryChamp": "Nick Fury",
+            "backupChamp": "Hawkeye",
+            "notes": "Manage Immortality cooldown and finish the lane."
+           }
+          ]
+         }
+        ]
+       }
       },
       {
        "id": "8-3-5",
@@ -8388,17 +9195,103 @@
        "bosses": [
         {
          "name": "Havok",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Mutant",
+         "coreMechanics": "Tech attackers suffer -40% Attack Rating (avoid Infamous Iron Man here); Unblockable node is countered by maintaining Armor Up buffs, and Plasma burst punishes attackers without Armor Up.",
+         "recommendedCounters": [
+          {
+           "champion": "Colossus",
+           "why": "MVP—Armor Break immune with permanent Armor Ups; finishes near 100% HP (pair with Omega Red synergy)."
+          },
+          {
+           "champion": "Angela",
+           "why": "SP1 refreshes Armor Up buffs consistently."
+          },
+          {
+           "champion": "Knull",
+           "why": "SP1 spam manages Havok cleanly."
+          },
+          {
+           "champion": "Doctor Doom",
+           "why": "With Mister Fantastic synergy for Armor Up uptime."
+          },
+          {
+           "champion": "Cosmic Ghost Rider",
+           "why": "Massive burst (avoid blocking hits)."
+          }
+         ],
+         "weakness": "Non-Tech Armor Up uptime and Armor Break Immunity (Colossus)."
         },
         {
          "name": "Bishop",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Mutant",
+         "coreMechanics": "Standard Bishop Incinerate/Prowess threats; community explicitly warns against bringing Nimrod here.",
+         "recommendedCounters": [
+          {
+           "champion": "Infamous Iron Man",
+           "why": "SP3 into SP2 nukes Bishop safely."
+          },
+          {
+           "champion": "Ant-Man (Future)",
+           "why": "Tech durability and power/glancing control."
+          },
+          {
+           "champion": "Omega Sentinel",
+           "why": "Incinerate-immune Tech counter."
+          },
+          {
+           "champion": "Ghost",
+           "why": "Phases Incinerates and bursts quickly."
+          },
+          {
+           "champion": "Peni Parker",
+           "why": "Incinerate-immune Tech counter."
+          }
+         ],
+         "weakness": "Incinerate immunity and non-Nimrod Tech energy/power control."
         },
         {
          "name": "Quicksilver",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Science",
+         "coreMechanics": "High-speed multi-hit defender with standard Evade and Whiplash threats.",
+         "recommendedCounters": [
+          {
+           "champion": "Nick Fury",
+           "why": "True Strike/anti-Evade and massive Bleeds."
+          },
+          {
+           "champion": "Kingpin",
+           "why": "Purifies Whiplash and dominates with Skill burst."
+          },
+          {
+           "champion": "Kate Bishop",
+           "why": "Coldsnap shuts down Evade cleanly."
+          },
+          {
+           "champion": "Mole Man",
+           "why": "True Accuracy and Purify."
+          }
+         ],
+         "weakness": "Evade counters, True Strike, and Purify."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 3,
+        "label": "Moderate",
+        "why": "Havok penalizes Tech attackers (-40% Attack) and requires Armor Up uptime, while Bishop and Quicksilver are straightforward with standard counters."
+       },
+       "keyNotes": "Three paths: Doctor Doom (Hulk/CGR friendly), Mysterio (Cosmic/DoT/Mix Master + Armor Break), and Sersi (Mystic—Doctor Doom, Magik, Hood, Longshot). Avoid bringing Nimrod for Bishop or Infamous Iron Man for Havok.",
+       "standard": {
+        "teams": "Cosmic Ghost Rider, Doctor Doom, Infamous Iron Man, Colossus, Nick Fury",
+        "strategy": "Take the Doctor Doom lane with CGR/Hulk or Sersi lane with Doom, then solo Bishop (Infamous Iron Man/Omega Sentinel), Quicksilver (Nick Fury/Kingpin), or Havok (Colossus)."
+       },
+       "pathGuide": {
+        "recommendedTeam": "Cosmic Ghost Rider, Hulk, Doctor Doom, Infamous Iron Man, Omega Sentinel, Colossus, Nick Fury, Kingpin",
+        "globalNotes": "Adrenaline Rush, Hold the Line, Pulling Rank (6-Star & 7-Star), Free Spirited - 4.",
+        "paths": []
+       }
       },
       {
        "id": "8-3-6",
@@ -8450,37 +9343,77 @@
            "name": "Initializing",
            "hpRange": "100% to 91%",
            "mechanics": "If a variant repairs back to 300 stacks, it triggers its Overcharge (Leg: Unstoppable/Stun Immune on SP1/SP2/Heavy final hit; Shield: Repulsor Blast on block; Spirit: Unblockable/Unstoppable/True Sense).",
-           "strategy": "Use Cosmic attackers (avoid Mutants: 35% faster repair). Rotate knockdown -> hit Block -> Striker finisher to break all 3 variants into the 16s Stun window."
+           "strategy": "Rotate cleanly between Knockdown (Leg), Block-hit (Shield), and Striker (Spirit) to break all 3 variants and trigger the 16s Passive Stun window, then Intercept his Overdrive transition."
           },
           {
            "phase": 2,
            "name": "Directive Found",
            "hpRange": "90% to 51%",
            "mechanics": "Variants start at 225 stacks. Hitting a locked variant instantly repairs 100 stacks.",
-           "strategy": "Respect the lock rotation strictly — never hit the same variant twice in a row."
+           "strategy": "Intercept to end Overdrive, then strictly alternate triggers so you never hit a locked Armor Variant. Buff-heavy Cosmics (Venom, Gorr, Hulkling, Angela) break 225 stacks in two hits."
           },
           {
            "phase": 3,
            "name": "Analysis Complete",
            "hpRange": "50% to 6%",
            "mechanics": "Variants randomize between 50 and 250 stacks. Immune to non-self Stuns. Hitting a locked variant triggers its Overcharge.",
-           "strategy": "Watch variant icons carefully; intercept to pause Spirit Overcharge if triggered."
+           "strategy": "Intercept Overdrive, then watch which variant is locked before knocking down, hitting block, or throwing a Striker. Exploit his 3s post-Special Auto-Block to safely chip Shield Armor."
           },
           {
            "phase": 4,
            "name": "I Am Cerastes",
            "hpRange": "5% to 1%",
            "mechanics": "All 3 variants Overcharge indefinitely while draining 4% Max HP over 16s (immune to attacker damage). At 1% HP, Meltdown sets both Attack Ratings to 0 and applies Intimidate; striking Cerastes' Block with a Light Attack triggers 99,999 Direct Damage.",
-           "strategy": "Survive the 16s Overcharge drain cleanly, then tap his Block with a Light Attack at 1% HP to end the fight."
+           "strategy": "Survive and evade for 16 seconds while his HP drains from 5% to 1% (intercepting pauses Spirit Overcharge for 2.5s), then tap his Block with a Light Attack during Meltdown to finish the fight."
           }
          ],
          "suicideFriendly": true,
          "suicideNotes": "400% Spirit Gain Rate lets Striker-heavy/Cosmic buff rotations tear through Armor Variants without excessive Special spam, though avoid Infuriate/Mutants.",
-         "chapterBoss": true
+         "chapterBoss": true,
+         "recommendedCounters": [
+          {
+           "champion": "Venom",
+           "why": "Unique Buffs boost Armor damage up to 125/trigger; Bleeds extend Armor Break duration."
+          },
+          {
+           "champion": "Gorr",
+           "why": "High sustain/regeneration and buff/debuff volume make solos extremely forgiving."
+          },
+          {
+           "champion": "Hulkling",
+           "why": "Cosmic buff stacking shreds Armor stacks rapidly."
+          },
+          {
+           "champion": "Angela",
+           "why": "Multiple unique Buffs accelerate Armor breaks."
+          },
+          {
+           "champion": "Cosmic Ghost Rider",
+           "why": "Huge burst during the 16s Passive Stun window."
+          }
+         ],
+         "weakness": "Cosmic class advantage, Unique Buff stacking (+5 Armor damage per buff, max 125), Armor Break/Damaging Debuffs (+1s break duration), and avoiding Mutant attackers (+35% faster Armor repair)."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 3,
+        "label": "Moderate",
+        "why": "Widely considered the easiest Act 8 Chapter Boss once the 3-variant Corrupted Armor rotation (Knockdown, Block-hit, Striker) is learned."
+       },
+       "keyNotes": "Chapter 8-3 finale against Iron Man (Cerastes). Completing this quest satisfies the story requirement for Valiant (paired with 2x 7-Star Rank 3 champions). Three paths: Doctor Voodoo (Hulk solos), Hyperion ('Eldritch Scar' Mystic path), and Spider-Man (Nick Fury / general).",
+       "standard": {
+        "teams": "Hulk, Venom, Gorr, Hulkling, Doctor Doom",
+        "strategy": "Clear the Doctor Voodoo lane with Hulk, then bring a buff-heavy Cosmic (Venom, Gorr, Hulkling) to rotate Leg/Shield/Spirit breaks and intercept Cerastes' Overdrive transitions."
+       },
+       "pathGuide": {
+        "recommendedTeam": "Gorr, Venom, Hulkling, Cosmic Ghost Rider, Angela, Hulk, Doctor Doom, Wiccan",
+        "globalNotes": "Adrenaline Rush, Hold the Line, Pulling Rank (6-Star & 7-Star), Free Spirited - 4 (+200% Spirit Gain Rate; stacks with Cerastes' +400% Spirit Surge).",
+        "paths": []
+       }
       }
-     ]
+     ],
+     "energyCompletion": 414,
+     "energyExploration": 1242
     },
     {
      "id": "8-4",
@@ -8500,17 +9433,107 @@
        "bosses": [
         {
          "name": "Howard the Duck",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Tech",
+         "coreMechanics": "Shock counters Evade; Phase 2 Miss applies only to Specials—refresh Shocks via Heavy attacks.",
+         "recommendedCounters": [
+          {
+           "champion": "Shuri",
+           "why": "Guaranteed critical Shocks shut down Evade."
+          },
+          {
+           "champion": "Gorr",
+           "why": "Shock debuffs and high Cosmic sustain."
+          },
+          {
+           "champion": "Kate Bishop",
+           "why": "Reliable utility and damage."
+          },
+          {
+           "champion": "Magneto",
+           "why": "#Metal magnetization dominates Howard."
+          },
+          {
+           "champion": "Serpent",
+           "why": "Bypasses Miss/Evade with Cosmic burst."
+          },
+          {
+           "champion": "Ironheart",
+           "why": "Tech control and Shock/Incinerate utility."
+          }
+         ],
+         "weakness": "Shock debuffs, Heavy-refreshed Shock uptime, and #Metal magnetization."
         },
         {
          "name": "Ægon",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Skill",
+         "coreMechanics": "Avoid knockdowns and debuffs to keep the fight clean.",
+         "recommendedCounters": [
+          {
+           "champion": "Hercules",
+           "why": "Fast high-damage clear without relying on debuffs."
+          },
+          {
+           "champion": "Sunspot",
+           "why": "Mutant class advantage and big SP2 burst."
+          },
+          {
+           "champion": "Bishop",
+           "why": "Mutant Prowess burst."
+          },
+          {
+           "champion": "Storm",
+           "why": "Huge Special burst."
+          },
+          {
+           "champion": "Storm (Pyramid X)",
+           "why": "High Prowess Special burst."
+          }
+         ],
+         "weakness": "Non-debuff-reliant Mutant/Cosmic burst."
         },
         {
          "name": "America Chavez",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Mystic",
+         "coreMechanics": "Maintain 3+ buffs on your Attacker while staying below 10 buffs to avoid Degeneration.",
+         "recommendedCounters": [
+          {
+           "champion": "Spider-Ham",
+           "why": "Science Power Sting burst melts her."
+          },
+          {
+           "champion": "Hulk",
+           "why": "SP1 stun-lock chain clears cleanly."
+          },
+          {
+           "champion": "Kingpin",
+           "why": "With Hood synergy for sustain and burst."
+          },
+          {
+           "champion": "Scorpion",
+           "why": "Science DoT and Sting control."
+          }
+         ],
+         "weakness": "Science burst/stun-lock and keeping buff count between 3 and 9."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 2,
+        "label": "Easy",
+        "why": "Low path pressure across all 3 lanes and forgiving boss choices with wide counter pools."
+       },
+       "keyNotes": "Introduces Berserk Nodes alongside Weapon Nodes (disarming/capturing a defender's weapon grants them Berserk abilities, forcing a choice between safer Unarmed play and riskier Capture bonuses). 3 paths per quest.",
+       "standard": {
+        "teams": "Hercules, Titania, Silk, Shuri, Spider-Ham, Hulk",
+        "strategy": "Run the Left lane with Hercules or Right 7-Star Shard lane with Titania/Silk, then take Ægon (Hercules/Bishop) or America Chavez (Hulk/Spider-Ham)."
+       },
+       "pathGuide": {
+        "recommendedTeam": "Hercules, Kingpin, Titania, Silk, Knull, Quicksilver, Shuri, Spider-Ham, Hulk",
+        "globalNotes": "Adrenaline Rush, Hold the Line, Pulling Rank (6-Star & 7-Star), Free Spirited - 4, plus Weapon/Berserk nodes and 1-3 Choice Nodes before the boss.",
+        "paths": []
+       }
       },
       {
        "id": "8-4-2",
@@ -8524,17 +9547,111 @@
        "bosses": [
         {
          "name": "Ikaris",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Cosmic",
+         "coreMechanics": "Buff-heavy Cosmic boss easily punished by Mystic Nullify/Soul Barb or Ronan stun-lock.",
+         "recommendedCounters": [
+          {
+           "champion": "Kushala",
+           "why": "SP2 Soul Barb melts Ikaris rapidly."
+          },
+          {
+           "champion": "Absorbing Man",
+           "why": "High Mystic sustain and damage."
+          },
+          {
+           "champion": "Black Widow (Claire Voyant)",
+           "why": "Buff Immunity and sustain."
+          },
+          {
+           "champion": "Rintrah",
+           "why": "Neutralize and massive SP2 burst."
+          },
+          {
+           "champion": "Ronan",
+           "why": "Stun-lock cheese on Ikaris' buffs."
+          },
+          {
+           "champion": "Tigra",
+           "why": "Neutralize shuts down Ikaris' Energize/Fury loop."
+          }
+         ],
+         "weakness": "Soul Barb, Neutralize, Buff Immunity, and Ronan stun-lock."
         },
         {
          "name": "Professor X",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Mutant",
+         "coreMechanics": "Bypass Miss/Falter to keep combos flowing.",
+         "recommendedCounters": [
+          {
+           "champion": "Cosmic Ghost Rider",
+           "why": "MLLLM Vigilance rotation bypasses Miss/Falter."
+          },
+          {
+           "champion": "Vox",
+           "why": "Vigilance/True buffs ignore Miss."
+          },
+          {
+           "champion": "Kate Bishop",
+           "why": "Reliable Miss bypass and Coldsnap."
+          },
+          {
+           "champion": "Prowler",
+           "why": "Falter-immune Tech counter."
+          },
+          {
+           "champion": "Hercules",
+           "why": "True Sense bypasses Miss cleanly."
+          },
+          {
+           "champion": "Juggernaut",
+           "why": "High burst and Reverse Controls immunity."
+          }
+         ],
+         "weakness": "Miss/Falter counters (True Sense, Vigilance) and Reverse Controls immunity."
         },
         {
          "name": "Black Cat",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Skill",
+         "coreMechanics": "Avoid intercepting to keep her defensive triggers quiet.",
+         "recommendedCounters": [
+          {
+           "champion": "Sunspot",
+           "why": "Mutant class advantage and safe Parry-SP2 burst."
+          },
+          {
+           "champion": "Toad",
+           "why": "Mutant utility and Prowess."
+          },
+          {
+           "champion": "Juggernaut",
+           "why": "Unstoppable burst without intercepting."
+          },
+          {
+           "champion": "Negasonic Teenage Warhead",
+           "why": "Anti-Skill Mutant control."
+          }
+         ],
+         "weakness": "Non-intercept Mutant burst."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 3,
+        "label": "Moderate",
+        "why": "Paths reward specific mechanics (Slow/Taunt, 15-combo Striker, or Buff-punishing Ronan cheese) and bosses are manageable with dedicated counters."
+       },
+       "keyNotes": "Bottom 7-Star Shard lane features buff-heavy defenders that 5-Star Ronan stun-locks (swap in Absorbing Man/BWCV for Sersi).",
+       "standard": {
+        "teams": "Ronan, Absorbing Man, Kushala, Hercules, Cosmic Ghost Rider",
+        "strategy": "Cheese the Bottom 7-Star Shard lane with Ronan (+ Absorbing Man for Sersi) and melt Ikaris with Kushala or Ronan."
+       },
+       "pathGuide": {
+        "recommendedTeam": "Ronan, Absorbing Man, Kushala, Hercules, Onslaught, Silk, Cosmic Ghost Rider, Sunspot",
+        "globalNotes": "Adrenaline Rush, Hold the Line, Pulling Rank (6-Star & 7-Star), Free Spirited - 4, plus Weapon/Berserk nodes.",
+        "paths": []
+       }
       },
       {
        "id": "8-4-3",
@@ -8548,17 +9665,111 @@
        "bosses": [
         {
          "name": "Valkyrie",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Skill",
+         "coreMechanics": "Power Shield combined with a matching Special cycle (throw SP1 or SP2 matching the active timer).",
+         "recommendedCounters": [
+          {
+           "champion": "Kushala",
+           "why": "High Special damage under Power Shield."
+          },
+          {
+           "champion": "America Chavez",
+           "why": "Fast Special cycling and power control."
+          },
+          {
+           "champion": "Bishop",
+           "why": "Massive Prowess-scaled Specials."
+          },
+          {
+           "champion": "Doctor Doom",
+           "why": "Reliable Special cycle and durability."
+          },
+          {
+           "champion": "Symbiote Supreme",
+           "why": "High Special burst."
+          }
+         ],
+         "weakness": "High Special-attack burst matching the Power Shield cycle."
         },
         {
          "name": "Sasquatch",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Mystic",
+         "coreMechanics": "Last 30% HP regeneration requires Heal Block or Heal Reversal; activate Striker within 3 seconds after his Special Attack for a Fury bonus.",
+         "recommendedCounters": [
+          {
+           "champion": "Titania",
+           "why": "Haymaker burst and Science class advantage."
+          },
+          {
+           "champion": "Scorpion",
+           "why": "Petrify/Despair and Science Power Sting."
+          },
+          {
+           "champion": "Count Nefaria",
+           "why": "Strong Science regeneration control."
+          },
+          {
+           "champion": "Quicksilver",
+           "why": "High hit-count and Wither/Despair."
+          },
+          {
+           "champion": "Spider-Ham",
+           "why": "Power Sting burst."
+          },
+          {
+           "champion": "Silk",
+           "why": "Fast Science burst."
+          }
+         ],
+         "weakness": "Science Heal Block/Reversal and post-Special Striker Fury windows."
         },
         {
          "name": "Emma Frost",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Mutant",
+         "coreMechanics": "Power Generator and Kinetic Instigator node combo; Ebony Maw cheeses the node loop.",
+         "recommendedCounters": [
+          {
+           "champion": "Ebony Maw",
+           "why": "Cheeses Emma Frost's node interaction cleanly."
+          },
+          {
+           "champion": "Scorpion",
+           "why": "Rupture pre-fight bypasses Diamond Form immunities."
+          },
+          {
+           "champion": "Hercules",
+           "why": "High burst and True Sense."
+          },
+          {
+           "champion": "Juggernaut",
+           "why": "Reverse Controls immune and high burst."
+          },
+          {
+           "champion": "Ant-Man (Future)",
+           "why": "Tech durability and power control."
+          }
+         ],
+         "weakness": "Ebony Maw cheese, Rupture damage, and Reverse Controls immunity."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 3,
+        "label": "Moderate",
+        "why": "Straightforward lanes, with Sasquatch's final-30% regeneration and Valkyrie's Power Shield Special cycle as the main checks."
+       },
+       "keyNotes": "Emma Frost boss can be cheesed with Ebony Maw; Sasquatch needs Heal Block/Reversal for his final 30% HP.",
+       "standard": {
+        "teams": "Hercules, Sunspot, Titania, Ebony Maw, Kushala",
+        "strategy": "Take the Top Left Striker lane with Hercules or Top Right lane with Sunspot/Titania, then cheese Emma Frost with Ebony Maw or burst Valkyrie with Bishop/Kushala."
+       },
+       "pathGuide": {
+        "recommendedTeam": "Hercules, Sunspot, Titania, Spider-Ham, Kushala, Scorpion, Ebony Maw, Doctor Doom",
+        "globalNotes": "Adrenaline Rush, Hold the Line, Pulling Rank (6-Star & 7-Star), Free Spirited - 4, plus Weapon/Berserk nodes.",
+        "paths": []
+       }
       },
       {
        "id": "8-4-4",
@@ -8572,17 +9783,111 @@
        "bosses": [
         {
          "name": "Spot",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Science",
+         "coreMechanics": "Use Striker immediately after Spot's Special Attack to steal his Debuff Immunity.",
+         "recommendedCounters": [
+          {
+           "champion": "Onslaught",
+           "why": "Massive passive Neuroshock damage bypasses Debuff Immunity concerns."
+          },
+          {
+           "champion": "Kate Bishop",
+           "why": "Coldsnap and high Skill damage."
+          },
+          {
+           "champion": "Kingpin",
+           "why": "Purify and tanky Skill burst."
+          },
+          {
+           "champion": "Hercules",
+           "why": "Fast intercept burst."
+          },
+          {
+           "champion": "Cosmic Ghost Rider",
+           "why": "Huge burst windows."
+          }
+         ],
+         "weakness": "Post-Special Striker steals and passive DoT (Onslaught)."
         },
         {
          "name": "Terrax",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Cosmic",
+         "coreMechanics": "Bleed/Shock-immune energy-damage attackers are strongly favored against Terrax's Rock Field and nodes.",
+         "recommendedCounters": [
+          {
+           "champion": "Absorbing Man",
+           "why": "Uru form handles Rock Field and melts Terrax."
+          },
+          {
+           "champion": "Onslaught",
+           "why": "Energy damage and Neuroshocks shred Terrax."
+          },
+          {
+           "champion": "Kingpin",
+           "why": "Purifies Armor Breaks and sustains through Rock Field."
+          },
+          {
+           "champion": "Hulkling",
+           "why": "High Cosmic burst and survivability."
+          },
+          {
+           "champion": "Serpent",
+           "why": "High durability and burst."
+          }
+         ],
+         "weakness": "Energy damage and Bleed/Shock immunity."
         },
         {
          "name": "Omega Red",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Mutant",
+         "coreMechanics": "Keep Omega Red pinned in the corner to clear Degeneration charges; watch out for Unstoppable triggered by Furies.",
+         "recommendedCounters": [
+          {
+           "champion": "Nimrod",
+           "why": "Tech Mutant-killer that keeps Omega Red cornered and melted."
+          },
+          {
+           "champion": "Warlock",
+           "why": "Bleed immune with Power Drain and Infection."
+          },
+          {
+           "champion": "Omega Sentinel",
+           "why": "Bleed immune Tech counter."
+          },
+          {
+           "champion": "Shuri",
+           "why": "Non-contact attacks bypass Death Spores safely."
+          },
+          {
+           "champion": "Kate Bishop",
+           "why": "High Skill burst."
+          },
+          {
+           "champion": "Ghost",
+           "why": "With Wasp synergy, phases Spores and nukes."
+          }
+         ],
+         "weakness": "Non-contact or Bleed-immune Tech attackers keeping him cornered."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 3,
+        "label": "Moderate",
+        "why": "Requires specific Poison or Shock immunities across lanes and bosses, with Spot's Debuff Immunity stealing and Omega Red's corner-degen management."
+       },
+       "keyNotes": "Bottom 7-Star Shard lane (Mister Sinister start) needs Shock-immune attackers + Striker; Middle lane (Red Goblin start) needs Striker + non-parry stun.",
+       "standard": {
+        "teams": "Doctor Doom, Infamous Iron Man, Shuri, Nimrod, Onslaught, Absorbing Man",
+        "strategy": "Take the Middle lane with Doom/Infamous Iron Man or Bottom lane with Shuri/Warlock, then finish Omega Red (Nimrod/Shuri) or Spot (Onslaught/Kingpin)."
+       },
+       "pathGuide": {
+        "recommendedTeam": "Hercules, Vox, Ghost (Wasp synergy), Doctor Doom, Infamous Iron Man, Shuri, Absorbing Man, Warlock, Onslaught, Nimrod",
+        "globalNotes": "Adrenaline Rush, Hold the Line, Pulling Rank (6-Star & 7-Star), Free Spirited - 4, plus Weapon/Berserk nodes.",
+        "paths": []
+       }
       },
       {
        "id": "8-4-5",
@@ -8596,17 +9901,95 @@
        "bosses": [
         {
          "name": "Jessica Jones",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Science",
+         "coreMechanics": "Bring a Relic; do not throw the same Special Attack twice in a row.",
+         "recommendedCounters": [
+          {
+           "champion": "Chee'ilth",
+           "why": "High Skill Bleed damage and clean control."
+          },
+          {
+           "champion": "Kingpin",
+           "why": "Tanky Skill burst."
+          },
+          {
+           "champion": "Nick Fury",
+           "why": "Fast Bleed damage while alternating Specials."
+          },
+          {
+           "champion": "Hercules",
+           "why": "High burst alternating SP1/SP2."
+          },
+          {
+           "champion": "Kate Bishop",
+           "why": "Reliable Skill utility and damage."
+          }
+         ],
+         "weakness": "Skill class advantage, Relics, and alternating SP1/SP2."
         },
         {
          "name": "Spider-Man (Supreme)",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Mystic",
+         "coreMechanics": "Buff-immune and heavy-focused Science attackers shut down his Miss and Blessing loops.",
+         "recommendedCounters": [
+          {
+           "champion": "Titania",
+           "why": "Buff-immune Science destroyer with Haymaker burst."
+          },
+          {
+           "champion": "Hulk",
+           "why": "High stun-chain burst."
+          },
+          {
+           "champion": "Kate Bishop",
+           "why": "Coldsnap bypasses Miss."
+          }
+         ],
+         "weakness": "Buff Immunity and Science heavy/burst attackers."
         },
         {
          "name": "Captain America (Sam Wilson)",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Tech",
+         "coreMechanics": "Auto-Block and Coldsnap threats; high-sig Angela shrugs Coldsnap and bypasses Auto-Block cleanly.",
+         "recommendedCounters": [
+          {
+           "champion": "Angela",
+           "why": "High-sig Angela bypasses Auto-Block and shrugs Coldsnap."
+          },
+          {
+           "champion": "Serpent",
+           "why": "Cosmic True Focus/burst ignores Auto-Block."
+          },
+          {
+           "champion": "King Groot (Deathless)",
+           "why": "High Cosmic sustain and Armor Breaks."
+          },
+          {
+           "champion": "Hulkling",
+           "why": "High Cosmic burst (watch Coldsnap)."
+          }
+         ],
+         "weakness": "Auto-Block bypass, Coldsnap shrug/immunity, and Cosmic Armor Break."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 2,
+        "label": "Easy",
+        "why": "Very fast lanes with Cosmic Fury/Regen or high-block-penetration attackers, and manageable bosses once Jessica Jones' Special alternation or Sam Wilson's Coldsnap/Auto-Block are covered."
+       },
+       "keyNotes": "Top 7-Star Shard lane rewards Fury + Regen attackers (high-sig Angela + Odin, Hyperion, Deathless King Groot, Galan, Hulkling). High-sig Angela also solos Captain America (Sam Wilson).",
+       "standard": {
+        "teams": "Angela (high sig + Odin), Hulkling, Titania, Chee'ilth, Kingpin",
+        "strategy": "Run the Top 7-Star Shard lane with high-sig Angela + Odin (or Hulkling), then use Angela to solo Captain America (Sam Wilson) or Titania for Spider-Man (Supreme)."
+       },
+       "pathGuide": {
+        "recommendedTeam": "Angela (high sig + Odin), Hyperion, Hulkling, Hercules, Sunspot, Valkyrie, Doctor Doom, Titania, Chee'ilth, Kingpin",
+        "globalNotes": "Adrenaline Rush, Hold the Line, Pulling Rank (6-Star & 7-Star), Free Spirited - 4, plus Weapon/Berserk nodes.",
+        "paths": []
+       }
       },
       {
        "id": "8-4-6",
@@ -8656,30 +10039,90 @@
            "name": "For Justice",
            "hpRange": "100% (Phase 1 HP bar)",
            "mechanics": "SP1/SP2 cost 5% less Power per Divine Punishment stack. Combat Power Rate -25%.",
-           "strategy": "Focus exclusively on punishing Glykhan's Specials and Heavies — raw unpunished hits deal 0 damage. Avoid bringing Immortality/Indestructible champs (instant SP3)."
+           "strategy": "Safely build Prowess Passives by triggering Divine Punishments without capping any single one into a Counter-Attack Charge, then punish his Heavies and Specials with huge Prowess-boosted SP2 bursts."
           },
           {
            "phase": 2,
            "name": "For Vengeance",
            "hpRange": "Full HP reset",
            "mechanics": "Rapidly surges to 2 Bars after Specials and picks SP1 (grants Unstoppable) or SP2 (grants Unblockable) randomly. Durations are 16s after final hit (-4s per missed/blocked hit).",
-           "strategy": "Dex his SP1/SP2 cleanly to shrink the 16s Unstoppable/Unblockable window to 0s, then punish with a combo + Special."
+           "strategy": "Dex his SP1/SP2 cleanly to shorten or eliminate the Unstoppable/Unblockable durations, then punish immediately to chain Prowess-boosted Specials."
           },
           {
            "phase": 3,
            "name": "For Ouroboros",
            "hpRange": "Full HP reset",
            "mechanics": "Starts with all Divine Punishments at max stacks. Triggering them removes stacks and grants Prowess (reapplied after your next damaging combo). Grants 0.75s Never Back Down Passive when Specials/Heavy start in range. Once per fight at lethal blow: 99.96% chance for 16s Indestructible Passive (more aggressive, any hit is instant K.O.).",
-           "strategy": "Clear max Punishment stacks safely to build Prowess, chain clean Special punishes, and play strictly defensive/dex-only for the final 16s Indestructible stand."
+           "strategy": "Trigger punishments cleanly to peel stacks and build Prowess. Once he hits the 16s instant-KO Indestructible at 1% HP, stall safely with long Special animations, strong dexers (Silk, Kitty Pryde), or Hulk stun-chains until Indestructible expires."
           }
          ],
          "suicideFriendly": false,
          "suicideNotes": "Zero damage outside Heavy/Special punish windows, Wound of Defiance bypasses immunities, and Punishment of Obliqueness drains Power on Special activation.",
-         "chapterBoss": true
+         "chapterBoss": true,
+         "recommendedCounters": [
+          {
+           "champion": "Storm",
+           "why": "Massive Prowess-scaled SP2 bursts melt full phases in a single punish window."
+          },
+          {
+           "champion": "Storm (Pyramid X)",
+           "why": "Huge Prowess Special burst."
+          },
+          {
+           "champion": "Kitty Pryde",
+           "why": "Phasing safety and Prowess scaling; safe in Phase 3 Indestructible."
+          },
+          {
+           "champion": "Doctor Doom",
+           "why": "High block proficiency, power control, and clean punish combos."
+          },
+          {
+           "champion": "Juggernaut",
+           "why": "Unstoppable momentum and big Special burst."
+          },
+          {
+           "champion": "Hulk",
+           "why": "Stun-chains extend punish windows and control Phase 3 down to 1%."
+          },
+          {
+           "champion": "Silk",
+           "why": "Auto-evade on Specials makes Phase 2 and Phase 3 16s Indestructible far safer."
+          },
+          {
+           "champion": "Professor X",
+           "why": "Strong Prowess scaling on Specials."
+          },
+          {
+           "champion": "Bishop",
+           "why": "Fast Prowess-boosted SP2 damage."
+          },
+          {
+           "champion": "Black Widow (Claire Voyant)",
+           "why": "SP2 healing offsets Wound of Defiance chip damage."
+          }
+         ],
+         "weakness": "Direct Special burst (Prowess scaling), clean Special/Heavy punishes, and Phase 3 evasion/stall. Avoid DoT-reliant champs and Immortality/Indestructible champs (Hercules)."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 4,
+        "label": "Hard",
+        "why": "Skill-intensive 3-phase Act 8 Boss Glykhan demands clean Special/Heavy punishes, Divine Punishment tracking, and surviving a 16-second instant-KO Indestructible finale."
+       },
+       "keyNotes": "Act 8 Finale against Superior-class boss Glykhan. Do NOT bring Immortality/Indestructible cheese (Hercules) or DoT-reliant attackers—Immortality immediately gives Glykhan SP3 for an instant unpreventable KO. Use the pre-boss Choice Nodes to bring Storm, Storm (Pyramid X), Kitty Pryde, Doom, Juggernaut, Hulk, or Silk.",
+       "standard": {
+        "teams": "Doctor Doom, Storm, Storm (Pyramid X), Kitty Pryde, Hulk, Silk",
+        "strategy": "Solo the Left Mystic lane with Doctor Doom or Absorbing Man, then swap in Storm/Kitty Pryde/Silk/Hulk at the Choice Nodes to punish Glykhan's Specials and survive his Phase 3 16s Indestructible."
+       },
+       "pathGuide": {
+        "recommendedTeam": "Storm, Storm (Pyramid X), Kitty Pryde, Doctor Doom, Juggernaut, Hulk, Silk, Professor X, Bishop, Magneto",
+        "globalNotes": "Adrenaline Rush, Hold the Line, Pulling Rank (6-Star & 7-Star), Free Spirited - 4, plus pre-boss Choice Nodes for Glykhan counters.",
+        "paths": []
+       }
       }
-     ]
+     ],
+     "energyCompletion": 414,
+     "energyExploration": 1242
     }
    ]
   },
