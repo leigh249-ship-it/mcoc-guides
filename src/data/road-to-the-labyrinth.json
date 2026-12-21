@@ -1,0 +1,1322 @@
+{
+ "title": "Road to the Labyrinth",
+ "shorthand": "RTTL",
+ "totalChapters": 4,
+ "totalQuests": 24,
+ "keyNote": "Historically awarded the 'Key to the Labyrinth' required to unlock Labyrinth of Legends. On January 21, 2020, Kabam permanently removed the Key requirement so players can enter Labyrinth of Legends without finishing RTTL first.",
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "Chapter 1: Obscured Entrance",
+   "quests": "1.1 – 1.6",
+   "signatureMechanic": "Introductory fights (no punitive global nodes); great for low-energy Duel/Solo Event farming (e.g., 1.2 Hawkeye for 1 energy).",
+   "difficulty": "1/5 - Easy"
+  },
+  {
+   "chapter": 2,
+   "title": "Chapter 2: Shadowed Path",
+   "quests": "2.1 – 2.6",
+   "signatureMechanic": "Mid-tier progression fights introducing moderate local buffs (Power Gain, Unblockable SP1/SP2, Stun Immunity) in later rounds.",
+   "difficulty": "2/5 - Moderate"
+  },
+  {
+   "chapter": 3,
+   "title": "Chapter 3: Shrouded Road",
+   "quests": "3.1 – 3.6",
+   "signatureMechanic": "Safeguard on ALL nodes (caps any single hit at 1% max HP). All 6 rounds have 8 fights ending in Vision or Crossbones bosses.",
+   "difficulty": "3/5 - Hard"
+  },
+  {
+   "chapter": 4,
+   "title": "Chapter 4: Veiled Gate",
+   "quests": "4.1 – 4.6",
+   "signatureMechanic": "The real Road to the Labyrinth challenge: SP3 unlocked on ALL fights + rotating global nodes (Spiked Armor, Safeguard, Spite, and Mixed Finale in 4.6) + roadblock local nodes (All or Nothing, Starburst, Debuff Immunity, Enhanced Poison).",
+   "difficulty": "4/5 - Very Hard"
+  }
+ ],
+ "completionRewards": [
+  {
+   "item": "4-Star Awakening Gem Crystal",
+   "quantity": 1,
+   "notes": "Full Road to the Labyrinth completion reward"
+  },
+  {
+   "item": "Tier 4 Class Catalyst Crystal",
+   "quantity": 1,
+   "notes": "Full Road to the Labyrinth completion reward"
+  },
+  {
+   "item": "5-Star Hero Crystal Shards",
+   "quantity": 1000,
+   "notes": "Full Road to the Labyrinth completion reward"
+  },
+  {
+   "item": "4-Star Hero Crystal Shards",
+   "quantity": 1350,
+   "notes": "Combined Chapter 3 (500) + Chapter 4 (850) shards"
+  },
+  {
+   "item": "Key to the Labyrinth (Legacy)",
+   "quantity": 1,
+   "notes": "Legacy collectible; no longer required to enter Labyrinth of Legends since Jan 21, 2020"
+  }
+ ],
+ "teamBlueprint": [
+  {
+   "slot": "1. Non-Crit / AAR Carry (Spiked Armor + Safeguard + SW)",
+   "role": "Solves 70% of Chapter 4 single-handedly by bypassing Spiked Armor reflect, Safeguard 1% cap, and Scarlet Witch's Veil of Fortune.",
+   "topPicks": "Crossbones (MVP), Guillotine 2099 (MVP — also Power Drains + Double Immune!), Falcon, Guardian"
+  },
+  {
+   "slot": "2. Heavy DoT / Neurotoxin Nuke (Safeguard + Starburst)",
+   "role": "Melts Safeguard, Punisher Starburst, and non-immune defenders rapidly through stacking Bleed/Poison/Shock/Coldsnap.",
+   "topPicks": "Archangel (duped MVP), Kate Bishop, Onslaught, Omega Red, Human Torch, Nick Fury"
+  },
+  {
+   "slot": "3. Buff-Free Power Controller (Spite + All or Nothing)",
+   "role": "Mandatory for 4.3 Iron Patriot, 4.3 Doctor Strange, and 4.4 All-or-Nothing Wolverine without triggering Spite Power Flood.",
+   "topPicks": "Vision (Classic/AoU), Magik, Doctor Doom, Guillotine 2099, Spider-Man 2099, Warlock, Dormammu"
+  },
+  {
+   "slot": "4. Poison-Immune Carry (Abomination & Scarlet Witch)",
+   "role": "Required for 4.2 & 4.6 Enhanced Poison Abomination and Scarlet Witch safety.",
+   "topPicks": "Warlock, Guillotine 2099, Ultron, Medusa, Hulkling, Hyperion, King Groot, Nimrod"
+  },
+  {
+   "slot": "5. Evade / Utility Specialist (Nightcrawler, Spider-Man, Electro, Ultron)",
+   "role": "Locks down high-Evade bosses, 4.2 Electro Static Shock, and 4.5 Stun-Immune Ultron.",
+   "topPicks": "Falcon, Mole Man, Magneto (Red — #Metal MVP for Ultron/SIM/WM), Medusa (Ultron MVP), Namor (Max Sig for Electro/Spiked Armor)"
+  }
+ ],
+ "chapters1to3": [
+  {
+   "chapter": 1,
+   "quest": "1.1 – 1.6",
+   "title": "Obscured Entrance (Rounds 1–6)",
+   "globalNode": "None",
+   "notableDefendersAndBosses": "Low-PI warm-up fights; 1.2 features a 1-energy Hawkeye useful for fast daily Solo Event testing.",
+   "recommendedChamps": "Any 3*/4*+ roster",
+   "difficulty": "1/5 - Easy"
+  },
+  {
+   "chapter": 2,
+   "quest": "2.1 – 2.6",
+   "title": "Shadowed Path (Rounds 1–6)",
+   "globalNode": "None (Local Power Gain / Unblockable nodes in late rounds)",
+   "notableDefendersAndBosses": "Gradual step-up in health and local specials (e.g., 2.5 Enhanced Power Gain); straightforward clear with modern 4*/5* champs.",
+   "recommendedChamps": "Any 4*/5*+ roster",
+   "difficulty": "2/5 - Moderate"
+  },
+  {
+   "chapter": 3,
+   "quest": "3.1",
+   "title": "Shrouded Road — Round 1",
+   "globalNode": "Safeguard (1% max HP cap per hit)",
+   "notableDefendersAndBosses": "Iron Patriot (Unblockable SP1), Ant-Man, Iron Fist, Ms. Marvel, Colossus, Falcon, Groot -> Boss: Vision (Unblockable SP2, +150% Power Gain)",
+   "recommendedChamps": "Archangel, Crossbones, Guillotine 2099, Magneto (Red), Kate Bishop",
+   "difficulty": "3/5 - Hard"
+  },
+  {
+   "chapter": 3,
+   "quest": "3.2",
+   "title": "Shrouded Road — Round 2",
+   "globalNode": "Safeguard (1% max HP cap per hit)",
+   "notableDefendersAndBosses": "Drax, Wolverine (Stun Immune), Iron Man (Power Gain, Mystic Ward), Winter Soldier, Miles Morales, Juggernaut, Abomination (Debuff Immune + Poison) -> Boss: Crossbones",
+   "recommendedChamps": "Warlock (Abom/Wolvie), Guillotine 2099, Archangel, Crossbones, Falcon",
+   "difficulty": "3/5 - Hard"
+  },
+  {
+   "chapter": 3,
+   "quest": "3.3",
+   "title": "Shrouded Road — Round 3",
+   "globalNode": "Safeguard (1% max HP cap per hit)",
+   "notableDefendersAndBosses": "Hulk, Magik, Falcon, Magneto (Unblockable SP1/SP2), Superior Iron Man (Mystic Ward), Rocket Raccoon, X-23 (Debuff Immune) -> Boss: Vision (Unblockable SP2, Power Gain)",
+   "recommendedChamps": "Crossbones, Falcon, Guillotine 2099, Warlock, Archangel",
+   "difficulty": "3/5 - Hard"
+  },
+  {
+   "chapter": 3,
+   "quest": "3.4",
+   "title": "Shrouded Road — Round 4",
+   "globalNode": "Safeguard (1% max HP cap per hit)",
+   "notableDefendersAndBosses": "Hawkeye (Unblockable SP1), Jane Foster, Thor, War Machine, Electro (Unblockable SP1), Spider-Man (Unblockable SP2), Ronan -> Boss: Crossbones",
+   "recommendedChamps": "Falcon (Electro/Spidey), Namor, Archangel, Crossbones, Omega Red",
+   "difficulty": "3/5 - Hard"
+  },
+  {
+   "chapter": 3,
+   "quest": "3.5",
+   "title": "Shrouded Road — Round 5",
+   "globalNode": "Safeguard (1% max HP cap per hit)",
+   "notableDefendersAndBosses": "Scarlet Witch (Unblockable SP1), Captain America (Stun Immune), Vision (Unblockable SP1/SP2), Rhino (Fissure), Elektra, Ms. Marvel, Deadpool OG (Debuff Immune) -> Boss: Vision OG",
+   "recommendedChamps": "Crossbones, Guillotine 2099, Warlock, Falcon, Archangel",
+   "difficulty": "3/5 - Hard"
+  },
+  {
+   "chapter": 3,
+   "quest": "3.6",
+   "title": "Shrouded Road — Round 6",
+   "globalNode": "Safeguard (1% max HP cap per hit)",
+   "notableDefendersAndBosses": "Gamora (Stun Immune), Joe Fixit (Unblockable SP1), Guillotine (Debuff Immune), Daredevil HK (Stun Immune, 100% Radar), Cyclops (Unblockable SP1, Strike Back), Spider-Gwen, Ultron (Stun Immune, Unblockable SP2) -> Boss: Crossbones",
+   "recommendedChamps": "Medusa / Magneto (Ultron), Crossbones, Guillotine 2099, Falcon, Onslaught",
+   "difficulty": "3/5 - Hard"
+  }
+ ],
+ "chapter4Fights": [
+  {
+   "quest": "4.1",
+   "fightNumber": 1,
+   "defender": "Black Panther (Civil War)",
+   "globalNode": "Spiked Armor",
+   "localNodes": "Stun Immunity, +28% Crit Rate",
+   "difficulty": {
+    "score": 3,
+    "label": "Hard",
+    "rating": "3/5 - Hard"
+   },
+   "standard": {
+    "primaryChamps": "Crossbones, Guillotine 2099, Archangel, Onslaught",
+    "backupChamps": "Guardian, Hercules, Kingpin, Namor",
+    "strategy": "Cannot be parried and reflects crits via Spiked Armor; use non-critting champs (Crossbones, G2099, Guardian) or heavy DoT/Regen and intercept openings."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "strategy": "G2099, Crossbones, and Kingpin shrug/ignore Suicides and bypass Spiked Armor cleanly."
+   }
+  },
+  {
+   "quest": "4.1",
+   "fightNumber": 2,
+   "defender": "Magneto (Classic)",
+   "globalNode": "Spiked Armor",
+   "localNodes": "Unblockable SP1 & SP2",
+   "difficulty": {
+    "score": 3,
+    "label": "Hard",
+    "rating": "3/5 - Hard"
+   },
+   "standard": {
+    "primaryChamps": "Crossbones, Archangel, Human Torch, Quake",
+    "backupChamps": "Guillotine 2099, Namor, Shang-Chi, Scorpion",
+    "strategy": "Avoid #Metal attackers (Magnetized reduces AAR). Dex both specials cleanly and avoid triggering Spiked Armor crits—non-crit or DoT champs melt him."
+   },
+   "suicides": {
+    "verdict": "Viable (Alt Team)",
+    "verdictKey": "viable",
+    "strategy": "Bring non-#Metal Suicides champs (Crossbones, Kingpin, Omega Red, Corvus) and limit SP1/SP2 Recoil."
+   }
+  },
+  {
+   "quest": "4.1",
+   "fightNumber": 3,
+   "defender": "The Vision",
+   "globalNode": "Spiked Armor",
+   "localNodes": "Power Start 2, Enhanced SP2",
+   "difficulty": {
+    "score": 2,
+    "label": "Moderate",
+    "rating": "2/5 - Moderate"
+   },
+   "standard": {
+    "primaryChamps": "Magneto (Red), Crossbones, Guillotine 2099, Corvus Glaive",
+    "backupChamps": "Medusa, Guardian, Hulkling, Kingpin",
+    "strategy": "Starts at 2 bars—bait SP2 immediately (easy dex) before attacking. #Robot is Bleed/Poison immune, so use Magneto (#Metal), Medusa, or non-crit G2099/Crossbones."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "strategy": "G2099, Corvus, Medusa, and Magneto SP3 crush Vision fast once his opening SP2 is baited."
+   }
+  },
+  {
+   "quest": "4.1",
+   "fightNumber": 4,
+   "defender": "Black Bolt",
+   "globalNode": "Spiked Armor",
+   "localNodes": "Unblockable SP2",
+   "difficulty": {
+    "score": 2,
+    "label": "Moderate",
+    "rating": "2/5 - Moderate"
+   },
+   "standard": {
+    "primaryChamps": "Crossbones, Guillotine 2099, Archangel (Bleed), Ghost",
+    "backupChamps": "Guardian, Kingpin, Hercules, Namor",
+    "strategy": "Bait SP1 strictly (SP2 is Unblockable) or dex SP2 cleanly; non-crit/DoT champs ignore Spiked Armor reflect."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "strategy": "Double-immunes (G2099) or Crossbones/Kingpin clear cleanly; watch SP2 dex timing."
+   }
+  },
+  {
+   "quest": "4.1",
+   "fightNumber": 5,
+   "defender": "Thor (Jane Foster)",
+   "globalNode": "Spiked Armor",
+   "localNodes": "+80% Energy Resistance, +200% Power Gain",
+   "difficulty": {
+    "score": 2,
+    "label": "Moderate",
+    "rating": "2/5 - Moderate"
+   },
+   "standard": {
+    "primaryChamps": "Crossbones, Archangel, Guillotine 2099, Nick Fury",
+    "backupChamps": "Kingpin, Falcon, Mole Man, Shang-Chi",
+    "strategy": "High Energy Resistance slows Mystic/Energy champs; bait SP1 constantly due to +200% Power Gain and use Physical/Bleed/non-crit carries."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "strategy": "Crossbones, Kingpin, and G2099 ignore Energy Resistance & Spiked Armor cleanly."
+   }
+  },
+  {
+   "quest": "4.1",
+   "fightNumber": 6,
+   "defender": "Venompool",
+   "globalNode": "Spiked Armor",
+   "localNodes": "Stun Immunity",
+   "difficulty": {
+    "score": 3,
+    "label": "Hard",
+    "rating": "3/5 - Hard"
+   },
+   "standard": {
+    "primaryChamps": "Crossbones, Guillotine 2099, Archangel, Onslaught",
+    "backupChamps": "Guardian, Namor, Kushala, Kingpin",
+    "strategy": "Stun Immune—intercept or heavy-punish specials rather than parrying. Non-crit champs or high-sig Namor (reflects Spiked Armor) make him easy."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "strategy": "G2099, Crossbones, Kingpin, and Omega Red shred him safely without parries."
+   }
+  },
+  {
+   "quest": "4.1",
+   "fightNumber": 7,
+   "defender": "Spider-Man (Classic)",
+   "globalNode": "Spiked Armor",
+   "localNodes": "+40% Enhanced Abilities, +28% Crit Rate",
+   "difficulty": {
+    "score": 4,
+    "label": "Very Hard",
+    "rating": "4/5 - Very Hard"
+   },
+   "standard": {
+    "primaryChamps": "Crossbones, Falcon, Mole Man, Nick Fury",
+    "backupChamps": "Guillotine 2099, Archangel, Shang-Chi, Venom",
+    "strategy": "Massive Evade rate from +40% Enhanced Abilities! Bring True Strike/Slow/AAR (Falcon Lock-On, Venom, Mole Man, Crossbones, Archangel)."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "strategy": "Crossbones, Venom (watch Spiked crits), or G2099/Kingpin handle Evade/Spiked safely."
+   }
+  },
+  {
+   "quest": "4.1",
+   "fightNumber": 8,
+   "defender": "Nightcrawler (Boss)",
+   "globalNode": "Spiked Armor",
+   "localNodes": "Enhanced Abilities",
+   "difficulty": {
+    "score": 4,
+    "label": "Very Hard",
+    "rating": "4/5 - Very Hard"
+   },
+   "standard": {
+    "primaryChamps": "Crossbones, Falcon, Archangel, Mole Man",
+    "backupChamps": "Guillotine 2099, Shang-Chi, Venom, Nick Fury",
+    "strategy": "Switch him to Swashbuckling mode first (hit into his block while Evade timer runs), or lock down his Evade with Falcon, Mole Man, Crossbones, or Archangel."
+   },
+   "suicides": {
+    "verdict": "Viable (Alt Team)",
+    "verdictKey": "viable",
+    "strategy": "Switch to Swashbuckling safely; Crossbones & Kingpin handle Spiked Armor + Evade cleanly."
+   }
+  },
+  {
+   "quest": "4.2",
+   "fightNumber": 1,
+   "defender": "Abomination",
+   "globalNode": "Safeguard",
+   "localNodes": "Enhanced Poison, Debilitate 100%",
+   "difficulty": {
+    "score": 3,
+    "label": "Hard",
+    "rating": "3/5 - Hard"
+   },
+   "standard": {
+    "primaryChamps": "Warlock, Guillotine 2099, Hyperion, Medusa",
+    "backupChamps": "Ultron, Nimrod, Hulkling, Captain Marvel (Movie)",
+    "strategy": "CRITICAL POISON GATE: Striking him applies long-duration Poison even on non-crits. Bring Poison-immune DoT/AAR champs (Warlock, G2099, Hyperion, Ultron, Medusa)."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "strategy": "Every Poison-immune / #Robot counter gets free +30% Liquid Courage attack + Willpower healing."
+   }
+  },
+  {
+   "quest": "4.2",
+   "fightNumber": 2,
+   "defender": "Rocket Raccoon",
+   "globalNode": "Safeguard",
+   "localNodes": "Unblockable SP1, +100% Attack, Enhanced SP1",
+   "difficulty": {
+    "score": 2,
+    "label": "Moderate",
+    "rating": "2/5 - Moderate"
+   },
+   "standard": {
+    "primaryChamps": "Archangel, Warlock, Guillotine 2099, Magneto (Red)",
+    "backupChamps": "Falcon, Crossbones, Nick Fury, Kate Bishop",
+    "strategy": "Tiny HP pool makes Safeguard fast, but SP1 is Unblockable and lethal—push to SP2 or dex SP1 cleanly. Bleed/Neurotoxin/Shock DoT bypasses Safeguard completely."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "strategy": "Warlock, G2099, Omega Red, and Magneto (#Metal!) bypass Safeguard rapidly."
+   }
+  },
+  {
+   "quest": "4.2",
+   "fightNumber": 3,
+   "defender": "Black Widow (Classic)",
+   "globalNode": "Safeguard",
+   "localNodes": "Stun Immunity, +28% Crit Rate",
+   "difficulty": {
+    "score": 3,
+    "label": "Hard",
+    "rating": "3/5 - Hard"
+   },
+   "standard": {
+    "primaryChamps": "Archangel (intercept/heavy), Falcon, Kate Bishop, Onslaught",
+    "backupChamps": "Crossbones, Nick Fury, Mole Man, Warlock",
+    "strategy": "Stun Immune + high Evade/Subtlety. Use True Strike/Slow/DoT counters (Falcon, Kate Bishop, Mole Man, Onslaught) to bypass both Evade and Safeguard."
+   },
+   "suicides": {
+    "verdict": "Viable (Alt Team)",
+    "verdictKey": "viable",
+    "strategy": "Warlock, Omega Red, Crossbones, and Onslaught bypass Safeguard cleanly; avoid sloppy parries."
+   }
+  },
+  {
+   "quest": "4.2",
+   "fightNumber": 4,
+   "defender": "Old Man Logan",
+   "globalNode": "Safeguard",
+   "localNodes": "95% Mystic Ward, +150% Power Gain",
+   "difficulty": {
+    "score": 2,
+    "label": "Moderate",
+    "rating": "2/5 - Moderate"
+   },
+   "standard": {
+    "primaryChamps": "Archangel, Warlock, Guillotine 2099, Crossbones",
+    "backupChamps": "Nick Fury, Human Torch, Void, Onslaught",
+    "strategy": "Avoid Mystics (95% Mystic Ward). Bait SP1 constantly due to +150% Power Gain; DoT/AAR bypasses Safeguard and Warlock/Archangel stop his Regen."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "strategy": "Warlock, G2099, Crossbones, and Omega Red shred through Safeguard and control his healing."
+   }
+  },
+  {
+   "quest": "4.2",
+   "fightNumber": 5,
+   "defender": "Electro",
+   "globalNode": "Safeguard",
+   "localNodes": "Unblockable SP1",
+   "difficulty": {
+    "score": 4,
+    "label": "Very Hard",
+    "rating": "4/5 - Very Hard"
+   },
+   "standard": {
+    "primaryChamps": "Falcon, Namor (Max Sig), Archangel, Quake",
+    "backupChamps": "Crossbones, Omega Red, Onslaught, Kate Bishop",
+    "strategy": "Classic roadblock! Static Shock reflects hit damage on top of Safeguard. Use AAR/non-contact/reflect counters (Falcon Lock-On, Max-Sig Namor, Archangel, Omega Red, Onslaught, Quake) and push to SP2."
+   },
+   "suicides": {
+    "verdict": "Viable (Alt Team)",
+    "verdictKey": "viable",
+    "strategy": "Omega Red (Tentacle hits don't take Static Shock!), Max-Sig Namor, and Crossbones excel under Suicides."
+   }
+  },
+  {
+   "quest": "4.2",
+   "fightNumber": 6,
+   "defender": "Juggernaut",
+   "globalNode": "Safeguard",
+   "localNodes": "Unblockable SP1 & SP2",
+   "difficulty": {
+    "score": 3,
+    "label": "Hard",
+    "rating": "3/5 - Hard"
+   },
+   "standard": {
+    "primaryChamps": "She-Hulk, Archangel, Spider-Gwen, Silk",
+    "backupChamps": "Shang-Chi, Kate Bishop, Human Torch, Deathless She-Hulk",
+    "strategy": "Both specials are Unblockable and trigger Unstoppable—dex SP1 cleanly and use Slow/DoT champs (She-Hulk, Archangel, Kate Bishop, Silk) to melt through Safeguard."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "strategy": "She-Hulk/D-She-Hulk (Poison immune + Slow), Omega Red, and Crossbones handle him cleanly."
+   }
+  },
+  {
+   "quest": "4.2",
+   "fightNumber": 7,
+   "defender": "Groot",
+   "globalNode": "Safeguard",
+   "localNodes": "Mystic Ward, Stun Immunity",
+   "difficulty": {
+    "score": 2,
+    "label": "Moderate",
+    "rating": "2/5 - Moderate"
+   },
+   "standard": {
+    "primaryChamps": "Crossbones, Falcon, Guillotine 2099, Onslaught",
+    "backupChamps": "Mole Man, Human Torch, Warlock, Kate Bishop",
+    "strategy": "Bleed-immune, Stun Immune, and Mystic Ward (skip Mystics & Bleeders). Use non-Bleed DoT (Incinerate, Shock, Coldsnap, Neuroshock, Degen) or AAR to bypass Safeguard."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "strategy": "G2099, Warlock, Onslaught, and Crossbones melt Groot cleanly without relying on Bleed or Stun."
+   }
+  },
+  {
+   "quest": "4.2",
+   "fightNumber": 8,
+   "defender": "Thanos (Boss)",
+   "globalNode": "Safeguard",
+   "localNodes": "+200% Champion Boost, Debuff Immunity",
+   "difficulty": {
+    "score": 3,
+    "label": "Hard",
+    "rating": "3/5 - Hard"
+   },
+   "standard": {
+    "primaryChamps": "Crossbones, Falcon, Corvus Glaive, Guillotine 2099",
+    "backupChamps": "Mole Man, Shang-Chi, Hercules, Kitty Pryde",
+    "strategy": "Debuff Immunity shuts down Bleed/Poison/Neurotoxin DoT! Bypass Safeguard via Defensive AAR (Crossbones, Falcon) or Passive DoT (Onslaught, Kitty Pryde, G2099 digi-soul) or steady high-hit combos."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "strategy": "Crossbones (shrugs Suicides + bypasses Safeguard via AAR), G2099, and Kitty Pryde dominate."
+   }
+  },
+  {
+   "quest": "4.3",
+   "fightNumber": 1,
+   "defender": "Iron Patriot",
+   "globalNode": "Spite",
+   "localNodes": "Power Start 1, All or Nothing",
+   "difficulty": {
+    "score": 4,
+    "label": "Very Hard",
+    "rating": "4/5 - Very Hard"
+   },
+   "standard": {
+    "primaryChamps": "Magik, Vision, Doctor Doom, Warlock",
+    "backupChamps": "Guillotine 2099, Hawkeye, Stark Spidey, Psylocke",
+    "strategy": "ALL OR NOTHING ROADBLOCK! Never let him hit 3 bars (he will ONLY throw SP3) and avoid active Buffs (triggers Spite Power Flood + Unblockable). Bring buff-free Power Control (Vision, Magik, Doom, G2099, Hawkeye)."
+   },
+   "suicides": {
+    "verdict": "Not Recommended (Turn OFF)",
+    "verdictKey": "not_recommended",
+    "strategy": "Turn Suicides OFF if using Magik/Vision/Doom (need SP1/SP2 Power Drain spam); G2099/Warlock can keep ON via SP1/SP3."
+   }
+  },
+  {
+   "quest": "4.3",
+   "fightNumber": 2,
+   "defender": "Drax",
+   "globalNode": "Spite",
+   "localNodes": "True Strike, Strike Back",
+   "difficulty": {
+    "score": 3,
+    "label": "Hard",
+    "rating": "3/5 - Hard"
+   },
+   "standard": {
+    "primaryChamps": "Spider-Man 2099, Archangel, Void, Luke Cage",
+    "backupChamps": "Doctor Doom, Kate Bishop, Quake, Vision",
+    "strategy": "Avoid Buffs (triggers Spite) and avoid throwing Specials unless necessary (Strike Back grants him 1 full bar of power!). Use buff-free basic/heavy DoT carries (Archangel, S2099, Void, Quake)."
+   },
+   "suicides": {
+    "verdict": "Viable (Alt Team)",
+    "verdictKey": "viable",
+    "strategy": "Great for basic/heavy Suicides hitters with no buffs (Omega Red, Kingpin, Luke Cage, S2099)—skip SP1/SP2!"
+   }
+  },
+  {
+   "quest": "4.3",
+   "fightNumber": 3,
+   "defender": "Moon Knight",
+   "globalNode": "Spite",
+   "localNodes": "Unblockable SP1, Special 1 Bias",
+   "difficulty": {
+    "score": 2,
+    "label": "Moderate",
+    "rating": "2/5 - Moderate"
+   },
+   "standard": {
+    "primaryChamps": "Spider-Man 2099, Archangel, Kate Bishop, Void",
+    "backupChamps": "Doctor Doom, Luke Cage, Quake, Shang-Chi",
+    "strategy": "Avoid active Buffs (even Dexterity Precision triggers Spite!). Dex SP1 cleanly and burn him down with buff-free damage dealers."
+   },
+   "suicides": {
+    "verdict": "Viable (Alt Team)",
+    "verdictKey": "viable",
+    "strategy": "Buff-free Suicides champs (Omega Red, Kingpin, S2099, Red Hulk) work well; watch Dexterity triggering Spite."
+   }
+  },
+  {
+   "quest": "4.3",
+   "fightNumber": 4,
+   "defender": "Doctor Strange",
+   "globalNode": "Spite",
+   "localNodes": "Stun Immunity, All or Nothing",
+   "difficulty": {
+    "score": 5,
+    "label": "Roadblock",
+    "rating": "5/5 - Roadblock"
+   },
+   "standard": {
+    "primaryChamps": "Vision, Magik, Doctor Doom, Guillotine 2099",
+    "backupChamps": "Spider-Man 2099, Dormammu, Hawkeye, Stark Spidey",
+    "strategy": "DOUBLE HAZARD: Stun Immune + All or Nothing + passive Power Gain! Intercept openings and keep him Power Locked/Drained with buff-free controllers (Magik, Vision, Doom, G2099, Dormammu)."
+   },
+   "suicides": {
+    "verdict": "Not Recommended (Turn OFF)",
+    "verdictKey": "not_recommended",
+    "strategy": "Power-drain SP1/SP2 spam punishes Recoil heavily; if keeping ON, use double-immune G2099, Vision, or Dormammu."
+   }
+  },
+  {
+   "quest": "4.3",
+   "fightNumber": 5,
+   "defender": "Cyclops (Blue Team)",
+   "globalNode": "Spite",
+   "localNodes": "+150% Power Gain, Combo Shield",
+   "difficulty": {
+    "score": 3,
+    "label": "Hard",
+    "rating": "3/5 - Hard"
+   },
+   "standard": {
+    "primaryChamps": "Magik, Vision, Doctor Doom, Spider-Man 2099",
+    "backupChamps": "Archangel, Kate Bishop, Luke Cage, Void",
+    "strategy": "+150% Power Gain + Spite pushes him to SP3 fast if you trigger buffs—use buff-free Power Control or high-burst DoT and bait SP1/SP2 cleanly."
+   },
+   "suicides": {
+    "verdict": "Viable (Alt Team)",
+    "verdictKey": "viable",
+    "strategy": "Double-immune Vision, G2099, or buff-free Omega Red/S2099 control him without feeding Spite."
+   }
+  },
+  {
+   "quest": "4.3",
+   "fightNumber": 6,
+   "defender": "Spider-Man (Symbiote)",
+   "globalNode": "Spite",
+   "localNodes": "Stun Immunity, +40% Buff Duration",
+   "difficulty": {
+    "score": 4,
+    "label": "Very Hard",
+    "rating": "4/5 - Very Hard"
+   },
+   "standard": {
+    "primaryChamps": "Falcon, Mole Man, Spider-Man 2099, Shang-Chi",
+    "backupChamps": "Nick Fury, Venom, Archangel, Crossbones",
+    "strategy": "Stun Immune + Evade + lethal SP2! Bring buff-free Evade counters (Falcon Lock-On, Mole Man, S2099, Shang-Chi) and bait SP1 strictly."
+   },
+   "suicides": {
+    "verdict": "Viable (Alt Team)",
+    "verdictKey": "viable",
+    "strategy": "Buff-free Suicides champs (Kingpin, Omega Red, Mole Man) handle him cleanly; avoid Dexterity spam triggering Spite."
+   }
+  },
+  {
+   "quest": "4.3",
+   "fightNumber": 7,
+   "defender": "Red Hulk",
+   "globalNode": "Spite",
+   "localNodes": "+100% Attack, +80% Energy Resistance",
+   "difficulty": {
+    "score": 3,
+    "label": "Hard",
+    "rating": "3/5 - Hard"
+   },
+   "standard": {
+    "primaryChamps": "Spider-Man 2099, Kate Bishop, Shang-Chi, Nick Fury",
+    "backupChamps": "Archangel (Bleed), Luke Cage, Kingpin, Guillotine 2099",
+    "strategy": "High Energy Resistance + Spite; bring buff-free Physical/Bleed/Rupture hitters (S2099, Shang-Chi, Nick Fury, Kingpin, Kate Bishop) and bait SP1."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "strategy": "Kingpin, Luke Cage, Omega Red, and G2099 shred him cleanly without triggering Spite buffs."
+   }
+  },
+  {
+   "quest": "4.3",
+   "fightNumber": 8,
+   "defender": "Nightcrawler (Boss)",
+   "globalNode": "Spite",
+   "localNodes": "+20% Enhanced Abilities",
+   "difficulty": {
+    "score": 4,
+    "label": "Very Hard",
+    "rating": "4/5 - Very Hard"
+   },
+   "standard": {
+    "primaryChamps": "Falcon, Mole Man, Spider-Man 2099, Archangel",
+    "backupChamps": "Kate Bishop, Shang-Chi, Nick Fury, Quake",
+    "strategy": "Switch him to Swashbuckling mode cleanly (avoid triggering Dexterity buff if possible so Spite doesn't flood his power), or shut down Evade with Falcon/Mole Man/Archangel."
+   },
+   "suicides": {
+    "verdict": "Viable (Alt Team)",
+    "verdictKey": "viable",
+    "strategy": "Bring buff-free Evade counters (Mole Man, Kingpin, Omega Red) and avoid unnecessary SP1/SP2 Recoil."
+   }
+  },
+  {
+   "quest": "4.4",
+   "fightNumber": 1,
+   "defender": "Ms. Marvel (Kamala Khan)",
+   "globalNode": "Spiked Armor",
+   "localNodes": "Outlast, Enhanced Fury",
+   "difficulty": {
+    "score": 2,
+    "label": "Moderate",
+    "rating": "2/5 - Moderate"
+   },
+   "standard": {
+    "primaryChamps": "Crossbones, Guillotine 2099, Onslaught, Guardian",
+    "backupChamps": "Namor, Kingpin, Archangel (Bleeds only), Kushala",
+    "strategy": "Poison-immune; Outlast reduces damage as her HP drops. Non-crit champs (Crossbones, G2099, Guardian) ignore Spiked Armor completely."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "strategy": "G2099, Crossbones, and Kingpin cruise through her cleanly with +60% attack."
+   }
+  },
+  {
+   "quest": "4.4",
+   "fightNumber": 2,
+   "defender": "Punisher",
+   "globalNode": "Spiked Armor",
+   "localNodes": "Starburst",
+   "difficulty": {
+    "score": 4,
+    "label": "Very Hard",
+    "rating": "4/5 - Very Hard"
+   },
+   "standard": {
+    "primaryChamps": "Archangel, Guillotine 2099, Crossbones, King Groot",
+    "backupChamps": "Wolverine, Namor (Max Sig), Mister Sinister, Hercules",
+    "strategy": "STARBURST ROADBLOCK! Passive Degeneration ramps as his HP drops—end the fight FAST with huge DoT/burst (Archangel, G2099) or out-heal with Regen/Namor reflect! Watch Endure at 1% HP."
+   },
+   "suicides": {
+    "verdict": "Viable (Alt Team)",
+    "verdictKey": "viable",
+    "strategy": "High-sustain Suicides carries (Mister Sinister, King Groot, Max-Sig Namor, G2099, Omega Red) out-race Starburst fast."
+   }
+  },
+  {
+   "quest": "4.4",
+   "fightNumber": 3,
+   "defender": "Superior Iron Man",
+   "globalNode": "Spiked Armor",
+   "localNodes": "80% Mystic Ward, Enhanced Armor Up",
+   "difficulty": {
+    "score": 3,
+    "label": "Hard",
+    "rating": "3/5 - Hard"
+   },
+   "standard": {
+    "primaryChamps": "Crossbones, Archangel, Guillotine 2099, Guardian",
+    "backupChamps": "Warlock, Magneto (Red), Namor, Kingpin",
+    "strategy": "Skip Mystics (80% Mystic Ward). Bring non-crit champs or Heal Block/AAR (Warlock, Archangel, G2099 SP2, Magneto #Metal) to stop his Arc Overload Regen."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "strategy": "G2099, Warlock, Crossbones, and Magneto SP3 destroy him while ignoring Spiked Armor/Regen."
+   }
+  },
+  {
+   "quest": "4.4",
+   "fightNumber": 4,
+   "defender": "War Machine",
+   "globalNode": "Spiked Armor",
+   "localNodes": "+40% Enhanced Armor Up, +40% Enhanced Fury, Outlast",
+   "difficulty": {
+    "score": 3,
+    "label": "Hard",
+    "rating": "3/5 - Hard"
+   },
+   "standard": {
+    "primaryChamps": "Crossbones, Magneto (Red), Guillotine 2099, Archangel",
+    "backupChamps": "Medusa, Guardian, Namor, Kingpin",
+    "strategy": "Push strictly to SP2 (never block SP1 gunfire!). Magneto (#Metal), Medusa (Armor Shattered), or non-crit G2099/Crossbones shred him cleanly."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "strategy": "G2099, Crossbones, Magneto SP3, and Medusa clear cleanly while pushing him to SP2."
+   }
+  },
+  {
+   "quest": "4.4",
+   "fightNumber": 5,
+   "defender": "Scarlet Witch (Classic)",
+   "globalNode": "Spiked Armor",
+   "localNodes": "+100% Crit Damage, +28% Crit Rate, Unblockable SP1",
+   "difficulty": {
+    "score": 4,
+    "label": "Very Hard",
+    "rating": "4/5 - Very Hard"
+   },
+   "standard": {
+    "primaryChamps": "Crossbones (MVP), Guillotine 2099 (MVP), Guardian, Hulkling",
+    "backupChamps": "Warlock, Medusa, King Groot, Ultron",
+    "strategy": "BRUTAL COMBINATION: Spiked Armor + Veil of Fortune + Unblockable SP1! Non-critting champs (Crossbones, G2099, Guardian) bypass BOTH Spiked Armor AND Veil of Fortune simultaneously!"
+   },
+   "suicides": {
+    "verdict": "Caution (Avoid Crits)",
+    "verdictKey": "caution",
+    "strategy": "MUST use Double-Immune/No-Crit carries (G2099, Crossbones, Warlock, Ultron) so Veil Heal Block doesn't turn Liquid Courage lethal!"
+   }
+  },
+  {
+   "quest": "4.4",
+   "fightNumber": 6,
+   "defender": "Yellowjacket",
+   "globalNode": "Spiked Armor",
+   "localNodes": "Unblockable SP1, Special 1 Bias",
+   "difficulty": {
+    "score": 3,
+    "label": "Hard",
+    "rating": "3/5 - Hard"
+   },
+   "standard": {
+    "primaryChamps": "Crossbones, Guillotine 2099, Archangel, Guardian",
+    "backupChamps": "Namor, Kingpin, Ghost, Onslaught",
+    "strategy": "Practice dexing Unblockable SP1 laser cleanly; never throw specials while Power Sting is active. Non-crit champs skip Spiked Armor reflect."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "strategy": "G2099, Crossbones, Ghost (phases Power Sting!), and Kingpin clear cleanly."
+   }
+  },
+  {
+   "quest": "4.4",
+   "fightNumber": 7,
+   "defender": "Wolverine",
+   "globalNode": "Spiked Armor",
+   "localNodes": "Stun Immunity, All or Nothing",
+   "difficulty": {
+    "score": 5,
+    "label": "Roadblock",
+    "rating": "5/5 - Roadblock"
+   },
+   "standard": {
+    "primaryChamps": "Vision, Warlock, Guillotine 2099, Magik",
+    "backupChamps": "Doctor Doom, Nimrod, Omega Sentinel, Dormammu",
+    "strategy": "INFAMOUS 4.4 ROADBLOCK! Stun Immune + All or Nothing + Spiked Armor + massive Regen. Vision (Power Burn + Heal Block) or Guillotine 2099 (SP1 Power Drain + SP2 Spectre + zero crits!) counters every single node at once!"
+   },
+   "suicides": {
+    "verdict": "Viable (Alt Team)",
+    "verdictKey": "viable",
+    "strategy": "Guillotine 2099 (double immune + Power Drain + Spectre + no crits) & Warlock/Vision are the best Suicides answers—otherwise turn Suicides OFF for Magik/Doom."
+   }
+  },
+  {
+   "quest": "4.4",
+   "fightNumber": 8,
+   "defender": "Thanos (Boss)",
+   "globalNode": "None (Kinetic Reactor)",
+   "localNodes": "Kinetic Reactor, Debuff Immunity (No Spiked Armor)",
+   "difficulty": {
+    "score": 3,
+    "label": "Hard",
+    "rating": "3/5 - Hard"
+   },
+   "standard": {
+    "primaryChamps": "Hercules, Cosmic Ghost Rider, Guillotine 2099, Corvus Glaive",
+    "backupChamps": "Ghost, Kitty Pryde, Hyperion, Shang-Chi",
+    "strategy": "NO Spiked Armor here! Kinetic Reactor gives him power when you hit his block, and Debuff Immunity blocks DoT—intercept/parry-combo cleanly and bait SP1/SP2 (massive base attack, don't get clipped!)."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "strategy": "No Spiked Armor means full Suicides burst carries (Ghost, Corvus, Kitty, G2099, Hercules) melt him fast!"
+   }
+  },
+  {
+   "quest": "4.5",
+   "fightNumber": 1,
+   "defender": "Rhino",
+   "globalNode": "Safeguard",
+   "localNodes": "Debuff Immunity, +100% Attack",
+   "difficulty": {
+    "score": 5,
+    "label": "Roadblock",
+    "rating": "5/5 - Roadblock"
+   },
+   "standard": {
+    "primaryChamps": "Crossbones (MVP), Falcon (MVP), Guillotine 2099, Kitty Pryde",
+    "backupChamps": "Onslaught, Shang-Chi, Corvus Glaive, Hercules",
+    "strategy": "INFAMOUS 4.5 GATEKEEPER! Debuff Immunity stops Bleed/Poison AND Safeguard caps hit damage while +100% Attack makes his Unblockable dash lethal. Since he is Fight #1, restart free until clean! Crossbones/Falcon AAR bypasses Safeguard completely."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "strategy": "Crossbones, Kitty Pryde, and G2099 shred him—restart for 1 energy if clipped on Fight 1!"
+   }
+  },
+  {
+   "quest": "4.5",
+   "fightNumber": 2,
+   "defender": "Guillotine",
+   "globalNode": "Safeguard",
+   "localNodes": "Unblockable SP2, Power Start 2",
+   "difficulty": {
+    "score": 3,
+    "label": "Hard",
+    "rating": "3/5 - Hard"
+   },
+   "standard": {
+    "primaryChamps": "Archangel, Kate Bishop, Warlock, Crossbones",
+    "backupChamps": "Falcon, Onslaught, Nick Fury, Human Torch",
+    "strategy": "Starts at 2 bars with Unblockable SP2—dex SP2 immediately at fight start (avoid getting hit with Heal Reversal!), then melt through Safeguard with DoT/AAR."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "strategy": "Warlock, Crossbones, Omega Red, and G2099 melt her once opening SP2 is dexed."
+   }
+  },
+  {
+   "quest": "4.5",
+   "fightNumber": 3,
+   "defender": "Superior Iron Man",
+   "globalNode": "Safeguard",
+   "localNodes": "95% Mystic Ward, Unblockable SP1",
+   "difficulty": {
+    "score": 3,
+    "label": "Hard",
+    "rating": "3/5 - Hard"
+   },
+   "standard": {
+    "primaryChamps": "Archangel, Warlock, Magneto (Red), Guillotine 2099",
+    "backupChamps": "Crossbones, Void, Nimrod, Human Torch",
+    "strategy": "Skip Mystics (95% Mystic Ward) and push to SP2 (SP1 is Unblockable). Use Heal Block/AAR (Warlock, Archangel, Magneto #Metal, G2099) to bypass Safeguard & Arc Overload."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "strategy": "Warlock, G2099, Crossbones, and Magneto SP3 cruise through cleanly."
+   }
+  },
+  {
+   "quest": "4.5",
+   "fightNumber": 4,
+   "defender": "Venom",
+   "globalNode": "Safeguard",
+   "localNodes": "+40% Buff Duration, Anamnesis (recalls up to 20 effects)",
+   "difficulty": {
+    "score": 3,
+    "label": "Hard",
+    "rating": "3/5 - Hard"
+   },
+   "standard": {
+    "primaryChamps": "Archangel, Kate Bishop, Crossbones, Falcon",
+    "backupChamps": "Warlock, Guillotine 2099, Onslaught, Shang-Chi",
+    "strategy": "Bait SP1 strictly (fast SP2) and melt straight through Safeguard using stacking DoT (Archangel, Kate Bishop, Onslaught) or Defensive AAR (Crossbones, Falcon)."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "strategy": "Crossbones, Omega Red, Warlock, and G2099 shred Venom comfortably."
+   }
+  },
+  {
+   "quest": "4.5",
+   "fightNumber": 5,
+   "defender": "Daredevil (Hell's Kitchen)",
+   "globalNode": "Safeguard",
+   "localNodes": "100% Perfect Radar Sense, 10% Stun on hits",
+   "difficulty": {
+    "score": 3,
+    "label": "Hard",
+    "rating": "3/5 - Hard"
+   },
+   "standard": {
+    "primaryChamps": "Archangel, Crossbones, Kate Bishop, Onslaught",
+    "backupChamps": "Falcon, Mole Man, Nick Fury, Warlock",
+    "strategy": "100% Radar Sense evades ALL projectile specials—stick to basic/heavy DoT (Archangel, Omega Red, Onslaught) or melee specials / SP3 only."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "strategy": "Omega Red, Crossbones, and Warlock/G2099 SP3 bypass both Radar Sense and Safeguard."
+   }
+  },
+  {
+   "quest": "4.5",
+   "fightNumber": 6,
+   "defender": "Storm (Classic)",
+   "globalNode": "Safeguard",
+   "localNodes": "Unblockable SP2, Special 2 Bias",
+   "difficulty": {
+    "score": 3,
+    "label": "Hard",
+    "rating": "3/5 - Hard"
+   },
+   "standard": {
+    "primaryChamps": "Nimrod, Warlock, Archangel, Guillotine 2099",
+    "backupChamps": "Bastion, Crossbones, Kate Bishop, Ghost",
+    "strategy": "Unblockable SP2 hits like a truck—bait SP1 or master the SP2 delay dex! DoT/Tech #Robots (Nimrod, Warlock, G2099) and Archangel shred through Safeguard."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "strategy": "Nimrod, Warlock, G2099, and Omega Red crush her fast—just don't eat SP2."
+   }
+  },
+  {
+   "quest": "4.5",
+   "fightNumber": 7,
+   "defender": "Ultron",
+   "globalNode": "Safeguard",
+   "localNodes": "Stun Immunity, +200% Power Gain",
+   "difficulty": {
+    "score": 5,
+    "label": "Roadblock",
+    "rating": "5/5 - Roadblock"
+   },
+   "standard": {
+    "primaryChamps": "Magneto (Red — MVP), Medusa (MVP), Warlock, Guillotine 2099",
+    "backupChamps": "Crossbones, Falcon, Onslaught, Corvus Glaive",
+    "strategy": "HARDEST 4.5 PATH FIGHT! Stun Immune + Safeguard + 200% Power Gain + double Regen (50% & 25%) + periodic Evade. Medusa's Armor Shattered shuts down his entire kit (Evade, Regen, Power Gain!), or Magneto (#Metal!) destroys him!"
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "strategy": "Medusa (Poison immune), Magneto SP3, Warlock (Infection stops Regen!), and G2099 dominate with Suicides ON."
+   }
+  },
+  {
+   "quest": "4.5",
+   "fightNumber": 8,
+   "defender": "Nightcrawler (Boss)",
+   "globalNode": "Safeguard",
+   "localNodes": "+20% Enhanced Abilities, +100% Crit Damage",
+   "difficulty": {
+    "score": 4,
+    "label": "Very Hard",
+    "rating": "4/5 - Very Hard"
+   },
+   "standard": {
+    "primaryChamps": "Falcon (MVP), Mole Man, Archangel, Crossbones",
+    "backupChamps": "Kate Bishop, Nick Fury, Shang-Chi, Venom",
+    "strategy": "Switch to Swashbuckling early or lock down his Evade completely with Falcon/Mole Man/Archangel/Crossbones, then burn through Safeguard with DoT or AAR."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "strategy": "Crossbones, Omega Red, and Mole Man/Kingpin handle Safeguard + Evade smoothly."
+   }
+  },
+  {
+   "quest": "4.6",
+   "fightNumber": 1,
+   "defender": "Superior Iron Man",
+   "globalNode": "Spiked Armor",
+   "localNodes": "95% Mystic Ward, +40% Enhanced Armor Up",
+   "difficulty": {
+    "score": 3,
+    "label": "Hard",
+    "rating": "3/5 - Hard"
+   },
+   "standard": {
+    "primaryChamps": "Crossbones, Guillotine 2099, Archangel, Warlock",
+    "backupChamps": "Magneto (Red), Guardian, Namor, Kingpin",
+    "strategy": "Skip Mystics (95% Mystic Ward). Use non-crit/Heal Block champs (G2099, Warlock, Crossbones, Archangel, Magneto) to shut down both Spiked Armor and Arc Overload."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "strategy": "G2099, Warlock, Crossbones, and Magneto SP3 clear Fight 1 easily."
+   }
+  },
+  {
+   "quest": "4.6",
+   "fightNumber": 2,
+   "defender": "Abomination",
+   "globalNode": "Safeguard",
+   "localNodes": "Enhanced Poison, Debilitate",
+   "difficulty": {
+    "score": 3,
+    "label": "Hard",
+    "rating": "3/5 - Hard"
+   },
+   "standard": {
+    "primaryChamps": "Warlock, Guillotine 2099, Hyperion, Medusa",
+    "backupChamps": "Ultron, Nimrod, Hulkling, Captain Marvel (Movie)",
+    "strategy": "Same Poison Gate as 4.2: MUST bring a Poison-immune DoT or AAR counter (Warlock, G2099, Hyperion, Ultron, Medusa) to ignore Enhanced Poison and push through Safeguard."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "strategy": "Every #Robot / Poison-immune counter gets free +30% Liquid Courage damage here."
+   }
+  },
+  {
+   "quest": "4.6",
+   "fightNumber": 3,
+   "defender": "Cyclops (Blue Team)",
+   "globalNode": "Spite",
+   "localNodes": "Combo Shield, +28% Critical Rate",
+   "difficulty": {
+    "score": 3,
+    "label": "Hard",
+    "rating": "3/5 - Hard"
+   },
+   "standard": {
+    "primaryChamps": "Spider-Man 2099, Magik, Vision, Doctor Doom",
+    "backupChamps": "Archangel, Kate Bishop, Luke Cage, Void",
+    "strategy": "Avoid triggering active Buffs (including Dexterity if tight) so Spite doesn't push him to SP3; bait SP1/SP2 cleanly with buff-free damage or Power Control."
+   },
+   "suicides": {
+    "verdict": "Viable (Alt Team)",
+    "verdictKey": "viable",
+    "strategy": "Buff-free Suicides hitters (Omega Red, Kingpin, S2099, Vision, G2099) clear him cleanly."
+   }
+  },
+  {
+   "quest": "4.6",
+   "fightNumber": 4,
+   "defender": "Rocket Raccoon",
+   "globalNode": "Safeguard",
+   "localNodes": "Enhanced SP1 & SP2",
+   "difficulty": {
+    "score": 2,
+    "label": "Moderate",
+    "rating": "2/5 - Moderate"
+   },
+   "standard": {
+    "primaryChamps": "Archangel, Warlock, Guillotine 2099, Magneto (Red)",
+    "backupChamps": "Crossbones, Falcon, Nick Fury, Kate Bishop",
+    "strategy": "Low HP breather fight—dex SP1/SP2 cleanly and bypass Safeguard rapidly with Bleeds, Shocks, Neurotoxins, or Magneto (#Metal)."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "strategy": "Warlock, G2099, Omega Red, and Magneto clear him in seconds."
+   }
+  },
+  {
+   "quest": "4.6",
+   "fightNumber": 5,
+   "defender": "Venompool",
+   "globalNode": "Spite",
+   "localNodes": "+40% Buff Duration, Stun Immunity",
+   "difficulty": {
+    "score": 3,
+    "label": "Hard",
+    "rating": "3/5 - Hard"
+   },
+   "standard": {
+    "primaryChamps": "Spider-Man 2099, Archangel (intercept), Vision, Doctor Doom",
+    "backupChamps": "Kate Bishop, Shang-Chi, Luke Cage, Quake",
+    "strategy": "Stun Immune + Spite—intercept or punish Heavies/SP1 without triggering Buffs. Buff-free DoT/Power Control melts him cleanly."
+   },
+   "suicides": {
+    "verdict": "Viable (Alt Team)",
+    "verdictKey": "viable",
+    "strategy": "Buff-free Suicides carries (Omega Red, Kingpin, S2099, G2099) bypass Spite safely."
+   }
+  },
+  {
+   "quest": "4.6",
+   "fightNumber": 6,
+   "defender": "Black Panther (Civil War)",
+   "globalNode": "Spiked Armor",
+   "localNodes": "Stun Immunity, +28% Critical Rate",
+   "difficulty": {
+    "score": 3,
+    "label": "Hard",
+    "rating": "3/5 - Hard"
+   },
+   "standard": {
+    "primaryChamps": "Crossbones, Guillotine 2099, Guardian, Onslaught",
+    "backupChamps": "Archangel, Namor, Kingpin, Mole Man",
+    "strategy": "Stun Immune + Spiked Armor (same as 4.1 #1)—avoid parrying, intercept/heavy-punish, and use non-crit or high-DoT carries."
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "strategy": "Crossbones, G2099, Kingpin, and Omega Red cruise cleanly."
+   }
+  },
+  {
+   "quest": "4.6",
+   "fightNumber": 7,
+   "defender": "Scarlet Witch (Classic)",
+   "globalNode": "Spite",
+   "localNodes": "+30% Buff Duration, +28% Critical Rate",
+   "difficulty": {
+    "score": 4,
+    "label": "Very Hard",
+    "rating": "4/5 - Very Hard"
+   },
+   "standard": {
+    "primaryChamps": "Crossbones (No Crits!), Guillotine 2099 (No Crits + Double Immune), Spider-Man 2099, Warlock",
+    "backupChamps": "Hulkling, Medusa, Ultron, Guardian",
+    "strategy": "HARDEST FINAL-ROUND PATH FIGHT! Spite + Veil of Fortune means crits inflict Poison/Heal Block AND her buffs/your buffs feed Spite! Crossbones or Guillotine 2099 (zero crits + zero Veil triggers + buff-safe!) trivializes her."
+   },
+   "suicides": {
+    "verdict": "Caution (Avoid Crits)",
+    "verdictKey": "caution",
+    "strategy": "MUST bring G2099, Warlock, Ultron, or Crossbones—Veil Heal Block + Liquid Courage is instant death on non-immunes!"
+   }
+  },
+  {
+   "quest": "4.6",
+   "fightNumber": 8,
+   "defender": "Thanos (Final Boss)",
+   "globalNode": "Safeguard",
+   "localNodes": "Kinetic Reactor, Debuff Immunity",
+   "difficulty": {
+    "score": 4,
+    "label": "Very Hard",
+    "rating": "4/5 - Very Hard"
+   },
+   "standard": {
+    "primaryChamps": "Crossbones (MVP), Falcon (MVP), Guillotine 2099, Kitty Pryde",
+    "backupChamps": "Corvus Glaive, Onslaught, Hercules, Shang-Chi",
+    "strategy": "FINAL BOSS! Debuff Immunity blocks DoT, Safeguard caps single hits at 1% HP, and Kinetic Reactor feeds him power when hitting block. Use Defensive AAR (Crossbones, Falcon) to shatter Safeguard completely, or G2099/Kitty/Onslaught passive damage. Claim your 4* Awakening Gem & T4CC!"
+   },
+   "suicides": {
+    "verdict": "Optimal (Keep ON)",
+    "verdictKey": "optimal",
+    "strategy": "Crossbones, G2099, Kitty Pryde, and Corvus shred Final Boss Thanos smoothly with Suicides ON."
+   }
+  }
+ ],
+ "keyNodeCounters": [
+  {
+   "node": "Safeguard",
+   "whereFound": "All of Chapter 3, 4.2, 4.5, and 4.6 (#2, #4, #8)",
+   "mechanic": "Prevents defender from losing more than 1% of max HP from any single hit.",
+   "howToBeat": "1) Stacking DoT (Bleed, Poison, Shock, Incinerate, Coldsnap, Neurotoxin, Degen) is NOT capped per hit; 2) Defensive Ability Accuracy Reduction (AAR) turns Safeguard off completely; 3) Max Pacify (3/3) gives a 30% chance to bypass Safeguard while stunned.",
+   "topCounters": "Crossbones, Falcon, Archangel (duped), Kate Bishop, Onslaught, Guillotine 2099, Warlock, Omega Red, Magneto (vs. #Metal), Kitty Pryde"
+  },
+  {
+   "node": "Spiked Armor",
+   "whereFound": "4.1 (all), 4.4 (#1–#7), 4.6 (#1, #6)",
+   "mechanic": "When struck by a Critical Hit, defender gains +20% Physical Resistance for 5s and reflects 6% of their Attack back as Physical Damage.",
+   "howToBeat": "1) Use non-critting champions so Spiked Armor NEVER procs; 2) Use Defensive AAR to prevent it from triggering; 3) Reflect it back with Max-Sig Namor or out-heal via strong Regeneration.",
+   "topCounters": "Crossbones (zero crits!), Guillotine 2099 (zero crits!), Guardian (zero crits!), Namor (Max Sig), Archangel, Falcon, Mister Sinister, King Groot, Wolverine / X-23"
+  },
+  {
+   "node": "Spite",
+   "whereFound": "4.3 (all) and 4.6 (#3, #5, #7)",
+   "mechanic": "Whenever YOU have an active Buff (including Dexterity's Precision buff!), defender gains Power Flood (+18% Power/sec) and 100% Unblockable Specials.",
+   "howToBeat": "Bring completely buff-free champions (and avoid triggering Dexterity unless dodging specials), OR lock the defender's power bar down continuously.",
+   "topCounters": "Spider-Man 2099 (buff-immune!), Vision, Magik, Doctor Doom, Guillotine 2099, Void, Luke Cage, Quake, Kate Bishop, Red Hulk, Omega Red"
+  },
+  {
+   "node": "All or Nothing",
+   "whereFound": "4.3 #1 (Iron Patriot), 4.3 #4 (Doctor Strange), 4.4 #7 (Wolverine)",
+   "mechanic": "Defender will NEVER throw SP1 or SP2—they hold power exclusively until SP3 and launch it immediately.",
+   "howToBeat": "Bring reliable Power Burn / Power Drain / Power Lock champions—or Taunt/SP3-tank champs (Luke Cage, Killmonger, Ghost w/ Hood) to survive SP3.",
+   "topCounters": "Vision (MVP for 4.4 Wolverine!), Magik, Doctor Doom, Guillotine 2099 (SP1 Power Drain), Hawkeye, Dormammu, Warlock, Stark Spidey, Luke Cage"
+  },
+  {
+   "node": "Starburst",
+   "whereFound": "4.4 #2 (Punisher)",
+   "mechanic": "Inflicts unavoidable passive Degeneration whose damage increases the lower the defender's remaining Health gets.",
+   "howToBeat": "Kill Punisher as fast as possible with massive burst/DoT (bypassing Spiked Armor), reflect passive DoT with Max-Sig Namor, or out-heal with strong Regen/Willpower-safe sustain. Watch his Endure!",
+   "topCounters": "Archangel (melts in seconds), Guillotine 2099, Namor (Max Sig), Mister Sinister, King Groot, Hulk (Ragnarok — Face Me!)"
+  },
+  {
+   "node": "Enhanced Poison + Debilitate",
+   "whereFound": "4.2 #1 & 4.6 #2 (Abomination), plus Scarlet Witch Veil of Fortune",
+   "mechanic": "Every hit landed on Abomination has a high chance to inflict long-duration, high-damage Poison.",
+   "howToBeat": "Mandatory Poison-immune or Debuff-shrugging attacker (ideally with DoT or AAR to bypass Safeguard at the same time).",
+   "topCounters": "Warlock, Guillotine 2099, Ultron, Nimrod, Medusa, Hulkling, Hyperion, King Groot, Crossbones (SW)"
+  },
+  {
+   "node": "Debuff Immunity + Safeguard",
+   "whereFound": "4.2 #8 (Thanos), 4.5 #1 (Rhino), 4.6 #8 (Thanos)",
+   "mechanic": "Blocks all Bleed, Poison, Shock, and Neurotoxin DoT debuffs while Safeguard caps every single hit at 1% max HP.",
+   "howToBeat": "Bypass Safeguard with Defensive AAR (Crossbones, Falcon) OR Passive damage-over-time (Onslaught Neuroshocks, G2099 Digi-Soul, Kitty Pryde).",
+   "topCounters": "Crossbones (MVP), Falcon (MVP), Guillotine 2099, Onslaught, Kitty Pryde, Corvus Glaive, Hercules"
+  }
+ ],
+ "suicidesGuide": {
+  "summary": {
+   "chapter4TotalFights": 48,
+   "optimal": 31,
+   "viable": 13,
+   "caution": 2,
+   "notRecommended": 2
+  },
+  "masterySetup": [
+   {
+    "topic": "Liquid Courage & Double Edge",
+    "recommendedRankOrRule": "3/3 Each (with 3/3 Coagulate & 3/3 Willpower)",
+    "whyItMatters": "+60% Attack speeds up Safeguard/Spiked Armor fights (especially for DoT scaling and AAR bypasses) and turns non-immune bleed ticks into net healing."
+   },
+   {
+    "topic": "Recoil",
+    "recommendedRankOrRule": "1/3 ONLY (Use SP3 & Basic/Heavy Loops)",
+    "whyItMatters": "Crucial on Safeguard fights where hitting SP1/SP2 gets capped at 1% HP anyway—save specials for SP3 (zero Recoil) or DoT bursts!"
+   },
+   {
+    "topic": "Pacify (Utility Mastery)",
+    "recommendedRankOrRule": "3/3 (Bonus Anti-Safeguard Tech)",
+    "whyItMatters": "Reduces enemy Defensive Ability Accuracy by 30% while Stunned—giving every Parry-combo a chance to bypass Safeguard & Spiked Armor completely!"
+   },
+   {
+    "topic": "When to Turn Suicides OFF",
+    "recommendedRankOrRule": "4.3 All or Nothing (Iron Patriot / Dr. Strange) & 4.4 Wolverine (if using Magik/Doom)",
+    "whyItMatters": "Spamming SP1/SP2 Power Drains on non-immune power controllers incurs heavy Recoil; keep Suicides ON only if using Double-Immune power controllers (Guillotine 2099, Vision, Warlock, Dormammu)."
+   },
+   {
+    "topic": "Scarlet Witch Warning (4.4 #5 & 4.6 #7)",
+    "recommendedRankOrRule": "NEVER crit SW with a non-Poison-immune champ under Suicides",
+    "whyItMatters": "Veil of Fortune Heal Block shuts off Willpower while Liquid Courage ticks—use Guillotine 2099, Crossbones, Warlock, or Ultron."
+   }
+  ],
+  "bestFullRunSuicidesTeams": [
+   {
+    "teamName": "Double-Immune + No-Crit RTTL Wrecking Crew",
+    "roster": "Guillotine 2099 (MVP), Crossbones (MVP), Warlock, Omega Red, Magneto (Red) / Medusa",
+    "whyItWorks": "Guillotine 2099 solves Spiked Armor, Scarlet Witch, All-or-Nothing Power Drain, and Abomination with zero Recoil/Poison risk; Crossbones shrugs Suicides into Fury and shuts down Safeguard, Rhino, and Thanos; Warlock/Medusa handle Ultron and healing fights."
+   },
+   {
+    "teamName": "Mutant / Reflect Suicides Squad",
+    "roster": "Omega Red, Kitty Pryde, Onslaught, Magneto (Red), Crossbones (or Warlock)",
+    "whyItWorks": "Omega Red starts with Death Field active (melts Safeguard and ignores Electro Static Shock!), Kitty phases Recoil & Unblockable specials, Magneto deletes #Metal fights (Ultron, SIM, WM, Vision), and Warlock/Crossbones cover Abomination & Thanos."
+   }
+  ]
+ }
+}
