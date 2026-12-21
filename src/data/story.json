@@ -2375,17 +2375,365 @@
        "bosses": [
         {
          "name": "Hulk (Ragnarok)",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Science",
+         "bossNodes": [
+          {
+           "name": "Here Comes the Boom",
+           "effect": "Grants Hulk (Ragnarok) Fury when debuffs are applied to the attacker."
+          },
+          {
+           "name": "Chum the Waters",
+           "effect": "Hulk (Ragnarok) will not throw Specials unless Taunted; dashing back to evade applies Taunt."
+          },
+          {
+           "name": "Counter Strike",
+           "effect": "Evading/dexing Hulk grants the attacker a Fury, up to 10; on the 11th evade, Furies are removed and Hulk goes Unblockable for 10 seconds."
+          },
+          {
+           "name": "Blood Drive",
+           "effect": "Rewards Skill champions inflicting Bleed."
+          },
+          {
+           "name": "Third Law",
+           "effect": "If the attacker gains Unstoppable or Unblockable, Hulk gains the same."
+          },
+          {
+           "name": "Blood in the Water",
+           "effect": "Applying Bleed also inflicts Slow on Hulk (Ragnarok), shutting down his Unstoppable and Evade."
+          }
+         ],
+         "coreMechanics": "You must apply Taunt (via dexing/evading or a Taunt champion) so Hulk throws Specials before reaching SP3, while keeping Bleed active to maintain Slow via Blood in the Water. Track Counter Strike stacks so you are not caught by the 11th-evade Unblockable.",
+         "recommendedCounters": [
+          {
+           "champion": "Chee'ilth",
+           "why": "Skill Bleed specialist that keeps Slow active continuously via Blood in the Water."
+          },
+          {
+           "champion": "Nick Fury",
+           "why": "Heavy Bleed output triggers Slow constantly and shreds his health pool."
+          },
+          {
+           "champion": "Kate Bishop",
+           "why": "Coldsnap prevents Evade and melts him while you watch his Unstoppable icon."
+          },
+          {
+           "champion": "Baron Zemo",
+           "why": "Constant Bleeds and Root/Cleanse control trivialize Chum the Waters."
+          },
+          {
+           "champion": "Bullseye",
+           "why": "Guaranteed crits and Bleeds bypass Evade and keep Slow up."
+          },
+          {
+           "champion": "Mole Man",
+           "why": "True Accuracy and Bleeds counter Evade and Unstoppable."
+          }
+         ],
+         "weakness": "Skill Bleed champions keep him permanently Slowed while dex-Taunting his Specials."
         },
         {
          "name": "Longshot",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Mystic",
+         "coreMechanics": "Features Auto-Block and Placebo Buff interactions alongside Longshot's Karma/Pure of Heart mechanics; Science champions bypass the Auto-Block hazard cleanly.",
+         "recommendedCounters": [
+          {
+           "champion": "Titania",
+           "why": "Buff-immune Science nuker that avoids Longshot's Karma punishment and handles Auto-Block."
+          },
+          {
+           "champion": "Photon",
+           "why": "Science counter with strong utility against Mystic mechanics."
+          },
+          {
+           "champion": "Spider-Ham",
+           "why": "Porker Poppers punish Longshot's Special spam safely."
+          },
+          {
+           "champion": "Chee'ilth"
+          },
+          {
+           "champion": "Archangel",
+           "why": "Neurotoxins shut down Longshot's Auto-Block and abilities."
+          },
+          {
+           "champion": "The Serpent",
+           "why": "True Focus bypasses Auto-Block."
+          }
+         ],
+         "weakness": "Science champions and Buff-immune attackers neutralize his Auto-Block and Karma burst."
         },
         {
          "name": "Silver Surfer",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Cosmic",
+         "bossNodes": [
+          {
+           "name": "Eldritch Star",
+           "effect": "Nullifying buffs inflicts Fate Seal."
+          },
+          {
+           "name": "Occult Divinity",
+           "effect": "Silver Surfer gains Nullify, Fate Seal, and Stagger immunity unless you punish his Special attacks."
+          }
+         ],
+         "coreMechanics": "Bait and punish Silver Surfer's Special attacks to disable Occult Divinity, then let Mystic Nullify, Stagger, or Fate Seal champions tear through his Buffs via Eldritch Star.",
+         "recommendedCounters": [
+          {
+           "champion": "Absorbing Man",
+           "why": "Smashes Silver Surfer after punishing a Special; easily tanks/controls the fight."
+          },
+          {
+           "champion": "Wiccan",
+           "why": "Neutralize and Incinerates punish Silver Surfer's constant Buffs."
+          },
+          {
+           "champion": "Kushala",
+           "why": "Nullifies/Soul Barbs his Buffs for rapid burn-down."
+          },
+          {
+           "champion": "Black Widow (Claire Voyant)",
+           "why": "Nullifies Buffs and sustains cleanly."
+          },
+          {
+           "champion": "America Chavez",
+           "why": "Punishes Silver Surfer's Buff count with heavy damage."
+          },
+          {
+           "champion": "Mordo",
+           "why": "Soul Barb converts Silver Surfer's Buffs into massive damage."
+          },
+          {
+           "champion": "The Destroyer",
+           "why": "Mystic Buff control counter highlighted by community."
+          }
+         ],
+         "weakness": "Punishing his Specials removes his Occult immunity, leaving him wide open to Mystic Buff control."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 2,
+        "label": "Moderate",
+        "why": "Accessible opening quest with straightforward Cosmic Plasma and Mutant Power Shield lanes; Silver Surfer is widely rated one of the easiest bosses in 9.1."
+       },
+       "keyNotes": "Introduces Act 9's streamlined 3-path layout (6 path defenders plus a choice of 1 of 3 bosses, with Choice Nodes right before the boss island). Path 1 rewards Armor Break Cosmics, Path 2 rewards buff-free Special nukers under Power Shield, and Path 3 introduces the new Scourge mechanic (Proliferate/Clarify).",
+       "standard": {
+        "teams": "Easy completion: Cosmic Armor Break team (Hercules, Venom, Cosmic Ghost Rider, Angela, Hulkling) plus a Mystic boss killer (Absorbing Man, Wiccan, or Kushala) for Silver Surfer.",
+        "strategy": "Take Path 1 (Middle) with Cosmic Armor Break attackers or Path 2 (Bottom) with buff-free Special nukers (Kate Bishop/Bishop/Domino), swap in your Mystic counter at the pre-boss Choice Node, and punish Silver Surfer's Specials to clear Occult Divinity."
+       },
+       "rewards": {
+        "completion": [
+         "20x Tier 5 Class ISO-8",
+         "15x Tier 6 Class ISO-8"
+        ],
+        "exploration": [
+         "20x Tier 5 Class ISO-8",
+         "15x Tier 6 Class ISO-8"
+        ]
+       },
+       "pathGuide": {
+        "recommendedTeam": "Path 1: Hercules (with Captain America Infinity War synergy), Angela, Cosmic Ghost Rider, Venom, Hulkling, Adam Warlock, Knull, The Serpent, Ronan. Path 2: Kate Bishop, Domino, Bishop, Storm, Storm (Pyramid X), Archangel, Joe Fixit, Onslaught, Apocalypse, Mister Sinister. Path 3: Angela (with Odin pre-fights), Ghost, Kingpin, Warlock, The Serpent.",
+        "globalNotes": "Adrenaline Rush, Hold the Line, Pulling Rank - 7-Stars, Free Spirited - 3. Includes 1-3 Choice Nodes right before the boss island.",
+        "paths": [
+         {
+          "name": "Path 1 (Middle / Easy — Plasmatic Aura)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Rocket Raccoon",
+            "classes": "Tech",
+            "pathNodes": [
+             "Plasmatic Aura",
+             "Fracture",
+             "Combat Deja Vu",
+             "Impartial Defiance",
+             "Incinerate Immunity"
+            ],
+            "primaryChamp": "Hercules",
+            "backupChamp": "Cosmic Ghost Rider",
+            "notes": "Apply Armor Break to trigger Plasmatic Aura damage and avoid repeating the same combo ender or Special to play around Combat Deja Vu."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Emma Frost",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Plasmatic Aura",
+             "Fracture",
+             "Combat Deja Vu",
+             "Impartial Defiance",
+             "Incinerate Immunity"
+            ],
+            "primaryChamp": "Venom",
+            "backupChamp": "Hulkling",
+            "notes": "Armor Break disables Diamond Form; watch for inverted controls during Special attacks when she is in Telepath Form."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Sentinel",
+            "classes": "Tech",
+            "pathNodes": [
+             "Plasmatic Aura",
+             "Fracture",
+             "Combat Deja Vu",
+             "Impartial Defiance",
+             "Incinerate Immunity"
+            ],
+            "primaryChamp": "Angela",
+            "backupChamp": "Knull",
+            "notes": "Vary combo enders to avoid building Sentinel's Analysis charges and triggering Combat Deja Vu; Armor Break handles his Armor Ups."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Deadpool (X-Force)",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Plasmatic Aura",
+             "Fracture",
+             "Combat Deja Vu",
+             "Impartial Defiance",
+             "Incinerate Immunity"
+            ],
+            "primaryChamp": "Cosmic Ghost Rider",
+            "backupChamp": "Adam Warlock",
+            "notes": "Standard Plasmatic Aura matchup; cycle Armor Breaks and finish quickly."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Green Goblin",
+            "classes": "Tech",
+            "pathNodes": [
+             "Plasmatic Aura",
+             "Fracture",
+             "Combat Deja Vu",
+             "Impartial Defiance",
+             "Incinerate Immunity"
+            ],
+            "primaryChamp": "Hulkling",
+            "backupChamp": "The Serpent",
+            "notes": "Bait Special 1 and dex the laser beam to avoid Incinerate/Poison; keep Armor Break active."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Moondragon",
+            "classes": "Skill",
+            "pathNodes": [
+             "Plasmatic Aura",
+             "Fracture",
+             "Combat Deja Vu",
+             "Impartial Defiance",
+             "Incinerate Immunity"
+            ],
+            "primaryChamp": "Hercules",
+            "backupChamp": "Venom",
+            "notes": "Watch her Psionic charges and avoid letting her reach reversed-controls thresholds; Armor Break nukers melt her quickly."
+           }
+          ]
+         },
+         {
+          "name": "Path 2 (Bottom — Power Shield)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Squirrel Girl",
+            "classes": "Skill",
+            "pathNodes": [
+             "X-Terminate",
+             "Rubber Band",
+             "Power Shield",
+             "Power Snack",
+             "Incinerate Immunity",
+             "Adamant Axiom"
+            ],
+            "primaryChamp": "Kate Bishop",
+            "backupChamp": "Domino",
+            "notes": "Avoid champions that gain Buffs (Power Snack feeds defender power); use buff-free Special nukers or Mutant Striker users and watch the Unblockable trigger every 15 hits from Rubber Band."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Morbius",
+            "classes": "Science",
+            "pathNodes": [
+             "X-Terminate",
+             "Rubber Band",
+             "Power Shield",
+             "Power Snack",
+             "Incinerate Immunity",
+             "Adamant Axiom"
+            ],
+            "primaryChamp": "Kate Bishop",
+            "backupChamp": "Domino",
+            "notes": "Dex his Glide dash-in before parrying; one Power Shield-boosted Coldsnap SP1 from Kate Bishop deletes his health pool."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "The Hood",
+            "classes": "Mystic",
+            "pathNodes": [
+             "X-Terminate",
+             "Rubber Band",
+             "Power Shield",
+             "Power Snack",
+             "Incinerate Immunity",
+             "Adamant Axiom"
+            ],
+            "primaryChamp": "Joe Fixit",
+            "backupChamp": "Kate Bishop",
+            "notes": "Do not bring Buff-heavy champions or Power Snack will push The Hood to SP2 invisibility; spam buff-free Specials (e.g., Joe Fixit SP1 Bleeds multiplied by Power Shield)."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Mole Man",
+            "classes": "Skill",
+            "pathNodes": [
+             "X-Terminate",
+             "Rubber Band",
+             "Power Shield",
+             "Power Snack",
+             "Incinerate Immunity",
+             "Adamant Axiom"
+            ],
+            "primaryChamp": "Bishop",
+            "backupChamp": "Storm",
+            "notes": "Bring passive-Stun Mutants (Bishop, Storm, Storm (Pyramid X), or Magneto (House of X) pre-fight) to punish his Stun shrug; Bishop's SP2 burst damage kills him despite Incinerate Immunity."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Mister Negative",
+            "classes": "Science",
+            "pathNodes": [
+             "X-Terminate",
+             "Rubber Band",
+             "Power Shield",
+             "Power Snack",
+             "Incinerate Immunity",
+             "Adamant Axiom"
+            ],
+            "primaryChamp": "Kate Bishop",
+            "backupChamp": "Archangel",
+            "notes": "Spam Special Coldsnaps or Neurotoxins under Power Shield; watch his evade/counter-evade light energy."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Baron Zemo",
+            "classes": "Skill",
+            "pathNodes": [
+             "X-Terminate",
+             "Rubber Band",
+             "Power Shield",
+             "Power Snack",
+             "Incinerate Immunity",
+             "Adamant Axiom"
+            ],
+            "primaryChamp": "Domino",
+            "backupChamp": "Onslaught",
+            "notes": "Bait SP1 if uncomfortable dodging SP2; keep a Special ready when his last Cleanse expires so you are not punished while Rooted."
+           }
+          ]
+         }
+        ]
+       }
       },
       {
        "id": "9-1-2",
@@ -2399,17 +2747,438 @@
        "bosses": [
         {
          "name": "Storm (Pyramid X)",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Mutant",
+         "keyImmunitiesAndResistances": {
+          "immunities": [
+           "Shock"
+          ]
+         },
+         "bossNodes": [
+          {
+           "name": "Escalating Prowess",
+           "effect": "Storm (Pyramid X) builds Prowess throughout the fight."
+          },
+          {
+           "name": "Rise to Power",
+           "effect": "Grants extra power for 3-4 seconds if hit immediately after being knocked down."
+          },
+          {
+           "name": "Shock Immunity",
+           "effect": "Immune to Shock effects."
+          }
+         ],
+         "coreMechanics": "Do not push her to SP2 (lethal with stacked Prowess); bait SP1 repeatedly and wait 3-4 seconds after knocking her down before attacking so Rise to Power does not feed her power. Shock Immunity blocks standard Shock Techs, though Nimrod with Omega Sentinel synergy converts Shock Immunity triggers into Incinerates.",
+         "recommendedCounters": [
+          {
+           "champion": "Ironheart",
+           "why": "Top MCOC NOOB pick; melts Storm (Pyramid X) without relying on Shock."
+          },
+          {
+           "champion": "Iron Man",
+           "why": "Blocks Unblockable Specials from Mutants and removes Prowess with SP1."
+          },
+          {
+           "champion": "Nimrod",
+           "why": "Removes Prowess; with Omega Sentinel synergy, Shock Immunity triggers Incinerates instead."
+          },
+          {
+           "champion": "Ant-Man (Future)",
+           "why": "High Tech damage and power control without needing Shock."
+          },
+          {
+           "champion": "Prowler",
+           "why": "Falter and high non-Shock Tech damage."
+          },
+          {
+           "champion": "Kushala",
+           "why": "Soul Barb punishes her stacked Prowess buffs."
+          },
+          {
+           "champion": "Omega Sentinel",
+           "why": "Plasma/Incinerate damage bypasses Shock Immunity."
+          },
+          {
+           "champion": "Viv Vision",
+           "why": "Solar energy and power control work around Shock Immunity."
+          }
+         ],
+         "weakness": "Baiting SP1 exclusively and using non-Shock Techs or Prowess-punishing Mystics turns it into a straightforward, safe fight."
         },
         {
          "name": "Silver Centurion",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Tech",
+         "coreMechanics": "Straightforward boss fight centered around Shock hazard; bringing a Shock-immune attacker makes the fight simple as long as you practice dodging his Specials.",
+         "recommendedCounters": [
+          {
+           "champion": "Hercules",
+           "why": "Featured MCOC NOOB counter; brute-forces Silver Centurion quickly."
+          },
+          {
+           "champion": "Cosmic Ghost Rider",
+           "why": "Nukes him down in minimal rotations."
+          },
+          {
+           "champion": "Gladiator"
+          },
+          {
+           "champion": "Spider-Ham"
+          }
+         ],
+         "weakness": "Shock-immune attackers and high-burst Cosmic champions."
         },
         {
          "name": "Jabari Panther",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Skill",
+         "coreMechanics": "Rewards bringing a Cleanse counter and intercepting rather than relying on Parry, preventing her Hunt/Cleanse cycles from snowballing.",
+         "recommendedCounters": [
+          {
+           "champion": "Domino",
+           "why": "Ability Accuracy reduction disrupts Cleanse and deals heavy damage."
+          },
+          {
+           "champion": "Onslaught",
+           "why": "Passively punishes Skill Cleanse mechanics and has Bleed resistance."
+          },
+          {
+           "champion": "Bishop",
+           "why": "Passive Stun punishes Cleanse triggers and builds Prowess."
+          },
+          {
+           "champion": "Kitty Pryde",
+           "why": "Phasing ignores hits and intercepts safely."
+          },
+          {
+           "champion": "Negasonic Teenage Warhead",
+           "why": "Counters Skill Purify/Cleanse directly."
+          },
+          {
+           "champion": "Iceman",
+           "why": "Bleed immunity and Coldsnap safety."
+          }
+         ],
+         "weakness": "Mutants that punish Cleanse/Purify (Bishop, Onslaught, Negasonic Teenage Warhead) and clean intercept play."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 2,
+        "label": "Moderate",
+        "why": "Path 1 (Muscle Wizard) is very smooth with Juggernaut or DOT Mystics, though Vision (Aarkus) requires an Armor Break-immune Mystic and Storm (Pyramid X) has Shock Immunity."
+       },
+       "keyNotes": "Features three distinct class/mechanic paths: Path 1 rewards Mystic champions gaining Unstoppable on knockdowns (Muscle Wizard), Path 2 is a Science Body Block lane, and Path 3 is a Scourge Defensive Ability Accuracy / Unblockable toggle lane. All three bosses are manageable with targeted class counters.",
+       "standard": {
+        "teams": "Easy completion: Juggernaut + Kushala + Wiccan (or Doctor Doom for Vision (Aarkus)) for Path 1, plus Ironheart, Iron Man, or Nimrod (with Omega Sentinel synergy) for Storm (Pyramid X).",
+        "strategy": "Run Path 1 with Juggernaut and DOT Mystics, knocking down via Specials to trigger Muscle Wizard Unstoppable without risking Down And Out, then bait SP1 against Storm (Pyramid X)."
+       },
+       "rewards": {
+        "completion": [
+         "20x Tier 5 Class ISO-8",
+         "15x Tier 6 Class ISO-8"
+        ],
+        "exploration": [
+         "20x Tier 5 Class ISO-8",
+         "15x Tier 6 Class ISO-8"
+        ]
+       },
+       "pathGuide": {
+        "recommendedTeam": "Path 1: Juggernaut, Kushala, Wiccan, Symbiote Supreme, Doctor Doom, Werewolf By Night, Mojo, Wong, Absorbing Man. Path 2: Hulk, The Overseer, Silk, She-Hulk, Titania, Scorpion, Hulkling (for Warlock). Path 3: Onslaught, Silk, Archangel, Kate Bishop, Black Cat, Hyperion, Hercules, Nick Fury, Spider-Ham.",
+        "globalNotes": "Adrenaline Rush, Hold the Line, Pulling Rank - 7-Stars, Free Spirited - 3. Includes 1-3 Choice Nodes right before the boss island.",
+        "paths": [
+         {
+          "name": "Path 1 (Easy — Muscle Wizard / Mystic)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "King Groot",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Muscle Wizard",
+             "Can't Stop Won't Stop",
+             "Down And Out",
+             "Act of War",
+             "Adamant Axiom"
+            ],
+            "primaryChamp": "Juggernaut",
+            "backupChamp": "Kushala",
+            "notes": "Knock him down with Specials (avoid Heavy knockdowns unless you have a Special ready for Down And Out) to gain Unstoppable for full damage; fire your Striker to reset declining Block Proficiency."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Rogue",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Muscle Wizard",
+             "Can't Stop Won't Stop",
+             "Down And Out",
+             "Act of War",
+             "Adamant Axiom"
+            ],
+            "primaryChamp": "Juggernaut",
+            "backupChamp": "Kushala",
+            "notes": "Bait SP1 or SP2 (both easily evaded); Juggernaut keeps constant Unstoppable and shreds her with SP2s."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Venompool",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Muscle Wizard",
+             "Can't Stop Won't Stop",
+             "Down And Out",
+             "Act of War",
+             "Adamant Axiom"
+            ],
+            "primaryChamp": "Symbiote Supreme",
+            "backupChamp": "Juggernaut",
+            "notes": "Knock down with a Special (or Heavy directly into SP3/Special to satisfy Down And Out) so Unstoppable amplifies DOT Bleeds or Mystic burst."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Punisher 2099",
+            "classes": "Tech",
+            "pathNodes": [
+             "Muscle Wizard",
+             "Can't Stop Won't Stop",
+             "Down And Out",
+             "Act of War",
+             "Adamant Axiom"
+            ],
+            "primaryChamp": "Kushala",
+            "backupChamp": "Juggernaut",
+            "notes": "Bait SP1 and block his Specials; use your Striker as soon as available to keep Block Proficiency high so he does not become Unblockable."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Vision (Aarkus)",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Muscle Wizard",
+             "Can't Stop Won't Stop",
+             "Down And Out",
+             "Act of War",
+             "Adamant Axiom"
+            ],
+            "primaryChamp": "Wiccan",
+            "backupChamp": "Doctor Doom",
+            "notes": "Requires an Armor Break-immune Mystic (Wiccan, Doctor Doom, or Diablo) to prevent Coldsnap; watch his initial Tenacity shrug on parry and only knock down with a Special ready."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Guillotine 2099",
+            "classes": "Tech",
+            "pathNodes": [
+             "Muscle Wizard",
+             "Can't Stop Won't Stop",
+             "Down And Out",
+             "Act of War",
+             "Adamant Axiom"
+            ],
+            "primaryChamp": "Juggernaut",
+            "backupChamp": "Kushala",
+            "notes": "Wait out her Invisibility Cloak; if her debuffs remove Juggernaut's Unstoppable, throw a Heavy immediately into SP2 to trigger Muscle Wizard Unstoppable and satisfy Down And Out."
+           }
+          ]
+         },
+         {
+          "name": "Path 2 (Science — Body Block)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Medusa",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Body Block",
+             "Never Back Down",
+             "Danger Zone",
+             "Throw Down",
+             "Picture of Health",
+             "Empyreal Defiance"
+            ],
+            "primaryChamp": "Silk",
+            "backupChamp": "Titania",
+            "notes": "Watch Auto-Block when she reaches 3 Furies; Science Slow or Buff-control attackers keep her in check."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Cosmic Ghost Rider",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Body Block",
+             "Never Back Down",
+             "Danger Zone",
+             "Throw Down",
+             "Picture of Health",
+             "Empyreal Defiance"
+            ],
+            "primaryChamp": "Hulk",
+            "backupChamp": "The Overseer",
+            "notes": "Avoid Dexing into Unblockable SP1/SP2 windows; punish his Specials cleanly."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Purgatory",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Body Block",
+             "Never Back Down",
+             "Danger Zone",
+             "Throw Down",
+             "Picture of Health",
+             "Empyreal Defiance"
+            ],
+            "primaryChamp": "Silk",
+            "backupChamp": "Scorpion",
+            "notes": "Keep pressure on with Science attackers and dex her SP1/SP2 cleanly."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Warlock",
+            "classes": "Tech",
+            "pathNodes": [
+             "Body Block",
+             "Never Back Down",
+             "Danger Zone",
+             "Throw Down",
+             "Picture of Health",
+             "Empyreal Defiance"
+            ],
+            "primaryChamp": "Hulkling",
+            "backupChamp": "Hulk",
+            "notes": "Avoid healing while Infected to prevent Power Drain; Hulkling is a strong dedicated counter on this lane."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Gladiator",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Body Block",
+             "Never Back Down",
+             "Danger Zone",
+             "Throw Down",
+             "Picture of Health",
+             "Empyreal Defiance"
+            ],
+            "primaryChamp": "Titania",
+            "backupChamp": "She-Hulk",
+            "notes": "Manage his Confidence stacks and avoid letting him go Unstoppable."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Kushala",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Body Block",
+             "Never Back Down",
+             "Danger Zone",
+             "Throw Down",
+             "Picture of Health",
+             "Empyreal Defiance"
+            ],
+            "primaryChamp": "Silk",
+            "backupChamp": "Scorpion",
+            "notes": "Use buff-light Science attackers so her Blessings/Soul Barb do not punish you."
+           }
+          ]
+         },
+         {
+          "name": "Path 3 (Scourge — Defensive Ability Accuracy / Unblockable Toggle)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Blade",
+            "classes": "Skill",
+            "pathNodes": [
+             "Scourge",
+             "Proliferate - Special Punish",
+             "Clarify - Heavy",
+             "Buff Toggle - Unblockable",
+             "Striker Vulnerability"
+            ],
+            "primaryChamp": "Onslaught",
+            "backupChamp": "Archangel",
+            "notes": "Scourge reduces Defensive Ability Accuracy by 5% per charge (max 20); Heavy attacks remove 3 charges. Watch the Unblockable toggle every 8 seconds."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Hulk (Immortal)",
+            "classes": "Science",
+            "pathNodes": [
+             "Scourge",
+             "Proliferate - Special Punish",
+             "Clarify - Heavy",
+             "Buff Toggle - Unblockable",
+             "Striker Vulnerability"
+            ],
+            "primaryChamp": "Kate Bishop",
+            "backupChamp": "Nick Fury",
+            "notes": "Wait out Immortality and use Heavy attacks to clarify Scourge charges."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Dormammu",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Scourge",
+             "Proliferate - Special Punish",
+             "Clarify - Heavy",
+             "Buff Toggle - Unblockable",
+             "Striker Vulnerability"
+            ],
+            "primaryChamp": "Silk",
+            "backupChamp": "Spider-Ham",
+            "notes": "Avoid Dexing Buffs unnecessarily to minimize Degeneration; use Heavy attacks to keep Scourge stacks down."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Black Widow (Deadly Origin)",
+            "classes": "Skill",
+            "pathNodes": [
+             "Scourge",
+             "Proliferate - Special Punish",
+             "Clarify - Heavy",
+             "Buff Toggle - Unblockable",
+             "Striker Vulnerability"
+            ],
+            "primaryChamp": "Onslaught",
+            "backupChamp": "Archangel",
+            "notes": "Avoid hitting into her Sabotage/Shock windows and watch the 8-second Unblockable toggle."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Joe Fixit",
+            "classes": "Science",
+            "pathNodes": [
+             "Scourge",
+             "Proliferate - Special Punish",
+             "Clarify - Heavy",
+             "Buff Toggle - Unblockable",
+             "Striker Vulnerability"
+            ],
+            "primaryChamp": "Kate Bishop",
+            "backupChamp": "Black Cat",
+            "notes": "Bait SP1 (watch chip/Bleed) and keep Scourge low via Heavy attacks."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Killmonger",
+            "classes": "Skill",
+            "pathNodes": [
+             "Scourge",
+             "Proliferate - Special Punish",
+             "Clarify - Heavy",
+             "Buff Toggle - Unblockable",
+             "Striker Vulnerability"
+            ],
+            "primaryChamp": "Hercules",
+            "backupChamp": "Hyperion",
+            "notes": "Bring Armor Break or play around Reverberation; watch his Indestructible charges after SP2."
+           }
+          ]
+         }
+        ]
+       }
       },
       {
        "id": "9-1-3",
@@ -2423,17 +3192,333 @@
        "bosses": [
         {
          "name": "The Overseer",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Science",
+         "bossNodes": [
+          {
+           "name": "Martial Discipline",
+           "effect": "Critical hits purify debuffs."
+          },
+          {
+           "name": "Staggering Beauty",
+           "effect": "Inflicts Fate Seal when close to the defender."
+          },
+          {
+           "name": "Concussive Resonance",
+           "effect": "Triggers retaliation damage if you hit into his block."
+          },
+          {
+           "name": "Redlining",
+           "effect": "Power Drains when above 2 bars of power."
+          },
+          {
+           "name": "Foresight",
+           "effect": "Intercepting grants a Fury."
+          }
+         ],
+         "coreMechanics": "Do not hit into The Overseer's block (avoids retaliation damage), stay below 2 bars of power for Redlining, and intercept to build Fury via Foresight using high-crit Skill champions.",
+         "recommendedCounters": [
+          {
+           "champion": "Kate Bishop",
+           "why": "MCOC NOOB completion pick; melts him cleanly with SP1 Coldsnaps."
+          },
+          {
+           "champion": "Kingpin",
+           "why": "Shrugs debuffs and hits hard without needing Buffs."
+          },
+          {
+           "champion": "Crossbones",
+           "why": "High Fury/Crit output and Purify."
+          },
+          {
+           "champion": "Elsa Bloodstone",
+           "why": "High crit rate interacts well with Martial Discipline."
+          },
+          {
+           "champion": "Bullseye",
+           "why": "Guaranteed crits trigger Martial Discipline constantly."
+          },
+          {
+           "champion": "Nick Fury",
+           "why": "High damage and Bleeds finish him quickly."
+          },
+          {
+           "champion": "Okoye"
+          }
+         ],
+         "weakness": "Avoiding his block and intercepting with Skill attackers lets you cruise through his health pool."
         },
         {
          "name": "Sauron",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Mutant",
+         "coreMechanics": "Mutant boss designed for Tech counters that handle his Prowess and Unblockable windows (though high-rank Mystics like Werewolf By Night have also soloed him).",
+         "recommendedCounters": [
+          {
+           "champion": "Viv Vision"
+          },
+          {
+           "champion": "Peni Parker",
+           "why": "Auto-Block safety and power burn control Sauron."
+          },
+          {
+           "champion": "Iron Man (Infamous)",
+           "why": "With Peni Parker synergy, controls Sauron's Prowess and power cleanly."
+          },
+          {
+           "champion": "Werewolf By Night"
+          }
+         ],
+         "weakness": "Tech champions with Prowess/power control or Peni Parker synergy."
         },
         {
          "name": "Galan",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Cosmic",
+         "coreMechanics": "Galan goes Unblockable on a short cooldown, and Parrying grants you an Armor Up buff that feeds his Planetary Mass. Using a Striker steals power from him. Block normally without Parrying and use Neutralize or Fate Seal Mystics to keep his Buffs off while knocking him down with Specials to reduce Planetary Mass.",
+         "recommendedCounters": [
+          {
+           "champion": "Wiccan",
+           "why": "Neutralize shuts down Galan's Buffs completely for an easy solo."
+          },
+          {
+           "champion": "Symbiote Supreme",
+           "why": "MCOC NOOB pick; Staggers and Bleeds melt Cosmic Buffs."
+          },
+          {
+           "champion": "Sorcerer Supreme",
+           "why": "Slow, Nullify, and block regen make the fight very safe."
+          },
+          {
+           "champion": "Doctor Doom",
+           "why": "SP3 light-spam loop with Mystic Dispersion and Striker power steal cheeses him."
+          },
+          {
+           "champion": "Tigra",
+           "why": "Neutralize prevents Buffs and heavy SP2 nukes him."
+          },
+          {
+           "champion": "Rintrah",
+           "why": "Neutralize controls Planetary Mass easily."
+          },
+          {
+           "champion": "Kushala",
+           "why": "Nullifies/Soul Barbs his Cosmic Buffs."
+          },
+          {
+           "champion": "Juggernaut"
+          },
+          {
+           "champion": "Sasquatch"
+          }
+         ],
+         "weakness": "Not Parrying (to avoid giving him Armor Up-fueled Planetary Mass) and bringing Neutralize/Fate Seal Mystics."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 4,
+        "label": "Very Hard",
+        "why": "Path 1 (Go for the Throat) is easy, but Path 2 (Can't Touch This + Obstinate Charge + Shadow Boxing) is rated by MCOC NOOB as the worst/most frustrating path in all of 9.1."
+       },
+       "keyNotes": "Contains one of the easiest completion lanes in 9.1 (Path 1 Skill Striker Armor Break) alongside the most notorious exploration lane (Path 2 Can't Touch This with 50% Evade and Obstinate Charge). Galan and The Overseer are straightforward bosses with proper class counters.",
+       "standard": {
+        "teams": "Easy completion: Skill Striker team (Kingpin, Kate Bishop, Crossbones, Mole Man, Falcon) for Path 1 and The Overseer boss.",
+        "strategy": "Take Path 1 (Go for the Throat), fire your Skill Striker early and refresh Armor Break with Heavy attacks, then fight The Overseer without hitting his block. For Path 2 exploration, ignore the Root loop if possible and bring direct anti-Evade counters (Kate Bishop, Shang-Chi, Venom, Archangel)."
+       },
+       "rewards": {
+        "completion": [
+         "20x Tier 5 Class ISO-8",
+         "15x Tier 6 Class ISO-8"
+        ],
+        "exploration": [
+         "20x Tier 5 Class ISO-8",
+         "15x Tier 6 Class ISO-8"
+        ]
+       },
+       "pathGuide": {
+        "recommendedTeam": "Path 1: Kingpin (with Hood/Joe Fixit), Kate Bishop, Crossbones, Elsa Bloodstone, Falcon, Mole Man, Nick Fury, Shang-Chi, Attuma, Okoye. Path 2: Kate Bishop (with America Chavez synergy), Shang-Chi, Archangel, Venom (for Silk), Apocalypse (with Cable), Negasonic Teenage Warhead, Professor X, Bullseye. Path 3: America Chavez (with Odin pre-fights), Knull, Venom, The Serpent, Count Nefaria.",
+        "globalNotes": "Adrenaline Rush, Hold the Line, Pulling Rank - 7-Stars, Free Spirited - 3. Includes 1-3 Choice Nodes right before the boss island.",
+        "paths": [
+         {
+          "name": "Path 1 (Easy — Go for the Throat / Skill Striker)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Luke Cage",
+            "classes": "Science",
+            "pathNodes": [
+             "Go for the Throat",
+             "Natural Armor",
+             "Blood in the Water"
+            ],
+            "primaryChamp": "Kingpin",
+            "backupChamp": "Kate Bishop",
+            "notes": "Use a Skill Striker to inflict a 14-second 30% Armor Break (bypassing Natural Armor's 75% damage reduction) and refresh it with Heavy attacks."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Morningstar",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Go for the Throat",
+             "Natural Armor",
+             "Blood in the Water"
+            ],
+            "primaryChamp": "Kate Bishop",
+            "backupChamp": "Crossbones",
+            "notes": "Avoid Bleed-only attackers if her Bleed retaliation is an issue; keep Striker Armor Break refreshed via Heavy attacks."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Red Goblin",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Go for the Throat",
+             "Natural Armor",
+             "Blood in the Water"
+            ],
+            "primaryChamp": "Kingpin",
+            "backupChamp": "Shang-Chi",
+            "notes": "Apply Striker Armor Break and refresh with Heavies; watch for his SP1/SP2 Incinerates."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Mister Fantastic",
+            "classes": "Science",
+            "pathNodes": [
+             "Go for the Throat",
+             "Natural Armor",
+             "Blood in the Water"
+            ],
+            "primaryChamp": "Falcon",
+            "backupChamp": "Kate Bishop",
+            "notes": "Use anti-Evade Skill counters (Falcon, Kate Bishop, Mole Man, Nick Fury) to stop his Evade while maintaining Armor Break."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Juggernaut",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Go for the Throat",
+             "Natural Armor",
+             "Blood in the Water"
+            ],
+            "primaryChamp": "Shang-Chi",
+            "backupChamp": "Kingpin",
+            "notes": "Use Slow (Shang-Chi) or non-damaging Debuffs to strip his Unstoppable; maintain Striker Armor Break."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Spider-Ham",
+            "classes": "Science",
+            "pathNodes": [
+             "Go for the Throat",
+             "Natural Armor",
+             "Blood in the Water"
+            ],
+            "primaryChamp": "Kate Bishop",
+            "backupChamp": "Mole Man",
+            "notes": "Bring an Evade counter and watch Porker Poppers before throwing Specials; keep Striker Armor Break refreshed."
+           }
+          ]
+         },
+         {
+          "name": "Path 2 (Bottom — Can't Touch This / Evade)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Shang-Chi",
+            "classes": "Skill",
+            "pathNodes": [
+             "Can't Touch This",
+             "Reach Within",
+             "Shadow Boxing",
+             "Obstinate Charge",
+             "X-Striker"
+            ],
+            "primaryChamp": "Kate Bishop",
+            "backupChamp": "Apocalypse",
+            "notes": "Whiff attacks to gain 30% bar of power per whiff (Shadow Boxing), then land Kate's Coldsnap SP1 to shut down the 50% Evade. Alternatively, dash back and hold block 0.5s to Root yourself (Reach Within) and throw a Mutant Striker-boosted Special when they dash in for 20s True Strike."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Human Torch",
+            "classes": "Science",
+            "pathNodes": [
+             "Can't Touch This",
+             "Reach Within",
+             "Shadow Boxing",
+             "Obstinate Charge",
+             "X-Striker"
+            ],
+            "primaryChamp": "Shang-Chi",
+            "backupChamp": "Kate Bishop",
+            "notes": "Every 8 seconds Obstinate Charge makes the next Parry fail (Stun Immune)—re-parry after the gray shield cooldown expires, apply Slow, and whiff attacks to build SP2."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Doctor Strange",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Can't Touch This",
+             "Reach Within",
+             "Shadow Boxing",
+             "Obstinate Charge",
+             "X-Striker"
+            ],
+            "primaryChamp": "Archangel",
+            "backupChamp": "Bishop",
+            "notes": "Re-parry around Obstinate Charge and stack Neurotoxins to shut down Evade; Mutant Striker users gain +200% Special damage Prowess per Striker."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Elsa Bloodstone",
+            "classes": "Skill",
+            "pathNodes": [
+             "Can't Touch This",
+             "Reach Within",
+             "Shadow Boxing",
+             "Obstinate Charge",
+             "X-Striker"
+            ],
+            "primaryChamp": "Kate Bishop",
+            "backupChamp": "Apocalypse",
+            "notes": "Very dangerous if she Evades (triggers her revolver counter-attack). Whiff to SP1 immediately and keep Coldsnap active (America Chavez synergy allows 3 Coldsnaps)."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Silk",
+            "classes": "Science",
+            "pathNodes": [
+             "Can't Touch This",
+             "Reach Within",
+             "Shadow Boxing",
+             "Obstinate Charge",
+             "X-Striker"
+            ],
+            "primaryChamp": "Venom",
+            "backupChamp": "Venompool",
+            "notes": "Venom/Venompool/Red Goblin bypass Spider-Verse Evade automatically; just play around Obstinate Charge and whiff for Specials."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Chee'ilth",
+            "classes": "Skill",
+            "pathNodes": [
+             "Can't Touch This",
+             "Reach Within",
+             "Shadow Boxing",
+             "Obstinate Charge",
+             "X-Striker"
+            ],
+            "primaryChamp": "Kate Bishop",
+            "backupChamp": "Storm (Pyramid X)",
+            "notes": "Hardest fight on the path due to Cleanse + Obstinate Charge + heavy Bleeds on parry. Kate Bishop's Coldsnap and auto-evade Stun bypass both, or use Bleed-immune passive-Stun Mutants (Storm, Storm (Pyramid X), Bishop)."
+           }
+          ]
+         }
+        ]
+       }
       },
       {
        "id": "9-1-4",
@@ -2447,17 +3532,326 @@
        "bosses": [
         {
          "name": "Vox",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Cosmic",
+         "coreMechanics": "Vox has Occult immunity (immune to Nullify and Fate Seal) until you Intercept him, which disables it for 15 seconds. He also has an Unstoppable timer bypassed if he is Bleeding when the timer expires, and gains Evade when knocked down. Intercepting into Symbiote Supreme's SP3 (which Nullifies all buffs and applies Bleed) deletes him rapidly.",
+         "recommendedCounters": [
+          {
+           "champion": "Symbiote Supreme",
+           "why": "MCOC NOOB counter: intercept before SP3 to drop Occult immunity, Nullify all buffs for huge burst, and apply Bleed to stop Unstoppable."
+          },
+          {
+           "champion": "Sorcerer Supreme",
+           "why": "Nullify and Slow control Vox's buffs and Unstoppable."
+          },
+          {
+           "champion": "Wiccan",
+           "why": "Punishes Vox's massive buff stack once Occult immunity is dropped."
+          },
+          {
+           "champion": "Black Widow (Claire Voyant)",
+           "why": "Nullify and sustain handle his buffs cleanly."
+          },
+          {
+           "champion": "Valkyrie"
+          }
+         ],
+         "weakness": "Intercepting right before a Mystic Nullify Special (especially Symbiote Supreme SP3) or keeping Bleed active to prevent Unstoppable."
         },
         {
          "name": "Lady Deathstrike",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Tech",
+         "coreMechanics": "Features Debuff Immunity, Regeneration, and an upgraded Ferocity mechanic; nodes suggest Mystic counters, though strong Cosmic attackers also clear her.",
+         "recommendedCounters": [
+          {
+           "champion": "Hercules",
+           "why": "With Captain America (Infinity War) synergy, brute-forces through her kit cleanly."
+          },
+          {
+           "champion": "Beta Ray Bill"
+          }
+         ],
+         "weakness": "High-burst Cosmic attackers or Mystic counters that out-damage her Regeneration."
         },
         {
          "name": "Black Widow (Claire Voyant)",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Mystic",
+         "bossNodes": [
+          {
+           "name": "Aggressive Regeneration",
+           "effect": "Continuously regenerates health unless hit or reversed."
+          },
+          {
+           "name": "Ebb and Flow - Intercept",
+           "effect": "Protection is removed on Intercept and returns after 12 seconds, purifying all debuffs."
+          },
+          {
+           "name": "Footloose",
+           "effect": "Gains Unstoppable and Evade after throwing a Special attack."
+          }
+         ],
+         "coreMechanics": "Normally requires intercepting to drop Protection and dealing with Footloose Unstoppable/Evade plus Aggressive Regeneration. However, awakened Void completely cheeses her: do NOT intercept (so Protection stays up and never resets to purify your debuffs), just Parry/stall to stack Petrifies and Fear of the Void so Aggressive Regeneration melts her to death.",
+         "recommendedCounters": [
+          {
+           "champion": "Void",
+           "why": "Top cheese counter (awakened): never intercept, stack Petrifies/Fear of the Void to reverse Aggressive Regeneration."
+          },
+          {
+           "champion": "Captain America (Infinity War)",
+           "why": "High sig with Science/Tech/Cosmic teammates reverses Regen via Petrify."
+          },
+          {
+           "champion": "Count Nefaria",
+           "why": "Reverses Regeneration and handles Mystic power."
+          },
+          {
+           "champion": "The Leader",
+           "why": "Reverses Aggressive Regeneration."
+          },
+          {
+           "champion": "Titania",
+           "why": "Strong Science counter if playing the fight straight."
+          },
+          {
+           "champion": "Silk",
+           "why": "Slow counters Footloose Unstoppable and Evade."
+          },
+          {
+           "champion": "Shang-Chi",
+           "why": "Slow handles Footloose cleanly."
+          },
+          {
+           "champion": "Red Guardian",
+           "why": "Slow and Buff Immunity handle Footloose."
+          }
+         ],
+         "weakness": "Awakened Void (without intercepting) turns a punishing fight into a passive Regen-reversal cheese."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 3,
+        "label": "Hard",
+        "why": "Path 1 (Cosmic Horror) is straightforward, but Black Widow (Claire Voyant) is widely rated one of the most tedious/punishing bosses without a Regen-reversal cheese, and Vox requires sharp intercepts."
+       },
+       "keyNotes": "Path 1 pairs Mix Master with a Cosmic Striker Panic node that shuts down Evade/Miss. Path 2 requires Shock-dealing Techs, and Path 3 is a Scourge Evade/Cleanse + Unstoppable lane where cornering the defender removes Scourge charges. Black Widow (Claire Voyant) can be cheesed by awakened Void without intercepting.",
+       "standard": {
+        "teams": "Easy completion: Buff-starting Cosmic team (Hyperion, Venom, Hulkling, Hercules with Odin pre-fight) for Path 1 plus awakened Void for Black Widow (Claire Voyant) boss.",
+        "strategy": "Run Path 1 using Cosmic Striker Panic to shut down Mix Master, then swap in awakened Void at the Choice Node and stall/Parry without intercepting so Black Widow (Claire Voyant) kills herself via reversed Aggressive Regeneration."
+       },
+       "rewards": {
+        "completion": [
+         "20x Tier 5 Class ISO-8",
+         "15x Tier 6 Class ISO-8"
+        ],
+        "exploration": [
+         "20x Tier 5 Class ISO-8",
+         "15x Tier 6 Class ISO-8"
+        ]
+       },
+       "pathGuide": {
+        "recommendedTeam": "Path 1: Hyperion, Venom, Gladiator, Hulkling, Hercules (with Odin pre-fight), Cosmic Ghost Rider (with Odin pre-fight), The Serpent. Path 2: Iron Man (Infamous), Nimrod, Shuri, Red Skull, Guardian. Path 3: Kate Bishop (with America Chavez synergy), Shang-Chi, Silk, Archangel, Falcon, Nick Fury, Quicksilver, Dani Moonstar, Chee'ilth, Valkyrie, Mole Man.",
+        "globalNotes": "Adrenaline Rush, Hold the Line, Pulling Rank - 7-Stars, Free Spirited - 3. Includes 1-3 Choice Nodes right before the boss island.",
+        "paths": [
+         {
+          "name": "Path 1 (Top / Easy — Cosmic Horror)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Nebula",
+            "classes": "Tech",
+            "pathNodes": [
+             "Cosmic Horror",
+             "Mix Master",
+             "True Lies",
+             "Adamant Axiom",
+             "Roll with the Punches"
+            ],
+            "primaryChamp": "Hyperion",
+            "backupChamp": "Venom",
+            "notes": "Start with at least 1 Buff (or Odin pre-fight) to avoid Roll with the Punches Stun reduction; fire your Cosmic Striker to inflict Panic (stops Mix Master Evade) and refresh with Heavy/Striker."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Vulture",
+            "classes": "Tech",
+            "pathNodes": [
+             "Cosmic Horror",
+             "Mix Master",
+             "True Lies",
+             "Adamant Axiom",
+             "Roll with the Punches"
+            ],
+            "primaryChamp": "Venom",
+            "backupChamp": "Hulkling",
+            "notes": "Alternate Light/Medium hits until Cosmic Striker Panic is active, then refresh with Heavies; watch Vulture's Decoy Miss."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Jubilee",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Cosmic Horror",
+             "Mix Master",
+             "True Lies",
+             "Adamant Axiom",
+             "Roll with the Punches"
+            ],
+            "primaryChamp": "Hulkling",
+            "backupChamp": "Hercules",
+            "notes": "Alternate hits for Mix Master until Panic lands; bait SP1 cleanly."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Moon Knight",
+            "classes": "Skill",
+            "pathNodes": [
+             "Cosmic Horror",
+             "Mix Master",
+             "True Lies",
+             "Adamant Axiom",
+             "Roll with the Punches"
+            ],
+            "primaryChamp": "Gladiator",
+            "backupChamp": "Cosmic Ghost Rider",
+            "notes": "Keep Panic active to ignore both Mix Master and his native Evade."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Magneto",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Cosmic Horror",
+             "Mix Master",
+             "True Lies",
+             "Adamant Axiom",
+             "Roll with the Punches"
+            ],
+            "primaryChamp": "Hyperion",
+            "backupChamp": "Venom",
+            "notes": "Avoid #Metal attackers; Hyperion or Venom (non-Metal) bypass Magnetism while refreshing Cosmic Horror Panic."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Hulkbuster",
+            "classes": "Tech",
+            "pathNodes": [
+             "Cosmic Horror",
+             "Mix Master",
+             "True Lies",
+             "Adamant Axiom",
+             "Roll with the Punches"
+            ],
+            "primaryChamp": "The Serpent",
+            "backupChamp": "Hulkling",
+            "notes": "Do not let him corner you with Heavy Shock chains; maintain Panic via Heavy/Striker and bait SP1."
+           }
+          ]
+         },
+         {
+          "name": "Path 3 (Bottom — Scourge Evade / Cleanse)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Captain America (WWII)",
+            "classes": "Science",
+            "pathNodes": [
+             "Scourge - Evade",
+             "Scourge - Cleanse",
+             "Proliferate - Special Knockdown",
+             "Clarify - Cornered",
+             "Buff Toggle - Unstoppable",
+             "Special 2 Bias"
+            ],
+            "primaryChamp": "Kate Bishop",
+            "backupChamp": "Shang-Chi",
+            "notes": "Push defenders to their back wall—each hit while cornered removes 4 Scourge charges. Anti-Evade/Slow counters (Kate Bishop Coldsnap, Shang-Chi, Silk) let you ignore Scourge Evade while waiting out or Slowing Unstoppable."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Iron Fist (Immortal)",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Scourge - Evade",
+             "Scourge - Cleanse",
+             "Proliferate - Special Knockdown",
+             "Clarify - Cornered",
+             "Buff Toggle - Unstoppable",
+             "Special 2 Bias"
+            ],
+            "primaryChamp": "Silk",
+            "backupChamp": "Archangel",
+            "notes": "Use short combos into Heavy to push him to the corner and apply Silk's Slow before Unstoppable triggers; do not bring class disadvantage or Slow will fail."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Wasp",
+            "classes": "Science",
+            "pathNodes": [
+             "Scourge - Evade",
+             "Scourge - Cleanse",
+             "Proliferate - Special Knockdown",
+             "Clarify - Cornered",
+             "Buff Toggle - Unstoppable",
+             "Special 2 Bias"
+            ],
+            "primaryChamp": "Kate Bishop",
+            "backupChamp": "Shang-Chi",
+            "notes": "Corner her quickly or keep Coldsnap/Slow active so she cannot trigger her Shock-counter Evade."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Falcon",
+            "classes": "Skill",
+            "pathNodes": [
+             "Scourge - Evade",
+             "Scourge - Cleanse",
+             "Proliferate - Special Knockdown",
+             "Clarify - Cornered",
+             "Buff Toggle - Unstoppable",
+             "Special 2 Bias"
+            ],
+            "primaryChamp": "Archangel",
+            "backupChamp": "Kate Bishop",
+            "notes": "Parry-Heavy to push Falcon to the corner; at 3+ Neurotoxins Archangel shuts down both Scourge Evade and the Unstoppable toggle."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Hulk",
+            "classes": "Science",
+            "pathNodes": [
+             "Scourge - Evade",
+             "Scourge - Cleanse",
+             "Proliferate - Special Knockdown",
+             "Clarify - Cornered",
+             "Buff Toggle - Unstoppable",
+             "Special 2 Bias"
+            ],
+            "primaryChamp": "Shang-Chi",
+            "backupChamp": "Silk",
+            "notes": "Do not use Archangel (Hulk is Poison Immune); use Shang-Chi (MM for Slow, MLM for Cleanse/Stun, Heavy to refresh) while keeping Hulk cornered."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "America Chavez",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Scourge - Evade",
+             "Scourge - Cleanse",
+             "Proliferate - Special Knockdown",
+             "Clarify - Cornered",
+             "Buff Toggle - Unstoppable",
+             "Special 2 Bias"
+            ],
+            "primaryChamp": "Silk",
+            "backupChamp": "Spider-Gwen",
+            "notes": "SP2 Bias makes her spam SP2; Silk auto-evades her Specials and maintains Slow. Do not interrupt her Heavy after only 2 hits or you will eat return damage."
+           }
+          ]
+         }
+        ]
+       }
       },
       {
        "id": "9-1-5",
@@ -2471,17 +3865,318 @@
        "bosses": [
         {
          "name": "Sandman",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Science",
+         "bossNodes": [
+          {
+           "name": "Brain Drain",
+           "effect": "Inflicts Neuroshock when a Special attack is activated."
+          }
+         ],
+         "coreMechanics": "Centers around managing Brain Drain Neuroshock on Special activation alongside Striker interactions and Sandman's Unstable/Unstoppable kit.",
+         "recommendedCounters": [
+          {
+           "champion": "Baron Zemo"
+          },
+          {
+           "champion": "Kate Bishop",
+           "why": "MCOC NOOB Path 2 boss counter."
+          },
+          {
+           "champion": "Nick Fury"
+          },
+          {
+           "champion": "Kingpin",
+           "why": "Purifies debuffs and brute-forces cleanly."
+          }
+         ],
+         "weakness": "Skill Purify/Cleanse and high-DOT attackers."
         },
         {
          "name": "Kraven",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Skill",
+         "bossNodes": [
+          {
+           "name": "Ebb and Flow - Heavy",
+           "effect": "Protection is removed by knocking Kraven down with a Heavy attack."
+          },
+          {
+           "name": "Down and Out",
+           "effect": "After knocking the defender down, you must hit them with a Special attack within the timer or lose 50% HP."
+          },
+          {
+           "name": "Strike While the Iron is Hot",
+           "effect": "Landing hits while Kraven is in his corner grants Prowess."
+          }
+         ],
+         "coreMechanics": "Push Kraven to his corner to stack Prowess via Strike While the Iron is Hot, knock him down with a Heavy to drop Ebb and Flow Protection, and immediately follow up with a Special attack to satisfy Down and Out without losing 50% HP. Watch his Trap placement and note he still throws SP1 despite SP2 bias.",
+         "recommendedCounters": [
+          {
+           "champion": "Hyperion",
+           "why": "MCOC NOOB pick; passive power gain guarantees a Special is always ready after Heavy knockdowns."
+          },
+          {
+           "champion": "Hercules",
+           "why": "High burst and Immortality forgive mistakes on Down and Out or Trap roots."
+          }
+         ],
+         "weakness": "Champions with fast power gain (Hyperion) who can Heavy-into-Special consistently in the corner."
         },
         {
          "name": "Shocker",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Tech",
+         "bossNodes": [
+          {
+           "name": "Power Detonation",
+           "effect": "Applies Power Detonate that must be cleared by throwing Specials."
+          },
+          {
+           "name": "Loose Cannon",
+           "effect": "Grants Unstoppable/defensive pressure."
+          }
+         ],
+         "coreMechanics": "Features Power Detonation, Loose Cannon, and Stun Immunity if you repeat the same Special. Kabam later removed the original post-Special Heavy knockdown node and patched the early Venom/single-hit Heavy corner-spam cheese (reported patched by December 2024).",
+         "recommendedCounters": [
+          {
+           "champion": "Adam Warlock",
+           "why": "Confirmed working normal-fight solo counter post-patch (71s takedown reported at R3)."
+          },
+          {
+           "champion": "Hercules",
+           "why": "Brute-forces through Shocker's nodes quickly."
+          },
+          {
+           "champion": "Hulk",
+           "why": "High burst damage and Stun-chain pressure."
+          }
+         ],
+         "weakness": "Alternating Specials to avoid Stun Immunity while clearing Power Detonate with high-burst Cosmic/Science attackers."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 4,
+        "label": "Very Hard",
+        "why": "Path 1 (Diss Track) is manageable with Science debuff stackers, but Path 3 (Scourge Power Detonation + Footloose featuring Red Skull and Nova) is brutal, and both Kraven and Shocker are punishing bosses."
+       },
+       "keyNotes": "Path 1 combines Diss Track (3+ Debuffs required for damage) with Right Back At It (knockdowns purify debuffs and grant 4s Debuff Immunity). Path 3 (Scourge Power Detonation + Footloose) is best handled by ignoring Scourge charges and either nuking fast or neutralizing Footloose while throwing Specials before Power Detonate expires.",
+       "standard": {
+        "teams": "Easy completion: Science Diss Track team (Scorpion with Venom synergy, Spider-Ham, Human Torch, Luke Cage, Photon) plus Hyperion or Hercules for Kraven boss.",
+        "strategy": "Run Path 1 with 1 point in Resonate if helpful, keeping 3+ Debuffs on defenders without knocking them down, then swap in Hyperion or Hercules at the Choice Node for Kraven (Heavy into Special in the corner)."
+       },
+       "rewards": {
+        "completion": [
+         "20x Tier 5 Class ISO-8",
+         "15x Tier 6 Class ISO-8"
+        ],
+        "exploration": [
+         "20x Tier 5 Class ISO-8",
+         "15x Tier 6 Class ISO-8"
+        ]
+       },
+       "pathGuide": {
+        "recommendedTeam": "Path 1: Scorpion (with Venom synergy), Spider-Ham, Luke Cage, Photon, Human Torch, Hulk, Quicksilver, Void, Venom. Path 2: Doctor Doom, Wiccan, Dragon Man, Shang-Chi, Absorbing Man, Hulk, Kate Bishop, Hercules. Path 3: Wiccan, Symbiote Supreme, Hyperion, Hercules, Cosmic Ghost Rider, Hulkling, Titania, Odin.",
+        "globalNotes": "Adrenaline Rush, Hold the Line, Pulling Rank - 7-Stars, Free Spirited - 3. Includes 1-3 Choice Nodes right before the boss island. Running 1 point in the Resonate mastery helps reach 3 Debuffs on Path 1 (Diss Track).",
+        "paths": [
+         {
+          "name": "Path 1 (Easy — Diss Track / Science)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Iron Patriot",
+            "classes": "Tech",
+            "pathNodes": [
+             "Diss Track",
+             "Right Back At It",
+             "Special Burst Lock Down",
+             "Aggressive",
+             "Critical Interruption",
+             "Science Ascendancy"
+            ],
+            "primaryChamp": "Scorpion",
+            "backupChamp": "Spider-Ham",
+            "notes": "Keep 3+ Debuffs active to deal damage (Diss Track); avoid knocking the defender down unless necessary because Right Back At It purifies debuffs and grants 4s Debuff Immunity."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Captain Marvel (Classic)",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Diss Track",
+             "Right Back At It",
+             "Special Burst Lock Down",
+             "Aggressive",
+             "Critical Interruption",
+             "Science Ascendancy"
+            ],
+            "primaryChamp": "Luke Cage",
+            "backupChamp": "Photon",
+            "notes": "Intercept for 7 seconds of guaranteed Crits (Critical Interruption) and stack 3+ Debuffs cleanly."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Void",
+            "classes": "Science",
+            "pathNodes": [
+             "Diss Track",
+             "Right Back At It",
+             "Special Burst Lock Down",
+             "Aggressive",
+             "Critical Interruption",
+             "Science Ascendancy"
+            ],
+            "primaryChamp": "Scorpion",
+            "backupChamp": "Venom",
+            "notes": "Maintain 10-hit combo clears for Void's intimidating presence debuffs while stacking 3+ Debuffs for Diss Track."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Carnage",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Diss Track",
+             "Right Back At It",
+             "Special Burst Lock Down",
+             "Aggressive",
+             "Critical Interruption",
+             "Science Ascendancy"
+            ],
+            "primaryChamp": "Spider-Ham",
+            "backupChamp": "Human Torch",
+            "notes": "Bait SP1 and stack Porker Poppers or Incinerates without knocking him down."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Wong",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Diss Track",
+             "Right Back At It",
+             "Special Burst Lock Down",
+             "Aggressive",
+             "Critical Interruption",
+             "Science Ascendancy"
+            ],
+            "primaryChamp": "Human Torch",
+            "backupChamp": "Photon",
+            "notes": "Science debuff stackers easily keep Diss Track satisfied and out-damage Wong's regen."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Doctor Doom",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Diss Track",
+             "Right Back At It",
+             "Special Burst Lock Down",
+             "Aggressive",
+             "Critical Interruption",
+             "Science Ascendancy"
+            ],
+            "primaryChamp": "Human Torch",
+            "backupChamp": "Quicksilver",
+            "notes": "Note Doctor Doom's Shock and Armor Break immunities; use Incinerate/Whiplash/Rupture debuff stackers and watch Aura of Haazareth."
+           }
+          ]
+         },
+         {
+          "name": "Path 3 (Scourge Power Detonation / Footloose)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "The Champion",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Scourge - Power Detonation",
+             "Scourge - Physical Burst",
+             "Proliferate - Striker",
+             "Clarify - Dash Intercept",
+             "Footloose"
+            ],
+            "primaryChamp": "Symbiote Supreme",
+            "backupChamp": "Wiccan",
+            "notes": "Ignore Scourge stacks instead of forcing risky intercepts—simply throw a Special before Power Detonate expires to clear it, and use Stagger/Neutralize Mystics to stop Footloose Unstoppable and Evade."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Storm",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Scourge - Power Detonation",
+             "Scourge - Physical Burst",
+             "Proliferate - Striker",
+             "Clarify - Dash Intercept",
+             "Footloose"
+            ],
+            "primaryChamp": "Hyperion",
+            "backupChamp": "Cosmic Ghost Rider",
+            "notes": "Wait out Footloose after her Specials and nuke her with fast-power Specials (Hyperion SP2) so Power Detonate never explodes."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Heimdall",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Scourge - Power Detonation",
+             "Scourge - Physical Burst",
+             "Proliferate - Striker",
+             "Clarify - Dash Intercept",
+             "Footloose"
+            ],
+            "primaryChamp": "Wiccan",
+            "backupChamp": "Symbiote Supreme",
+            "notes": "Keep Neutralize/Fate Seal up via SP1 spam so Heimdall's Buffs and Footloose Unstoppable/Evade never trigger."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Howard the Duck",
+            "classes": "Tech",
+            "pathNodes": [
+             "Scourge - Power Detonation",
+             "Scourge - Physical Burst",
+             "Proliferate - Striker",
+             "Clarify - Dash Intercept",
+             "Footloose"
+            ],
+            "primaryChamp": "Hyperion",
+            "backupChamp": "Hercules",
+            "notes": "Wait out Footloose after Specials and drop SP2s before Power Detonate expires."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Red Skull",
+            "classes": "Tech",
+            "pathNodes": [
+             "Scourge - Power Detonation",
+             "Scourge - Physical Burst",
+             "Proliferate - Striker",
+             "Clarify - Dash Intercept",
+             "Footloose"
+            ],
+            "primaryChamp": "Hercules",
+            "backupChamp": "Odin",
+            "notes": "Most annoying fight on the path due to Auto-Block after Specials + Power Detonation; spam Hercules SP1 for True Sense (or bring Odin/Armor Break) to clear Power Detonate and bypass Auto-Block."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Nova",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Scourge - Power Detonation",
+             "Scourge - Physical Burst",
+             "Proliferate - Striker",
+             "Clarify - Dash Intercept",
+             "Footloose"
+            ],
+            "primaryChamp": "Wiccan",
+            "backupChamp": "Symbiote Supreme",
+            "notes": "Use MLLLL to apply Neutralize, then 3-hit combos into SP1 to extend it; Neutralize shuts down both Nova's Unblockable/Fury buffs and Footloose."
+           }
+          ]
+         }
+        ]
+       }
       },
       {
        "id": "9-1-6",
@@ -2532,46 +4227,351 @@
            "phase": 1,
            "name": "Aspect of Patience",
            "mechanics": "No extra phase modifiers. Cumulative across phases: each subsequent phase grants -5% incoming damage, -5% Special Power cost, and +15% aggression.",
-           "strategy": "Use Tech attackers for Class Bonus. Stack DoTs via Intercepts/Strikers/Heal Block immunity to push down healing, then Backfire Violent Purge by intercepting her Heavy with a Special."
+           "strategy": "Learn her Special timings, stack 10+ DOTs (or self-Poisons via Intercept/Striker/Heal Block), bait her Heavy during Violent Purge, and intercept with a Special to trigger Backfire."
           },
           {
            "phase": 2,
            "name": "Aspect of Guile",
            "mechanics": "Specials grant non-stacking 20% Inexorable Passive for 1s after the Special (removed by Heavy Attack). Charging Heavy grants +10% Spirit Gauge/sec.",
-           "strategy": "Bait Specials and punish with a Heavy Attack or charge Heavy briefly to build Striker gauge safely."
+           "strategy": "Wait out the brief 1s Inexorable after her Specials (or knock her down with Heavy) and repeat the Violent Purge Backfire loop."
           },
           {
            "phase": 3,
            "name": "Aspect of Strength",
            "mechanics": "Inexorable lasts 5s after Specials.",
-           "strategy": "Avoid passive blocking after her Specials; knock down with Heavy Attack to drop Inexorable."
+           "strategy": "Do not rush in right after her Specials; wait out the 5s Inexorable or remove it with a Heavy, then continue stacking DOTs into Backfire."
           },
           {
            "phase": 4,
            "name": "Aspect of Malice",
            "mechanics": "Special Attacks are Passively Unblockable.",
-           "strategy": "Dex all Specials cleanly; Armor Up stacks mitigate Celestial Blight chip on non-parry blocks."
+           "strategy": "Dex her Specials cleanly instead of blocking; keep baiting Heavies during Violent Purge for Backfire bursts."
           },
           {
            "phase": 5,
            "name": "Aspect of Violence",
            "mechanics": "Gains indefinite Fury Passive (+17801 Attack Rating).",
-           "strategy": "Tighten Dex/intercept discipline — blocked mistakes hit much harder."
+           "strategy": "Avoid taking any hits or heavy block damage; rely on clean Dexing, well-timed blocks, and Backfire Special intercepts."
           },
           {
            "phase": 6,
            "name": "Aspect of Rage",
            "mechanics": "Starts with 1.5 Bars, Specials cost 0 Power, capped below 2 Bars. Attacking within striking distance during/right after her Specials drains 50% of a Bar. Healing factor overwhelmed: no healing, Violent Purge disabled, no Inexorable on her first 2 Specials.",
-           "strategy": "Stay close and punish right after her Specials to control Power and finish the fight without healing pushback."
+           "strategy": "Stay close during/after her Specials to drain her power below 1 Bar and burn down her final health bar directly since healing and Violent Purge are turned off."
           }
          ],
          "suicideFriendly": false,
          "suicideNotes": "High DoT/Poison/Bleed pressure and frequent Special/Heavy Backfire interactions punish passive Recoil builds; Bleed/Poison immune Tech attackers excel.",
-         "chapterBoss": true
+         "chapterBoss": true,
+         "bossNodes": [
+          {
+           "name": "Ultimate X-Gene",
+           "effect": "Heals 95% of incoming damage, reduced by 5% per non-instant Damaging effect (minimum 50%). Intercepting, using a Striker, or triggering Heal Block immunity inflicts a self-Poison on Orochi (1,780.1 over 20s)."
+          },
+          {
+           "name": "Violent Purge & Backfire",
+           "effect": "At 10+ Damaging effects, triggers a 10s Violent Purge timer; if it expires, Orochi cleanses all DOTs and inflicts Degeneration (5,340.3 over 6s per effect). Intercepting her Heavy with a Special during Violent Purge causes Backfire: halts healing, removes all DOTs, and deals a 40% Attack burst per effect removed on the final Special hit."
+          },
+          {
+           "name": "Celestial Blight",
+           "effect": "All attacks inflict Poison and Bleed Passives (890.05 over 3s), 100% through non-well-timed blocks (-25% chance per Armor Up Buff on the attacker). Dropping below 18% HP inflicts indefinite Marked."
+          }
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Lady Deathstrike",
+           "why": "MCOC NOOB Easy Path pick; Ruptures, Armor Up (reduces Celestial Blight), and Heal Block triggers stack self-Poisons effortlessly for Backfire."
+          },
+          {
+           "champion": "Ironheart",
+           "why": "Incinerate/Rupture DOTs plus Armor Up buffs make Backfire loops fast and safe."
+          },
+          {
+           "champion": "Magneto",
+           "why": "Orochi is #Metal; Magneto cheeses her with Magnetism, Prowess, and massive SP3/SP2 burst."
+          },
+          {
+           "champion": "Guillotine 2099",
+           "why": "MCOC NOOB Path 2 boss pick; Armor Up + Poison/Bleed Immunity + ramped damage."
+          },
+          {
+           "champion": "Onslaught",
+           "why": "Neuroshocks/Degeneration stack Violent Purge quickly with high survivability."
+          },
+          {
+           "champion": "Gorr",
+           "why": "Rapidly stacks multiple non-instant DOTs to trigger Violent Purge on demand."
+          },
+          {
+           "champion": "Prowler",
+           "why": "Armor Up/Immunities and non-Bleed DOTs handle her phases cleanly."
+          },
+          {
+           "champion": "Viv Vision",
+           "why": "Armor Up, Bleed/Poison immunity, and Solar energy."
+          },
+          {
+           "champion": "Peni Parker",
+           "why": "Heal Block triggers self-Poisons and Auto-Block provides safety."
+          },
+          {
+           "champion": "Red Skull",
+           "why": "Armor Up buffs negate Celestial Blight chip damage."
+          },
+          {
+           "champion": "Bastion"
+          },
+          {
+           "champion": "Storm",
+           "why": "Huge Special burst during Backfire windows."
+          },
+          {
+           "champion": "Juggernaut",
+           "why": "High burst damage and easy intercepts."
+          },
+          {
+           "champion": "Werewolf By Night",
+           "why": "Ruptures trigger Violent Purge cleanly."
+          },
+          {
+           "champion": "Cassie Lang",
+           "why": "Power Sting and Poison/DOT stacking."
+          }
+         ],
+         "weakness": "Non-Bleed DOT stackers, Heal Block-triggering Techs with Armor Up (Lady Deathstrike, Ironheart), and #Metal cheese (Magneto)."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 4,
+        "label": "Very Hard",
+        "why": "Features the 6-phase Chapter Boss X-23 (Orochi), whose Violent Purge Degeneration and Aspect of Rage finale demand precise Heavy-into-Special Backfire intercepts—though #Metal/Armor-Up/DOT counters make her very soloable once learned."
+       },
+       "keyNotes": "Finale of Chapter 9.1 culminating in the brand-new 6-phase Chapter Boss X-23 (Orochi). Path 1 (Bleed Vulnerability) is the easiest completion route, Path 2 is a Scourge lane, and Path 3 is a Mystic Loose Cannon lane. Every phase of Orochi resets her health bar and stacks permanent buffs until Phase 6 (Aspect of Rage).",
+       "standard": {
+        "teams": "Easy completion: Skill Bleed team (Chee'ilth, Nick Fury, Venom, Black Cat) for Path 1, swapping in Lady Deathstrike, Ironheart, Magneto, or Onslaught at the Choice Node for X-23 (Orochi).",
+        "strategy": "Clear Path 1 (Bleed Vulnerability) quickly, swap in your Orochi counter at the Choice Node, and cycle 10+ DOTs into Heavy-intercepted Specials (Backfire) through Phases 1-5 before draining her power in Phase 6."
+       },
+       "rewards": {
+        "completion": [
+         "20x Tier 5 Class ISO-8",
+         "15x Tier 6 Class ISO-8"
+        ],
+        "exploration": [
+         "20x Tier 5 Class ISO-8",
+         "15x Tier 6 Class ISO-8"
+        ]
+       },
+       "pathGuide": {
+        "recommendedTeam": "Path 1: Chee'ilth, Nick Fury, Venom, Okoye, Joe Fixit, Black Cat, Blade. Path 2: Silk, She-Hulk, Spider-Man (Symbiote), Shang-Chi, Ghost, Spider-Man (Stark Enhanced), Absorbing Man. Path 3: Absorbing Man, Juggernaut, Kushala, Doctor Doom, America Chavez, Wiccan, Werewolf By Night, White Tiger. Boss (Orochi): Lady Deathstrike, Ironheart, Onslaught, Magneto, Gorr, Guillotine 2099, Prowler, Storm, Viv Vision, Peni Parker, Juggernaut, Bastion, Red Skull.",
+        "globalNotes": "Adrenaline Rush, Hold the Line, Pulling Rank - 7-Stars, Free Spirited - 3. Includes Choice Nodes before X-23 (Orochi) so you can swap in a dedicated boss counter.",
+        "paths": [
+         {
+          "name": "Path 1 (Easy — Bleed Vulnerability)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "She-Hulk",
+            "classes": "Science",
+            "pathNodes": [
+             "Critical Eye",
+             "Whittle Down",
+             "Bleed Vulnerability",
+             "Heal Block Passive",
+             "Special Burst Tranquilize"
+            ],
+            "primaryChamp": "Chee'ilth",
+            "backupChamp": "Nick Fury",
+            "notes": "Keep Bleeds active to capitalize on Bleed Vulnerability; watch her Unstoppable after Heavy."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Thor",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Critical Eye",
+             "Whittle Down",
+             "Bleed Vulnerability",
+             "Heal Block Passive",
+             "Special Burst Tranquilize"
+            ],
+            "primaryChamp": "Nick Fury",
+            "backupChamp": "Venom",
+            "notes": "Straightforward Bleed Vulnerability fight; bait SP1/SP2 cleanly."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Sentry",
+            "classes": "Science",
+            "pathNodes": [
+             "Critical Eye",
+             "Whittle Down",
+             "Bleed Vulnerability",
+             "Heal Block Passive",
+             "Special Burst Tranquilize"
+            ],
+            "primaryChamp": "Chee'ilth",
+            "backupChamp": "Black Cat",
+            "notes": "Maintain Bleeds to melt his health pool; watch Special Burst Tranquilize."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Scarlet Witch (Classic)",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Critical Eye",
+             "Whittle Down",
+             "Bleed Vulnerability",
+             "Heal Block Passive",
+             "Special Burst Tranquilize"
+            ],
+            "primaryChamp": "Nick Fury",
+            "backupChamp": "Blade",
+            "notes": "Watch random Veil of Fortune debuffs on crits; Bleed Vulnerability melts her rapidly."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Venom",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Critical Eye",
+             "Whittle Down",
+             "Bleed Vulnerability",
+             "Heal Block Passive",
+             "Special Burst Tranquilize"
+            ],
+            "primaryChamp": "Chee'ilth",
+            "backupChamp": "Joe Fixit",
+            "notes": "Bait SP1 and stack Bleeds; avoid Spider-Verse attackers."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Void",
+            "classes": "Science",
+            "pathNodes": [
+             "Critical Eye",
+             "Whittle Down",
+             "Bleed Vulnerability",
+             "Heal Block Passive",
+             "Special Burst Tranquilize"
+            ],
+            "primaryChamp": "Nick Fury",
+            "backupChamp": "Okoye",
+            "notes": "Clear Void's Intimidating Presence debuffs every 10 hits while keeping Bleeds ticking."
+           }
+          ]
+         },
+         {
+          "name": "Path 2 (Scourge — Magneto House of X)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Magneto (House of X)",
+            "classes": "Mutant",
+            "primaryChamp": "Silk",
+            "backupChamp": "Ghost",
+            "notes": "Avoid #Metal attackers; Silk or Ghost clears cleanly."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Corvus Glaive",
+            "classes": "Cosmic",
+            "primaryChamp": "Absorbing Man",
+            "backupChamp": "Silk",
+            "notes": "Bait SP1 and avoid letting him land Glaive crits through block."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Yondu",
+            "classes": "Tech",
+            "primaryChamp": "Ghost",
+            "backupChamp": "Spider-Man (Stark Enhanced)",
+            "notes": "Avoid blocking Yaka Arrow hits (Bleed through block)."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Abomination",
+            "classes": "Science",
+            "primaryChamp": "Ghost",
+            "backupChamp": "Absorbing Man",
+            "notes": "Bring a Poison-immune or purify attacker so contact hits do not stack Poison."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Shang-Chi",
+            "classes": "Skill",
+            "primaryChamp": "She-Hulk",
+            "backupChamp": "Silk",
+            "notes": "Watch his Cleanse and Unblockable Wushu strikes."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Spider-Man (Supreme)",
+            "classes": "Mystic",
+            "primaryChamp": "Silk",
+            "backupChamp": "Shang-Chi",
+            "notes": "Avoid Buff-heavy attackers so he does not steal Buffs and Miss."
+           }
+          ]
+         },
+         {
+          "name": "Path 3 (Mystic / Loose Cannon)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Hyperion",
+            "classes": "Cosmic",
+            "primaryChamp": "Doctor Doom",
+            "backupChamp": "Kushala",
+            "notes": "Control his Power Gain buffs with Nullify/Stagger/Neutralize."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Nimrod",
+            "classes": "Tech",
+            "primaryChamp": "Absorbing Man",
+            "backupChamp": "Juggernaut",
+            "notes": "Avoid Mutant attackers; Mystic/non-Mutant attackers handle his Protocols cleanly."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Hulkling",
+            "classes": "Cosmic",
+            "primaryChamp": "Wiccan",
+            "backupChamp": "Kushala",
+            "notes": "Neutralize/Soul Barb shuts down his Pierce, Indestructible, and Regen buffs."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Stryfe",
+            "classes": "Mutant",
+            "primaryChamp": "Juggernaut",
+            "backupChamp": "America Chavez",
+            "notes": "Wait out Invisibility after SP1 and watch his Psionic Glance."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Iron Man (Infamous)",
+            "classes": "Tech",
+            "primaryChamp": "Absorbing Man",
+            "backupChamp": "Werewolf By Night",
+            "notes": "Keep his Armor Up controlled to avoid Shock/Power Burn."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Annihilus",
+            "classes": "Cosmic",
+            "primaryChamp": "Doctor Doom",
+            "backupChamp": "White Tiger",
+            "notes": "Nullify his Cosmic Control Rod immediately to prevent Unstoppable dash-ins."
+           }
+          ]
+         }
+        ]
+       }
       }
-     ]
+     ],
+     "energyCompletion": 414,
+     "energyExploration": 1242
     },
     {
      "id": "9-2",

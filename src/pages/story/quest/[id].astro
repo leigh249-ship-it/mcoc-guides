@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import BossDetail from '../../../components/BossDetail.astro';
 import CompleteToggle from '../../../components/CompleteToggle.astro';
-import { allStoryQuests, questLabel, questTypeLabel, difficultyStyle, verdictStyle } from '../../../data/story';
+import { allStoryQuests, questLabel, questTypeLabel, pretty, difficultyStyle, verdictStyle } from '../../../data/story';
 
 export async function getStaticPaths() {
   const all = allStoryQuests();
@@ -32,12 +32,13 @@ const typeLabel = questTypeLabel(quest);
       <div class="pt-1"><CompleteToggle id={`quest:${quest.id}`} variant="page" /></div>
     </header>
 
-    {(quest.difficulty?.why || quest.classOrTagGates || quest.keyNotes || quest.progressionReq) && (
+    {(quest.difficulty?.why || quest.rewards || quest.classOrTagGates || quest.keyNotes || quest.progressionReq) && (
       <section class="grid sm:grid-cols-2 gap-4 bg-zinc-900/60 border border-zinc-800 rounded-xl p-5 text-sm">
         {quest.progressionReq && <div><span class="text-zinc-400 block">Progression</span><strong>{quest.progressionReq}</strong></div>}
         {quest.classOrTagGates && <div class="sm:col-span-2"><span class="text-zinc-400 block">Tag / class gates</span><strong>{quest.classOrTagGates}</strong></div>}
         {quest.difficulty?.why && <div class="sm:col-span-2"><span class="text-zinc-400 block">Why this difficulty</span>{quest.difficulty.why}</div>}
         {quest.keyNotes && <div class="sm:col-span-2"><span class="text-zinc-400 block">Notes</span>{quest.keyNotes}</div>}
+        {quest.rewards && Object.entries(quest.rewards).map(([k, list]) => <div class="sm:col-span-2"><span class="text-zinc-400 block">{k === 'completion' ? 'Completion rewards' : k === 'exploration' ? 'Exploration rewards' : pretty(k)}</span>{list.join(' · ')}</div>)}
       </section>
     )}
 
