@@ -59,12 +59,16 @@ import { pointSources } from '../data/masteries';
           <div id="stage" class="relative"></div>
         </div>
         <div class="flex flex-wrap gap-x-4 gap-y-1 text-xs text-zinc-400 mt-3 px-1">
-          <span><i class="inline-block w-2.5 h-2.5 rounded-full align-middle" style="background:#94a3b8"></i> Stony Cores</span>
-          <span><i class="inline-block w-2.5 h-2.5 rounded-full align-middle" style="background:#d97706"></i> Carbonadium Cores</span>
-          <span><i class="inline-block w-2.5 h-2.5 rounded-full align-middle" style="background:#6b7280"></i> Free to unlock</span>
+          <span><i class="inline-block w-2.5 h-2.5 rounded-full align-middle" style="background:#8bc34a"></i> Free to unlock</span>
+          <span><i class="inline-block w-2.5 h-2.5 rounded-full align-middle" style="background:#b9774a"></i> Stony Cores</span>
+          <span><i class="inline-block w-2.5 h-2.5 rounded-full align-middle" style="background:#8aa4c8"></i> Carbonadium Cores</span>
           <span>Class masteries use their class colour</span>
-          <span><i class="inline-block w-2.5 h-2.5 rounded-full align-middle" style="background:#34d399"></i> In use</span>
-          <span><i class="inline-block w-2.5 h-2.5 rounded-full align-middle" style="background:#fbbf24"></i> Max rank</span>
+          <span><span class="text-amber-400 font-bold">1/5</span> ranks in use · <span class="text-green-400 font-bold">5/5</span> max rank</span>
+        </div>
+        <div class="ms-bar mt-3 rounded flex flex-wrap items-center justify-between gap-3 px-4 py-3">
+          <div class="flex items-center gap-2" id="slots" aria-label="Loadouts"></div>
+          <div class="flex items-center gap-2 text-zinc-100"><span id="slot-name" class="font-semibold text-lg"></span><button type="button" id="slot-edit" class="px-2 py-1 rounded bg-emerald-700 hover:bg-emerald-600 text-sm" aria-label="Rename loadout">&#9998;</button></div>
+          <div class="flex items-center gap-3"><span class="text-zinc-300 text-sm">POINTS LEFT: <strong id="bar-left" class="text-zinc-50">0</strong></span><button type="button" id="btn-recover" class="px-5 py-1.5 rounded bg-emerald-700 hover:bg-emerald-600 text-sm font-semibold">RECOVER</button></div>
         </div>
         <p id="msg" class="text-xs text-amber-300 min-h-[1rem] mt-2 px-1" role="status" aria-live="polite"></p>
       </div>
@@ -103,33 +107,39 @@ import { pointSources } from '../data/masteries';
   </div>
 
   <style is:global>
-    #stage { border-radius: 14px; transform-origin: top left; }
-    #stage[data-tree="offense"] { background: radial-gradient(ellipse at 30% 20%, rgba(239,68,68,.22), transparent 60%), radial-gradient(ellipse at 85% 80%, rgba(127,29,29,.35), transparent 55%), #1a0b0b; }
-    #stage[data-tree="defense"] { background: radial-gradient(ellipse at 30% 20%, rgba(59,130,246,.22), transparent 60%), radial-gradient(ellipse at 85% 80%, rgba(30,58,138,.35), transparent 55%), #0a0f1f; }
-    #stage[data-tree="proficiencies"] { background: radial-gradient(ellipse at 30% 20%, rgba(34,197,94,.20), transparent 60%), radial-gradient(ellipse at 85% 80%, rgba(20,83,45,.35), transparent 55%), #08140d; }
-    .ms-node { --ring: #52525b; position: absolute; width: 58px; height: 58px; margin: -29px 0 0 -29px; border-radius: 9999px; border: 3px solid var(--ring); background: radial-gradient(circle at 35% 30%, #3f3f46, #18181b); color: #e4e4e7; font-size: 12px; font-weight: 800; letter-spacing: .02em; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: transform .12s, box-shadow .15s, opacity .15s; box-shadow: 0 2px 8px rgba(0,0,0,.5); }
-    .ms-node[data-core="stony"] { --ring: #94a3b8; }
-    .ms-node[data-core="carbo"] { --ring: #d97706; }
-    .ms-node[data-core="free"] { --ring: #6b7280; }
-    .ms-node[data-cls="Cosmic"] { --ring: #38bdf8; } .ms-node[data-cls="Tech"] { --ring: #3b82f6; } .ms-node[data-cls="Mystic"] { --ring: #a855f7; }
-    .ms-node[data-cls="Mutant"] { --ring: #eab308; } .ms-node[data-cls="Science"] { --ring: #22c55e; } .ms-node[data-cls="Skill"] { --ring: #ef4444; }
+    #stage { border-radius: 4px; transform-origin: top left; }
+    #stage[data-tree="offense"] { background: radial-gradient(ellipse at 18% 12%, rgba(185,28,28,.55), transparent 55%), radial-gradient(ellipse at 90% 85%, rgba(127,29,29,.6), transparent 50%), radial-gradient(ellipse at 55% 60%, rgba(60,10,10,.9), transparent 70%), #2a0707; }
+    #stage[data-tree="defense"] { background: radial-gradient(ellipse at 18% 12%, rgba(37,99,235,.5), transparent 55%), radial-gradient(ellipse at 90% 85%, rgba(30,27,120,.6), transparent 50%), radial-gradient(ellipse at 55% 60%, rgba(10,20,70,.9), transparent 70%), #070d2a; }
+    #stage[data-tree="proficiencies"] { background: radial-gradient(ellipse at 18% 12%, rgba(22,163,74,.5), transparent 55%), radial-gradient(ellipse at 90% 85%, rgba(21,128,61,.55), transparent 50%), radial-gradient(ellipse at 55% 60%, rgba(5,50,20,.9), transparent 70%), #04170a; }
+    .ms-node { --ring: #6b7280; --fill1: #3a3f45; --fill2: #1b1e22; position: absolute; width: 60px; height: 60px; margin: -30px 0 0 -30px; background: none; border: 0; padding: 0; cursor: pointer; transition: transform .12s, filter .15s; color: #f4f4f5; font-size: 12px; font-weight: 800; letter-spacing: .03em; text-shadow: 0 1px 2px #000; }
+    .ms-node[data-core="carbo"], .ms-node[data-core="cls"] { width: 68px; height: 68px; margin: -34px 0 0 -34px; }
+    .ms-shape { position: absolute; inset: 0; background: var(--ring); clip-path: polygon(99.0% 70.3%,70.3% 99.0%,29.7% 99.0%,1.0% 70.3%,1.0% 29.7%,29.7% 1.0%,70.3% 1.0%,99.0% 29.7%); }
+    .ms-shape::before { content: ""; position: absolute; inset: 5px; background: radial-gradient(circle at 40% 30%, var(--fill1), var(--fill2)); clip-path: polygon(99.0% 70.3%,70.3% 99.0%,29.7% 99.0%,1.0% 70.3%,1.0% 29.7%,29.7% 1.0%,70.3% 1.0%,99.0% 29.7%); }
+    .ms-node[data-core="carbo"] .ms-shape, .ms-node[data-core="cls"] .ms-shape { clip-path: polygon(100.0% 50.0%,99.0% 59.8%,89.7% 66.5%,85.8% 73.9%,85.4% 85.4%,77.8% 91.6%,66.5% 89.7%,58.4% 92.2%,50.0% 100.0%,40.2% 99.0%,33.5% 89.7%,26.1% 85.8%,14.6% 85.4%,8.4% 77.8%,10.3% 66.5%,7.8% 58.4%,0.0% 50.0%,1.0% 40.2%,10.3% 33.5%,14.2% 26.1%,14.6% 14.6%,22.2% 8.4%,33.5% 10.3%,41.6% 7.8%,50.0% 0.0%,59.8% 1.0%,66.5% 10.3%,73.9% 14.2%,85.4% 14.6%,91.6% 22.2%,89.7% 33.5%,92.2% 41.6%); }
+    .ms-node[data-core="carbo"] .ms-shape::before, .ms-node[data-core="cls"] .ms-shape::before { inset: 6px; clip-path: polygon(100.0% 50.0%,99.0% 59.8%,89.7% 66.5%,85.8% 73.9%,85.4% 85.4%,77.8% 91.6%,66.5% 89.7%,58.4% 92.2%,50.0% 100.0%,40.2% 99.0%,33.5% 89.7%,26.1% 85.8%,14.6% 85.4%,8.4% 77.8%,10.3% 66.5%,7.8% 58.4%,0.0% 50.0%,1.0% 40.2%,10.3% 33.5%,14.2% 26.1%,14.6% 14.6%,22.2% 8.4%,33.5% 10.3%,41.6% 7.8%,50.0% 0.0%,59.8% 1.0%,66.5% 10.3%,73.9% 14.2%,85.4% 14.6%,91.6% 22.2%,89.7% 33.5%,92.2% 41.6%); }
+    .ms-lbl { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; z-index: 1; }
+    .ms-node[data-core="free"] { --ring: #8bc34a; --fill1: #3f5a2a; --fill2: #1c2a12; }
+    .ms-node[data-core="stony"] { --ring: #b9774a; --fill1: #7a4a2a; --fill2: #3a2010; }
+    .ms-node[data-core="carbo"], .ms-node[data-core="cls"] { --ring: #8aa4c8; --fill1: #3d5a85; --fill2: #16233a; }
+    .ms-node[data-cls="Cosmic"] { --ring: #38bdf8; } .ms-node[data-cls="Tech"] { --ring: #60a5fa; } .ms-node[data-cls="Mystic"] { --ring: #c084fc; }
+    .ms-node[data-cls="Mutant"] { --ring: #facc15; } .ms-node[data-cls="Science"] { --ring: #4ade80; } .ms-node[data-cls="Skill"] { --ring: #f87171; }
     .ms-node:hover { transform: scale(1.1); }
-    .ms-node[data-state="locked"] { opacity: .4; filter: grayscale(.6); }
-    .ms-node[data-state="active"] { background: radial-gradient(circle at 35% 30%, #34d399, #065f46); color: #fff; box-shadow: 0 0 14px rgba(52,211,153,.55); }
-    .ms-node[data-state="maxed"] { background: radial-gradient(circle at 35% 30%, #fbbf24, #92400e); color: #fff; box-shadow: 0 0 16px rgba(251,191,36,.65); }
-    .ms-node[data-sel="1"] { outline: 3px solid #60a5fa; outline-offset: 3px; }
-    .ms-rank { position: absolute; right: -6px; bottom: -6px; min-width: 30px; padding: 1px 5px; border-radius: 9999px; background: #09090b; border: 1px solid #52525b; font-size: 11px; font-weight: 700; color: #e4e4e7; text-align: center; }
-    .ms-node[data-state="maxed"] .ms-rank { border-color: #fbbf24; color: #fde68a; }
-    .ms-node[data-state="active"] .ms-rank { border-color: #34d399; color: #a7f3d0; }
-    .ms-line { stroke: rgba(255,255,255,.18); stroke-width: 4; stroke-linecap: round; }
-    .ms-line.on { stroke: #34d399; filter: drop-shadow(0 0 4px rgba(52,211,153,.7)); }
-    .ms-tab { display: inline-flex; align-items: center; gap: .5rem; padding: .5rem 1rem; border-radius: .6rem; border: 1px solid #3f3f46; font-size: .9rem; font-weight: 600; color: #d4d4d8; background: rgba(24,24,27,.7); }
-    .ms-tab:hover { border-color: #71717a; }
-    .ms-tab .ms-count { font-size: .75rem; padding: 0 .45rem; border-radius: 9999px; background: #27272a; color: #e4e4e7; }
-    .ms-tab[data-t="offense"][aria-selected="true"] { background: rgba(239,68,68,.15); border-color: #ef4444; color: #fca5a5; }
-    .ms-tab[data-t="defense"][aria-selected="true"] { background: rgba(59,130,246,.15); border-color: #3b82f6; color: #93c5fd; }
-    .ms-tab[data-t="proficiencies"][aria-selected="true"] { background: rgba(34,197,94,.15); border-color: #22c55e; color: #86efac; }
-    .ms-dot { width: 10px; height: 10px; border-radius: 9999px; display: inline-block; }
+    .ms-node[data-state="locked"] { --ring: #55595e; --fill1: #34383c; --fill2: #1a1c1e; opacity: .85; }
+    .ms-node[data-state="locked"] .ms-lbl { opacity: .5; }
+    .ms-lock { position: absolute; right: 2px; bottom: 0; font-size: 12px; z-index: 2; }
+    .ms-node[data-state="active"], .ms-node[data-state="maxed"] { filter: drop-shadow(0 0 7px rgba(125,211,252,.85)); }
+    .ms-node[data-sel="1"] { filter: drop-shadow(0 0 9px #fff); }
+    .ms-rank { position: absolute; right: -4px; bottom: -18px; font-size: 12px; font-weight: 800; color: #f4f4f5; text-shadow: 0 1px 3px #000, 0 0 4px #000; white-space: nowrap; }
+    .ms-node[data-state="active"] .ms-rank { color: #fbbf24; }
+    .ms-node[data-state="maxed"] .ms-rank { color: #4ade80; }
+    .ms-line { stroke: #7a4b32; stroke-width: 2.5; stroke-linecap: round; }
+    .ms-line.on { stroke: #38bdf8; stroke-width: 4; filter: drop-shadow(0 0 5px rgba(56,189,248,.9)); }
+    .ms-tab { padding: .6rem 1.6rem; min-width: 11rem; text-align: center; border: 1px solid #52525b; border-radius: 3px; font-size: .9rem; font-weight: 700; letter-spacing: .02em; text-transform: uppercase; color: #e4e4e7; background: #3a3a3a; }
+    .ms-tab:hover { background: #4a4a4a; }
+    .ms-tab[aria-selected="true"] { background: #2d78c4; border-color: #5aa0e6; color: #fff; }
+    .ms-slot { width: 2.2rem; height: 2.2rem; border: 1px solid #52525b; background: #2f2f2f; color: #e4e4e7; font-weight: 700; border-radius: 3px; }
+    .ms-slot[aria-pressed="true"] { background: #2d78c4; border-color: #f5b301; color: #fff; }
+    .ms-bar { background: linear-gradient(#0f1a10, #060b07); border: 1px solid #1f2d20; }
   </style>
 
   <script>
@@ -195,8 +205,8 @@ import { pointSources } from '../data/masteries';
 
     function fit() {
       const stage = $('stage'); const wrap = $('stage-wrap'); const info = treeInfo[active];
-      const sc = Math.min(1, wrap.clientWidth / info.width);
-      stage.style.transform = 'scale(' + sc + ')'; wrap.style.height = Math.round(info.height * sc) + 'px';
+      const sc = Math.min(1, wrap.clientWidth / (info.width * 1.3));
+      stage.style.transform = 'scale(' + sc + ')'; wrap.style.height = Math.round(info.height * 1.3 * sc) + 'px';
     }
     window.addEventListener('resize', fit);
 
@@ -205,35 +215,35 @@ import { pointSources } from '../data/masteries';
       trees.forEach((t) => {
         const b = document.createElement('button'); b.type = 'button'; b.className = 'ms-tab'; b.setAttribute('role', 'tab');
         b.setAttribute('aria-selected', String(t === active)); b.setAttribute('data-t', t);
-        b.innerHTML = '<span class="ms-dot" style="background:' + ({ offense: '#ef4444', defense: '#3b82f6', proficiencies: '#22c55e' } as Record<string,string>)[t] + '"></span>' + treeInfo[t].label + '<span class="ms-count">' + treePts(t) + '</span>';
+        b.textContent = treeInfo[t].label + ' (' + treePts(t) + ')';
         b.onclick = () => { active = t; selected = null; setMsg(''); render(); };
         tabs.appendChild(b);
       });
     }
 
     function renderStage() {
-      const info = treeInfo[active]; const stage = $('stage');
-      stage.style.width = info.width + 'px'; stage.style.height = info.height + 'px'; stage.setAttribute('data-tree', active);
+      const K = 1.3; const info = treeInfo[active]; const stage = $('stage');
+      stage.style.width = info.width * K + 'px'; stage.style.height = info.height * K + 'px'; stage.setAttribute('data-tree', active);
       stage.innerHTML = '';
       const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-      svg.setAttribute('width', String(info.width)); svg.setAttribute('height', String(info.height));
+      svg.setAttribute('width', String(info.width * K)); svg.setAttribute('height', String(info.height * K));
       svg.style.position = 'absolute'; svg.style.left = '0'; svg.style.top = '0';
       const list = masteries.filter((m) => m.tree === active);
       list.forEach((m) => {
         if (!m.req) return; const p = byId.get(m.req)!;
         const l = document.createElementNS('http://www.w3.org/2000/svg', 'line');
-        l.setAttribute('x1', String(p.x)); l.setAttribute('y1', String(p.y)); l.setAttribute('x2', String(m.x)); l.setAttribute('y2', String(m.y));
+        l.setAttribute('x1', String(p.x * K)); l.setAttribute('y1', String(p.y * K)); l.setAttribute('x2', String(m.x * K)); l.setAttribute('y2', String(m.y * K));
         l.setAttribute('class', 'ms-line' + ((rank[m.id] || 0) > 0 ? ' on' : ''));
         svg.appendChild(l);
       });
       stage.appendChild(svg);
       list.forEach((m) => {
         const d = document.createElement('button'); d.type = 'button'; d.className = 'ms-node';
-        d.style.left = m.x + 'px'; d.style.top = m.y + 'px';
+        d.style.left = m.x * K + 'px'; d.style.top = m.y * K + 'px';
         d.setAttribute('data-state', nodeState(m)); d.setAttribute('data-core', m.cls ? 'cls' : m.cores.carbo ? 'carbo' : m.cores.stony ? 'stony' : 'free'); if (m.cls) d.setAttribute('data-cls', m.cls); d.setAttribute('data-sel', selected === m.id ? '1' : '0');
         d.setAttribute('aria-label', m.name + ' ' + (rank[m.id] || 0) + ' of ' + maxOf(m));
         d.title = m.name;
-        d.innerHTML = '<span>' + m.short + '</span><span class="ms-rank">' + (rank[m.id] || 0) + '/' + maxOf(m) + '</span>';
+        d.innerHTML = '<span class="ms-shape"></span><span class="ms-lbl">' + m.short + '</span>' + (nodeState(m) === 'locked' ? '<span class="ms-lock">&#128274;</span>' : '') + '<span class="ms-rank">' + (rank[m.id] || 0) + '/' + maxOf(m) + '</span>';
         d.onclick = (e) => { selected = m.id; if (e.shiftKey) sub(m.id); else add(m.id); };
         d.oncontextmenu = (e) => { e.preventDefault(); selected = m.id; sub(m.id); };
         stage.appendChild(d);
@@ -265,10 +275,26 @@ import { pointSources } from '../data/masteries';
       $('s-cores').innerHTML = items.map(([k, v]) => '<li class="flex justify-between"><span class="text-zinc-400">' + k + '</span><strong>' + v + '</strong></li>').join('');
     }
 
+    // loadout slots (saved in this browser)
+    const SLOT_KEY = 'mcoc-mastery-slots';
+    type Slot = { name: string; ranks: Record<string, number> };
+    let slots: Slot[] = [{ name: 'Loadout 1', ranks: {} }, { name: 'Loadout 2', ranks: {} }, { name: 'Loadout 3', ranks: {} }];
+    let slot = 0;
+    try { const raw = JSON.parse(localStorage.getItem(SLOT_KEY) || 'null'); if (raw && raw.slots && raw.slots.length === 3) { slots = raw.slots; slot = raw.slot || 0; } } catch {}
+    function saveSlots() { slots[slot].ranks = { ...rank }; try { localStorage.setItem(SLOT_KEY, JSON.stringify({ slots, slot })); } catch {} }
+    function loadSlot(i: number) { slot = i; Object.keys(rank).forEach((k) => delete rank[k]); Object.assign(rank, slots[i].ranks); selected = null; setMsg(''); render(); }
+    function renderBar() {
+      const box = $('slots'); box.innerHTML = '';
+      slots.forEach((_, i) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'ms-slot'; b.textContent = String(i + 1); b.setAttribute('aria-pressed', String(i === slot)); b.onclick = () => loadSlot(i); box.appendChild(b); });
+      $('slot-name').textContent = slots[slot].name; $('bar-left').textContent = String(Math.max(0, cap - spent()));
+    }
+    $('slot-edit').onclick = () => { const n = prompt('Loadout name', slots[slot].name); if (n && n.trim()) { slots[slot].name = n.trim().slice(0, 24); saveSlots(); renderBar(); } };
+    $('btn-recover').onclick = () => { Object.keys(rank).forEach((k) => delete rank[k]); selected = null; setMsg(''); render(); };
+
     function render() {
       (document.getElementById('cap') as HTMLInputElement).value = String(cap);
       (document.getElementById('cap-range') as HTMLInputElement).value = String(cap);
-      renderTabs(); renderStage(); renderInspector(); renderSummary();
+      renderTabs(); renderStage(); renderInspector(); renderSummary(); saveSlots(); renderBar();
     }
 
     // share / load
@@ -293,7 +319,8 @@ import { pointSources } from '../data/masteries';
     $('i-dec').onclick = () => selected && sub(selected);
     $('i-max').onclick = () => selected && toMax(selected);
 
-    const h = location.hash.match(/^#b=(.*)$/); if (h) decode(h[1]);
+    const h = location.hash.match(/^#b=(.*)$/);
+    if (h) decode(h[1]); else Object.assign(rank, slots[slot].ranks);
     render();
   </script>
 </BaseLayout>
