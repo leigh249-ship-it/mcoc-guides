@@ -42,7 +42,6 @@ import { pointSources } from '../data/masteries';
         <div class="text-sm text-zinc-300 font-medium">Sample builds</div>
         <div class="flex gap-2">
           <select id="build-sel" class="flex-1 min-w-0 rounded bg-zinc-950 border border-zinc-700 px-2 py-2 text-sm text-zinc-100" aria-label="Sample build"><option value="">Choose a sample build…</option></select>
-          <select id="build-pts" class="rounded bg-zinc-950 border border-zinc-700 px-2 py-2 text-sm text-zinc-100" aria-label="Mastery points" disabled></select>
         </div>
         <div id="build-info" class="text-xs text-zinc-400 space-y-1 hidden"></div>
         <div class="text-sm text-zinc-300 font-medium pt-1">Loadout</div>
@@ -319,7 +318,7 @@ import { pointSources } from '../data/masteries';
     $('btn-clear').onclick = () => { Object.keys(rank).forEach((k) => delete rank[k]); selected = null; setMsg(''); render(); };
     $('btn-clear-tree').onclick = () => { masteries.filter((m) => m.tree === active).forEach((m) => delete rank[m.id]); setMsg(''); render(); };
     $('btn-suicides').onclick = () => { Object.keys(rank).forEach((k) => delete rank[k]); Object.assign(rank, suicidesLoadout); if (cap < spent()) cap = spent(); setMsg(''); render(); };
-    const setCap = (v: number) => { cap = Math.min(63, Math.max(1, Math.round(v) || 1)); setMsg(spent() > cap ? 'You have more ranks placed than points. Remove ' + (spent() - cap) + ' rank(s).' : ''); render(); };
+    const setCap = (v: number) => { cap = Math.min(63, Math.max(1, Math.round(v) || 1)); if (bsel.value) { applyBuild(); return; } setMsg(spent() > cap ? 'You have more ranks placed than points. Remove ' + (spent() - cap) + ' rank(s).' : ''); render(); };
     $('cap').addEventListener('change', (e) => setCap(Number((e.target as HTMLInputElement).value)));
     $('cap-range').addEventListener('input', (e) => setCap(Number((e.target as HTMLInputElement).value)));
     $('i-inc').onclick = () => selected && add(selected);
@@ -327,24 +326,26 @@ import { pointSources } from '../data/masteries';
     $('i-max').onclick = () => selected && toMax(selected);
 
     // sample builds
-    const bsel = $('build-sel') as HTMLSelectElement, bpts = $('build-pts') as HTMLSelectElement, binfo = $('build-info');
+    const bsel = $('build-sel') as HTMLSelectElement, binfo = $('build-info');
     const cats: Record<string, HTMLOptGroupElement> = {};
     builds.builds.forEach((b: any) => { const g = cats[b.category] || (cats[b.category] = Object.assign(document.createElement('optgroup'), { label: b.category })); const o = document.createElement('option'); o.value = b.id; o.textContent = b.name; g.appendChild(o); });
     Object.values(cats).forEach((g) => bsel.appendChild(g));
     function applyBuild() {
       const b: any = builds.builds.find((x: any) => x.id === bsel.value);
-      if (!b) { binfo.classList.add('hidden'); bpts.disabled = true; bpts.innerHTML = ''; return; }
-      const keys = Object.keys(b.snapshots).sort((a, c) => Number(a) - Number(c));
-      if (!keys.includes(bpts.value) || bpts.dataset.b !== b.id) { bpts.innerHTML = keys.map((k) => '<option value="' + k + '">' + k + ' pts</option>').join(''); bpts.value = keys[keys.length - 1]; bpts.dataset.b = b.id; }
-      bpts.disabled = false;
-      const snap = b.snapshots[bpts.value];
-      Object.keys(rank).forEach((k) => delete rank[k]); Object.assign(rank, snap.ranks);
-      cap = snap.totalPoints; selected = null; setMsg('');
+      if (!b) { binfo.classList.add('hidden'); return; }
+      Object.keys(rank).forEach((k) => delete rank[k]);
+      // follow the build's priority order, spending points until the total is used up
+      for (const [id, target] of b.allocationOrder as [string, number][]) {
+        const m = byId.get(id); if (!m) continue;
+        while ((rank[id] || 0) < Math.min(target, maxOf(m))) { if (whyNotAdd(m)) break; rank[id] = (rank[id] || 0) + 1; }
+        if (spent() >= cap) break;
+      }
+      selected = null; setMsg('');
       binfo.classList.remove('hidden');
-      binfo.innerHTML = '<p class="text-zinc-200">' + b.summary + '</p><p>' + b.whyRunIt + '</p><p>Offense ' + snap.splits.offense + ' · Defense ' + snap.splits.defense + ' · Proficiencies ' + snap.splits.proficiencies + '</p>';
+      binfo.innerHTML = '<p class="text-zinc-200">' + b.summary + '</p><p>' + b.whyRunIt + '</p><p>Recommended from ' + b.minRecommendedPoints + ' points. Change the total mastery points above and the build refills to match.</p>';
       render();
     }
-    bsel.addEventListener('change', applyBuild); bpts.addEventListener('change', applyBuild);
+    bsel.addEventListener('change', applyBuild);
 
     const h = location.hash.match(/^#b=(.*)$/);
     if (h) decode(h[1]); else Object.assign(rank, slots[slot].ranks);
