@@ -3279,21 +3279,245 @@
          "championId": "hulkbuster",
          "name": "Hulkbuster",
          "class": "Tech",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "tags": [
+          "Defensive: Tank",
+          "Hero",
+          "Metal",
+          "Size: XL",
+          "Stark Tech",
+          "Avengers",
+          "10 Year Challenge"
+         ],
+         "keyImmunitiesAndResistances": {
+          "resistances": [
+           "Incoming Bleed and Poison Debuff potency reduced by 25% per Armor Up Buff against non-Cosmic Champions",
+           "Increased Energy Resistance per Armor Up Buff against non-Cosmic Champions"
+          ]
+         },
+         "bossNodes": [
+          {
+           "name": "Alternating Root / Reverse Controls",
+           "effect": "Each Special Attack alternates between inflicting Root and Reverse Controls, shown by a grey icon under the Attacker's health bar."
+          },
+          {
+           "name": "Made of Rubber",
+           "effect": "Reflects damage back to the Attacker; each Debuff active on Hulkbuster reduces reflected damage."
+          },
+          {
+           "name": "Stun Shield",
+           "effect": "Absorbs the first Parry without stunning; the second Parry removes it and stuns Hulkbuster."
+          },
+          {
+           "name": "Shock Guaranteed Crits",
+           "effect": "While the Attacker suffers from a Shock Debuff, every hit Hulkbuster lands is a guaranteed Critical Hit."
+          }
+         ],
+         "coreMechanics": "Defensive Iron Wall mode stacks up to 4 Armor Up Buffs, triggers Self-Repair below 15% HP (canceled by Stun), inflicts Shock on Heavy attacks and when struck by Critical Hits, and starts every Special Attack Unblockable. Managing alternating Root/Reverse Controls while keeping Debuffs stacked is mandatory.",
+         "recommendedCounters": [
+          {
+           "champion": "Joe Fixit",
+           "why": "Consistent Debuff application suppresses Made of Rubber reflection while his sustain recovers from chip and Shock damage."
+          },
+          {
+           "champion": "Abomination (Immortal)",
+           "why": "Heavy Poison and Acid Burn Debuff uptime minimizes reflected damage."
+          },
+          {
+           "champion": "The Leader",
+           "why": "Strong #Villain + #Gamma Debuff option when ranked."
+          },
+          {
+           "champion": "Rhino",
+           "why": "Viable #Villain + #Gamma fallback."
+          },
+          {
+           "champion": "She-Hulk (Deathless)",
+           "why": "Viable #Villain + #Gamma fallback."
+          }
+         ],
+         "weakness": "Keep regular Debuffs stacked to suppress reflected damage, bait SP1 exclusively, and watch the grey icon before every Special to prepare for Root or Reverse Controls."
         },
         {
          "championId": "scarlet-witch",
          "name": "Scarlet Witch",
          "class": "Mystic",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "tags": [
+          "Defensive: Guard",
+          "Hero",
+          "Size: S",
+          "Avengers",
+          "A-Force"
+         ],
+         "bossNodes": [
+          {
+           "name": "Brace for Impact",
+           "effect": "Cannot be knocked down by the final hit of Heavy or Special Attacks until Brace is removed by punishing her Special Attack."
+          },
+          {
+           "name": "Buff Nullify Power Gain",
+           "effect": "Nullifies Attacker Buffs and grants Scarlet Witch 1 Bar of Power after 7 Nullifies."
+          },
+          {
+           "name": "Enhanced Parry",
+           "effect": "Grants the Attacker a small Power Gain when landing a Parry."
+          }
+         ],
+         "coreMechanics": "In-game Sigil Scarlet Witch. All attacks deal Energy Damage. Special activations build Instability, which fuels Chaos Surge Buffs every 4s and triggers Degeneration if 6+ Instability persist for 10s. Well-Timed Blocks Nullify Buffs. Brace for Impact prevents knockdowns until her Special is punished.",
+         "recommendedCounters": [
+          {
+           "champion": "America Chavez",
+           "why": "Does not rely on Buffs, controls Scarlet Witch's Power with Heavy attacks, and heals chip damage back with SP2."
+          },
+          {
+           "champion": "Patriot",
+           "why": "Strong #Young Avengers alternative when ranked."
+          },
+          {
+           "champion": "Hulkling"
+          },
+          {
+           "champion": "Wiccan"
+          },
+          {
+           "champion": "Cassie Lang"
+          }
+         ],
+         "weakness": "Non-buff-reliant #Young Avengers with power control; bait SP1, block the rock throw, and punish with a Heavy or basic attack to remove Brace."
         },
         {
          "championId": "hulk-ragnarok",
          "name": "Hulk (Ragnarok)",
          "class": "Science",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "tags": [
+          "Offensive: Raw Damage",
+          "Hero",
+          "Gamma",
+          "Size: XL",
+          "Metal",
+          "Avengers"
+         ],
+         "keyImmunitiesAndResistances": {
+          "immunities": [
+           "Poison"
+          ]
+         },
+         "bossNodes": [
+          {
+           "name": "Boxed In",
+           "effect": "Forces close-quarters fighting and prevents creating distance."
+          },
+          {
+           "name": "Periodic Unstoppable & Stun Immunity",
+           "effect": "Gains an Unstoppable Buff every few seconds and becomes Stun Immune while Unstoppable."
+          },
+          {
+           "name": "Special-Punish Grit",
+           "effect": "Punishing Hulk's Special Attacks grants a 6s Grit Passive, letting the Attacker ignore Unstoppable."
+          },
+          {
+           "name": "Matador",
+           "effect": "Grants the Attacker a full Bar of Power whenever Hulk throws a Special Attack."
+          }
+         ],
+         "coreMechanics": "Builds Crowd Excitement from hits and Specials; at 100 Crowd Excitement, all attacks SMASH and grant Unstoppable. Face Me regenerates 70% of damage taken from passive DOT effects. Combined with Boxed In and periodic Unstoppable/Stun Immunity, the fight centers on punishing Specials for Grit and Matador Power.",
+         "recommendedCounters": [
+          {
+           "champion": "Valkyrie",
+           "why": "Once Pierce is built, she completely ignores Hulk's Unstoppable effects for the fastest clear."
+          },
+          {
+           "champion": "The Serpent",
+           "why": "High durability and strong #God backup when Valkyrie is unavailable."
+          },
+          {
+           "champion": "Angela",
+           "why": "Solid #God damage option once playing around Special-punish Grit."
+          },
+          {
+           "champion": "Odin",
+           "why": "Reliable #God option with strong durability and damage."
+          }
+         ],
+         "weakness": "Bait SP1/SP2 consistently to trigger Matador Power and 6s Grit, or bypass Unstoppable passively with Valkyrie's Pierce."
         }
-       ]
+       ],
+       "progressionReq": "Elder",
+       "difficulty": {
+        "score": 4,
+        "label": "Very Hard",
+        "why": "Completion via Scarlet Witch (or Hulk (Ragnarok) with Valkyrie) is manageable, but exploration requires beating Hulkbuster with #Villain and #Gamma champions—widely rated the hardest boss in Chapter 1 due to alternating Root/Reverse Controls and guaranteed-crit Shock punishment."
+       },
+       "classOrTagGates": "Path 1 (Scarlet Witch): #Young Avengers | Path 2 (Hulk (Ragnarok)): #God | Path 3 (Hulkbuster): #Villain and #Gamma",
+       "keyNotes": "Boss-rush quest with three single-fight paths, each locked behind a strict tag gate. Scarlet Witch is the safest completion route for most rosters, while Valkyrie makes Hulk (Ragnarok) the fastest clear. Hulkbuster is the primary exploration roadblock and demands debuff-heavy #Villain + #Gamma counters.",
+       "standard": {
+        "teams": "Completion: America Chavez (Path 1) or Valkyrie (Path 2). Exploration: America Chavez, Valkyrie, Joe Fixit, Abomination (Immortal), The Serpent.",
+        "strategy": "For completion, take Scarlet Witch with America Chavez (or Hulk (Ragnarok) with Valkyrie). Save Hulkbuster for exploration with Willpower active and a debuff-heavy #Villain + #Gamma counter."
+       },
+       "pathGuide": {
+        "recommendedTeam": "America Chavez (Path 1), Valkyrie or The Serpent (Path 2), Joe Fixit or Abomination (Immortal) (Path 3)",
+        "globalNotes": "No map-wide global node; each path leads directly to its tag-gated boss with path-specific boss nodes.",
+        "paths": [
+         {
+          "name": "Path 1 — Scarlet Witch (#Young Avengers)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Scarlet Witch",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Brace for Impact",
+             "Buff Nullify into Power Gain (7 Nullifies = 1 Bar of Power)",
+             "Enhanced Parry (small Power Gain on Parry)"
+            ],
+            "primaryChamp": "America Chavez",
+            "backupChamp": "Patriot",
+            "notes": "Avoid buff-heavy play and avoid Parrying; instead bait SP1, dash in and block the rock throw, then immediately punish with a Heavy or basic attack to remove Brace. Keep her below SP2 and heal block chip with America Chavez's SP2."
+           }
+          ]
+         },
+         {
+          "name": "Path 2 — Hulk (Ragnarok) (#God)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Hulk (Ragnarok)",
+            "classes": "Science",
+            "pathNodes": [
+             "Boxed In",
+             "Periodic Unstoppable (Stun Immune while Unstoppable)",
+             "Special-Punish Grit (6s Grit Passive after punishing Specials)",
+             "Matador"
+            ],
+            "primaryChamp": "Valkyrie",
+            "backupChamp": "The Serpent",
+            "notes": "Boxed In keeps you at close range and Hulk goes Stun Immune while Unstoppable, so do not rely on Parry. Bait SP1/SP2 to gain a full Bar of Power from Matador and trigger the 6s Grit Passive to bypass Unstoppable, or ramp Valkyrie's Pierce to ignore Unstoppable passively."
+           }
+          ]
+         },
+         {
+          "name": "Path 3 — Hulkbuster (#Villain and #Gamma)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Hulkbuster",
+            "classes": "Tech",
+            "pathNodes": [
+             "Alternating Root and Reverse Controls on Specials",
+             "Made of Rubber (reflected damage reduced per Debuff on Hulkbuster)",
+             "Stun Shield (first Parry removes charge, second Parry stuns)",
+             "Guaranteed Critical Hits while Attacker is Shocked"
+            ],
+            "primaryChamp": "Joe Fixit",
+            "backupChamp": "Abomination (Immortal)",
+            "notes": "Bring debuff-heavy #Villain + #Gamma champs to minimize reflected damage. Track the grey indicator under your health bar so you know whether his next Special applies Root or Reverse Controls, and bait SP1 exclusively—getting clipped by SP2 or caught while Shocked causes guaranteed crits."
+           }
+          ]
+         }
+        ]
+       }
       },
       {
        "id": "e-1-2",
@@ -3356,7 +3580,7 @@
            "hpRange": "100% to 81%",
            "healthCap": "Cannot fall below 80% in a single attack.",
            "mechanics": "For the rest of the fight, Scytalis has a 100% chance to Evade Medium Combo Enders. Traps only arm themselves after 1.50 seconds at the end of Special Attack 1.",
-           "strategy": "End combos with Light attacks (MLLL or MLLLL) to avoid triggering Widow's Bite Evade. Bait SP1, wait 1.50 seconds for the Trap to arm, then push or knock Scytalis into her Trap to stun her for 7s, strip Corrupted Armor for 15s, and burst her down (+600% damage taken)."
+           "strategy": "Use MLLM combos or 5-hit combos ending in Medium and block the second Widow's Bite beam to feed power. Bait SP1, evade the final projectile to avoid Sabotage, wait 1.5s until the Trap turns red, then knock her in with a Heavy or Special and unload."
           },
           {
            "phase": 2,
@@ -3364,7 +3588,7 @@
            "hpRange": "80% to 41%",
            "healthCap": "Cannot fall below 40% in a single attack.",
            "mechanics": "At phase start, Scytalis Purifies all Debuffs and gains Corrupted Armor. For the rest of the fight, Scytalis is no longer vulnerable to Traps when being Struck (must knock her down with Heavy or Special Attacks). Traps only arm themselves after 3.50 seconds at the end of Special Attack 2.",
-           "strategy": "Push her to SP2, evade it, wait 3.50 seconds for the Trap to arm, then parry/knock her down with a Heavy or Special Attack onto the Trap to remove Corrupted Armor and gain another persistent +10% Prowess Passive."
+           "strategy": "Hit her block 4 times or end combos with Medium to trigger Evade and push her past SP1 to SP2. Evade the first SP2 projectile, wait patiently 3.5s for the grey timer to turn red, then knock her into the Trap with a Heavy or Special."
           },
           {
            "phase": 3,
@@ -3372,7 +3596,7 @@
            "hpRange": "40% to 6%",
            "healthCap": "Cannot fall below 5% in a single attack.",
            "mechanics": "At phase start, Scytalis Purifies all Debuffs and gains Corrupted Armor. Traps only arm themselves after 5.50 seconds at the end of Special Attack 1.",
-           "strategy": "Bait SP1, stall carefully for 5.50 seconds until the Trap arms, and knock her down with a Heavy or Special Attack onto it. Remember you can throw a Special Attack while Rooted to break Root and earn a Prowess Passive if you accidentally step on the Trap."
+           "strategy": "Return to baiting SP1. Stay patient and Parry/dance around the arena during the 5.5s arming delay before knocking her into the armed Trap with a Heavy or Special."
           },
           {
            "phase": 4,
@@ -3380,12 +3604,95 @@
            "hpRange": "5% Health and Below",
            "healthCap": "None",
            "mechanics": "At phase start, Scytalis Purifies all Debuffs and gains Corrupted Armor. For the rest of the fight Scytalis has a 100% chance to Evade Heavy Attacks even while Stunned. Traps only arm themselves after 7.50 seconds at the end of Special Attack 2. Corrupted Armor can no longer be removed by Traps. Knocking Scytalis into her own Traps grants a Prowess Passive (+10% Special Attack Damage). Cracks form on Corrupted Armor allowing each hit of a Special Attack to remove 10% damage reduction while a Prowess is active. Each Special Attack hit consumes a Prowess effect.",
-           "strategy": "Stop throwing Heavy Attacks (100% Evade even while Stunned). Bait SP2, wait 7.50s, knock her into her Trap using a Special Attack to gain Prowess Passives, then finish her with a multi-hit Special Attack to crack and strip Corrupted Armor (10% DR removed per hit per Prowess consumed)."
+           "strategy": "Bait SP2 and wait 7.5s for the Trap to arm. Never use Heavy attacks; knock her into the Trap with a Special Attack to build Prowess and strip 10% Damage Reduction per Special hit until she falls."
           }
          ],
-         "chapterBoss": true
+         "chapterBoss": true,
+         "keyImmunitiesAndResistances": {
+          "immunities": [
+           "Ability Accuracy Modification"
+          ],
+          "resistances": [
+           "Reduces Attacker True Strike and True Accuracy Ability Accuracy by 200%"
+          ]
+         },
+         "bossNodes": [
+          {
+           "name": "Evade-Bypass Reversal",
+           "effect": "Triggers Reversal against the Attacker whenever an ability attempts to bypass Scytalis's Evade."
+          }
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Dust",
+           "why": "Builds Sand/Dust charges into heavy Prowess bursts for huge Special damage during Trap windows."
+          },
+          {
+           "champion": "Bishop",
+           "why": "Natural Prowess generation accelerates every Trap damage window and Phase 4 armor stripping."
+          },
+          {
+           "champion": "Toad",
+           "why": "High Prowess availability makes Trap windows and Phase 4 clean."
+          },
+          {
+           "champion": "Jean Grey"
+          },
+          {
+           "champion": "Onslaught",
+           "why": "High-damage Mutant option for extended Trap cycles."
+          },
+          {
+           "champion": "Mister Sinister",
+           "why": "Sustained Mutant counter for the 4-phase fight."
+          },
+          {
+           "champion": "Mole Man"
+          }
+         ],
+         "weakness": "Prowess-heavy Mutants that force Scytalis into her own Traps to strip Corrupted Armor and stack persistent Special Damage Prowess."
         }
-       ]
+       ],
+       "progressionReq": "Elder",
+       "difficulty": {
+        "score": 3,
+        "label": "Hard",
+        "why": "Longest fight in Chapter 1 with four phase-gated Trap cycles and an Unshackled Reversal punishment if you try to bypass Evade, but very consistent once you follow the SP1/SP2 trap rhythm."
+       },
+       "keyNotes": "Single-path returning chapter boss quest featuring Black Widow (Scytalis) with additional Unshackled Nodes. No class or tag gate applies, though Prowess-building Mutants excel because Special damage carries Phases 1–4. Do not bring Evade-bypass effects, as countering her Evade triggers Reversal.",
+       "standard": {
+        "teams": "Dust, Bishop, Toad, Jean Grey, Onslaught, Mister Sinister",
+        "strategy": "Bring Prowess-stacking Mutants without Evade-bypass. Use Medium enders to trigger Evade and feed Power when pushing to SP2 in Phases 2 and 4, respect every Trap arming timer (1.5s / 3.5s / 5.5s / 7.5s), and switch exclusively to Specials in Phase 4."
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "teams": "Carina (7-Star Ascended) with Heimdall + Magik synergies, or Prowess Mutants with Recoil mitigation",
+        "strategy": "Documented 2:29 unboosted solo with Full Max Suicides (Liquid Courage 3/3, Double Edge 3/3) and Recoil left at 1/3; big damage windows during stripped Corrupted Armor reduce total Specials needed.",
+        "masteryTweaks": "Keep Recoil at Rank 1 to minimize Special Attack recoil feedback, especially through Phase 4.",
+        "hazards": "Multiple Specials are required in Phase 4 to strip 10% Corrupted Armor per Prowess hit, which causes cumulative Recoil damage."
+       },
+       "pathGuide": {
+        "recommendedTeam": "Dust, Bishop, Toad, Jean Grey, Onslaught, Mister Sinister",
+        "globalNotes": "No map-wide global node; single path leads directly to Black Widow (Scytalis) with Unshackled Boss Nodes.",
+        "paths": [
+         {
+          "name": "Path 1 — Black Widow (Scytalis)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Black Widow (Scytalis)",
+            "classes": "Skill",
+            "pathNodes": [
+             "Unshackled Node: Reversal triggered when bypassing Scytalis's Evade"
+            ],
+            "primaryChamp": "Dust",
+            "backupChamp": "Bishop",
+            "notes": "Check the SP1/SP2 icon under her health bar each phase, bait that Special to drop a Trap, wait for the grey timer to turn red, then knock her into the Trap (Heavy/Special in Phases 1–3; Special only in Phase 4). Avoid champions that bypass Evade so you do not trigger Reversal."
+           }
+          ]
+         }
+        ]
+       }
       },
       {
        "id": "e-1-3",
@@ -3401,21 +3708,225 @@
          "championId": "superior-iron-man",
          "name": "Superior Iron Man",
          "class": "Cosmic",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "tags": [
+          "Defensive: Guard",
+          "Villain",
+          "Size: M",
+          "Stark Tech",
+          "Illuminati"
+         ],
+         "keyImmunitiesAndResistances": {
+          "resistances": [
+           "Bleed, Incinerate, and Shock potency reduced by 50% (+15% per unique Superior Buff active)"
+          ]
+         },
+         "bossNodes": [
+          {
+           "name": "Permanent Fumble",
+           "effect": "Prevents Dexterity from working on Special Attacks; attempting to Dex results in taking hits/damage."
+          },
+          {
+           "name": "Breach (Specials)",
+           "effect": "Inflicts Breach during Specials so only Well-Timed Blocks (Parries) prevent damage."
+          },
+          {
+           "name": "Matador",
+           "effect": "Grants the Attacker half a Bar of Power whenever Superior Iron Man throws a Special Attack."
+          },
+          {
+           "name": "Distance Power Gain",
+           "effect": "Grants Superior Iron Man a Power Gain Buff whenever the Attacker leaves striking distance."
+          }
+         ],
+         "coreMechanics": "Stacks up to 8 unique Superior Buffs that grant Armor, Attack, and DOT resistance, plus Auto-Block at 3+ unique Buffs (100% + Parry at 5+). On this node set, the fight flips into a Parry-the-Special loop using Matador and Distance Power Gain.",
+         "recommendedCounters": [
+          {
+           "champion": "Iron Man",
+           "why": "Every Special Parry ramps his Armor; 5 SP1 Parries feed into SP2 and chained SP1s."
+          },
+          {
+           "champion": "Ironheart",
+           "why": "Strong DOT debuffs and safe SP2 Parries."
+          },
+          {
+           "champion": "Spider-Man (Stark Enhanced)",
+           "why": "Fast #Hero + #Stark Tech damage option once Parrying Specials."
+          },
+          {
+           "champion": "Hulkbuster"
+          },
+          {
+           "champion": "Iron Man (Infinity War)"
+          }
+         ],
+         "weakness": "Parry his Specials instead of Dexing, use Distance Power Gain to push him to SP1, and loop Specials via Matador."
         },
         {
          "championId": "captain-america-sam-wilson",
          "name": "Captain America (Sam Wilson)",
          "class": "Tech",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "tags": [
+          "Control: Denial",
+          "Hero",
+          "Avengers",
+          "Mighty Avengers",
+          "Size: M"
+         ],
+         "keyImmunitiesAndResistances": {
+          "resistances": [
+           "Each Armor Up effect reduces Opponent Bleed Ability Accuracy by 25% flat"
+          ]
+         },
+         "bossNodes": [
+          {
+           "name": "Natural Armor",
+           "effect": "Boosts defender Armor Up effects."
+          },
+          {
+           "name": "Extended Armor Breaks",
+           "effect": "Attacker Armor Breaks gain +25% potency and +100% duration."
+          },
+          {
+           "name": "Proximity Falter",
+           "effect": "Inflicts Falter on the Attacker when close and on the defender when far away."
+          },
+          {
+           "name": "Periodic Power Gain",
+           "effect": "Grants Sam Wilson a Power Gain Buff every 15 seconds."
+          }
+         ],
+         "coreMechanics": "Stacks up to 5 indefinite Armor Up Buffs (10% chance per Armor Up to Auto-Block Specials, up to 75%, or 100% vs Prowess). Inflicts instant Ruptures instead of Crits and builds Sapped Charges into Power Drain; SP2 deals heavy Rupture damage through block.",
+         "recommendedCounters": [
+          {
+           "champion": "Scream",
+           "why": "Cosmic #Offensive: Burst champion with Armor Break to capitalize on Extended Armor Breaks and shut down Auto-Block."
+          }
+         ],
+         "weakness": "Heavy Armor Break champions that strip his Armor Ups to disable Special Auto-Block and exploit Extended Armor Breaks."
         },
         {
          "championId": "black-widow-deadly-origin",
          "name": "Black Widow (Deadly Origin)",
          "class": "Skill",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "tags": [
+          "Offensive: Burst",
+          "Mercenary",
+          "Hero",
+          "S.H.I.E.L.D.",
+          "Champions",
+          "Avengers",
+          "Size: S"
+         ],
+         "bossNodes": [
+          {
+           "name": "Special 2 Focus",
+           "effect": "Attacker Special 2 deals +50% damage; other Special Attacks deal -50% damage."
+          },
+          {
+           "name": "Post-Special Root Timer",
+           "effect": "After each defender Special Attack, a 6s timer starts and inflicts 4s Root unless the defender is knocked down before it expires."
+          }
+         ],
+         "coreMechanics": "Baton hits deal Energy Damage and inflict Shock; Widow's Insight boosts Shock and reduces Defensive Ability Accuracy; SP1 grants a 6s Passive Evade that counter-attacks with Flashbang and Sabotage. Knocking her down within 6s of each Special is required to avoid Root.",
+         "recommendedCounters": [
+          {
+           "champion": "Photon",
+           "why": "Top recommended Path 2 counter with strong SP2 output and Miss/Evade control."
+          },
+          {
+           "champion": "Black Panther"
+          },
+          {
+           "champion": "Falcon",
+           "why": "Lock-On shuts down her Passive Evade."
+          },
+          {
+           "champion": "Iron Man"
+          },
+          {
+           "champion": "Taskmaster"
+          }
+         ],
+         "weakness": "Knock her down within 6s after every Special to cancel Root, avoid hitting into her SP1 Evade, and deal primary damage with SP2."
         }
-       ]
+       ],
+       "progressionReq": "Elder",
+       "difficulty": {
+        "score": 3,
+        "label": "Hard",
+        "why": "Superior Iron Man is one of the easiest bosses in the entire Epilogue once you Parry instead of Dex his Specials, while exploration requires handling Black Widow (Deadly Origin)'s post-Special Root timer and Captain America (Sam Wilson)'s Falter and Special Auto-Block."
+       },
+       "classOrTagGates": "Path 1 (Superior Iron Man): #Hero and #Stark Tech | Path 2 (Black Widow (Deadly Origin)): #Avengers and #Size: M | Path 3 (Captain America (Sam Wilson)): Cosmic and #Offensive: Burst",
+       "keyNotes": "Second choose-1-of-3 tag-gated boss quest in Chapter 1, with no pre-boss path fights. Superior Iron Man is the recommended easy completion route via SP1/SP2 Parries and Matador Power. Exploration adds Black Widow (Deadly Origin) (SP2 focus + knockdown to cancel Root) and Captain America (Sam Wilson) (Armor Break + Falter spacing).",
+       "standard": {
+        "teams": "Completion: Iron Man, Ironheart, or Spider-Man (Stark Enhanced) on Superior Iron Man. Exploration: add Photon/Black Panther for Black Widow (Deadly Origin) and Scream for Captain America (Sam Wilson).",
+        "strategy": "Take Superior Iron Man for completion—it is a fast Parry-Special fight with no complex timers. For exploration, prioritize Armor Break on Sam Wilson and knockdown discipline on Black Widow (Deadly Origin)."
+       },
+       "pathGuide": {
+        "recommendedTeam": "Iron Man or Ironheart (Path 1), Photon or Black Panther (Path 2), Scream (Path 3)",
+        "globalNotes": "No map-wide global node; each path leads directly to its tag-gated boss.",
+        "paths": [
+         {
+          "name": "Path 1 — Superior Iron Man (#Hero and #Stark Tech)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Superior Iron Man",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Permanent Fumble (cannot Dex Special Attacks)",
+             "Breach during Specials (must Well-Timed Block/Parry Specials)",
+             "Matador (half a Bar of Power when defender throws a Special)",
+             "Distance Power Gain (defender gains Power Gain Buff when Attacker is far away)"
+            ],
+            "primaryChamp": "Iron Man",
+            "backupChamp": "Ironheart",
+            "notes": "Never Dex Superior Iron Man's Specials because permanent Fumble will punish you. Stand back briefly to trigger his Power Gain, bait SP1 (or SP2), Parry the beam with well-timed blocks, and chain your own Specials off Matador Power."
+           }
+          ]
+         },
+         {
+          "name": "Path 2 — Black Widow (Deadly Origin) (#Avengers and #Size: M)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Black Widow (Deadly Origin)",
+            "classes": "Skill",
+            "pathNodes": [
+             "Special 2 Boost (+50% SP2 damage, -50% other Special damage)",
+             "Post-Special Root Timer (6s timer after defender Specials; inflicts 4s Root unless knocked down first)"
+            ],
+            "primaryChamp": "Photon",
+            "backupChamp": "Black Panther",
+            "notes": "After every Black Widow Special, knock her down within 6 seconds to clear the Root timer. Rely on SP2 for main damage since SP1/SP3 deal 50% less damage, and watch out for her SP1 Passive Evade and Shock Debuffs."
+           }
+          ]
+         },
+         {
+          "name": "Path 3 — Captain America (Sam Wilson) (Cosmic and #Offensive: Burst)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Captain America (Sam Wilson)",
+            "classes": "Tech",
+            "pathNodes": [
+             "Natural Armor",
+             "Extended Armor Breaks (+25% potency, +100% duration)",
+             "Special Burst Lock Down",
+             "Limited Opening",
+             "Proximity Falter (close = Attacker Falter; far = Defender Falter)",
+             "Periodic Power Gain (every 15s)"
+            ],
+            "primaryChamp": "Scream",
+            "notes": "Bring a Cosmic #Offensive: Burst champion with Armor Break to strip his Armor Ups and disable his Special Auto-Block. Manage spacing around the Proximity Falter mechanic and watch for his 15s Power Gain."
+           }
+          ]
+         }
+        ]
+       }
       },
       {
        "id": "e-1-4",
@@ -3472,7 +3983,7 @@
            "hpRange": "100% to 81%",
            "healthCap": "80%",
            "removalRule": "Knock Bahamet down while holding a Removal Charge.",
-           "strategy": "Stay close for Volatility Charges, bait SP1/SP2 at 3+ Volatility, throw a Special into the Radiation Blast to gain a Removal Charge, then parry-heavy or Special knock him down to open the burst window."
+           "strategy": "Stay close (or Purify debuffs) to build 3 Volatility Charges, bait SP1, and throw your Special into the Radiation Blast. This grants a Removal Charge and typically knocks him down in the same attack, opening the +500% damage window."
           },
           {
            "phase": 2,
@@ -3480,7 +3991,7 @@
            "hpRange": "80% to 41%",
            "healthCap": "40%",
            "removalRule": "With a Removal Charge active, reflect the Radiation Blast with a Heavy Attack or Well-Timed Block (Parry).",
-           "strategy": "Gain a Removal Charge first, then reflect the next Radiation Blast. Using a Well-Timed Block empowers the reflection and keeps Corrupted Armor down 25% longer. Alternate SP1 and SP2 to avoid Keen Mind Auto-Block."
+           "strategy": "Intercept the first Radiation Blast with a Special to earn Removal Charges, then build 3 Volatility Charges again and reflect the next green blast using a Heavy Attack (longer, more forgiving window) or Parry to knock him down and unload."
           },
           {
            "phase": 3,
@@ -3488,7 +3999,7 @@
            "hpRange": "40% to 11%",
            "healthCap": "10%",
            "removalRule": "Same reflection rule as Phase 2, but 25% of Radiation Blasts become red Fire Blasts.",
-           "strategy": "Do not try to reflect red Fire Blasts — they cannot be reflected, give no Removal Charge, and apply Incinerate (9161 over 10s) even through block or Specials. Dodge Fire Blasts and wait for green Radiation Blasts to reflect."
+           "strategy": "Same Removal Charge and reflection loop on green blasts, but always Dex red/orange Fire Blasts—getting hit applies Incinerates that refresh on his Specials."
           },
           {
            "phase": 4,
@@ -3496,12 +4007,84 @@
            "hpRange": "10% Health and Below",
            "healthCap": "None",
            "removalRule": "No Removal Charge required. Each reflected Radiation Blast strips 20% of Corrupted Armor's damage reduction (increased by +5% per Well-Timed Block reflection).",
-           "strategy": "Reflect Radiation Blasts back and forth — Bahamet can Auto-Block and return reflected blasts, though each Auto-Block lowers its Ability Accuracy by 25% (resetting when a blast hits either fighter). Once damage reduction reaches 0%, finish him cleanly."
+           "strategy": "Play ping-pong with green Radiation Blasts using Parry or Heavy attacks while Dexing red/orange Fire Blasts. Each bounce chips down the green armor potency counter until his Corrupted Armor drops and you finish him."
           }
          ],
-         "chapterBoss": true
+         "chapterBoss": true,
+         "bossNodes": [
+          {
+           "name": "SP3 Power-Drain Cooldown",
+           "effect": "Reaching 3 Bars of Power starts a timer; if the Attacker does not throw a Special before it expires, all Power is drained and then regenerated back."
+          }
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Kingpin",
+           "why": "Purifies debuffs to generate Volatility Charges quickly and dominates damage windows with corner Heavy spam and SP3."
+          },
+          {
+           "champion": "Shang-Chi",
+           "why": "Cleanse accelerates Volatility buildup and clean Heavy/Special animations handle blast reflections."
+          },
+          {
+           "champion": "Baron Zemo",
+           "why": "Cleanse/Purify utility speeds up Volatility Charges."
+          },
+          {
+           "champion": "Nick Fury",
+           "why": "Purify and high Skill damage output during stripped armor windows."
+          },
+          {
+           "champion": "Elsa Bloodstone",
+           "why": "Periodic Purify feeds Volatility Charges and V57.1 fixed her Parry interaction against Bahamet's projectile blasts."
+          },
+          {
+           "champion": "Hit-Monkey",
+           "why": "Proven 10.1.4 solo counter with Purify and high burst."
+          },
+          {
+           "champion": "Odin"
+          },
+          {
+           "champion": "Yelena Belova"
+          }
+         ],
+         "weakness": "Skill champions with Purify/Cleanse to force rapid Volatility Charges and Radiation Blasts."
         }
-       ]
+       ],
+       "progressionReq": "Elder",
+       "difficulty": {
+        "score": 4,
+        "label": "Very Hard",
+        "why": "Long, mechanics-heavy 4-phase Hulk (Bahamet) fight with an Unshackled SP3 power-drain/regen timer, unreflectable red/orange Fire Blasts in Phases 3–4, and -75% Attacker Willpower potency."
+       },
+       "keyNotes": "Single-path Chapter 1 finale against returning boss Hulk (Bahamet) with additional Unshackled Nodes. Skill champions with Purify/Cleanse dramatically speed up Volatility Charge generation to trigger Radiation Blasts. Watch the new SP3 timer that drains and regenerates your Power if you sit on 3 bars too long.",
+       "standard": {
+        "teams": "Kingpin, Shang-Chi, Baron Zemo, Nick Fury, Elsa Bloodstone, Hit-Monkey",
+        "strategy": "Use a Purify/Cleanse Skill champion, stay in striking distance to avoid X-Gamma Reactor, alternate Specials to avoid Keen Mind Auto-Block, watch the SP3 power-drain timer, and always Dex orange/red Fire Blasts in Phases 3–4."
+       },
+       "pathGuide": {
+        "recommendedTeam": "Kingpin, Baron Zemo, Shang-Chi, Nick Fury, Elsa Bloodstone, Hit-Monkey",
+        "globalNotes": "No map-wide global node; single path leads directly to Hulk (Bahamet) with Unshackled Boss Nodes.",
+        "paths": [
+         {
+          "name": "Path 1 — Hulk (Bahamet)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Hulk (Bahamet)",
+            "classes": "Science",
+            "pathNodes": [
+             "Unshackled Node: Reaching SP3 starts a cooldown; failing to throw a Special drains all Power and then regenerates it back"
+            ],
+            "primaryChamp": "Kingpin",
+            "backupChamp": "Shang-Chi",
+            "notes": "Bring a Skill Purify/Cleanse champion to rapidly stack 3 Volatility Charges. Throw a Special into the green Radiation Blast for a Removal Charge, then knock him down (Phase 1) or reflect the next green blast with Heavy/Parry (Phases 2–3), always Dexing orange/red Fire Blasts. In Phase 4, ping-pong green blasts until his Corrupted Armor drops to 0%."
+           }
+          ]
+         }
+        ]
+       }
       }
      ]
     }

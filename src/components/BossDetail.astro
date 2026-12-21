@@ -3,7 +3,7 @@ import { pretty, type Boss } from '../data/story';
 interface Props { boss: Boss; champSlug?: string | null; }
 const { boss, champSlug } = Astro.props;
 const imm = boss.keyImmunitiesAndResistances;
-const hasDetail = !!(boss.class || boss.tags || imm || boss.coreMechanicsSummary || boss.coreAbilities || boss.specials || boss.phases || boss.forms);
+const hasDetail = !!(boss.class || boss.tags || imm || boss.coreMechanicsSummary || boss.coreAbilities || boss.coreMechanics || boss.specials || boss.phases || boss.forms);
 ---
 <div class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-5 space-y-4">
   <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
@@ -32,6 +32,7 @@ const hasDetail = !!(boss.class || boss.tags || imm || boss.coreMechanicsSummary
     <div class="space-y-2 text-sm"><h4 class="text-xs uppercase tracking-wider text-zinc-500">Core abilities</h4>
       {boss.coreAbilities.map((a) => <p class="text-zinc-300"><strong class="text-zinc-100">{a.name}.</strong> {a.effect}</p>)}</div>
   )}
+  {boss.coreMechanics && <div class="space-y-1 text-sm"><h4 class="text-xs uppercase tracking-wider text-zinc-500">Core mechanics</h4><p class="text-zinc-300">{boss.coreMechanics}</p></div>}
   {boss.coreMechanicsSummary && (
     <div class="space-y-2 text-sm"><h4 class="text-xs uppercase tracking-wider text-zinc-500">Core mechanics</h4>
       {Object.entries(boss.coreMechanicsSummary).map(([k, v]) => <p class="text-zinc-300"><strong class="text-zinc-100">{pretty(k)}.</strong> {v}</p>)}</div>
@@ -56,6 +57,11 @@ const hasDetail = !!(boss.class || boss.tags || imm || boss.coreMechanicsSummary
         </div>
       ))}
     </div>
+  )}
+  {boss.weakness && <p class="text-sm text-emerald-200/90"><span class="text-emerald-400 font-medium">Weakness:</span> {boss.weakness}</p>}
+  {boss.recommendedCounters && (
+    <div class="space-y-1 text-sm"><h4 class="text-xs uppercase tracking-wider text-zinc-500">Recommended counters</h4>
+      <ul class="space-y-0.5 text-zinc-300">{boss.recommendedCounters.map((c) => <li><strong class="text-zinc-100">{c.champion}</strong>{c.why ? <span> — {c.why}</span> : ''}</li>)}</ul></div>
   )}
   {boss.suicideNotes && <p class="text-sm text-zinc-300"><span class="text-zinc-500">Suicides:</span> {boss.suicideFriendly === true ? 'Friendly. ' : boss.suicideFriendly === false ? 'Not friendly. ' : ''}{boss.suicideNotes}</p>}
 </div>

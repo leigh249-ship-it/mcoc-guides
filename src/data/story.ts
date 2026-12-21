@@ -14,11 +14,20 @@ export interface Boss {
   phases?: { phase: number; name?: string; hpRange?: string; healthCap?: string; mechanics?: string; removalRule?: string; strategy?: string }[];
   forms?: { name: string; treatedAs?: string; mechanics?: string }[];
   suicideFriendly?: boolean; suicideNotes?: string;
+  coreMechanics?: string; weakness?: string;
+  recommendedCounters?: { champion: string; why?: string }[];
 }
+export interface PathFight { fightNumber: number; defender: string; classes?: string; pathNodes?: string[]; primaryChamp?: string; backupChamp?: string; notes?: string }
+export interface PathGuide { recommendedTeam?: string; globalNotes?: string; paths: { name: string; fights: PathFight[] }[] }
 export interface StoryQuest {
   id: string; act: number | string; chapter: number; questNumber: number; title: string;
   energyPerTile?: number; questType?: string; choiceNodeBeforeBoss?: boolean; releaseDate?: string;
   routes?: { label: string; classGate?: string }[];
+  progressionReq?: string; classOrTagGates?: string; keyNotes?: string;
+  difficulty?: { score: number; label: string; why?: string };
+  standard?: { teams?: string; strategy?: string };
+  suicides?: { verdict?: string; teams?: string; strategy?: string; masteryTweaks?: string; hazards?: string };
+  pathGuide?: PathGuide;
   bosses: Boss[];
 }
 export interface StoryChapter {
@@ -44,6 +53,8 @@ export const questTypeLabel = (q: StoryQuest) =>
   q.questType === 'boss-choice' ? `Choose 1 of ${q.bosses.length} bosses`
   : q.questType === 'returning-chapter-boss' ? 'Returning chapter boss'
   : q.questType === 'chapter-boss' ? 'Chapter boss' : q.questType === 'single-boss' ? 'Single boss' : '';
+export const difficultyStyle = (score?: number) => (score ?? 0) >= 4 ? 'text-red-300 border-red-500/40 bg-red-500/10' : (score ?? 0) === 3 ? 'text-amber-300 border-amber-500/40 bg-amber-500/10' : 'text-emerald-300 border-emerald-500/40 bg-emerald-500/10';
+export const verdictStyle = (v?: string) => /^not/i.test(v ?? '') ? 'text-red-300 border-red-500/40 bg-red-500/10' : 'text-amber-300 border-amber-500/40 bg-amber-500/10';
 export const pretty = (k: string) =>
   k.replace(/([a-z])([A-Z])/g, '$1 $2').replace(/_/g, ' ').replace(/^./, (c) => c.toUpperCase());
 export const storyCount = (act: number) => getAct(act)?.chapters.reduce((n, c) => n + c.quests.length, 0) ?? 0;
