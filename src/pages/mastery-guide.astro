@@ -346,7 +346,7 @@ import { pointSources } from '../data/masteries';
       }
       return { extra, gain };
     }
-    const buildFocus: Record<string, Focus> = { arena: 'attack', duck: 'attack', half_recoil: 'attack', everest: 'attack', questing: 'balanced', bg: 'balanced', aw_def: 'defense' };
+    const buildFocus: Record<string, Focus> = { arena: 'attack', duck: 'attack', half_recoil: 'attack', everest: 'attack', questing: 'balanced', best_attack: 'attack', bg: 'balanced', aw_def: 'defense' };
 
     $('btn-suicides').onclick = () => {
       Object.keys(rank).forEach((k) => delete rank[k]); Object.assign(rank, suicidesLoadout); if (cap < spent()) cap = spent();
@@ -380,7 +380,7 @@ import { pointSources } from '../data/masteries';
       const fb = fillBest(focus);
       selected = null; setMsg(fb.extra.length ? 'Points beyond 59 went to the highest-PI ' + (focus === 'attack' ? 'attack' : focus === 'defense' ? 'defense' : 'attack and defense') + ' masteries: ' + [...new Set(fb.extra)].join(', ') + '.' : '');
       binfo.classList.remove('hidden');
-      binfo.innerHTML = '<p class="text-zinc-200">' + b.summary + '</p><p>' + b.whyRunIt + '</p><p>Recommended from ' + b.minRecommendedPoints + ' points. Change the total mastery points above and the build refills to match.</p>';
+      binfo.innerHTML = '<p class="text-zinc-200">' + b.summary + '</p><p>' + b.whyRunIt + '</p>' + (b.source ? '<p>Based on <a class="underline text-blue-400" href="' + b.sourceUrl + '" target="_blank" rel="noopener">' + b.source + '</a>. The masteries it lists are used as written; prerequisites and any points beyond 59 are filled in by this site.</p>' : '') + '<p>Recommended from ' + b.minRecommendedPoints + ' points. Change the total mastery points above and the build refills to match.</p>';
       render();
     }
     bsel.addEventListener('change', applyBuild);

@@ -247,6 +247,113 @@
       }
     },
     {
+      "id": "best_attack",
+      "name": "Best Attack (No Suicides)",
+      "shortLabel": "Best Attack",
+      "category": "Questing",
+      "recoilActive": false,
+      "minRecommendedPoints": 59,
+      "summary": "Clean attack build with no self-damage: maxed Precision and Cruelty, Despair 3/3, Deep Wounds 5/5, Block Proficiency and Perfect Block, Willpower into Inequity 3/3, Mystic Dispersion 4/5.",
+      "whyRunIt": "Default build for Story, Act quests and boss fights. Take Mystic Dispersion to 5/5 for Mystic attackers.",
+      "source": "CaptainRaghu, MCOC Mastery Setup Guide 2026",
+      "sourceUrl": "https://www.mcocguideblog.com/2017/05/mcoc-mastery-guide.html",
+      "allocationOrder": [
+        [
+          "limber",
+          5
+        ],
+        [
+          "parry",
+          3
+        ],
+        [
+          "dexterity",
+          1
+        ],
+        [
+          "stupefy",
+          3
+        ],
+        [
+          "strength",
+          1
+        ],
+        [
+          "greater-strength",
+          1
+        ],
+        [
+          "pierce",
+          1
+        ],
+        [
+          "lesser-precision",
+          1
+        ],
+        [
+          "lesser-cruelty",
+          1
+        ],
+        [
+          "precision",
+          5
+        ],
+        [
+          "cruelty",
+          5
+        ],
+        [
+          "vitality",
+          1
+        ],
+        [
+          "greater-vitality",
+          1
+        ],
+        [
+          "block-proficiency",
+          4
+        ],
+        [
+          "perfect-block",
+          4
+        ],
+        [
+          "salve",
+          3
+        ],
+        [
+          "recovery",
+          2
+        ],
+        [
+          "courage",
+          1
+        ],
+        [
+          "despair",
+          3
+        ],
+        [
+          "deep-wounds",
+          5
+        ],
+        [
+          "willpower",
+          1
+        ],
+        [
+          "inequity",
+          3
+        ],
+        [
+          "mystic-dispersion",
+          4
+        ]
+      ],
+      "snapshots": {}
+    },
+    {
       "id": "bg",
       "name": "Battlegrounds Hybrid",
       "shortLabel": "Battlegrounds Hybrid",
