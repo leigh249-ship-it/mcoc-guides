@@ -2411,11 +2411,11 @@
       }
     },
     {
-      "id": "vol-3-eop-jan-2023-2-eop-acceptance-thunderbolts",
+      "id": "vol-3-eop-jan-2023-2-helmut-heir",
       "volumeId": "vol-3-eop-jan-2023",
       "volume": "Vol 3 - EoP (Jan 2023)",
       "number": 2,
-      "name": "EoP Acceptance: #Thunderbolts",
+      "name": "Helmut Heir",
       "releaseDate": "2023-01",
       "releaseDateLabel": "Jan 2023",
       "progressionReq": "Thronebreaker+",
@@ -2744,11 +2744,11 @@
       }
     },
     {
-      "id": "vol-3-eop-jan-2023-5-eop-acceptance-a-force-alpha-flight",
+      "id": "vol-3-eop-jan-2023-5-alternate-avengers",
       "volumeId": "vol-3-eop-jan-2023",
       "volume": "Vol 3 - EoP (Jan 2023)",
       "number": 5,
-      "name": "EoP Acceptance: #A-Force / #Alpha Flight",
+      "name": "Alternate Avengers",
       "releaseDate": "2023-01",
       "releaseDateLabel": "Jan 2023",
       "progressionReq": "Thronebreaker+",
@@ -2855,11 +2855,11 @@
       }
     },
     {
-      "id": "vol-3-eop-jan-2023-6-eop-acceptance-spider-verse-heroes-paragon",
+      "id": "vol-3-eop-jan-2023-6-spectacular-spiders",
       "volumeId": "vol-3-eop-jan-2023",
       "volume": "Vol 3 - EoP (Jan 2023)",
       "number": 6,
-      "name": "EoP Acceptance: #Spider-Verse Heroes (Paragon)",
+      "name": "Spectacular Spiders",
       "releaseDate": "2023-01",
       "releaseDateLabel": "Jan 2023",
       "progressionReq": "Paragon+",
