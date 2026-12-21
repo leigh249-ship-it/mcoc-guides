@@ -1,0 +1,1725 @@
+{
+  "schemaVersion": 1,
+  "maxMasteryPoints": 63,
+  "pointMilestones": [
+    {
+      "points": 45,
+      "label": "Mid-Game"
+    },
+    {
+      "points": 55,
+      "label": "Summoner Lv 60"
+    },
+    {
+      "points": 59,
+      "label": "Lv 60 + Act 4"
+    },
+    {
+      "points": 60,
+      "label": "+ Necropolis"
+    },
+    {
+      "points": 61,
+      "label": "+ Radiance Store"
+    },
+    {
+      "points": 62,
+      "label": "Summoner Lv 65"
+    },
+    {
+      "points": 63,
+      "label": "Summoner Lv 70 (Max)"
+    }
+  ],
+  "builds": [
+    {
+      "id": "beginner",
+      "name": "Beginner / Budget Core",
+      "shortLabel": "Beginner Core (45+)",
+      "category": "Progression",
+      "recoilActive": false,
+      "minRecommendedPoints": 45,
+      "summary": "Low-core foundation: Crits, Parry/Dex, Recovery, Willpower, and early Despair.",
+      "whyRunIt": "Available by Level 50 (or Level 46 + Act 4) with minimal Carbonadium Core investment, then expands smoothly into a full endgame questing setup.",
+      "highlights": [
+        "Precision 5/5",
+        "Cruelty 5/5",
+        "Parry 3/3",
+        "Dexterity 1/3",
+        "Willpower 3/3",
+        "Glass Cannon 3/3"
+      ],
+      "allocationOrder": [
+        [
+          "limber",
+          1
+        ],
+        [
+          "parry",
+          3
+        ],
+        [
+          "dexterity",
+          1
+        ],
+        [
+          "stupefy",
+          3
+        ],
+        [
+          "strength",
+          1
+        ],
+        [
+          "greater-strength",
+          1
+        ],
+        [
+          "pierce",
+          1
+        ],
+        [
+          "lesser-precision",
+          1
+        ],
+        [
+          "lesser-cruelty",
+          1
+        ],
+        [
+          "precision",
+          5
+        ],
+        [
+          "cruelty",
+          5
+        ],
+        [
+          "vitality",
+          1
+        ],
+        [
+          "greater-vitality",
+          1
+        ],
+        [
+          "salve",
+          1
+        ],
+        [
+          "recovery",
+          3
+        ],
+        [
+          "block-proficiency",
+          4
+        ],
+        [
+          "perfect-block",
+          4
+        ],
+        [
+          "stand-your-ground",
+          1
+        ],
+        [
+          "willpower",
+          1
+        ],
+        [
+          "despair",
+          1
+        ],
+        [
+          "glass-cannon",
+          3
+        ],
+        [
+          "willpower",
+          3
+        ],
+        [
+          "despair",
+          3
+        ],
+        [
+          "deep-wounds",
+          1
+        ],
+        [
+          "assassin",
+          1
+        ],
+        [
+          "inequity",
+          3
+        ],
+        [
+          "petrify",
+          3
+        ],
+        [
+          "mystic-dispersion",
+          4
+        ],
+        [
+          "deep-wounds",
+          5
+        ],
+        [
+          "assassin",
+          2
+        ]
+      ],
+      "snapshots": {
+        "59": {
+          "totalPoints": 59,
+          "splits": {
+            "offense": 23,
+            "defense": 21,
+            "proficiencies": 15
+          },
+          "ranks": {
+            "strength": 1,
+            "greater-strength": 1,
+            "pierce": 1,
+            "lesser-precision": 1,
+            "precision": 5,
+            "lesser-cruelty": 1,
+            "cruelty": 5,
+            "glass-cannon": 3,
+            "despair": 3,
+            "deep-wounds": 1,
+            "assassin": 1,
+            "vitality": 1,
+            "greater-vitality": 1,
+            "salve": 1,
+            "recovery": 3,
+            "block-proficiency": 4,
+            "perfect-block": 4,
+            "stand-your-ground": 1,
+            "willpower": 3,
+            "inequity": 3,
+            "limber": 1,
+            "dexterity": 1,
+            "parry": 3,
+            "stupefy": 3,
+            "petrify": 3,
+            "mystic-dispersion": 4
+          }
+        },
+        "63": {
+          "totalPoints": 63,
+          "splits": {
+            "offense": 27,
+            "defense": 21,
+            "proficiencies": 15
+          },
+          "ranks": {
+            "strength": 1,
+            "greater-strength": 1,
+            "pierce": 1,
+            "lesser-precision": 1,
+            "precision": 5,
+            "lesser-cruelty": 1,
+            "cruelty": 5,
+            "glass-cannon": 3,
+            "despair": 3,
+            "deep-wounds": 5,
+            "assassin": 1,
+            "vitality": 1,
+            "greater-vitality": 1,
+            "salve": 1,
+            "recovery": 3,
+            "block-proficiency": 4,
+            "perfect-block": 4,
+            "stand-your-ground": 1,
+            "willpower": 3,
+            "inequity": 3,
+            "limber": 1,
+            "dexterity": 1,
+            "parry": 3,
+            "stupefy": 3,
+            "petrify": 3,
+            "mystic-dispersion": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "questing",
+      "name": "All-Rounder Questing",
+      "shortLabel": "Story & Questing",
+      "category": "Questing",
+      "recoilActive": false,
+      "minRecommendedPoints": 55,
+      "summary": "Balanced no-Recoil build with Despair, Deep Wounds, Inequity, and Mystic Dispersion.",
+      "whyRunIt": "Reliable single-loadout setup for Story Acts, Event Quests, and AW Attack with zero self-damage and full special spam freedom.",
+      "highlights": [
+        "Glass Cannon 3/3",
+        "Despair 3/3",
+        "Deep Wounds 5/5",
+        "Willpower 3/3",
+        "Inequity 3/3",
+        "Mystic Dispersion 4/5"
+      ],
+      "allocationOrder": [
+        [
+          "limber",
+          1
+        ],
+        [
+          "parry",
+          3
+        ],
+        [
+          "dexterity",
+          1
+        ],
+        [
+          "stupefy",
+          3
+        ],
+        [
+          "strength",
+          1
+        ],
+        [
+          "greater-strength",
+          1
+        ],
+        [
+          "pierce",
+          1
+        ],
+        [
+          "lesser-precision",
+          1
+        ],
+        [
+          "lesser-cruelty",
+          1
+        ],
+        [
+          "precision",
+          5
+        ],
+        [
+          "cruelty",
+          5
+        ],
+        [
+          "vitality",
+          1
+        ],
+        [
+          "greater-vitality",
+          1
+        ],
+        [
+          "salve",
+          1
+        ],
+        [
+          "recovery",
+          3
+        ],
+        [
+          "block-proficiency",
+          4
+        ],
+        [
+          "perfect-block",
+          4
+        ],
+        [
+          "stand-your-ground",
+          1
+        ],
+        [
+          "willpower",
+          1
+        ],
+        [
+          "despair",
+          1
+        ],
+        [
+          "glass-cannon",
+          3
+        ],
+        [
+          "deep-wounds",
+          1
+        ],
+        [
+          "assassin",
+          1
+        ],
+        [
+          "despair",
+          3
+        ],
+        [
+          "inequity",
+          3
+        ],
+        [
+          "petrify",
+          3
+        ],
+        [
+          "mystic-dispersion",
+          4
+        ],
+        [
+          "deep-wounds",
+          5
+        ],
+        [
+          "willpower",
+          3
+        ],
+        [
+          "assassin",
+          3
+        ]
+      ],
+      "snapshots": {
+        "59": {
+          "totalPoints": 59,
+          "splits": {
+            "offense": 25,
+            "defense": 19,
+            "proficiencies": 15
+          },
+          "ranks": {
+            "strength": 1,
+            "greater-strength": 1,
+            "pierce": 1,
+            "lesser-precision": 1,
+            "precision": 5,
+            "lesser-cruelty": 1,
+            "cruelty": 5,
+            "glass-cannon": 3,
+            "despair": 3,
+            "deep-wounds": 3,
+            "assassin": 1,
+            "vitality": 1,
+            "greater-vitality": 1,
+            "salve": 1,
+            "recovery": 3,
+            "block-proficiency": 4,
+            "perfect-block": 4,
+            "stand-your-ground": 1,
+            "willpower": 1,
+            "inequity": 3,
+            "limber": 1,
+            "dexterity": 1,
+            "parry": 3,
+            "stupefy": 3,
+            "petrify": 3,
+            "mystic-dispersion": 4
+          }
+        },
+        "63": {
+          "totalPoints": 63,
+          "splits": {
+            "offense": 27,
+            "defense": 21,
+            "proficiencies": 15
+          },
+          "ranks": {
+            "strength": 1,
+            "greater-strength": 1,
+            "pierce": 1,
+            "lesser-precision": 1,
+            "precision": 5,
+            "lesser-cruelty": 1,
+            "cruelty": 5,
+            "glass-cannon": 3,
+            "despair": 3,
+            "deep-wounds": 5,
+            "assassin": 1,
+            "vitality": 1,
+            "greater-vitality": 1,
+            "salve": 1,
+            "recovery": 3,
+            "block-proficiency": 4,
+            "perfect-block": 4,
+            "stand-your-ground": 1,
+            "willpower": 3,
+            "inequity": 3,
+            "limber": 1,
+            "dexterity": 1,
+            "parry": 3,
+            "stupefy": 3,
+            "petrify": 3,
+            "mystic-dispersion": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "bg",
+      "name": "Battlegrounds Hybrid",
+      "shortLabel": "Battlegrounds Hybrid",
+      "category": "Competitive",
+      "recoilActive": false,
+      "minRecommendedPoints": 59,
+      "summary": "No Glass Cannon. Max Mystic Dispersion, Limber, Stand Your Ground, Inequity & Collar Tech.",
+      "whyRunIt": "Preserves defender health pools while maximizing defensive stall, heavy block-break resistance, and Mystic/Tech power control.",
+      "highlights": [
+        "No Glass Cannon",
+        "Mystic Dispersion 5/5",
+        "Limber 5/5",
+        "Stand Your Ground 4/5",
+        "Inequity 3/3",
+        "Collar Tech 3/5"
+      ],
+      "allocationOrder": [
+        [
+          "limber",
+          4
+        ],
+        [
+          "parry",
+          3
+        ],
+        [
+          "dexterity",
+          1
+        ],
+        [
+          "stupefy",
+          3
+        ],
+        [
+          "mystic-dispersion",
+          5
+        ],
+        [
+          "strength",
+          1
+        ],
+        [
+          "greater-strength",
+          1
+        ],
+        [
+          "pierce",
+          1
+        ],
+        [
+          "lesser-precision",
+          1
+        ],
+        [
+          "lesser-cruelty",
+          1
+        ],
+        [
+          "precision",
+          5
+        ],
+        [
+          "cruelty",
+          5
+        ],
+        [
+          "vitality",
+          1
+        ],
+        [
+          "greater-vitality",
+          1
+        ],
+        [
+          "salve",
+          1
+        ],
+        [
+          "recovery",
+          3
+        ],
+        [
+          "block-proficiency",
+          4
+        ],
+        [
+          "perfect-block",
+          1
+        ],
+        [
+          "stand-your-ground",
+          4
+        ],
+        [
+          "willpower",
+          1
+        ],
+        [
+          "inequity",
+          3
+        ],
+        [
+          "despair",
+          3
+        ],
+        [
+          "deep-wounds",
+          3
+        ],
+        [
+          "assassin",
+          1
+        ],
+        [
+          "collar-tech",
+          2
+        ],
+        [
+          "deep-wounds",
+          5
+        ],
+        [
+          "limber",
+          5
+        ],
+        [
+          "collar-tech",
+          3
+        ],
+        [
+          "willpower",
+          2
+        ]
+      ],
+      "snapshots": {
+        "59": {
+          "totalPoints": 59,
+          "splits": {
+            "offense": 22,
+            "defense": 21,
+            "proficiencies": 16
+          },
+          "ranks": {
+            "strength": 1,
+            "greater-strength": 1,
+            "pierce": 1,
+            "lesser-precision": 1,
+            "precision": 5,
+            "lesser-cruelty": 1,
+            "cruelty": 5,
+            "despair": 3,
+            "deep-wounds": 3,
+            "assassin": 1,
+            "vitality": 1,
+            "greater-vitality": 1,
+            "salve": 1,
+            "recovery": 3,
+            "block-proficiency": 4,
+            "perfect-block": 1,
+            "stand-your-ground": 4,
+            "willpower": 1,
+            "inequity": 3,
+            "collar-tech": 2,
+            "limber": 4,
+            "dexterity": 1,
+            "parry": 3,
+            "stupefy": 3,
+            "mystic-dispersion": 5
+          }
+        },
+        "63": {
+          "totalPoints": 63,
+          "splits": {
+            "offense": 24,
+            "defense": 22,
+            "proficiencies": 17
+          },
+          "ranks": {
+            "strength": 1,
+            "greater-strength": 1,
+            "pierce": 1,
+            "lesser-precision": 1,
+            "precision": 5,
+            "lesser-cruelty": 1,
+            "cruelty": 5,
+            "despair": 3,
+            "deep-wounds": 5,
+            "assassin": 1,
+            "vitality": 1,
+            "greater-vitality": 1,
+            "salve": 1,
+            "recovery": 3,
+            "block-proficiency": 4,
+            "perfect-block": 1,
+            "stand-your-ground": 4,
+            "willpower": 1,
+            "inequity": 3,
+            "collar-tech": 3,
+            "limber": 5,
+            "dexterity": 1,
+            "parry": 3,
+            "stupefy": 3,
+            "mystic-dispersion": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "arena",
+      "name": "Arena Grind / Full Recoil",
+      "shortLabel": "Arena / Full Recoil",
+      "category": "Recoil / Arena",
+      "recoilActive": true,
+      "minRecommendedPoints": 55,
+      "summary": "Max Champion PI and +60% Attack: Liquid Courage 3, Double Edge 3, Willpower 3, Coagulate 3.",
+      "whyRunIt": "Maximizes raw Attack and Champion PI for fast arena rounds, higher points per match, and Recoil-friendly speed clears.",
+      "highlights": [
+        "Recoil 1/3",
+        "Liquid Courage 3/3",
+        "Double Edge 3/3",
+        "Willpower 3/3",
+        "Coagulate 3/3",
+        "Courage 3/3"
+      ],
+      "allocationOrder": [
+        [
+          "limber",
+          1
+        ],
+        [
+          "parry",
+          3
+        ],
+        [
+          "dexterity",
+          1
+        ],
+        [
+          "stupefy",
+          3
+        ],
+        [
+          "strength",
+          1
+        ],
+        [
+          "greater-strength",
+          1
+        ],
+        [
+          "pierce",
+          1
+        ],
+        [
+          "lesser-precision",
+          1
+        ],
+        [
+          "lesser-cruelty",
+          1
+        ],
+        [
+          "precision",
+          5
+        ],
+        [
+          "cruelty",
+          5
+        ],
+        [
+          "vitality",
+          1
+        ],
+        [
+          "greater-vitality",
+          1
+        ],
+        [
+          "salve",
+          1
+        ],
+        [
+          "recovery",
+          3
+        ],
+        [
+          "block-proficiency",
+          4
+        ],
+        [
+          "perfect-block",
+          4
+        ],
+        [
+          "stand-your-ground",
+          1
+        ],
+        [
+          "willpower",
+          3
+        ],
+        [
+          "glass-cannon",
+          3
+        ],
+        [
+          "recoil",
+          1
+        ],
+        [
+          "liquid-courage",
+          3
+        ],
+        [
+          "double-edge",
+          3
+        ],
+        [
+          "coagulate",
+          3
+        ],
+        [
+          "despair",
+          1
+        ],
+        [
+          "deep-wounds",
+          1
+        ],
+        [
+          "assassin",
+          1
+        ],
+        [
+          "courage",
+          3
+        ],
+        [
+          "despair",
+          3
+        ],
+        [
+          "assassin",
+          3
+        ]
+      ],
+      "snapshots": {
+        "59": {
+          "totalPoints": 59,
+          "splits": {
+            "offense": 30,
+            "defense": 21,
+            "proficiencies": 8
+          },
+          "ranks": {
+            "strength": 1,
+            "greater-strength": 1,
+            "courage": 2,
+            "pierce": 1,
+            "lesser-precision": 1,
+            "precision": 5,
+            "lesser-cruelty": 1,
+            "cruelty": 5,
+            "glass-cannon": 3,
+            "recoil": 1,
+            "liquid-courage": 3,
+            "double-edge": 3,
+            "despair": 1,
+            "deep-wounds": 1,
+            "assassin": 1,
+            "vitality": 1,
+            "greater-vitality": 1,
+            "salve": 1,
+            "recovery": 3,
+            "block-proficiency": 4,
+            "perfect-block": 4,
+            "stand-your-ground": 1,
+            "willpower": 3,
+            "coagulate": 3,
+            "limber": 1,
+            "dexterity": 1,
+            "parry": 3,
+            "stupefy": 3
+          }
+        },
+        "63": {
+          "totalPoints": 63,
+          "splits": {
+            "offense": 34,
+            "defense": 21,
+            "proficiencies": 8
+          },
+          "ranks": {
+            "strength": 1,
+            "greater-strength": 1,
+            "courage": 3,
+            "pierce": 1,
+            "lesser-precision": 1,
+            "precision": 5,
+            "lesser-cruelty": 1,
+            "cruelty": 5,
+            "glass-cannon": 3,
+            "recoil": 1,
+            "liquid-courage": 3,
+            "double-edge": 3,
+            "despair": 3,
+            "deep-wounds": 1,
+            "assassin": 2,
+            "vitality": 1,
+            "greater-vitality": 1,
+            "salve": 1,
+            "recovery": 3,
+            "block-proficiency": 4,
+            "perfect-block": 4,
+            "stand-your-ground": 1,
+            "willpower": 3,
+            "coagulate": 3,
+            "limber": 1,
+            "dexterity": 1,
+            "parry": 3,
+            "stupefy": 3
+          }
+        }
+      }
+    },
+    {
+      "id": "duck",
+      "name": "The Duck Hybrid (Recoil + MD)",
+      "shortLabel": "The Duck (Recoil + MD)",
+      "category": "Recoil / Hybrid",
+      "recoilActive": true,
+      "minRecommendedPoints": 59,
+      "summary": "Full Recoils paired with Mystic Dispersion 4\u20135/5 and Deep Wounds.",
+      "whyRunIt": "Trims Glass Cannon to 1/3 and invests in Limber 4/5 to run full Recoil masteries alongside Mystic Dispersion and Deep Wounds.",
+      "highlights": [
+        "Glass Cannon 1/3",
+        "Liquid Courage 3/3",
+        "Double Edge 3/3",
+        "Willpower 3/3",
+        "Mystic Dispersion 5/5",
+        "Limber 4/5"
+      ],
+      "allocationOrder": [
+        [
+          "limber",
+          4
+        ],
+        [
+          "parry",
+          3
+        ],
+        [
+          "dexterity",
+          1
+        ],
+        [
+          "stupefy",
+          3
+        ],
+        [
+          "strength",
+          1
+        ],
+        [
+          "greater-strength",
+          1
+        ],
+        [
+          "pierce",
+          1
+        ],
+        [
+          "lesser-precision",
+          1
+        ],
+        [
+          "lesser-cruelty",
+          1
+        ],
+        [
+          "precision",
+          5
+        ],
+        [
+          "cruelty",
+          5
+        ],
+        [
+          "vitality",
+          1
+        ],
+        [
+          "greater-vitality",
+          1
+        ],
+        [
+          "salve",
+          1
+        ],
+        [
+          "recovery",
+          3
+        ],
+        [
+          "block-proficiency",
+          4
+        ],
+        [
+          "perfect-block",
+          4
+        ],
+        [
+          "stand-your-ground",
+          1
+        ],
+        [
+          "willpower",
+          3
+        ],
+        [
+          "glass-cannon",
+          1
+        ],
+        [
+          "recoil",
+          1
+        ],
+        [
+          "liquid-courage",
+          3
+        ],
+        [
+          "double-edge",
+          3
+        ],
+        [
+          "coagulate",
+          1
+        ],
+        [
+          "despair",
+          1
+        ],
+        [
+          "deep-wounds",
+          1
+        ],
+        [
+          "mystic-dispersion",
+          4
+        ],
+        [
+          "coagulate",
+          3
+        ],
+        [
+          "mystic-dispersion",
+          5
+        ],
+        [
+          "assassin",
+          1
+        ]
+      ],
+      "snapshots": {
+        "59": {
+          "totalPoints": 59,
+          "splits": {
+            "offense": 25,
+            "defense": 19,
+            "proficiencies": 15
+          },
+          "ranks": {
+            "strength": 1,
+            "greater-strength": 1,
+            "pierce": 1,
+            "lesser-precision": 1,
+            "precision": 5,
+            "lesser-cruelty": 1,
+            "cruelty": 5,
+            "glass-cannon": 1,
+            "recoil": 1,
+            "liquid-courage": 3,
+            "double-edge": 3,
+            "despair": 1,
+            "deep-wounds": 1,
+            "vitality": 1,
+            "greater-vitality": 1,
+            "salve": 1,
+            "recovery": 3,
+            "block-proficiency": 4,
+            "perfect-block": 4,
+            "stand-your-ground": 1,
+            "willpower": 3,
+            "coagulate": 1,
+            "limber": 4,
+            "dexterity": 1,
+            "parry": 3,
+            "stupefy": 3,
+            "mystic-dispersion": 4
+          }
+        },
+        "63": {
+          "totalPoints": 63,
+          "splits": {
+            "offense": 26,
+            "defense": 21,
+            "proficiencies": 16
+          },
+          "ranks": {
+            "strength": 1,
+            "greater-strength": 1,
+            "pierce": 1,
+            "lesser-precision": 1,
+            "precision": 5,
+            "lesser-cruelty": 1,
+            "cruelty": 5,
+            "glass-cannon": 1,
+            "recoil": 1,
+            "liquid-courage": 3,
+            "double-edge": 3,
+            "despair": 1,
+            "deep-wounds": 1,
+            "assassin": 1,
+            "vitality": 1,
+            "greater-vitality": 1,
+            "salve": 1,
+            "recovery": 3,
+            "block-proficiency": 4,
+            "perfect-block": 4,
+            "stand-your-ground": 1,
+            "willpower": 3,
+            "coagulate": 3,
+            "limber": 4,
+            "dexterity": 1,
+            "parry": 3,
+            "stupefy": 3,
+            "mystic-dispersion": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "half_recoil",
+      "name": "Half-Suicides (Double Edge Only)",
+      "shortLabel": "Half-Suicides (DE Only)",
+      "category": "Recoil / Hybrid",
+      "recoilActive": true,
+      "minRecommendedPoints": 55,
+      "summary": "Double Edge 3 + Coagulate 3 + Willpower 3; skips Liquid Courage Poison drain.",
+      "whyRunIt": "Gains +30% Attack and turns opening Bleed into net Willpower healing without permanent Poison or Liquid Courage's -30% regen penalty.",
+      "highlights": [
+        "Double Edge 3/3",
+        "No Liquid Courage",
+        "Coagulate 3/3",
+        "Willpower 3/3",
+        "Despair 3/3",
+        "Mystic Dispersion 4/5"
+      ],
+      "allocationOrder": [
+        [
+          "limber",
+          4
+        ],
+        [
+          "parry",
+          3
+        ],
+        [
+          "dexterity",
+          1
+        ],
+        [
+          "stupefy",
+          3
+        ],
+        [
+          "strength",
+          1
+        ],
+        [
+          "greater-strength",
+          1
+        ],
+        [
+          "pierce",
+          1
+        ],
+        [
+          "lesser-precision",
+          1
+        ],
+        [
+          "lesser-cruelty",
+          1
+        ],
+        [
+          "precision",
+          5
+        ],
+        [
+          "cruelty",
+          5
+        ],
+        [
+          "vitality",
+          1
+        ],
+        [
+          "greater-vitality",
+          1
+        ],
+        [
+          "salve",
+          1
+        ],
+        [
+          "recovery",
+          3
+        ],
+        [
+          "block-proficiency",
+          4
+        ],
+        [
+          "perfect-block",
+          4
+        ],
+        [
+          "stand-your-ground",
+          1
+        ],
+        [
+          "willpower",
+          3
+        ],
+        [
+          "coagulate",
+          3
+        ],
+        [
+          "glass-cannon",
+          1
+        ],
+        [
+          "recoil",
+          1
+        ],
+        [
+          "double-edge",
+          3
+        ],
+        [
+          "despair",
+          3
+        ],
+        [
+          "deep-wounds",
+          1
+        ],
+        [
+          "mystic-dispersion",
+          3
+        ],
+        [
+          "glass-cannon",
+          3
+        ],
+        [
+          "mystic-dispersion",
+          4
+        ],
+        [
+          "assassin",
+          2
+        ],
+        [
+          "deep-wounds",
+          2
+        ]
+      ],
+      "snapshots": {
+        "59": {
+          "totalPoints": 59,
+          "splits": {
+            "offense": 24,
+            "defense": 21,
+            "proficiencies": 14
+          },
+          "ranks": {
+            "strength": 1,
+            "greater-strength": 1,
+            "pierce": 1,
+            "lesser-precision": 1,
+            "precision": 5,
+            "lesser-cruelty": 1,
+            "cruelty": 5,
+            "glass-cannon": 1,
+            "recoil": 1,
+            "double-edge": 3,
+            "despair": 3,
+            "deep-wounds": 1,
+            "vitality": 1,
+            "greater-vitality": 1,
+            "salve": 1,
+            "recovery": 3,
+            "block-proficiency": 4,
+            "perfect-block": 4,
+            "stand-your-ground": 1,
+            "willpower": 3,
+            "coagulate": 3,
+            "limber": 4,
+            "dexterity": 1,
+            "parry": 3,
+            "stupefy": 3,
+            "mystic-dispersion": 3
+          }
+        },
+        "63": {
+          "totalPoints": 63,
+          "splits": {
+            "offense": 27,
+            "defense": 21,
+            "proficiencies": 15
+          },
+          "ranks": {
+            "strength": 1,
+            "greater-strength": 1,
+            "pierce": 1,
+            "lesser-precision": 1,
+            "precision": 5,
+            "lesser-cruelty": 1,
+            "cruelty": 5,
+            "glass-cannon": 3,
+            "recoil": 1,
+            "double-edge": 3,
+            "despair": 3,
+            "deep-wounds": 1,
+            "assassin": 1,
+            "vitality": 1,
+            "greater-vitality": 1,
+            "salve": 1,
+            "recovery": 3,
+            "block-proficiency": 4,
+            "perfect-block": 4,
+            "stand-your-ground": 1,
+            "willpower": 3,
+            "coagulate": 3,
+            "limber": 4,
+            "dexterity": 1,
+            "parry": 3,
+            "stupefy": 3,
+            "mystic-dispersion": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "aw_def",
+      "name": "AW & BG Dedicated Defense",
+      "shortLabel": "AW / BG Defense Slot",
+      "category": "Defense",
+      "recoilActive": false,
+      "minRecommendedPoints": 59,
+      "summary": "Pure defender stall: Limber 5, Mystic Dispersion 5, Stand Your Ground 5, Inequity 3, Assassin.",
+      "whyRunIt": "Built for dedicated AW and Battlegrounds defense loadout slots with zero Recoil or Glass Cannon HP penalties.",
+      "highlights": [
+        "Limber 5/5",
+        "Mystic Dispersion 5/5",
+        "Stand Your Ground 5/5",
+        "Inequity 3/3",
+        "Assassin 5/5",
+        "Collar Tech 3/5"
+      ],
+      "allocationOrder": [
+        [
+          "limber",
+          5
+        ],
+        [
+          "parry",
+          3
+        ],
+        [
+          "dexterity",
+          1
+        ],
+        [
+          "stupefy",
+          2
+        ],
+        [
+          "mystic-dispersion",
+          5
+        ],
+        [
+          "vitality",
+          1
+        ],
+        [
+          "greater-vitality",
+          1
+        ],
+        [
+          "salve",
+          1
+        ],
+        [
+          "recovery",
+          3
+        ],
+        [
+          "block-proficiency",
+          4
+        ],
+        [
+          "perfect-block",
+          1
+        ],
+        [
+          "stand-your-ground",
+          5
+        ],
+        [
+          "willpower",
+          1
+        ],
+        [
+          "inequity",
+          3
+        ],
+        [
+          "collar-tech",
+          2
+        ],
+        [
+          "strength",
+          1
+        ],
+        [
+          "greater-strength",
+          1
+        ],
+        [
+          "pierce",
+          1
+        ],
+        [
+          "lesser-precision",
+          1
+        ],
+        [
+          "lesser-cruelty",
+          1
+        ],
+        [
+          "precision",
+          5
+        ],
+        [
+          "cruelty",
+          5
+        ],
+        [
+          "despair",
+          3
+        ],
+        [
+          "deep-wounds",
+          1
+        ],
+        [
+          "assassin",
+          5
+        ],
+        [
+          "collar-tech",
+          3
+        ],
+        [
+          "willpower",
+          2
+        ]
+      ],
+      "snapshots": {
+        "59": {
+          "totalPoints": 59,
+          "splits": {
+            "offense": 21,
+            "defense": 22,
+            "proficiencies": 16
+          },
+          "ranks": {
+            "strength": 1,
+            "greater-strength": 1,
+            "pierce": 1,
+            "lesser-precision": 1,
+            "precision": 5,
+            "lesser-cruelty": 1,
+            "cruelty": 5,
+            "despair": 3,
+            "deep-wounds": 1,
+            "assassin": 2,
+            "vitality": 1,
+            "greater-vitality": 1,
+            "salve": 1,
+            "recovery": 3,
+            "block-proficiency": 4,
+            "perfect-block": 1,
+            "stand-your-ground": 5,
+            "willpower": 1,
+            "inequity": 3,
+            "collar-tech": 2,
+            "limber": 5,
+            "dexterity": 1,
+            "parry": 3,
+            "stupefy": 2,
+            "mystic-dispersion": 5
+          }
+        },
+        "63": {
+          "totalPoints": 63,
+          "splits": {
+            "offense": 24,
+            "defense": 23,
+            "proficiencies": 16
+          },
+          "ranks": {
+            "strength": 1,
+            "greater-strength": 1,
+            "pierce": 1,
+            "lesser-precision": 1,
+            "precision": 5,
+            "lesser-cruelty": 1,
+            "cruelty": 5,
+            "despair": 3,
+            "deep-wounds": 1,
+            "assassin": 5,
+            "vitality": 1,
+            "greater-vitality": 1,
+            "salve": 1,
+            "recovery": 3,
+            "block-proficiency": 4,
+            "perfect-block": 1,
+            "stand-your-ground": 5,
+            "willpower": 1,
+            "inequity": 3,
+            "collar-tech": 3,
+            "limber": 5,
+            "dexterity": 1,
+            "parry": 3,
+            "stupefy": 2,
+            "mystic-dispersion": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "everest",
+      "name": "Everest / Necropolis Boss Killer",
+      "shortLabel": "Everest / Necropolis",
+      "category": "Endgame",
+      "recoilActive": false,
+      "minRecommendedPoints": 59,
+      "summary": "Endurance and boss finish: Assassin 5, Courage 3, Inequity 3, Willpower 3, Despair 3.",
+      "whyRunIt": "Tuned for 5M\u201310M+ HP endgame fights where the final 18% HP Assassin window, Courage below 50% HP, and Inequity damage reduction save revives.",
+      "highlights": [
+        "Assassin 5/5",
+        "Courage 3/3",
+        "Despair 3/3",
+        "Willpower 3/3",
+        "Inequity 3/3",
+        "Mystic Dispersion 3/5"
+      ],
+      "allocationOrder": [
+        [
+          "limber",
+          1
+        ],
+        [
+          "parry",
+          3
+        ],
+        [
+          "dexterity",
+          1
+        ],
+        [
+          "stupefy",
+          3
+        ],
+        [
+          "strength",
+          1
+        ],
+        [
+          "greater-strength",
+          1
+        ],
+        [
+          "pierce",
+          1
+        ],
+        [
+          "lesser-precision",
+          1
+        ],
+        [
+          "lesser-cruelty",
+          1
+        ],
+        [
+          "precision",
+          5
+        ],
+        [
+          "cruelty",
+          5
+        ],
+        [
+          "vitality",
+          1
+        ],
+        [
+          "greater-vitality",
+          1
+        ],
+        [
+          "salve",
+          1
+        ],
+        [
+          "recovery",
+          3
+        ],
+        [
+          "block-proficiency",
+          4
+        ],
+        [
+          "perfect-block",
+          4
+        ],
+        [
+          "stand-your-ground",
+          1
+        ],
+        [
+          "willpower",
+          3
+        ],
+        [
+          "inequity",
+          3
+        ],
+        [
+          "despair",
+          3
+        ],
+        [
+          "deep-wounds",
+          1
+        ],
+        [
+          "assassin",
+          5
+        ],
+        [
+          "courage",
+          3
+        ],
+        [
+          "glass-cannon",
+          1
+        ],
+        [
+          "petrify",
+          3
+        ],
+        [
+          "mystic-dispersion",
+          3
+        ]
+      ],
+      "snapshots": {
+        "59": {
+          "totalPoints": 59,
+          "splits": {
+            "offense": 28,
+            "defense": 21,
+            "proficiencies": 10
+          },
+          "ranks": {
+            "strength": 1,
+            "greater-strength": 1,
+            "courage": 3,
+            "pierce": 1,
+            "lesser-precision": 1,
+            "precision": 5,
+            "lesser-cruelty": 1,
+            "cruelty": 5,
+            "glass-cannon": 1,
+            "despair": 3,
+            "deep-wounds": 1,
+            "assassin": 5,
+            "vitality": 1,
+            "greater-vitality": 1,
+            "salve": 1,
+            "recovery": 3,
+            "block-proficiency": 4,
+            "perfect-block": 4,
+            "stand-your-ground": 1,
+            "willpower": 3,
+            "inequity": 3,
+            "limber": 1,
+            "dexterity": 1,
+            "parry": 3,
+            "stupefy": 3,
+            "petrify": 2
+          }
+        },
+        "63": {
+          "totalPoints": 63,
+          "splits": {
+            "offense": 28,
+            "defense": 21,
+            "proficiencies": 14
+          },
+          "ranks": {
+            "strength": 1,
+            "greater-strength": 1,
+            "courage": 3,
+            "pierce": 1,
+            "lesser-precision": 1,
+            "precision": 5,
+            "lesser-cruelty": 1,
+            "cruelty": 5,
+            "glass-cannon": 1,
+            "despair": 3,
+            "deep-wounds": 1,
+            "assassin": 5,
+            "vitality": 1,
+            "greater-vitality": 1,
+            "salve": 1,
+            "recovery": 3,
+            "block-proficiency": 4,
+            "perfect-block": 4,
+            "stand-your-ground": 1,
+            "willpower": 3,
+            "inequity": 3,
+            "limber": 1,
+            "dexterity": 1,
+            "parry": 3,
+            "stupefy": 3,
+            "petrify": 3,
+            "mystic-dispersion": 3
+          }
+        }
+      }
+    }
+  ]
+}
