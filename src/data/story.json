@@ -615,17 +615,144 @@
        "bosses": [
         {
          "name": "Black Widow (Deadly Origin)",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Skill",
+         "coreMechanics": "Skill boss option on 7-1-1."
         },
         {
          "name": "Yondu",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Tech",
+         "bossNodes": [
+          {
+           "name": "Super Masochism",
+           "effect": "Every 5 seconds the next Stun, Bleed, Poison, Shock, Incinerate, Coldsnap, or Rupture debuff is purified and reflected onto the attacker, regenerating 5% of Yondu's Max HP (knocking him down refreshes and extends the cooldown by 1s)."
+          },
+          {
+           "name": "Feats of Power",
+           "effect": "Interacts with power gain/special thresholds."
+          },
+          {
+           "name": "Foresight",
+           "effect": "Intercepting grants a 3-4 second Passive Fury (+300% damage)."
+          }
+         ],
+         "coreMechanics": "Avoid Parry and debuff-reliant attackers so Super Masochism does not heal Yondu. Intercept (or Ghost phase-retaliate) to trigger Foresight's +300% damage burst and end the fight quickly.",
+         "recommendedCounters": [
+          {
+           "champion": "Ghost",
+           "why": "Top counter (swap in Wasp at the Choice Node); phasing into an immediate counterattack counts as an intercept for Foresight +300% SP2 crits without applying debuffs."
+          },
+          {
+           "champion": "Spider-Man (Stark Enhanced)"
+          },
+          {
+           "champion": "Warlock"
+          },
+          {
+           "champion": "Hyperion",
+           "why": "SP2/SP3 burst without relying on Parry debuffs."
+          },
+          {
+           "champion": "Corvus Glaive",
+           "why": "Hit into block and intercept into SP2s without triggering debuffs."
+          },
+          {
+           "champion": "Quake",
+           "why": "Quake-and-Shake avoids triggering Masochism completely."
+          },
+          {
+           "champion": "Angela",
+           "why": "High non-debuff damage by hitting block and baiting SP1."
+          }
+         ],
+         "weakness": "Non-debuff intercept attackers (Ghost, Spider-Man (Stark Enhanced), Corvus Glaive, Angela) that abuse Foresight."
         },
         {
          "name": "Black Widow (Claire Voyant)",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Mystic",
+         "coreMechanics": "Mystic boss option on 7-1-1; Human Torch is a fast counter.",
+         "recommendedCounters": [
+          {
+           "champion": "Human Torch"
+          }
+         ],
+         "weakness": "Human Torch (Mystic class advantage + Nova Flame/Incinerate)."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 2,
+        "label": "Moderate",
+        "why": "Much more forgiving than Act 6; Flare grants +300% attack for rapid path clearing and Yondu is an easy solo with Ghost or non-debuff attackers."
+       },
+       "keyNotes": "Opens Book 2 with 6 paths (6 fights per path), 1 Choice Node before the boss, and 3 path-dependent bosses (2 paths converge on each boss—bosses only become path-independent starting in 7-2). The Easy Path pairs Flare (+300% attack, 100% health degen over 60s) with Color Blind (bring 5 different classes to avoid extra degen).",
+       "standard": {
+        "teams": "Easy completion: 5-class Color Blind team (Doctor Doom, Ghost, Captain America (Infinity War), Nick Fury/Blade, Namor/Wolverine), swapping in Wasp at the Choice Node for Yondu.",
+        "strategy": "Take the Flare / Color Blind lane using class advantage to minimize Flare degen, then phase-intercept Yondu with Ghost (or use Spider-Man (Stark Enhanced)/Corvus Glaive) to abuse Foresight."
+       },
+       "suicides": {
+        "verdict": "Viable (Alt Team / Partial)",
+        "strategy": "Path 1 can be cleared with Recoil/Suicide masteries active, using 1 champion per fight and swapping in a fresh counter at the Choice Node.",
+        "hazards": "Flare's 60-second health drain stacks harshly with Liquid Courage/Double Edge and Recoil if you do not have class advantage or finish fights quickly."
+       },
+       "rewards": {
+        "completion": [
+         "6x Tier 5 Class ISO-8",
+         "4x Tier 6 Class ISO-8"
+        ],
+        "exploration": [
+         "6x Tier 5 Class ISO-8",
+         "4x Tier 6 Class ISO-8"
+        ]
+       },
+       "pathGuide": {
+        "recommendedTeam": "Easy Path (Flare / Color Blind): 5 different classes—e.g. Doctor Doom (Mystic), Ghost (Tech), Captain America (Infinity War) (Science), Blade or Nick Fury (Skill), Wolverine or Namor (Mutant), Hyperion (Cosmic). Swap in Wasp at the Choice Node for Ghost synergy against Yondu.",
+        "globalNotes": "Star Power, Adrenaline Rush, Hold the Line. Includes 1 Choice Node at the end of each path before the Final Boss. Note: in 7-1, bosses are path-dependent (2 paths converge on each boss).",
+        "paths": [
+         {
+          "name": "Path 1 (Easy — Flare / Color Blind)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Ronan",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Flare",
+             "Color Blind"
+            ],
+            "primaryChamp": "Doctor Doom",
+            "backupChamp": "Nick Fury",
+            "notes": "Bring 5 distinct classes on your team to avoid Color Blind Degeneration, and use class advantage to reduce Flare's 60-second health drain while melting Ronan with +300% attack."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Storm",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Flare",
+             "Color Blind"
+            ],
+            "primaryChamp": "Ghost",
+            "backupChamp": "Hyperion",
+            "notes": "Tech class advantage minimizes Flare degen; Ghost phases and finishes her in seconds."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Iron Fist (Immortal)",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Flare",
+             "Color Blind"
+            ],
+            "primaryChamp": "Captain America (Infinity War)",
+            "backupChamp": "Nick Fury",
+            "notes": "Use Science class advantage to keep Flare drain low and burst him down quickly."
+           }
+          ]
+         }
+        ]
+       }
       },
       {
        "id": "7-1-2",
@@ -639,17 +766,212 @@
        "bosses": [
         {
          "name": "Green Goblin",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Tech",
+         "bossNodes": [
+          {
+           "name": "Redlining",
+           "effect": "Above 33% Max Power, attacker gains +100% Combat Power Rate; exceeding 75% Max Power immediately drains attacker power to 0."
+          },
+          {
+           "name": "Power Reserve",
+           "effect": "Special attacks cost less power, keeping the attacker cycling between 1 and 2 bars of power."
+          },
+          {
+           "name": "Debilitate",
+           "effect": "Extends debuff duration."
+          },
+          {
+           "name": "Cramping",
+           "effect": "Punishes defensive/special habits."
+          }
+         ],
+         "coreMechanics": "Stay below 75% Max Power (just above 2 bars) so Redlining does not drain your power to zero. Power Reserve keeps you above 1 bar so SP2 power-control attackers (Magik, Doctor Voodoo, Vision, Hulkbuster, Ant-Man (Future)) can lock Green Goblin down safely.",
+         "recommendedCounters": [
+          {
+           "champion": "Magik",
+           "why": "Cycles SP2 safely between 1 and 2 bars of power to power-lock Green Goblin all fight."
+          },
+          {
+           "champion": "Doctor Voodoo",
+           "why": "Even-combo SP2 power burn + Poisons keep Green Goblin locked down."
+          },
+          {
+           "champion": "Hulkbuster",
+           "why": "SP2 power drain and heavy damage cycle cleanly under Power Reserve."
+          },
+          {
+           "champion": "Ant-Man (Future)",
+           "why": "Spams SP1 to power-drain and build Disintegrate charges into huge SP2s."
+          },
+          {
+           "champion": "Corvus Glaive",
+           "why": "Massive SP2 burst stays inside Redlining's sweet spot."
+          },
+          {
+           "champion": "Captain Marvel",
+           "why": "High SP2 burst."
+          },
+          {
+           "champion": "Vision",
+           "why": "SP2 power burn keeps Green Goblin at zero power."
+          }
+         ],
+         "weakness": "SP2 power-lock attackers (Magik, Doctor Voodoo, Hulkbuster, Vision) and strong SP2 nukers."
         },
         {
          "name": "Venom",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Cosmic",
+         "coreMechanics": "Inflicts rapid Bleed if you gain an Armor Up buff (making Doctor Doom risky if his Aura/Armor triggers); Bleed-immune or high-burst counters like Ghost, Colossus, Captain Marvel, or Symbiote Supreme handle him cleanly.",
+         "recommendedCounters": [
+          {
+           "champion": "Ghost"
+          },
+          {
+           "champion": "Colossus",
+           "why": "Bleed Immune; safely ignores the Armor Up Bleed hazard."
+          },
+          {
+           "champion": "Captain Marvel"
+          },
+          {
+           "champion": "Symbiote Supreme",
+           "why": "Nullifies Venom's Buffs rapidly."
+          }
+         ],
+         "weakness": "Bleed-immune attackers (Colossus) and Ghost."
         },
         {
          "name": "Rhino",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Science",
+         "bossNodes": [
+          {
+           "name": "Tantrum",
+           "effect": "Gains Tantrum Charges when struck by basic attacks; knocking him down deals 10% Attack physical burst per charge. Concussion, Disorient, Enervate, or Taunt removes all Charges without damage and prevents new Charges."
+          }
+         ],
+         "coreMechanics": "Keep Taunt, Concussion, Disorient, or Enervate active to disable Tantrum damage—or bypass Tantrum's thorns-like return damage with Omega Red's tentacle hits or Sentinel Specials into block.",
+         "recommendedCounters": [
+          {
+           "champion": "Spider-Man (Stark Enhanced)",
+           "why": "Maintains Taunt constantly while building 10 Poise into massive SP2 Shock damage."
+          },
+          {
+           "champion": "Omega Red",
+           "why": "Tentacle hits bypass Tantrum's thorns-like return damage."
+          },
+          {
+           "champion": "Sentinel"
+          },
+          {
+           "champion": "Guardian",
+           "why": "SP1 Taunt disables Tantrum cleanly."
+          },
+          {
+           "champion": "Nick Fury",
+           "why": "Bleed DOT melts Rhino."
+          },
+          {
+           "champion": "Night Thrasher",
+           "why": "Taunt/Disorient utility disables Tantrum."
+          }
+         ],
+         "weakness": "Taunt attackers (Spider-Man (Stark Enhanced), Guardian) and Omega Red."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 2,
+        "label": "Moderate",
+        "why": "Mix Master + Special Delivery is very clean with Magneto (many #Metal defenders), Falcon, or Parry-Heavy attackers; Green Goblin is slow but completely safe with power-lock attackers."
+       },
+       "keyNotes": "The Easy Path pairs Mix Master (evades repeated basic attacks) with Special Delivery (must throw a Special within 15 hits or take Degeneration). Numerous #Metal defenders let Magneto dominate the lane via Parry-Heavy into SP3, while Green Goblin's Redlining + Power Reserve boss fight rewards power-lock SP2 cyclers.",
+       "standard": {
+        "teams": "Easy completion: Magneto + Colossus + Omega Red + Captain America (Infinity War) + Cosmic/Skill flex, swapping in Magik or Doctor Voodoo at the Choice Node for Green Goblin.",
+        "strategy": "Run Mix Master / Special Delivery with Magneto (#Metal fights) and Parry-Heavy attackers, then power-lock Green Goblin with Magik SP2 cycles staying below 75% power."
+       },
+       "rewards": {
+        "completion": [
+         "6x Tier 5 Class ISO-8",
+         "4x Tier 6 Class ISO-8"
+        ],
+        "exploration": [
+         "6x Tier 5 Class ISO-8",
+         "4x Tier 6 Class ISO-8"
+        ]
+       },
+       "pathGuide": {
+        "recommendedTeam": "Easy Path (Mix Master / Special Delivery): Magneto, Colossus (with Omega Red synergy), Captain America (Infinity War) (with Cosmic synergy for Emma Frost Armor Break), Falcon, Corvus Glaive (with Proxima Midnight synergy), Ghost, Quake, Blade.",
+        "globalNotes": "Star Power, Adrenaline Rush, Hold the Line. Includes 1 Choice Node before the boss. Stupefy and Block Proficiency masteries help Parry-Heavy play on Mix Master.",
+        "paths": [
+         {
+          "name": "Path 1 (Easy — Mix Master / Special Delivery)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Red Skull",
+            "classes": "Tech",
+            "pathNodes": [
+             "Mix Master",
+             "Special Delivery"
+            ],
+            "primaryChamp": "Magneto",
+            "backupChamp": "Corvus Glaive",
+            "notes": "Alternate Light/Medium hits (or only hit while Stunned via Parry-Heavy) for Mix Master, and throw a Special within 15 hits for Special Delivery. Magneto (#Metal) builds Prowess and melts Red Skull with SP3 Shrapnel Bleeds."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Doctor Octopus",
+            "classes": "Tech",
+            "pathNodes": [
+             "Mix Master",
+             "Special Delivery"
+            ],
+            "primaryChamp": "Magneto",
+            "backupChamp": "Corvus Glaive",
+            "notes": "#Metal Tech defender; Parry-Heavy to build Prowess and drop SP3 within 15 hits."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Silver Surfer",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Mix Master",
+             "Special Delivery"
+            ],
+            "primaryChamp": "Colossus",
+            "backupChamp": "Captain America (Infinity War)",
+            "notes": "Parry-Heavy stacks Colossus's Armor Ups safely without triggering Mix Master; launch SP2 before 15 hits expire."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Guillotine 2099",
+            "classes": "Tech",
+            "pathNodes": [
+             "Mix Master",
+             "Special Delivery"
+            ],
+            "primaryChamp": "Magneto",
+            "backupChamp": "Falcon",
+            "notes": "#Metal Robot defender; Magneto shuts down Digi-Cloak Miss and one-shots with a 40-Prowess SP3. Falcon (Redwing Lock-On) and Quake also counter cleanly."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Emma Frost",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Mix Master",
+             "Special Delivery"
+            ],
+            "primaryChamp": "Captain America (Infinity War)",
+            "backupChamp": "Corvus Glaive",
+            "notes": "Bring an Armor Break attacker (or Cosmic teammate for Captain America (Infinity War)) to keep her out of Diamond Form while alternating MLM hits for Mix Master."
+           }
+          ]
+         }
+        ]
+       }
       },
       {
        "id": "7-1-3",
@@ -663,17 +985,123 @@
        "bosses": [
         {
          "name": "Hulkbuster",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Tech",
+         "coreMechanics": "High Armor Up mitigation makes standard attackers hit like wet noodles; Magneto (#Metal) or Armor Break Cosmics (Captain Marvel, Corvus Glaive) bypass his Armor.",
+         "recommendedCounters": [
+          {
+           "champion": "Magneto",
+           "why": "Hulkbuster is #Metal; Magneto shuts down his Armor and abilities."
+          },
+          {
+           "champion": "Captain Marvel"
+          }
+         ],
+         "weakness": "Magneto (#Metal) and Armor Break Cosmic attackers."
         },
         {
          "name": "Red Hulk",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Science",
+         "bossNodes": [
+          {
+           "name": "Buffet",
+           "effect": "Nullifies attacker Buffs to regenerate health."
+          }
+         ],
+         "coreMechanics": "Features Buffet regeneration; bring Heal Block/reversal, Nick Fury, or Human Torch pre-fight.",
+         "recommendedCounters": [
+          {
+           "champion": "Nick Fury"
+          },
+          {
+           "champion": "Human Torch",
+           "why": "Nova Flame pre-fight melts Red Hulk."
+          }
+         ],
+         "weakness": "Buff-free Bleeders (Nick Fury) or Human Torch pre-fight."
         },
         {
          "name": "Vision (Aarkus)",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Cosmic",
+         "bossNodes": [
+          {
+           "name": "Power Reversal",
+           "effect": "Gaining Power Gain buffs drains your power to zero."
+          },
+          {
+           "name": "Power Shield",
+           "effect": "Basic attacks deal no damage; Special attacks deal vastly increased damage."
+          },
+          {
+           "name": "Special Burst Lock Down - 2",
+           "effect": "When Vision (Aarkus) activates a Special, inflicts 10s Heal Block and -35% Armor Break on the attacker."
+          }
+         ],
+         "coreMechanics": "Because Special Burst Lock Down applies Armor Break (which lets Vision (Aarkus) inflict lethal Coldsnap) and Power Reversal punishes Power Gain buffs, bring an Armor Break- and Coldsnap-immune attacker (Colossus) or a Mystic Nullify/Stagger champion without Power Gain buffs (Sorcerer Supreme, Black Widow (Claire Voyant), unduped Doctor Doom using SP2 only).",
+         "recommendedCounters": [
+          {
+           "champion": "Colossus",
+           "why": "Immune to both Armor Break and Coldsnap and hits huge SP2s under Power Shield."
+          },
+          {
+           "champion": "Sorcerer Supreme"
+          },
+          {
+           "champion": "Black Widow (Claire Voyant)",
+           "why": "Nullifies Aarkus's buffs so Coldsnap cannot trigger."
+          },
+          {
+           "champion": "Doctor Doom",
+           "why": "Unduped Doom (or duped Doom using SP2 only—never SP1/SP3 Power Gain) solos cleanly."
+          },
+          {
+           "champion": "Symbiote Supreme",
+           "why": "Nullifies buffs and shreds under Power Shield."
+          },
+          {
+           "champion": "Sasquatch",
+           "why": "Coldsnap/Armor Break resilience."
+          },
+          {
+           "champion": "Silver Surfer",
+           "why": "Takes zero Coldsnap damage."
+          }
+         ],
+         "weakness": "Colossus (Armor Break + Coldsnap immune) or Mystic Nullify attackers without Power Gain (Sorcerer Supreme, unduped Doctor Doom)."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 2,
+        "label": "Moderate",
+        "why": "Blaze + Power Shield (+500% Special damage) makes the Easy Path blazing fast (under 8 minutes), and Vision (Aarkus) is straightforward with Colossus, Sorcerer Supreme, or Black Widow (Claire Voyant)."
+       },
+       "keyNotes": "The Easy Path combines Blaze (lose 100% HP over 60s for +500% Special damage) with Power Shield—life-steal Special attackers like Rogue (SP1) and Black Widow (Claire Voyant) (SP2) heal back to full while nuking defenders, or Ghost/Corvus Glaive end fights in one SP2. Vision (Aarkus) requires Armor Break/Coldsnap immunity or Mystic Nullify without triggering Power Reversal.",
+       "standard": {
+        "teams": "Easy completion: Rogue / Black Widow (Claire Voyant) / Ghost + Wasp / Corvus Glaive for the Blaze + Power Shield lane, swapping in Colossus or Sorcerer Supreme for Vision (Aarkus).",
+        "strategy": "Nuke every fight on the Blaze + Power Shield lane in 1-2 Specials, then bring Colossus or Sorcerer Supreme to solo Vision (Aarkus) without triggering Power Reversal."
+       },
+       "suicides": {
+        "verdict": "Viable (Alt Team / Partial)",
+        "teams": "Max sig Namor",
+        "strategy": "Max sig Namor works seamlessly on the 7-1-3 Life Transfer / Spectre lane even while running Suicides."
+       },
+       "rewards": {
+        "completion": [
+         "6x Tier 5 Class ISO-8",
+         "4x Tier 6 Class ISO-8"
+        ],
+        "exploration": [
+         "6x Tier 5 Class ISO-8",
+         "4x Tier 6 Class ISO-8"
+        ]
+       },
+       "pathGuide": {
+        "recommendedTeam": "Easy Path (Blaze / Power Shield): Rogue, Black Widow (Claire Voyant), Ghost (with Wasp synergy), Corvus Glaive, Hyperion, Magik, Heimdall (safety net). Boss swap: Colossus, Sorcerer Supreme, Black Widow (Claire Voyant), or unduped Doctor Doom for Vision (Aarkus).",
+        "globalNotes": "Star Power, Adrenaline Rush, Hold the Line. Includes 1 Choice Node before the boss. Willpower helps offset Blaze drain.",
+        "paths": []
+       }
       },
       {
        "id": "7-1-4",
@@ -687,17 +1115,195 @@
        "bosses": [
         {
          "name": "Juggernaut",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Mystic",
+         "bossNodes": [
+          {
+           "name": "Caustic Temper",
+           "effect": "Requires active Fury buff to deal full damage (and Poison immunity/management)."
+          },
+          {
+           "name": "Rising Sun",
+           "effect": "Builds Fury buffs that must be cleared via Heavy attacks to avoid Degeneration."
+          }
+         ],
+         "coreMechanics": "Caustic Temper + Rising Sun combo: knock Juggernaut down with Heavy attacks periodically to clear Rising Sun Furies before they cause Degeneration, while controlling Unstoppable.",
+         "recommendedCounters": [
+          {
+           "champion": "She-Hulk"
+          },
+          {
+           "champion": "Red Hulk"
+          },
+          {
+           "champion": "Ghost",
+           "why": "With Trinity synergy, Juggernaut goes down easily."
+          }
+         ],
+         "weakness": "She-Hulk (Slow + natural Heavy rotation) and Ghost Trinity."
         },
         {
          "name": "Hela",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Cosmic",
+         "bossNodes": [
+          {
+           "name": "Rust and Ruin",
+           "effect": "40% chance when struck to inflict -25% Armor Break for 10s; at 5+ stacks converts into an indefinite Armor Break."
+          },
+          {
+           "name": "Lazarus",
+           "effect": "Prevents KO once and regenerates health unless finished cleanly."
+          },
+          {
+           "name": "Enhanced Fury",
+           "effect": "Increases potency of Hela's Fury buffs."
+          }
+         ],
+         "coreMechanics": "Nullify Hela's constant Fury buffs with Mystic champions and save an SP3 to finish her below 20% HP (ideally 3-4%) cleanly past Lazarus.",
+         "recommendedCounters": [
+          {
+           "champion": "Doctor Doom"
+          },
+          {
+           "champion": "Magik",
+           "why": "SP3 punishes stacked Furies and finishes cleanly."
+          },
+          {
+           "champion": "Black Widow (Claire Voyant)",
+           "why": "Nullifies Furies and sustains."
+          },
+          {
+           "champion": "Symbiote Supreme",
+           "why": "Staggers and Bleeds punish Cosmic Buffs."
+          },
+          {
+           "champion": "Sorcerer Supreme",
+           "why": "Nullify and block sustain."
+          },
+          {
+           "champion": "Morningstar",
+           "why": "SP2 punishes Hela's Fury buffs massively."
+          }
+         ],
+         "weakness": "Mystic Nullify/Stagger attackers (Doctor Doom, Magik, Symbiote Supreme, Morningstar)."
         },
         {
          "name": "Wolverine (Weapon X)",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Mutant",
+         "coreMechanics": "Mutant boss option on 7-1-4."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 2,
+        "label": "Moderate",
+        "why": "Color Blind + Brute Force pairs each defender with a matching Class Wrath damage boost, and Hela is a straightforward Mystic Nullify boss."
+       },
+       "keyNotes": "The Easy Path (Color Blind + Brute Force) rewards bringing 5 different classes so every fight gets a matching Class Wrath attack bonus. Bringing Magneto + Magik synergy lets Magneto inflict Heal Block on knockdown to bypass Nick Fury's second life, while Magik/Doctor Doom cruise through The Champion and Hela.",
+       "standard": {
+        "teams": "Easy completion: 5-class Color Blind team (Magneto + Magik + Warlock + Captain America (Infinity War) + Blade/Nick Fury) for Path 1 and Hela boss.",
+        "strategy": "Match class advantage on every Brute Force fight (using Magneto + Magik synergy to Heal Block Nick Fury's second life), then Nullify Hela down with Magik or Doctor Doom."
+       },
+       "rewards": {
+        "completion": [
+         "6x Tier 5 Class ISO-8",
+         "4x Tier 6 Class ISO-8"
+        ],
+        "exploration": [
+         "6x Tier 5 Class ISO-8",
+         "4x Tier 6 Class ISO-8"
+        ]
+       },
+       "pathGuide": {
+        "recommendedTeam": "Easy Path (Color Blind / Brute Force): 5 different classes—Magneto (Mutant, with Magik synergy for Nick Fury Heal Block), Magik or Doctor Doom (Mystic), Warlock (Tech), Captain America (Infinity War) (Science), Blade or Nick Fury (Skill), or Hyperion (Cosmic).",
+        "globalNotes": "Star Power, Adrenaline Rush, Hold the Line. Includes 1 Choice Node before the boss.",
+        "paths": [
+         {
+          "name": "Path 1 (Easy — Color Blind / Brute Force)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Hulk (Ragnarok)",
+            "classes": "Science",
+            "pathNodes": [
+             "Color Blind",
+             "Brute Force",
+             "Skill Wrath"
+            ],
+            "primaryChamp": "Blade",
+            "backupChamp": "Nick Fury",
+            "notes": "Bring 5 distinct classes for Color Blind and keep hitting to avoid Brute Force degen; Skill attackers gain Skill Wrath bonus damage."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Storm (Pyramid X)",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Color Blind",
+             "Brute Force",
+             "Tech Wrath"
+            ],
+            "primaryChamp": "Warlock",
+            "backupChamp": "Spider-Man (Stark Enhanced)",
+            "notes": "Do not push her to Unblockable SP2; bait and dex her 3-projectile SP1 while Tech Wrath melts her."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Nick Fury",
+            "classes": "Skill",
+            "pathNodes": [
+             "Color Blind",
+             "Brute Force",
+             "Mutant Wrath"
+            ],
+            "primaryChamp": "Magneto",
+            "backupChamp": "Colossus",
+            "notes": "With Magik synergy, knock Nick Fury down with Heavy at 1-2% HP so Heal Block prevents his second-life regeneration; Namor and Colossus also shred him under Mutant Wrath."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Thor (Jane Foster)",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Color Blind",
+             "Brute Force",
+             "Science Wrath"
+            ],
+            "primaryChamp": "Captain America (Infinity War)",
+            "backupChamp": "Doctor Doom",
+            "notes": "Straightforward Science Wrath matchup; block or dex her SP1/SP2 cleanly."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Sentinel",
+            "classes": "Tech",
+            "pathNodes": [
+             "Color Blind",
+             "Brute Force",
+             "Cosmic Wrath"
+            ],
+            "primaryChamp": "Magneto",
+            "backupChamp": "Hyperion",
+            "notes": "Either use a Cosmic attacker for Cosmic Wrath or one-shot #Metal Sentinel with a single Magneto SP3."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "The Champion",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Color Blind",
+             "Brute Force",
+             "Mystic Wrath"
+            ],
+            "primaryChamp": "Doctor Doom",
+            "backupChamp": "Magik",
+            "notes": "Bring Nullify/Stagger Mystics for Mystic Wrath; with Magik, Parry-MLM back off until SP3 to punish his stacked Furies/Unstoppable."
+           }
+          ]
+         }
+        ]
+       }
       },
       {
        "id": "7-1-5",
@@ -711,17 +1317,171 @@
        "bosses": [
         {
          "name": "Punishing Angel",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Cosmic",
+         "coreMechanics": "Mashup of Angela and Punisher; Dexing Punisher's Special attacks is the primary hazard."
         },
         {
          "name": "Electro Luke",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Science",
+         "bossNodes": [
+          {
+           "name": "Arrogance",
+           "effect": "Every 10 hits on the Attacker's Combo Meter afflicts them with a 3-second Falter Passive (attacks Miss); removed if struck."
+          },
+          {
+           "name": "Combo Party",
+           "effect": "Grants permanent Crit Damage every 10 hits, but getting struck removes all stacks and deals heavy burst damage."
+          }
+         ],
+         "coreMechanics": "Mashup of Luke Cage (Indestructible on cooldown) and Electro (Electrostatic shock return damage + Electro Specials). Watch your combo meter at 10 hits so Arrogance Falter does not cause a Miss into a lethal Combo Party counter—or use Falcon's Redwing Lock-On to disable both Static Shock and Arrogance completely.",
+         "recommendedCounters": [
+          {
+           "champion": "Falcon",
+           "why": "Redwing Lock-On bypasses both Electro's Static Shock return damage and Arrogance Falter."
+          },
+          {
+           "champion": "Namor",
+           "why": "Sig 200 reflects all Electrostatic return damage back onto Electro Luke."
+          },
+          {
+           "champion": "Quake",
+           "why": "Never makes contact—avoids Static Shock, Indestructible, and Arrogance entirely."
+          },
+          {
+           "champion": "Havok",
+           "why": "Non-contact energy attacks avoid Static Shock return damage."
+          },
+          {
+           "champion": "Ægon",
+           "why": "Above 500 combo, ignores return damage."
+          }
+         ],
+         "weakness": "Falcon (Redwing Lock-On), sig 200 Namor, Quake, and non-contact energy attackers (Havok)."
         },
         {
          "name": "Nightcarnage",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Cosmic",
+         "coreMechanics": "Mashup of Nightcrawler (teleport Evade) and Carnage; features a Shock-triggered regeneration interaction that can be reversed, though Evade makes him dangerous without an Evade counter.",
+         "recommendedCounters": [
+          {
+           "champion": "Doctor Doom"
+          }
+         ],
+         "weakness": "Evade counters and regen-reversal attackers."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 3,
+        "label": "Hard",
+        "why": "Noticeable difficulty ramp introducing Mashup bosses (Electro Luke, Punishing Angel, Nightcarnage); Electro Luke's Arrogance + Combo Party punishes missed hits brutally without Falcon or non-contact counters."
+       },
+       "keyNotes": "Introduces Book 2's Mashup Champions as bosses. The Easy Path pairs Life Cycle and Hurt Locker with Technical Suppression (Tech Specials inflict 8s Heal Block), and features 4 #Metal defenders—letting Magneto and Warlock demolish the entire lane before swapping in Falcon, Havok, Namor, or Quake for Electro Luke.",
+       "standard": {
+        "teams": "Easy completion: Magneto + Warlock + Archangel + Falcon (for Electro Luke) + flex.",
+        "strategy": "Clear the Life Cycle / Hurt Locker lane with Magneto (4 #Metal fights) and Warlock (Mister Sinister & Sabretooth), then let Falcon lock on with Redwing to shut down Electro Luke's Static Shock and Arrogance."
+       },
+       "rewards": {
+        "completion": [
+         "6x Tier 5 Class ISO-8",
+         "4x Tier 6 Class ISO-8"
+        ],
+        "exploration": [
+         "6x Tier 5 Class ISO-8",
+         "4x Tier 6 Class ISO-8"
+        ]
+       },
+       "pathGuide": {
+        "recommendedTeam": "Easy Path (Life Cycle / Hurt Locker / Technical Suppression): Magneto (handles 4 #Metal fights), Warlock, Archangel, Doctor Doom, Captain America (Infinity War), Void. Boss swap: Falcon, Havok, Namor (sig 200), Quake, or Ægon for Electro Luke.",
+        "globalNotes": "Star Power, Adrenaline Rush, Hold the Line. Includes 1 Choice Node before the boss.",
+        "paths": [
+         {
+          "name": "Path 1 (Easy — Life Cycle / Hurt Locker / Technical Suppression)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Mister Sinister",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Life Cycle",
+             "Hurt Locker",
+             "Technical Suppression"
+            ],
+            "primaryChamp": "Warlock",
+            "backupChamp": "Doctor Doom",
+            "notes": "Knock down defenders to disable Life Cycle's pink shield before finishing them, and alternate Specials for Hurt Locker (use Heavy to clear Hurt Locker timer if repeated). Warlock's Infection + Technical Suppression shuts down Mister Sinister's crit regen."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Ultron",
+            "classes": "Tech",
+            "pathNodes": [
+             "Life Cycle",
+             "Hurt Locker",
+             "Technical Suppression"
+            ],
+            "primaryChamp": "Magneto",
+            "backupChamp": "Warlock",
+            "notes": "#Metal defender; Magneto reduces his regeneration and finishes him cleanly with Parry-Heavy into 30-Prowess SP3 while Life Cycle is down."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Old Man Logan",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Life Cycle",
+             "Hurt Locker",
+             "Technical Suppression"
+            ],
+            "primaryChamp": "Magneto",
+            "backupChamp": "Warlock",
+            "notes": "#Metal defender; build 30 Prowess, drop Life Cycle shield, launch SP3, and bait his Special so his Bleed purification deals huge burst damage."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Guillotine",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Life Cycle",
+             "Hurt Locker",
+             "Technical Suppression"
+            ],
+            "primaryChamp": "Magneto",
+            "backupChamp": "Archangel",
+            "notes": "#Metal defender; Parry-Heavy to extend Life Cycle downtime and finish with a 40-Prowess SP3."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Sabretooth",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Life Cycle",
+             "Hurt Locker",
+             "Technical Suppression"
+            ],
+            "primaryChamp": "Warlock",
+            "backupChamp": "Archangel",
+            "notes": "Non-Metal fight—bring a Tech attacker (Warlock) so Technical Suppression's Heal Block resets Sabretooth's passive Regeneration charges to zero."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Guillotine 2099",
+            "classes": "Tech",
+            "pathNodes": [
+             "Life Cycle",
+             "Hurt Locker",
+             "Technical Suppression"
+            ],
+            "primaryChamp": "Magneto",
+            "backupChamp": "Warlock",
+            "notes": "#Metal Robot defender; Magneto bypasses Digi-Cloak Miss and kills her in one 40-Prowess SP3 while Life Cycle is on cooldown."
+           }
+          ]
+         }
+        ]
+       }
       },
       {
        "id": "7-1-6",
@@ -735,19 +1495,183 @@
        "bosses": [
         {
          "name": "Ice Phoenix",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Cosmic",
+         "coreMechanics": "Mashup of Iceman and Phoenix (Coldsnap/Frostbite mechanics)."
         },
         {
          "name": "Spider-Witch",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Mystic",
+         "coreMechanics": "Mashup of Spider-Gwen (Evade + Spider-Gwen Specials) and Scarlet Witch (random debuffs including Poison on crits), paired with inverted controls on Specials. Parry her SP1/SP2 projectile from distance to take zero block damage, or bypass Evade, Poison, and reversed controls with Human Torch, Quake, Ghost, or Captain America (Infinity War) (with Skill synergy).",
+         "recommendedCounters": [
+          {
+           "champion": "Captain America (Infinity War)",
+           "why": "Recommended with Skill + Cosmic synergies; shrugs Poison, applies Armor Break, and parries SP1 projectiles for zero damage."
+          },
+          {
+           "champion": "Human Torch",
+           "why": "Mystic class advantage + Clapback Smolders + negates Spider-Gwen Evade."
+          },
+          {
+           "champion": "Quake"
+          },
+          {
+           "champion": "Ghost",
+           "why": "Converts random debuffs to Fury and phases through Specials to ignore inverted controls."
+          },
+          {
+           "champion": "She-Hulk",
+           "why": "Poison immune + Slow stops Evade."
+          },
+          {
+           "champion": "Abomination (Immortal)",
+           "why": "Poison immune Science counter."
+          }
+         ],
+         "weakness": "Quake, Human Torch, Ghost, and Captain America (Infinity War) with Skill synergy."
         },
         {
          "name": "Gwenperion",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Cosmic",
+         "coreMechanics": "Mashup of Gwenpool and Hyperion (does not throw SP3) with strong regeneration that must be controlled via Heal Block or #Metal/Buff counters.",
+         "recommendedCounters": [
+          {
+           "champion": "Magneto"
+          },
+          {
+           "champion": "Hulkbuster"
+          },
+          {
+           "champion": "Warlock",
+           "why": "Timed Infections shut down her healing cleanly."
+          },
+          {
+           "champion": "Mysterio",
+           "why": "3-gas MLLLL loops maintain permanent Passive Heal Block."
+          },
+          {
+           "champion": "Ronan"
+          }
+         ],
+         "weakness": "Heal Block attackers (Warlock, Mysterio, Magneto), Hulkbuster, and Ronan."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 3,
+        "label": "Hard",
+        "why": "Chapter 7.1 finale has no single multi-phase boss—instead you choose among 3 Mashup bosses (Spider-Witch, Gwenperion, Ice Phoenix). Clapback + Eat Crow + Buffet is super smooth with Human Torch and Science attackers."
+       },
+       "keyNotes": "Culminates 7-1 with 3 Mashup bosses (Spider-Witch, Gwenperion, Ice Phoenix). The Easy Path (Clapback + Buffet + Eat Crow) grants Science attackers Nullify Immunity—preventing Buffet healing—while Human Torch and Sunspot convert Clapback Incinerates into massive Smolders/Solar Charges. Spider-Witch combines Spider-Gwen Evade with Scarlet Witch random debuffs and reversed-controls Specials.",
+       "standard": {
+        "teams": "Easy completion: Human Torch + Captain America (Infinity War) (with Skill, Tech, and Cosmic teammates) or Quake/Ghost for Path 1 and Spider-Witch boss.",
+        "strategy": "Run Clapback / Buffet / Eat Crow with Human Torch and Captain America (Infinity War), then solo Spider-Witch by parrying her SP1 projectile with Captain America (Infinity War) or melting her with Human Torch / Quake."
+       },
+       "rewards": {
+        "completion": [
+         "6x Tier 5 Class ISO-8",
+         "4x Tier 6 Class ISO-8"
+        ],
+        "exploration": [
+         "6x Tier 5 Class ISO-8",
+         "4x Tier 6 Class ISO-8"
+        ]
+       },
+       "pathGuide": {
+        "recommendedTeam": "Easy Path (Clapback / Buffet / Eat Crow): Human Torch, Captain America (Infinity War) (with Tech/Skill/Cosmic synergies), Sunspot, Quake, Abomination (Immortal), Void, She-Hulk, Ghost (for Spider-Witch). Alternate Easy Path (Footloose / Transducer): Doctor Doom.",
+        "globalNotes": "Star Power, Adrenaline Rush, Hold the Line. Includes 1 Choice Node before the boss.",
+        "paths": [
+         {
+          "name": "Path 1 (Easy — Clapback / Buffet / Eat Crow)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Ebony Maw",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Clapback",
+             "Buffet",
+             "Eat Crow"
+            ],
+            "primaryChamp": "Human Torch",
+            "backupChamp": "Sunspot",
+            "notes": "Eat Crow grants Science attackers Nullify Immunity (stopping Buffet healing). Human Torch absorbs Clapback Incinerates for massive Smolders; avoid parrying Ebony Maw's non-contact first Medium."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Mister Sinister",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Clapback",
+             "Buffet",
+             "Eat Crow"
+            ],
+            "primaryChamp": "Captain America (Infinity War)",
+            "backupChamp": "Human Torch",
+            "notes": "Bring a Tech teammate with Captain America (Infinity War) to stack 2-3 Petrifies on Parry (reversing Mister Sinister's crit regen), or use Human Torch / Quake / Sunspot."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Scarlet Witch (Classic)",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Clapback",
+             "Buffet",
+             "Eat Crow"
+            ],
+            "primaryChamp": "Captain America (Infinity War)",
+            "backupChamp": "Human Torch",
+            "notes": "Watch out for random Poison debuffs on crits—Captain America (Infinity War) with a Skill teammate purifies Poisons while kinetically charged, or Quake avoids crits completely."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Venompool",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Clapback",
+             "Buffet",
+             "Eat Crow"
+            ],
+            "primaryChamp": "Human Torch",
+            "backupChamp": "Abomination (Immortal)",
+            "notes": "Watch his random Indestructible, Lucky (Parry fail), and Unstoppable buffs; Abomination (Immortal) is Poison Immune and handles Clapback cleanly too."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Doctor Doom",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Clapback",
+             "Buffet",
+             "Eat Crow"
+            ],
+            "primaryChamp": "Human Torch",
+            "backupChamp": "Quake",
+            "notes": "Bait SP1 (much easier to dex than SP2); Human Torch melts Mystic Doctor Doom rapidly."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Archangel",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Clapback",
+             "Buffet",
+             "Eat Crow"
+            ],
+            "primaryChamp": "Human Torch",
+            "backupChamp": "Captain America (Infinity War)",
+            "notes": "Use Science attackers so Eat Crow prevents Buffet healing; watch for Bleed/Poison if blocking poorly."
+           }
+          ]
+         }
+        ]
+       }
       }
-     ]
+     ],
+     "releaseDate": "2020-12-09",
+     "energyCompletion": 414,
+     "energyExploration": 2484
     },
     {
      "id": "7-2",
@@ -1454,17 +2378,217 @@
        "bosses": [
         {
          "name": "Red Skull",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Tech",
+         "bossNodes": [
+          {
+           "name": "Poison Vulnerability",
+           "effect": "Takes significantly increased damage while suffering from Poison; parrying him while he is Bleeding also inflicts Poison."
+          },
+          {
+           "name": "Return Policy - 5",
+           "effect": "Nullifying a buff from Red Skull grants him a Bar of Power."
+          }
+         ],
+         "coreMechanics": "Do not bring Nullify champions (Return Policy feeds him SP3). Inflict Poison directly—or apply Bleed and Parry to convert into Poison—to capitalize on Poison Vulnerability, while playing around his post-Special Stun Immunity.",
+         "recommendedCounters": [
+          {
+           "champion": "Abomination (Immortal)",
+           "why": "Applies constant Poisons cleanly without Nullify; bait SP1 and play like Stun Immune."
+          },
+          {
+           "champion": "Archangel",
+           "why": "Bleeds/Poisons trigger Poison Vulnerability and Neurotoxins shut down his post-Special Stun Immunity."
+          },
+          {
+           "champion": "Diablo",
+           "why": "Heavy Poison output solos Red Skull without needing synergies."
+          },
+          {
+           "champion": "Scorpion",
+           "why": "Poison pre-fight shreds him cleanly."
+          },
+          {
+           "champion": "Apocalypse",
+           "why": "Shuts down Disorient/Stun issues and applies Poison."
+          },
+          {
+           "champion": "Nick Fury",
+           "why": "Heavy Bleed triggers Poison on Parry."
+          },
+          {
+           "champion": "Black Cat",
+           "why": "Bleed and Sabotage output."
+          },
+          {
+           "champion": "Gorr",
+           "why": "Poison and Bleed damage over time."
+          }
+         ],
+         "weakness": "Poison-inflicting attackers without Nullify (Abomination (Immortal), Diablo, Scorpion, Archangel)."
         },
         {
          "name": "The Hood",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Mystic",
+         "bossNodes": [
+          {
+           "name": "Caltrops",
+           "effect": "Dashing back inflicts Bleed."
+          }
+         ],
+         "coreMechanics": "Features Caltrops alongside The Hood's Invisibility/Hex kit; Bleed-immune attackers, Ghost, or Archangel clear him with minimal trouble.",
+         "recommendedCounters": [
+          {
+           "champion": "Ghost",
+           "why": "Classic Caltrops cheese—phases Bleeds into massive Fury damage."
+          },
+          {
+           "champion": "Archangel",
+           "why": "Neurotoxins shut down his abilities and melt him quickly."
+          },
+          {
+           "champion": "Omega Sentinel"
+          }
+         ],
+         "weakness": "Ghost (Caltrops cheese), Bleed-immune attackers, and Archangel."
         },
         {
          "name": "Stryfe",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Mutant",
+         "coreMechanics": "Incinerate-interacting boss fight; Human Torch (without Nova Flame pre-fight, since Nova Flames do not count as Incinerates for the node) easily solos him—start with a Heavy to get Temperature above 10 so he cannot Miss.",
+         "recommendedCounters": [
+          {
+           "champion": "Human Torch",
+           "why": "Easy solo without pre-fight (keep regular Incinerates for the node and start with Heavy to exceed 10 Temperature against Miss)."
+          },
+          {
+           "champion": "Omega Sentinel",
+           "why": "Incinerates and anti-Miss utility."
+          },
+          {
+           "champion": "Magneto"
+          }
+         ],
+         "weakness": "Human Torch without pre-fight (regular Incinerates + >10 Temperature prevents Miss)."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 2,
+        "label": "Moderate",
+        "why": "Very accessible opening quest; the Disarm/Unarmed Heavy path melts quickly with Parry-Heavy crit champions, and both Red Skull and The Hood are straightforward bosses."
+       },
+       "keyNotes": "Introduces Act 8's Weapon, Disarm, and Unarmed node system across 6 paths (6 encounters per path plus 1 of 3 bosses, with 1-3 Choice Nodes before the boss island). The easiest completion lane pairs Defective Defense with Disarm/Unarmed Heavy, rewarding heavy-hitting Parry-Heavy attackers like Colossus, Domino, Apocalypse, and Archangel.",
+       "standard": {
+        "teams": "Easy completion: Parry-Heavy crit team (Colossus + Omega Red, Domino + Red Hulk, Apocalypse, Archangel) for Path 1, plus Abomination (Immortal), Archangel, or Scorpion for Red Skull (or Ghost for The Hood).",
+        "strategy": "Take the Defective Defense / Disarm Heavy path, hold block 1.2s to clear Disorient when needed, and swap in a Poison/Bleed counter (no Nullify) for Red Skull."
+       },
+       "rewards": {
+        "completion": [
+         "10x Tier 5 Class ISO-8",
+         "15x Tier 6 Class ISO-8"
+        ],
+        "exploration": [
+         "10x Tier 5 Class ISO-8",
+         "15x Tier 6 Class ISO-8"
+        ]
+       },
+       "pathGuide": {
+        "recommendedTeam": "Easy Path (Defective Defense / Disarm Heavy): Colossus (with Omega Red synergy), Domino (with Red Hulk synergy), Apocalypse, Archangel, Doctor Doom (with Diablo synergy), Longshot, Mysterio. Other lanes: Angela (with Odin pre-fights for Rocket lane), Black Widow (Deadly Origin), Sunspot, Human Torch, Doctor Doom, Sorcerer Supreme, Hercules.",
+        "globalNotes": "Pulling Rank - 6-Stars, Adrenaline Rush, Hold the Line. Includes 1-3 Choice Nodes before the boss island.",
+        "paths": [
+         {
+          "name": "Path 1 (Easy — Defective Defense / Weapon X-Gene / Disarm Heavy)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Sabretooth",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Defective Defense",
+             "Weapon - X-Gene",
+             "Disarm - Heavy Attack",
+             "Unarmed - Heavy Attack"
+            ],
+            "primaryChamp": "Domino",
+            "backupChamp": "Colossus",
+            "notes": "Parry-Heavy to Disarm and deal massive boosted Heavy crits. Defective Defense applies Disorient on Parry—dash back and hold block for 1.2s to purify it, or use Ability Accuracy Reduction-immune attackers (Apocalypse, Archangel, Longshot, Mysterio)."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Hulk",
+            "classes": "Science",
+            "pathNodes": [
+             "Defective Defense",
+             "Weapon - X-Gene",
+             "Disarm - Heavy Attack",
+             "Unarmed - Heavy Attack"
+            ],
+            "primaryChamp": "Colossus",
+            "backupChamp": "Domino",
+            "notes": "Clear Disorient by holding block for 1.2s so your Parries stick; Colossus with Omega Red synergy crits through him rapidly."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Sauron",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Defective Defense",
+             "Weapon - X-Gene",
+             "Disarm - Heavy Attack",
+             "Unarmed - Heavy Attack"
+            ],
+            "primaryChamp": "Colossus",
+            "backupChamp": "Void",
+            "notes": "Watch the Unblockable callout on the right side of the screen and dash back/wait it out before resuming Parry-Heavy."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Elsa Bloodstone",
+            "classes": "Skill",
+            "pathNodes": [
+             "Defective Defense",
+             "Weapon - X-Gene",
+             "Disarm - Heavy Attack",
+             "Unarmed - Heavy Attack"
+            ],
+            "primaryChamp": "Archangel",
+            "backupChamp": "Apocalypse",
+            "notes": "Do not bring non-Mutant Bleed attackers or Elsa inflicts Degeneration; Archangel ignores Disorient Ability Accuracy Reduction and melts her with Parry-Heavy."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Namor",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Defective Defense",
+             "Weapon - X-Gene",
+             "Disarm - Heavy Attack",
+             "Unarmed - Heavy Attack"
+            ],
+            "primaryChamp": "Domino",
+            "backupChamp": "Colossus",
+            "notes": "Let short damaging debuffs expire before taking contact/parrying his dash-ins so his signature ability does not reflect damage back to you."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Hit-Monkey",
+            "classes": "Skill",
+            "pathNodes": [
+             "Defective Defense",
+             "Weapon - X-Gene",
+             "Disarm - Heavy Attack",
+             "Unarmed - Heavy Attack"
+            ],
+            "primaryChamp": "Domino",
+            "backupChamp": "Colossus",
+            "notes": "After knocking him down, wait out his Assassin's Cunning and Primal Rage cooldowns so he does not purify your Parry or Evade; one big Heavy crit finishes him."
+           }
+          ]
+         }
+        ]
+       }
       },
       {
        "id": "8-1-2",
@@ -1478,17 +2602,202 @@
        "bosses": [
         {
          "name": "Black Panther (Civil War)",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Skill",
+         "coreMechanics": "Boss option on 8-1-2; note that Black Panther (Civil War) later received a champion kit buff after 8.1's initial release."
         },
         {
          "name": "War Machine",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Tech",
+         "coreMechanics": "Features Reverberation/damage-back mechanics mitigated by baiting and blocking his SP1 to take Suppression, or bypassed via sig 200 Namor or Archangel/Magneto/Apocalypse.",
+         "recommendedCounters": [
+          {
+           "champion": "Apocalypse"
+          },
+          {
+           "champion": "Magneto",
+           "why": "War Machine is #Metal; Magneto shuts down his abilities and nukes him."
+          },
+          {
+           "champion": "Archangel"
+          },
+          {
+           "champion": "Namor",
+           "why": "High sig (sig 200) reflects damage back cleanly."
+          },
+          {
+           "champion": "Ultron"
+          },
+          {
+           "champion": "Nick Fury"
+          }
+         ],
+         "weakness": "#Metal counters (Magneto), sig 200 Namor, Archangel, and blocking SP1 to gain Suppression."
         },
         {
          "name": "She-Hulk",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Science",
+         "bossNodes": [
+          {
+           "name": "Newton's Law",
+           "effect": "Triggers Unstoppable/momentum interaction on knockdowns or hits."
+          },
+          {
+           "name": "Fuel to the Fire",
+           "effect": "Rewards/escalates interaction with debuffs and attacks."
+          },
+          {
+           "name": "Clean Slate",
+           "effect": "Goes Debuff Immune after throwing Special attacks."
+          },
+          {
+           "name": "Shock Immunity",
+           "effect": "Immune to Shock effects."
+          },
+          {
+           "name": "Unstoppable Force",
+           "effect": "Gains Unstoppable when struck or knocked down; intercepting inflicts an 18-second Slow debuff that removes active Unstoppables."
+          }
+         ],
+         "coreMechanics": "She-Hulk goes Unstoppable when hit or knocked down and gains Debuff Immunity after Specials. Intercept her dash-ins (or use assisted-intercept champions like Elsa Bloodstone) to inflict an 18-second Slow that strips Unstoppable, or bring a dedicated Slow attacker like Shang-Chi.",
+         "recommendedCounters": [
+          {
+           "champion": "Elsa Bloodstone",
+           "why": "Revolver counter-evade gives safe assisted intercepts to apply the 18s Slow."
+          },
+          {
+           "champion": "Shang-Chi",
+           "why": "Direct Slow + Stun + SP2 loop (just wait out her post-Special Debuff Immunity)."
+          },
+          {
+           "champion": "She-Hulk",
+           "why": "Built-in Slow on Heavy handles Unstoppable cleanly."
+          }
+         ],
+         "weakness": "Intercepting her dash-in for the 18s Slow or bringing Slow Skill/Science attackers."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 2,
+        "label": "Moderate",
+        "why": "Skill Wrath + Combo Party makes the Easy Path melt rapidly as long as you do not get hit; She-Hulk and War Machine are very manageable bosses."
+       },
+       "keyNotes": "The Easy Path gives Skill champions +125% attack (Skill Wrath) plus Cruelty stacks every 10 hits (Combo Party) and Critical Rating buffs when debuffs are prevented during Right Back At It's 8-second Debuff Immunity. Getting hit under Combo Party is lethal, so play cleanly.",
+       "standard": {
+        "teams": "Easy completion: Skill team (Nick Fury, Shang-Chi, Mole Man, Elsa Bloodstone, Black Widow (Deadly Origin)) for Path 1 and She-Hulk boss.",
+        "strategy": "Take the Skill Wrath / Combo Party lane without taking hits (use physical Bleeders for Human Torch and Bleeders for Invisible Woman), then intercept She-Hulk (or use Elsa Bloodstone/Shang-Chi) to keep Slow up."
+       },
+       "suicides": {
+        "verdict": "Viable (Alt Team / Partial)",
+        "hazards": "Void on the Bleed lane is very punishing for Recoil/Suicide mastery setups."
+       },
+       "rewards": {
+        "completion": [
+         "10x Tier 5 Class ISO-8",
+         "15x Tier 6 Class ISO-8"
+        ],
+        "exploration": [
+         "10x Tier 5 Class ISO-8",
+         "15x Tier 6 Class ISO-8"
+        ]
+       },
+       "pathGuide": {
+        "recommendedTeam": "Easy Path (Skill Wrath / Combo Party): Nick Fury, Shang-Chi, Mole Man, Elsa Bloodstone, Black Widow (Deadly Origin), Gwenpool, Blade. Other lanes: Ultron, Warlock, Guillotine 2099 (Tech Armor lane).",
+        "globalNotes": "Pulling Rank - 6-Stars, Adrenaline Rush, Hold the Line. Includes 1-3 Choice Nodes before the boss island.",
+        "paths": [
+         {
+          "name": "Path 1 (Easy — Combo Party / Right Back At It / Skill Wrath)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Sentry",
+            "classes": "Science",
+            "pathNodes": [
+             "Combo Party",
+             "Right Back At It",
+             "Double Down",
+             "Skill Wrath"
+            ],
+            "primaryChamp": "Nick Fury",
+            "backupChamp": "Shang-Chi",
+            "notes": "Do not get hit (Combo Party punishes getting struck heavily). Knocking him down triggers 8s Debuff Immunity, letting Skill debuff attackers stack huge Critical Rating buffs from Double Down."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Loki",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Combo Party",
+             "Right Back At It",
+             "Double Down",
+             "Skill Wrath"
+            ],
+            "primaryChamp": "Shang-Chi",
+            "backupChamp": "Nick Fury",
+            "notes": "Watch his passive power gain up to 1 Bar of Power (SP1); bait SP1 or push to SP2 and finish with boosted Skill damage."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Human Torch",
+            "classes": "Science",
+            "pathNodes": [
+             "Combo Party",
+             "Right Back At It",
+             "Double Down",
+             "Skill Wrath"
+            ],
+            "primaryChamp": "Mole Man",
+            "backupChamp": "Blade",
+            "notes": "Do not bring energy-damage champions (like Black Widow (Deadly Origin)) or you will fuel his Smolder; use physical/Bleed Skill attackers (Mole Man, Gwenpool, Blade)."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Black Widow (Claire Voyant)",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Combo Party",
+             "Right Back At It",
+             "Double Down",
+             "Skill Wrath"
+            ],
+            "primaryChamp": "Black Widow (Deadly Origin)",
+            "backupChamp": "Nick Fury",
+            "notes": "Starts Bleed Immune in Curse of Blood; Shock Skill attackers like Black Widow (Deadly Origin) melt her, though any Skill attacker still benefits from Skill Wrath and Double Down."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Invisible Woman",
+            "classes": "Science",
+            "pathNodes": [
+             "Combo Party",
+             "Right Back At It",
+             "Double Down",
+             "Skill Wrath"
+            ],
+            "primaryChamp": "Nick Fury",
+            "backupChamp": "Mole Man",
+            "notes": "Bring a Bleed Skill champion—while Bleeding, Invisible Woman cannot stay Invisible and her timer does not pause."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Medusa",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Combo Party",
+             "Right Back At It",
+             "Double Down",
+             "Skill Wrath"
+            ],
+            "primaryChamp": "Elsa Bloodstone",
+            "backupChamp": "Shang-Chi",
+            "notes": "Straightforward Skill Wrath fight; stack Combo Party Cruelties and watch for Auto-Block if she reaches 3 Furies."
+           }
+          ]
+         }
+        ]
+       }
       },
       {
        "id": "8-1-3",
@@ -1502,17 +2811,172 @@
        "bosses": [
         {
          "name": "Diablo",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Mystic",
+         "coreMechanics": "Shock-weak boss option; Black Widow (Deadly Origin) melts him rapidly with Shocks.",
+         "recommendedCounters": [
+          {
+           "champion": "Black Widow (Deadly Origin)"
+          }
+         ],
+         "weakness": "High-output Shock attackers (Black Widow (Deadly Origin))."
         },
         {
          "name": "Mister Sinister",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Mutant",
+         "coreMechanics": "Rated the easiest boss on 8-1-3 —any strong Heal Block Tech champion (especially Warlock) shuts down his Regeneration and solos him cleanly.",
+         "recommendedCounters": [
+          {
+           "champion": "Warlock",
+           "why": "Consensus top counter; Infection blocks Regeneration and shuts down the fight effortlessly with zero synergies."
+          }
+         ],
+         "weakness": "Tech Heal Block attackers (especially Warlock)."
         },
         {
          "name": "Psycho-Man",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Tech",
+         "bossNodes": [
+          {
+           "name": "Hard Knock Life",
+           "effect": "Punishes knockdowns/defensive triggers alongside Concussion."
+          },
+          {
+           "name": "Concussion",
+           "effect": "Reduces Attacker Ability Accuracy."
+          }
+         ],
+         "coreMechanics": "Heavy Ability Accuracy Reduction via Concussion + Hard Knock Life makes him slower than Mister Sinister, but he is #Metal—Magneto can Parry while Stunned, charge Heavy to 40 Prowess (watching out for his Control Box heavy mode), and finish him with SP3s.",
+         "recommendedCounters": [
+          {
+           "champion": "Magneto",
+           "why": "Magnetism overrides #Metal mechanics and 40-Prowess SP3s melt him."
+          }
+         ],
+         "weakness": "#Metal counters (Magneto) and Ability Accuracy Reduction-immune attackers."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 3,
+        "label": "Hard",
+        "why": "Combo Party makes mistakes lethal on the Rage Easy Path (500 extra damage per Cruelty removed when struck), and The Overseer's post-Special Stun Immunity punishes careless parries. Mister Sinister is a very easy boss with Warlock."
+       },
+       "keyNotes": "The Easy Path combines Rage (caps single-hit damage and triggers Unblockable at 5 Furies) with Combo Party, Aggressive, and Juke—bring non-crit champions, DOT stackers (Horseman Archangel, Cable + Apocalypse), or Unblockable attackers (Apocalypse, Hulkling, Shang-Chi). Both standard and Recoil/Suicide masteries work cleanly on the Easy Path.",
+       "standard": {
+        "teams": "Easy completion: Apocalypse + Cable + Archangel + Magneto + Warlock (for Mister Sinister boss).",
+        "strategy": "Take the Rage / Combo Party path with DOT/non-crit Mutants (ramp Apocalypse on Wolverine, then Horseman Archangel/Cable/Magneto), and swap in Warlock for an easy Mister Sinister solo."
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "strategy": "Both standard and Recoil/Suicide mastery setups work easily on the 8-1-3 Easy Path."
+       },
+       "rewards": {
+        "completion": [
+         "10x Tier 5 Class ISO-8",
+         "15x Tier 6 Class ISO-8"
+        ],
+        "exploration": [
+         "10x Tier 5 Class ISO-8",
+         "15x Tier 6 Class ISO-8"
+        ]
+       },
+       "pathGuide": {
+        "recommendedTeam": "Easy Path (Rage / Combo Party): Apocalypse + Cable + Archangel (MVP trio), Magneto, Guillotine 2099, Captain America (Sam Wilson), Hyperion, Hulkling, Shang-Chi, Elsa Bloodstone, Ghost. Other lanes: Nick Fury (top Intercept Weapon lane starting with Red Hulk), Apocalypse/Archangel (Moon Knight Mutant Fury lane).",
+        "globalNotes": "Pulling Rank - 6-Stars, Adrenaline Rush, Hold the Line. Includes 1-3 Choice Nodes before the boss island. Running 3/3 Despair helps control Sabretooth's Regeneration.",
+        "paths": [
+         {
+          "name": "Path 1 (Easy — Rage / Combo Party / Aggressive / Juke)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Wolverine",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Rage",
+             "Combo Party",
+             "Aggressive",
+             "Juke"
+            ],
+            "primaryChamp": "Apocalypse",
+            "backupChamp": "Magneto",
+            "notes": "Ramp Apocalypse to 4 charges here so you can make Archangel a Horseman for the rest of the lane; Apocalypse's stun-through-block bypasses Rage Unblockable safely, or use Magneto (#Metal)."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Shang-Chi",
+            "classes": "Skill",
+            "pathNodes": [
+             "Rage",
+             "Combo Party",
+             "Aggressive",
+             "Juke"
+            ],
+            "primaryChamp": "Archangel",
+            "backupChamp": "Apocalypse",
+            "notes": "Horseman Archangel melts him with paused Neurotoxins without triggering Rage Furies; both Specials are easy to dex."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Wolverine (X-23)",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Rage",
+             "Combo Party",
+             "Aggressive",
+             "Juke"
+            ],
+            "primaryChamp": "Magneto",
+            "backupChamp": "Archangel",
+            "notes": "Build 40 Prowess with Magneto (#Metal) and fire one SP3 (Bleeds/DOT bypass Rage cap), or use Archangel / Guillotine 2099 / Captain America (Sam Wilson)."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Quake",
+            "classes": "Science",
+            "pathNodes": [
+             "Rage",
+             "Combo Party",
+             "Aggressive",
+             "Juke"
+            ],
+            "primaryChamp": "Cable",
+            "backupChamp": "Archangel",
+            "notes": "With Apocalypse synergy, Cable Parry-Heavy stacks Degeneration without triggering Rage; do not let Quake charge Heavy or throw SP1 if uncomfortable dexing it."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Sabretooth",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Rage",
+             "Combo Party",
+             "Aggressive",
+             "Juke"
+            ],
+            "primaryChamp": "Archangel",
+            "backupChamp": "Guillotine 2099",
+            "notes": "Archangel's Neurotoxins shut down his Regeneration completely; if using Apocalypse or Hyperion, run 3/3 Despair."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "The Overseer",
+            "classes": "Science",
+            "pathNodes": [
+             "Rage",
+             "Combo Party",
+             "Aggressive",
+             "Juke"
+            ],
+            "primaryChamp": "Apocalypse",
+            "backupChamp": "Guillotine 2099",
+            "notes": "Watch his post-Special Stun Immunity—failing a Parry with Combo Party Cruelties active will get you one-shot. Bait his Heavy and punish cleanly."
+           }
+          ]
+         }
+        ]
+       }
       },
       {
        "id": "8-1-4",
@@ -1526,17 +2990,171 @@
        "bosses": [
         {
          "name": "Corvus Glaive",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Cosmic",
+         "coreMechanics": "Features Unstoppable/Evade windows and degenerates rapidly when Armor Broken; Slow or Ability Accuracy Reduction attackers and Dragon Man make short work of him.",
+         "recommendedCounters": [
+          {
+           "champion": "Dragon Man",
+           "why": "Constant Armor Breaks cause Corvus to take heavy Degeneration (~4k/tick) while SP1 manages Unstoppable/Evade."
+          },
+          {
+           "champion": "Sorcerer Supreme",
+           "why": "Reliable Slow and Nullify solo him cleanly."
+          },
+          {
+           "champion": "Shang-Chi",
+           "why": "Bait Specials and apply Slow during Stun windows."
+          }
+         ],
+         "weakness": "Constant Armor Break (Dragon Man) and reliable Slow (Sorcerer Supreme, Shang-Chi)."
         },
         {
          "name": "Ebony Maw",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Mystic",
+         "coreMechanics": "Rated as the easiest boss of 8-1-4—big Heavy attackers, Archangel, Captain America (Infinity War), and Doctor Doom solo him cleanly.",
+         "recommendedCounters": [
+          {
+           "champion": "Archangel"
+          },
+          {
+           "champion": "Captain America (Infinity War)",
+           "why": "Huge Heavy attacks counter Ebony Maw cleanly."
+          },
+          {
+           "champion": "Doctor Doom"
+          }
+         ],
+         "weakness": "Heavy-attack specialists (Captain America (Infinity War), Archangel) and Doctor Doom."
         },
         {
          "name": "Proxima Midnight",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Cosmic",
+         "bossNodes": [
+          {
+           "name": "Energy Adoption - Ice",
+           "effect": "Applies Coldsnap interactions on energy/hits."
+          },
+          {
+           "name": "Be Like Water",
+           "effect": "Gains Unblockable whenever a non-damaging debuff (including Parry Stun) is applied."
+          },
+          {
+           "name": "Ebb and Flow - Knockdown",
+           "effect": "Protection is removed when Proxima Midnight is knocked down."
+          },
+          {
+           "name": "Enhanced Special 1",
+           "effect": "Special 1 deals increased damage."
+          }
+         ],
+         "coreMechanics": "Knock her down to remove Protection and purify debuffs (including Coldsnap). Because non-damaging debuffs trigger Be Like Water Unblockable, either wait out Unblockable after parrying, use Magneto (House of X) passive-Stun pre-fight (passive Stuns do not trigger Be Like Water), or solo her safely with Magneto (with 3/3 Pacify).",
+         "recommendedCounters": [
+          {
+           "champion": "Magneto",
+           "why": "Parry-Heavy into 2-3 SP3s with 3/3 Pacify clears Coldsnap and melts her safely."
+          },
+          {
+           "champion": "Kingpin",
+           "why": "Shrugs Coldsnap and hits hard."
+          }
+         ],
+         "weakness": "Magneto (with 3/3 Pacify) or Magneto (House of X) pre-fight to avoid triggering Be Like Water."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 2,
+        "label": "Moderate",
+        "why": "Very smooth Skill Purify/Ebb and Flow Heavy completion lane; Ebony Maw is rated the easiest boss while Proxima Midnight is a safe Magneto solo."
+       },
+       "keyNotes": "The Easy Path pairs Accident Prone with Ebb and Flow - Heavy, rewarding Skill champions that purify debuffs every 5 crits (or via Purify/Tenacity kits like Kingpin, Shang-Chi, Mole Man, Nick Fury) to stack Furies while knocking defenders down to drop Protection. Features the Black Order boss trio (Ebony Maw, Corvus Glaive, Proxima Midnight).",
+       "standard": {
+        "teams": "Easy completion: Skill Purify/Crit team (Kingpin, Shang-Chi, Mole Man, Elsa Bloodstone, Human Torch for Mystics) plus Magneto (for Proxima Midnight) or Archangel (for Ebony Maw).",
+        "strategy": "Run the Accident Prone / Ebb and Flow - Heavy path with Skill attackers, knocking defenders down before Specials, then solo Ebony Maw with Archangel or Proxima Midnight with Magneto."
+       },
+       "rewards": {
+        "completion": [
+         "10x Tier 5 Class ISO-8",
+         "15x Tier 6 Class ISO-8"
+        ],
+        "exploration": [
+         "10x Tier 5 Class ISO-8",
+         "15x Tier 6 Class ISO-8"
+        ]
+       },
+       "pathGuide": {
+        "recommendedTeam": "Easy Path (Accident Prone / Ebb and Flow - Heavy): Kingpin, Shang-Chi, Mole Man, Nick Fury, Elsa Bloodstone, Black Widow (Deadly Origin), Hit-Monkey, Falcon, plus Human Torch for Mystic defenders. Other lanes: Doctor Doom + Abomination (Immortal) (Acid Wash / Mystic lane).",
+        "globalNotes": "Pulling Rank - 6-Stars, Adrenaline Rush, Hold the Line. Includes 1-3 Choice Nodes before the boss island.",
+        "paths": [
+         {
+          "name": "Path 1 (Easy — Accident Prone / Ebb and Flow - Heavy)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Hulk",
+            "classes": "Science",
+            "pathNodes": [
+             "Accident Prone",
+             "Ebb and Flow - Heavy"
+            ],
+            "primaryChamp": "Black Widow (Deadly Origin)",
+            "backupChamp": "Kingpin",
+            "notes": "Every 5 critical hits (or via Skill Purify/Tenacity) removes debuffs and grants Fury; knock Hulk down with a Heavy to drop Protection before throwing SP2."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Sorcerer Supreme",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Accident Prone",
+             "Ebb and Flow - Heavy"
+            ],
+            "primaryChamp": "Shang-Chi",
+            "backupChamp": "Human Torch",
+            "notes": "Use MLM to purify debuffs for Furies, Heavy to drop Protection, and SP2 to nuke—or bring Human Torch to melt Mystic defenders."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Cosmic Ghost Rider",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Accident Prone",
+             "Ebb and Flow - Heavy"
+            ],
+            "primaryChamp": "Elsa Bloodstone",
+            "backupChamp": "Kingpin",
+            "notes": "Bait SP1 only (SP2 goes Unblockable). He is Bleed and Incinerate Immune—Elsa Bloodstone automatically converts Incinerate into Coldsnap; knock down with Heavy to clear Protection."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Red Hulk",
+            "classes": "Science",
+            "pathNodes": [
+             "Accident Prone",
+             "Ebb and Flow - Heavy"
+            ],
+            "primaryChamp": "Mole Man",
+            "backupChamp": "Kingpin",
+            "notes": "Mole Man shrugs debuffs constantly for Furies and melts Red Hulk once Frenzy activates."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Mangog",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Accident Prone",
+             "Ebb and Flow - Heavy"
+            ],
+            "primaryChamp": "Human Torch",
+            "backupChamp": "Kingpin",
+            "notes": "Bleed and Incinerate Immune—use Human Torch pre-fight (Nova Flame) or Kingpin/Hit-Monkey. Bait SP1 below 5 Hatred, push to SP2 at 8-9 Hatred, and always Heavy-knockdown before throwing Specials."
+           }
+          ]
+         }
+        ]
+       }
       },
       {
        "id": "8-1-5",
@@ -1550,17 +3168,226 @@
        "bosses": [
         {
          "name": "Wasp",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Science",
+         "coreMechanics": "Widely regarded as the most annoying boss on 8-1-5 due to her Shock-counter Evade; bring True Accuracy/anti-Evade Skill counters.",
+         "recommendedCounters": [
+          {
+           "champion": "Mole Man",
+           "why": "True Accuracy stops her Evade cleanly."
+          },
+          {
+           "champion": "Kingpin",
+           "why": "Shrugs debuffs and brute-forces cleanly."
+          },
+          {
+           "champion": "Black Widow (Deadly Origin)"
+          },
+          {
+           "champion": "Black Cat"
+          }
+         ],
+         "weakness": "Skill anti-Evade and Purify attackers (Mole Man, Kingpin)."
         },
         {
          "name": "Hercules",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Cosmic",
+         "bossNodes": [
+          {
+           "name": "Aggressive",
+           "effect": "Plays very aggressively, creating frequent intercept openings."
+          },
+          {
+           "name": "Combo Party",
+           "effect": "Grants a Cruelty buff every 10 hits on the Combo Meter."
+          },
+          {
+           "name": "Critical Eye",
+           "effect": "Intercepting grants Precision."
+          },
+          {
+           "name": "Buff Synthesis",
+           "effect": "Grants a Steadfast buff to handle Unblockable attacks."
+          }
+         ],
+         "coreMechanics": "Very aggressive fight where you must knock him down with a Heavy after baiting SP1 to drop his Protection before throwing Specials. Power-locking him in the corner with Magik (SP2 + corner intercepts, SP1 to dispel Invulnerability) is long (~250-300 hits) but very safe.",
+         "recommendedCounters": [
+          {
+           "champion": "Magik",
+           "why": "SP2 corner power-lock and SP1 Nullify for Invulnerability."
+          },
+          {
+           "champion": "Tigra"
+          },
+          {
+           "champion": "Black Widow (Claire Voyant)",
+           "why": "Nullifies Immortality/Buffs cleanly."
+          },
+          {
+           "champion": "Doctor Doom",
+           "why": "Stagger and power control handle him steadily."
+          },
+          {
+           "champion": "Doctor Voodoo",
+           "why": "Power burn and Nullify."
+          },
+          {
+           "champion": "Cosmic Ghost Rider"
+          }
+         ],
+         "weakness": "Heavy-knockdowns to strip Protection and Mystic power/buff control (Magik, Tigra, Black Widow (Claire Voyant))."
         },
         {
          "name": "Daredevil (Hell's Kitchen)",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "class": "Skill",
+         "coreMechanics": "Rated as the easiest boss on 8-1-5 if you bring Bishop or Prowess Mutants—Prowess turns off the difficult node mechanics and passive Stun bypasses Cleanse.",
+         "recommendedCounters": [
+          {
+           "champion": "Bishop"
+          },
+          {
+           "champion": "Kitty Pryde",
+           "why": "Prowess + Phasing counter."
+          },
+          {
+           "champion": "Storm",
+           "why": "Prowess Mutant counter."
+          },
+          {
+           "champion": "Jubilee",
+           "why": "Prowess Mutant counter."
+          }
+         ],
+         "weakness": "Prowess-stacking Mutants (especially Bishop)."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 3,
+        "label": "Hard",
+        "why": "Easy Path requires class advantage and Petrify/power control (especially for Dragon Man), and Hercules is a long intercept-heavy boss fight if you do not bring a power-control Mystic or Bishop for Daredevil (Hell's Kitchen)."
+       },
+       "keyNotes": "The Easy Path combines Superiority (Paragon), Set in Stone (intercepting inflicts Petrify), Spite, Foresight, and Hale and Hearty—stacking Petrifies reverses both Spite power gain and Hale and Hearty regeneration. Both standard and Recoil/Suicide masteries work cleanly on the Easy Path.",
+       "standard": {
+        "teams": "Easy completion: Class-advantage Petrify/Mystic mix (Mister Fantastic, Human Torch, Void, Longshot, Black Widow (Claire Voyant), Hercules) plus Magik (for Hercules) or Bishop (for Daredevil (Hell's Kitchen)).",
+        "strategy": "Take the Superiority / Spite / Hale and Hearty lane with class-advantage attackers and intercept to reverse Spite/Regen, then swap in Bishop for Daredevil (Hell's Kitchen) or Magik for Hercules."
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "strategy": "Both standard and Recoil/Suicide mastery setups work on the 8-1-5 Easy Path."
+       },
+       "rewards": {
+        "completion": [
+         "10x Tier 5 Class ISO-8",
+         "15x Tier 6 Class ISO-8"
+        ],
+        "exploration": [
+         "10x Tier 5 Class ISO-8",
+         "15x Tier 6 Class ISO-8"
+        ]
+       },
+       "pathGuide": {
+        "recommendedTeam": "Easy Path (Superiority / Spite / Hale and Hearty): Mister Fantastic, Void, Human Torch, She-Hulk, Anti-Venom, Longshot, Doctor Doom, Black Widow (Claire Voyant), Mordo, Magik, Hercules, Hyperion, Hulkling. Other lanes: Apocalypse (Weapon Heavy Disarm), Cosmic Ghost Rider + Silver Surfer + Odin (Cosmic lane).",
+        "globalNotes": "Pulling Rank - 6-Stars, Adrenaline Rush, Hold the Line. Includes 1-3 Choice Nodes before the boss island. Class advantage is crucial on Path 1, and 3/3 Despair helps.",
+        "paths": [
+         {
+          "name": "Path 1 (Easy — Superiority Paragon / Set in Stone / Spite / Hale and Hearty)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Thor (Jane Foster)",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Superiority - Paragon",
+             "Set in Stone",
+             "Spite",
+             "Foresight",
+             "Hale and Hearty"
+            ],
+            "primaryChamp": "Mister Fantastic",
+            "backupChamp": "Void",
+            "notes": "Bring Science class advantage; intercept to stack Petrifies (Set in Stone) and Foresight damage, reversing both Spite power gain and Hale and Hearty regen."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Black Bolt",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Superiority - Paragon",
+             "Set in Stone",
+             "Spite",
+             "Foresight",
+             "Hale and Hearty"
+            ],
+            "primaryChamp": "Longshot",
+            "backupChamp": "Doctor Doom",
+            "notes": "Intercept for Foresight and fire Longshot SP2 (or Mordo SP2 / Black Widow (Claire Voyant) / Magik) to punish his Buffs."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Ghost Rider",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Superiority - Paragon",
+             "Set in Stone",
+             "Spite",
+             "Foresight",
+             "Hale and Hearty"
+            ],
+            "primaryChamp": "Human Torch",
+            "backupChamp": "Void",
+            "notes": "Human Torch pre-fight melts him; any Science Petrify attacker (Void, Mister Negative, Yellowjacket) easily reverses regen and Spite."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "King Groot",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Superiority - Paragon",
+             "Set in Stone",
+             "Spite",
+             "Foresight",
+             "Hale and Hearty"
+            ],
+            "primaryChamp": "Black Widow (Claire Voyant)",
+            "backupChamp": "Mordo",
+            "notes": "Tanky fight; use Mystic class advantage (Black Widow (Claire Voyant), Longshot, or Mordo SP2 at 7-8 Furies) and backdraft intercept to stack Petrifies."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Yondu",
+            "classes": "Tech",
+            "pathNodes": [
+             "Superiority - Paragon",
+             "Set in Stone",
+             "Spite",
+             "Foresight",
+             "Hale and Hearty"
+            ],
+            "primaryChamp": "Hercules",
+            "backupChamp": "Hyperion",
+            "notes": "Bring Cosmic class advantage (Hercules, Hyperion, Hulkling, Gorr, Cosmic Ghost Rider) and intercept to stack Petrifies and reverse Spite/Regen."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Dragon Man",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Superiority - Paragon",
+             "Set in Stone",
+             "Spite",
+             "Foresight",
+             "Hale and Hearty"
+            ],
+            "primaryChamp": "Mister Fantastic",
+            "backupChamp": "Void",
+            "notes": "Petrify is essential to control both Spite and Dragon Man's passive Power Gain; refresh debuffs with Heavy attacks in the corner (Void, She-Hulk, Anti-Venom, Yellowjacket also work)."
+           }
+          ]
+         }
+        ]
+       }
       },
       {
        "id": "8-1-6",
@@ -1608,35 +3435,204 @@
            "name": "Target Acquired",
            "hpRange": "100% to 81%",
            "mechanics": "100% Evade on Medium combo enders for the rest of the fight. Traps arm 1.50s after SP1.",
-           "strategy": "End combos with Lights. Bait SP1, wait 1.50s, push or knock her into the Trap to strip Corrupted Armor."
+           "strategy": "Push her to SP1, wait 1.5 seconds for the Trap to arm, Parry-Heavy or strike her back into the Trap, and burst her down to 80%."
           },
           {
            "phase": 2,
            "name": "Commence Operation",
            "hpRange": "80% to 41%",
            "mechanics": "No longer vulnerable to Traps from normal hits (must knock down with Heavy/Special). Traps arm 3.50s after SP2.",
-           "strategy": "Bait SP2, wait 3.50s, knock her down with Heavy or Special into the Trap."
+           "strategy": "Push her to SP2, wait 3.5 seconds for the Trap to arm, then Parry-Heavy or fire a long-reach Special to knock her into the Trap and deal heavy damage."
           },
           {
            "phase": 3,
            "name": "Agent Provocateur",
            "hpRange": "40% to 6%",
            "mechanics": "Traps arm 5.50s after SP1.",
-           "strategy": "Bait SP1, stall 5.50s, knock her down into the Trap."
+           "strategy": "Bait SP1, wait the full 5.5 seconds for the Trap to arm (Parry to control spacing without crossing the Trap), then knock her into it with a Heavy or Special while banking persistent Prowess Passives for Phase 4."
           },
           {
            "phase": 4,
            "name": "Final Objective",
            "hpRange": "5% and Below",
            "mechanics": "100% Evade on Heavy Attacks even while Stunned. Traps arm 7.50s after SP2. Corrupted Armor cannot be removed by Traps; each hit of a Special consumes a Prowess to remove 10% damage reduction.",
-           "strategy": "Stop throwing Heavies. Knock her onto an SP2 Trap with a Special to stack Prowess, then finish with a multi-hit Special."
+           "strategy": "Stop using Heavy attacks. Use multi-hit Specials while holding 10+ Prowess (either banked persistent Prowess from Phases 1-3 or native Mutant Prowess from Apocalypse/Magneto/Kitty Pryde) to strip her Corrupted Armor to 0% and finish the final 5%."
           }
          ],
          "suicideFriendly": false,
          "suicideNotes": "Punishes passive Recoil play because Special management breaks Root and cracks Phase 4 Armor; Mutant class has Class Bonus.",
-         "chapterBoss": true
+         "chapterBoss": true,
+         "bossNodes": [
+          {
+           "name": "Corrupted Armor",
+           "effect": "Always active, reducing damage from all sources by 85% (unaffected by True Strike/True Damage). Removed for 15s when Scytalis triggers her own Trap, during which she takes +600% damage, gains no power when struck, and the attacker gains +50% Combat Power Rate. Taking >5% Max HP from a single damage source makes the cooldown expire 100% faster."
+          },
+          {
+           "name": "Widow's Bite - Counter-Attack Evade",
+           "effect": "100% chance to Evade Medium Combo Enders, firing two energy blasts (cannot Miss; Stun Immune during Evade). Blocking the final blast grants 38% of a Bar of Power to the attacker; getting hit grants 38% of a Bar to Scytalis."
+          },
+          {
+           "name": "Widow's Ambush",
+           "effect": "Sets a 20s Trap at her feet after Specials (which Special and arm time vary by Phase). Stepping on it Roots the attacker for 4.5s and grants Scytalis 4.5s Unblockable (escaped by throwing a Special, granting an indefinite +10% Prowess). Pushing Scytalis into her own armed Trap Stuns her for 7s, removes Corrupted Armor for 15s, and grants an indefinite persistent +10% Prowess Passive."
+          },
+          {
+           "name": "Special Attack 1 / 2 / 3",
+           "effect": "SP1 inflicts 12s Sabotage (-70% DAA, 1255.8 Direct Damage on failed defensive abilities). SP2 grants 18s Precision (+8600) and Cruelty (+1689.29). SP3 is an instant unpreventable K.O."
+          }
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Apocalypse",
+           "why": "Consensus top counter; Mutant class advantage, Prowess for Phase 4, and clean Specials to knock her into Traps."
+          },
+          {
+           "champion": "Magneto",
+           "why": "Builds massive Prowess easily for Phase 4 and bursts her down with SP2 while she is trapped."
+          },
+          {
+           "champion": "King Groot",
+           "why": "Shrugs off SP1 Sabotage debuffs and is extremely tanky/sustainable."
+          },
+          {
+           "champion": "Abomination (Immortal)",
+           "why": "Long-reach SP1 knocks her into Traps effortlessly across Phases 2-3."
+          },
+          {
+           "champion": "Kitty Pryde",
+           "why": "Native Prowess makes Phase 4 trivial and Phasing gives safety."
+          },
+          {
+           "champion": "Hercules",
+           "why": "High burst damage during 15s Corrupted Armor downtime."
+          },
+          {
+           "champion": "Hit-Monkey"
+          }
+         ],
+         "weakness": "Prowess-generating Mutants (Apocalypse, Magneto, Kitty Pryde), debuff-shrugging tanks (King Groot), and long-reach Specials (Abomination (Immortal))."
         }
-       ]
+       ],
+       "difficulty": {
+        "score": 4,
+        "label": "Very Hard",
+        "why": "Culminates in the 4-phase Chapter Boss Black Widow (Scytalis), whose Trap-pushing mechanics, Medium-ender Counter-Attack Evade, and Phase 4 Prowess check require strict pattern execution—though Mutant Caltrops clears the Easy Path rapidly."
+       },
+       "keyNotes": "Finale of Chapter 8.1 featuring the custom 4-phase Chapter Boss Black Widow (Scytalis). The Easy Path (Seeing Red + Caltrops + Acclimation) lets Bleed-immune Mutants like Colossus, Iceman, and ramped Apocalypse dash back 10 times at fight start for 10 permanent +35% Fury buffs, and doubles as an ideal Mutant team for Scytalis's Prowess-based Phase 4.",
+       "standard": {
+        "teams": "Easy completion: Mutant Caltrops team (Colossus + Omega Red, Apocalypse + Cable, Archangel, or Magneto/Kitty Pryde) that handles both Path 1 and Black Widow (Scytalis).",
+        "strategy": "Dash back 10 times with Bleed-immune Mutants on Path 1 to stack Seeing Red Furies, then use Apocalypse/Magneto on Scytalis—pushing her into SP1 Traps (Phases 1 & 3) and SP2 Traps (Phases 2) before burning Phase 4 with Prowess-fueled Specials."
+       },
+       "rewards": {
+        "completion": [
+         "10x Tier 5 Class ISO-8",
+         "15x Tier 6 Class ISO-8"
+        ],
+        "exploration": [
+         "10x Tier 5 Class ISO-8",
+         "15x Tier 6 Class ISO-8"
+        ]
+       },
+       "pathGuide": {
+        "recommendedTeam": "Easy Path (Seeing Red / Caltrops): Colossus (with Omega Red synergy), Apocalypse + Cable, Omega Red, Archangel, Iceman, Magneto (House of X), Storm (Pyramid X), Bishop. Boss (Scytalis): Apocalypse, Magneto, King Groot, Abomination (Immortal), Kitty Pryde, Colossus, Hercules, Hit-Monkey.",
+        "globalNotes": "Pulling Rank - 6-Stars, Adrenaline Rush, Hold the Line. Includes Choice Nodes before Black Widow (Scytalis). Note that different paths in 8-1-6 add path-linked modifiers to Scytalis.",
+        "paths": [
+         {
+          "name": "Path 1 (Easy — Seeing Red / Caltrops / Acclimation)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Punisher",
+            "classes": "Skill",
+            "pathNodes": [
+             "Seeing Red",
+             "Caltrops",
+             "Acclimation",
+             "Escalation",
+             "Coolant Leak"
+            ],
+            "primaryChamp": "Colossus",
+            "backupChamp": "Iceman",
+            "notes": "Dash back 10 times at the start with a Bleed-immune Mutant (Colossus/Iceman/Apocalypse) to deny Caltrops Bleed and stack 10 Furies (+35% attack each); bait SP1 for less block damage."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Spider-Man 2099",
+            "classes": "Science",
+            "pathNodes": [
+             "Seeing Red",
+             "Caltrops",
+             "Acclimation",
+             "Escalation",
+             "Coolant Leak"
+            ],
+            "primaryChamp": "Cable",
+            "backupChamp": "Colossus",
+            "notes": "Cable triggers Degeneration on the defender whenever he is inflicted with Bleed—dashing back into Caltrops melts Spider-Man 2099 rapidly."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Mole Man",
+            "classes": "Skill",
+            "pathNodes": [
+             "Seeing Red",
+             "Caltrops",
+             "Acclimation",
+             "Escalation",
+             "Coolant Leak"
+            ],
+            "primaryChamp": "Omega Red",
+            "backupChamp": "Apocalypse",
+            "notes": "Caltrops Bleed activates Omega Red's Death Field; at 8-10 Death Spores Mole Man cannot purify Stuns. Passive-Stun Mutants (Apocalypse, Bishop, Storm (Pyramid X), Magneto (House of X)) also cruise."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "America Chavez",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Seeing Red",
+             "Caltrops",
+             "Acclimation",
+             "Escalation",
+             "Coolant Leak"
+            ],
+            "primaryChamp": "Archangel",
+            "backupChamp": "Colossus",
+            "notes": "Keep her to SP1 (avoid Unblockable SP2) and let all 3 hits of her Heavy finish before punishing so you do not trigger return damage."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Jabari Panther",
+            "classes": "Skill",
+            "pathNodes": [
+             "Seeing Red",
+             "Caltrops",
+             "Acclimation",
+             "Escalation",
+             "Coolant Leak"
+            ],
+            "primaryChamp": "Colossus",
+            "backupChamp": "Apocalypse",
+            "notes": "Hardest fight on the path; dash back with a Bleed-immune Mutant to stack Seeing Red Furies and re-parry around her Cleanse."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Magneto (House of X)",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Seeing Red",
+             "Caltrops",
+             "Acclimation",
+             "Escalation",
+             "Coolant Leak"
+            ],
+            "primaryChamp": "Apocalypse",
+            "backupChamp": "Colossus",
+            "notes": "Avoid #Metal attackers like Cable (Magnetism reduces Ability Accuracy); use non-Metal Mutants (Apocalypse, Old Man Logan) or Armor Break-immune Colossus."
+           }
+          ]
+         }
+        ]
+       }
       }
      ]
     },
@@ -2772,7 +4768,7 @@
          "recommendedCounters": [
           {
            "champion": "Ironheart",
-           "why": "Top MCOC NOOB pick; melts Storm (Pyramid X) without relying on Shock."
+           "why": "Melts Storm (Pyramid X) without relying on Shock."
           },
           {
            "champion": "Iron Man",
@@ -2813,7 +4809,7 @@
          "recommendedCounters": [
           {
            "champion": "Hercules",
-           "why": "Featured MCOC NOOB counter; brute-forces Silver Centurion quickly."
+           "why": "Brute-forces Silver Centurion quickly."
           },
           {
            "champion": "Cosmic Ghost Rider",
@@ -3220,7 +5216,7 @@
          "recommendedCounters": [
           {
            "champion": "Kate Bishop",
-           "why": "MCOC NOOB completion pick; melts him cleanly with SP1 Coldsnaps."
+           "why": "Melts him cleanly with SP1 Coldsnaps."
           },
           {
            "champion": "Kingpin",
@@ -3283,7 +5279,7 @@
           },
           {
            "champion": "Symbiote Supreme",
-           "why": "MCOC NOOB pick; Staggers and Bleeds melt Cosmic Buffs."
+           "why": "Staggers and Bleeds melt Cosmic Buffs."
           },
           {
            "champion": "Sorcerer Supreme",
@@ -3318,7 +5314,7 @@
        "difficulty": {
         "score": 4,
         "label": "Very Hard",
-        "why": "Path 1 (Go for the Throat) is easy, but Path 2 (Can't Touch This + Obstinate Charge + Shadow Boxing) is rated by MCOC NOOB as the worst/most frustrating path in all of 9.1."
+        "why": "Path 1 (Go for the Throat) is easy, but Path 2 (Can't Touch This + Obstinate Charge + Shadow Boxing) is rated as the worst/most frustrating path in all of 9.1."
        },
        "keyNotes": "Contains one of the easiest completion lanes in 9.1 (Path 1 Skill Striker Armor Break) alongside the most notorious exploration lane (Path 2 Can't Touch This with 50% Evade and Obstinate Charge). Galan and The Overseer are straightforward bosses with proper class counters.",
        "standard": {
@@ -3538,7 +5534,7 @@
          "recommendedCounters": [
           {
            "champion": "Symbiote Supreme",
-           "why": "MCOC NOOB counter: intercept before SP3 to drop Occult immunity, Nullify all buffs for huge burst, and apply Bleed to stop Unstoppable."
+           "why": "Intercept before SP3 to drop Occult immunity, Nullify all buffs for huge burst, and apply Bleed to stop Unstoppable."
           },
           {
            "champion": "Sorcerer Supreme",
@@ -3879,8 +5875,7 @@
            "champion": "Baron Zemo"
           },
           {
-           "champion": "Kate Bishop",
-           "why": "MCOC NOOB Path 2 boss counter."
+           "champion": "Kate Bishop"
           },
           {
            "champion": "Nick Fury"
@@ -3914,7 +5909,7 @@
          "recommendedCounters": [
           {
            "champion": "Hyperion",
-           "why": "MCOC NOOB pick; passive power gain guarantees a Special is always ready after Heavy knockdowns."
+           "why": "Passive power gain guarantees a Special is always ready after Heavy knockdowns."
           },
           {
            "champion": "Hercules",
@@ -4280,7 +6275,7 @@
          "recommendedCounters": [
           {
            "champion": "Lady Deathstrike",
-           "why": "MCOC NOOB Easy Path pick; Ruptures, Armor Up (reduces Celestial Blight), and Heal Block triggers stack self-Poisons effortlessly for Backfire."
+           "why": "Easy Path pick; Ruptures, Armor Up (reduces Celestial Blight), and Heal Block triggers stack self-Poisons effortlessly for Backfire."
           },
           {
            "champion": "Ironheart",
@@ -4292,7 +6287,7 @@
           },
           {
            "champion": "Guillotine 2099",
-           "why": "MCOC NOOB Path 2 boss pick; Armor Up + Poison/Bleed Immunity + ramped damage."
+           "why": "Armor Up + Poison/Bleed Immunity + ramped damage."
           },
           {
            "champion": "Onslaught",
