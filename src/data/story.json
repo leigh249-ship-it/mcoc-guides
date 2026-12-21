@@ -8175,9 +8175,63 @@
         "strategy": "Take the Ægon Power Shield lane with Hercules/Apocalypse or Venompool lane with Doom, then defeat Scarlet Witch with Human Torch or Hercules."
        },
        "pathGuide": {
-        "recommendedTeam": "Doctor Doom, Hercules, Scorpion, Kingpin (Hood synergy), Human Torch, Valkyrie, Magneto",
-        "globalNotes": "Pulling Rank - 6-Stars, Adrenaline Rush, Hold the Line, plus Weapon/Disarm/Unarmed/Capture nodes.",
-        "paths": []
+        "recommendedTeam": "Hercules, Captain America (Infinity War), Cosmic Ghost Rider, Galan",
+        "globalNotes": "Adrenaline Rush, Hold the Line, and Pulling Rank (6-Stars) are active across the quest, with Choice Nodes before the boss. On this lane, a Disorient passive disrupts standard Parry timing on Warlock, rewarding intercept-heavy Cosmic burst.",
+        "paths": [
+         {
+          "name": "Easy Path (Warlock Path)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Warlock",
+            "classes": "Tech",
+            "primaryChamp": "Hercules",
+            "backupChamp": "Cosmic Ghost Rider",
+            "notes": "A Disorient passive prevents reliable Parry stuns, so rely on intercepts and re-parrying. Watch Warlock's Infection charges to avoid unexpected Power Drain."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Storm",
+            "classes": "Mutant",
+            "primaryChamp": "Hercules",
+            "backupChamp": "Galan",
+            "notes": "Bait her SP1 cleanly to avoid taking Prowess-boosted Shock and Special damage. Once ramped, aggressive intercepts end the fight quickly."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Omega Sentinel",
+            "classes": "Tech",
+            "primaryChamp": "Hercules",
+            "backupChamp": "Cosmic Ghost Rider",
+            "notes": "Control her Armor Up and Incinerate/Plasma pressure by baiting SP1 and pushing high Cosmic burst. Avoid letting her Auto-Block disrupt your combo timing."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Thor (Ragnarok)",
+            "classes": "Skill",
+            "primaryChamp": "Hercules",
+            "backupChamp": "Galan",
+            "notes": "Track his hit counter to avoid eating sudden Boon of the Gods Power Gain into SP3. Bait his Specials early and finish him during burst windows."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Stryfe",
+            "classes": "Mutant",
+            "primaryChamp": "Hercules",
+            "backupChamp": "Cosmic Ghost Rider",
+            "notes": "Account for Stryfe's Cloak and Miss triggers after landing Medium hits or Specials. Hercules' True Sense bypasses Miss cleanly once active."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Darkhawk",
+            "classes": "Tech",
+            "primaryChamp": "Hercules",
+            "backupChamp": "Galan",
+            "notes": "Manage his Shield Mode Auto-Block and Null Mode aggression after Specials. Keep him on SP1 or use True Sense to punch straight through Auto-Block."
+           }
+          ]
+         }
+        ]
        }
       },
       {
@@ -8242,9 +8296,61 @@
         "strategy": "Use Ronan/Rintrah on the Hela lane and finish Deadpool (X-Force) with Warlock or Domino with Guardian/Nimrod."
        },
        "pathGuide": {
-        "recommendedTeam": "Ronan (awakened), Rintrah, Scorpion, Warlock, Guardian, Omega Sentinel, Nimrod",
-        "globalNotes": "Pulling Rank - 6-Stars, Adrenaline Rush, Hold the Line, plus Weapon/Disarm/Unarmed/Capture nodes.",
-        "paths": []
+        "recommendedTeam": "Ronan, Rintrah, Warlock, Guardian",
+        "globalNotes": "Adrenaline Rush, Hold the Line, and Pulling Rank (6-Stars) are active. Nullifying defender buffs grants the attacker Fury buffs, allowing awakened Ronan to stun-lock most of the lane while Rintrah handles Nova and Ironheart.",
+        "paths": [
+         {
+          "name": "Easy Path (Hela Nullify-for-Fury Path)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Hela",
+            "classes": "Cosmic",
+            "primaryChamp": "Ronan",
+            "backupChamp": "Rintrah",
+            "notes": "Hela's frequent Fury and Physical Resistance buffs let awakened Ronan chain infinite SP1 stuns. Watch her indestructible cheat-death trigger at 1% health before finishing."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Gambit",
+            "classes": "Mutant",
+            "primaryChamp": "Ronan",
+            "backupChamp": "Rintrah",
+            "notes": "Control his Prowess buffs with Mystic Nullify or lock him down with Ronan's SP1 loop. Avoid letting him convert large Kinetic stacks into a lethal Special."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Green Goblin",
+            "classes": "Tech",
+            "primaryChamp": "Ronan",
+            "backupChamp": "Rintrah",
+            "notes": "Bait SP1 to dodge his laser cleanly while keeping his Cunning and Madness stacks under control. Ronan's stun-lock shuts down his power and regeneration triggers."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Nova",
+            "classes": "Cosmic",
+            "primaryChamp": "Rintrah",
+            "notes": "Nova's Auto-Block makes Ronan risky here, so swap to Rintrah to Neutralize his Fury buffs and burst him down. Watch his medium-dash Unblockable bursts."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Ironheart",
+            "classes": "Tech",
+            "primaryChamp": "Rintrah",
+            "notes": "Ironheart replaced Red Skull on this lane so the Nullify-for-Fury mechanic stays active. Manage her Armor Ups and Tracking debuffs with Mystic control."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Super-Skrull",
+            "classes": "Cosmic",
+            "primaryChamp": "Ronan",
+            "backupChamp": "Rintrah",
+            "notes": "His heavy Cosmic buff stacking feeds both Ronan's SP1 stun-lock and Mystic Nullify Fury triggers. Watch for his Falter if you let buffs pile up uncontrolled."
+           }
+          ]
+         }
+        ]
        }
       },
       {
@@ -8309,9 +8415,63 @@
         "strategy": "Clear the Sentry Bleed Vulnerability lane with Nick Fury or Mole Man, then take Joe Fixit with Falcon/Mole Man or Ronan with Odin."
        },
        "pathGuide": {
-        "recommendedTeam": "Nick Fury, Mole Man, Archangel, Galan, Nimrod, Falcon, Odin, Silk",
-        "globalNotes": "Pulling Rank - 6-Stars, Adrenaline Rush, Hold the Line, plus Weapon/Disarm/Unarmed/Capture nodes.",
-        "paths": []
+        "recommendedTeam": "Nick Fury, Mole Man, Archangel, Quicksilver, Hit-Monkey",
+        "globalNotes": "Adrenaline Rush, Hold the Line, and Pulling Rank (6-Stars) are active. This lane pairs Bleed Vulnerability with Unstoppable and Unblockable triggers, favoring high-tempo Bleed attackers.",
+        "paths": [
+         {
+          "name": "Easy Path (Sentry Bleed Vulnerability Path)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Sentry",
+            "classes": "Science",
+            "primaryChamp": "Nick Fury",
+            "backupChamp": "Mole Man",
+            "notes": "Exploit Bleed Vulnerability with fast light-ending Bleed combos to melt his health pool. Watch for lane Unstoppable and Unblockable windows."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Yellowjacket",
+            "classes": "Science",
+            "primaryChamp": "Nick Fury",
+            "backupChamp": "Mole Man",
+            "notes": "Avoid throwing Specials while Power Sting is active on you. Maintain constant Bleed uptime to end the fight quickly."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Sorcerer Supreme",
+            "classes": "Mystic",
+            "primaryChamp": "Nick Fury",
+            "backupChamp": "Hit-Monkey",
+            "notes": "Keep Bleeds stacked through her Blessing cycle and avoid taking blocked hits during her Armor/Regeneration phases. Bait SP1 for clean openings."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Odin",
+            "classes": "Cosmic",
+            "primaryChamp": "Mole Man",
+            "backupChamp": "Nick Fury",
+            "notes": "Watch for Odin's Auto-Block and True Strike bursts while pushing Bleeds. Mole Man's True Accuracy bypasses his Auto-Block safely."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Longshot",
+            "classes": "Mystic",
+            "primaryChamp": "Nick Fury",
+            "backupChamp": "Mole Man",
+            "notes": "Avoid buff-heavy attackers that feed Longshot's Karma and Fate Seal Incinerate burst. Clean Bleed combos melt him safely."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Human Torch",
+            "classes": "Science",
+            "primaryChamp": "Nick Fury",
+            "backupChamp": "Mole Man",
+            "notes": "Avoid Mystic attackers and energy-based debuffs that fuel his Temperature and Smolder. Skill Bleed attackers clear him rapidly."
+           }
+          ]
+         }
+        ]
        }
       },
       {
@@ -8384,9 +8544,51 @@
         "strategy": "Take the 6-Star Shard lane with Titania, then solo Morningstar using Warlock or Omega Sentinel."
        },
        "pathGuide": {
-        "recommendedTeam": "Titania, Captain America (Infinity War), Warlock, Magneto, Omega Sentinel, Falcon, Shang-Chi",
-        "globalNotes": "Pulling Rank - 6-Stars, Adrenaline Rush, Hold the Line, plus Weapon/Disarm/Unarmed/Capture nodes.",
-        "paths": []
+        "recommendedTeam": "Falcon, Shang-Chi, Warlock, Omega Sentinel",
+        "globalNotes": "Adrenaline Rush, Hold the Line, and Pulling Rank (6-Stars) are active, with Choice Nodes before the boss. Bring counters for Tech Armor, Coldsnap, and Reflective Armor across this six-fight lane.",
+        "paths": [
+         {
+          "name": "Easy Path (Civil Warrior Path)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Civil Warrior",
+            "classes": "Tech",
+            "notes": "Manage his Armor Up stacks and Heal Block pressure from Specials. Bait SP1 to keep the fight pace predictable."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Beast",
+            "classes": "Mutant",
+            "notes": "Bait his easy-to-evade SP1 to avoid Acrobat/Freestyle pressure and push steady combos."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Guardian",
+            "classes": "Tech",
+            "notes": "Account for his high Armor, Auto-Block on Specials, and Shock resistance. Bait SP1 cleanly to prevent massive SP2 Shock bursts."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Iceman",
+            "classes": "Mutant",
+            "notes": "Prepare for opening Coldsnap damage and Ice Armor that caps single-hit damage. Break Ice Armor early and bait SP1."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Hulkbuster",
+            "classes": "Tech",
+            "notes": "Avoid getting cornered against his SP2, which breaks block and inflicts heavy Shock. Bait SP1 and punish cleanly."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Black Panther (Civil War)",
+            "classes": "Skill",
+            "notes": "Never Parry him while Reflective Armor is active or your Stun will bounce back onto you. Rely on intercepts and Special punishes."
+           }
+          ]
+         }
+        ]
        }
       },
       {
@@ -8452,9 +8654,51 @@
         "strategy": "If taking Sersi, swap in a Neutralize or Stagger Mystic (Kushala, Wiccan, Tigra, Rintrah, or Doom) at the Choice Node and keep buffs shut down from the opening exchange."
        },
        "pathGuide": {
-        "recommendedTeam": "Kushala, Wiccan, Tigra, Rintrah, Doctor Doom",
-        "globalNotes": "Pulling Rank - 6-Stars, Adrenaline Rush, Hold the Line, plus Weapon/Disarm/Unarmed/Capture nodes.",
-        "paths": []
+        "recommendedTeam": "Kushala, Wiccan, Doctor Doom, Nimrod",
+        "globalNotes": "Adrenaline Rush, Hold the Line, and Pulling Rank (6-Stars) are active, with Choice Nodes before the boss. This Cosmic-favored War Machine lane features Tech, Mutant, and Skill defenders with Coldsnap, block Bleed, and Reverberation hazards.",
+        "paths": [
+         {
+          "name": "Easy Path (War Machine Cosmic Anti-Error Path)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "War Machine",
+            "classes": "Tech",
+            "notes": "Watch for his heavy Armor Up stacks and multi-hit SP1 chip damage. Bait SP2 if you prefer dodging clean beams over blocking SP1."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Iceman",
+            "classes": "Mutant",
+            "notes": "Bring Coldsnap immunity or enough health to absorb the opening Coldsnap, then shatter his Ice Armor early."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Yondu",
+            "classes": "Tech",
+            "notes": "Avoid blocking his Yaka Arrow attacks since they inflict Bleed through block. Dex his Specials and counter aggressively."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Killmonger",
+            "classes": "Skill",
+            "notes": "Respect his Reverberation shield after SP1 and his Indestructible charges after SP2. Use Armor Break or wait out Reverberation before unloading combos."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Punisher 2099",
+            "classes": "Tech",
+            "notes": "Track his Battery meter to avoid Overdrive Power Drain and Heal Block locking down your rotation."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Emma Frost",
+            "classes": "Mutant",
+            "notes": "Keep her out of Diamond Form with Armor Break or manage your power bar carefully, and account for Reverse Controls on her SP1 and SP2."
+           }
+          ]
+         }
+        ]
        }
       },
       {
@@ -8588,9 +8832,63 @@
         "strategy": "Stay close or Purify debuffs to build 3 Volatility Charges, Special into the Radiation Blast for Removal Charges, alternate SP1/SP2, and parry-reflect blasts in Phases 2–4."
        },
        "pathGuide": {
-        "recommendedTeam": "Shang-Chi, Kingpin, Chee'ilth, Baron Zemo, Ægon, Nick Fury, Human Torch, Mole Man, Hercules",
-        "globalNotes": "Pulling Rank - 6-Stars, Adrenaline Rush, Hold the Line, plus pre-boss Choice Nodes to swap in Skill Purify counters for Bahamet.",
-        "paths": []
+        "recommendedTeam": "Kingpin, Shang-Chi, Baron Zemo, Ant-Man (Future), Hercules, Cosmic Ghost Rider",
+        "globalNotes": "Adrenaline Rush, Hold the Line, and Pulling Rank (6-Stars) are active, with Choice Nodes before Hulk (Bahamet). The Sentry lane is the most neutral completion path without heavy trap nodes, letting you preserve health for Bahamet.",
+        "paths": [
+         {
+          "name": "Easy Path (Sentry Path)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Sentry",
+            "classes": "Science",
+            "primaryChamp": "Kingpin",
+            "backupChamp": "Shang-Chi",
+            "notes": "Straightforward opener to build momentum and test your Skill Bahamet counters. Bait his SP1 cleanly and finish fast."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Thor (Jane Foster)",
+            "classes": "Mystic",
+            "primaryChamp": "Kingpin",
+            "backupChamp": "Shang-Chi",
+            "notes": "Manage her Stun and Shock interactions by shrugging debuffs with Kingpin or Shang-Chi's Cleanse. Bait SP1 to stay safe."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Invisible Woman",
+            "classes": "Science",
+            "primaryChamp": "Kingpin",
+            "backupChamp": "Shang-Chi",
+            "notes": "Avoid triggering her Invisibility Miss by timing combos carefully or waiting out her cloak. Break her Force Field cleanly with steady pressure."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Venom the Duck",
+            "classes": "Cosmic",
+            "primaryChamp": "Kingpin",
+            "backupChamp": "Shang-Chi",
+            "notes": "Watch for his random RNA buffs and push him to SP1 so you do not get caught by SP2 Toxic Armor bursts."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Titania",
+            "classes": "Science",
+            "primaryChamp": "Kingpin",
+            "backupChamp": "Shang-Chi",
+            "notes": "Respect her Haymaker Unstoppable and Unblockable window by creating space whenever it triggers. Punish cleanly once Haymaker expires."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Tigra",
+            "classes": "Mystic",
+            "primaryChamp": "Kingpin",
+            "backupChamp": "Shang-Chi",
+            "notes": "Maintain spacing around her Neutralize and long-reach SP1 and SP2 animations. Avoid dashing blindly into her Heavy Miss."
+           }
+          ]
+         }
+        ]
        }
       }
      ]
@@ -9026,9 +9324,93 @@
         "strategy": "Take the Doctor Octopus lane with Hercules/CGR, then solo Knull or Venompool with Absorbing Man (or Anti-Venom with Nick Fury/Zemo)."
        },
        "pathGuide": {
-        "recommendedTeam": "Hercules (Cap IW synergy), Cosmic Ghost Rider, Absorbing Man, Doctor Doom, Nick Fury, Baron Zemo, Bishop",
-        "globalNotes": "Adrenaline Rush, Hold the Line, Pulling Rank (6-Star & 7-Star), Free Spirited - 4.",
-        "paths": []
+        "recommendedTeam": "Bishop, Storm, Toad, Kitty Pryde, Captain Britain, Absorbing Man",
+        "globalNotes": "Adamant Axiom locks node Ability Accuracy and Free Spirited - 4 boosts Spirit Gain Rate by 200%. Whenever a Mutant's Parry Stun is Purified, Cleansed, or prevented, Stunning Performance - 1 inflicts a passive Stun instead, letting Prowess Mutants dominate the lane.",
+        "paths": [
+         {
+          "name": "Easy Path (Kingpin / Stunning Performance Path)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Kingpin",
+            "classes": "Skill",
+            "pathNodes": [
+             "Adamant Axiom",
+             "Stunning Performance - 1",
+             "Free Spirited - 4"
+            ],
+            "primaryChamp": "Bishop",
+            "backupChamp": "Toad",
+            "notes": "Let Kingpin purify your Mutant Parry to trigger Stunning Performance - 1 passive stuns. Build Prowess and nuke him with SP2."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Ghost Rider",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Adamant Axiom",
+             "Stunning Performance - 1",
+             "Free Spirited - 4"
+            ],
+            "primaryChamp": "Storm",
+            "backupChamp": "Kitty Pryde",
+            "notes": "Play a clean Mutant Prowess rotation using passive stun openings to land massive Specials. Bait SP1 to avoid Bleed/Fate Seal chip."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Black Widow",
+            "classes": "Skill",
+            "pathNodes": [
+             "Adamant Axiom",
+             "Stunning Performance - 1",
+             "Free Spirited - 4"
+            ],
+            "primaryChamp": "Bishop",
+            "backupChamp": "Toad",
+            "notes": "Her Defensive Ability Accuracy reduction feeds Stunning Performance - 1 passive stuns on failed Parries. Punish with Prowess-boosted SP2 bursts."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Red Hulk",
+            "classes": "Science",
+            "pathNodes": [
+             "Adamant Axiom",
+             "Stunning Performance - 1",
+             "Free Spirited - 4"
+            ],
+            "primaryChamp": "Kitty Pryde",
+            "backupChamp": "Storm",
+            "notes": "Avoid relying on Incinerate-heavy attackers like Bishop here since Heat Charges fuel Red Hulk. Kitty Pryde phases safely and bursts him down."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Korg",
+            "classes": "Skill",
+            "pathNodes": [
+             "Adamant Axiom",
+             "Stunning Performance - 1",
+             "Free Spirited - 4"
+            ],
+            "primaryChamp": "Storm",
+            "backupChamp": "Toad",
+            "notes": "Use light-ending combos or non-contact Specials to bypass Korg's Rock Shield thorns damage. Leverage passive stuns from purify triggers for clean openings."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Human Torch",
+            "classes": "Science",
+            "pathNodes": [
+             "Adamant Axiom",
+             "Stunning Performance - 1",
+             "Free Spirited - 4"
+            ],
+            "primaryChamp": "Kitty Pryde",
+            "backupChamp": "Bishop",
+            "notes": "Avoid feeding his Smolder and Temperature with constant energy hits. Kitty Pryde's phasing minimizes Incinerate chip while setting up high-damage Specials."
+           }
+          ]
+         }
+        ]
        }
       },
       {
@@ -9288,9 +9670,111 @@
         "strategy": "Take the Doctor Doom lane with CGR/Hulk or Sersi lane with Doom, then solo Bishop (Infamous Iron Man/Omega Sentinel), Quicksilver (Nick Fury/Kingpin), or Havok (Colossus)."
        },
        "pathGuide": {
-        "recommendedTeam": "Cosmic Ghost Rider, Hulk, Doctor Doom, Infamous Iron Man, Omega Sentinel, Colossus, Nick Fury, Kingpin",
-        "globalNotes": "Adrenaline Rush, Hold the Line, Pulling Rank (6-Star & 7-Star), Free Spirited - 4.",
-        "paths": []
+        "recommendedTeam": "Cosmic Ghost Rider, Photon, Doctor Doom, Omega Sentinel, Infamous Iron Man",
+        "globalNotes": "Defenders carry WEAPON - Sentinel Nanites (Specials inflict Heal Block and 200% Physical Vulnerability), Empyreal Defiance (blocks Nullify/Neutralize/Stagger), and Hale and Hearty - 1 (3% Regen on your Power Bar gain, cleared by Heavy). Stun to disarm for 20s so Striker hits deal 2,000% bonus Direct Damage, and dodge a Special while disarmed to capture the weapon.",
+        "paths": [
+         {
+          "name": "Easy Path (Scarlet Witch (Sigil) / WEAPON - Sentinel Nanites Path)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Scarlet Witch (Sigil)",
+            "classes": "Mystic",
+            "pathNodes": [
+             "WEAPON - Sentinel Nanites",
+             "DISARM - Stun",
+             "DISARMED - Striker",
+             "CAPTURE - Special Dodge",
+             "Hale and Hearty - 1",
+             "Empyreal Defiance"
+            ],
+            "primaryChamp": "Photon",
+            "backupChamp": "Cosmic Ghost Rider",
+            "notes": "Push her to SP1 to dex cleanly and capture the weapon while avoiding her SP2. Parry to disarm and abuse Striker Direct Damage bursts since Empyreal Defiance blocks Nullify."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Cull Obsidian",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "WEAPON - Sentinel Nanites",
+             "DISARM - Stun",
+             "DISARMED - Striker",
+             "CAPTURE - Special Dodge",
+             "Hale and Hearty - 1",
+             "Empyreal Defiance"
+            ],
+            "primaryChamp": "Doctor Doom",
+            "backupChamp": "Cosmic Ghost Rider",
+            "notes": "Parry to disarm for 20s and use Heavy knockdowns to wipe out Hale and Hearty - 1 regeneration. Chain Striker hits during the disarm window for massive Direct Damage."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Sentinel",
+            "classes": "Tech",
+            "pathNodes": [
+             "WEAPON - Sentinel Nanites",
+             "DISARM - Stun",
+             "DISARMED - Striker",
+             "CAPTURE - Special Dodge",
+             "Hale and Hearty - 1",
+             "Empyreal Defiance"
+            ],
+            "primaryChamp": "Cosmic Ghost Rider",
+            "backupChamp": "Omega Sentinel",
+            "notes": "Rely on DISARM - Stun into DISARMED - Striker Direct Damage bursts to cut through his updated defensive kit. Knock him down with Heavies to clear Hale and Hearty - 1 regen."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Purgatory",
+            "classes": "Mystic",
+            "pathNodes": [
+             "WEAPON - Sentinel Nanites",
+             "DISARM - Stun",
+             "DISARMED - Striker",
+             "CAPTURE - Special Dodge",
+             "Hale and Hearty - 1",
+             "Empyreal Defiance"
+            ],
+            "primaryChamp": "Cosmic Ghost Rider",
+            "backupChamp": "Photon",
+            "notes": "Parry-stun to disarm and unleash Striker bursts immediately. Avoid taking blocked Special hits while WEAPON - Sentinel Nanites Heal Block and Physical Vulnerability are active."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Captain Marvel (Movie)",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "WEAPON - Sentinel Nanites",
+             "DISARM - Stun",
+             "DISARMED - Striker",
+             "CAPTURE - Special Dodge",
+             "Hale and Hearty - 1",
+             "Empyreal Defiance"
+            ],
+            "primaryChamp": "Doctor Doom",
+            "backupChamp": "Cosmic Ghost Rider",
+            "notes": "Empyreal Defiance prevents nullifying her buffs, so focus on Parry disarms and Striker Direct Damage rather than Mystic nullify control. Heavy knockdowns keep Hale and Hearty - 1 regen off."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Doctor Doom",
+            "classes": "Mystic",
+            "pathNodes": [
+             "WEAPON - Sentinel Nanites",
+             "DISARM - Stun",
+             "DISARMED - Striker",
+             "CAPTURE - Special Dodge",
+             "Hale and Hearty - 1",
+             "Empyreal Defiance"
+            ],
+            "primaryChamp": "Photon",
+            "backupChamp": "Cosmic Ghost Rider",
+            "notes": "Use Heavy knockdowns to clear Hale and Hearty - 1 regeneration while staying clear of his SP2 and Aura of Haazareth. Pair Parry disarm with Striker activations for fast Direct Damage."
+           }
+          ]
+         }
+        ]
        }
       },
       {
@@ -9406,9 +9890,111 @@
         "strategy": "Clear the Doctor Voodoo lane with Hulk, then bring a buff-heavy Cosmic (Venom, Gorr, Hulkling) to rotate Leg/Shield/Spirit breaks and intercept Cerastes' Overdrive transitions."
        },
        "pathGuide": {
-        "recommendedTeam": "Gorr, Venom, Hulkling, Cosmic Ghost Rider, Angela, Hulk, Doctor Doom, Wiccan",
-        "globalNotes": "Adrenaline Rush, Hold the Line, Pulling Rank (6-Star & 7-Star), Free Spirited - 4 (+200% Spirit Gain Rate; stacks with Cerastes' +400% Spirit Surge).",
-        "paths": []
+        "recommendedTeam": "Doctor Doom, The Hood, Longshot, Tigra, Ronan, Venom",
+        "globalNotes": "Defenders gain indefinite Fury buffs up close (Personal Space) and periodic Unblockable buffs (Buff Toggle), both paused at range (Long Distance Eternity). Mystic attackers trigger Neutralize and +3% Power per Nullify (Eldritch Scar - 1), while Parry grants +75% Fury and +200% Attack while stunned (Parry Vulnerability).",
+        "paths": [
+         {
+          "name": "Easy Path (Hyperion / Eldritch Scar Path)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Hyperion",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Eldritch Scar - 1",
+             "Personal Space (Fury)",
+             "Buff Toggle (Unblockable) 1",
+             "Parry Vulnerability",
+             "Long Distance Eternity",
+             "Gifted (Ability Accuracy) - 1"
+            ],
+            "primaryChamp": "Doctor Doom",
+            "backupChamp": "Ronan",
+            "notes": "Nullify or Neutralize his Power Gain and node Fury buffs to fuel Eldritch Scar - 1 power gain. Abuse Parry Vulnerability stuns for huge burst combos."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Hulkbuster",
+            "classes": "Tech",
+            "pathNodes": [
+             "Eldritch Scar - 1",
+             "Personal Space (Fury)",
+             "Buff Toggle (Unblockable) 1",
+             "Parry Vulnerability",
+             "Long Distance Eternity",
+             "Gifted (Ability Accuracy) - 1"
+            ],
+            "primaryChamp": "Doctor Doom",
+            "backupChamp": "Ronan",
+            "notes": "Watch the 10-second Buff Toggle (Unblockable) 1 timer and bait SP1 to avoid block-break Shock pressure. Punish aggressively during Parry Vulnerability stuns."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Cable",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Eldritch Scar - 1",
+             "Personal Space (Fury)",
+             "Buff Toggle (Unblockable) 1",
+             "Parry Vulnerability",
+             "Long Distance Eternity",
+             "Gifted (Ability Accuracy) - 1"
+            ],
+            "primaryChamp": "Doctor Doom",
+            "backupChamp": "Ronan",
+            "notes": "Avoid inflicting Bleed so you do not trigger Cable's Degeneration. Exploit Parry Vulnerability and node buffs with Doom or Ronan's stun-lock."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Super-Skrull",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Eldritch Scar - 1",
+             "Personal Space (Fury)",
+             "Buff Toggle (Unblockable) 1",
+             "Parry Vulnerability",
+             "Long Distance Eternity",
+             "Gifted (Ability Accuracy) - 1"
+            ],
+            "primaryChamp": "Doctor Doom",
+            "backupChamp": "Longshot",
+            "notes": "Nullify his stacking buffs to prevent his Falter from interrupting your combos. Longshot and Doom turn his heavy buff count into rapid burst damage."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Nimrod",
+            "classes": "Tech",
+            "pathNodes": [
+             "Eldritch Scar - 1",
+             "Personal Space (Fury)",
+             "Buff Toggle (Unblockable) 1",
+             "Parry Vulnerability",
+             "Long Distance Eternity",
+             "Gifted (Ability Accuracy) - 1"
+            ],
+            "primaryChamp": "Doctor Doom",
+            "backupChamp": "The Hood",
+            "notes": "Avoid relying on Ronan here since Nimrod drains power after Specials and breaks the stun-lock. Use Doom or The Hood to nullify Buff Toggle and burst through Parry Vulnerability."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Hulkling",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Eldritch Scar - 1",
+             "Personal Space (Fury)",
+             "Buff Toggle (Unblockable) 1",
+             "Parry Vulnerability",
+             "Long Distance Eternity",
+             "Gifted (Ability Accuracy) - 1"
+            ],
+            "primaryChamp": "Tigra",
+            "backupChamp": "Doctor Doom",
+            "notes": "Neutralize and Nullify shut down his Pierce, Indestructible, and Unblockable buffs while fueling Eldritch Scar - 1 power gain. Tigra keeps his buffs suppressed for a clean finish."
+           }
+          ]
+         }
+        ]
        }
       }
      ],
@@ -9530,9 +10116,63 @@
         "strategy": "Run the Left lane with Hercules or Right 7-Star Shard lane with Titania/Silk, then take Ægon (Hercules/Bishop) or America Chavez (Hulk/Spider-Ham)."
        },
        "pathGuide": {
-        "recommendedTeam": "Hercules, Kingpin, Titania, Silk, Knull, Quicksilver, Shuri, Spider-Ham, Hulk",
-        "globalNotes": "Adrenaline Rush, Hold the Line, Pulling Rank (6-Star & 7-Star), Free Spirited - 4, plus Weapon/Berserk nodes and 1-3 Choice Nodes before the boss.",
-        "paths": []
+        "recommendedTeam": "Titania, Silk, Knull, Quicksilver",
+        "globalNotes": "Bring a Striker on this lane. Inflicting 3 debuffs on the defender and activating your Striker steals their Weapon node, letting you build power rapidly by hitting into their block.",
+        "paths": [
+         {
+          "name": "Easy Path (Right Debuff + Striker Weapon-Steal Path)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Gambit",
+            "classes": "Mutant",
+            "primaryChamp": "Titania",
+            "backupChamp": "Silk",
+            "notes": "Apply 3 debuffs and trigger your Striker to capture the Weapon node. Standard parry-free Science burst ends the fight cleanly."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Lady Deathstrike",
+            "classes": "Tech",
+            "primaryChamp": "Silk",
+            "backupChamp": "Titania",
+            "notes": "Watch her regeneration and Rupture pressure while keeping 3 debuffs active. Trigger your Striker to steal the Weapon node and control power via her block."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Masacre",
+            "classes": "Skill",
+            "primaryChamp": "Titania",
+            "backupChamp": "Quicksilver",
+            "notes": "Avoid carelessly hitting into his block while his bat is ignited. Apply 3 debuffs and steal the Weapon node with your Striker first."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Shuri",
+            "classes": "Tech",
+            "primaryChamp": "Titania",
+            "backupChamp": "Knull",
+            "notes": "Bait her SP1 to avoid prolonged block pressure and Shock buildup. Titania's Haymaker immunity window absorbs her guaranteed crit pressure safely."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Magneto",
+            "classes": "Mutant",
+            "primaryChamp": "Silk",
+            "backupChamp": "Titania",
+            "notes": "Use non-Metal attackers like Silk or Titania to avoid Magneto's Magnetism Ability Accuracy reduction. Steal the Weapon node early and chain Heavy/Special bursts."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Hulkbuster",
+            "classes": "Tech",
+            "primaryChamp": "Silk",
+            "backupChamp": "Titania",
+            "notes": "Bait SP1 instead of SP2 to avoid block-break Shock damage. Silk's Slow and fast combo control shut him down cleanly."
+           }
+          ]
+         }
+        ]
        }
       },
       {
@@ -9648,9 +10288,105 @@
         "strategy": "Cheese the Bottom 7-Star Shard lane with Ronan (+ Absorbing Man for Sersi) and melt Ikaris with Kushala or Ronan."
        },
        "pathGuide": {
-        "recommendedTeam": "Ronan, Absorbing Man, Kushala, Hercules, Onslaught, Silk, Cosmic Ghost Rider, Sunspot",
-        "globalNotes": "Adrenaline Rush, Hold the Line, Pulling Rank (6-Star & 7-Star), Free Spirited - 4, plus Weapon/Berserk nodes.",
-        "paths": []
+        "recommendedTeam": "Ronan, Absorbing Man, Black Widow (Claire Voyant), Rintrah, Kushala",
+        "globalNotes": "Defenders rapidly stack Fury buffs under Snowballing (Fury) and Personal Space (Fury), while Occult Immunity punishes careless buff play. High-signature Ronan can stun-lock almost the entire lane once 2 to 3 Furies build, with Absorbing Man or Claire Voyant covering Sersi.",
+        "paths": [
+         {
+          "name": "Easy Path (Bottom Snowballing Fury Path)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Cosmic Ghost Rider",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Snowballing (Fury)",
+             "Personal Space (Fury)",
+             "Long Distance",
+             "Occult Immunity",
+             "Crippling Strike"
+            ],
+            "primaryChamp": "Ronan",
+            "backupChamp": "Rintrah",
+            "notes": "Let him build 2 to 3 Fury buffs, then chain infinite SP1 stuns with awakened Ronan. Rintrah also shuts him down cleanly with Neutralize."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Silver Centurion",
+            "classes": "Tech",
+            "pathNodes": [
+             "Snowballing (Fury)",
+             "Personal Space (Fury)",
+             "Long Distance",
+             "Occult Immunity",
+             "Crippling Strike"
+            ],
+            "primaryChamp": "Ronan",
+            "backupChamp": "Absorbing Man",
+            "notes": "Easy Ronan SP1 stun-lock once his Furies stack up. If using Absorbing Man, watch Silver Centurion's Lock-On passive."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Hulkling",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Snowballing (Fury)",
+             "Personal Space (Fury)",
+             "Long Distance",
+             "Occult Immunity",
+             "Crippling Strike"
+            ],
+            "primaryChamp": "Ronan",
+            "backupChamp": "Absorbing Man",
+            "notes": "Ronan can stun-lock him once Furies build, while Absorbing Man is a reliable backup if Hulkling triggers Indestructible or Unblockable first."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Storm (Pyramid X)",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Snowballing (Fury)",
+             "Personal Space (Fury)",
+             "Long Distance",
+             "Occult Immunity",
+             "Crippling Strike"
+            ],
+            "primaryChamp": "Ronan",
+            "backupChamp": "Absorbing Man",
+            "notes": "Watch for Glancing on Basic Attacks (Specials do not glance). Absorbing Man in Magma form can bait and dex SP1 cleanly if you don't stun-lock her."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Yondu",
+            "classes": "Tech",
+            "pathNodes": [
+             "Snowballing (Fury)",
+             "Personal Space (Fury)",
+             "Long Distance",
+             "Occult Immunity",
+             "Crippling Strike"
+            ],
+            "primaryChamp": "Ronan",
+            "backupChamp": "Absorbing Man",
+            "notes": "Ronan chains SP1 stuns as soon as Furies stack, preventing Yondu from pressuring your block. Bleed-resistant backups like Absorbing Man minimize block-bleed chip."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Sersi",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Snowballing (Fury)",
+             "Personal Space (Fury)",
+             "Long Distance",
+             "Occult Immunity",
+             "Crippling Strike"
+            ],
+            "primaryChamp": "Absorbing Man",
+            "backupChamp": "Black Widow (Claire Voyant)",
+            "notes": "Sersi's Glancing and Regeneration make her a trap for Ronan. Swap to Absorbing Man, Black Widow (Claire Voyant), or Rintrah to control her buffs safely."
+           }
+          ]
+         }
+        ]
        }
       },
       {
@@ -9766,9 +10502,63 @@
         "strategy": "Take the Top Left Striker lane with Hercules or Top Right lane with Sunspot/Titania, then cheese Emma Frost with Ebony Maw or burst Valkyrie with Bishop/Kushala."
        },
        "pathGuide": {
-        "recommendedTeam": "Hercules, Sunspot, Titania, Spider-Ham, Kushala, Scorpion, Ebony Maw, Doctor Doom",
-        "globalNotes": "Adrenaline Rush, Hold the Line, Pulling Rank (6-Star & 7-Star), Free Spirited - 4, plus Weapon/Berserk nodes.",
-        "paths": []
+        "recommendedTeam": "Spider-Ham, Mister Negative, America Chavez, Hulkling, Photon",
+        "globalNotes": "Defenders gain 2 charges each time you gain a bar of power and lose 1 per intercept, inflicting Degeneration if unmanaged. Power Sting (Spider-Ham), Degen-healing (Mister Negative), or Dark Dimension power control (America Chavez) trivialize the lane.",
+        "paths": [
+         {
+          "name": "Easy Path (Bottom Degeneration Path)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Thor (Jane Foster)",
+            "classes": "Mystic",
+            "primaryChamp": "Spider-Ham",
+            "backupChamp": "Hulkling",
+            "notes": "Bait her SP1 so Power Stings melt her health pool. Spider-Ham's Spider Nonsense mitigates the lane's Degeneration damage."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Nebula",
+            "classes": "Tech",
+            "primaryChamp": "Spider-Ham",
+            "backupChamp": "Magneto",
+            "notes": "Do not hold block long enough for her to pile up Electroshock charges. Bait SP1 repeatedly into stacked Power Stings."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Heimdall",
+            "classes": "Cosmic",
+            "primaryChamp": "Spider-Ham",
+            "backupChamp": "America Chavez",
+            "notes": "Bait his easy-to-dex SP1 to keep Power Stings firing. Account for his True Strike and cheat-death Indestructible trigger at low HP."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "The Hood",
+            "classes": "Mystic",
+            "primaryChamp": "Spider-Ham",
+            "backupChamp": "Hulkling",
+            "notes": "Bait SP1 to keep him out of SP2 Invisibility while Power Stings chip him down. Use SP3 when needed to avoid adding extra defender charges."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Hercules",
+            "classes": "Cosmic",
+            "primaryChamp": "Spider-Ham",
+            "backupChamp": "Mister Negative",
+            "notes": "Manage his Immortality window with safe dexes and Power Sting or Degeneration healing rather than forcing risky intercepts."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Dragon Man",
+            "classes": "Mystic",
+            "primaryChamp": "Spider-Ham",
+            "backupChamp": "America Chavez",
+            "notes": "Stay out of the corner to avoid Cornered damage and Power Gain. America Chavez's Dark Dimension passives also mute his Power Gain cleanly."
+           }
+          ]
+         }
+        ]
        }
       },
       {
@@ -9884,9 +10674,63 @@
         "strategy": "Take the Middle lane with Doom/Infamous Iron Man or Bottom lane with Shuri/Warlock, then finish Omega Red (Nimrod/Shuri) or Spot (Onslaught/Kingpin)."
        },
        "pathGuide": {
-        "recommendedTeam": "Hercules, Vox, Ghost (Wasp synergy), Doctor Doom, Infamous Iron Man, Shuri, Absorbing Man, Warlock, Onslaught, Nimrod",
-        "globalNotes": "Adrenaline Rush, Hold the Line, Pulling Rank (6-Star & 7-Star), Free Spirited - 4, plus Weapon/Berserk nodes.",
-        "paths": []
+        "recommendedTeam": "Absorbing Man, Doctor Doom, Infamous Iron Man, America Chavez, Apocalypse",
+        "globalNotes": "Bring a Striker on this lane. Activate your Striker into SP1 for heavy burst, then stun the defender to steal the Weapon node; blocking grants Fury buffs that cause incoming Specials to Glance for minimal damage.",
+        "paths": [
+         {
+          "name": "Easy Path (Middle Striker + Block Fury Path)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Red Goblin",
+            "classes": "Cosmic",
+            "primaryChamp": "Absorbing Man",
+            "backupChamp": "Doctor Doom",
+            "notes": "Chain Striker into SP1 and stun him to claim the Weapon node. Keep him on SP1 to prevent heavy Fury ramp."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Guardian",
+            "classes": "Tech",
+            "primaryChamp": "Absorbing Man",
+            "backupChamp": "Doctor Doom",
+            "notes": "Watch his Auto-Block timing on Heavies and Specials. Keep the Weapon node captured via Striker plus stun rotations."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Sauron",
+            "classes": "Mutant",
+            "primaryChamp": "Absorbing Man",
+            "backupChamp": "Infamous Iron Man",
+            "notes": "Play around his Prowess and Unblockable bursts by leveraging Glancing from block Furies and clean SP1 baits."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Galan",
+            "classes": "Cosmic",
+            "primaryChamp": "Doctor Doom",
+            "backupChamp": "Absorbing Man",
+            "notes": "Control his buffs to slow Planetary Mass and Harvest buildup. Doom's Shock and power control keep him off dangerous Specials."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Infamous Iron Man",
+            "classes": "Tech",
+            "primaryChamp": "Absorbing Man",
+            "backupChamp": "Doctor Doom",
+            "notes": "Avoid pushing him to SP2 Aura and Shock burn when possible. Maintain the Striker plus stun loop to hold the Weapon node."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Nova",
+            "classes": "Cosmic",
+            "primaryChamp": "Doctor Doom",
+            "backupChamp": "Absorbing Man",
+            "notes": "Mystic control stops his Auto-Block and Fury burst from spiraling. Bait SP1 cleanly and finish with Doom's rotation."
+           }
+          ]
+         }
+        ]
        }
       },
       {
@@ -9986,9 +10830,63 @@
         "strategy": "Run the Top 7-Star Shard lane with high-sig Angela + Odin (or Hulkling), then use Angela to solo Captain America (Sam Wilson) or Titania for Spider-Man (Supreme)."
        },
        "pathGuide": {
-        "recommendedTeam": "Angela (high sig + Odin), Hyperion, Hulkling, Hercules, Sunspot, Valkyrie, Doctor Doom, Titania, Chee'ilth, Kingpin",
-        "globalNotes": "Adrenaline Rush, Hold the Line, Pulling Rank (6-Star & 7-Star), Free Spirited - 4, plus Weapon/Berserk nodes.",
-        "paths": []
+        "recommendedTeam": "Bullseye, Hercules, Valkyrie, Sunspot, Angela",
+        "globalNotes": "Build to around 13 hits, bait a Special, then hit 15 combo to drop the defender's Weapon node. Once dropped, striking into their block (including with Strikers and Specials) deals massive burst damage.",
+        "paths": [
+         {
+          "name": "Easy Path (Middle 15-Combo Block-Burst Path)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Spider-Man (Miles Morales)",
+            "classes": "Science",
+            "primaryChamp": "Bullseye",
+            "backupChamp": "Valkyrie",
+            "notes": "Bullseye bypasses Miles' Miss completely and melts him within seconds once the Weapon node drops and you strike his block."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Black Widow (Claire Voyant)",
+            "classes": "Mystic",
+            "primaryChamp": "Hercules",
+            "backupChamp": "Bullseye",
+            "notes": "Manage her SP2 Buff Immunity and regeneration by timing your 15-hit combo right after her Special, then burst straight through her block."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Corvus Glaive",
+            "classes": "Cosmic",
+            "primaryChamp": "Hercules",
+            "backupChamp": "Sunspot",
+            "notes": "Avoid trading into his Glaive Charges early; once the 15-hit Weapon drop triggers, massive block-hit burst finishes him fast."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Spider-Gwen",
+            "classes": "Science",
+            "primaryChamp": "Bullseye",
+            "backupChamp": "Hercules",
+            "notes": "Bullseye shuts down her Evade safely while reaching the 15-combo threshold. Unload into her block once the Weapon drops."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Symbiote Supreme",
+            "classes": "Mystic",
+            "primaryChamp": "Hercules",
+            "backupChamp": "Valkyrie",
+            "notes": "Avoid relying on buffs he can Nullify into Stagger and Bleed. Valkyrie or Bullseye punish his block safely after the Weapon drops."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Quicksilver",
+            "classes": "Science",
+            "primaryChamp": "Bullseye",
+            "backupChamp": "Valkyrie",
+            "notes": "Hardest fight on the lane due to Whiplash and Evade pressure. Bullseye and Valkyrie bypass his defensive tricks via block-hit burst."
+           }
+          ]
+         }
+        ]
        }
       },
       {
@@ -10115,9 +11013,63 @@
         "strategy": "Solo the Left Mystic lane with Doctor Doom or Absorbing Man, then swap in Storm/Kitty Pryde/Silk/Hulk at the Choice Nodes to punish Glykhan's Specials and survive his Phase 3 16s Indestructible."
        },
        "pathGuide": {
-        "recommendedTeam": "Storm, Storm (Pyramid X), Kitty Pryde, Doctor Doom, Juggernaut, Hulk, Silk, Professor X, Bishop, Magneto",
-        "globalNotes": "Adrenaline Rush, Hold the Line, Pulling Rank (6-Star & 7-Star), Free Spirited - 4, plus pre-boss Choice Nodes for Glykhan counters.",
-        "paths": []
+        "recommendedTeam": "Doctor Doom, Absorbing Man, Emma Frost, Storm (Pyramid X), Kitty Pryde, Hulk",
+        "globalNotes": "This Mystic-favored Left lane rewards Stagger and Nullify while defenders gain Energize, making SP2 baits safer than pushing toward SP3. Use the pre-boss Choice Nodes to swap in Glykhan counters after clearing the lane.",
+        "paths": [
+         {
+          "name": "Easy Path (Left Mystic / Energize Path)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Red Guardian",
+            "classes": "Science",
+            "primaryChamp": "Doctor Doom",
+            "backupChamp": "Absorbing Man",
+            "notes": "Standard Doom power-control cycle clears him cleanly. Bait SP2 rather than pushing him to SP3 under Energize."
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Guillotine",
+            "classes": "Mystic",
+            "primaryChamp": "Doctor Doom",
+            "backupChamp": "Absorbing Man",
+            "notes": "Manage her Bleed and Soul stacks with Doom's standard SP1, SP2, and SP3 control loop."
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Captain Marvel (Movie)",
+            "classes": "Cosmic",
+            "primaryChamp": "Doctor Doom",
+            "backupChamp": "Absorbing Man",
+            "notes": "Stagger and Nullify her Fury and Indestructible uptime consistently. Bait her SP2 cleanly to keep Energize in check."
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Mister Negative",
+            "classes": "Science",
+            "primaryChamp": "Doctor Doom",
+            "backupChamp": "Emma Frost",
+            "notes": "Avoid letting him stack Dark Energy and Evade counters, and do not throw reckless Heavies that trigger Degeneration."
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Ebony Maw",
+            "classes": "Mystic",
+            "primaryChamp": "Doctor Doom",
+            "backupChamp": "Absorbing Man",
+            "notes": "Stagger and non-guaranteed-crit play shut down his Falter and Miss cycle cleanly."
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Scorpion",
+            "classes": "Science",
+            "primaryChamp": "Doctor Doom",
+            "backupChamp": "Emma Frost",
+            "notes": "Check which debuff immunity Scorpion selects before committing to Shock or Poison, and bait SP2 cleanly under Energize."
+           }
+          ]
+         }
+        ]
        }
       }
      ],
