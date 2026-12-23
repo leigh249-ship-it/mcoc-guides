@@ -6445,10 +6445,7 @@
           },
           {
            "champion": "Void",
-           "why": "Awakened"
-          },
-          {
-           "champion": "Petrify stops the power gain"
+           "why": "Awakened; Petrify stops the power gain"
           },
           {
            "champion": "Captain America (Infinity War)",
@@ -6785,10 +6782,7 @@
          "recommendedCounters": [
           {
            "champion": "Human Torch",
-           "why": "Parry and Heavy"
-          },
-          {
-           "champion": "better with pre-fight"
+           "why": "Parry and Heavy; better with pre-fight"
           },
           {
            "champion": "Captain America (Infinity War)",
@@ -6936,10 +6930,7 @@
          "recommendedCounters": [
           {
            "champion": "Void",
-           "why": "Awakened"
-          },
-          {
-           "champion": "stops the regeneration"
+           "why": "Awakened; stops the regeneration"
           },
           {
            "champion": "Apocalypse",
@@ -7240,10 +7231,7 @@
          "recommendedCounters": [
           {
            "champion": "Doctor Doom",
-           "why": "Steals the power gain"
-          },
-          {
-           "champion": "better awakened"
+           "why": "Steals the power gain; better awakened"
           },
           {
            "champion": "Magneto",
