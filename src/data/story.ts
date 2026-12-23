@@ -28,7 +28,7 @@ export interface StoryQuest {
   standard?: { teams?: string; strategy?: string };
   suicides?: { verdict?: string; teams?: string; strategy?: string; masteryTweaks?: string; hazards?: string; basis?: string };
   pathGuide?: PathGuide;
-  source?: { label: string; url: string };
+  source?: { label: string; url: string; note?: string };
   rewards?: Record<string, string[]>;
   bosses: Boss[];
 }

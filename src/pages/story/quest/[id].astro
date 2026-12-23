@@ -112,7 +112,7 @@ const typeLabel = questTypeLabel(quest);
     <QuestMap id={quest.id} guideDefenders={quest.pathGuide?.paths.flatMap((p) => p.fights.map((f) => f.defender)) ?? []} />
 
     {quest.source && (
-      <p class="text-xs text-zinc-500">Node, defender and champion suggestions are based on <a class="underline text-blue-400" href={quest.source.url} target="_blank" rel="noopener">{quest.source.label}</a>, reworded. Game content may have changed since it was written.</p>
+      <p class="text-xs text-zinc-500">{quest.source.note ?? 'Node, defender and champion suggestions are based on'} <a class="underline text-blue-400" href={quest.source.url} target="_blank" rel="noopener">{quest.source.label}</a>, reworded. Game content may have changed since it was written.</p>
     )}
 
     <nav class="flex justify-between gap-4 text-sm border-t border-zinc-800 pt-4">
