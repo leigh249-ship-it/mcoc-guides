@@ -1,20 +1,21 @@
 ---
 import data from '../data/questMaps.json';
 import { sameDefender } from '../data/mapMatch';
-const { id, guideDefenders = [] } = Astro.props;
+// Story pages use the default map data; Special Quest pages pass their own db, source link and heading.
+const { id, guideDefenders = [], db = data, sourceUrl, heading = 'Full map' } = Astro.props;
 type Fight = { d: string; n: string[]; boss?: boolean };
-const all = data.quests as unknown as Record<string, { global: string[]; fights: Fight[]; routes: number[][] }>;
-const nodes = data.nodes as Record<string, string>;
+const all = db.quests as unknown as Record<string, { global: string[]; fights: Fight[]; routes: number[][] }>;
+const nodes = db.nodes as Record<string, string>;
 const map = all[id];
 const unmatched = map ? [...new Set((guideDefenders as string[]).filter((d) => !map.fights.some((f) => sameDefender(d, f.d))))] : [];
 const used = map ? [...new Set([...map.global, ...map.fights.flatMap((f) => f.n)])].sort() : [];
 const [a, c, q] = id.split('-');
-const pad = (n: string) => n.padStart(2, '0');
-const source = `https://www.mcocvault.com/quests/${a === 'e' ? 'epilogue' : 'a' + pad(a)}_ch${pad(c)}_q${pad(q)}`;
+const pad = (n = '') => n.padStart(2, '0');
+const source = sourceUrl ?? `https://www.mcocvault.com/quests/${a === 'e' ? 'epilogue' : 'a' + pad(a)}_ch${pad(c)}_q${pad(q)}`;
 ---
 {map && (
   <section class="space-y-3">
-    <h2 class="text-xl font-bold border-b border-zinc-800 pb-2">Full map</h2>
+    <h2 class="text-xl font-bold border-b border-zinc-800 pb-2">{heading}</h2>
     {unmatched.length > 0 && (
       <p class="text-sm text-amber-300">The path guide above names defenders that are not in this map ({unmatched.join(', ')}). Where they differ, check the map.</p>
     )}

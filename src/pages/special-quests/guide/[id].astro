@@ -1,0 +1,88 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import CompleteToggle from '../../../components/CompleteToggle.astro';
+import QuestMap from '../../../components/QuestMap.astro';
+import guides from '../../../data/eventGuides.json';
+import eventMaps from '../../../data/eventMaps.json';
+
+type Video = { url: string; title: string; by: string };
+type Quest = { map: string; name: string; fights: number; energy: number; rating?: number; restrictions?: string; chests?: string; rewards: string[]; exploration: string[]; gates?: string[] };
+type Boss = { name: string; slug?: string; counters: { champion: string; slug?: string; url: string; why?: string }[]; videos: Video[]; tips?: string[]; tipsSource?: { label: string; url: string } };
+type Guide = { title: string; subtitle: string; blurb: string; facts: string[][]; notes: string[]; rewardList?: string[]; quests: Quest[]; bosses: Boss[]; videos: Video[]; sources: { label: string; url: string }[] };
+
+export function getStaticPaths() {
+  return Object.entries(guides).map(([id, guide]) => ({ params: { id }, props: { guide } }));
+}
+const { id } = Astro.params;
+const guide = Astro.props.guide as unknown as Guide;
+const hasCounters = guide.bosses.some((b) => b.counters.length);
+---
+<BaseLayout title={guide.title} description={guide.blurb} maxWidth="max-w-4xl">
+  <div class="space-y-8">
+    <header class="border-b border-zinc-800 pb-6 space-y-2">
+      <p class="text-xs uppercase tracking-wider text-purple-400 font-semibold"><a href="/special-quests" class="hover:underline">Special Quests</a> · {guide.subtitle}</p>
+      <h1 class="text-3xl font-bold">{guide.title}</h1>
+      <p class="text-sm text-zinc-400">{guide.blurb}</p>
+      <div class="pt-1"><CompleteToggle id={`sq:${id}`} variant="page" /></div>
+    </header>
+
+    <section class="bg-zinc-900/60 border border-zinc-800 rounded-xl p-5 text-sm space-y-4">
+      <dl class="grid sm:grid-cols-2 gap-3">
+        {guide.facts.map(([k, v]) => <div><dt class="text-zinc-400">{k}</dt><dd class="font-semibold text-zinc-100">{v}</dd></div>)}
+      </dl>
+      {guide.notes.length > 0 && <ul class="list-disc pl-5 space-y-1 text-zinc-300">{guide.notes.map((n) => <li>{n}</li>)}</ul>}
+      {guide.rewardList && <div><span class="text-zinc-400 block">Rewards</span><p class="text-zinc-300">{guide.rewardList.join(' · ')}</p></div>}
+    </section>
+
+    {guide.bosses.length > 0 && (
+      <section class="space-y-3">
+        <h2 class="text-xl font-bold border-b border-zinc-800 pb-2">{guide.bosses.length === 1 ? 'Boss' : 'Bosses'}</h2>
+        {guide.bosses.map((b) => (
+          <div class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-5 space-y-3 text-sm">
+            <h3 class="text-lg font-semibold text-zinc-100">{b.slug ? <a href={`/champions/${b.slug}`} class="hover:text-emerald-300 hover:underline">{b.name}</a> : b.name}</h3>
+            {b.tips && (
+              <div class="space-y-1"><h4 class="text-xs uppercase tracking-wider text-zinc-500">Fight tips</h4>
+                <ul class="list-disc pl-5 space-y-1 text-zinc-300">{b.tips.map((t) => <li>{t}</li>)}</ul>
+                {b.tipsSource && <p class="text-xs text-zinc-500">Tips from <a class="underline text-blue-400" href={b.tipsSource.url} target="_blank" rel="noopener">{b.tipsSource.label}</a>, reworded.</p>}</div>
+            )}
+            {b.counters.length > 0 && (
+              <div class="space-y-1"><h4 class="text-xs uppercase tracking-wider text-zinc-500">Champions players have used</h4>
+                <ul class="space-y-0.5 text-zinc-300">{b.counters.map((c) => <li><strong class="text-zinc-100">{c.slug ? <a href={`/champions/${c.slug}`} class="hover:text-emerald-300 hover:underline">{c.champion}</a> : c.champion}</strong>{c.why ? <span> — {c.why}</span> : ''}<a class="ml-2 text-xs underline text-blue-400" href={c.url} target="_blank" rel="noopener">video</a></li>)}</ul></div>
+            )}
+            {b.videos.length > 0 && <ul class="space-y-0.5">{b.videos.map((v) => <li><a class="underline text-blue-400" href={v.url} target="_blank" rel="noopener">{v.title}</a> <span class="text-zinc-500">· {v.by}</span></li>)}</ul>}
+          </div>
+        ))}
+        {hasCounters && <p class="text-xs text-zinc-500">Champions are taken from the titles and descriptions of player videos. The rank and build shown may differ from yours, and older videos may predate changes.</p>}
+      </section>
+    )}
+
+    {guide.quests.map((q) => (
+      <section class="space-y-3">
+        <h2 class="text-xl font-bold border-b border-zinc-800 pb-2">{q.name}</h2>
+        <p class="text-sm text-zinc-400">{[`${q.fights} fights`, q.energy ? `${q.energy} energy per tile` : 'no energy cost', q.rating ? `recommended rating ${q.rating.toLocaleString('en-US')}` : '', q.restrictions ?? ''].filter(Boolean).join(' · ')}</p>
+        {q.rewards.length > 0 && <p class="text-sm text-zinc-300"><span class="text-zinc-500">Completion rewards:</span> {q.rewards.join(' · ')}</p>}
+        {q.exploration.length > 0 && <p class="text-sm text-zinc-300"><span class="text-zinc-500">Exploration rewards:</span> {q.exploration.join(' · ')}</p>}
+        {q.chests && <p class="text-sm text-zinc-300"><span class="text-zinc-500">Chests on the map:</span> {q.chests}</p>}
+        {q.gates && (
+          <details class="text-sm">
+            <summary class="cursor-pointer font-semibold text-zinc-200">Tag needed for each fight</summary>
+            <ul class="mt-2 space-y-1 text-zinc-300">{q.gates.map((g) => <li><strong class="text-zinc-100">{g.slice(0, g.indexOf(': '))}:</strong> {g.slice(g.indexOf(': ') + 2)}</li>)}</ul>
+          </details>
+        )}
+        <QuestMap id={q.map} db={eventMaps} heading="Map and nodes" sourceUrl={`https://www.mcocvault.com/quests/${q.map}`} />
+      </section>
+    ))}
+
+    {guide.videos.length > 0 && (
+      <section class="space-y-3">
+        <h2 class="text-xl font-bold border-b border-zinc-800 pb-2">Walkthrough videos</h2>
+        <ul class="space-y-1 text-sm">{guide.videos.map((v) => <li><a class="underline text-blue-400" href={v.url} target="_blank" rel="noopener">{v.title}</a> <span class="text-zinc-500">· {v.by}</span></li>)}</ul>
+      </section>
+    )}
+
+    <section class="text-xs text-zinc-500 space-y-1">
+      <p class="uppercase tracking-wider">Sources</p>
+      <ul class="space-y-0.5">{guide.sources.map((s) => <li><a class="underline text-blue-400" href={s.url} target="_blank" rel="noopener">{s.label}</a></li>)}</ul>
+    </section>
+  </div>
+</BaseLayout>

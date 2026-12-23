@@ -1,0 +1,1456 @@
+{
+ "necropolis": {
+  "title": "The Necropolis",
+  "subtitle": "Profound Sadness",
+  "blurb": "53 fights with the full map, every defender and node, and champions players have used on Nameless Grandmaster.",
+  "facts": [
+   [
+    "Unlock",
+    "Paragon story milestone"
+   ],
+   [
+    "Released",
+    "November 15, 2023"
+   ],
+   [
+    "Boss",
+    "Nameless Grandmaster"
+   ]
+  ],
+  "notes": [
+   "An Everest-level quest and the successor to Abyss of Legends.",
+   "The necropolis global nodes are removed immediately before the Nameless Grandmaster fight.",
+   "Bring a champion who can handle reversed controls for the last phase of the boss."
+  ],
+  "quests": [
+   {
+    "map": "me_necropolis_quest",
+    "fights": 53,
+    "energy": 1,
+    "rewards": [
+     "6-Star Maestro",
+     "Rank Up Gem",
+     "7-Star Rank 3 Gem Crystal",
+     "2× 7-Star Class Hero Crystal Selector Crystal",
+     "10,000× 7-Star Titan Crystal Shards",
+     "6-Star Battlecast Relic Crystal",
+     "Cursed Deathless Soul",
+     "Mastery Points",
+     "A title"
+    ],
+    "exploration": [
+     "7-Star Maestro",
+     "Selectable reward",
+     "7-Star Titan Crystal",
+     "Rank Up Gem",
+     "Rank Up Gem",
+     "3× 6-Star Battlecast Relic Crystal",
+     "A profile picture"
+    ],
+    "chests": "6 × tier 5",
+    "name": "Profound Sadness"
+   }
+  ],
+  "bosses": [
+   {
+    "name": "Nameless Grandmaster",
+    "counters": [
+     {
+      "champion": "Ægon",
+      "url": "https://www.youtube.com/watch?v=WJoRgONbFPQ",
+      "slug": "aegon"
+     },
+     {
+      "champion": "Onslaught",
+      "url": "https://www.youtube.com/watch?v=QVU76dF1Z5I",
+      "slug": "onslaught"
+     },
+     {
+      "champion": "The Serpent",
+      "url": "https://www.youtube.com/watch?v=IdvoZKS7oUM",
+      "slug": "the-serpent"
+     },
+     {
+      "champion": "Vox",
+      "url": "https://www.youtube.com/watch?v=rBh5yf5loh4",
+      "slug": "vox"
+     },
+     {
+      "champion": "Wong",
+      "url": "https://www.youtube.com/watch?v=TZTb-Q6VvBs",
+      "slug": "wong"
+     },
+     {
+      "champion": "Thanos (Deathless)",
+      "url": "https://www.youtube.com/watch?v=KmNrMosOiJ8",
+      "slug": "thanos-deathless"
+     }
+    ],
+    "videos": [
+     {
+      "url": "https://www.youtube.com/watch?v=WpXItTVq5-g",
+      "title": "Nameless Grandmaster fight guide and breakdown",
+      "by": "MetalSonicDude"
+     }
+    ]
+   }
+  ],
+  "videos": [
+   {
+    "url": "https://www.youtube.com/watch?v=3QaNywxumhg",
+    "title": "Easy path guide, path 1",
+    "by": "MCOC NOOB"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=qifli05AC9M",
+    "title": "Full path guide, path 3",
+    "by": "MCOC NOOB"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Eyy_A-gIOG0",
+    "title": "Full path guide, path 4",
+    "by": "MCOC NOOB"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=CGQ4oQKXpxc",
+    "title": "Full path guide, path 5",
+    "by": "MCOC NOOB"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=KyiXAXFszHI",
+    "title": "2025 revisit: newer champions and strategies",
+    "by": "MetalSonicDude"
+   }
+  ],
+  "sources": [
+   {
+    "label": "MCOC Vault (maps, defenders, nodes, rewards)",
+    "url": "https://www.mcocvault.com/quests"
+   },
+   {
+    "label": "MCOC Wiki: The Necropolis",
+    "url": "https://marvel-contestofchampions.fandom.com/wiki/The_Necropolis"
+   }
+  ]
+ },
+ "crucible": {
+  "title": "The Crucible",
+  "subtitle": "Story boss rush",
+  "blurb": "All four quests (Normal and Legendary) with maps, nodes and boss videos.",
+  "facts": [
+   [
+    "Released",
+    "August 7, 2024"
+   ],
+   [
+    "Format",
+    "Boss rush of Story Quest bosses"
+   ]
+  ],
+  "notes": [
+   "The same bosses have write-ups in the Story section. Nodes can differ here, so check the map below."
+  ],
+  "quests": [
+   {
+    "map": "me_crucible_ch01_q01",
+    "fights": 66,
+    "energy": 1,
+    "rewards": [
+     "Gold"
+    ],
+    "exploration": [
+     "Gold"
+    ],
+    "name": "Chapter 1: Normal",
+    "rating": 13000
+   },
+   {
+    "map": "me_crucible_ch01_q02",
+    "fights": 66,
+    "energy": 1,
+    "rewards": [
+     "7-Star Reunion Crystal"
+    ],
+    "exploration": [
+     "7-Star Reunion Crystal",
+     "7-Star Titan Crystal",
+     "Rank Up Gem"
+    ],
+    "name": "Chapter 1: Legendary",
+    "rating": 16000
+   },
+   {
+    "map": "me_crucible_ch02_q01",
+    "fights": 64,
+    "energy": 1,
+    "rewards": [
+     "Gold"
+    ],
+    "exploration": [
+     "Gold"
+    ],
+    "name": "Chapter 2: Normal",
+    "rating": 18000
+   },
+   {
+    "map": "me_crucible_ch02_q02",
+    "fights": 64,
+    "energy": 1,
+    "rewards": [
+     "7-Star Rebirth Crystal"
+    ],
+    "exploration": [
+     "7-Star Rebirth Crystal",
+     "7-Star Titan Nexus Crystal",
+     "Rank Up Gem",
+     "A emote"
+    ],
+    "name": "Chapter 2: Legendary",
+    "rating": 22000
+   }
+  ],
+  "bosses": [
+   {
+    "name": "Gwenmaster",
+    "counters": [
+     {
+      "champion": "Juggernaut",
+      "url": "https://www.youtube.com/watch?v=m2x7BtqAOak",
+      "slug": "juggernaut"
+     },
+     {
+      "champion": "The Serpent",
+      "url": "https://www.youtube.com/watch?v=VczQVv3rNNE",
+      "slug": "the-serpent"
+     }
+    ],
+    "videos": [
+     {
+      "url": "https://www.youtube.com/watch?v=jmyXd726Faw",
+      "title": "Legendary Gwenmaster solo",
+      "by": "Maestro Master"
+     }
+    ]
+   },
+   {
+    "name": "Kang",
+    "counters": [
+     {
+      "champion": "The Serpent",
+      "url": "https://www.youtube.com/watch?v=9TxueZkyqjY",
+      "slug": "the-serpent"
+     }
+    ],
+    "videos": [
+     {
+      "url": "https://www.youtube.com/watch?v=wsQMW0acg-8",
+      "title": "Legendary path 2 walkthrough with Kang",
+      "by": "MCOC NOOB"
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=hRA-0gehKlQ",
+      "title": "Legendary path 2 final boss solo",
+      "by": "Joel MCOC Gaming"
+     }
+    ]
+   },
+   {
+    "name": "Iron Man (Cerastes)",
+    "counters": [
+     {
+      "champion": "Vox",
+      "url": "https://www.youtube.com/watch?v=A2X3s93Tgsc",
+      "slug": "vox"
+     }
+    ],
+    "videos": [
+     {
+      "url": "https://www.youtube.com/watch?v=SfXYx6dAB-k",
+      "title": "Cerastes solo",
+      "by": "Abhi4Ver"
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=xUW61mlcaLw",
+      "title": "Chapter walkthrough and boss fight",
+      "by": "PRIMUS GAMING X"
+     }
+    ]
+   },
+   {
+    "name": "Glykhan",
+    "counters": [
+     {
+      "champion": "Juggernaut",
+      "url": "https://www.youtube.com/watch?v=_ITruZ3Psno",
+      "slug": "juggernaut"
+     }
+    ],
+    "videos": [
+     {
+      "url": "https://www.youtube.com/watch?v=arSHc5tFFN8",
+      "title": "Glykhan solo",
+      "by": "Abhi4Ver"
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=eZVvXEG2X_8",
+      "title": "Legendary fights 49–64 and Glykhan",
+      "by": "Seatin Man of Legends"
+     }
+    ]
+   },
+   {
+    "name": "Hulk (Bahamet)",
+    "counters": [
+     {
+      "champion": "Kingpin",
+      "url": "https://www.youtube.com/watch?v=TpVTCCfFG7s",
+      "slug": "kingpin"
+     },
+     {
+      "champion": "Shang-Chi",
+      "url": "https://www.youtube.com/watch?v=TpVTCCfFG7s",
+      "slug": "shang-chi"
+     }
+    ],
+    "videos": []
+   },
+   {
+    "name": "Black Widow (Scytalis)",
+    "counters": [],
+    "videos": [
+     {
+      "url": "https://www.youtube.com/watch?v=mwDVDgrJWrk",
+      "title": "Scytalis solo",
+      "by": "Abhi4Ver"
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=qmCG2Q7dNdg",
+      "title": "Quick guide",
+      "by": "Jason Voorhees"
+     }
+    ]
+   }
+  ],
+  "videos": [
+   {
+    "url": "https://www.youtube.com/watch?v=XQs6YghyNzk",
+    "title": "Legendary path 1 full walkthrough",
+    "by": "MCOC NOOB"
+   }
+  ],
+  "sources": [
+   {
+    "label": "MCOC Vault (maps, defenders, nodes, rewards)",
+    "url": "https://www.mcocvault.com/quests"
+   },
+   {
+    "label": "MCOC Wiki: Special Event list",
+    "url": "https://marvel-contestofchampions.fandom.com/wiki/Special_Event"
+   }
+  ]
+ },
+ "grandmasters-gauntlet": {
+  "title": "The Grandmaster's Gauntlet",
+  "subtitle": "Enter the Arena",
+  "blurb": "The Gauntlet and The Ordeal: maps, nodes, sections and Nameless Thanos counters.",
+  "facts": [
+   [
+    "Unlock",
+    "Thronebreaker story milestone"
+   ],
+   [
+    "Energy",
+    "Free to run"
+   ],
+   [
+    "Boss",
+    "Nameless Thanos"
+   ],
+   [
+    "Permanent since",
+    "August 2022"
+   ]
+  ],
+  "notes": [
+   "Twenty fights in four sections, then Nameless Thanos. After a section you can teleport to the next one or straight to the boss.",
+   "A treasure path with extra chests sits before the boss. It needs all four sections completed and Grandmaster’s Vault Keys (completing Act 6 gives 3)."
+  ],
+  "quests": [
+   {
+    "map": "me_grandmastergauntlet_1",
+    "fights": 21,
+    "energy": 0,
+    "rewards": [
+     "6-Star Rank 2 Gem Crystal",
+     "4× Tier 2 Alpha Catalyst",
+     "5,000× 6-Star Hero Crystal Shards",
+     "250,000× Gold"
+    ],
+    "exploration": [],
+    "chests": "4 × tier 4",
+    "name": "The Gauntlet",
+    "rating": 75000
+   },
+   {
+    "map": "me_grandmastergauntlet_2",
+    "fights": 21,
+    "energy": 0,
+    "rewards": [
+     "7-Star Nexus Hero Crystal",
+     "5,000× 7-Star Awakening Gem Crystal Shards",
+     "4× Tier 4 Alpha Catalyst"
+    ],
+    "exploration": [
+     "Light Essence",
+     "7-Star Titan Nexus Crystal",
+     "Tier 7 Basic Catalyst",
+     "10× Refined XP Token",
+     "10,000,000× Gold",
+     "A title"
+    ],
+    "name": "The Ordeal",
+    "rating": 250000,
+    "restrictions": "7-Star champions only"
+   }
+  ],
+  "bosses": [
+   {
+    "name": "Nameless Thanos",
+    "counters": [
+     {
+      "champion": "Venom",
+      "url": "https://www.youtube.com/watch?v=8uPBT8p_l2U",
+      "slug": "venom"
+     },
+     {
+      "champion": "Baron Zemo",
+      "url": "https://www.youtube.com/watch?v=_N1FrdORuZA",
+      "slug": "baron-zemo"
+     },
+     {
+      "champion": "Professor X",
+      "url": "https://www.youtube.com/watch?v=kpXH3OJplQ8",
+      "slug": "professor-x"
+     },
+     {
+      "champion": "Hulk (Immortal)",
+      "url": "https://www.youtube.com/watch?v=1hGQWEQyhOc",
+      "slug": "hulk-immortal"
+     },
+     {
+      "champion": "Agent Venom",
+      "url": "https://www.youtube.com/watch?v=uXDn96_Qm78",
+      "slug": "agent-venom"
+     },
+     {
+      "champion": "She-Hulk (Deathless)",
+      "url": "https://www.youtube.com/watch?v=hO6_ttdnx_Q",
+      "why": "Shown against The Ordeal version.",
+      "slug": "she-hulk-deathless"
+     }
+    ],
+    "videos": [
+     {
+      "url": "https://www.youtube.com/watch?v=3Ce-fzIB8SQ",
+      "title": "Boss fight",
+      "by": "Nick136"
+     }
+    ]
+   }
+  ],
+  "videos": [],
+  "sources": [
+   {
+    "label": "MCOC Vault (maps, defenders, nodes, rewards)",
+    "url": "https://www.mcocvault.com/quests"
+   },
+   {
+    "label": "MCOC Wiki: The Grandmaster's Gauntlet",
+    "url": "https://marvel-contestofchampions.fandom.com/wiki/The_Grandmaster's_Gauntlet"
+   }
+  ]
+ },
+ "deathless-mausoleum": {
+  "title": "Deathless Mausoleum",
+  "subtitle": "The Tomb of Thanos",
+  "blurb": "Normal and Hard maps, the Deathless-only restriction, path trap triggers and Thanos videos.",
+  "facts": [
+   [
+    "Released",
+    "January 8, 2024"
+   ],
+   [
+    "Restriction",
+    "Deathless champions only"
+   ],
+   [
+    "Boss",
+    "Thanos (Deathless)"
+   ]
+  ],
+  "notes": [
+   "Normal left path: Venom is the only trigger for the path’s trap nodes.",
+   "Normal middle-left path: Warlock is the only trigger for the path’s trap nodes."
+  ],
+  "quests": [
+   {
+    "map": "me_mausoleum_ch01_q01",
+    "fights": 13,
+    "energy": 1,
+    "rewards": [
+     "Rank Up Gem",
+     "A profile picture",
+     "A title"
+    ],
+    "exploration": [
+     "6-Star Thanos (Deathless)"
+    ],
+    "name": "Normal",
+    "rating": 48000,
+    "restrictions": "6-Star and 7-Star Deathless champions"
+   },
+   {
+    "map": "me_mausoleum_ch01_q02",
+    "fights": 13,
+    "energy": 1,
+    "rewards": [
+     "Rank Up Gem",
+     "A profile picture",
+     "A title"
+    ],
+    "exploration": [
+     "7-Star Thanos (Deathless)"
+    ],
+    "name": "Hard",
+    "rating": 60000,
+    "restrictions": "7-Star Deathless champions"
+   }
+  ],
+  "bosses": [
+   {
+    "name": "Thanos (Deathless)",
+    "counters": [],
+    "videos": [
+     {
+      "url": "https://www.youtube.com/watch?v=o93G6JoRyUc",
+      "title": "How to fight him, with the top champion options",
+      "by": "XoDREADoX"
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=JkUEgS6qri8",
+      "title": "Final boss solo",
+      "by": "Marvel King Saitama"
+     }
+    ],
+    "slug": "thanos-deathless"
+   }
+  ],
+  "videos": [
+   {
+    "url": "https://www.youtube.com/watch?v=CmjCqM-vPOE",
+    "title": "Hard difficulty, hard path walkthrough (2025)",
+    "by": "MCOC NOOB"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=XElbSOGeV7Y",
+    "title": "Hard run with no revives",
+    "by": "Marvel King Saitama"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=zatnHdZimgg",
+    "title": "Deathless She-Hulk path and boss, itemless",
+    "by": "Joel MCOC Gaming"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=2IMFnBYGPcA",
+    "title": "Deathless Vision path and boss, itemless",
+    "by": "Joel MCOC Gaming"
+   }
+  ],
+  "sources": [
+   {
+    "label": "MCOC Vault (maps, defenders, nodes, rewards)",
+    "url": "https://www.mcocvault.com/quests"
+   },
+   {
+    "label": "MCOC Wiki: Deathless Mausoleum",
+    "url": "https://marvel-contestofchampions.fandom.com/wiki/Deathless_Mausoleum"
+   }
+  ]
+ },
+ "epoch-of-pain": {
+  "title": "The Epoch of Pain",
+  "subtitle": "Ares’ final exam",
+  "blurb": "God of War and True Olympian maps, class gates per path and Ares counters.",
+  "facts": [
+   [
+    "Unlock",
+    "Paragon story milestone"
+   ],
+   [
+    "Released",
+    "February 12, 2025"
+   ],
+   [
+    "Boss",
+    "Ares"
+   ]
+  ],
+  "notes": [
+   "Contains all 24 fights from Winter of Woe, Spring of Sorrow, Summer of Suffering and Autumn of Agony, then Ares.",
+   "Ares is a linked-node source: his nodes apply to the other fights.",
+   "Class gates: paths 1 and 2 are Science or Tech; paths 3 and 4 are Cosmic or Skill; paths 5 and 6 are Mutant or Mystic."
+  ],
+  "quests": [
+   {
+    "map": "me_pain2024_fin_quest",
+    "fights": 26,
+    "energy": 3,
+    "rewards": [
+     "7-Star Titan Crystal",
+     "Rank Up Gem",
+     "Tier 7 Basic Catalyst",
+     "3× Tier 4 Alpha Catalyst",
+     "52× Refined XP Token",
+     "10,000,000× Gold",
+     "A title"
+    ],
+    "exploration": [
+     "7-Star Rank 4 Gem Crystal",
+     "7-Star Titan Nexus Crystal",
+     "7-Star Epoch Nexus Hero Crystal",
+     "Awakening Gem",
+     "110× Refined XP Token",
+     "20,000,000× Gold",
+     "A profile picture"
+    ],
+    "chests": "6 × tier 5",
+    "name": "God of War",
+    "rating": 999999
+   },
+   {
+    "map": "me_pain2024_fin_ques2",
+    "fights": 25,
+    "energy": 3,
+    "rewards": [
+     "Gold",
+     "A profile picture"
+    ],
+    "exploration": [],
+    "name": "True Olympian",
+    "restrictions": "7-Star champions only"
+   }
+  ],
+  "bosses": [
+   {
+    "name": "Ares",
+    "counters": [
+     {
+      "champion": "Cyclops",
+      "url": "https://www.youtube.com/watch?v=QauCa-Z7mSo",
+      "why": "The video does not say which version."
+     },
+     {
+      "champion": "The Serpent",
+      "url": "https://www.youtube.com/watch?v=gHNi5nY-rg4",
+      "slug": "the-serpent"
+     },
+     {
+      "champion": "Professor X",
+      "url": "https://www.youtube.com/watch?v=CDDLlfMkrR8",
+      "slug": "professor-x"
+     },
+     {
+      "champion": "Juggernaut",
+      "url": "https://www.youtube.com/watch?v=_H8ucM0rVmM",
+      "slug": "juggernaut"
+     }
+    ],
+    "videos": [
+     {
+      "url": "https://www.youtube.com/watch?v=f_9vTkIKU7A",
+      "title": "Full boss guide",
+      "by": "MCOC NOOB"
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=h-RfjQB4vuk",
+      "title": "Full boss breakdown",
+      "by": "Seatin Man of Legends"
+     }
+    ]
+   }
+  ],
+  "videos": [
+   {
+    "url": "https://www.youtube.com/watch?v=4b9sXbpL6J0",
+    "title": "Path 2 guide with Ares (revisit)",
+    "by": "MCOC NOOB"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=pwPMbQFLc4I",
+    "title": "Path 5 guide with Ares (revisit)",
+    "by": "MCOC NOOB"
+   }
+  ],
+  "sources": [
+   {
+    "label": "MCOC Vault (maps, defenders, nodes, rewards)",
+    "url": "https://www.mcocvault.com/quests"
+   },
+   {
+    "label": "MCOC Wiki: The Epoch of Pain",
+    "url": "https://marvel-contestofchampions.fandom.com/wiki/The_Epoch_of_Pain"
+   }
+  ]
+ },
+ "eternity-of-pain": {
+  "title": "Eternity of Pain: Acceptance",
+  "subtitle": "The five stages of grief",
+  "blurb": "Acceptance and Grief Incarnate maps and nodes, plus Nameless Thanos counters.",
+  "facts": [
+   [
+    "Unlock",
+    "Thronebreaker story milestone"
+   ],
+   [
+    "Released",
+    "January 18, 2023"
+   ],
+   [
+    "Boss",
+    "Nameless Thanos"
+   ]
+  ],
+  "notes": [
+   "Contains the 16 fights from Denial, Anger, Bargaining and Depression, then Nameless Thanos.",
+   "Acceptance has two paths of 8 fights. Grief Incarnate is one path with all 16, and its only extra reward is a profile picture."
+  ],
+  "quests": [
+   {
+    "map": "me_painquest_accpt_quest",
+    "fights": 17,
+    "energy": 0,
+    "rewards": [
+     "Selectable reward",
+     "Selectable reward",
+     "20× 6-Star Signature Stone Crystal",
+     "Tier 6 Basic Catalyst",
+     "Tier 3 Alpha Catalyst",
+     "Gold"
+    ],
+    "exploration": [
+     "2× Selectable reward",
+     "Rank Up Gem",
+     "30× Signature Stone",
+     "Gold"
+    ],
+    "name": "Acceptance",
+    "rating": 99999
+   },
+   {
+    "map": "me_painquest_accpt_quest2",
+    "fights": 17,
+    "energy": 0,
+    "rewards": [
+     "Gold",
+     "A profile picture"
+    ],
+    "exploration": [],
+    "name": "Grief Incarnate",
+    "rating": 99999
+   }
+  ],
+  "bosses": [
+   {
+    "name": "Nameless Thanos",
+    "counters": [
+     {
+      "champion": "Guillotine 2099",
+      "url": "https://www.youtube.com/watch?v=qz_Fl-Ql0UE",
+      "slug": "guillotine-2099"
+     },
+     {
+      "champion": "Cosmic Ghost Rider",
+      "url": "https://www.youtube.com/watch?v=pBqr8c7uBjA",
+      "slug": "cosmic-ghost-rider"
+     },
+     {
+      "champion": "Hercules",
+      "url": "https://www.youtube.com/watch?v=2_SSGPxQPUA",
+      "slug": "hercules"
+     }
+    ],
+    "videos": [
+     {
+      "url": "https://www.youtube.com/watch?v=ndWMK_a5S0U",
+      "title": "Boss guide with every phase",
+      "by": "Knullify"
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=KLY_2smxRM8",
+      "title": "How to defeat him",
+      "by": "MCOC NOOB"
+     }
+    ]
+   }
+  ],
+  "videos": [
+   {
+    "url": "https://www.youtube.com/watch?v=L7PRab5gRtA",
+    "title": "Dimensional Being objective walkthrough",
+    "by": "-NAGASE-"
+   }
+  ],
+  "sources": [
+   {
+    "label": "MCOC Vault (maps, defenders, nodes, rewards)",
+    "url": "https://www.mcocvault.com/quests"
+   },
+   {
+    "label": "MCOC Wiki: Eternity of Pain - Acceptance",
+    "url": "https://marvel-contestofchampions.fandom.com/wiki/Eternity_of_Pain_-_Acceptance"
+   }
+  ]
+ },
+ "shooting-stars": {
+  "title": "Shooting Stars",
+  "subtitle": "Six quests",
+  "blurb": "All six quests with maps, nodes and a video for every boss.",
+  "facts": [
+   [
+    "Released",
+    "May 10, 2023"
+   ],
+   [
+    "Quests",
+    "6"
+   ]
+  ],
+  "notes": [],
+  "quests": [
+   {
+    "map": "pve_may2023_shootingstar_1",
+    "fights": 19,
+    "energy": 1,
+    "rewards": [
+     "Antiquated Paragon Crystal",
+     "200,000× Gold",
+     "3× Selectable reward"
+    ],
+    "exploration": [
+     "Antiquated Paragon Crystal"
+    ],
+    "chests": "2 × tier 2, 2 × tier 3, 2 × tier 4",
+    "name": "1. Seventh Heaven",
+    "rating": 49000
+   },
+   {
+    "map": "pve_may2023_shootingstar_2",
+    "fights": 19,
+    "energy": 1,
+    "rewards": [
+     "Antiquated Paragon Crystal",
+     "200,000× Gold",
+     "3× Selectable reward"
+    ],
+    "exploration": [
+     "Antiquated Paragon Crystal"
+    ],
+    "chests": "2 × tier 2, 2 × tier 3, 2 × tier 4",
+    "name": "2. Cosmos Canyon",
+    "rating": 50000
+   },
+   {
+    "map": "pve_may2023_shootingstar_3",
+    "fights": 19,
+    "energy": 1,
+    "rewards": [
+     "Antiquated Paragon Crystal",
+     "300,000× Gold",
+     "4× Selectable reward"
+    ],
+    "exploration": [
+     "2× Antiquated Paragon Crystal"
+    ],
+    "chests": "2 × tier 2, 2 × tier 3, 2 × tier 4",
+    "name": "3. Set My Soul Alight",
+    "rating": 52000
+   },
+   {
+    "map": "pve_may2023_shootingstar_4",
+    "fights": 19,
+    "energy": 1,
+    "rewards": [
+     "Antiquated Paragon Crystal",
+     "300,000× Gold",
+     "4× Selectable reward"
+    ],
+    "exploration": [
+     "2× Antiquated Paragon Crystal"
+    ],
+    "chests": "2 × tier 2, 2 × tier 3, 2 × tier 4",
+    "name": "4. Queen of the Superficial",
+    "rating": 55000
+   },
+   {
+    "map": "pve_may2023_shootingstar_5",
+    "fights": 19,
+    "energy": 1,
+    "rewards": [
+     "Antiquated Paragon Crystal",
+     "400,000× Gold",
+     "5× Selectable reward"
+    ],
+    "exploration": [
+     "3× Antiquated Paragon Crystal"
+    ],
+    "chests": "2 × tier 2, 2 × tier 3, 2 × tier 4",
+    "name": "5. Fight For Our Rights",
+    "rating": 60000
+   },
+   {
+    "map": "pve_may2023_shootingstar_6",
+    "fights": 19,
+    "energy": 1,
+    "rewards": [
+     "Antiquated Paragon Crystal",
+     "400,000× Gold",
+     "5× Selectable reward"
+    ],
+    "exploration": [
+     "3× Antiquated Paragon Crystal"
+    ],
+    "chests": "2 × tier 2, 2 × tier 3, 2 × tier 4",
+    "name": "6. Fight To Survive",
+    "rating": 65000
+   }
+  ],
+  "bosses": [
+   {
+    "name": "Guillotine 2099",
+    "counters": [],
+    "videos": [
+     {
+      "url": "https://www.youtube.com/watch?v=IPFSJ-NmDa0",
+      "title": "Boss solo",
+      "by": "HX MCOC"
+     }
+    ],
+    "slug": "guillotine-2099"
+   },
+   {
+    "name": "Gorr",
+    "counters": [
+     {
+      "champion": "Mojo",
+      "url": "https://www.youtube.com/watch?v=6nm7CQwZLRs",
+      "slug": "mojo"
+     }
+    ],
+    "videos": [
+     {
+      "url": "https://www.youtube.com/watch?v=xHjHaFOg2Os",
+      "title": "Boss solo",
+      "by": "HX MCOC"
+     }
+    ],
+    "slug": "gorr"
+   },
+   {
+    "name": "Wong",
+    "counters": [],
+    "videos": [
+     {
+      "url": "https://www.youtube.com/watch?v=sGTpVSfx5wQ",
+      "title": "Boss solo",
+      "by": "HX MCOC"
+     }
+    ],
+    "slug": "wong"
+   },
+   {
+    "name": "Titania",
+    "counters": [],
+    "videos": [
+     {
+      "url": "https://www.youtube.com/watch?v=vZo2SwzUQVU",
+      "title": "Boss solo",
+      "by": "HX MCOC"
+     }
+    ],
+    "slug": "titania"
+   },
+   {
+    "name": "Elsa Bloodstone",
+    "counters": [],
+    "videos": [
+     {
+      "url": "https://www.youtube.com/watch?v=iDv6rPQ4DCM",
+      "title": "Boss fight",
+      "by": "Original GANDHI"
+     }
+    ],
+    "slug": "elsa-bloodstone"
+   },
+   {
+    "name": "Storm (Pyramid X)",
+    "counters": [
+     {
+      "champion": "Peni Parker",
+      "url": "https://www.youtube.com/watch?v=rblVFhnlEUI",
+      "slug": "peni-parker"
+     }
+    ],
+    "videos": [
+     {
+      "url": "https://www.youtube.com/watch?v=FzuqlFZxaxM",
+      "title": "Boss solo",
+      "by": "HX MCOC"
+     }
+    ],
+    "slug": "storm-pyramid-x"
+   }
+  ],
+  "videos": [
+   {
+    "url": "https://www.youtube.com/watch?v=Z4DhYxq_pUI",
+    "title": "All six bosses in one video",
+    "by": "MCOC NOOB"
+   }
+  ],
+  "sources": [
+   {
+    "label": "MCOC Vault (maps, defenders, nodes, rewards)",
+    "url": "https://www.mcocvault.com/quests"
+   },
+   {
+    "label": "MCOC Wiki: Special Event list",
+    "url": "https://marvel-contestofchampions.fandom.com/wiki/Special_Event"
+   }
+  ]
+ },
+ "wheel-of-fate": {
+  "title": "Wheel of Fate",
+  "subtitle": "Round and Round",
+  "blurb": "All three quests with the tag needed for every fight, maps, nodes and Thanos counters.",
+  "facts": [
+   [
+    "Released",
+    "June 11, 2025"
+   ],
+   [
+    "Restriction",
+    "7-Star champions only"
+   ],
+   [
+    "Boss",
+    "Thanos (Deathless)"
+   ]
+  ],
+  "notes": [
+   "Every fight has its own tag restriction, listed per quest below. Check them against your roster before you start."
+  ],
+  "quests": [
+   {
+    "map": "me_wheelfate2025_1",
+    "fights": 13,
+    "energy": 3,
+    "rewards": [
+     "5,000× 7-Star Hero Crystal Shards",
+     "5,000× 7-Star Titan Crystal Shards",
+     "Tier 4 Alpha Catalyst",
+     "3× Selectable reward"
+    ],
+    "exploration": [],
+    "name": "What Goes Around",
+    "rating": 999999,
+    "restrictions": "7-Star champions only",
+    "gates": [
+     "Gorr: 2024",
+     "Dazzler: 2021",
+     "Lady Deathstrike: Size: M + Metal",
+     "Enchantress: Psychic Shielding",
+     "Thor (Ragnarok): 10 Year Challenge",
+     "Arcade: Villain + Offensive: DOT",
+     "The Leader: 2022",
+     "Bullseye: 2019",
+     "Human Torch: Spider-Verse: Heroes",
+     "The Serpent: Size: M + Offensive: DOT",
+     "Spiral: Control: Denial",
+     "Dust: Size: S + Metal",
+     "Thanos (Deathless): X-Force"
+    ]
+   },
+   {
+    "map": "me_wheelfate2025_2",
+    "fights": 13,
+    "energy": 3,
+    "rewards": [
+     "7-Star Nexus Hero Crystal",
+     "7-Star Titan Crystal",
+     "2,500× 7-Star Awakening Gem Crystal Shards",
+     "Tier 7 Basic Catalyst",
+     "3× Tier 4 Alpha Catalyst",
+     "3× Selectable reward"
+    ],
+    "exploration": [],
+    "name": "Comes Around",
+    "rating": 999999,
+    "restrictions": "7-Star champions only",
+    "gates": [
+     "Gorr: Size: M + Defensive: Utility",
+     "Dazzler: Size: S + Defensive: Utility",
+     "Lady Deathstrike: Size: S + Offensive: Burst",
+     "Enchantress: Avengers + Male",
+     "Thor (Ragnarok): 2016",
+     "Arcade: Size: L + Offensive: Burst",
+     "The Leader: Thunderbolts",
+     "Bullseye: X-Men + Size: M",
+     "Human Torch: Gamma",
+     "The Serpent: Size: M + Offensive: Burst",
+     "Spiral: Mercenary",
+     "Dust: X-Men",
+     "Thanos (Deathless): Guardians of the Galaxy"
+    ]
+   },
+   {
+    "map": "me_wheelfate2025_3",
+    "fights": 13,
+    "energy": 3,
+    "rewards": [
+     "Selectable reward",
+     "7-Star Epoch Nexus Hero Crystal",
+     "7,500× 7-Star Awakening Gem Crystal Shards",
+     "2× Tier 7 Basic Catalyst",
+     "6× Tier 4 Alpha Catalyst"
+    ],
+    "exploration": [],
+    "name": "It Is Inevitable",
+    "rating": 999999,
+    "restrictions": "7-Star champions only",
+    "gates": [
+     "Gorr: 2014",
+     "Dazzler: Size: L + Defensive: Tank",
+     "Lady Deathstrike: Size: L + Offensive: Raw Damage",
+     "Enchantress: Mighty Avengers",
+     "Thor (Ragnarok): 2017",
+     "Arcade: Size: S + Offensive: Raw Damage",
+     "The Leader: 2018",
+     "Bullseye: 2025",
+     "Human Torch: 2015",
+     "The Serpent: 2023",
+     "Spiral: Wakandan",
+     "Dust: Size: L + Offensive: DOT",
+     "Thanos (Deathless): Dimensional Beings"
+    ]
+   }
+  ],
+  "bosses": [
+   {
+    "name": "Thanos (Deathless)",
+    "counters": [
+     {
+      "champion": "Jean Grey",
+      "url": "https://www.youtube.com/watch?v=W2cwEoHIv2U",
+      "why": "Quest 1.",
+      "slug": "jean-grey"
+     },
+     {
+      "champion": "America Chavez",
+      "url": "https://www.youtube.com/watch?v=ZpouSpTbCWw",
+      "why": "Quest 3.",
+      "slug": "america-chavez"
+     },
+     {
+      "champion": "Beta Ray Bill",
+      "url": "https://www.youtube.com/watch?v=_XPCXMVVkxo",
+      "slug": "beta-ray-bill"
+     },
+     {
+      "champion": "Deadpool",
+      "url": "https://www.youtube.com/watch?v=-PyBtKucf5Q",
+      "slug": "deadpool"
+     }
+    ],
+    "videos": [],
+    "slug": "thanos-deathless"
+   }
+  ],
+  "videos": [
+   {
+    "url": "https://www.youtube.com/watch?v=PuNVJnxMMeY",
+    "title": "All chapters, all solos",
+    "by": "MetalSonicDude"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=hAACRd5b-1A",
+    "title": "Quest 1 breakdown, all solos",
+    "by": "Munash"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=m7XQkLDZKzY",
+    "title": "Quest 1 revisit (2026)",
+    "by": "MCOC NOOB"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=jvqdEA5FNTU",
+    "title": "Quest 2 revisit (2026)",
+    "by": "MCOC NOOB"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Zzkd-PAnzVg",
+    "title": "Quest 3 revisit (2026)",
+    "by": "MCOC NOOB"
+   }
+  ],
+  "sources": [
+   {
+    "label": "MCOC Vault (maps, defenders, nodes, rewards)",
+    "url": "https://www.mcocvault.com/quests"
+   },
+   {
+    "label": "MCOC Wiki: Wheel of Fate",
+    "url": "https://marvel-contestofchampions.fandom.com/wiki/Wheel_of_Fate"
+   }
+  ]
+ },
+ "revenge-of-legends": {
+  "title": "Revenge of Legends",
+  "subtitle": "A Brutal Legacy",
+  "blurb": "The 11 Realm of Legends bosses in reverse, with map, nodes and Winter Soldier tips.",
+  "facts": [
+   [
+    "Released",
+    "September 3, 2026"
+   ],
+   [
+    "Restriction",
+    "6-Star and 7-Star champions only"
+   ],
+   [
+    "Boss",
+    "Winter Soldier"
+   ]
+  ],
+  "notes": [
+   "The Realm of Legends bosses return in reverse order, each with new nodes and abilities."
+  ],
+  "quests": [
+   {
+    "map": "me_aug2026_rev_4_Lv1",
+    "fights": 11,
+    "energy": 1,
+    "rewards": [
+     "3× 7-Star Ceo Crystal",
+     "Greater Empowered Crystal",
+     "Rank Up Gem",
+     "Tier 5 Alpha Catalyst",
+     "A emote",
+     "A title"
+    ],
+    "exploration": [],
+    "name": "A Brutal Legacy",
+    "rating": 9999999,
+    "restrictions": "6-Star and 7-Star champions only"
+   }
+  ],
+  "bosses": [
+   {
+    "name": "Winter Soldier",
+    "counters": [
+     {
+      "champion": "Knull",
+      "url": "https://www.youtube.com/watch?v=Ky6NOJFltEY",
+      "why": "Healing is very strong in this fight.",
+      "slug": "knull"
+     },
+     {
+      "champion": "Blade (Stellar-Forged)",
+      "url": "https://www.youtube.com/watch?v=Ky6NOJFltEY",
+      "why": "Healing is very strong in this fight.",
+      "slug": "blade-stellar-forged"
+     },
+     {
+      "champion": "Spider-Man (Symbiote)",
+      "url": "https://www.youtube.com/watch?v=Ky6NOJFltEY",
+      "why": "Healing is very strong in this fight.",
+      "slug": "spider-man-symbiote"
+     }
+    ],
+    "tips": [
+     "Play a 4-hit combo and leave off the combo ender so you do not trigger his reversal.",
+     "In the later stages, do not stun him or hit into his block. A 4-hit combo into Backdraft is the best loop.",
+     "On his Special 2, dash back to \"choose peace\" (it heals you from the special damage) or dash toward him to \"choose violence\".",
+     "Choosing violence or triggering a reversal gives him Energize. At 3 his Special 2 is unblockable.",
+     "Intercept or Backdraft to remove Prowess and heal."
+    ],
+    "tipsSource": {
+     "label": "Seatin Man of Legends",
+     "url": "https://www.youtube.com/watch?v=Ky6NOJFltEY"
+    },
+    "videos": [
+     {
+      "url": "https://www.youtube.com/watch?v=tpGA3hPCqU4",
+      "title": "Boss guide",
+      "by": "simula67"
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=J8cYSHcZ-WE",
+      "title": "Fight breakdown",
+      "by": "RichTheMan"
+     }
+    ],
+    "slug": "winter-soldier"
+   }
+  ],
+  "videos": [
+   {
+    "url": "https://www.youtube.com/watch?v=Aue3b_j1q60",
+    "title": "All fights",
+    "by": "Valtoq"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=6sWDb7HXLJk",
+    "title": "All fights and tips",
+    "by": "Spectral 282"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=3cgYMGJK8QU",
+    "title": "Full run with Venom, Knull and Spider-Man",
+    "by": "Seatin Man of Legends"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=KAXsWntjHQQ",
+    "title": "Cleared with 6-Star champions only",
+    "by": "MrCyberking"
+   }
+  ],
+  "sources": [
+   {
+    "label": "MCOC Vault (maps, defenders, nodes, rewards)",
+    "url": "https://www.mcocvault.com/quests"
+   },
+   {
+    "label": "MCOC Wiki: Revenge of Legends",
+    "url": "https://marvel-contestofchampions.fandom.com/wiki/Revenge_of_Legends"
+   }
+  ]
+ },
+ "paragon-gauntlet": {
+  "title": "Paragon Gauntlet",
+  "subtitle": "Monthly boss rush",
+  "blurb": "How it works, rewards and walkthrough videos. The boss line-up changes every month.",
+  "facts": [
+   [
+    "Unlock",
+    "Paragon story milestone"
+   ],
+   [
+    "Energy",
+    "1 per tile"
+   ],
+   [
+    "Team",
+    "3 champions"
+   ],
+   [
+    "Rating",
+    "55,000"
+   ],
+   [
+    "Since",
+    "September 2023"
+   ]
+  ],
+  "notes": [
+   "You fight every boss from the current monthly event quest one after another, plus two choice nodes.",
+   "Since version 50.1 you no longer need to explore the Thronebreaker event quest first.",
+   "The bosses change each month, so match your three champions to the current bosses in game."
+  ],
+  "quests": [],
+  "bosses": [],
+  "rewardList": [
+   "6-Star Nexus Hero Crystal",
+   "Tier 3 Alpha Catalyst",
+   "Tier 6 Basic Catalyst",
+   "A title",
+   "2× 25% Tier 6 Class Catalyst Fragment Crystal",
+   "1,400× Tier 1 Celestial Alloy Fragments",
+   "1,500× 6-Star Relic Crystal shards",
+   "3,000× 7-Star Crystal shards",
+   "2,000,000 Gold"
+  ],
+  "videos": [
+   {
+    "url": "https://www.youtube.com/watch?v=q6h3ujcgpK0",
+    "title": "Itemless guide (June 2025)",
+    "by": "Fallen-Avenger"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=zliuSQmH3Gg",
+    "title": "Every boss with 5-Star champions",
+    "by": "MCOC NOOB"
+   }
+  ],
+  "sources": [
+   {
+    "label": "MCOC Wiki: Paragon Gauntlet",
+    "url": "https://marvel-contestofchampions.fandom.com/wiki/Paragon_Gauntlet"
+   }
+  ]
+ },
+ "valiant-gauntlet": {
+  "title": "Valiant Gauntlet",
+  "subtitle": "Monthly challenge",
+  "blurb": "What it is, who can enter and past walkthroughs. The line-up changes every month.",
+  "facts": [
+   [
+    "Open to",
+    "Valiant players"
+   ],
+   [
+    "Released",
+    "May 2025 (version 50.1)"
+   ]
+  ],
+  "notes": [
+   "A tougher version of the current month’s quest, alongside the Paragon Gauntlet.",
+   "You do not need to explore the Thronebreaker event quest first.",
+   "The fights change each month. The videos below show earlier months, so use them for the style of fight, not this month’s line-up."
+  ],
+  "quests": [],
+  "bosses": [],
+  "videos": [
+   {
+    "url": "https://www.youtube.com/watch?v=lmMiGnSuf-0",
+    "title": "Mutant path guide (June 2025)",
+    "by": "4ormless"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=7uHoAEU1Zx4",
+    "title": "Quest 1 with Skill champions",
+    "by": "MCOC NOOB"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Ty5yhDWKwW0",
+    "title": "Quest 2 with Science champions",
+    "by": "MCOC NOOB"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=1QXgu5nvOhY",
+    "title": "Solvarch guide",
+    "by": "Bdizzle"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Kabam: V50.1 release notes",
+    "url": "https://playcontestofchampions.com/news/v50-1-release-notes/"
+   },
+   {
+    "label": "MCOC Wiki: Special Event list",
+    "url": "https://marvel-contestofchampions.fandom.com/wiki/Special_Event"
+   }
+  ]
+ }
+}
