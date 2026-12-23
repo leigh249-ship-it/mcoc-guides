@@ -5126,7 +5126,7 @@
        "suicides": {
         "verdict": "Viable (Alt Team / Partial)",
         "strategy": "Path 1 can be cleared with Recoil/Suicide masteries active, using 1 champion per fight and swapping in a fresh counter at the Choice Node.",
-        "hazards": "Flare's 60-second health drain stacks harshly with Liquid Courage/Double Edge and Recoil if you do not have class advantage or finish fights quickly."
+        "hazards": "Flare's 60-second health drain stacks harshly with Liquid Courage/Double Edge and Recoil if you do not have class advantage or finish fights quickly. The current map has Flare only on Routes 3 and 7. No health-draining node was found on Routes 1, 4, 6, 8 or 10 to 13."
        },
        "rewards": {
         "completion": [
@@ -5559,7 +5559,7 @@
        "suicides": {
         "verdict": "Viable (Alt Team / Partial)",
         "teams": "Max sig Namor",
-        "strategy": "Max sig Namor works seamlessly on the 7-1-3 Life Transfer / Spectre lane even while running Suicides."
+        "strategy": "Max sig Namor works seamlessly on the 7-1-3 Life Transfer / Spectre lane (Route 2 in the full map) even while running Suicides."
        },
        "rewards": {
         "completion": [
@@ -9494,7 +9494,7 @@
          ]
         }
        ],
-       "keyNotes": "Easy path node rules — Recharge: Blocking builds power for both sides (15% a second for the defender, 10% for you) and normal combat power gain is off. Power Shield: Your basic attacks deal no damage but still build power; Specials deal 400% more. Spite: While you have Buffs the defender gains 18% power a second. Special 2 Bias: The guide notes this defender is less likely to use Special 1. Enhanced Parry: A successful Parry gives you half a bar of power over 5 seconds.",
+       "keyNotes": "Node rules on Route 2 in the full map — Recharge: Blocking builds power for both sides (15% a second for the defender, 10% for you) and normal combat power gain is off. Power Shield: Your basic attacks deal no damage but still build power; Specials deal 400% more. Spite: While you have Buffs the defender gains 18% power a second. Special 2 Bias: The defender is more likely to use Special 2. Enhanced Parry: A successful Parry gives you half a bar of power over 5 seconds.",
        "source": {
         "label": "CaptainRaghu, MCOC Guide Blog",
         "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-4-easy-path.html",
@@ -10413,7 +10413,7 @@
        },
        "suicides": {
         "verdict": "Viable (Alt Team / Partial)",
-        "hazards": "Void on the Bleed lane is very punishing for Recoil/Suicide mastery setups."
+        "hazards": "Void on the Bleed Vulnerability lane (Routes 7 and 12 in the full map) is very punishing for Recoil/Suicide mastery setups."
        },
        "rewards": {
         "completion": [
@@ -10652,7 +10652,8 @@
        },
        "suicides": {
         "verdict": "Viable",
-        "strategy": "Both standard and Recoil/Suicide mastery setups work easily on the 8-1-3 Easy Path."
+        "strategy": "Both standard and Recoil/Suicide mastery setups work easily on the 8-1-3 Easy Path.",
+        "hazards": "Route 1 in the full map (Rage, Combo Party, Juke) has From My Cold Dead Hands: each Buff you Nullify, Stagger or Fate Seal deals burst damage to you."
        },
        "rewards": {
         "completion": [
@@ -13089,7 +13090,8 @@
        },
        "suicides": {
         "verdict": "Viable",
-        "strategy": "Recoil/Suicide masteries are confirmed viable across 8-3-1 runs with appropriate lane/boss counters."
+        "strategy": "Recoil/Suicide masteries are confirmed viable across 8-3-1 runs with appropriate lane/boss counters.",
+        "hazards": "Gorr boss: Cold Turkey deals burst damage to you when a Debuff is Purified or Cleansed off your champion."
        },
        "pathGuide": {
         "recommendedTeam": "Hulk, Titania, Scorpion (Venom synergy), Overseer, Human Torch, Galan, Longshot, Wiccan, Ronan",
@@ -13327,7 +13329,8 @@
        },
        "suicides": {
         "verdict": "Viable (Alt Team / Partial)",
-        "strategy": "Viable across 8-3 overall, though Bleed/Incinerate nuances on the Superior Iron Man path and Mephisto favor immune or SP3 attackers."
+        "strategy": "Viable across 8-3 overall, though Mephisto favors immune or SP3 attackers.",
+        "hazards": "Dormammu boss: Brute Force drains your health if you stop landing hits."
        },
        "pathGuide": {
         "recommendedTeam": "Hercules, Cosmic Ghost Rider, Hulkling, Human Torch, Void, Spider-Ham, Shuri",
@@ -16310,10 +16313,10 @@
         "label": "Moderate",
         "why": "Accessible opening quest with straightforward Cosmic Plasma and Mutant Power Shield lanes; Silver Surfer is widely rated one of the easiest bosses in 9.1."
        },
-       "keyNotes": "Introduces Act 9's streamlined 3-path layout (6 path defenders plus a choice of 1 of 3 bosses, with Choice Nodes right before the boss island). Path 1 rewards Armor Break Cosmics, Path 2 rewards buff-free Special nukers under Power Shield, and Path 3 introduces the new Scourge mechanic (Proliferate/Clarify).",
+       "keyNotes": "Introduces Act 9's streamlined 3-path layout (6 path defenders plus a choice of 1 of 3 bosses, with Choice Nodes right before the boss island). In the full map, Route 2 (Plasmatic Aura) rewards Armor Break Cosmics, Route 3 (Power Shield, Path 2 in the guide below) rewards buff-free Special nukers, and Route 1 introduces the new Scourge mechanic (Proliferate/Clarify).",
        "standard": {
         "teams": "Easy completion: Cosmic Armor Break team (Hercules, Venom, Cosmic Ghost Rider, Angela, Hulkling) plus a Mystic boss killer (Absorbing Man, Wiccan, or Kushala) for Silver Surfer.",
-        "strategy": "Take Path 1 (Middle) with Cosmic Armor Break attackers or Path 2 (Bottom) with buff-free Special nukers (Kate Bishop/Bishop/Domino), swap in your Mystic counter at the pre-boss Choice Node, and punish Silver Surfer's Specials to clear Occult Divinity."
+        "strategy": "Take Route 2 (Plasmatic Aura) with Cosmic Armor Break attackers or Route 3 (Power Shield) with buff-free Special nukers (Kate Bishop/Bishop/Domino), swap in your Mystic counter at the pre-boss Choice Node, and punish Silver Surfer's Specials to clear Occult Divinity."
        },
        "rewards": {
         "completion": [
@@ -16326,7 +16329,7 @@
         ]
        },
        "pathGuide": {
-        "recommendedTeam": "Path 1: Hercules (with Captain America Infinity War synergy), Angela, Cosmic Ghost Rider, Venom, Hulkling, Adam Warlock, Knull, The Serpent, Ronan. Path 2: Kate Bishop, Domino, Bishop, Storm, Storm (Pyramid X), Archangel, Joe Fixit, Onslaught, Apocalypse, Mister Sinister. Path 3: Angela (with Odin pre-fights), Ghost, Kingpin, Warlock, The Serpent.",
+        "recommendedTeam": "Route 2 (Plasmatic Aura): Hercules (with Captain America Infinity War synergy), Angela, Cosmic Ghost Rider, Venom, Hulkling, Adam Warlock, Knull, The Serpent, Ronan. Route 3 (Power Shield): Kate Bishop, Domino, Bishop, Storm, Storm (Pyramid X), Archangel, Joe Fixit, Onslaught, Apocalypse, Mister Sinister. Route 1 (Scourge): Angela (with Odin pre-fights), Ghost, Kingpin, Warlock, The Serpent.",
         "globalNotes": "Adrenaline Rush, Hold the Line, Pulling Rank - 7-Stars, Free Spirited - 3. Includes 1-3 Choice Nodes right before the boss island.",
         "paths": [
          {
@@ -16637,12 +16640,12 @@
        "difficulty": {
         "score": 2,
         "label": "Moderate",
-        "why": "Path 1 (Muscle Wizard) is very smooth with Juggernaut or DOT Mystics, though Vision (Aarkus) requires an Armor Break-immune Mystic and Storm (Pyramid X) has Shock Immunity."
+        "why": "The Muscle Wizard route (3 or 5) is very smooth with Juggernaut or DOT Mystics, though Vision (Aarkus) requires an Armor Break-immune Mystic and Storm (Pyramid X) has Shock Immunity."
        },
-       "keyNotes": "Features three distinct class/mechanic paths: Path 1 rewards Mystic champions gaining Unstoppable on knockdowns (Muscle Wizard), Path 2 is a Science Body Block lane, and Path 3 is a Scourge Defensive Ability Accuracy / Unblockable toggle lane. All three bosses are manageable with targeted class counters.",
+       "keyNotes": "Features three distinct class/mechanic paths: Routes 3 and 5 in the full map reward Mystic champions gaining Unstoppable on knockdowns (Muscle Wizard), Routes 2 and 4 are Science Body Block lanes, and Route 1 is a Scourge Defensive Ability Accuracy / Unblockable toggle lane. All three bosses are manageable with targeted class counters.",
        "standard": {
-        "teams": "Easy completion: Juggernaut + Kushala + Wiccan (or Doctor Doom for Vision (Aarkus)) for Path 1, plus Ironheart, Iron Man, or Nimrod (with Omega Sentinel synergy) for Storm (Pyramid X).",
-        "strategy": "Run Path 1 with Juggernaut and DOT Mystics, knocking down via Specials to trigger Muscle Wizard Unstoppable without risking Down And Out, then bait SP1 against Storm (Pyramid X)."
+        "teams": "Easy completion: Juggernaut + Kushala + Wiccan (or Doctor Doom for Vision (Aarkus)) for Route 3 or 5, plus Ironheart, Iron Man, or Nimrod (with Omega Sentinel synergy) for Storm (Pyramid X).",
+        "strategy": "Run Route 3 or 5 (Muscle Wizard) with Juggernaut and DOT Mystics, knocking down via Specials to trigger Muscle Wizard Unstoppable without risking Down And Out, then bait SP1 against Storm (Pyramid X)."
        },
        "rewards": {
         "completion": [
@@ -16655,7 +16658,7 @@
         ]
        },
        "pathGuide": {
-        "recommendedTeam": "Path 1: Juggernaut, Kushala, Wiccan, Symbiote Supreme, Doctor Doom, Werewolf By Night, Mojo, Wong, Absorbing Man. Path 2: Hulk, The Overseer, Silk, She-Hulk, Titania, Scorpion, Hulkling (for Warlock). Path 3: Onslaught, Silk, Archangel, Kate Bishop, Black Cat, Hyperion, Hercules, Nick Fury, Spider-Ham.",
+        "recommendedTeam": "Routes 3 and 5 (Muscle Wizard): Juggernaut, Kushala, Wiccan, Symbiote Supreme, Doctor Doom, Werewolf By Night, Mojo, Wong, Absorbing Man. Routes 2 and 4 (Body Block): Hulk, The Overseer, Silk, She-Hulk, Titania, Scorpion, Hulkling (for Warlock). Route 1 (Scourge): Onslaught, Silk, Archangel, Kate Bishop, Black Cat, Hyperion, Hercules, Nick Fury, Spider-Ham.",
         "globalNotes": "Adrenaline Rush, Hold the Line, Pulling Rank - 7-Stars, Free Spirited - 3. Includes 1-3 Choice Nodes right before the boss island.",
         "paths": [
          {
@@ -17762,12 +17765,12 @@
        "difficulty": {
         "score": 4,
         "label": "Very Hard",
-        "why": "Path 1 (Diss Track) is manageable with Science debuff stackers, but Path 3 (Scourge Power Detonation + Footloose featuring Red Skull and Nova) is brutal, and both Kraven and Shocker are punishing bosses."
+        "why": "Route 2 (Diss Track) is manageable with Science debuff stackers, but Route 1 (Scourge Power Detonation + Footloose featuring Red Skull and Nova) is brutal, and both Kraven and Shocker are punishing bosses."
        },
-       "keyNotes": "Path 1 combines Diss Track (3+ Debuffs required for damage) with Right Back At It (knockdowns purify debuffs and grant 4s Debuff Immunity). Path 3 (Scourge Power Detonation + Footloose) is best handled by ignoring Scourge charges and either nuking fast or neutralizing Footloose while throwing Specials before Power Detonate expires.",
+       "keyNotes": "Route 2 in the full map combines Diss Track (3+ Debuffs required for damage) with Right Back At It (knockdowns purify debuffs and grant 4s Debuff Immunity). Route 1 (Scourge Power Detonation + Footloose) is best handled by ignoring Scourge charges and either nuking fast or neutralizing Footloose while throwing Specials before Power Detonate expires.",
        "standard": {
         "teams": "Easy completion: Science Diss Track team (Scorpion with Venom synergy, Spider-Ham, Human Torch, Luke Cage, Photon) plus Hyperion or Hercules for Kraven boss.",
-        "strategy": "Run Path 1 with 1 point in Resonate if helpful, keeping 3+ Debuffs on defenders without knocking them down, then swap in Hyperion or Hercules at the Choice Node for Kraven (Heavy into Special in the corner)."
+        "strategy": "Run Route 2 (Diss Track) with 1 point in Resonate if helpful, keeping 3+ Debuffs on defenders without knocking them down, then swap in Hyperion or Hercules at the Choice Node for Kraven (Heavy into Special in the corner)."
        },
        "rewards": {
         "completion": [
@@ -17780,8 +17783,8 @@
         ]
        },
        "pathGuide": {
-        "recommendedTeam": "Path 1: Scorpion (with Venom synergy), Spider-Ham, Luke Cage, Photon, Human Torch, Hulk, Quicksilver, Void, Venom. Path 2: Doctor Doom, Wiccan, Dragon Man, Shang-Chi, Absorbing Man, Hulk, Kate Bishop, Hercules. Path 3: Wiccan, Symbiote Supreme, Hyperion, Hercules, Cosmic Ghost Rider, Hulkling, Titania, Odin.",
-        "globalNotes": "Adrenaline Rush, Hold the Line, Pulling Rank - 7-Stars, Free Spirited - 3. Includes 1-3 Choice Nodes right before the boss island. Running 1 point in the Resonate mastery helps reach 3 Debuffs on Path 1 (Diss Track).",
+        "recommendedTeam": "Route 2 (Diss Track): Scorpion (with Venom synergy), Spider-Ham, Luke Cage, Photon, Human Torch, Hulk, Quicksilver, Void, Venom. Route 3: Doctor Doom, Wiccan, Dragon Man, Shang-Chi, Absorbing Man, Hulk, Kate Bishop, Hercules. Route 1 (Scourge): Wiccan, Symbiote Supreme, Hyperion, Hercules, Cosmic Ghost Rider, Hulkling, Titania, Odin.",
+        "globalNotes": "Adrenaline Rush, Hold the Line, Pulling Rank - 7-Stars, Free Spirited - 3. Includes 1-3 Choice Nodes right before the boss island. Running 1 point in the Resonate mastery helps reach 3 Debuffs on Route 2 (Diss Track).",
         "paths": [
          {
           "name": "Path 3 (Scourge Power Detonation / Footloose)",
@@ -18055,10 +18058,10 @@
         "label": "Very Hard",
         "why": "Features the 6-phase Chapter Boss X-23 (Orochi), whose Violent Purge Degeneration and Aspect of Rage finale demand precise Heavy-into-Special Backfire intercepts—though #Metal/Armor-Up/DOT counters make her very soloable once learned."
        },
-       "keyNotes": "Finale of Chapter 9.1 culminating in the brand-new 6-phase Chapter Boss X-23 (Orochi). Path 1 (Bleed Vulnerability) is the easiest completion route, Path 2 is a Scourge lane, and Path 3 is a Mystic Loose Cannon lane. Every phase of Orochi resets her health bar and stacks permanent buffs until Phase 6 (Aspect of Rage).",
+       "keyNotes": "Finale of Chapter 9.1 culminating in the brand-new 6-phase Chapter Boss X-23 (Orochi). Route 1 (Bleed Vulnerability) in the full map is the easiest completion route, Route 2 is a Scourge lane, and Route 3 is a Mystic Loose Cannon lane. Every phase of Orochi resets her health bar and stacks permanent buffs until Phase 6 (Aspect of Rage).",
        "standard": {
-        "teams": "Easy completion: Skill Bleed team (Chee'ilth, Nick Fury, Venom, Black Cat) for Path 1, swapping in Lady Deathstrike, Ironheart, Magneto, or Onslaught at the Choice Node for X-23 (Orochi).",
-        "strategy": "Clear Path 1 (Bleed Vulnerability) quickly, swap in your Orochi counter at the Choice Node, and cycle 10+ DOTs into Heavy-intercepted Specials (Backfire) through Phases 1-5 before draining her power in Phase 6."
+        "teams": "Easy completion: Skill Bleed team (Chee'ilth, Nick Fury, Venom, Black Cat) for Route 1, swapping in Lady Deathstrike, Ironheart, Magneto, or Onslaught at the Choice Node for X-23 (Orochi).",
+        "strategy": "Clear Route 1 (Bleed Vulnerability) quickly, swap in your Orochi counter at the Choice Node, and cycle 10+ DOTs into Heavy-intercepted Specials (Backfire) through Phases 1-5 before draining her power in Phase 6."
        },
        "rewards": {
         "completion": [
