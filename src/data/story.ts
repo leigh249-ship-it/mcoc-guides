@@ -16,6 +16,7 @@ export interface Boss {
   suicideFriendly?: boolean; suicideNotes?: string;
   coreMechanics?: string; weakness?: string;
   recommendedCounters?: { champion: string; why?: string }[];
+  countersSource?: { label: string; url: string };
 }
 export interface PathFight { fightNumber: number; defender: string; classes?: string; pathNodes?: string[]; primaryChamp?: string; backupChamp?: string; notes?: string }
 export interface PathGuide { recommendedTeam?: string; globalNotes?: string; paths: { name: string; team?: string; notes?: string; fights: PathFight[] }[] }

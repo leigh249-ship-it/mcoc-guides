@@ -61,7 +61,8 @@ const hasDetail = !!(boss.class || boss.tags || imm || boss.coreMechanicsSummary
   {boss.weakness && <p class="text-sm text-emerald-200/90"><span class="text-emerald-400 font-medium">Weakness:</span> {boss.weakness}</p>}
   {boss.recommendedCounters && (
     <div class="space-y-1 text-sm"><h4 class="text-xs uppercase tracking-wider text-zinc-500">Recommended counters</h4>
-      <ul class="space-y-0.5 text-zinc-300">{boss.recommendedCounters.map((c) => <li><strong class="text-zinc-100">{c.champion}</strong>{c.why ? <span> — {c.why}</span> : ''}</li>)}</ul></div>
+      <ul class="space-y-0.5 text-zinc-300">{boss.recommendedCounters.map((c) => <li><strong class="text-zinc-100">{c.champion}</strong>{c.why ? <span> — {c.why}</span> : ''}</li>)}</ul>
+      {boss.countersSource && <p class="text-xs text-zinc-500">Counters from <a class="underline text-blue-400" href={boss.countersSource.url} target="_blank" rel="noopener">{boss.countersSource.label}</a>, reworded. Champions may have changed since.</p>}</div>
   )}
   {boss.suicideNotes && <p class="text-sm text-zinc-300"><span class="text-zinc-500">Suicides:</span> {boss.suicideFriendly === true ? 'Friendly. ' : boss.suicideFriendly === false ? 'Not friendly. ' : ''}{boss.suicideNotes}</p>}
 </div>

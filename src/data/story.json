@@ -5027,7 +5027,17 @@
            "name": "Enhanced Shock",
            "effect": "Shock effects on the Attacker gain 40% increased potency."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Any champion",
+           "why": "Parry so Black Widow shrugs it off and gains an Evade charge, then dexterity a basic attack to stun her and hit in that window"
+          }
+         ],
+         "countersSource": {
+          "label": "MCOC Guide, Act 7.1 boss counters (2021)",
+          "url": "https://www.mcoc-guide.com/act-7-1-book-2-all-bosses-counters/"
+         }
         },
         {
          "name": "Yondu",
@@ -5680,7 +5690,29 @@
            "name": "Defender Bias (Aggressive)",
            "effect": "The Defender is more likely to use Heavy Attacks and Dash Attacks."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Black Widow (Claire Voyant)",
+           "why": "Poison on the boss gives you +200% Attack"
+          },
+          {
+           "champion": "Archangel"
+          },
+          {
+           "champion": "Abomination (Immortal)"
+          },
+          {
+           "champion": "Man-Thing"
+          },
+          {
+           "champion": "Any hard hitter"
+          }
+         ],
+         "countersSource": {
+          "label": "MCOC Guide, Act 7.1 boss counters (2021)",
+          "url": "https://www.mcoc-guide.com/act-7-1-book-2-all-bosses-counters/"
+         }
         }
        ],
        "difficulty": {
@@ -5835,7 +5867,24 @@
            "name": "Power Overflow",
            "effect": "If this Defender has 10 Prowess Buffs when they activate a Special Attack it becomes Unblockable."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Ronan",
+           "why": "Can keep the boss stunned"
+          },
+          {
+           "champion": "Magneto"
+          },
+          {
+           "champion": "Spider-Man (Stark Enhanced)",
+           "why": "Drains power and auto-evades Specials"
+          }
+         ],
+         "countersSource": {
+          "label": "MCOC Guide, Act 7.1 boss counters (2021)",
+          "url": "https://www.mcoc-guide.com/act-7-1-book-2-all-bosses-counters/"
+         }
         },
         {
          "name": "Electro Luke",
@@ -6075,7 +6124,31 @@
            "name": "Power Overflow",
            "effect": "If this Defender has 10 Prowess Buffs when they activate a Special Attack it becomes Unblockable."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Warlock"
+          },
+          {
+           "champion": "Corvus Glaive",
+           "why": "With charges ready"
+          },
+          {
+           "champion": "Human Torch",
+           "why": "With pre-fight"
+          },
+          {
+           "champion": "Nick Fury",
+           "why": "Start on the first life so Coldsnap moves you to the second, where you are Stun Immune"
+          },
+          {
+           "champion": "Storm (Pyramid X)"
+          }
+         ],
+         "countersSource": {
+          "label": "MCOC Guide, Act 7.1 boss counters (2021)",
+          "url": "https://www.mcoc-guide.com/act-7-1-book-2-all-bosses-counters/"
+         }
         },
         {
          "name": "Spider-Witch",
@@ -6364,7 +6437,32 @@
            "name": "Unblockable Specials",
            "effect": "The Defender's Special Attacks are Passively Unblockable. This ability is not affected by Ability Accuracy."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Red Guardian",
+           "why": "Gains no Buffs, so Spite never triggers"
+          },
+          {
+           "champion": "Void",
+           "why": "Awakened"
+          },
+          {
+           "champion": "Petrify stops the power gain"
+          },
+          {
+           "champion": "Captain America (Infinity War)",
+           "why": "High signature with a Tech synergy"
+          },
+          {
+           "champion": "Human Torch",
+           "why": "With pre-fight"
+          }
+         ],
+         "countersSource": {
+          "label": "MCOC Guide, Act 7.2 boss counters (2021)",
+          "url": "https://www.mcoc-guide.com/act-7-2-all-bosses-counters/"
+         }
         },
         {
          "name": "Mole Man",
@@ -6390,7 +6488,27 @@
            "name": "No Hit-M...ercy (Buff) - 3",
            "effect": "When the Defender is knocked down they gain a +350% Cruelty Buff for 10 seconds. While the Defender has a Cruelty Buff, they can perform Critical Hits through the Attacker's Block."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Apocalypse",
+           "why": "His Debuffs cannot be shrugged off and his Heavy applies Bleed"
+          },
+          {
+           "champion": "Storm (Pyramid X)",
+           "why": "Passive Stun when he shrugs off the parry"
+          },
+          {
+           "champion": "Any champion with the White Magneto pre-fight"
+          },
+          {
+           "champion": "Any champion that can Bleed him"
+          }
+         ],
+         "countersSource": {
+          "label": "MCOC Guide, Act 7.2 boss counters (2021)",
+          "url": "https://www.mcoc-guide.com/act-7-2-all-bosses-counters/"
+         }
         },
         {
          "name": "M.O.D.O.K.",
@@ -6570,7 +6688,32 @@
            "name": "Unblockable Specials",
            "effect": "The Defender's Special Attacks are Passively Unblockable. This ability is not affected by Ability Accuracy."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Storm (Pyramid X)",
+           "why": "Spam Special 2 with Prowess stacked"
+          },
+          {
+           "champion": "Human Torch",
+           "why": "With pre-fight"
+          },
+          {
+           "champion": "Captain America (Infinity War)",
+           "why": "Stack Prowess and kinetic charges, then Special 2"
+          },
+          {
+           "champion": "Captain Marvel (Movie)",
+           "why": "Build Prowess and charges"
+          },
+          {
+           "champion": "Any hard hitter that is not #Metal"
+          }
+         ],
+         "countersSource": {
+          "label": "MCOC Guide, Act 7.2 boss counters (2021)",
+          "url": "https://www.mcoc-guide.com/act-7-2-all-bosses-counters/"
+         }
         },
         {
          "name": "Guardian",
@@ -6638,7 +6781,36 @@
            "name": "Heavy Assault",
            "effect": "Both Champions' Attack is increased by 500% when using a Heavy Attack. While charging a Heavy Attack, this Defender is Unstoppable, unaffected by Ability Accuracy Reduction."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Human Torch",
+           "why": "Parry and Heavy"
+          },
+          {
+           "champion": "better with pre-fight"
+          },
+          {
+           "champion": "Captain America (Infinity War)",
+           "why": "Weakness stops the Unblockable Specials"
+          },
+          {
+           "champion": "She-Hulk",
+           "why": "Heavy Slow stops the Unblockable Specials"
+          },
+          {
+           "champion": "Spider-Gwen",
+           "why": "Same Slow trick"
+          },
+          {
+           "champion": "Nick Fury",
+           "why": "Or any hard hitter using Heavy attacks"
+          }
+         ],
+         "countersSource": {
+          "label": "MCOC Guide, Act 7.2 boss counters (2021)",
+          "url": "https://www.mcoc-guide.com/act-7-2-all-bosses-counters/"
+         }
         }
        ],
        "keyNotes": "Easy path node rules — Power Shield: Your basic attacks deal no damage but still build power; Specials deal 400% more. Life Transfer: You lose 2% max health per second but Lifesteal 125% of damage dealt (changed by class relationships). Spectre of Ailment 1: Your Regeneration drops 33% for each non-damaging Debuff on you.",
@@ -6760,7 +6932,31 @@
            "name": "Star Power",
            "effect": "6-star Attackers have their Attack Rating permanently increased by +700."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Void",
+           "why": "Awakened"
+          },
+          {
+           "champion": "stops the regeneration"
+          },
+          {
+           "champion": "Apocalypse",
+           "why": "His Debuffs cannot be shrugged off"
+          },
+          {
+           "champion": "Storm (Pyramid X)",
+           "why": "Passive Stun when he shrugs"
+          },
+          {
+           "champion": "Any #Hero or #Metal champion with the White Magneto pre-fight"
+          }
+         ],
+         "countersSource": {
+          "label": "MCOC Guide, Act 7.2 boss counters (2021)",
+          "url": "https://www.mcoc-guide.com/act-7-2-all-bosses-counters/"
+         }
         },
         {
          "name": "Venom the Duck",
@@ -6816,7 +7012,43 @@
            "name": "Power Struggle",
            "effect": "The Attacker cannot gain Power during the fight through normal means. Each time the Defender reaches a full Bar of Power, the Attacker is granted one as well and whenever the Defender launches a Special Attack, the Attacker loses an equal amount of Power."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Guardian"
+          },
+          {
+           "champion": "Guillotine 2099",
+           "why": "Charge her first"
+          },
+          {
+           "champion": "Nick Fury"
+          },
+          {
+           "champion": "Spider-Man (Stark Enhanced)"
+          },
+          {
+           "champion": "Archangel"
+          },
+          {
+           "champion": "Human Torch",
+           "why": "With pre-fight"
+          },
+          {
+           "champion": "Magneto"
+          },
+          {
+           "champion": "Captain America (Infinity War)"
+          },
+          {
+           "champion": "Apocalypse",
+           "why": "With charges or a Horseman"
+          }
+         ],
+         "countersSource": {
+          "label": "MCOC Guide, Act 7.2 boss counters (2021)",
+          "url": "https://www.mcoc-guide.com/act-7-2-all-bosses-counters/"
+         }
         }
        ],
        "keyNotes": "Easy path node rules — Rust and Ruin: Striking the defender can apply a 10-second Armor Break to you (40% chance); five of them become permanent. Repulsive: Each Debuff on you makes you ignore 30% of your damage (max 90%); with Superiority the damage is reflected to the defender at 200% instead. Thorns: Contact attacks take 15% of the defender's Attack back as Physical damage. Enhanced Abilities: Abilities trigger 50% more often. Superiority: Even Footing: Matching the defender's class gives you Superiority.",
@@ -6954,7 +7186,31 @@
            "name": "Power Removal",
            "effect": "The first hit of Defender’s Special Attacks removes 100% of the Attacker's Power."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Guillotine 2099",
+           "why": "Ramped, with the Power Steal pre-fight"
+          },
+          {
+           "champion": "Red Hulk"
+          },
+          {
+           "champion": "Abomination (Immortal)",
+           "why": "Fire a Special while Meltdown is on you"
+          },
+          {
+           "champion": "Hulk (Immortal)"
+          },
+          {
+           "champion": "Ghost",
+           "why": "Better with the Wasp synergy"
+          }
+         ],
+         "countersSource": {
+          "label": "MCOC Guide, Act 7.2 boss counters (2021)",
+          "url": "https://www.mcoc-guide.com/act-7-2-all-bosses-counters/"
+         }
         },
         {
          "name": "Nova",
@@ -6980,7 +7236,32 @@
            "name": "Defender Bias (Aggressive)",
            "effect": "The Defender is more likely to use Heavy Attacks and Dash Attacks."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Doctor Doom",
+           "why": "Steals the power gain"
+          },
+          {
+           "champion": "better awakened"
+          },
+          {
+           "champion": "Magneto",
+           "why": "Ability Accuracy against #Metal"
+          },
+          {
+           "champion": "Human Torch",
+           "why": "Better with pre-fight"
+          },
+          {
+           "champion": "Void",
+           "why": "Heal Block makes the power gain hurt Nova"
+          }
+         ],
+         "countersSource": {
+          "label": "MCOC Guide, Act 7.2 boss counters (2021)",
+          "url": "https://www.mcoc-guide.com/act-7-2-all-bosses-counters/"
+         }
         },
         {
          "name": "Man-Thing",
@@ -7147,7 +7428,44 @@
            "name": "Juke",
            "effect": "When the Attacker performs a Combo-Ending Attack, they gain a Juke Charge increasing their Attack Rating by +7%. Max stacks: 10. All Charges are removed when performing the same Combo-Ending Attack twice in a row."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Nick Fury",
+           "why": "Easily applies more than 10 Debuffs in 30 seconds"
+          },
+          {
+           "champion": "Abomination (Immortal)",
+           "why": "Stacks Poison quickly"
+          },
+          {
+           "champion": "Sunspot"
+          },
+          {
+           "champion": "Human Torch"
+          },
+          {
+           "champion": "Annihilus"
+          },
+          {
+           "champion": "Guillotine 2099",
+           "why": "Ramped, hits through the Regeneration"
+          },
+          {
+           "champion": "Star-Lord",
+           "why": "Awakened"
+          },
+          {
+           "champion": "She-Hulk"
+          },
+          {
+           "champion": "Black Widow (Claire Voyant)"
+          }
+         ],
+         "countersSource": {
+          "label": "MCOC Guide, Act 7.2 boss counters (2021)",
+          "url": "https://www.mcoc-guide.com/act-7-2-all-bosses-counters/"
+         }
         },
         {
          "name": "Void",
@@ -7165,7 +7483,25 @@
            "name": "Force of Will",
            "effect": "The Defender is Immune to Ability Accuracy reduction Passives and Debuffs."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Nick Fury",
+           "why": "Parry, two Mediums twice, then parry into Heavy to keep 6 or more Bleeds up"
+          },
+          {
+           "champion": "Mole Man",
+           "why": "Avoid Specials and Heavies, or enter Frenzy for guaranteed Bleeds"
+          },
+          {
+           "champion": "Elsa Bloodstone",
+           "why": "She Purifies Debuffs automatically"
+          }
+         ],
+         "countersSource": {
+          "label": "MCOC Guide, Act 7.2 boss counters (2021)",
+          "url": "https://www.mcoc-guide.com/act-7-2-all-bosses-counters/"
+         }
         },
         {
          "name": "Dragon Man",
@@ -10304,7 +10640,31 @@
            "name": "Immunity (Bleed)",
            "effect": "The Defender is Immune to Bleed effects."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Odin"
+          },
+          {
+           "champion": "Angela"
+          },
+          {
+           "champion": "Hercules"
+          },
+          {
+           "champion": "Corvus Glaive"
+          },
+          {
+           "champion": "Colossus"
+          },
+          {
+           "champion": "Venom"
+          }
+         ],
+         "countersSource": {
+          "label": "Krain & Mirtle",
+          "url": "https://krain-mirtle.ru/en/guides/8.1.2"
+         }
         },
         {
          "name": "War Machine",
@@ -23387,7 +23747,31 @@
            "name": "Free Spirited - 2",
            "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Enchantress"
+          },
+          {
+           "champion": "Kindred"
+          },
+          {
+           "champion": "Spiral"
+          },
+          {
+           "champion": "Ebony Maw"
+          },
+          {
+           "champion": "Purgatory"
+          },
+          {
+           "champion": "Mojo"
+          }
+         ],
+         "countersSource": {
+          "label": "Krain & Mirtle",
+          "url": "https://krain-mirtle.ru/en/guides/10.2.1"
+         }
         },
         {
          "name": "Captain America (Infinity War)",
@@ -23438,7 +23822,28 @@
            "name": "Free Spirited - 2",
            "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Baron Zemo"
+          },
+          {
+           "champion": "Arnim Zola"
+          },
+          {
+           "champion": "Red Skull"
+          },
+          {
+           "champion": "Count Nefaria"
+          },
+          {
+           "champion": "Taskmaster"
+          }
+         ],
+         "countersSource": {
+          "label": "Krain & Mirtle",
+          "url": "https://krain-mirtle.ru/en/guides/10.2.1"
+         }
         },
         {
          "name": "Black Widow (Claire Voyant)",
@@ -23518,7 +23923,31 @@
            "name": "Power Plateau",
            "effect": "Class Power Boosts are disabled."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Venom"
+          },
+          {
+           "champion": "Knull"
+          },
+          {
+           "champion": "Angela"
+          },
+          {
+           "champion": "Iron Man"
+          },
+          {
+           "champion": "Cull Obsidian"
+          },
+          {
+           "champion": "Silver Surfer"
+          }
+         ],
+         "countersSource": {
+          "label": "Krain & Mirtle",
+          "url": "https://krain-mirtle.ru/en/guides/10.2.2"
+         }
         }
        ],
        "suicides": {
@@ -23582,7 +24011,31 @@
            "name": "Free Spirited - 2",
            "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Spider-Man (Symbiote)"
+          },
+          {
+           "champion": "Odin"
+          },
+          {
+           "champion": "Adam Warlock"
+          },
+          {
+           "champion": "Vision (Aarkus)"
+          },
+          {
+           "champion": "Galan"
+          },
+          {
+           "champion": "Phyla-Vell"
+          }
+         ],
+         "countersSource": {
+          "label": "Krain & Mirtle",
+          "url": "https://krain-mirtle.ru/en/guides/10.2.3"
+         }
         },
         {
          "name": "Punisher 2099",
@@ -23697,7 +24150,28 @@
            "name": "Power Plateau",
            "effect": "Class Power Boosts are disabled."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Storm"
+          },
+          {
+           "champion": "Storm (Pyramid X)"
+          },
+          {
+           "champion": "Emma Frost"
+          },
+          {
+           "champion": "Kitty Pryde"
+          },
+          {
+           "champion": "Dust"
+          }
+         ],
+         "countersSource": {
+          "label": "Krain & Mirtle",
+          "url": "https://krain-mirtle.ru/en/guides/10.2.4"
+         }
         }
        ],
        "suicides": {
