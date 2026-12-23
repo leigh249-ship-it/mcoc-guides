@@ -7876,7 +7876,34 @@
            "name": "Transducer - 1",
            "effect": "The Attacker's Offensive Combat Power Rate is increased by 60%, but 1.1% of their Max Power is Passively Power Drained every second."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Magneto",
+           "url": "https://www.youtube.com/watch?v=XUgybI8ta6k"
+          },
+          {
+           "champion": "Ghost",
+           "url": "https://www.youtube.com/watch?v=nzBpc4Wa9uw"
+          },
+          {
+           "champion": "Sorcerer Supreme",
+           "url": "https://www.youtube.com/watch?v=pLq-Duczhjc"
+          },
+          {
+           "champion": "Black Widow (Claire Voyant)",
+           "url": "https://www.youtube.com/watch?v=pLq-Duczhjc"
+          },
+          {
+           "champion": "Vision (Aarkus)",
+           "url": "https://www.youtube.com/watch?v=pLq-Duczhjc"
+          },
+          {
+           "champion": "Medusa",
+           "url": "https://www.youtube.com/watch?v=pLq-Duczhjc"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         },
         {
          "name": "Red Goblin",
@@ -7937,7 +7964,26 @@
            "name": "Defender Bias (Aggressive)",
            "effect": "The Defender is more likely to use Heavy Attacks and Dash Attacks."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Spider-Man (Stark Enhanced)",
+           "url": "https://www.youtube.com/watch?v=pLq-Duczhjc"
+          },
+          {
+           "champion": "Ghost",
+           "url": "https://www.youtube.com/watch?v=pLq-Duczhjc"
+          },
+          {
+           "champion": "Hit-Monkey",
+           "url": "https://www.youtube.com/watch?v=pLq-Duczhjc"
+          },
+          {
+           "champion": "Ebony Maw",
+           "url": "https://www.youtube.com/watch?v=pLq-Duczhjc"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         }
        ],
        "keyNotes": "Easy path node rules — Special Delivery: You start with 15 charges, losing one per basic hit and resetting on a Special. Run out and you take heavy Degeneration. Matador: You gain power only when the defender fires a Special (one bar each time). Special 1 Bias: The defender favours Special 1. Power Shield: Your basic attacks deal no damage but still build power; Specials deal 400% more. Hurt Locker: Using the same Special twice in a row plants a 5-second Delayed Blast. Land a Heavy to remove it, or lose 50% health. Tip: For the boss, any power-control champion works.",
@@ -8079,7 +8125,22 @@
            "name": "Energize - 1",
            "effect": "The Defender's Combat Power Rate is increased by 50%."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Magneto",
+           "url": "https://www.youtube.com/watch?v=jOtl10wFd-4"
+          },
+          {
+           "champion": "Doctor Doom",
+           "url": "https://www.youtube.com/watch?v=6NL6ED4GKY8"
+          },
+          {
+           "champion": "Ronin",
+           "url": "https://www.youtube.com/watch?v=e5Rrky-n0j0"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         },
         {
          "name": "Hulk (Immortal)",
@@ -8153,7 +8214,18 @@
            "name": "Return Policy - 3",
            "effect": "Whenever any of the Defenders Buffs are Nullified they gain 60% of a bar of Power. Armor Break Debuffs Nullify Armor Up Buffs."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Magneto",
+           "url": "https://www.youtube.com/watch?v=My4dN1Ief5A"
+          },
+          {
+           "champion": "Cosmic Ghost Rider",
+           "url": "https://www.youtube.com/watch?v=GVW6xqIDo5g"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         }
        ],
        "keyNotes": "Easy path node rules — Buffed Up: The defender takes no damage unless you have at least 3 Buffs (they can be the same type). Prey on the Feeble 2: When your Buffs are nullified, expire or fail, the defender gains +70% Special damage until its next Special. Shake and Bake: Every 10 seconds you gain a Concussion (-20% Ability Accuracy, max 5). Knocking the defender down clears them. Impatience: A Cosmic attacker's failed Buff always becomes a 7-second Fury (+80% Attack).",
@@ -8289,7 +8361,18 @@
            "name": "Stymied Defenses",
            "effect": "The Attacker cannot Evade or Auto-Block. Additionally, the Defender's attacks ignore Armor and Resistances."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Venompool",
+           "url": "https://www.youtube.com/watch?v=rsQyD2mYrrw"
+          },
+          {
+           "champion": "Ghost",
+           "url": "https://www.youtube.com/watch?v=rsQyD2mYrrw"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         },
         {
          "name": "Spider-Ham",
@@ -8311,7 +8394,30 @@
            "name": "Shifting Immunity - Bleed and Poison",
            "effect": "The Defender starts the fight with Bleed Immunity, which alternates every 10 second(s) with Poison Immunity. When an Immunity triggers, it Purifies any corresponding effects."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Venom",
+           "url": "https://www.youtube.com/watch?v=82IuT5h9hPE"
+          },
+          {
+           "champion": "Shang-Chi",
+           "url": "https://www.youtube.com/watch?v=3N6SIxQSj94"
+          },
+          {
+           "champion": "Professor X",
+           "url": "https://www.youtube.com/watch?v=4UL4WVAXAAg"
+          },
+          {
+           "champion": "Ronin",
+           "url": "https://www.youtube.com/watch?v=TWiogy3DJXc"
+          },
+          {
+           "champion": "Falcon",
+           "url": "https://www.youtube.com/watch?v=-kmm6ijGT-k"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         },
         {
          "name": "Spider-Man (Stealth Suit)",
@@ -8538,7 +8644,22 @@
            "name": "Prey on the Weak - 4",
            "effect": "The Defender gains 5% of their Max Power each time a Buff is Nullified or expires off the Attacker. Armor Break Debuffs Nullify Armor Up Buffs."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Doctor Doom",
+           "url": "https://www.youtube.com/watch?v=FkKLS_IW7ao"
+          },
+          {
+           "champion": "Black Widow (Claire Voyant)",
+           "url": "https://www.youtube.com/watch?v=R0M2cS8nDWs"
+          },
+          {
+           "champion": "America Chavez",
+           "url": "https://www.youtube.com/watch?v=8UGGjhNeHOE"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         },
         {
          "name": "Sorcerer Supreme",
@@ -8564,7 +8685,26 @@
            "name": "Prey on the Weak - 4",
            "effect": "The Defender gains 5% of their Max Power each time a Buff is Nullified or expires off the Attacker. Armor Break Debuffs Nullify Armor Up Buffs."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Doctor Octopus",
+           "url": "https://www.youtube.com/watch?v=hrmDSx8uoNY"
+          },
+          {
+           "champion": "Void",
+           "url": "https://www.youtube.com/watch?v=s-_u1y87_-8"
+          },
+          {
+           "champion": "Doctor Doom",
+           "url": "https://www.youtube.com/watch?v=e8-lgpLPvP8"
+          },
+          {
+           "champion": "Spider-Man (Miles Morales)",
+           "url": "https://www.youtube.com/watch?v=jgnTpLCwu14"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         }
        ],
        "keyNotes": "Easy path node rules — Redoubled Determination 3: Each Debuff gives the defender +65% Attack and +20% Combat Power Rate; Bleed, Poison and Armor Break count twice. Right Back at It 2: Knocking the defender down with a Heavy or Special gives it 6 seconds of Debuff Immunity. Live Wire: Both fighters' strikes have a 20% chance to Shock. Shock Vulnerability: Your attacks get +200% Attack against a Shocked defender. Thunderstruck: Shock deals 25% more, and other damage to the defender is cut by 90%. Tip: For the boss, bring a champion with no Buffs, or one immune to Stagger and Nullify.",
@@ -8702,7 +8842,18 @@
            "name": "Tenacity - 3",
            "effect": "When inflicted with a Debuff, this Defender has a 75% chance to Purify the effect after 0.35 seconds."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Apocalypse",
+           "url": "https://www.youtube.com/watch?v=SEly9ltQd4g"
+          },
+          {
+           "champion": "Professor X",
+           "url": "https://www.youtube.com/watch?v=xsMvj9srPsE"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         },
         {
          "name": "Warlock",
@@ -8728,7 +8879,26 @@
            "name": "Bubble Shield - 1",
            "effect": "Each time the Attacker Blocks an attack, they are inflicted with an indefinite Bubble Shield Passive, reducing their Block Proficiency by 2%. Every 10 stacks makes the Defender's next attack Passively Unblockable."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Magneto",
+           "url": "https://www.youtube.com/watch?v=6gdskjK4-1I"
+          },
+          {
+           "champion": "Hercules",
+           "url": "https://www.youtube.com/watch?v=MDsMFj-SKDA"
+          },
+          {
+           "champion": "Medusa",
+           "url": "https://www.youtube.com/watch?v=NyVF03CPmR8"
+          },
+          {
+           "champion": "Odin",
+           "url": "https://www.youtube.com/watch?v=3nMcUb0lfl8"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         },
         {
          "name": "Cable",
@@ -9188,7 +9358,30 @@
            "name": "Defender Bias (Aggressive)",
            "effect": "The Defender is more likely to use Heavy Attacks and Dash Attacks."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Magneto",
+           "url": "https://www.youtube.com/watch?v=s11k7IAXayI"
+          },
+          {
+           "champion": "Quake",
+           "url": "https://www.youtube.com/watch?v=0BazAnGH1_I"
+          },
+          {
+           "champion": "Angela",
+           "url": "https://www.youtube.com/watch?v=U3u6BuZh8Jo"
+          },
+          {
+           "champion": "King Groot",
+           "url": "https://www.youtube.com/watch?v=pJIMudKkthM"
+          },
+          {
+           "champion": "Guardian",
+           "url": "https://www.youtube.com/watch?v=PAamsNnXJwA"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         },
         {
          "name": "Ultron",
@@ -9214,7 +9407,26 @@
            "name": "Return Policy - 5",
            "effect": "Whenever any of the Defenders Buffs are Nullified they gain 100% of a bar of Power. Armor Break Debuffs Nullify Armor Up Buffs."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Magneto",
+           "url": "https://www.youtube.com/watch?v=WU-L2pLZCeU"
+          },
+          {
+           "champion": "Venompool",
+           "url": "https://www.youtube.com/watch?v=AQUuK15uO14"
+          },
+          {
+           "champion": "The Hood",
+           "url": "https://www.youtube.com/watch?v=IY7raPyll3c"
+          },
+          {
+           "champion": "Captain America (Infinity War)",
+           "url": "https://www.youtube.com/watch?v=pc2d_DGSzwY"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         }
        ],
        "keyNotes": "Easy path node rules — Burnout: Each defender Special adds +10% Special damage; at 10 charges they are spent and it is Power Locked for 10 seconds. Using Dexterity against its Specials adds an extra charge. Time to Strike: If the defender would gain power or health while Heal Blocked or Power Locked, it takes Degeneration instead. Kinetic Transference 3: Your blocked hits give the defender 10% power, doubled if they dealt no damage. Tip: Damage-over-time, Power Control, Heal Block and Nullify champions are the ones to bring.",
@@ -9344,7 +9556,22 @@
            "name": "Defender Reluctancy (Special 1)",
            "effect": "The Defender is less likely to activate Special Attack 1."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Nimrod",
+           "url": "https://www.youtube.com/watch?v=1ZcJbIbmZcI"
+          },
+          {
+           "champion": "Abomination (Immortal)",
+           "url": "https://www.youtube.com/watch?v=yuiBpFMNaRQ"
+          },
+          {
+           "champion": "Hercules",
+           "url": "https://www.youtube.com/watch?v=uh2vYAdux-I"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         },
         {
          "name": "Crossbones",
@@ -9413,7 +9640,18 @@
            "name": "Energize - 2",
            "effect": "The Defender's Combat Power Rate is increased by 100%."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Captain America (Infinity War)",
+           "url": "https://www.youtube.com/watch?v=wFLoBtgQexE"
+          },
+          {
+           "champion": "Hercules",
+           "url": "https://www.youtube.com/watch?v=kDF4clecdgo"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         }
        ],
        "keyNotes": "Easy path node rules — Arcane Zeal: A Mystic attacker filling a power bar gains +80% Special damage for 15 seconds; Nullifying a defender Buff makes these permanent (max 5). Turtling: If you land nothing for 6 seconds the defender gains Armor Up (max 3). Power Shield 2.0: The defender takes 90% less damage except from Specials, which gain +200% Attack per power bar spent. Static Defence 3: Hitting a defender with Armor Up has a 15% chance to Shock you. Armor Break Immunity: The defender cannot be Armor Broken. Tip: With the Magneto (White) and Odin pre-fight, the guide says any champion can take the boss.",
@@ -9555,7 +9793,22 @@
            "name": "Defender Reluctancy (Special 1)",
            "effect": "The Defender is less likely to activate Special Attack 1."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Symbiote Supreme",
+           "url": "https://www.youtube.com/watch?v=UsAv2Tfnbdc"
+          },
+          {
+           "champion": "Black Widow (Claire Voyant)",
+           "url": "https://www.youtube.com/watch?v=whyBDH0F8vc"
+          },
+          {
+           "champion": "Doctor Doom",
+           "url": "https://www.youtube.com/watch?v=POqB4kyjWBw"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         },
         {
          "name": "Mangog",
@@ -9622,7 +9875,22 @@
            "name": "Immunity (Shock)",
            "effect": "The Defender is Immune to Shock effects."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Human Torch",
+           "url": "https://www.youtube.com/watch?v=aTMGbRhs4cQ"
+          },
+          {
+           "champion": "Blade",
+           "url": "https://www.youtube.com/watch?v=RN9vSTbLWpQ"
+          },
+          {
+           "champion": "Archangel",
+           "url": "https://www.youtube.com/watch?v=GmEfpIEqkDI"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         }
        ],
        "keyNotes": "Easy path node rules — Cosmic Fracture: A Cosmic attacker's Light hits can Armor Break (50%, or 100% on a Critical). Ionized Armor 2: After each Special the defender gains a lasting +10% Armor Up. Divine Barrier 3: Against Mystic attackers the defender is periodically immune to Nullify, Fateseal and Stagger for 10 seconds. Tactical Recycling: Knockdown turns the defender's Armor Breaks into Armor Up; at 6 it spends them to hit you with Direct damage. Powerful: The defender ignores all Power manipulation.",
@@ -9805,7 +10073,22 @@
            "name": "Boost Buff (Unstoppable) 2",
            "effect": "The Defender's Unstoppable Buffs gain +50% duration and Ability Accuracy. While an Unstoppable Buff is active, the Defender fights more aggressively."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Doctor Doom",
+           "url": "https://www.youtube.com/watch?v=nHCwVdNMgEQ"
+          },
+          {
+           "champion": "Absorbing Man",
+           "url": "https://www.youtube.com/watch?v=J8p56iS035A"
+          },
+          {
+           "champion": "Black Widow (Claire Voyant)",
+           "url": "https://www.youtube.com/watch?v=noIUHu3c870"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         },
         {
          "name": "Super-Skrull",
@@ -9827,7 +10110,26 @@
            "name": "Stun Vulnerability",
            "effect": "While the Defender is Stunned, the Attacker's Attack Rating is increased by 200% when landing an attack."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Hercules",
+           "url": "https://www.youtube.com/watch?v=irHwzikIngM"
+          },
+          {
+           "champion": "Venompool",
+           "url": "https://www.youtube.com/watch?v=phIDboTDTkQ"
+          },
+          {
+           "champion": "Black Widow (Claire Voyant)",
+           "url": "https://www.youtube.com/watch?v=vlSRfrDQGx0"
+          },
+          {
+           "champion": "Diablo",
+           "url": "https://www.youtube.com/watch?v=v3yA1wSNdkI"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         }
        ],
        "keyNotes": "Node rules on Route 2 in the full map — Recharge: Blocking builds power for both sides (15% a second for the defender, 10% for you) and normal combat power gain is off. Power Shield: Your basic attacks deal no damage but still build power; Specials deal 400% more. Spite: While you have Buffs the defender gains 18% power a second. Special 2 Bias: The defender is more likely to use Special 2. Enhanced Parry: A successful Parry gives you half a bar of power over 5 seconds.",
@@ -9873,7 +10175,26 @@
            "name": "Picture of Health",
            "effect": "The Defender is Immune to Regen Rate Modification."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Blade",
+           "url": "https://www.youtube.com/watch?v=hT4f6l6Yb40"
+          },
+          {
+           "champion": "Kingpin",
+           "url": "https://www.youtube.com/watch?v=c7eahgg3QIg"
+          },
+          {
+           "champion": "Nick Fury",
+           "url": "https://www.youtube.com/watch?v=sTVkw9lriz4"
+          },
+          {
+           "champion": "Archangel",
+           "url": "https://www.youtube.com/watch?v=JC9DxYazQXY"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         },
         {
          "name": "Killmonger",
@@ -9963,7 +10284,22 @@
            "name": "Defender Bias (Aggressive)",
            "effect": "The Defender is more likely to use Heavy Attacks and Dash Attacks."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Warlock",
+           "url": "https://www.youtube.com/watch?v=kryh12GeckE"
+          },
+          {
+           "champion": "Nimrod",
+           "url": "https://www.youtube.com/watch?v=wwJxHPqEjb4"
+          },
+          {
+           "champion": "Ultron",
+           "url": "https://www.youtube.com/watch?v=JSFBlJ-eOzk"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         }
        ],
        "keyNotes": "Easy path node rules — Superiority: Even Footing: Matching the defender's class gives you Superiority. Entry Fee: Each Debuff on the defender can be Purified; each of your Buffs cuts that chance by 30%. Head Rush: Every 12th Debuff the defender Purifies Stuns (every 6th with Superiority). Stun Vulnerability: Your attacks get +200% Attack against a Stunned defender. From My Cold Dead Hands: Removing a defender Buff deals a burst of Direct damage to you. Tip: Cosmic and Tech champions are the suggested classes; Odin pairs well with the Heimdall synergy.",
@@ -12237,7 +12573,26 @@
            "name": "Special Burst Lock Down - 2",
            "effect": "When the Defender activates a Special Attack, the Attacker is inflicted with a Heal Block and an Armor Break Debuff reducing Armor Rating by 35%, each lasting 10 seconds."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Apocalypse",
+           "url": "https://www.youtube.com/watch?v=r5RIwA7GInM"
+          },
+          {
+           "champion": "Hercules",
+           "url": "https://www.youtube.com/watch?v=bQZ65WD_rD4"
+          },
+          {
+           "champion": "Sunspot",
+           "url": "https://www.youtube.com/watch?v=tB_xCNAChfU"
+          },
+          {
+           "champion": "Human Torch",
+           "url": "https://www.youtube.com/watch?v=aCZrSoHwsf0"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         },
         {
          "name": "Domino",
@@ -12452,7 +12807,26 @@
            "name": "Do Not Disturb - 3",
            "effect": "The Defender has 100% increased Ability Accuracy. Each Non-Damaging Debuff reduces potency by 33%."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Black Widow (Claire Voyant)",
+           "url": "https://www.youtube.com/watch?v=jnXdMws-USg"
+          },
+          {
+           "champion": "Doctor Doom",
+           "url": "https://www.youtube.com/watch?v=cf7fh4Voa_8"
+          },
+          {
+           "champion": "Hercules",
+           "url": "https://www.youtube.com/watch?v=QlV4-cXPFi4"
+          },
+          {
+           "champion": "Sorcerer Supreme",
+           "url": "https://www.youtube.com/watch?v=83gSVHgorbo"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         },
         {
          "name": "Joe Fixit",
@@ -12743,7 +13117,18 @@
            "name": "Heavy Assault",
            "effect": "Both Champions' Attack is increased by 500% when using a Heavy Attack. While charging a Heavy Attack, this Defender is Unstoppable, unaffected by Ability Accuracy Reduction."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Apocalypse",
+           "url": "https://www.youtube.com/watch?v=SSLdXrxo3G4"
+          },
+          {
+           "champion": "Archangel",
+           "url": "https://www.youtube.com/watch?v=5XMANghTHbA"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         }
        ],
        "difficulty": {
@@ -12909,7 +13294,22 @@
            "name": "Mighty Charge - 1",
            "effect": "When the Defender Dashes forward they Purify all Debuffs and become Debuff Immune until the end of the Dash Attack."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Hulkling",
+           "url": "https://www.youtube.com/watch?v=tKQYpcxkAEk"
+          },
+          {
+           "champion": "Galan",
+           "url": "https://www.youtube.com/watch?v=J7EKCBNzEP8"
+          },
+          {
+           "champion": "Magneto",
+           "url": "https://www.youtube.com/watch?v=jrnp4mHxUBY"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         },
         {
          "name": "Kitty Pryde",
@@ -12937,7 +13337,14 @@
            "name": "Tech Ascendancy - 3",
            "effect": "Tech Attackers gain +40% Attack Rating, and Cosmic Attackers gain +20% Attack Rating.\\nMutant Attackers lose -40% Attack Rating."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Iron Man (Infamous)",
+           "url": "https://www.youtube.com/watch?v=7I-3zDgP6cw"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         }
        ],
        "difficulty": {
@@ -24074,7 +24481,14 @@
            "name": "Free Spirited - 2",
            "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Yelena Belova",
+           "url": "https://www.youtube.com/watch?v=2epVHqPRAq0"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         },
         {
          "name": "Franken-Castle",
@@ -24113,7 +24527,14 @@
            "name": "Free Spirited - 2",
            "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Dani Moonstar",
+           "url": "https://www.youtube.com/watch?v=y_qTvsEB5ns"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         }
        ],
        "suicides": {
@@ -24231,7 +24652,14 @@
            "name": "Free Spirited - 2",
            "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Doctor Strange",
+           "url": "https://www.youtube.com/watch?v=QIHfn9_a9Yg"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         },
         {
          "name": "Cassandra Nova",
@@ -24266,7 +24694,14 @@
            "name": "Free Spirited - 2",
            "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Shuri",
+           "url": "https://www.youtube.com/watch?v=QIHfn9_a9Yg"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         },
         {
          "name": "Magik",
@@ -24309,7 +24744,14 @@
            "name": "Free Spirited - 2",
            "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Spider-Man (Classic)",
+           "url": "https://www.youtube.com/watch?v=QIHfn9_a9Yg"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         }
        ],
        "suicides": {
@@ -24350,7 +24792,38 @@
            "name": "Powerful - 1",
            "effect": "The Defender is Immune to Power Drain, Power Burn, Power Steal, Power Lock, Special Lock, and Enervate effects."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Lady Deathstrike",
+           "url": "https://www.youtube.com/watch?v=vueXF_gOQ1U"
+          },
+          {
+           "champion": "Sentinel",
+           "url": "https://www.youtube.com/watch?v=vueXF_gOQ1U"
+          },
+          {
+           "champion": "Juggernaut",
+           "url": "https://www.youtube.com/watch?v=vueXF_gOQ1U"
+          },
+          {
+           "champion": "She-Hulk (Deathless)",
+           "url": "https://www.youtube.com/watch?v=vueXF_gOQ1U"
+          },
+          {
+           "champion": "Guillotine 2099",
+           "url": "https://www.youtube.com/watch?v=vueXF_gOQ1U"
+          },
+          {
+           "champion": "Star-Lord (Stellar-Forged)",
+           "url": "https://www.youtube.com/watch?v=vueXF_gOQ1U"
+          },
+          {
+           "champion": "Peni Parker",
+           "url": "https://www.youtube.com/watch?v=vueXF_gOQ1U"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         }
        ],
        "suicides": {
@@ -24410,7 +24883,14 @@
            "name": "Free Spirited - 2",
            "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Scorpion",
+           "url": "https://www.youtube.com/watch?v=3AvaQcT-_ag"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         },
         {
          "name": "Thor (Ragnarok)",
@@ -24492,7 +24972,14 @@
            "name": "Free Spirited - 2",
            "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Thanos",
+           "url": "https://www.youtube.com/watch?v=GuhHemIYrIk"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         }
        ],
        "suicides": {
@@ -24529,7 +25016,38 @@
            "name": "Power Plateau",
            "effect": "Class Power Boosts are disabled."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Joe Fixit",
+           "url": "https://www.youtube.com/watch?v=UlmBUDoiQRs"
+          },
+          {
+           "champion": "Spider-Ham",
+           "url": "https://www.youtube.com/watch?v=UlmBUDoiQRs"
+          },
+          {
+           "champion": "Silk",
+           "url": "https://www.youtube.com/watch?v=UlmBUDoiQRs"
+          },
+          {
+           "champion": "Spider-Punk",
+           "url": "https://www.youtube.com/watch?v=UlmBUDoiQRs"
+          },
+          {
+           "champion": "Abomination (Immortal)",
+           "url": "https://www.youtube.com/watch?v=UlmBUDoiQRs"
+          },
+          {
+           "champion": "She-Hulk (Deathless)",
+           "url": "https://www.youtube.com/watch?v=UlmBUDoiQRs"
+          },
+          {
+           "champion": "Photon",
+           "url": "https://www.youtube.com/watch?v=UlmBUDoiQRs"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         }
        ],
        "suicides": {
@@ -24712,7 +25230,30 @@
            "name": "Power Plateau",
            "effect": "Class Power Boosts are disabled."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Quicksilver",
+           "url": "https://www.youtube.com/watch?v=keFvl_Fdhkg"
+          },
+          {
+           "champion": "Silk",
+           "url": "https://www.youtube.com/watch?v=keFvl_Fdhkg"
+          },
+          {
+           "champion": "Northstar",
+           "url": "https://www.youtube.com/watch?v=keFvl_Fdhkg"
+          },
+          {
+           "champion": "Black Cat",
+           "url": "https://www.youtube.com/watch?v=keFvl_Fdhkg"
+          },
+          {
+           "champion": "Carina",
+           "url": "https://www.youtube.com/watch?v=HHDZ4ZEPdPg"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         }
        ],
        "suicides": {
@@ -24734,7 +25275,14 @@
         {
          "name": "Carina (Chronoserpent)",
          "class": "Superior",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Carina",
+           "url": "https://www.youtube.com/watch?v=Z-qrVihTQJ0"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         }
        ],
        "suicides": {
@@ -24766,7 +25314,30 @@
            "name": "Power Plateau",
            "effect": "Class Power Boosts are disabled."
           }
-         ]
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Guillotine 2099",
+           "url": "https://www.youtube.com/watch?v=URLpPPaFAEQ"
+          },
+          {
+           "champion": "Peni Parker",
+           "url": "https://www.youtube.com/watch?v=URLpPPaFAEQ"
+          },
+          {
+           "champion": "Ironheart",
+           "url": "https://www.youtube.com/watch?v=URLpPPaFAEQ"
+          },
+          {
+           "champion": "Doctor Strange",
+           "url": "https://www.youtube.com/watch?v=_XVoNdt-w3A"
+          },
+          {
+           "champion": "Purgatory",
+           "url": "https://www.youtube.com/watch?v=R3dvulTocns"
+          }
+         ],
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
         }
        ],
        "suicides": {

@@ -15,7 +15,8 @@ export interface Boss {
   forms?: { name: string; treatedAs?: string; mechanics?: string }[];
   suicideFriendly?: boolean; suicideNotes?: string;
   coreMechanics?: string; weakness?: string;
-  recommendedCounters?: { champion: string; why?: string }[];
+  recommendedCounters?: { champion: string; why?: string; url?: string }[];
+  countersNote?: string;
   countersSource?: { label: string; url: string };
 }
 export interface PathFight { fightNumber: number; defender: string; classes?: string; pathNodes?: string[]; primaryChamp?: string; backupChamp?: string; notes?: string }
