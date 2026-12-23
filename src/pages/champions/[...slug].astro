@@ -1,4 +1,5 @@
 ---
+import { parseSynergies } from '../../data/synergies';
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import MasteryToggle from '../../components/MasteryToggle.astro';
@@ -104,6 +105,7 @@ export async function getStaticPaths() {
 }
 
 const { champ, recommendedFor, champMap } = Astro.props;
+const championNames = new Set<string>(Object.values(champMap));
 
 const classColors: Record<string, string> = {
   Mutant: 'bg-amber-500/20 text-amber-300 border-amber-500/30',
@@ -226,7 +228,19 @@ const categoryColors: Record<Backlink['category'], string> = {
     {champ.synergyBonuses && (
       <section class="space-y-3">
         <h2 class="text-xl font-semibold">Synergy Bonuses</h2>
-        <p class="text-sm text-zinc-300 rounded-lg bg-zinc-900 border border-zinc-800 p-4 leading-relaxed">{champ.synergyBonuses}</p>
+        {parseSynergies(champ.synergyBonuses, championNames).map((group) => (
+          <div class="space-y-2">
+            {group.label && <h3 class="text-xs uppercase tracking-wider text-zinc-500">{group.label}</h3>}
+            <ul class="rounded-lg bg-zinc-900 border border-zinc-800 divide-y divide-zinc-800 text-sm leading-relaxed">
+              {group.entries.map((e) => (
+                <li class="p-4">
+                  {e.name && <strong class="block text-zinc-100">{e.name}</strong>}
+                  <span class="text-zinc-300">{e.text}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
       </section>
     )}
 
