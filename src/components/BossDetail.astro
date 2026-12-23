@@ -1,7 +1,15 @@
 ---
+import { getCollection } from 'astro:content';
 import { pretty, type Boss } from '../data/story';
 interface Props { boss: Boss; champSlug?: string | null; }
 const { boss, champSlug } = Astro.props;
+// Counter names link to their champion page. A trailing "(with ...)" or "(best)" stays as plain text.
+const bySlug = new Map((await getCollection('champions')).map((c) => [c.data.name, c.id]));
+const link = (champion: string) => {
+  const [, name, rest] = champion.match(/^(.*?)( \((?:with |best)[^)]*\))?$/)!;
+  const slug = bySlug.get(name);
+  return slug ? { slug, name, rest: rest ?? '' } : { slug: null, name: champion, rest: '' };
+};
 const imm = boss.keyImmunitiesAndResistances;
 const hasDetail = !!(boss.class || boss.tags || imm || boss.coreMechanicsSummary || boss.coreAbilities || boss.coreMechanics || boss.specials || boss.phases || boss.forms);
 ---
@@ -61,7 +69,7 @@ const hasDetail = !!(boss.class || boss.tags || imm || boss.coreMechanicsSummary
   {boss.weakness && <p class="text-sm text-emerald-200/90"><span class="text-emerald-400 font-medium">Weakness:</span> {boss.weakness}</p>}
   {boss.recommendedCounters && (
     <div class="space-y-1 text-sm"><h4 class="text-xs uppercase tracking-wider text-zinc-500">Recommended counters</h4>
-      <ul class="space-y-0.5 text-zinc-300">{boss.recommendedCounters.map((c) => <li><strong class="text-zinc-100">{c.champion}</strong>{c.why ? <span> — {c.why}</span> : ''}{c.url && <a class="ml-2 text-xs underline text-blue-400" href={c.url} target="_blank" rel="noopener">video</a>}</li>)}</ul>
+      <ul class="space-y-0.5 text-zinc-300">{boss.recommendedCounters.map((c) => <li><strong class="text-zinc-100">{link(c.champion).slug ? <a href={`/champions/${link(c.champion).slug}`} class="hover:text-emerald-300 underline decoration-zinc-600 underline-offset-2">{link(c.champion).name}</a> : link(c.champion).name}{link(c.champion).rest}</strong>{c.why ? <span> — {c.why}</span> : ''}{c.url && <a class="ml-2 text-xs underline text-blue-400" href={c.url} target="_blank" rel="noopener">video</a>}</li>)}</ul>
       {boss.countersNote && <p class="text-xs text-zinc-500">{boss.countersNote}</p>}
       {boss.countersSource && <p class="text-xs text-zinc-500">Counters from <a class="underline text-blue-400" href={boss.countersSource.url} target="_blank" rel="noopener">{boss.countersSource.label}</a>, reworded. Champions may have changed since.</p>}</div>
   )}

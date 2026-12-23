@@ -6700,7 +6700,7 @@
            "why": "Stack Prowess and kinetic charges, then Special 2"
           },
           {
-           "champion": "Captain Marvel (Movie)",
+           "champion": "Captain Marvel",
            "why": "Build Prowess and charges"
           },
           {
@@ -14027,7 +14027,7 @@
            "why": "Passive Shocks and Mutant/Skill control."
           },
           {
-           "champion": "Infamous Iron Man",
+           "champion": "Iron Man (Infamous)",
            "why": "High armor and Shock burst."
           },
           {
@@ -14493,7 +14493,7 @@
            "why": "Ability Accuracy reduction prevents Rock Stacks."
           },
           {
-           "champion": "Immortal Abomination",
+           "champion": "Abomination (Immortal)",
            "why": "High Acid Burn damage."
           }
          ],
@@ -14729,7 +14729,7 @@
          "coreMechanics": "Standard Bishop Incinerate/Prowess threats; community explicitly warns against bringing Nimrod here.",
          "recommendedCounters": [
           {
-           "champion": "Infamous Iron Man",
+           "champion": "Iron Man (Infamous)",
            "why": "SP3 into SP2 nukes Bishop safely."
           },
           {
@@ -15264,7 +15264,7 @@
            "why": "#Metal magnetization dominates Howard."
           },
           {
-           "champion": "Serpent",
+           "champion": "The Serpent",
            "why": "Bypasses Miss/Evade with Cosmic burst."
           },
           {
@@ -16177,7 +16177,7 @@
            "why": "High Cosmic burst and survivability."
           },
           {
-           "champion": "Serpent",
+           "champion": "The Serpent",
            "why": "High durability and burst."
           }
          ],
@@ -16488,7 +16488,7 @@
            "why": "High-sig Angela bypasses Auto-Block and shrugs Coldsnap."
           },
           {
-           "champion": "Serpent",
+           "champion": "The Serpent",
            "why": "Cosmic True Focus/burst ignores Auto-Block."
           },
           {
@@ -18898,7 +18898,7 @@
            "champion": "Dani Moonstar"
           },
           {
-           "champion": "Serpent"
+           "champion": "The Serpent"
           },
           {
            "champion": "Stryfe"
@@ -19071,7 +19071,7 @@
            "champion": "Kate Bishop"
           },
           {
-           "champion": "Serpent"
+           "champion": "The Serpent"
           },
           {
            "champion": "Onslaught"
@@ -19117,7 +19117,7 @@
            "champion": "Human Torch"
           },
           {
-           "champion": "Serpent"
+           "champion": "The Serpent"
           },
           {
            "champion": "Kate Bishop"
@@ -19182,7 +19182,7 @@
            "champion": "Hulkbuster"
           },
           {
-           "champion": "Iron Man (Silver Centurion)"
+           "champion": "Silver Centurion"
           }
          ],
          "bossNodes": [
@@ -19296,7 +19296,7 @@
            "champion": "Hulkling"
           },
           {
-           "champion": "Serpent"
+           "champion": "The Serpent"
           },
           {
            "champion": "Odin"
@@ -19419,7 +19419,7 @@
            "champion": "Arcade"
           },
           {
-           "champion": "Serpent"
+           "champion": "The Serpent"
           },
           {
            "champion": "Onslaught"
@@ -19702,7 +19702,7 @@
          "chapterBoss": false,
          "recommendedCounters": [
           {
-           "champion": "Serpent"
+           "champion": "The Serpent"
           },
           {
            "champion": "Onslaught"
@@ -20215,7 +20215,7 @@
          "chapterBoss": false,
          "recommendedCounters": [
           {
-           "champion": "Serpent"
+           "champion": "The Serpent"
           },
           {
            "champion": "Venom"
@@ -20290,7 +20290,7 @@
          "chapterBoss": false,
          "recommendedCounters": [
           {
-           "champion": "Serpent"
+           "champion": "The Serpent"
           },
           {
            "champion": "Vox"
@@ -21047,7 +21047,7 @@
            "champion": "Namor"
           },
           {
-           "champion": "Werewolf by Night"
+           "champion": "Werewolf By Night"
           },
           {
            "champion": "Quicksilver"
@@ -22648,7 +22648,7 @@
            "champion": "Vox"
           },
           {
-           "champion": "Serpent"
+           "champion": "The Serpent"
           },
           {
            "champion": "Corvus Glaive"
@@ -23078,7 +23078,7 @@
            "champion": "Okoye"
           },
           {
-           "champion": "Serpent"
+           "champion": "The Serpent"
           },
           {
            "champion": "Hulkling"
