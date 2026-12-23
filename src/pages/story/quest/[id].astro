@@ -105,6 +105,10 @@ const typeLabel = questTypeLabel(quest);
       </section>
     )}
 
+    {quest.source && (
+      <p class="text-xs text-zinc-500">Node, defender and champion suggestions are based on <a class="underline text-blue-400" href={quest.source.url} target="_blank" rel="noopener">{quest.source.label}</a>, reworded. Game content may have changed since it was written.</p>
+    )}
+
     <nav class="flex justify-between gap-4 text-sm border-t border-zinc-800 pt-4">
       {prev ? <a href={`/story/quest/${prev.id}`} class="text-emerald-400 hover:underline">← {prev.title}</a> : <span />}
       {next ? <a href={`/story/quest/${next.id}`} class="text-emerald-400 hover:underline">{next.title} →</a> : <span />}

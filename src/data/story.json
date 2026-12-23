@@ -6090,9 +6090,111 @@
         },
         {
          "name": "M.O.D.O.K.",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Magneto"
+          },
+          {
+           "champion": "Mole Man"
+          },
+          {
+           "champion": "Killmonger"
+          },
+          {
+           "champion": "Falcon"
+          },
+          {
+           "champion": "Angela"
+          },
+          {
+           "champion": "Corvus Glaive (with the Proxima Midnight synergy)"
+          }
+         ]
         }
-       ]
+       ],
+       "keyNotes": "Easy path node rules — Energy Adoption: Ice 2: 50% chance to apply Coldsnap when the defender is struck or you block. Off while the defender is Armor Broken; the defender resists Coldsnap and regenerates 1% health per second while it lasts. Energy Adoption: Fire 2: 50% chance to apply Incinerate on contact. Off while the defender is Bleeding; the defender resists Incinerate and regenerates 1% health per second while it lasts. Blood in the Water 2: While you have any Debuff the defender gains +150% Attack. Stun Vulnerability: Your attacks get +200% Attack against a Stunned defender. Juggling Act: You start immune to Coldsnap; charging a Heavy swaps the immunity to Incinerate, and it swaps back after your Special.",
+       "pathGuide": {
+        "recommendedTeam": "Colossus, Emma Frost, Human Torch, Silver Surfer, Annihilus, Ghost, Quake, Falcon",
+        "globalNotes": "Act 7 global nodes: a Special 3 is active. 6-Star attackers get a permanent +700 Fury (Star Power). Adrenaline Rush gives the attacker up to 100% damage reduction, scaling with Adrenaline, and Hold The Line gives up to +80 Block Proficiency the same way.",
+        "paths": [
+         {
+          "name": "Easy path (the boss follows these fights)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Black Bolt",
+            "pathNodes": [
+             "Energy Adoption: Ice 2",
+             "Energy Adoption: Fire 2",
+             "Blood in the Water 2",
+             "Stun Vulnerability",
+             "Juggling Act"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Professor X",
+            "pathNodes": [
+             "Energy Adoption: Ice 2",
+             "Energy Adoption: Fire 2",
+             "Blood in the Water 2",
+             "Stun Vulnerability",
+             "Juggling Act"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Scarlet Witch",
+            "pathNodes": [
+             "Energy Adoption: Ice 2",
+             "Energy Adoption: Fire 2",
+             "Blood in the Water 2",
+             "Stun Vulnerability",
+             "Juggling Act"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Stryfe",
+            "pathNodes": [
+             "Energy Adoption: Ice 2",
+             "Energy Adoption: Fire 2",
+             "Blood in the Water 2",
+             "Stun Vulnerability",
+             "Juggling Act"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Captain Marvel (Movie)",
+            "pathNodes": [
+             "Energy Adoption: Ice 2",
+             "Energy Adoption: Fire 2",
+             "Blood in the Water 2",
+             "Stun Vulnerability",
+             "Juggling Act"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Juggernaut",
+            "pathNodes": [
+             "Energy Adoption: Ice 2",
+             "Energy Adoption: Fire 2",
+             "Blood in the Water 2",
+             "Stun Vulnerability",
+             "Juggling Act"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       "source": {
+        "label": "CaptainRaghu, MCOC Guide Blog",
+        "url": "https://www.mcocguideblog.com/2021/06/mcoc-act-7-book-2-chapter-2-easy-path.html"
+       }
       },
       {
        "id": "7-2-2",
@@ -6110,13 +6212,103 @@
         },
         {
          "name": "Guardian",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Magneto"
+          },
+          {
+           "champion": "Doctor Doom"
+          },
+          {
+           "champion": "Corvus Glaive"
+          },
+          {
+           "champion": "Black Widow (Claire Voyant)"
+          },
+          {
+           "champion": "Mole Man"
+          },
+          {
+           "champion": "Angela"
+          }
+         ]
         },
         {
          "name": "Tigra",
          "chapterBoss": false
         }
-       ]
+       ],
+       "keyNotes": "Easy path node rules — Power Shield: Your basic attacks deal no damage but still build power; Specials deal 400% more. Life Transfer: You lose 2% max health per second but Lifesteal 125% of damage dealt (changed by class relationships). Spectre of Ailment 1: Your Regeneration drops 33% for each non-damaging Debuff on you.",
+       "pathGuide": {
+        "recommendedTeam": "Colossus, Ghost, Corvus Glaive, Cosmic Ghost Rider, Captain America (Infinity War), Mole Man, Hit-Monkey, Hyperion, Magik, Blade, Vision (Aarkus)",
+        "globalNotes": "Act 7 global nodes: a Special 3 is active. 6-Star attackers get a permanent +700 Fury (Star Power). Adrenaline Rush gives the attacker up to 100% damage reduction, scaling with Adrenaline, and Hold The Line gives up to +80 Block Proficiency the same way.",
+        "paths": [
+         {
+          "name": "Easy path (the boss follows these fights)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Black Widow (Deadly Origin)",
+            "pathNodes": [
+             "Power Shield",
+             "Life Transfer",
+             "Spectre of Ailment 1"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Longshot",
+            "pathNodes": [
+             "Power Shield",
+             "Life Transfer",
+             "Spectre of Ailment 1"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Spider-Man (Miles Morales)",
+            "pathNodes": [
+             "Power Shield",
+             "Life Transfer",
+             "Spectre of Ailment 1"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Phoenix",
+            "pathNodes": [
+             "Power Shield",
+             "Life Transfer",
+             "Spectre of Ailment 1"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Black Panther (Civil War)",
+            "pathNodes": [
+             "Power Shield",
+             "Life Transfer",
+             "Spectre of Ailment 1"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Medusa",
+            "pathNodes": [
+             "Power Shield",
+             "Life Transfer",
+             "Spectre of Ailment 1"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       "source": {
+        "label": "CaptainRaghu, MCOC Guide Blog",
+        "url": "https://www.mcocguideblog.com/2021/06/mcoc-act-7-book-2-chapter-2-easy-path.html"
+       }
       },
       {
        "id": "7-2-3",
@@ -6134,13 +6326,115 @@
         },
         {
          "name": "Venom the Duck",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Elsa Bloodstone"
+          },
+          {
+           "champion": "Mole Man"
+          },
+          {
+           "champion": "Hit-Monkey"
+          },
+          {
+           "champion": "Ghost"
+          },
+          {
+           "champion": "Angela"
+          },
+          {
+           "champion": "Corvus Glaive"
+          }
+         ]
         },
         {
          "name": "Punisher 2099",
          "chapterBoss": false
         }
-       ]
+       ],
+       "keyNotes": "Easy path node rules — Rust and Ruin: Striking the defender can apply a 10-second Armor Break to you (40% chance); five of them become permanent. Repulsive: Each Debuff on you makes you ignore 30% of your damage (max 90%); with Superiority the damage is reflected to the defender at 200% instead. Thorns: Contact attacks take 15% of the defender's Attack back as Physical damage. Enhanced Abilities: Abilities trigger 50% more often. Superiority: Even Footing: Matching the defender's class gives you Superiority.",
+       "pathGuide": {
+        "recommendedTeam": "Quake, Falcon, Professor X, Stryfe, Namor, Black Widow (Classic, max signature)",
+        "globalNotes": "Act 7 global nodes: a Special 3 is active. 6-Star attackers get a permanent +700 Fury (Star Power). Adrenaline Rush gives the attacker up to 100% damage reduction, scaling with Adrenaline, and Hold The Line gives up to +80 Block Proficiency the same way.",
+        "paths": [
+         {
+          "name": "Easy path (the boss follows these fights)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Hulk (Ragnarok)",
+            "pathNodes": [
+             "Rust and Ruin",
+             "Repulsive",
+             "Thorns",
+             "Enhanced Abilities",
+             "Superiority: Even Footing"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Proxima Midnight",
+            "pathNodes": [
+             "Rust and Ruin",
+             "Repulsive",
+             "Thorns",
+             "Enhanced Abilities",
+             "Superiority: Even Footing"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Squirrel Girl",
+            "pathNodes": [
+             "Rust and Ruin",
+             "Repulsive",
+             "Thorns",
+             "Enhanced Abilities",
+             "Superiority: Even Footing"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Spider-Gwen",
+            "pathNodes": [
+             "Rust and Ruin",
+             "Repulsive",
+             "Thorns",
+             "Enhanced Abilities",
+             "Superiority: Even Footing"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Corvus Glaive",
+            "pathNodes": [
+             "Rust and Ruin",
+             "Repulsive",
+             "Thorns",
+             "Enhanced Abilities",
+             "Superiority: Even Footing"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Night Thrasher",
+            "pathNodes": [
+             "Rust and Ruin",
+             "Repulsive",
+             "Thorns",
+             "Enhanced Abilities",
+             "Superiority: Even Footing"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       "source": {
+        "label": "CaptainRaghu, MCOC Guide Blog",
+        "url": "https://www.mcocguideblog.com/2021/06/mcoc-act-7-book-2-chapter-2-easy-path.html"
+       }
       },
       {
        "id": "7-2-4",
@@ -6162,9 +6456,102 @@
         },
         {
          "name": "Man-Thing",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "She-Hulk"
+          },
+          {
+           "champion": "Red Guardian"
+          },
+          {
+           "champion": "Red Hulk"
+          },
+          {
+           "champion": "Hulk (Immortal)"
+          },
+          {
+           "champion": "Quake"
+          }
+         ]
         }
-       ]
+       ],
+       "keyNotes": "Easy path node rules — Slumber: The defender starts Stunned and Power Locked for 15 seconds. Flare: You deal 300% more damage but Degenerate over 60 seconds. Particle Protector: 85% chance for the defender to Glance your hits, ignoring Ability Accuracy reduction. Size Matters: Which of your hits cannot be Glanced depends on your size: Extra Large, all; Large, Specials, Intercepts and Heavies; Medium, Intercepts and Heavies; Small, Heavies only.",
+       "pathGuide": {
+        "recommendedTeam": "Hyperion, Corvus Glaive, Mole Man, Venom, Red Hulk, Sentinel, Warlock, Apocalypse, Hulk (Immortal)",
+        "globalNotes": "Act 7 global nodes: a Special 3 is active. 6-Star attackers get a permanent +700 Fury (Star Power). Adrenaline Rush gives the attacker up to 100% damage reduction, scaling with Adrenaline, and Hold The Line gives up to +80 Block Proficiency the same way.",
+        "paths": [
+         {
+          "name": "Easy path (the boss follows these fights)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Howard the Duck",
+            "pathNodes": [
+             "Slumber",
+             "Flare",
+             "Particle Protector",
+             "Size Matters"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Cull Obsidian",
+            "pathNodes": [
+             "Slumber",
+             "Flare",
+             "Particle Protector",
+             "Size Matters"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Rocket Raccoon",
+            "pathNodes": [
+             "Slumber",
+             "Flare",
+             "Particle Protector",
+             "Size Matters"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Beast",
+            "pathNodes": [
+             "Slumber",
+             "Flare",
+             "Particle Protector",
+             "Size Matters"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Warlock",
+            "pathNodes": [
+             "Slumber",
+             "Flare",
+             "Particle Protector",
+             "Size Matters"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Falcon",
+            "pathNodes": [
+             "Slumber",
+             "Flare",
+             "Particle Protector",
+             "Size Matters"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       "source": {
+        "label": "CaptainRaghu, MCOC Guide Blog",
+        "url": "https://www.mcocguideblog.com/2021/06/mcoc-act-7-book-2-chapter-2-easy-path.html"
+       }
       },
       {
        "id": "7-2-5",
@@ -6186,9 +6573,105 @@
         },
         {
          "name": "Dragon Man",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Human Torch"
+          },
+          {
+           "champion": "She-Hulk"
+          },
+          {
+           "champion": "Void"
+          },
+          {
+           "champion": "Magneto"
+          },
+          {
+           "champion": "Luke Cage"
+          },
+          {
+           "champion": "Sunspot"
+          }
+         ]
         }
-       ]
+       ],
+       "keyNotes": "Easy path node rules — Rage: Damage per hit is capped at 2.5% of the defender's health. Hitting the cap gives a permanent 50% Fury; five make the defender Unblockable. Powershield: Basic attacks deal no damage; Specials deal 400% more. Hurt Locker: Using the same Special twice in a row plants a 5-second Delayed Blast. Land a Heavy to remove it. Poison Vulnerability: Poisoned defenders take 200% more damage. Tip: Nullifiers and power-gain champions with big Specials do well here, as do Poison attackers.",
+       "pathGuide": {
+        "recommendedTeam": "Black Widow (Claire Voyant), Symbiote Supreme, Morningstar, Doctor Voodoo, Venom, Doctor Doom, Tigra, Archangel, Abomination (Immortal), Abomination, Mysterio",
+        "globalNotes": "Act 7 global nodes: a Special 3 is active. 6-Star attackers get a permanent +700 Fury (Star Power). Adrenaline Rush gives the attacker up to 100% damage reduction, scaling with Adrenaline, and Hold The Line gives up to +80 Block Proficiency the same way.",
+        "paths": [
+         {
+          "name": "Easy path (the boss follows these fights)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Spider-Man (Miles Morales)",
+            "pathNodes": [
+             "Rage",
+             "Powershield",
+             "Hurt Locker",
+             "Poison Vulnerability"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Psylocke",
+            "pathNodes": [
+             "Rage",
+             "Powershield",
+             "Hurt Locker",
+             "Poison Vulnerability"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Quake",
+            "pathNodes": [
+             "Rage",
+             "Powershield",
+             "Hurt Locker",
+             "Poison Vulnerability"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Ghost Rider",
+            "pathNodes": [
+             "Rage",
+             "Powershield",
+             "Hurt Locker",
+             "Poison Vulnerability"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Captain America (Infinity War)",
+            "pathNodes": [
+             "Rage",
+             "Powershield",
+             "Hurt Locker",
+             "Poison Vulnerability"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Ægon",
+            "pathNodes": [
+             "Rage",
+             "Powershield",
+             "Hurt Locker",
+             "Poison Vulnerability"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       "source": {
+        "label": "CaptainRaghu, MCOC Guide Blog",
+        "url": "https://www.mcocguideblog.com/2021/06/mcoc-act-7-book-2-chapter-2-easy-path.html"
+       }
       },
       {
        "id": "7-2-6",
@@ -6270,9 +6753,99 @@
          ],
          "suicideFriendly": false,
          "suicideNotes": "Requires frequent SP1/SP2/SP3 knockdowns in Phase 4 and zero DoT value (100% DoT potency reduction).",
-         "chapterBoss": true
+         "chapterBoss": true,
+         "recommendedCounters": [
+          {
+           "champion": "Nick Fury"
+          },
+          {
+           "champion": "Colossus (with his best synergy team)"
+          },
+          {
+           "champion": "Professor X"
+          },
+          {
+           "champion": "Doctor Doom"
+          }
+         ]
         }
-       ]
+       ],
+       "keyNotes": "Easy path node rules — Buff Synthesis: Gaining Precision while you have Fury turns them into a Prowess that adds 50% Special damage. Special Connoisseur: The defender takes 90% less damage except from Specials made with Prowess. Icarus: Hitting or Stunning the defender gives you a 10-second Fury; at eight you Degenerate. Landing an attack clears them. Matador: You gain power only when the defender fires a Special (one bar each time).",
+       "pathGuide": {
+        "recommendedTeam": "Corvus Glaive, Captain Marvel (Movie), Angela, Ghost, Doctor Doom, Killmonger, Wasp, Korg, Professor X, Sunspot, Storm (Pyramid X)",
+        "globalNotes": "Act 7 global nodes: a Special 3 is active. 6-Star attackers get a permanent +700 Fury (Star Power). Adrenaline Rush gives the attacker up to 100% damage reduction, scaling with Adrenaline, and Hold The Line gives up to +80 Block Proficiency the same way.",
+        "paths": [
+         {
+          "name": "Easy path (the boss follows these fights)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Ultron",
+            "pathNodes": [
+             "Buff Synthesis",
+             "Special Connoisseur",
+             "Icarus",
+             "Matador"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Silver Surfer",
+            "pathNodes": [
+             "Buff Synthesis",
+             "Special Connoisseur",
+             "Icarus",
+             "Matador"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Hulkbuster",
+            "pathNodes": [
+             "Buff Synthesis",
+             "Special Connoisseur",
+             "Icarus",
+             "Matador"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Gambit",
+            "pathNodes": [
+             "Buff Synthesis",
+             "Special Connoisseur",
+             "Icarus",
+             "Matador"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Captain Marvel (Movie)",
+            "pathNodes": [
+             "Buff Synthesis",
+             "Special Connoisseur",
+             "Icarus",
+             "Matador"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Guillotine 2099",
+            "pathNodes": [
+             "Buff Synthesis",
+             "Special Connoisseur",
+             "Icarus",
+             "Matador"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       "source": {
+        "label": "CaptainRaghu, MCOC Guide Blog",
+        "url": "https://www.mcocguideblog.com/2021/06/mcoc-act-7-book-2-chapter-2-easy-path.html"
+       }
       }
      ]
     },
@@ -6297,13 +6870,112 @@
         },
         {
          "name": "Red Goblin",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Ronan (best)"
+          },
+          {
+           "champion": "Tigra"
+          },
+          {
+           "champion": "Magik"
+          },
+          {
+           "champion": "Doctor Doom"
+          },
+          {
+           "champion": "Black Widow (Claire Voyant)"
+          }
+         ]
         },
         {
          "name": "Taskmaster",
          "chapterBoss": false
         }
-       ]
+       ],
+       "keyNotes": "Easy path node rules — Special Delivery: You start with 15 charges, losing one per basic hit and resetting on a Special. Run out and you take heavy Degeneration. Matador: You gain power only when the defender fires a Special (one bar each time). Special 1 Bias: The defender favours Special 1. Power Shield: Your basic attacks deal no damage but still build power; Specials deal 400% more. Hurt Locker: Using the same Special twice in a row plants a 5-second Delayed Blast. Land a Heavy to remove it, or lose 50% health. Tip: For the boss, any power-control champion works.",
+       "pathGuide": {
+        "recommendedTeam": "Nick Fury, Archangel, Doctor Doom, Black Widow (Claire Voyant), Cosmic Ghost Rider, Hercules, Hyperion, Ghost, Corvus Glaive, Mole Man, Rogue, Cable (with the Apocalypse synergy), Storm (with the Apocalypse synergy), Tigra, Blade, Colossus, Human Torch",
+        "globalNotes": "Act 7 global nodes: a Special 3 is active. 6-Star attackers get a permanent +700 Fury (Star Power). Adrenaline Rush gives the attacker up to 100% damage reduction, scaling with Adrenaline, and Hold The Line gives up to +80 Block Proficiency the same way.",
+        "paths": [
+         {
+          "name": "Easy path (the boss follows these fights)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Thor (Jane Foster)",
+            "pathNodes": [
+             "Special Delivery",
+             "Matador",
+             "Special 1 Bias",
+             "Power Shield",
+             "Hurt Locker"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Red Goblin",
+            "pathNodes": [
+             "Special Delivery",
+             "Matador",
+             "Special 1 Bias",
+             "Power Shield",
+             "Hurt Locker"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Masacre",
+            "pathNodes": [
+             "Special Delivery",
+             "Matador",
+             "Special 1 Bias",
+             "Power Shield",
+             "Hurt Locker"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Magneto (White Suit)",
+            "pathNodes": [
+             "Special Delivery",
+             "Matador",
+             "Special 1 Bias",
+             "Power Shield",
+             "Hurt Locker"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Tigra",
+            "pathNodes": [
+             "Special Delivery",
+             "Matador",
+             "Special 1 Bias",
+             "Power Shield",
+             "Hurt Locker"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Hyperion",
+            "pathNodes": [
+             "Special Delivery",
+             "Matador",
+             "Special 1 Bias",
+             "Power Shield",
+             "Hurt Locker"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       "source": {
+        "label": "CaptainRaghu, MCOC Guide Blog",
+        "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-3-easy-path.html"
+       }
       },
       {
        "id": "7-3-2",
@@ -6321,13 +6993,115 @@
         },
         {
          "name": "Hulk (Immortal)",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Nick Fury"
+          },
+          {
+           "champion": "Kingpin"
+          },
+          {
+           "champion": "Hit-Monkey"
+          },
+          {
+           "champion": "Mole Man"
+          },
+          {
+           "champion": "Shang-Chi"
+          },
+          {
+           "champion": "Ægon"
+          },
+          {
+           "champion": "Warlock"
+          },
+          {
+           "champion": "Hercules"
+          }
+         ]
         },
         {
          "name": "Old Man Logan",
          "chapterBoss": false
         }
-       ]
+       ],
+       "keyNotes": "Easy path node rules — Buffed Up: The defender takes no damage unless you have at least 3 Buffs (they can be the same type). Prey on the Feeble 2: When your Buffs are nullified, expire or fail, the defender gains +70% Special damage until its next Special. Shake and Bake: Every 10 seconds you gain a Concussion (-20% Ability Accuracy, max 5). Knocking the defender down clears them. Impatience: A Cosmic attacker's failed Buff always becomes a 7-second Fury (+80% Attack).",
+       "pathGuide": {
+        "recommendedTeam": "Drax, Hyperion, Thor, Venom, Venompool, Angela, Gamora, Silver Surfer, Venom the Duck, Ronan, Colossus, Magneto (either version), Bishop",
+        "globalNotes": "Act 7 global nodes: a Special 3 is active. 6-Star attackers get a permanent +700 Fury (Star Power). Adrenaline Rush gives the attacker up to 100% damage reduction, scaling with Adrenaline, and Hold The Line gives up to +80 Block Proficiency the same way.",
+        "paths": [
+         {
+          "name": "Easy path (the boss follows these fights)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Ultron",
+            "pathNodes": [
+             "Buffed Up",
+             "Prey on the Feeble 2",
+             "Shake and Bake",
+             "Impatience"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Jubilee",
+            "pathNodes": [
+             "Buffed Up",
+             "Prey on the Feeble 2",
+             "Shake and Bake",
+             "Impatience"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Hulkbuster",
+            "pathNodes": [
+             "Buffed Up",
+             "Prey on the Feeble 2",
+             "Shake and Bake",
+             "Impatience"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Black Panther (Civil War)",
+            "pathNodes": [
+             "Buffed Up",
+             "Prey on the Feeble 2",
+             "Shake and Bake",
+             "Impatience"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Howard the Duck",
+            "pathNodes": [
+             "Buffed Up",
+             "Prey on the Feeble 2",
+             "Shake and Bake",
+             "Impatience"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Emma Frost",
+            "pathNodes": [
+             "Buffed Up",
+             "Prey on the Feeble 2",
+             "Shake and Bake",
+             "Impatience"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       "source": {
+        "label": "CaptainRaghu, MCOC Guide Blog",
+        "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-3-easy-path.html"
+       }
       },
       {
        "id": "7-3-3",
@@ -6349,9 +7123,108 @@
         },
         {
          "name": "Spider-Man (Stealth Suit)",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Falcon"
+          },
+          {
+           "champion": "Magneto"
+          },
+          {
+           "champion": "Venom"
+          },
+          {
+           "champion": "Nick Fury"
+          },
+          {
+           "champion": "Apocalypse"
+          }
+         ]
         }
-       ]
+       ],
+       "keyNotes": "Easy path node rules — Acclimation: Every 5 combo hits a Mutant attacker Purifies Bleed, Incinerate and Coldsnap, gaining 10% of a power bar per Debuff. Triple Threat: Basic hits on the defender can give you Bleed, Incinerate or Coldsnap (50% chance); potency falls as your combo climbs. Use It or Lose It 2: After filling a power bar you have 8 seconds to use a Special or lose 20% power. Power Shield: Your basic attacks deal no damage but still build power; Specials deal 400% more. Enhanced Power Drain: Power Burn, Drain and Steal are 50% stronger.",
+       "pathGuide": {
+        "recommendedTeam": "Colossus, Cosmic Ghost Rider, Kitty Pryde, Sunspot, Apocalypse, Iceman, Black Widow (Claire Voyant), Domino, Archangel, Mole Man, Ghost, Havok, Kingpin (with The Hood synergy), Falcon",
+        "globalNotes": "Act 7 global nodes: a Special 3 is active. 6-Star attackers get a permanent +700 Fury (Star Power). Adrenaline Rush gives the attacker up to 100% damage reduction, scaling with Adrenaline, and Hold The Line gives up to +80 Block Proficiency the same way.",
+        "paths": [
+         {
+          "name": "Easy path (the boss follows these fights)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Black Panther",
+            "pathNodes": [
+             "Acclimation",
+             "Triple Threat",
+             "Use It or Lose It 2",
+             "Power Shield",
+             "Enhanced Power Drain"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Wasp",
+            "pathNodes": [
+             "Acclimation",
+             "Triple Threat",
+             "Use It or Lose It 2",
+             "Power Shield",
+             "Enhanced Power Drain"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Taskmaster",
+            "pathNodes": [
+             "Acclimation",
+             "Triple Threat",
+             "Use It or Lose It 2",
+             "Power Shield",
+             "Enhanced Power Drain"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "America Chavez",
+            "pathNodes": [
+             "Acclimation",
+             "Triple Threat",
+             "Use It or Lose It 2",
+             "Power Shield",
+             "Enhanced Power Drain"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Korg",
+            "pathNodes": [
+             "Acclimation",
+             "Triple Threat",
+             "Use It or Lose It 2",
+             "Power Shield",
+             "Enhanced Power Drain"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Thing",
+            "pathNodes": [
+             "Acclimation",
+             "Triple Threat",
+             "Use It or Lose It 2",
+             "Power Shield",
+             "Enhanced Power Drain"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       "source": {
+        "label": "CaptainRaghu, MCOC Guide Blog",
+        "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-3-easy-path.html"
+       }
       },
       {
        "id": "7-3-4",
@@ -6365,7 +7238,27 @@
        "bosses": [
         {
          "name": "Symbiote Supreme",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Magik"
+          },
+          {
+           "champion": "Human Torch"
+          },
+          {
+           "champion": "Red Hulk"
+          },
+          {
+           "champion": "Archangel"
+          },
+          {
+           "champion": "Spider-Man 2099"
+          },
+          {
+           "champion": "Thing"
+          }
+         ]
         },
         {
          "name": "Doctor Strange",
@@ -6375,7 +7268,89 @@
          "name": "Sorcerer Supreme",
          "chapterBoss": false
         }
-       ]
+       ],
+       "keyNotes": "Easy path node rules — Redoubled Determination 3: Each Debuff gives the defender +65% Attack and +20% Combat Power Rate; Bleed, Poison and Armor Break count twice. Right Back at It 2: Knocking the defender down with a Heavy or Special gives it 6 seconds of Debuff Immunity. Live Wire: Both fighters' strikes have a 20% chance to Shock. Shock Vulnerability: Your attacks get +200% Attack against a Shocked defender. Thunderstruck: Shock deals 25% more, and other damage to the defender is cut by 90%. Tip: For the boss, bring a champion with no Buffs, or one immune to Stagger and Nullify.",
+       "pathGuide": {
+        "recommendedTeam": "Black Widow (Deadly Origin), Doctor Doom, Guardian, Nebula, Hulkbuster, Mole Man, Nick Fury, Iron Man (Silver Centurion)",
+        "globalNotes": "Act 7 global nodes: a Special 3 is active. 6-Star attackers get a permanent +700 Fury (Star Power). Adrenaline Rush gives the attacker up to 100% damage reduction, scaling with Adrenaline, and Hold The Line gives up to +80 Block Proficiency the same way.",
+        "paths": [
+         {
+          "name": "Easy path (the boss follows these fights)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Stryfe",
+            "pathNodes": [
+             "Redoubled Determination 3",
+             "Right Back at It 2",
+             "Live Wire",
+             "Shock Vulnerability",
+             "Thunderstruck"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Guillotine 2099",
+            "pathNodes": [
+             "Redoubled Determination 3",
+             "Right Back at It 2",
+             "Live Wire",
+             "Shock Vulnerability",
+             "Thunderstruck"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Punisher",
+            "pathNodes": [
+             "Redoubled Determination 3",
+             "Right Back at It 2",
+             "Live Wire",
+             "Shock Vulnerability",
+             "Thunderstruck"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Dragon Man",
+            "pathNodes": [
+             "Redoubled Determination 3",
+             "Right Back at It 2",
+             "Live Wire",
+             "Shock Vulnerability",
+             "Thunderstruck"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Psycho-Man",
+            "pathNodes": [
+             "Redoubled Determination 3",
+             "Right Back at It 2",
+             "Live Wire",
+             "Shock Vulnerability",
+             "Thunderstruck"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Mister Negative",
+            "pathNodes": [
+             "Redoubled Determination 3",
+             "Right Back at It 2",
+             "Live Wire",
+             "Shock Vulnerability",
+             "Thunderstruck"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       "source": {
+        "label": "CaptainRaghu, MCOC Guide Blog",
+        "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-3-easy-path.html"
+       }
       },
       {
        "id": "7-3-5",
@@ -6397,9 +7372,105 @@
         },
         {
          "name": "Cable",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Magik"
+          },
+          {
+           "champion": "Doctor Doom"
+          },
+          {
+           "champion": "Magneto"
+          },
+          {
+           "champion": "Ghost (with The Hood synergy)"
+          },
+          {
+           "champion": "Cosmic Ghost Rider"
+          },
+          {
+           "champion": "Hercules"
+          }
+         ]
         }
-       ]
+       ],
+       "keyNotes": "Easy path node rules — Technical Suppression: A Tech attacker's Special applies 8 seconds of Heal Block, or gives a Fury for that Special if already Heal Blocked. Grudge: While the defender is Heal Blocked or Power Locked you gain +100% Combat Power Rate; when either ends it is Debuff Immune for 5 seconds. Picture of Health: The defender is immune to Regeneration Rate changes. Aggression: Regeneration: The defender stacks Regeneration every 2 seconds; hitting it removes a stack.",
+       "pathGuide": {
+        "recommendedTeam": "Ghost, Warlock, Ultron, Nimrod, Vision (either version), Sentinel, Howard the Duck, Doctor Octopus, Darkhawk, Magik, Black Widow (Claire Voyant), Doctor Voodoo, Doctor Doom, Nick Fury, Nebula, Gamora, Ægon, She-Hulk, Mole Man, Hercules, Cosmic Ghost Rider, Corvus Glaive, Hit-Monkey, Archangel",
+        "globalNotes": "Act 7 global nodes: a Special 3 is active. 6-Star attackers get a permanent +700 Fury (Star Power). Adrenaline Rush gives the attacker up to 100% damage reduction, scaling with Adrenaline, and Hold The Line gives up to +80 Block Proficiency the same way.",
+        "paths": [
+         {
+          "name": "Easy path (the boss follows these fights)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Jubilee",
+            "pathNodes": [
+             "Technical Suppression",
+             "Grudge",
+             "Picture of Health",
+             "Aggression: Regeneration"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Ronin",
+            "pathNodes": [
+             "Technical Suppression",
+             "Grudge",
+             "Picture of Health",
+             "Aggression: Regeneration"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Mister Sinister",
+            "pathNodes": [
+             "Technical Suppression",
+             "Grudge",
+             "Picture of Health",
+             "Aggression: Regeneration"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Rhino",
+            "pathNodes": [
+             "Technical Suppression",
+             "Grudge",
+             "Picture of Health",
+             "Aggression: Regeneration"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Black Widow (Classic)",
+            "pathNodes": [
+             "Technical Suppression",
+             "Grudge",
+             "Picture of Health",
+             "Aggression: Regeneration"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Apocalypse",
+            "pathNodes": [
+             "Technical Suppression",
+             "Grudge",
+             "Picture of Health",
+             "Aggression: Regeneration"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       "source": {
+        "label": "CaptainRaghu, MCOC Guide Blog",
+        "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-3-easy-path.html"
+       }
       },
       {
        "id": "7-3-6",
@@ -6480,9 +7551,108 @@
          ],
          "suicideFriendly": false,
          "suicideNotes": "Heavy Special matching and SP3 finisher; SP1 block drains make Recoil awkward.",
-         "chapterBoss": true
+         "chapterBoss": true,
+         "recommendedCounters": [
+          {
+           "champion": "Nick Fury"
+          },
+          {
+           "champion": "Colossus (with his synergy)"
+          },
+          {
+           "champion": "Hyperion"
+          },
+          {
+           "champion": "Doctor Doom"
+          },
+          {
+           "champion": "Hercules"
+          }
+         ]
         }
-       ]
+       ],
+       "keyNotes": "Easy path node rules — Redoubled Determination 2: Each Debuff gives the defender +50% Attack and +15% Combat Power Rate; Bleed, Poison and Armor Break count twice. Poison Vulnerability: Your attacks get +200% Attack against a Poisoned defender. Right Back at It 2: Knocking the defender down with a Heavy or Special gives it 6 seconds of Debuff Immunity. Acid Wash: Poison deals 25% more, and other damage to the defender is cut by 90%. Toxicant: Both fighters' strikes have a 20% chance to Poison, which also cuts recovery by 30%.",
+       "pathGuide": {
+        "recommendedTeam": "Abomination (either version), Archangel, Diablo, Black Widow (Claire Voyant), Ægon, Nick Fury, Corvus Glaive, Cosmic Ghost Rider, Hercules, Gamora, Star-Lord, Nebula, Spider-Man (Stark Enhanced), She-Hulk, Guillotine 2099, Hit-Monkey, Shang-Chi, Vision (either version), Colossus (with his synergy)",
+        "globalNotes": "Act 7 global nodes: a Special 3 is active. 6-Star attackers get a permanent +700 Fury (Star Power). Adrenaline Rush gives the attacker up to 100% damage reduction, scaling with Adrenaline, and Hold The Line gives up to +80 Block Proficiency the same way.",
+        "paths": [
+         {
+          "name": "Easy path (the boss follows these fights)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Luke Cage",
+            "pathNodes": [
+             "Redoubled Determination 2",
+             "Poison Vulnerability",
+             "Right Back at It 2",
+             "Acid Wash",
+             "Toxicant"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Sabretooth",
+            "pathNodes": [
+             "Redoubled Determination 2",
+             "Poison Vulnerability",
+             "Right Back at It 2",
+             "Acid Wash",
+             "Toxicant"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Thor (Ragnarok)",
+            "pathNodes": [
+             "Redoubled Determination 2",
+             "Poison Vulnerability",
+             "Right Back at It 2",
+             "Acid Wash",
+             "Toxicant"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Nightcrawler",
+            "pathNodes": [
+             "Redoubled Determination 2",
+             "Poison Vulnerability",
+             "Right Back at It 2",
+             "Acid Wash",
+             "Toxicant"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Green Goblin",
+            "pathNodes": [
+             "Redoubled Determination 2",
+             "Poison Vulnerability",
+             "Right Back at It 2",
+             "Acid Wash",
+             "Toxicant"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Emma Frost",
+            "pathNodes": [
+             "Redoubled Determination 2",
+             "Poison Vulnerability",
+             "Right Back at It 2",
+             "Acid Wash",
+             "Toxicant"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       "source": {
+        "label": "CaptainRaghu, MCOC Guide Blog",
+        "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-3-easy-path.html"
+       }
       }
      ]
     },
@@ -6506,7 +7676,27 @@
        "bosses": [
         {
          "name": "Guillotine 2099",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Nebula"
+          },
+          {
+           "champion": "Black Widow (Deadly Origin)"
+          },
+          {
+           "champion": "Doctor Doom"
+          },
+          {
+           "champion": "Thor (Ragnarok)"
+          },
+          {
+           "champion": "Mole Man"
+          },
+          {
+           "champion": "Hulkbuster"
+          }
+         ]
         },
         {
          "name": "Darkhawk",
@@ -6516,7 +7706,77 @@
          "name": "Ultron",
          "chapterBoss": false
         }
-       ]
+       ],
+       "keyNotes": "Easy path node rules — Burnout: Each defender Special adds +10% Special damage; at 10 charges they are spent and it is Power Locked for 10 seconds. Using Dexterity against its Specials adds an extra charge. Time to Strike: If the defender would gain power or health while Heal Blocked or Power Locked, it takes Degeneration instead. Kinetic Transference 3: Your blocked hits give the defender 10% power, doubled if they dealt no damage. Tip: Damage-over-time, Power Control, Heal Block and Nullify champions are the ones to bring.",
+       "pathGuide": {
+        "recommendedTeam": "Nick Fury, Archangel, Diablo, Cable (with the Apocalypse synergy), Human Torch, Void, Black Widow (Deadly Origin), Nebula, Magik, Warlock, Doctor Doom, Doctor Voodoo, Black Widow (Claire Voyant), Vision (either version)",
+        "globalNotes": "Act 7 global nodes: a Special 3 is active. 6-Star attackers get a permanent +700 Fury (Star Power). Adrenaline Rush gives the attacker up to 100% damage reduction, scaling with Adrenaline, and Hold The Line gives up to +80 Block Proficiency the same way.",
+        "paths": [
+         {
+          "name": "Easy path (the boss follows these fights)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Sorcerer Supreme",
+            "pathNodes": [
+             "Burnout",
+             "Time to Strike",
+             "Kinetic Transference 3"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Jubilee",
+            "pathNodes": [
+             "Burnout",
+             "Time to Strike",
+             "Kinetic Transference 3"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Doctor Doom",
+            "pathNodes": [
+             "Burnout",
+             "Time to Strike",
+             "Kinetic Transference 3"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "The Champion",
+            "pathNodes": [
+             "Burnout",
+             "Time to Strike",
+             "Kinetic Transference 3"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Sasquatch",
+            "pathNodes": [
+             "Burnout",
+             "Time to Strike",
+             "Kinetic Transference 3"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Captain Marvel (Movie)",
+            "pathNodes": [
+             "Burnout",
+             "Time to Strike",
+             "Kinetic Transference 3"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       "source": {
+        "label": "CaptainRaghu, MCOC Guide Blog",
+        "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-4-easy-path.html"
+       }
       },
       {
        "id": "7-4-2",
@@ -6534,13 +7794,112 @@
         },
         {
          "name": "Crossbones",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Magneto"
+          },
+          {
+           "champion": "Hercules"
+          },
+          {
+           "champion": "Corvus Glaive"
+          },
+          {
+           "champion": "Havok"
+          },
+          {
+           "champion": "Doctor Doom"
+          }
+         ]
         },
         {
          "name": "Yellowjacket",
          "chapterBoss": false
         }
-       ]
+       ],
+       "keyNotes": "Easy path node rules — Arcane Zeal: A Mystic attacker filling a power bar gains +80% Special damage for 15 seconds; Nullifying a defender Buff makes these permanent (max 5). Turtling: If you land nothing for 6 seconds the defender gains Armor Up (max 3). Power Shield 2.0: The defender takes 90% less damage except from Specials, which gain +200% Attack per power bar spent. Static Defence 3: Hitting a defender with Armor Up has a 15% chance to Shock you. Armor Break Immunity: The defender cannot be Armor Broken. Tip: With the Magneto (White) and Odin pre-fight, the guide says any champion can take the boss.",
+       "pathGuide": {
+        "recommendedTeam": "Magik, Doctor Doom, Scarlet Witch, Black Widow (Claire Voyant), Diablo, Sorcerer Supreme, The Hood, Symbiote Supreme",
+        "globalNotes": "Act 7 global nodes: a Special 3 is active. 6-Star attackers get a permanent +700 Fury (Star Power). Adrenaline Rush gives the attacker up to 100% damage reduction, scaling with Adrenaline, and Hold The Line gives up to +80 Block Proficiency the same way.",
+        "paths": [
+         {
+          "name": "Easy path (the boss follows these fights)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Cosmic Ghost Rider",
+            "pathNodes": [
+             "Arcane Zeal",
+             "Turtling",
+             "Power Shield 2.0",
+             "Static Defence 3",
+             "Armor Break Immunity"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Magneto",
+            "pathNodes": [
+             "Arcane Zeal",
+             "Turtling",
+             "Power Shield 2.0",
+             "Static Defence 3",
+             "Armor Break Immunity"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Sersi",
+            "pathNodes": [
+             "Arcane Zeal",
+             "Turtling",
+             "Power Shield 2.0",
+             "Static Defence 3",
+             "Armor Break Immunity"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Yondu",
+            "pathNodes": [
+             "Arcane Zeal",
+             "Turtling",
+             "Power Shield 2.0",
+             "Static Defence 3",
+             "Armor Break Immunity"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Terrax",
+            "pathNodes": [
+             "Arcane Zeal",
+             "Turtling",
+             "Power Shield 2.0",
+             "Static Defence 3",
+             "Armor Break Immunity"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Apocalypse",
+            "pathNodes": [
+             "Arcane Zeal",
+             "Turtling",
+             "Power Shield 2.0",
+             "Static Defence 3",
+             "Armor Break Immunity"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       "source": {
+        "label": "CaptainRaghu, MCOC Guide Blog",
+        "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-4-easy-path.html"
+       }
       },
       {
        "id": "7-4-3",
@@ -6558,13 +7917,118 @@
         },
         {
          "name": "Mangog",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Human Torch"
+          },
+          {
+           "champion": "Captain America (Infinity War)"
+          },
+          {
+           "champion": "She-Hulk"
+          },
+          {
+           "champion": "Spider-Gwen"
+          },
+          {
+           "champion": "Void"
+          },
+          {
+           "champion": "Spider-Man 2099"
+          },
+          {
+           "champion": "Anti-Venom"
+          }
+         ]
         },
         {
          "name": "Purgatory",
          "chapterBoss": false
         }
-       ]
+       ],
+       "keyNotes": "Easy path node rules — Cosmic Fracture: A Cosmic attacker's Light hits can Armor Break (50%, or 100% on a Critical). Ionized Armor 2: After each Special the defender gains a lasting +10% Armor Up. Divine Barrier 3: Against Mystic attackers the defender is periodically immune to Nullify, Fateseal and Stagger for 10 seconds. Tactical Recycling: Knockdown turns the defender's Armor Breaks into Armor Up; at 6 it spends them to hit you with Direct damage. Powerful: The defender ignores all Power manipulation.",
+       "pathGuide": {
+        "recommendedTeam": "Cosmic Ghost Rider, Hercules, Corvus Glaive, Gamora, Hyperion, Venom, Venompool, Medusa, Angela, Thor, Cull Obsidian, Odin, Silver Surfer, Venom the Duck, Vision (Aarkus)",
+        "globalNotes": "Act 7 global nodes: a Special 3 is active. 6-Star attackers get a permanent +700 Fury (Star Power). Adrenaline Rush gives the attacker up to 100% damage reduction, scaling with Adrenaline, and Hold The Line gives up to +80 Block Proficiency the same way.",
+        "paths": [
+         {
+          "name": "Easy path (the boss follows these fights)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Ghost",
+            "pathNodes": [
+             "Cosmic Fracture",
+             "Ionized Armor 2",
+             "Divine Barrier 3",
+             "Tactical Recycling",
+             "Powerful"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "She-Hulk",
+            "pathNodes": [
+             "Cosmic Fracture",
+             "Ionized Armor 2",
+             "Divine Barrier 3",
+             "Tactical Recycling",
+             "Powerful"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Peni Parker",
+            "pathNodes": [
+             "Cosmic Fracture",
+             "Ionized Armor 2",
+             "Divine Barrier 3",
+             "Tactical Recycling",
+             "Powerful"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Emma Frost",
+            "pathNodes": [
+             "Cosmic Fracture",
+             "Ionized Armor 2",
+             "Divine Barrier 3",
+             "Tactical Recycling",
+             "Powerful"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Psycho-Man",
+            "pathNodes": [
+             "Cosmic Fracture",
+             "Ionized Armor 2",
+             "Divine Barrier 3",
+             "Tactical Recycling",
+             "Powerful"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Hulk (Ragnarok)",
+            "pathNodes": [
+             "Cosmic Fracture",
+             "Ionized Armor 2",
+             "Divine Barrier 3",
+             "Tactical Recycling",
+             "Powerful"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       "source": {
+        "label": "CaptainRaghu, MCOC Guide Blog",
+        "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-4-easy-path.html"
+       }
       },
       {
        "id": "7-4-4",
@@ -6578,7 +8042,30 @@
        "bosses": [
         {
          "name": "Mojo",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Archangel"
+          },
+          {
+           "champion": "Magneto"
+          },
+          {
+           "champion": "Human Torch"
+          },
+          {
+           "champion": "Captain America (Infinity War)"
+          },
+          {
+           "champion": "Spider-Ham"
+          },
+          {
+           "champion": "Hulk (Immortal)"
+          },
+          {
+           "champion": "Mister Negative"
+          }
+         ]
         },
         {
          "name": "Annihilus",
@@ -6588,7 +8075,89 @@
          "name": "Super-Skrull",
          "chapterBoss": false
         }
-       ]
+       ],
+       "keyNotes": "Easy path node rules — Recharge: Blocking builds power for both sides (15% a second for the defender, 10% for you) and normal combat power gain is off. Power Shield: Your basic attacks deal no damage but still build power; Specials deal 400% more. Spite: While you have Buffs the defender gains 18% power a second. Special 2 Bias: The guide notes this defender is less likely to use Special 1. Enhanced Parry: A successful Parry gives you half a bar of power over 5 seconds.",
+       "pathGuide": {
+        "recommendedTeam": "Cosmic Ghost Rider, Hercules, Corvus Glaive, Ghost (with her synergy), Warlock, Spider-Man 2099, Kitty Pryde, Colossus, Archangel, Magneto, Blade, Mole Man, Hit-Monkey, Black Widow (Deadly Origin), Nick Fury, Domino",
+        "globalNotes": "Act 7 global nodes: a Special 3 is active. 6-Star attackers get a permanent +700 Fury (Star Power). Adrenaline Rush gives the attacker up to 100% damage reduction, scaling with Adrenaline, and Hold The Line gives up to +80 Block Proficiency the same way.",
+        "paths": [
+         {
+          "name": "Easy path (the boss follows these fights)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Cyclops",
+            "pathNodes": [
+             "Recharge",
+             "Power Shield",
+             "Spite",
+             "Special 2 Bias",
+             "Enhanced Parry"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Punisher 2099",
+            "pathNodes": [
+             "Recharge",
+             "Power Shield",
+             "Spite",
+             "Special 2 Bias",
+             "Enhanced Parry"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Odin",
+            "pathNodes": [
+             "Recharge",
+             "Power Shield",
+             "Spite",
+             "Special 2 Bias",
+             "Enhanced Parry"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Gambit",
+            "pathNodes": [
+             "Recharge",
+             "Power Shield",
+             "Spite",
+             "Special 2 Bias",
+             "Enhanced Parry"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Gwenpool",
+            "pathNodes": [
+             "Recharge",
+             "Power Shield",
+             "Spite",
+             "Special 2 Bias",
+             "Enhanced Parry"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Knull",
+            "pathNodes": [
+             "Recharge",
+             "Power Shield",
+             "Spite",
+             "Special 2 Bias",
+             "Enhanced Parry"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       "source": {
+        "label": "CaptainRaghu, MCOC Guide Blog",
+        "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-4-easy-path.html"
+       }
       },
       {
        "id": "7-4-5",
@@ -6606,13 +8175,121 @@
         },
         {
          "name": "Killmonger",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Cosmic Ghost Rider"
+          },
+          {
+           "champion": "Corvus Glaive"
+          },
+          {
+           "champion": "Gamora"
+          },
+          {
+           "champion": "Magik"
+          },
+          {
+           "champion": "Doctor Doom"
+          },
+          {
+           "champion": "Doctor Voodoo"
+          },
+          {
+           "champion": "Professor X"
+          },
+          {
+           "champion": "Rogue"
+          }
+         ]
         },
         {
          "name": "Namor",
          "chapterBoss": false
         }
-       ]
+       ],
+       "keyNotes": "Easy path node rules — Superiority: Even Footing: Matching the defender's class gives you Superiority. Entry Fee: Each Debuff on the defender can be Purified; each of your Buffs cuts that chance by 30%. Head Rush: Every 12th Debuff the defender Purifies Stuns (every 6th with Superiority). Stun Vulnerability: Your attacks get +200% Attack against a Stunned defender. From My Cold Dead Hands: Removing a defender Buff deals a burst of Direct damage to you. Tip: Cosmic and Tech champions are the suggested classes; Odin pairs well with the Heimdall synergy.",
+       "pathGuide": {
+        "recommendedTeam": "Cosmic Ghost Rider, Gamora, Odin, Venom, Venompool, Medusa, Silver Surfer, King Groot, Warlock, Ultron, Mysterio, Peni Parker, Nebula",
+        "globalNotes": "Act 7 global nodes: a Special 3 is active. 6-Star attackers get a permanent +700 Fury (Star Power). Adrenaline Rush gives the attacker up to 100% damage reduction, scaling with Adrenaline, and Hold The Line gives up to +80 Block Proficiency the same way.",
+        "paths": [
+         {
+          "name": "Easy path (the boss follows these fights)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Spider-Man (Stark Enhanced)",
+            "pathNodes": [
+             "Superiority: Even Footing",
+             "Entry Fee",
+             "Head Rush",
+             "Stun Vulnerability",
+             "From My Cold Dead Hands"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Angela",
+            "pathNodes": [
+             "Superiority: Even Footing",
+             "Entry Fee",
+             "Head Rush",
+             "Stun Vulnerability",
+             "From My Cold Dead Hands"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Mysterio",
+            "pathNodes": [
+             "Superiority: Even Footing",
+             "Entry Fee",
+             "Head Rush",
+             "Stun Vulnerability",
+             "From My Cold Dead Hands"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Captain Marvel (Movie)",
+            "pathNodes": [
+             "Superiority: Even Footing",
+             "Entry Fee",
+             "Head Rush",
+             "Stun Vulnerability",
+             "From My Cold Dead Hands"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Psycho-Man",
+            "pathNodes": [
+             "Superiority: Even Footing",
+             "Entry Fee",
+             "Head Rush",
+             "Stun Vulnerability",
+             "From My Cold Dead Hands"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Cosmic Ghost Rider",
+            "pathNodes": [
+             "Superiority: Even Footing",
+             "Entry Fee",
+             "Head Rush",
+             "Stun Vulnerability",
+             "From My Cold Dead Hands"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       "source": {
+        "label": "CaptainRaghu, MCOC Guide Blog",
+        "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-4-easy-path.html"
+       }
       },
       {
        "id": "7-4-6",
@@ -6692,9 +8369,102 @@
          ],
          "suicideFriendly": false,
          "suicideNotes": "Willpower and Despair are completely disabled, and fight speed shifts punish passive Recoil play.",
-         "chapterBoss": true
+         "chapterBoss": true,
+         "recommendedCounters": [
+          {
+           "champion": "Human Torch"
+          },
+          {
+           "champion": "Ultron"
+          },
+          {
+           "champion": "Hercules"
+          },
+          {
+           "champion": "Odin"
+          },
+          {
+           "champion": "Venom"
+          },
+          {
+           "champion": "Venompool"
+          },
+          {
+           "champion": "Silver Surfer"
+          }
+         ]
         }
-       ]
+       ],
+       "keyNotes": "Easy path node rules — Smorgasbord: The defender Purifies every Debuff and collects Snack Charges: under 10 it regenerates every 30 seconds, at 10 or more it Degenerates. Bubble Shield 1: Blocking drains your Block Proficiency; after 10 stacks the next attack is Unblockable. Foresight: Intercepting a dash with a basic attack gives you a 5-second +200% Fury. Tip: Bring champions that apply Debuffs quickly.",
+       "pathGuide": {
+        "recommendedTeam": "Human Torch, Nick Fury, Black Widow (Deadly Origin), Black Panther, Sunspot, Hyperion, Ultron, Howard the Duck, Silver Surfer, Magneto",
+        "globalNotes": "Act 7 global nodes: a Special 3 is active. 6-Star attackers get a permanent +700 Fury (Star Power). Adrenaline Rush gives the attacker up to 100% damage reduction, scaling with Adrenaline, and Hold The Line gives up to +80 Block Proficiency the same way.",
+        "paths": [
+         {
+          "name": "Easy path (the boss follows these fights)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Hercules",
+            "pathNodes": [
+             "Smorgasbord",
+             "Bubble Shield 1",
+             "Foresight"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Doctor Octopus",
+            "pathNodes": [
+             "Smorgasbord",
+             "Bubble Shield 1",
+             "Foresight"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Odin",
+            "pathNodes": [
+             "Smorgasbord",
+             "Bubble Shield 1",
+             "Foresight"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Yondu",
+            "pathNodes": [
+             "Smorgasbord",
+             "Bubble Shield 1",
+             "Foresight"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Silver Surfer",
+            "pathNodes": [
+             "Smorgasbord",
+             "Bubble Shield 1",
+             "Foresight"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Warlock",
+            "pathNodes": [
+             "Smorgasbord",
+             "Bubble Shield 1",
+             "Foresight"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       "source": {
+        "label": "CaptainRaghu, MCOC Guide Blog",
+        "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-4-easy-path.html"
+       }
       }
      ]
     }
