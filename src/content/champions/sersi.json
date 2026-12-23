@@ -6,7 +6,7 @@
     "#Hero",
     "#Size: S"
   ],
-  "immunities": [],
+  "immunities": ["Transmutation Buffs: Bleed, Shock, Incinerate and Heal Block last 30% shorter per Buff (max 90%)"],
   "utility": [
     "Special 1 (Seismic Fracture): Shared Special mechanic (far with 1+ Transmutation grants 2.75s Unblockable; +X Attack per Armor Up on either champ). Close: 12s True Damage Buff (spend 1 Transmutation for +9s). Far: 2s Stun Debuff (spend 1 Transmutation to refresh personal Fury and True Damage Buffs).",
     "Volcanic Surge: Close to Opponent — gains a 24s Fury Buff (+X Attack) and consumes all Transmutation Buffs for 1 extra Fury each (max 15); Far from Opponent — Regenerates 5% of damage dealt (+3% per Transmutation consumed); last hit deals +30% of damage dealt as burst Energy Damage.",

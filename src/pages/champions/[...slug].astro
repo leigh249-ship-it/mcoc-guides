@@ -171,17 +171,15 @@ const categoryColors: Record<Backlink['category'], string> = {
     </section>
     )}
 
-    <section class="grid sm:grid-cols-2 gap-4">
+    <section class:list={['grid gap-4', champ.immunities.length > 0 && 'sm:grid-cols-2']}>
+      {champ.immunities.length > 0 && (
       <div class="rounded-xl bg-zinc-900/50 border border-zinc-800 p-5">
         <h2 class="text-base font-semibold mb-2">Immunities & Resistances</h2>
-        {champ.immunities.length > 0 ? (
-          <ul class="list-disc pl-5 text-sm text-zinc-300 space-y-1">
-            {champ.immunities.map((item) => <li>{item}</li>)}
-          </ul>
-        ) : (
-          <p class="text-sm text-zinc-500">None</p>
-        )}
+        <ul class="list-disc pl-5 text-sm text-zinc-300 space-y-1">
+          {champ.immunities.map((item) => <li>{item}</li>)}
+        </ul>
       </div>
+      )}
       <div class="rounded-xl bg-zinc-900/50 border border-zinc-800 p-5">
         <h2 class="text-base font-semibold mb-2">Key Utility</h2>
         <ul class="list-disc pl-5 text-sm text-zinc-300 space-y-1">

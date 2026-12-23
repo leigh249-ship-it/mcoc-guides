@@ -8,7 +8,7 @@
     "#Chronos Corps",
     "#Size: XL"
   ],
-  "immunities": [],
+  "immunities": ["Against Tech Champions: immune to Power Burn and Power Drain (Klyntar Buff)"],
   "utility": [
     "Constituent Lash: Each of the 3 strikes has a 55% chance to steal a Buff, Nullifying it, triggering a Genetic Memory Buff, and healing Venom for X Health.",
     "Constituent Carnage: Converts all Genetic Memory Buffs into Fury Buffs, each increasing Attack by X for 12 seconds.",

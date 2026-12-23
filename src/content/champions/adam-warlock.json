@@ -11,7 +11,7 @@
     "#Defensive: Utility",
     "#Size: M"
   ],
-  "immunities": [],
+  "immunities": ["While a Sovereignty Buff is active: immune to Nullify, Stagger and Fate Seal from Champions (quest nodes still apply)","While a Sovereignty Buff is active: Stuns from the opponent's Parry Mastery suffer -100% Ability Accuracy","When entering the Stasis Pod: immune to Shock, Incinerate, Coldsnap and Frostbite for 60 seconds","Stasis Pod: while inside, damaging Debuffs (except Soul Barb) and Heal Block suffer -100% Ability Accuracy"],
   "utility": [
     "Gains 2.5% of a Bar of Power each second, but his Combat Power Rate is -25%",
     "Against non-Mystics his Ability Power Rate cannot be reduced; when his Power is Drained or Burned he gains a 50% Energize for 12 seconds",

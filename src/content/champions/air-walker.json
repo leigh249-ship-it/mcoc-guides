@@ -8,7 +8,7 @@
     "#Metal",
     "#Size: L"
   ],
-  "immunities": [],
+  "immunities": ["Dark Tide against Tech opponents: their Power Drain, Power Lock and Power Burn effects have 70% less duration and potency"],
   "utility": [
     "Special 1 (Cosmic Flame): Last hit has 50% chance for 2s Stun (+50% flat if Unblockable); all Specials apply 11s Armor Break (-1700 to 2250 Armor, max 8) and if unblocked apply 1 Dark Tide + 1 per Buff on Air-Walker.",
     "Special 2 (Bow of Gabriel): If opponent has a Dark Tide Passive, deals an additional 40% of damage dealt as burst Energy Damage (plus shared Special effects).",

@@ -8,7 +8,7 @@
     "#Size: M",
     "#Cabal"
   ],
-  "immunities": [],
+  "immunities": ["While Invisible: immune to all Stun effects (Signature Ability)"],
   "utility": [
     "Eldritch Arc: 100% chance to inflict 7.5s Shock Debuff (X Energy Damage); if Shock expires after its full duration, 100% chance to inflict 3s Stun Debuff.",
     "Occult Onslaught: 100% chance to apply 6.5s Fate Seal (Nullifies all Buffs, prevents new Buffs, reduces Opponent Ability Accuracy by 65%); activates Invisibility at end of attack.",

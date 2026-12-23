@@ -8,7 +8,7 @@
     "#God",
     "#Size: S"
   ],
-  "immunities": [],
+  "immunities": ["Nullify resistance: each Buff on Angela lowers the opponent's Nullify Ability Accuracy"],
   "utility": [
     "Can Parry Non-Contact attacks; gains an indefinite Resilience Charge for each 10% Max Health lost, converting 1 into a 10-second Regeneration Buff (X Health) when below Max Health without an active Regeneration Buff.",
     "Indefinite Huntress Buff changes with current Power: Armor Up below 1 Bar, Fury between 1 and 2 Bars, Precision between 2 and 3 Bars, and 60% Aptitude at 3 Bars; Critical Hits duplicate the active Huntress Buff for 15 seconds (max 1 duplicate per type), and Heavy Attacks gain +X Critical Rating.",

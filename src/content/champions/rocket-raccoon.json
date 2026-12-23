@@ -7,7 +7,7 @@
     "#Guardians of the Galaxy",
     "#Size: S"
   ],
-  "immunities": [],
+  "immunities": ["Active Shield System: +30% Special Attack Resistance","Active Shield System: blocks Unblockable attacks from Mutant Champions"],
   "utility": [
     "Special 1 (Relentless Raccoon): Each hit inflicts a Rupture Debuff dealing X Physical Damage (185.4 / 493.2 / 1235.7 / 2477.7 / 4226.4 / 10735.2) over 12 seconds. Each hit consumes 15 Scrap Metal to Power Drain 15% of Opponent's Current Power over 1 second.",
     "Special 2 (Grenade Toss): Consumes all Scrap Metal to gain up to +X Attack Rating (107.12 / 284.96 / 713.96 / 1431.56 / 2441.92 / 6202.56) for final explosion and inflict an Armor Break Debuff lasting 30 seconds reducing Armor Rating by up to X (1231.03 - 1991.38).",

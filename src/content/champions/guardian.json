@@ -9,7 +9,7 @@
     "#Canadian",
     "#Alpha Flight"
   ],
-  "immunities": [],
+  "immunities": ["While an Armor Up is active: gains Bleed Resistance (Signature Ability)"],
   "utility": [
     "Cannot land natural Critical Hits, instead inflicting an instant Shock dealing Energy Damage scaling with Critical Damage Rating; can trigger Parry against non-contact attacks; inflicts a Shock Debuff if all his Abilities stay below 100% for 3+ seconds.",
     "Starts with an indefinite +X Armor Up Buff (returns after 14 seconds if removed); while he has Armor Up, Well-Timed Blocks against Special Attacks grant 100% Perfect Block Chance over 0.5 seconds and 10% of a bar of Power per Perfect Block.",

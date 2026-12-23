@@ -140,7 +140,7 @@ const classColors: Record<string, string> = {
                 <span class="text-[11px] px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">Suicide-Friendly</span>
               )}
             </div>
-            {c.immunities.length > 0 && (
+            {immDisplay && (
               <p class="text-xs text-zinc-400 line-clamp-2"><strong class="text-zinc-300">Immunities:</strong> {immDisplay}</p>
             )}
             {c.utility.length > 0 && (

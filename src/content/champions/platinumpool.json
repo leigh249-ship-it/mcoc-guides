@@ -12,7 +12,7 @@
     "#noexcuses",
     "#Canadian"
   ],
-  "immunities": [],
+  "immunities": ["Stun Boost card: Stun Debuffs on Platinumpool last 30% shorter"],
   "utility": [
     "Special 1 (Ace in the Hole): Inflicts Bleed Debuff dealing X Direct Damage (2491.2 [5-Star] / 4250.4 [6-Star] / 10794 [7-Star]) over 16s (scales with Special Attack Damage).",
     "Special 2 (Cut the Deck): If Opponent is bleeding, inflicts 2s Stun Debuff. Completing dance draws and reveals 1 Card (increases Brown Pants Card chance while attacking). Once per fight if interrupted before completing dance, gains Regeneration Buff recovering X Health (2354.85 [5-Star] / 4018.2 [6-Star] / 10206.15 [7-Star]) over 8s.",
