@@ -19,7 +19,10 @@ import questMaps from '../../../data/questMaps.json';
 import { offRoute } from '../../../data/mapMatch';
 const { act, actTitle, chapter, quest, prev, next } = Astro.props;
 const champs = new Set((await getCollection('champions')).map((c) => c.id));
-const slugFor = (b: { championId?: string }) => (b.championId && champs.has(b.championId) ? b.championId : null);
+// Boss names that differ from their champion page. Story-only versions (Orochi, Lotan, Cerastes...) stay unlinked.
+const bossAliases: Record<string, string> = { 'Ægon': 'aegon', 'The Champion (Power Stone)': 'the-champion', 'Kang the Conqueror (Act 7.3)': 'kang-the-conqueror' };
+const slugFor = (b: { championId?: string; name: string }) =>
+  [b.championId, bossAliases[b.name], b.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')].find((s) => s && champs.has(s)) ?? null;
 const label = questLabel(act, quest);
 const typeLabel = questTypeLabel(quest);
 const map = (questMaps.quests as unknown as Record<string, Parameters<typeof offRoute>[1]>)[quest.id];
