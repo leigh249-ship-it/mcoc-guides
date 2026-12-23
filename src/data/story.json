@@ -15175,17 +15175,322 @@
        "bosses": [
         {
          "name": "Kate Bishop",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Onslaught"
+          },
+          {
+           "champion": "Dani Moonstar"
+          },
+          {
+           "champion": "Serpent"
+          },
+          {
+           "champion": "Stryfe"
+          },
+          {
+           "champion": "Apocalypse"
+          }
+         ]
         },
         {
          "name": "Rintrah",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Spider-Ham"
+          },
+          {
+           "champion": "Void"
+          },
+          {
+           "champion": "Human Torch"
+          },
+          {
+           "champion": "Silk"
+          },
+          {
+           "champion": "Punisher 2099"
+          }
+         ]
         },
         {
          "name": "Toad",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Ironheart"
+          },
+          {
+           "champion": "Prowler"
+          },
+          {
+           "champion": "Warlock"
+          },
+          {
+           "champion": "Lady Deathstrike"
+          },
+          {
+           "champion": "Peni Parker"
+          }
+         ]
         }
-       ]
+       ],
+       "pathGuide": {
+        "paths": [
+         {
+          "name": "Path A (suggested easy path)",
+          "team": "Storm, Kitty Pryde, Bishop, Dust, Havok, Dazzler",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Medusa",
+            "pathNodes": [
+             "Vanishing Vanguard",
+             "Adaptive Power Shield",
+             "Roll With The Punches",
+             "Persistent Pressure",
+             "Even Punishment"
+            ],
+            "primaryChamp": "Storm",
+            "backupChamp": "Kitty Pryde, Bishop, Dust, Havok, Dazzler"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Punisher",
+            "pathNodes": [
+             "Vanishing Vanguard",
+             "Adaptive Power Shield",
+             "Roll With The Punches",
+             "Persistent Pressure",
+             "Even Punishment"
+            ],
+            "primaryChamp": "Storm",
+            "backupChamp": "Kitty Pryde, Bishop, Dust, Havok, Dazzler"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Scarlet Witch",
+            "pathNodes": [
+             "Vanishing Vanguard",
+             "Adaptive Power Shield",
+             "Roll With The Punches",
+             "Persistent Pressure",
+             "Even Punishment"
+            ],
+            "primaryChamp": "Storm",
+            "backupChamp": "Kitty Pryde, Bishop, Dust, Havok, Dazzler"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Kingpin",
+            "pathNodes": [
+             "Vanishing Vanguard",
+             "Adaptive Power Shield",
+             "Roll With The Punches",
+             "Persistent Pressure",
+             "Even Punishment"
+            ],
+            "primaryChamp": "Storm",
+            "backupChamp": "Kitty Pryde, Bishop, Dust, Havok, Dazzler"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Joe Fixit",
+            "pathNodes": [
+             "Vanishing Vanguard",
+             "Adaptive Power Shield",
+             "Roll With The Punches",
+             "Persistent Pressure",
+             "Even Punishment"
+            ],
+            "primaryChamp": "Storm",
+            "backupChamp": "Kitty Pryde, Bishop, Dust, Havok, Dazzler"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Mole Man",
+            "pathNodes": [
+             "Vanishing Vanguard",
+             "Adaptive Power Shield",
+             "Roll With The Punches",
+             "Persistent Pressure",
+             "Even Punishment"
+            ],
+            "primaryChamp": "Storm",
+            "backupChamp": "Kitty Pryde, Bishop, Dust, Havok, Dazzler"
+           }
+          ]
+         },
+         {
+          "name": "Path B",
+          "team": "Silk, Prowler, Tigra, Jack O'Lantern, Captain America (Infinity War), Rocket Raccoon",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Crossbones",
+            "pathNodes": [
+             "Elemental Abrasion",
+             "Shock Burn Over Time",
+             "Fighting Dirty",
+             "Face Me, Coward!",
+             "Reinforcing Rush"
+            ],
+            "primaryChamp": "Silk",
+            "backupChamp": "Prowler, Tigra, Jack O'Lantern, Captain America (Infinity War), Rocket Raccoon"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Medusa",
+            "pathNodes": [
+             "Elemental Abrasion",
+             "Shock Burn Over Time",
+             "Fighting Dirty",
+             "Face Me, Coward!",
+             "Reinforcing Rush"
+            ],
+            "primaryChamp": "Silk",
+            "backupChamp": "Prowler, Tigra, Jack O'Lantern, Captain America (Infinity War), Rocket Raccoon"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Luke Cage",
+            "pathNodes": [
+             "Elemental Abrasion",
+             "Shock Burn Over Time",
+             "Fighting Dirty",
+             "Face Me, Coward!",
+             "Reinforcing Rush"
+            ],
+            "primaryChamp": "Silk",
+            "backupChamp": "Prowler, Tigra, Jack O'Lantern, Captain America (Infinity War), Rocket Raccoon"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Daredevil",
+            "pathNodes": [
+             "Elemental Abrasion",
+             "Shock Burn Over Time",
+             "Fighting Dirty",
+             "Face Me, Coward!",
+             "Reinforcing Rush"
+            ],
+            "primaryChamp": "Silk",
+            "backupChamp": "Prowler, Tigra, Jack O'Lantern, Captain America (Infinity War), Rocket Raccoon"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Count Nefaria",
+            "pathNodes": [
+             "Elemental Abrasion",
+             "Shock Burn Over Time",
+             "Fighting Dirty",
+             "Face Me, Coward!",
+             "Reinforcing Rush"
+            ],
+            "primaryChamp": "Silk",
+            "backupChamp": "Prowler, Tigra, Jack O'Lantern, Captain America (Infinity War), Rocket Raccoon"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Shang-Chi",
+            "pathNodes": [
+             "Elemental Abrasion",
+             "Shock Burn Over Time",
+             "Fighting Dirty",
+             "Face Me, Coward!",
+             "Reinforcing Rush"
+            ],
+            "primaryChamp": "Silk",
+            "backupChamp": "Prowler, Tigra, Jack O'Lantern, Captain America (Infinity War), Rocket Raccoon"
+           }
+          ]
+         },
+         {
+          "name": "Path C",
+          "team": "Daredevil (Hell's Kitchen), Mister Sinister, Serpent, Sabretooth, Hulkling, Medusa",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Viv Vision",
+            "pathNodes": [
+             "Scourge - Auto-Block",
+             "Proliferate - Intercept",
+             "Clarify - Heavy Knockdown",
+             "Eradicate - Special Attack 2"
+            ],
+            "primaryChamp": "Daredevil (Hell's Kitchen)",
+            "backupChamp": "Mister Sinister, Serpent, Sabretooth, Hulkling, Medusa"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Sauron",
+            "pathNodes": [
+             "Scourge - Auto-Block",
+             "Proliferate - Intercept",
+             "Clarify - Heavy Knockdown",
+             "Eradicate - Special Attack 2"
+            ],
+            "primaryChamp": "Daredevil (Hell's Kitchen)",
+            "backupChamp": "Mister Sinister, Serpent, Sabretooth, Hulkling, Medusa"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Sersi",
+            "pathNodes": [
+             "Scourge - Auto-Block",
+             "Proliferate - Intercept",
+             "Clarify - Heavy Knockdown",
+             "Eradicate - Special Attack 2"
+            ],
+            "primaryChamp": "Daredevil (Hell's Kitchen)",
+            "backupChamp": "Mister Sinister, Serpent, Sabretooth, Hulkling, Medusa"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Nebula",
+            "pathNodes": [
+             "Scourge - Auto-Block",
+             "Proliferate - Intercept",
+             "Clarify - Heavy Knockdown",
+             "Eradicate - Special Attack 2"
+            ],
+            "primaryChamp": "Daredevil (Hell's Kitchen)",
+            "backupChamp": "Mister Sinister, Serpent, Sabretooth, Hulkling, Medusa"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Ghost",
+            "pathNodes": [
+             "Scourge - Auto-Block",
+             "Proliferate - Intercept",
+             "Clarify - Heavy Knockdown",
+             "Eradicate - Special Attack 2"
+            ],
+            "primaryChamp": "Daredevil (Hell's Kitchen)",
+            "backupChamp": "Mister Sinister, Serpent, Sabretooth, Hulkling, Medusa"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Red Skull",
+            "pathNodes": [
+             "Scourge - Auto-Block",
+             "Proliferate - Intercept",
+             "Clarify - Heavy Knockdown",
+             "Eradicate - Special Attack 2"
+            ],
+            "primaryChamp": "Daredevil (Hell's Kitchen)",
+            "backupChamp": "Mister Sinister, Serpent, Sabretooth, Hulkling, Medusa"
+           }
+          ]
+         }
+        ]
+       },
+       "source": {
+        "label": "Krain & Mirtle interactive quest maps",
+        "url": "https://krain-mirtle.ru/en/guides/9.2.1"
+       }
       },
       {
        "id": "9-2-2",
@@ -15199,17 +15504,322 @@
        "bosses": [
         {
          "name": "Cassie Lang",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Kate Bishop"
+          },
+          {
+           "champion": "Serpent"
+          },
+          {
+           "champion": "Onslaught"
+          },
+          {
+           "champion": "Falcon"
+          },
+          {
+           "champion": "Stryfe"
+          }
+         ]
         },
         {
          "name": "Shuri",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Arcade"
+          },
+          {
+           "champion": "Human Torch"
+          },
+          {
+           "champion": "Serpent"
+          },
+          {
+           "champion": "Kate Bishop"
+          },
+          {
+           "champion": "Shang-Chi"
+          }
+         ]
         },
         {
          "name": "Nightcrawler",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Shuri"
+          },
+          {
+           "champion": "Nimrod"
+          },
+          {
+           "champion": "Red Skull"
+          },
+          {
+           "champion": "Hulkbuster"
+          },
+          {
+           "champion": "Iron Man (Silver Centurion)"
+          }
+         ]
         }
-       ]
+       ],
+       "pathGuide": {
+        "paths": [
+         {
+          "name": "Path A (suggested easy path)",
+          "team": "Silk, Apocalypse, Ghost, Iceman, Dust, Baron Zemo",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Black Panther",
+            "pathNodes": [
+             "Seeing Red",
+             "Chitinous Thorns",
+             "Enhanced Bleed",
+             "Retaliatory Armour",
+             "Wither"
+            ],
+            "primaryChamp": "Silk",
+            "backupChamp": "Apocalypse, Ghost, Iceman, Dust, Baron Zemo"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "The Leader",
+            "pathNodes": [
+             "Seeing Red",
+             "Chitinous Thorns",
+             "Enhanced Bleed",
+             "Retaliatory Armour",
+             "Wither"
+            ],
+            "primaryChamp": "Silk",
+            "backupChamp": "Apocalypse, Ghost, Iceman, Dust, Baron Zemo"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Kushala",
+            "pathNodes": [
+             "Seeing Red",
+             "Chitinous Thorns",
+             "Enhanced Bleed",
+             "Retaliatory Armour",
+             "Wither"
+            ],
+            "primaryChamp": "Silk",
+            "backupChamp": "Apocalypse, Ghost, Iceman, Dust, Baron Zemo"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Sasquatch",
+            "pathNodes": [
+             "Seeing Red",
+             "Chitinous Thorns",
+             "Enhanced Bleed",
+             "Retaliatory Armour",
+             "Wither"
+            ],
+            "primaryChamp": "Silk",
+            "backupChamp": "Apocalypse, Ghost, Iceman, Dust, Baron Zemo"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Jessica Jones",
+            "pathNodes": [
+             "Seeing Red",
+             "Chitinous Thorns",
+             "Enhanced Bleed",
+             "Retaliatory Armour",
+             "Wither"
+            ],
+            "primaryChamp": "Silk",
+            "backupChamp": "Apocalypse, Ghost, Iceman, Dust, Baron Zemo"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Nick Fury",
+            "pathNodes": [
+             "Seeing Red",
+             "Chitinous Thorns",
+             "Enhanced Bleed",
+             "Retaliatory Armour",
+             "Wither"
+            ],
+            "primaryChamp": "Silk",
+            "backupChamp": "Apocalypse, Ghost, Iceman, Dust, Baron Zemo"
+           }
+          ]
+         },
+         {
+          "name": "Path B",
+          "team": "Serpent, Knull, Blade, Count Nefaria, Emma Frost, Hulk",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Spot",
+            "pathNodes": [
+             "Overwhelming Opposition",
+             "Dazed and Confused",
+             "Resistance Is Futile",
+             "Don't Interrupt Me!",
+             "Bubble Shield"
+            ],
+            "primaryChamp": "Serpent",
+            "backupChamp": "Knull, Blade, Count Nefaria, Emma Frost, Hulk"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Colossus",
+            "pathNodes": [
+             "Overwhelming Opposition",
+             "Dazed and Confused",
+             "Resistance Is Futile",
+             "Don't Interrupt Me!",
+             "Bubble Shield"
+            ],
+            "primaryChamp": "Serpent",
+            "backupChamp": "Knull, Blade, Count Nefaria, Emma Frost, Hulk"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Hercules",
+            "pathNodes": [
+             "Overwhelming Opposition",
+             "Dazed and Confused",
+             "Resistance Is Futile",
+             "Don't Interrupt Me!",
+             "Bubble Shield"
+            ],
+            "primaryChamp": "Serpent",
+            "backupChamp": "Knull, Blade, Count Nefaria, Emma Frost, Hulk"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Taskmaster",
+            "pathNodes": [
+             "Overwhelming Opposition",
+             "Dazed and Confused",
+             "Resistance Is Futile",
+             "Don't Interrupt Me!",
+             "Bubble Shield"
+            ],
+            "primaryChamp": "Serpent",
+            "backupChamp": "Knull, Blade, Count Nefaria, Emma Frost, Hulk"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Northstar",
+            "pathNodes": [
+             "Overwhelming Opposition",
+             "Dazed and Confused",
+             "Resistance Is Futile",
+             "Don't Interrupt Me!",
+             "Bubble Shield"
+            ],
+            "primaryChamp": "Serpent",
+            "backupChamp": "Knull, Blade, Count Nefaria, Emma Frost, Hulk"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Mysterio",
+            "pathNodes": [
+             "Overwhelming Opposition",
+             "Dazed and Confused",
+             "Resistance Is Futile",
+             "Don't Interrupt Me!",
+             "Bubble Shield"
+            ],
+            "primaryChamp": "Serpent",
+            "backupChamp": "Knull, Blade, Count Nefaria, Emma Frost, Hulk"
+           }
+          ]
+         },
+         {
+          "name": "Path C",
+          "team": "Jabari Panther, White Tiger, Silk, Elsa Bloodstone, Dust, Shang-Chi",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Red Guardian",
+            "pathNodes": [
+             "Scourge - Special Attack",
+             "Proliferate - Cornered",
+             "Clarify - Well-Timed Blocks",
+             "Eradicate - Punish Special With Heavy"
+            ],
+            "primaryChamp": "Jabari Panther",
+            "backupChamp": "White Tiger, Silk, Elsa Bloodstone, Dust, Shang-Chi"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Yellowjacket",
+            "pathNodes": [
+             "Scourge - Special Attack",
+             "Proliferate - Cornered",
+             "Clarify - Well-Timed Blocks",
+             "Eradicate - Punish Special With Heavy"
+            ],
+            "primaryChamp": "Jabari Panther",
+            "backupChamp": "White Tiger, Silk, Elsa Bloodstone, Dust, Shang-Chi"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Gamora",
+            "pathNodes": [
+             "Scourge - Special Attack",
+             "Proliferate - Cornered",
+             "Clarify - Well-Timed Blocks",
+             "Eradicate - Punish Special With Heavy"
+            ],
+            "primaryChamp": "Jabari Panther",
+            "backupChamp": "White Tiger, Silk, Elsa Bloodstone, Dust, Shang-Chi"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Red Hulk",
+            "pathNodes": [
+             "Scourge - Special Attack",
+             "Proliferate - Cornered",
+             "Clarify - Well-Timed Blocks",
+             "Eradicate - Punish Special With Heavy"
+            ],
+            "primaryChamp": "Jabari Panther",
+            "backupChamp": "White Tiger, Silk, Elsa Bloodstone, Dust, Shang-Chi"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Red Goblin",
+            "pathNodes": [
+             "Scourge - Special Attack",
+             "Proliferate - Cornered",
+             "Clarify - Well-Timed Blocks",
+             "Eradicate - Punish Special With Heavy"
+            ],
+            "primaryChamp": "Jabari Panther",
+            "backupChamp": "White Tiger, Silk, Elsa Bloodstone, Dust, Shang-Chi"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "She-Hulk",
+            "pathNodes": [
+             "Scourge - Special Attack",
+             "Proliferate - Cornered",
+             "Clarify - Well-Timed Blocks",
+             "Eradicate - Punish Special With Heavy"
+            ],
+            "primaryChamp": "Jabari Panther",
+            "backupChamp": "White Tiger, Silk, Elsa Bloodstone, Dust, Shang-Chi"
+           }
+          ]
+         }
+        ]
+       },
+       "source": {
+        "label": "Krain & Mirtle interactive quest maps",
+        "url": "https://krain-mirtle.ru/en/guides/9.2.2"
+       }
       },
       {
        "id": "9-2-3",
@@ -15223,17 +15833,322 @@
        "bosses": [
         {
          "name": "Spider-Man (Classic)",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Attuma"
+          },
+          {
+           "champion": "Crossbones"
+          },
+          {
+           "champion": "Abomination"
+          },
+          {
+           "champion": "Captain America (Infinity War)"
+          },
+          {
+           "champion": "Mole Man"
+          }
+         ]
         },
         {
          "name": "Iron Man (Infamous)",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Arcade"
+          },
+          {
+           "champion": "Omega Red"
+          },
+          {
+           "champion": "Hulkling"
+          },
+          {
+           "champion": "Serpent"
+          },
+          {
+           "champion": "Odin"
+          }
+         ]
         },
         {
          "name": "Storm",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Prowler"
+          },
+          {
+           "champion": "Ironheart"
+          },
+          {
+           "champion": "Onslaught"
+          },
+          {
+           "champion": "Silk"
+          },
+          {
+           "champion": "Kushala"
+          }
+         ]
         }
-       ]
+       ],
+       "pathGuide": {
+        "paths": [
+         {
+          "name": "Path A (suggested easy path)",
+          "team": "Jabari Panther, Nick Fury, Hit-Monkey, Mole Man, Black Panther, Shang-Chi",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Hulk (Ragnarok)",
+            "pathNodes": [
+             "Bleeding Blockade",
+             "Bloody Mess",
+             "Crimson Rage",
+             "Accident Prone",
+             "Martial Discipline"
+            ],
+            "primaryChamp": "Jabari Panther",
+            "backupChamp": "Nick Fury, Hit-Monkey, Mole Man, Black Panther, Shang-Chi"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "White Tiger",
+            "pathNodes": [
+             "Bleeding Blockade",
+             "Bloody Mess",
+             "Crimson Rage",
+             "Accident Prone",
+             "Martial Discipline"
+            ],
+            "primaryChamp": "Jabari Panther",
+            "backupChamp": "Nick Fury, Hit-Monkey, Mole Man, Black Panther, Shang-Chi"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Mister Negative",
+            "pathNodes": [
+             "Bleeding Blockade",
+             "Bloody Mess",
+             "Crimson Rage",
+             "Accident Prone",
+             "Martial Discipline"
+            ],
+            "primaryChamp": "Jabari Panther",
+            "backupChamp": "Nick Fury, Hit-Monkey, Mole Man, Black Panther, Shang-Chi"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Gladiator",
+            "pathNodes": [
+             "Bleeding Blockade",
+             "Bloody Mess",
+             "Crimson Rage",
+             "Accident Prone",
+             "Martial Discipline"
+            ],
+            "primaryChamp": "Jabari Panther",
+            "backupChamp": "Nick Fury, Hit-Monkey, Mole Man, Black Panther, Shang-Chi"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "The Hood",
+            "pathNodes": [
+             "Bleeding Blockade",
+             "Bloody Mess",
+             "Crimson Rage",
+             "Accident Prone",
+             "Martial Discipline"
+            ],
+            "primaryChamp": "Jabari Panther",
+            "backupChamp": "Nick Fury, Hit-Monkey, Mole Man, Black Panther, Shang-Chi"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Spot",
+            "pathNodes": [
+             "Bleeding Blockade",
+             "Bloody Mess",
+             "Crimson Rage",
+             "Accident Prone",
+             "Martial Discipline"
+            ],
+            "primaryChamp": "Jabari Panther",
+            "backupChamp": "Nick Fury, Hit-Monkey, Mole Man, Black Panther, Shang-Chi"
+           }
+          ]
+         },
+         {
+          "name": "Path B",
+          "team": "Kate Bishop, The Hood, Thing, Apocalypse, Medusa, Tigra",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Silver Surfer",
+            "pathNodes": [
+             "Battery Powered Armor",
+             "Tough As Nails",
+             "Power Of Will",
+             "Stalwart Shield",
+             "The Double Shift"
+            ],
+            "primaryChamp": "Kate Bishop",
+            "backupChamp": "The Hood, Thing, Apocalypse, Medusa, Tigra"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Quicksilver",
+            "pathNodes": [
+             "Battery Powered Armor",
+             "Tough As Nails",
+             "Power Of Will",
+             "Stalwart Shield",
+             "The Double Shift"
+            ],
+            "primaryChamp": "Kate Bishop",
+            "backupChamp": "The Hood, Thing, Apocalypse, Medusa, Tigra"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Hulk",
+            "pathNodes": [
+             "Battery Powered Armor",
+             "Tough As Nails",
+             "Power Of Will",
+             "Stalwart Shield",
+             "The Double Shift"
+            ],
+            "primaryChamp": "Kate Bishop",
+            "backupChamp": "The Hood, Thing, Apocalypse, Medusa, Tigra"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Omega Red",
+            "pathNodes": [
+             "Battery Powered Armor",
+             "Tough As Nails",
+             "Power Of Will",
+             "Stalwart Shield",
+             "The Double Shift"
+            ],
+            "primaryChamp": "Kate Bishop",
+            "backupChamp": "The Hood, Thing, Apocalypse, Medusa, Tigra"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Juggernaut",
+            "pathNodes": [
+             "Battery Powered Armor",
+             "Tough As Nails",
+             "Power Of Will",
+             "Stalwart Shield",
+             "The Double Shift"
+            ],
+            "primaryChamp": "Kate Bishop",
+            "backupChamp": "The Hood, Thing, Apocalypse, Medusa, Tigra"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Nightcrawler",
+            "pathNodes": [
+             "Battery Powered Armor",
+             "Tough As Nails",
+             "Power Of Will",
+             "Stalwart Shield",
+             "The Double Shift"
+            ],
+            "primaryChamp": "Kate Bishop",
+            "backupChamp": "The Hood, Thing, Apocalypse, Medusa, Tigra"
+           }
+          ]
+         },
+         {
+          "name": "Path C",
+          "team": "Spider-Ham, Quicksilver, Spider-Man (Stark Enhanced), Knull, Hulk, Joe Fixit",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Magneto (House of X)",
+            "pathNodes": [
+             "Scourge - Power Steal",
+             "Proliferate - Strike Block",
+             "Clarify - Special 1 Knockdown",
+             "Eradicate - Well-Timed Block Special"
+            ],
+            "primaryChamp": "Spider-Ham",
+            "backupChamp": "Quicksilver, Spider-Man (Stark Enhanced), Knull, Hulk, Joe Fixit"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Hercules",
+            "pathNodes": [
+             "Scourge - Power Steal",
+             "Proliferate - Strike Block",
+             "Clarify - Special 1 Knockdown",
+             "Eradicate - Well-Timed Block Special"
+            ],
+            "primaryChamp": "Spider-Ham",
+            "backupChamp": "Quicksilver, Spider-Man (Stark Enhanced), Knull, Hulk, Joe Fixit"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Red Skull",
+            "pathNodes": [
+             "Scourge - Power Steal",
+             "Proliferate - Strike Block",
+             "Clarify - Special 1 Knockdown",
+             "Eradicate - Well-Timed Block Special"
+            ],
+            "primaryChamp": "Spider-Ham",
+            "backupChamp": "Quicksilver, Spider-Man (Stark Enhanced), Knull, Hulk, Joe Fixit"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Wong",
+            "pathNodes": [
+             "Scourge - Power Steal",
+             "Proliferate - Strike Block",
+             "Clarify - Special 1 Knockdown",
+             "Eradicate - Well-Timed Block Special"
+            ],
+            "primaryChamp": "Spider-Ham",
+            "backupChamp": "Quicksilver, Spider-Man (Stark Enhanced), Knull, Hulk, Joe Fixit"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Sabretooth",
+            "pathNodes": [
+             "Scourge - Power Steal",
+             "Proliferate - Strike Block",
+             "Clarify - Special 1 Knockdown",
+             "Eradicate - Well-Timed Block Special"
+            ],
+            "primaryChamp": "Spider-Ham",
+            "backupChamp": "Quicksilver, Spider-Man (Stark Enhanced), Knull, Hulk, Joe Fixit"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Mojo",
+            "pathNodes": [
+             "Scourge - Power Steal",
+             "Proliferate - Strike Block",
+             "Clarify - Special 1 Knockdown",
+             "Eradicate - Well-Timed Block Special"
+            ],
+            "primaryChamp": "Spider-Ham",
+            "backupChamp": "Quicksilver, Spider-Man (Stark Enhanced), Knull, Hulk, Joe Fixit"
+           }
+          ]
+         }
+        ]
+       },
+       "source": {
+        "label": "Krain & Mirtle interactive quest maps",
+        "url": "https://krain-mirtle.ru/en/guides/9.2.3"
+       }
       },
       {
        "id": "9-2-4",
@@ -15247,17 +16162,328 @@
        "bosses": [
         {
          "name": "Baron Zemo",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Arcade"
+          },
+          {
+           "champion": "Serpent"
+          },
+          {
+           "champion": "Onslaught"
+          },
+          {
+           "champion": "Nick Fury"
+          },
+          {
+           "champion": "Juggernaut"
+          }
+         ]
         },
         {
          "name": "Absorbing Man",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Void"
+          },
+          {
+           "champion": "Hulk"
+          },
+          {
+           "champion": "Sandman"
+          },
+          {
+           "champion": "Photon"
+          },
+          {
+           "champion": "Human Torch"
+          }
+         ]
         },
         {
          "name": "Titania",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Captain America"
+          },
+          {
+           "champion": "Spider-Man (Classic)"
+          },
+          {
+           "champion": "Kate Bishop"
+          },
+          {
+           "champion": "Shang-Chi"
+          },
+          {
+           "champion": "Killmonger"
+          }
+         ]
         }
-       ]
+       ],
+       "pathGuide": {
+        "paths": [
+         {
+          "name": "Path A (suggested easy path)",
+          "team": "Hit-Monkey, Masacre, Valkyrie, Storm, Vox, Domino",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Civil Warrior",
+            "pathNodes": [
+             "Scourge - Cleanse",
+             "Proliferate - Special Punish",
+             "Clarify - Light Combo Ender",
+             "Eradicate - Special Into Block",
+             "Super Power Shield Turbo 3.0"
+            ],
+            "primaryChamp": "Hit-Monkey",
+            "backupChamp": "Masacre, Valkyrie, Storm, Vox, Domino"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Hulk",
+            "pathNodes": [
+             "Scourge - Cleanse",
+             "Proliferate - Special Punish",
+             "Clarify - Light Combo Ender",
+             "Eradicate - Special Into Block",
+             "Super Power Shield Turbo 3.0"
+            ],
+            "primaryChamp": "Hit-Monkey",
+            "backupChamp": "Masacre, Valkyrie, Storm, Vox, Domino"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Doctor Doom",
+            "pathNodes": [
+             "Scourge - Cleanse",
+             "Proliferate - Special Punish",
+             "Clarify - Light Combo Ender",
+             "Eradicate - Special Into Block",
+             "Super Power Shield Turbo 3.0"
+            ],
+            "primaryChamp": "Hit-Monkey",
+            "backupChamp": "Masacre, Valkyrie, Storm, Vox, Domino"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Red Goblin",
+            "pathNodes": [
+             "Scourge - Cleanse",
+             "Proliferate - Special Punish",
+             "Clarify - Light Combo Ender",
+             "Eradicate - Special Into Block",
+             "Super Power Shield Turbo 3.0"
+            ],
+            "primaryChamp": "Hit-Monkey",
+            "backupChamp": "Masacre, Valkyrie, Storm, Vox, Domino"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Abomination (Immortal)",
+            "pathNodes": [
+             "Scourge - Cleanse",
+             "Proliferate - Special Punish",
+             "Clarify - Light Combo Ender",
+             "Eradicate - Special Into Block",
+             "Super Power Shield Turbo 3.0"
+            ],
+            "primaryChamp": "Hit-Monkey",
+            "backupChamp": "Masacre, Valkyrie, Storm, Vox, Domino"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Jessica Jones",
+            "pathNodes": [
+             "Scourge - Cleanse",
+             "Proliferate - Special Punish",
+             "Clarify - Light Combo Ender",
+             "Eradicate - Special Into Block",
+             "Super Power Shield Turbo 3.0"
+            ],
+            "primaryChamp": "Hit-Monkey",
+            "backupChamp": "Masacre, Valkyrie, Storm, Vox, Domino"
+           }
+          ]
+         },
+         {
+          "name": "Path B",
+          "team": "Attuma, Scorpion, Spider-Man (Classic), Luke Cage, Void, She-Hulk",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Lizard",
+            "pathNodes": [
+             "Bully - Power Gain",
+             "Brute Force",
+             "Never Back Down",
+             "Active Regeneration",
+             "Aggressive"
+            ],
+            "primaryChamp": "Attuma",
+            "backupChamp": "Scorpion, Spider-Man (Classic), Luke Cage, Void, She-Hulk"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Carnage",
+            "pathNodes": [
+             "Bully - Power Gain",
+             "Brute Force",
+             "Never Back Down",
+             "Active Regeneration",
+             "Aggressive"
+            ],
+            "primaryChamp": "Attuma",
+            "backupChamp": "Scorpion, Spider-Man (Classic), Luke Cage, Void, She-Hulk"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Ghost",
+            "pathNodes": [
+             "Bully - Power Gain",
+             "Brute Force",
+             "Never Back Down",
+             "Active Regeneration",
+             "Aggressive"
+            ],
+            "primaryChamp": "Attuma",
+            "backupChamp": "Scorpion, Spider-Man (Classic), Luke Cage, Void, She-Hulk"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Thing",
+            "pathNodes": [
+             "Bully - Power Gain",
+             "Brute Force",
+             "Never Back Down",
+             "Active Regeneration",
+             "Aggressive"
+            ],
+            "primaryChamp": "Attuma",
+            "backupChamp": "Scorpion, Spider-Man (Classic), Luke Cage, Void, She-Hulk"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Hyperion",
+            "pathNodes": [
+             "Bully - Power Gain",
+             "Brute Force",
+             "Never Back Down",
+             "Active Regeneration",
+             "Aggressive"
+            ],
+            "primaryChamp": "Attuma",
+            "backupChamp": "Scorpion, Spider-Man (Classic), Luke Cage, Void, She-Hulk"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Spider-Man Noir",
+            "pathNodes": [
+             "Bully - Power Gain",
+             "Brute Force",
+             "Never Back Down",
+             "Active Regeneration",
+             "Aggressive"
+            ],
+            "primaryChamp": "Attuma",
+            "backupChamp": "Scorpion, Spider-Man (Classic), Luke Cage, Void, She-Hulk"
+           }
+          ]
+         },
+         {
+          "name": "Path C",
+          "team": "White Tiger, Kushala, Lady Deathstrike, Medusa, Iron Man, Hyperion",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Arcade",
+            "pathNodes": [
+             "Abated Aegis",
+             "Shocked Fracture",
+             "Arc Overload",
+             "Invigorated Unblockable",
+             "Lion Heart"
+            ],
+            "primaryChamp": "White Tiger",
+            "backupChamp": "Kushala, Lady Deathstrike, Medusa, Iron Man, Hyperion"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Heimdall",
+            "pathNodes": [
+             "Abated Aegis",
+             "Shocked Fracture",
+             "Arc Overload",
+             "Invigorated Unblockable",
+             "Lion Heart"
+            ],
+            "primaryChamp": "White Tiger",
+            "backupChamp": "Kushala, Lady Deathstrike, Medusa, Iron Man, Hyperion"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Venom",
+            "pathNodes": [
+             "Abated Aegis",
+             "Shocked Fracture",
+             "Arc Overload",
+             "Invigorated Unblockable",
+             "Lion Heart"
+            ],
+            "primaryChamp": "White Tiger",
+            "backupChamp": "Kushala, Lady Deathstrike, Medusa, Iron Man, Hyperion"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Ronin",
+            "pathNodes": [
+             "Abated Aegis",
+             "Shocked Fracture",
+             "Arc Overload",
+             "Invigorated Unblockable",
+             "Lion Heart"
+            ],
+            "primaryChamp": "White Tiger",
+            "backupChamp": "Kushala, Lady Deathstrike, Medusa, Iron Man, Hyperion"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Mordo",
+            "pathNodes": [
+             "Abated Aegis",
+             "Shocked Fracture",
+             "Arc Overload",
+             "Invigorated Unblockable",
+             "Lion Heart"
+            ],
+            "primaryChamp": "White Tiger",
+            "backupChamp": "Kushala, Lady Deathstrike, Medusa, Iron Man, Hyperion"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Havok",
+            "pathNodes": [
+             "Abated Aegis",
+             "Shocked Fracture",
+             "Arc Overload",
+             "Invigorated Unblockable",
+             "Lion Heart"
+            ],
+            "primaryChamp": "White Tiger",
+            "backupChamp": "Kushala, Lady Deathstrike, Medusa, Iron Man, Hyperion"
+           }
+          ]
+         }
+        ]
+       },
+       "source": {
+        "label": "Krain & Mirtle interactive quest maps",
+        "url": "https://krain-mirtle.ru/en/guides/9.2.4"
+       }
       },
       {
        "id": "9-2-5",
@@ -15271,17 +16497,328 @@
        "bosses": [
         {
          "name": "Medusa",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Kate Bishop"
+          },
+          {
+           "champion": "Man-Thing"
+          },
+          {
+           "champion": "The Hood"
+          },
+          {
+           "champion": "Shang-Chi"
+          },
+          {
+           "champion": "Medusa"
+          }
+         ]
         },
         {
          "name": "Black Bolt",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Shang-Chi"
+          },
+          {
+           "champion": "The Hood"
+          },
+          {
+           "champion": "Juggernaut"
+          },
+          {
+           "champion": "Mister Sinister"
+          },
+          {
+           "champion": "Silver Surfer"
+          }
+         ]
         },
         {
          "name": "Karnak",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Serpent"
+          },
+          {
+           "champion": "Onslaught"
+          },
+          {
+           "champion": "Domino"
+          },
+          {
+           "champion": "Venom"
+          },
+          {
+           "champion": "Hyperion"
+          }
+         ]
         }
-       ]
+       ],
+       "pathGuide": {
+        "paths": [
+         {
+          "name": "Path A (suggested easy path)",
+          "team": "Thanos (Deathless), Venom, Serpent, Medusa, Red Goblin, Anti-Venom",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Angela",
+            "pathNodes": [
+             "Natural Armor",
+             "Cosmic Fracture",
+             "Just A Minor Setback",
+             "Immovable Object",
+             "Armored Assault"
+            ],
+            "primaryChamp": "Thanos (Deathless)",
+            "backupChamp": "Venom, Serpent, Medusa, Red Goblin, Anti-Venom"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "White Tiger",
+            "pathNodes": [
+             "Natural Armor",
+             "Cosmic Fracture",
+             "Just A Minor Setback",
+             "Immovable Object",
+             "Armored Assault"
+            ],
+            "primaryChamp": "Thanos (Deathless)",
+            "backupChamp": "Venom, Serpent, Medusa, Red Goblin, Anti-Venom"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Shang-Chi",
+            "pathNodes": [
+             "Natural Armor",
+             "Cosmic Fracture",
+             "Just A Minor Setback",
+             "Immovable Object",
+             "Armored Assault"
+            ],
+            "primaryChamp": "Thanos (Deathless)",
+            "backupChamp": "Venom, Serpent, Medusa, Red Goblin, Anti-Venom"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Spider-Man (Classic)",
+            "pathNodes": [
+             "Natural Armor",
+             "Cosmic Fracture",
+             "Just A Minor Setback",
+             "Immovable Object",
+             "Armored Assault"
+            ],
+            "primaryChamp": "Thanos (Deathless)",
+            "backupChamp": "Venom, Serpent, Medusa, Red Goblin, Anti-Venom"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Archangel",
+            "pathNodes": [
+             "Natural Armor",
+             "Cosmic Fracture",
+             "Just A Minor Setback",
+             "Immovable Object",
+             "Armored Assault"
+            ],
+            "primaryChamp": "Thanos (Deathless)",
+            "backupChamp": "Venom, Serpent, Medusa, Red Goblin, Anti-Venom"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Green Goblin",
+            "pathNodes": [
+             "Natural Armor",
+             "Cosmic Fracture",
+             "Just A Minor Setback",
+             "Immovable Object",
+             "Armored Assault"
+            ],
+            "primaryChamp": "Thanos (Deathless)",
+            "backupChamp": "Venom, Serpent, Medusa, Red Goblin, Anti-Venom"
+           }
+          ]
+         },
+         {
+          "name": "Path B",
+          "team": "Kate Bishop, The Hood, Tigra, Enchantress, Doctor Doom, Juggernaut",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Cosmic Ghost Rider",
+            "pathNodes": [
+             "Vanishing Vanguard",
+             "Adaptive Power Shield",
+             "Roll With The Punches",
+             "Persistent Pressure",
+             "Even Punishment"
+            ],
+            "primaryChamp": "Kate Bishop",
+            "backupChamp": "The Hood, Tigra, Enchantress, Doctor Doom, Juggernaut"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Iron Man",
+            "pathNodes": [
+             "Vanishing Vanguard",
+             "Adaptive Power Shield",
+             "Roll With The Punches",
+             "Persistent Pressure",
+             "Even Punishment"
+            ],
+            "primaryChamp": "Kate Bishop",
+            "backupChamp": "The Hood, Tigra, Enchantress, Doctor Doom, Juggernaut"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Captain America",
+            "pathNodes": [
+             "Vanishing Vanguard",
+             "Adaptive Power Shield",
+             "Roll With The Punches",
+             "Persistent Pressure",
+             "Even Punishment"
+            ],
+            "primaryChamp": "Kate Bishop",
+            "backupChamp": "The Hood, Tigra, Enchantress, Doctor Doom, Juggernaut"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Magneto",
+            "pathNodes": [
+             "Vanishing Vanguard",
+             "Adaptive Power Shield",
+             "Roll With The Punches",
+             "Persistent Pressure",
+             "Even Punishment"
+            ],
+            "primaryChamp": "Kate Bishop",
+            "backupChamp": "The Hood, Tigra, Enchantress, Doctor Doom, Juggernaut"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Psycho-Man",
+            "pathNodes": [
+             "Vanishing Vanguard",
+             "Adaptive Power Shield",
+             "Roll With The Punches",
+             "Persistent Pressure",
+             "Even Punishment"
+            ],
+            "primaryChamp": "Kate Bishop",
+            "backupChamp": "The Hood, Tigra, Enchantress, Doctor Doom, Juggernaut"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Vision (Aarkus)",
+            "pathNodes": [
+             "Vanishing Vanguard",
+             "Adaptive Power Shield",
+             "Roll With The Punches",
+             "Persistent Pressure",
+             "Even Punishment"
+            ],
+            "primaryChamp": "Kate Bishop",
+            "backupChamp": "The Hood, Tigra, Enchantress, Doctor Doom, Juggernaut"
+           }
+          ]
+         },
+         {
+          "name": "Path C",
+          "team": "Dormammu, Rintrah, Iron Man, Hyperion, America Chavez, Blade",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Captain America (Sam Wilson)",
+            "pathNodes": [
+             "Scourge - Regeneration",
+             "Proliferate - Striker",
+             "Clarify - Intercept",
+             "Eradicate - Special Intercept",
+             "Brute Force"
+            ],
+            "primaryChamp": "Dormammu",
+            "backupChamp": "Rintrah, Iron Man, Hyperion, America Chavez, Blade"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Patriot",
+            "pathNodes": [
+             "Scourge - Regeneration",
+             "Proliferate - Striker",
+             "Clarify - Intercept",
+             "Eradicate - Special Intercept",
+             "Brute Force"
+            ],
+            "primaryChamp": "Dormammu",
+            "backupChamp": "Rintrah, Iron Man, Hyperion, America Chavez, Blade"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Hulk",
+            "pathNodes": [
+             "Scourge - Regeneration",
+             "Proliferate - Striker",
+             "Clarify - Intercept",
+             "Eradicate - Special Intercept",
+             "Brute Force"
+            ],
+            "primaryChamp": "Dormammu",
+            "backupChamp": "Rintrah, Iron Man, Hyperion, America Chavez, Blade"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Emma Frost",
+            "pathNodes": [
+             "Scourge - Regeneration",
+             "Proliferate - Striker",
+             "Clarify - Intercept",
+             "Eradicate - Special Intercept",
+             "Brute Force"
+            ],
+            "primaryChamp": "Dormammu",
+            "backupChamp": "Rintrah, Iron Man, Hyperion, America Chavez, Blade"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Hit-Monkey",
+            "pathNodes": [
+             "Scourge - Regeneration",
+             "Proliferate - Striker",
+             "Clarify - Intercept",
+             "Eradicate - Special Intercept",
+             "Brute Force"
+            ],
+            "primaryChamp": "Dormammu",
+            "backupChamp": "Rintrah, Iron Man, Hyperion, America Chavez, Blade"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Baron Zemo",
+            "pathNodes": [
+             "Scourge - Regeneration",
+             "Proliferate - Striker",
+             "Clarify - Intercept",
+             "Eradicate - Special Intercept",
+             "Brute Force"
+            ],
+            "primaryChamp": "Dormammu",
+            "backupChamp": "Rintrah, Iron Man, Hyperion, America Chavez, Blade"
+           }
+          ]
+         }
+        ]
+       },
+       "source": {
+        "label": "Krain & Mirtle interactive quest maps",
+        "url": "https://krain-mirtle.ru/en/guides/9.2.5"
+       }
       },
       {
        "id": "9-2-6",
@@ -15365,9 +16902,274 @@
          ],
          "suicideFriendly": false,
          "suicideNotes": "Heavy Special rotation (SP1/SP2 phase commands), Overload/Power Steal pressure, and banned healing in Phase 4 make Recoil risky.",
-         "chapterBoss": true
+         "chapterBoss": true,
+         "recommendedCounters": [
+          {
+           "champion": "Doctor Doom"
+          },
+          {
+           "champion": "Void"
+          },
+          {
+           "champion": "Joe Fixit"
+          },
+          {
+           "champion": "Spider-Ham"
+          },
+          {
+           "champion": "She-Hulk"
+          }
+         ]
         }
-       ]
+       ],
+       "pathGuide": {
+        "paths": [
+         {
+          "name": "Path A (suggested easy path)",
+          "team": "Hit-Monkey, Shang-Chi, Falcon, Mole Man, Dazzler, Storm",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Elsa Bloodstone",
+            "pathNodes": [
+             "Fool Me Once - Damage Over Time",
+             "Adverse Reaction",
+             "Crit Me Baby One More Time",
+             "Double Down",
+             "Adamant Axiom"
+            ],
+            "primaryChamp": "Hit-Monkey",
+            "backupChamp": "Shang-Chi, Falcon, Mole Man, Dazzler, Storm"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Killmonger",
+            "pathNodes": [
+             "Fool Me Once - Damage Over Time",
+             "Adverse Reaction",
+             "Crit Me Baby One More Time",
+             "Double Down",
+             "Adamant Axiom"
+            ],
+            "primaryChamp": "Hit-Monkey",
+            "backupChamp": "Shang-Chi, Falcon, Mole Man, Dazzler, Storm"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Carnage",
+            "pathNodes": [
+             "Fool Me Once - Damage Over Time",
+             "Adverse Reaction",
+             "Crit Me Baby One More Time",
+             "Double Down",
+             "Adamant Axiom"
+            ],
+            "primaryChamp": "Hit-Monkey",
+            "backupChamp": "Shang-Chi, Falcon, Mole Man, Dazzler, Storm"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Scorpion",
+            "pathNodes": [
+             "Fool Me Once - Damage Over Time",
+             "Adverse Reaction",
+             "Crit Me Baby One More Time",
+             "Double Down",
+             "Adamant Axiom"
+            ],
+            "primaryChamp": "Hit-Monkey",
+            "backupChamp": "Shang-Chi, Falcon, Mole Man, Dazzler, Storm"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Count Nefaria",
+            "pathNodes": [
+             "Fool Me Once - Damage Over Time",
+             "Adverse Reaction",
+             "Crit Me Baby One More Time",
+             "Double Down",
+             "Adamant Axiom"
+            ],
+            "primaryChamp": "Hit-Monkey",
+            "backupChamp": "Shang-Chi, Falcon, Mole Man, Dazzler, Storm"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Jessica Jones",
+            "pathNodes": [
+             "Fool Me Once - Damage Over Time",
+             "Adverse Reaction",
+             "Crit Me Baby One More Time",
+             "Double Down",
+             "Adamant Axiom"
+            ],
+            "primaryChamp": "Hit-Monkey",
+            "backupChamp": "Shang-Chi, Falcon, Mole Man, Dazzler, Storm"
+           }
+          ]
+         },
+         {
+          "name": "Path B",
+          "team": "Doctor Doom, Void, Spider-Man 2099, Terrax, Titania, Joe Fixit",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Morningstar",
+            "pathNodes": [
+             "One-Two Punch",
+             "Power Snack",
+             "Down And Out",
+             "Powerful"
+            ],
+            "primaryChamp": "Doctor Doom",
+            "backupChamp": "Void, Spider-Man 2099, Terrax, Titania, Joe Fixit"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Symbiote Spider-Man",
+            "pathNodes": [
+             "One-Two Punch",
+             "Power Snack",
+             "Down And Out",
+             "Powerful"
+            ],
+            "primaryChamp": "Doctor Doom",
+            "backupChamp": "Void, Spider-Man 2099, Terrax, Titania, Joe Fixit"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Ultron",
+            "pathNodes": [
+             "One-Two Punch",
+             "Power Snack",
+             "Down And Out",
+             "Powerful"
+            ],
+            "primaryChamp": "Doctor Doom",
+            "backupChamp": "Void, Spider-Man 2099, Terrax, Titania, Joe Fixit"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Chee'ilth",
+            "pathNodes": [
+             "One-Two Punch",
+             "Power Snack",
+             "Down And Out",
+             "Powerful"
+            ],
+            "primaryChamp": "Doctor Doom",
+            "backupChamp": "Void, Spider-Man 2099, Terrax, Titania, Joe Fixit"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Hulk (Ragnarok)",
+            "pathNodes": [
+             "One-Two Punch",
+             "Power Snack",
+             "Down And Out",
+             "Powerful"
+            ],
+            "primaryChamp": "Doctor Doom",
+            "backupChamp": "Void, Spider-Man 2099, Terrax, Titania, Joe Fixit"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Spider-Man (Pavitr)",
+            "pathNodes": [
+             "One-Two Punch",
+             "Power Snack",
+             "Down And Out",
+             "Powerful"
+            ],
+            "primaryChamp": "Doctor Doom",
+            "backupChamp": "Void, Spider-Man 2099, Terrax, Titania, Joe Fixit"
+           }
+          ]
+         },
+         {
+          "name": "Path C",
+          "team": "Thanos (Deathless), Kushala, Shang-Chi, Medusa, Nick Fury, The Hood",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Apocalypse",
+            "pathNodes": [
+             "Scourge - Stun Immune",
+             "Proliferate - Combo Count",
+             "Clarify - Special Punish",
+             "Eradicate - Knockdown"
+            ],
+            "primaryChamp": "Thanos (Deathless)",
+            "backupChamp": "Kushala, Shang-Chi, Medusa, Nick Fury, The Hood"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Medusa",
+            "pathNodes": [
+             "Scourge - Stun Immune",
+             "Proliferate - Combo Count",
+             "Clarify - Special Punish",
+             "Eradicate - Knockdown"
+            ],
+            "primaryChamp": "Thanos (Deathless)",
+            "backupChamp": "Kushala, Shang-Chi, Medusa, Nick Fury, The Hood"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Deadpool",
+            "pathNodes": [
+             "Scourge - Stun Immune",
+             "Proliferate - Combo Count",
+             "Clarify - Special Punish",
+             "Eradicate - Knockdown"
+            ],
+            "primaryChamp": "Thanos (Deathless)",
+            "backupChamp": "Kushala, Shang-Chi, Medusa, Nick Fury, The Hood"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Jessica Jones",
+            "pathNodes": [
+             "Scourge - Stun Immune",
+             "Proliferate - Combo Count",
+             "Clarify - Special Punish",
+             "Eradicate - Knockdown"
+            ],
+            "primaryChamp": "Thanos (Deathless)",
+            "backupChamp": "Kushala, Shang-Chi, Medusa, Nick Fury, The Hood"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Yondu",
+            "pathNodes": [
+             "Scourge - Stun Immune",
+             "Proliferate - Combo Count",
+             "Clarify - Special Punish",
+             "Eradicate - Knockdown"
+            ],
+            "primaryChamp": "Thanos (Deathless)",
+            "backupChamp": "Kushala, Shang-Chi, Medusa, Nick Fury, The Hood"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Thing",
+            "pathNodes": [
+             "Scourge - Stun Immune",
+             "Proliferate - Combo Count",
+             "Clarify - Special Punish",
+             "Eradicate - Knockdown"
+            ],
+            "primaryChamp": "Thanos (Deathless)",
+            "backupChamp": "Kushala, Shang-Chi, Medusa, Nick Fury, The Hood"
+           }
+          ]
+         }
+        ]
+       },
+       "source": {
+        "label": "Krain & Mirtle interactive quest maps",
+        "url": "https://krain-mirtle.ru/en/guides/9.2.6"
+       }
       }
      ]
     },
@@ -15389,17 +17191,278 @@
        "bosses": [
         {
          "name": "Loki",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Spider-Woman (Jessica Drew)"
+          },
+          {
+           "champion": "America Chavez"
+          },
+          {
+           "champion": "Tigra"
+          },
+          {
+           "champion": "Ghost"
+          },
+          {
+           "champion": "Photon"
+          }
+         ]
         },
         {
          "name": "Korg",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Onslaught"
+          },
+          {
+           "champion": "Dazzler"
+          },
+          {
+           "champion": "Gentle"
+          },
+          {
+           "champion": "Jean Grey"
+          },
+          {
+           "champion": "Bishop"
+          }
+         ]
         },
         {
          "name": "Heimdall",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Psylocke"
+          },
+          {
+           "champion": "The Hood"
+          },
+          {
+           "champion": "America Chavez"
+          },
+          {
+           "champion": "Wiccan"
+          },
+          {
+           "champion": "Juggernaut"
+          }
+         ]
         }
-       ]
+       ],
+       "pathGuide": {
+        "paths": [
+         {
+          "name": "Path A · Cosmic gate",
+          "team": "Warlock, Lady Deathstrike, Ironheart, Dazzler, Okoye, Viv Vision",
+          "notes": "Placebo up close and a damage-over-time buffet; unblockable Specials.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Rogue",
+            "pathNodes": [
+             "Personal Space - Placebo / Buffet Over Time",
+             "Unblockable Specials / Traumatic Therapy / Lion Heart"
+            ],
+            "primaryChamp": "Warlock",
+            "backupChamp": "Lady Deathstrike, Ironheart, Dazzler, Okoye, Viv Vision"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Deadpool",
+            "pathNodes": [
+             "Personal Space - Placebo / Buffet Over Time",
+             "Unblockable Specials / Traumatic Therapy / Lion Heart"
+            ],
+            "primaryChamp": "Warlock",
+            "backupChamp": "Lady Deathstrike, Ironheart, Dazzler, Okoye, Viv Vision"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Gentle",
+            "pathNodes": [
+             "Personal Space - Placebo / Buffet Over Time",
+             "Unblockable Specials / Traumatic Therapy / Lion Heart"
+            ],
+            "primaryChamp": "Warlock",
+            "backupChamp": "Lady Deathstrike, Ironheart, Dazzler, Okoye, Viv Vision"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "The Hood",
+            "pathNodes": [
+             "Personal Space - Placebo / Buffet Over Time",
+             "Unblockable Specials / Traumatic Therapy / Lion Heart"
+            ],
+            "primaryChamp": "Warlock",
+            "backupChamp": "Lady Deathstrike, Ironheart, Dazzler, Okoye, Viv Vision"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Silver Sable",
+            "pathNodes": [
+             "Personal Space - Placebo / Buffet Over Time",
+             "Unblockable Specials / Traumatic Therapy / Lion Heart"
+            ],
+            "primaryChamp": "Warlock",
+            "backupChamp": "Lady Deathstrike, Ironheart, Dazzler, Okoye, Viv Vision"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Emma Frost",
+            "pathNodes": [
+             "Personal Space - Placebo / Buffet Over Time",
+             "Unblockable Specials / Traumatic Therapy / Lion Heart"
+            ],
+            "primaryChamp": "Warlock",
+            "backupChamp": "Lady Deathstrike, Ironheart, Dazzler, Okoye, Viv Vision"
+           }
+          ]
+         },
+         {
+          "name": "Path B · Science gate",
+          "team": "Spider-Woman (Jessica Drew), Spider-Ham, Silk, Doctor Voodoo, Venom, Warlock",
+          "notes": "Scourge builds into Unblockable and Regeneration; punish Specials with a Heavy to clear charges.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Absorbing Man",
+            "pathNodes": [
+             "Scourage - Unblockable / Regen / Proflierate",
+             "Eradicate - Punish Special With Heavy / Root"
+            ],
+            "primaryChamp": "Spider-Woman (Jessica Drew)",
+            "backupChamp": "Spider-Ham, Silk, Doctor Voodoo, Venom, Warlock"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Phoenix",
+            "pathNodes": [
+             "Scourage - Unblockable / Regen / Proflierate",
+             "Eradicate - Punish Special With Heavy / Root"
+            ],
+            "primaryChamp": "Spider-Woman (Jessica Drew)",
+            "backupChamp": "Spider-Ham, Silk, Doctor Voodoo, Venom, Warlock"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Iron Fist",
+            "pathNodes": [
+             "Scourage - Unblockable / Regen / Proflierate",
+             "Eradicate - Punish Special With Heavy / Root"
+            ],
+            "primaryChamp": "Spider-Woman (Jessica Drew)",
+            "backupChamp": "Spider-Ham, Silk, Doctor Voodoo, Venom, Warlock"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Ghost",
+            "pathNodes": [
+             "Scourage - Unblockable / Regen / Proflierate",
+             "Eradicate - Punish Special With Heavy / Root"
+            ],
+            "primaryChamp": "Spider-Woman (Jessica Drew)",
+            "backupChamp": "Spider-Ham, Silk, Doctor Voodoo, Venom, Warlock"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Thing",
+            "pathNodes": [
+             "Scourage - Unblockable / Regen / Proflierate",
+             "Eradicate - Punish Special With Heavy / Root"
+            ],
+            "primaryChamp": "Spider-Woman (Jessica Drew)",
+            "backupChamp": "Spider-Ham, Silk, Doctor Voodoo, Venom, Warlock"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Mojo",
+            "pathNodes": [
+             "Scourage - Unblockable / Regen / Proflierate",
+             "Eradicate - Punish Special With Heavy / Root"
+            ],
+            "primaryChamp": "Spider-Woman (Jessica Drew)",
+            "backupChamp": "Spider-Ham, Silk, Doctor Voodoo, Venom, Warlock"
+           }
+          ]
+         },
+         {
+          "name": "Path C · Mutant gate",
+          "team": "Storm, Havok, Dani Moonstar, Nightcrawler, Apocalypse, Serpent",
+          "notes": "Precision, timed blocks and power gain; no Striker help, and a mutual combo shield.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Moon Knight",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Spiritual Hubris / Mutual Combo Shield / Prowess"
+            ],
+            "primaryChamp": "Storm",
+            "backupChamp": "Havok, Dani Moonstar, Nightcrawler, Apocalypse, Serpent"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Void",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Spiritual Hubris / Mutual Combo Shield / Prowess"
+            ],
+            "primaryChamp": "Storm",
+            "backupChamp": "Havok, Dani Moonstar, Nightcrawler, Apocalypse, Serpent"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Jessica Jones",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Spiritual Hubris / Mutual Combo Shield / Prowess"
+            ],
+            "primaryChamp": "Storm",
+            "backupChamp": "Havok, Dani Moonstar, Nightcrawler, Apocalypse, Serpent"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Cosmic Ghost Rider",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Spiritual Hubris / Mutual Combo Shield / Prowess"
+            ],
+            "primaryChamp": "Storm",
+            "backupChamp": "Havok, Dani Moonstar, Nightcrawler, Apocalypse, Serpent"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Hulk (Ragnarok)",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Spiritual Hubris / Mutual Combo Shield / Prowess"
+            ],
+            "primaryChamp": "Storm",
+            "backupChamp": "Havok, Dani Moonstar, Nightcrawler, Apocalypse, Serpent"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Misty Knight",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Spiritual Hubris / Mutual Combo Shield / Prowess"
+            ],
+            "primaryChamp": "Storm",
+            "backupChamp": "Havok, Dani Moonstar, Nightcrawler, Apocalypse, Serpent"
+           }
+          ]
+         }
+        ]
+       },
+       "classOrTagGates": "Class gates by path: Cosmic, Science, Mutant",
+       "source": {
+        "label": "Krain & Mirtle interactive quest maps",
+        "url": "https://krain-mirtle.ru/en/guides/9.3.1"
+       }
       },
       {
        "id": "9-3-2",
@@ -15413,17 +17476,278 @@
        "bosses": [
         {
          "name": "Cyclops (Blue Team)",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Ironheart"
+          },
+          {
+           "champion": "Iron Man"
+          },
+          {
+           "champion": "Peni Parker"
+          },
+          {
+           "champion": "Red Skull"
+          },
+          {
+           "champion": "Iceman"
+          }
+         ]
         },
         {
          "name": "Captain America (Infinity War)",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Bullseye"
+          },
+          {
+           "champion": "Okoye"
+          },
+          {
+           "champion": "Shang-Chi"
+          },
+          {
+           "champion": "Hit-Monkey"
+          },
+          {
+           "champion": "Nick Fury"
+          }
+         ]
         },
         {
          "name": "Iron Man (Infinity War)",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Serpent"
+          },
+          {
+           "champion": "Venom"
+          },
+          {
+           "champion": "Vox"
+          },
+          {
+           "champion": "Hercules"
+          },
+          {
+           "champion": "Scarlet Witch"
+          }
+         ]
         }
-       ]
+       ],
+       "pathGuide": {
+        "paths": [
+         {
+          "name": "Path A · Mystic gate",
+          "team": "America Chavez, Juggernaut, Psylocke, Absorbing Man, Serpent, Storm",
+          "notes": "Defender resists Neutralize and favours Special 1 and 2; watch its power shield and power drain.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Hyperion",
+            "pathNodes": [
+             "Immunity (Neutralize) / Defender Bias (SP1 & SP2)",
+             "Adaptive Power Shield / Power Outage / Buff Toggle"
+            ],
+            "primaryChamp": "America Chavez",
+            "backupChamp": "Juggernaut, Psylocke, Absorbing Man, Serpent, Storm"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Storm (Pyramid X)",
+            "pathNodes": [
+             "Immunity (Neutralize) / Defender Bias (SP1 & SP2)",
+             "Adaptive Power Shield / Power Outage / Buff Toggle"
+            ],
+            "primaryChamp": "America Chavez",
+            "backupChamp": "Juggernaut, Psylocke, Absorbing Man, Serpent, Storm"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Dragon Man",
+            "pathNodes": [
+             "Immunity (Neutralize) / Defender Bias (SP1 & SP2)",
+             "Adaptive Power Shield / Power Outage / Buff Toggle"
+            ],
+            "primaryChamp": "America Chavez",
+            "backupChamp": "Juggernaut, Psylocke, Absorbing Man, Serpent, Storm"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Apocalypse",
+            "pathNodes": [
+             "Immunity (Neutralize) / Defender Bias (SP1 & SP2)",
+             "Adaptive Power Shield / Power Outage / Buff Toggle"
+            ],
+            "primaryChamp": "America Chavez",
+            "backupChamp": "Juggernaut, Psylocke, Absorbing Man, Serpent, Storm"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Medusa",
+            "pathNodes": [
+             "Immunity (Neutralize) / Defender Bias (SP1 & SP2)",
+             "Adaptive Power Shield / Power Outage / Buff Toggle"
+            ],
+            "primaryChamp": "America Chavez",
+            "backupChamp": "Juggernaut, Psylocke, Absorbing Man, Serpent, Storm"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Hulkling",
+            "pathNodes": [
+             "Immunity (Neutralize) / Defender Bias (SP1 & SP2)",
+             "Adaptive Power Shield / Power Outage / Buff Toggle"
+            ],
+            "primaryChamp": "America Chavez",
+            "backupChamp": "Juggernaut, Psylocke, Absorbing Man, Serpent, Storm"
+           }
+          ]
+         },
+         {
+          "name": "Path B · Skill gate",
+          "team": "Bullseye, Jabari Panther, Crossbones, Ironheart, Kate Bishop, Ghost",
+          "notes": "Scourge brings Neutralize and endurance; let Specials hit your block to clear charges.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Spider-Man (Miles Morales)",
+            "pathNodes": [
+             "Scourage - Neutralize / Endurance / Proflierate",
+             "Eradicate - Special Into Block / Falter / Stage Fright"
+            ],
+            "primaryChamp": "Bullseye",
+            "backupChamp": "Jabari Panther, Crossbones, Ironheart, Kate Bishop, Ghost"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Bastion",
+            "pathNodes": [
+             "Scourage - Neutralize / Endurance / Proflierate",
+             "Eradicate - Special Into Block / Falter / Stage Fright"
+            ],
+            "primaryChamp": "Bullseye",
+            "backupChamp": "Jabari Panther, Crossbones, Ironheart, Kate Bishop, Ghost"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Captain Marvel",
+            "pathNodes": [
+             "Scourage - Neutralize / Endurance / Proflierate",
+             "Eradicate - Special Into Block / Falter / Stage Fright"
+            ],
+            "primaryChamp": "Bullseye",
+            "backupChamp": "Jabari Panther, Crossbones, Ironheart, Kate Bishop, Ghost"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Prowler",
+            "pathNodes": [
+             "Scourage - Neutralize / Endurance / Proflierate",
+             "Eradicate - Special Into Block / Falter / Stage Fright"
+            ],
+            "primaryChamp": "Bullseye",
+            "backupChamp": "Jabari Panther, Crossbones, Ironheart, Kate Bishop, Ghost"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Spider-Man (Pavitr)",
+            "pathNodes": [
+             "Scourage - Neutralize / Endurance / Proflierate",
+             "Eradicate - Special Into Block / Falter / Stage Fright"
+            ],
+            "primaryChamp": "Bullseye",
+            "backupChamp": "Jabari Panther, Crossbones, Ironheart, Kate Bishop, Ghost"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Spot",
+            "pathNodes": [
+             "Scourage - Neutralize / Endurance / Proflierate",
+             "Eradicate - Special Into Block / Falter / Stage Fright"
+            ],
+            "primaryChamp": "Bullseye",
+            "backupChamp": "Jabari Panther, Crossbones, Ironheart, Kate Bishop, Ghost"
+           }
+          ]
+         },
+         {
+          "name": "Path C · Tech gate",
+          "team": "King Groot, Vox, Angela, Venom, Hercules, Odin",
+          "notes": "Prowess, Incorporeal and intercepts; parry matters and Striker help is shut off.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Lady Deathstrike",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Spiritual Hubris / Parry / Empyreal Defiance"
+            ],
+            "primaryChamp": "King Groot",
+            "backupChamp": "Vox, Angela, Venom, Hercules, Odin"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Arcade",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Spiritual Hubris / Parry / Empyreal Defiance"
+            ],
+            "primaryChamp": "King Groot",
+            "backupChamp": "Vox, Angela, Venom, Hercules, Odin"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Medusa",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Spiritual Hubris / Parry / Empyreal Defiance"
+            ],
+            "primaryChamp": "King Groot",
+            "backupChamp": "Vox, Angela, Venom, Hercules, Odin"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Falcon",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Spiritual Hubris / Parry / Empyreal Defiance"
+            ],
+            "primaryChamp": "King Groot",
+            "backupChamp": "Vox, Angela, Venom, Hercules, Odin"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Karnak",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Spiritual Hubris / Parry / Empyreal Defiance"
+            ],
+            "primaryChamp": "King Groot",
+            "backupChamp": "Vox, Angela, Venom, Hercules, Odin"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Agent Venom",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Spiritual Hubris / Parry / Empyreal Defiance"
+            ],
+            "primaryChamp": "King Groot",
+            "backupChamp": "Vox, Angela, Venom, Hercules, Odin"
+           }
+          ]
+         }
+        ]
+       },
+       "classOrTagGates": "Class gates by path: Mystic, Skill, Tech",
+       "source": {
+        "label": "Krain & Mirtle interactive quest maps",
+        "url": "https://krain-mirtle.ru/en/guides/9.3.2"
+       }
       },
       {
        "id": "9-3-3",
@@ -15437,17 +17761,278 @@
        "bosses": [
         {
          "name": "Doctor Octopus",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Serpent"
+          },
+          {
+           "champion": "Vox"
+          },
+          {
+           "champion": "America Chavez"
+          },
+          {
+           "champion": "Knull"
+          },
+          {
+           "champion": "Jabari Panther"
+          }
+         ]
         },
         {
          "name": "Purgatory",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Ironheart"
+          },
+          {
+           "champion": "Domino"
+          },
+          {
+           "champion": "Human Torch"
+          },
+          {
+           "champion": "Nimrod"
+          },
+          {
+           "champion": "Photon"
+          }
+         ]
         },
         {
          "name": "Mister Sinister",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Warlock"
+          },
+          {
+           "champion": "Lady Deathstrike"
+          },
+          {
+           "champion": "Ultron"
+          },
+          {
+           "champion": "Bastion"
+          },
+          {
+           "champion": "Viv Vision"
+          }
+         ]
         }
-       ]
+       ],
+       "pathGuide": {
+        "paths": [
+         {
+          "name": "Path A · Skill gate",
+          "team": "Venom, Jabari Panther, Archangel, Nick Fury, Okoye, Black Cat",
+          "notes": "Bleed damage is the theme.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Spider-Man (Classic)",
+            "pathNodes": [
+             "Bloody Mess / Whittle Down / Shed Skin",
+             "Cruel to be Kind / Powerful"
+            ],
+            "primaryChamp": "Venom",
+            "backupChamp": "Jabari Panther, Archangel, Nick Fury, Okoye, Black Cat"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Symbiote Spider-Man",
+            "pathNodes": [
+             "Bloody Mess / Whittle Down / Shed Skin",
+             "Cruel to be Kind / Powerful"
+            ],
+            "primaryChamp": "Venom",
+            "backupChamp": "Jabari Panther, Archangel, Nick Fury, Okoye, Black Cat"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Hulk (Immortal)",
+            "pathNodes": [
+             "Bloody Mess / Whittle Down / Shed Skin",
+             "Cruel to be Kind / Powerful"
+            ],
+            "primaryChamp": "Venom",
+            "backupChamp": "Jabari Panther, Archangel, Nick Fury, Okoye, Black Cat"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Nebula",
+            "pathNodes": [
+             "Bloody Mess / Whittle Down / Shed Skin",
+             "Cruel to be Kind / Powerful"
+            ],
+            "primaryChamp": "Venom",
+            "backupChamp": "Jabari Panther, Archangel, Nick Fury, Okoye, Black Cat"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Dazzler",
+            "pathNodes": [
+             "Bloody Mess / Whittle Down / Shed Skin",
+             "Cruel to be Kind / Powerful"
+            ],
+            "primaryChamp": "Venom",
+            "backupChamp": "Jabari Panther, Archangel, Nick Fury, Okoye, Black Cat"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Titania",
+            "pathNodes": [
+             "Bloody Mess / Whittle Down / Shed Skin",
+             "Cruel to be Kind / Powerful"
+            ],
+            "primaryChamp": "Venom",
+            "backupChamp": "Jabari Panther, Archangel, Nick Fury, Okoye, Black Cat"
+           }
+          ]
+         },
+         {
+          "name": "Path B · Tech gate",
+          "team": "King Groot, Vox, Omega Sentinel, Silk, Galan, Jabari Panther",
+          "notes": "Scourge builds armor and power drain; knock the defender down in the corner or break its Heavy.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Viv Vision",
+            "pathNodes": [
+             "Scourage - Armor Up / Power Drain / Proflierate",
+             "Eradicate - Corner Knockdown / Inexorable / Brace For Impact"
+            ],
+            "primaryChamp": "King Groot",
+            "backupChamp": "Vox, Omega Sentinel, Silk, Galan, Jabari Panther"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Magneto (House of X)",
+            "pathNodes": [
+             "Scourage - Armor Up / Power Drain / Proflierate",
+             "Eradicate - Corner Knockdown / Inexorable / Brace For Impact"
+            ],
+            "primaryChamp": "King Groot",
+            "backupChamp": "Vox, Omega Sentinel, Silk, Galan, Jabari Panther"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Luke Cage",
+            "pathNodes": [
+             "Scourage - Armor Up / Power Drain / Proflierate",
+             "Eradicate - Corner Knockdown / Inexorable / Brace For Impact"
+            ],
+            "primaryChamp": "King Groot",
+            "backupChamp": "Vox, Omega Sentinel, Silk, Galan, Jabari Panther"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Psycho-Man",
+            "pathNodes": [
+             "Scourage - Armor Up / Power Drain / Proflierate",
+             "Eradicate - Corner Knockdown / Inexorable / Brace For Impact"
+            ],
+            "primaryChamp": "King Groot",
+            "backupChamp": "Vox, Omega Sentinel, Silk, Galan, Jabari Panther"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Cassie Lang",
+            "pathNodes": [
+             "Scourage - Armor Up / Power Drain / Proflierate",
+             "Eradicate - Corner Knockdown / Inexorable / Brace For Impact"
+            ],
+            "primaryChamp": "King Groot",
+            "backupChamp": "Vox, Omega Sentinel, Silk, Galan, Jabari Panther"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Ant-Man (Future)",
+            "pathNodes": [
+             "Scourage - Armor Up / Power Drain / Proflierate",
+             "Eradicate - Corner Knockdown / Inexorable / Brace For Impact"
+            ],
+            "primaryChamp": "King Groot",
+            "backupChamp": "Vox, Omega Sentinel, Silk, Galan, Jabari Panther"
+           }
+          ]
+         },
+         {
+          "name": "Path C · Cosmic gate",
+          "team": "Lady Deathstrike, Warlock, Medusa, Doctor Octopus, Vision, Red Skull",
+          "notes": "Cruelty, Unstoppable and damage over time; mind regeneration and distance.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Iceman",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Spiritual Hubris / Feeling Blessed / Long Distance"
+            ],
+            "primaryChamp": "Lady Deathstrike",
+            "backupChamp": "Warlock, Medusa, Doctor Octopus, Vision, Red Skull"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Falcon",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Spiritual Hubris / Feeling Blessed / Long Distance"
+            ],
+            "primaryChamp": "Lady Deathstrike",
+            "backupChamp": "Warlock, Medusa, Doctor Octopus, Vision, Red Skull"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Hulk",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Spiritual Hubris / Feeling Blessed / Long Distance"
+            ],
+            "primaryChamp": "Lady Deathstrike",
+            "backupChamp": "Warlock, Medusa, Doctor Octopus, Vision, Red Skull"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Quake",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Spiritual Hubris / Feeling Blessed / Long Distance"
+            ],
+            "primaryChamp": "Lady Deathstrike",
+            "backupChamp": "Warlock, Medusa, Doctor Octopus, Vision, Red Skull"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Spider-Man (Stealth Suit)",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Spiritual Hubris / Feeling Blessed / Long Distance"
+            ],
+            "primaryChamp": "Lady Deathstrike",
+            "backupChamp": "Warlock, Medusa, Doctor Octopus, Vision, Red Skull"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Lizard",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Spiritual Hubris / Feeling Blessed / Long Distance"
+            ],
+            "primaryChamp": "Lady Deathstrike",
+            "backupChamp": "Warlock, Medusa, Doctor Octopus, Vision, Red Skull"
+           }
+          ]
+         }
+        ]
+       },
+       "classOrTagGates": "Class gates by path: Skill, Tech, Cosmic",
+       "source": {
+        "label": "Krain & Mirtle interactive quest maps",
+        "url": "https://krain-mirtle.ru/en/guides/9.3.3"
+       }
       },
       {
        "id": "9-3-4",
@@ -15461,17 +18046,278 @@
        "bosses": [
         {
          "name": "Red Goblin",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Psylocke"
+          },
+          {
+           "champion": "Kushala"
+          },
+          {
+           "champion": "The Hood"
+          },
+          {
+           "champion": "Thor (Jane Foster)"
+          },
+          {
+           "champion": "America Chavez"
+          }
+         ]
         },
         {
          "name": "Mister Negative",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Okoye"
+          },
+          {
+           "champion": "Jabari Panther"
+          },
+          {
+           "champion": "Nick Fury"
+          },
+          {
+           "champion": "Blade"
+          },
+          {
+           "champion": "Baron Zemo"
+          }
+         ]
         },
         {
          "name": "Namor",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Thanos (Deathless)"
+          },
+          {
+           "champion": "Warlock"
+          },
+          {
+           "champion": "Nimrod"
+          },
+          {
+           "champion": "Viv Vision"
+          },
+          {
+           "champion": "Ultron"
+          }
+         ]
         }
-       ]
+       ],
+       "pathGuide": {
+        "paths": [
+         {
+          "name": "Path A · Science gate",
+          "team": "Photon, Scorpion, Ironheart, Spider-Woman (Jessica Drew), Spider-Ham, Iceman",
+          "notes": "Buffs in the middle of the arena; defender goes Unstoppable and throws Specials often.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Thor (Jane Foster)",
+            "pathNodes": [
+             "Hubris / Middle Ground / Tearing Monkey",
+             "Empowered Immunity (Unstoppable) / Defender Bias"
+            ],
+            "primaryChamp": "Photon",
+            "backupChamp": "Scorpion, Ironheart, Spider-Woman (Jessica Drew), Spider-Ham, Iceman"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Shang-Chi",
+            "pathNodes": [
+             "Hubris / Middle Ground / Tearing Monkey",
+             "Empowered Immunity (Unstoppable) / Defender Bias"
+            ],
+            "primaryChamp": "Photon",
+            "backupChamp": "Scorpion, Ironheart, Spider-Woman (Jessica Drew), Spider-Ham, Iceman"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Norman / Punisher",
+            "pathNodes": [
+             "Hubris / Middle Ground / Tearing Monkey",
+             "Empowered Immunity (Unstoppable) / Defender Bias"
+            ],
+            "primaryChamp": "Photon",
+            "backupChamp": "Scorpion, Ironheart, Spider-Woman (Jessica Drew), Spider-Ham, Iceman"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Wong",
+            "pathNodes": [
+             "Hubris / Middle Ground / Tearing Monkey",
+             "Empowered Immunity (Unstoppable) / Defender Bias"
+            ],
+            "primaryChamp": "Photon",
+            "backupChamp": "Scorpion, Ironheart, Spider-Woman (Jessica Drew), Spider-Ham, Iceman"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Apocalypse",
+            "pathNodes": [
+             "Hubris / Middle Ground / Tearing Monkey",
+             "Empowered Immunity (Unstoppable) / Defender Bias"
+            ],
+            "primaryChamp": "Photon",
+            "backupChamp": "Scorpion, Ironheart, Spider-Woman (Jessica Drew), Spider-Ham, Iceman"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Longshot",
+            "pathNodes": [
+             "Hubris / Middle Ground / Tearing Monkey",
+             "Empowered Immunity (Unstoppable) / Defender Bias"
+            ],
+            "primaryChamp": "Photon",
+            "backupChamp": "Scorpion, Ironheart, Spider-Woman (Jessica Drew), Spider-Ham, Iceman"
+           }
+          ]
+         },
+         {
+          "name": "Path B · Mystic gate",
+          "team": "White Tiger, America Chavez, Kushala, Captain Britain, Psylocke, Juggernaut",
+          "notes": "Scourge brings regeneration and suppression; clear it with Heavy knockdowns, and expect reversed controls.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Medusa",
+            "pathNodes": [
+             "Scourage - Regeneration / Suppression / Proflierate",
+             "Eradicate - Heavy Knockdown / Reversed Controls / Supercharge"
+            ],
+            "primaryChamp": "White Tiger",
+            "backupChamp": "America Chavez, Kushala, Captain Britain, Psylocke, Juggernaut"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Nimrod",
+            "pathNodes": [
+             "Scourage - Regeneration / Suppression / Proflierate",
+             "Eradicate - Heavy Knockdown / Reversed Controls / Supercharge"
+            ],
+            "primaryChamp": "White Tiger",
+            "backupChamp": "America Chavez, Kushala, Captain Britain, Psylocke, Juggernaut"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Annihilus",
+            "pathNodes": [
+             "Scourage - Regeneration / Suppression / Proflierate",
+             "Eradicate - Heavy Knockdown / Reversed Controls / Supercharge"
+            ],
+            "primaryChamp": "White Tiger",
+            "backupChamp": "America Chavez, Kushala, Captain Britain, Psylocke, Juggernaut"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Hobgoblin",
+            "pathNodes": [
+             "Scourage - Regeneration / Suppression / Proflierate",
+             "Eradicate - Heavy Knockdown / Reversed Controls / Supercharge"
+            ],
+            "primaryChamp": "White Tiger",
+            "backupChamp": "America Chavez, Kushala, Captain Britain, Psylocke, Juggernaut"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Wolverine",
+            "pathNodes": [
+             "Scourage - Regeneration / Suppression / Proflierate",
+             "Eradicate - Heavy Knockdown / Reversed Controls / Supercharge"
+            ],
+            "primaryChamp": "White Tiger",
+            "backupChamp": "America Chavez, Kushala, Captain Britain, Psylocke, Juggernaut"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Colossus",
+            "pathNodes": [
+             "Scourage - Regeneration / Suppression / Proflierate",
+             "Eradicate - Heavy Knockdown / Reversed Controls / Supercharge"
+            ],
+            "primaryChamp": "White Tiger",
+            "backupChamp": "America Chavez, Kushala, Captain Britain, Psylocke, Juggernaut"
+           }
+          ]
+         },
+         {
+          "name": "Path C · Skill gate",
+          "team": "Jabari Panther, Hit-Monkey, Okoye, Shang-Chi, Yelena Belova, Ghost",
+          "notes": "Fury and Unblockable, plus power drain and a stun timer.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Havok",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Spiritual Hubris / Showtime / Encroaching Stun"
+            ],
+            "primaryChamp": "Jabari Panther",
+            "backupChamp": "Hit-Monkey, Okoye, Shang-Chi, Yelena Belova, Ghost"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Nova",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Spiritual Hubris / Showtime / Encroaching Stun"
+            ],
+            "primaryChamp": "Jabari Panther",
+            "backupChamp": "Hit-Monkey, Okoye, Shang-Chi, Yelena Belova, Ghost"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Venompool",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Spiritual Hubris / Showtime / Encroaching Stun"
+            ],
+            "primaryChamp": "Jabari Panther",
+            "backupChamp": "Hit-Monkey, Okoye, Shang-Chi, Yelena Belova, Ghost"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Wave",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Spiritual Hubris / Showtime / Encroaching Stun"
+            ],
+            "primaryChamp": "Jabari Panther",
+            "backupChamp": "Hit-Monkey, Okoye, Shang-Chi, Yelena Belova, Ghost"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Squirrel Girl",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Spiritual Hubris / Showtime / Encroaching Stun"
+            ],
+            "primaryChamp": "Jabari Panther",
+            "backupChamp": "Hit-Monkey, Okoye, Shang-Chi, Yelena Belova, Ghost"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Scorpion",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Spiritual Hubris / Showtime / Encroaching Stun"
+            ],
+            "primaryChamp": "Jabari Panther",
+            "backupChamp": "Hit-Monkey, Okoye, Shang-Chi, Yelena Belova, Ghost"
+           }
+          ]
+         }
+        ]
+       },
+       "classOrTagGates": "Class gates by path: Science, Mystic, Skill",
+       "source": {
+        "label": "Krain & Mirtle interactive quest maps",
+        "url": "https://krain-mirtle.ru/en/guides/9.3.4"
+       }
       },
       {
        "id": "9-3-5",
@@ -15485,17 +18331,278 @@
        "bosses": [
         {
          "name": "Silver Sable",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Nimrod"
+          },
+          {
+           "champion": "Lady Deathstrike"
+          },
+          {
+           "champion": "Howard the Duck"
+          },
+          {
+           "champion": "Red Skull"
+          },
+          {
+           "champion": "Viv Vision"
+          }
+         ]
         },
         {
          "name": "The Leader",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "Jabari Panther"
+          },
+          {
+           "champion": "Kate Bishop"
+          },
+          {
+           "champion": "Okoye"
+          },
+          {
+           "champion": "Nick Fury"
+          },
+          {
+           "champion": "Kingpin"
+          }
+         ]
         },
         {
          "name": "Super-Skrull",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "recommendedCounters": [
+          {
+           "champion": "America Chavez"
+          },
+          {
+           "champion": "Shathra"
+          },
+          {
+           "champion": "Juggernaut"
+          },
+          {
+           "champion": "Kushala"
+          },
+          {
+           "champion": "Ronan"
+          }
+         ]
         }
-       ]
+       ],
+       "pathGuide": {
+        "paths": [
+         {
+          "name": "Path A · Tech gate",
+          "team": "King Groot, Vox, Serpent, Venom, Hulkling, Superior Iron Man",
+          "notes": "Power-based bonuses; watch for punishes and lost power.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Iron Man (Infamous)",
+            "pathNodes": [
+             "Empyreal Defiance / Gimme Shelter / Rich Get Richer",
+             "Even Punishment / Power Lapse"
+            ],
+            "primaryChamp": "King Groot",
+            "backupChamp": "Vox, Serpent, Venom, Hulkling, Superior Iron Man"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Odin",
+            "pathNodes": [
+             "Empyreal Defiance / Gimme Shelter / Rich Get Richer",
+             "Even Punishment / Power Lapse"
+            ],
+            "primaryChamp": "King Groot",
+            "backupChamp": "Vox, Serpent, Venom, Hulkling, Superior Iron Man"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Warlock",
+            "pathNodes": [
+             "Empyreal Defiance / Gimme Shelter / Rich Get Richer",
+             "Even Punishment / Power Lapse"
+            ],
+            "primaryChamp": "King Groot",
+            "backupChamp": "Vox, Serpent, Venom, Hulkling, Superior Iron Man"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Okoye",
+            "pathNodes": [
+             "Empyreal Defiance / Gimme Shelter / Rich Get Richer",
+             "Even Punishment / Power Lapse"
+            ],
+            "primaryChamp": "King Groot",
+            "backupChamp": "Vox, Serpent, Venom, Hulkling, Superior Iron Man"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Red Skull",
+            "pathNodes": [
+             "Empyreal Defiance / Gimme Shelter / Rich Get Richer",
+             "Even Punishment / Power Lapse"
+            ],
+            "primaryChamp": "King Groot",
+            "backupChamp": "Vox, Serpent, Venom, Hulkling, Superior Iron Man"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Venom",
+            "pathNodes": [
+             "Empyreal Defiance / Gimme Shelter / Rich Get Richer",
+             "Even Punishment / Power Lapse"
+            ],
+            "primaryChamp": "King Groot",
+            "backupChamp": "Vox, Serpent, Venom, Hulkling, Superior Iron Man"
+           }
+          ]
+         },
+         {
+          "name": "Path B · Mutant gate",
+          "team": "Onslaught, Storm, Dani Moonstar, Mister Sinister, Storm (Pyramid X), Emma Frost",
+          "notes": "Cleanse your Debuffs and keep damage over time up; dash-in Specials and Neutralize clear charges.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Daredevil",
+            "pathNodes": [
+             "Scourage - Impact / Cleanse / Proflierate - DoT Debuff",
+             "Eradicate - Dash Special Activate / Neutralize / Roll With The Punches"
+            ],
+            "primaryChamp": "Onslaught",
+            "backupChamp": "Storm, Dani Moonstar, Mister Sinister, Storm (Pyramid X), Emma Frost"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Ikaris",
+            "pathNodes": [
+             "Scourage - Impact / Cleanse / Proflierate - DoT Debuff",
+             "Eradicate - Dash Special Activate / Neutralize / Roll With The Punches"
+            ],
+            "primaryChamp": "Onslaught",
+            "backupChamp": "Storm, Dani Moonstar, Mister Sinister, Storm (Pyramid X), Emma Frost"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "She-Hulk",
+            "pathNodes": [
+             "Scourage - Impact / Cleanse / Proflierate - DoT Debuff",
+             "Eradicate - Dash Special Activate / Neutralize / Roll With The Punches"
+            ],
+            "primaryChamp": "Onslaught",
+            "backupChamp": "Storm, Dani Moonstar, Mister Sinister, Storm (Pyramid X), Emma Frost"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Nick Fury",
+            "pathNodes": [
+             "Scourage - Impact / Cleanse / Proflierate - DoT Debuff",
+             "Eradicate - Dash Special Activate / Neutralize / Roll With The Punches"
+            ],
+            "primaryChamp": "Onslaught",
+            "backupChamp": "Storm, Dani Moonstar, Mister Sinister, Storm (Pyramid X), Emma Frost"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Mysterio",
+            "pathNodes": [
+             "Scourage - Impact / Cleanse / Proflierate - DoT Debuff",
+             "Eradicate - Dash Special Activate / Neutralize / Roll With The Punches"
+            ],
+            "primaryChamp": "Onslaught",
+            "backupChamp": "Storm, Dani Moonstar, Mister Sinister, Storm (Pyramid X), Emma Frost"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Killmonger",
+            "pathNodes": [
+             "Scourage - Impact / Cleanse / Proflierate - DoT Debuff",
+             "Eradicate - Dash Special Activate / Neutralize / Roll With The Punches"
+            ],
+            "primaryChamp": "Onslaught",
+            "backupChamp": "Storm, Dani Moonstar, Mister Sinister, Storm (Pyramid X), Emma Frost"
+           }
+          ]
+         },
+         {
+          "name": "Path C · Mystic gate",
+          "team": "Kushala, The Hood, Absorbing Man, Loki, Wong, Symbiote Supreme",
+          "notes": "Fury and damage over time against mystic defenses and Indestructible.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Captain Marvel",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Spiritual Hubris / Mystical Defenses / Snowballing"
+            ],
+            "primaryChamp": "Kushala",
+            "backupChamp": "The Hood, Absorbing Man, Loki, Wong, Symbiote Supreme"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Jubilee",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Spiritual Hubris / Mystical Defenses / Snowballing"
+            ],
+            "primaryChamp": "Kushala",
+            "backupChamp": "The Hood, Absorbing Man, Loki, Wong, Symbiote Supreme"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Annihilus",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Spiritual Hubris / Mystical Defenses / Snowballing"
+            ],
+            "primaryChamp": "Kushala",
+            "backupChamp": "The Hood, Absorbing Man, Loki, Wong, Symbiote Supreme"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Captain America (Sam Wilson)",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Spiritual Hubris / Mystical Defenses / Snowballing"
+            ],
+            "primaryChamp": "Kushala",
+            "backupChamp": "The Hood, Absorbing Man, Loki, Wong, Symbiote Supreme"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Hulkling",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Spiritual Hubris / Mystical Defenses / Snowballing"
+            ],
+            "primaryChamp": "Kushala",
+            "backupChamp": "The Hood, Absorbing Man, Loki, Wong, Symbiote Supreme"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Thing",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Spiritual Hubris / Mystical Defenses / Snowballing"
+            ],
+            "primaryChamp": "Kushala",
+            "backupChamp": "The Hood, Absorbing Man, Loki, Wong, Symbiote Supreme"
+           }
+          ]
+         }
+        ]
+       },
+       "classOrTagGates": "Class gates by path: Tech, Mutant, Mystic",
+       "source": {
+        "label": "Krain & Mirtle interactive quest maps",
+        "url": "https://krain-mirtle.ru/en/guides/9.3.5"
+       }
       },
       {
        "id": "9-3-6",
@@ -15569,9 +18676,248 @@
          ],
          "suicideFriendly": false,
          "suicideNotes": "Victory hinges on repeatedly throwing final hits of Specials to strip Will (99% DR makes raw damage irrelevant) and punishing SP1/SP2 openings.",
-         "chapterBoss": true
+         "chapterBoss": true,
+         "recommendedCounters": [
+          {
+           "champion": "Silk"
+          },
+          {
+           "champion": "Namor"
+          },
+          {
+           "champion": "Werewolf by Night"
+          },
+          {
+           "champion": "Quicksilver"
+          },
+          {
+           "champion": "Okoye"
+          },
+          {
+           "champion": "Medusa"
+          },
+          {
+           "champion": "Domino"
+          },
+          {
+           "champion": "Black Cat"
+          },
+          {
+           "champion": "Thor (Jane Foster)"
+          }
+         ]
         }
-       ]
+       ],
+       "pathGuide": {
+        "paths": [
+         {
+          "name": "Path A · Mutant gate",
+          "team": "Onslaught, Storm, Dani Moonstar, Dazzler, Bishop, Serpent",
+          "notes": "Tenacity, a danger zone and power drain; misses feed intercepts.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Okoye",
+            "pathNodes": [
+             "Tenacity / Danger Zone / Power Outage",
+             "Power Extortion / Do Unto Others (Miss)"
+            ],
+            "primaryChamp": "Onslaught",
+            "backupChamp": "Storm, Dani Moonstar, Dazzler, Bishop, Serpent"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Morbius",
+            "pathNodes": [
+             "Tenacity / Danger Zone / Power Outage",
+             "Power Extortion / Do Unto Others (Miss)"
+            ],
+            "primaryChamp": "Onslaught",
+            "backupChamp": "Storm, Dani Moonstar, Dazzler, Bishop, Serpent"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Elektra",
+            "pathNodes": [
+             "Tenacity / Danger Zone / Power Outage",
+             "Power Extortion / Do Unto Others (Miss)"
+            ],
+            "primaryChamp": "Onslaught",
+            "backupChamp": "Storm, Dani Moonstar, Dazzler, Bishop, Serpent"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Moondragon",
+            "pathNodes": [
+             "Tenacity / Danger Zone / Power Outage",
+             "Power Extortion / Do Unto Others (Miss)"
+            ],
+            "primaryChamp": "Onslaught",
+            "backupChamp": "Storm, Dani Moonstar, Dazzler, Bishop, Serpent"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Archangel",
+            "pathNodes": [
+             "Tenacity / Danger Zone / Power Outage",
+             "Power Extortion / Do Unto Others (Miss)"
+            ],
+            "primaryChamp": "Onslaught",
+            "backupChamp": "Storm, Dani Moonstar, Dazzler, Bishop, Serpent"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Patriot",
+            "pathNodes": [
+             "Tenacity / Danger Zone / Power Outage",
+             "Power Extortion / Do Unto Others (Miss)"
+            ],
+            "primaryChamp": "Onslaught",
+            "backupChamp": "Storm, Dani Moonstar, Dazzler, Bishop, Serpent"
+           }
+          ]
+         },
+         {
+          "name": "Path B · Cosmic gate",
+          "team": "Bishop, Titania, Adam Warlock, Hulkling, Ironheart, Spider-Woman (Jessica Drew)",
+          "notes": "Scourge adds physical bursts and fatigue; block Specials with good timing to clear it.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Havok",
+            "pathNodes": [
+             "Scourage - Physical Burst / Fatigue / Proflierate",
+             "Eradicate - Well-Timed Block Special / Unblockable / Immovable"
+            ],
+            "primaryChamp": "Bishop",
+            "backupChamp": "Titania, Adam Warlock, Hulkling, Ironheart, Spider-Woman (Jessica Drew)"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "America Chavez",
+            "pathNodes": [
+             "Scourage - Physical Burst / Fatigue / Proflierate",
+             "Eradicate - Well-Timed Block Special / Unblockable / Immovable"
+            ],
+            "primaryChamp": "Bishop",
+            "backupChamp": "Titania, Adam Warlock, Hulkling, Ironheart, Spider-Woman (Jessica Drew)"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Medusa",
+            "pathNodes": [
+             "Scourage - Physical Burst / Fatigue / Proflierate",
+             "Eradicate - Well-Timed Block Special / Unblockable / Immovable"
+            ],
+            "primaryChamp": "Bishop",
+            "backupChamp": "Titania, Adam Warlock, Hulkling, Ironheart, Spider-Woman (Jessica Drew)"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Diablo",
+            "pathNodes": [
+             "Scourage - Physical Burst / Fatigue / Proflierate",
+             "Eradicate - Well-Timed Block Special / Unblockable / Immovable"
+            ],
+            "primaryChamp": "Bishop",
+            "backupChamp": "Titania, Adam Warlock, Hulkling, Ironheart, Spider-Woman (Jessica Drew)"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Isophyne",
+            "pathNodes": [
+             "Scourage - Physical Burst / Fatigue / Proflierate",
+             "Eradicate - Well-Timed Block Special / Unblockable / Immovable"
+            ],
+            "primaryChamp": "Bishop",
+            "backupChamp": "Titania, Adam Warlock, Hulkling, Ironheart, Spider-Woman (Jessica Drew)"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Ms. Marvel",
+            "pathNodes": [
+             "Scourage - Physical Burst / Fatigue / Proflierate",
+             "Eradicate - Well-Timed Block Special / Unblockable / Immovable"
+            ],
+            "primaryChamp": "Bishop",
+            "backupChamp": "Titania, Adam Warlock, Hulkling, Ironheart, Spider-Woman (Jessica Drew)"
+           }
+          ]
+         },
+         {
+          "name": "Path C · Science gate",
+          "team": "Jabari Panther, Absorbing Man, White Tiger, Shang-Chi, Lady Deathstrike, Longshot",
+          "notes": "Precision and damage over time; defender cycles immunities to slow and stun.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Juggernaut",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Immune Cycle / Snowballing (Unstoppable)"
+            ],
+            "primaryChamp": "Jabari Panther",
+            "backupChamp": "Absorbing Man, White Tiger, Shang-Chi, Lady Deathstrike, Longshot"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Gladiator",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Immune Cycle / Snowballing (Unstoppable)"
+            ],
+            "primaryChamp": "Jabari Panther",
+            "backupChamp": "Absorbing Man, White Tiger, Shang-Chi, Lady Deathstrike, Longshot"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Hulk",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Immune Cycle / Snowballing (Unstoppable)"
+            ],
+            "primaryChamp": "Jabari Panther",
+            "backupChamp": "Absorbing Man, White Tiger, Shang-Chi, Lady Deathstrike, Longshot"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Red Hulk",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Immune Cycle / Snowballing (Unstoppable)"
+            ],
+            "primaryChamp": "Jabari Panther",
+            "backupChamp": "Absorbing Man, White Tiger, Shang-Chi, Lady Deathstrike, Longshot"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Knull",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Immune Cycle / Snowballing (Unstoppable)"
+            ],
+            "primaryChamp": "Jabari Panther",
+            "backupChamp": "Absorbing Man, White Tiger, Shang-Chi, Lady Deathstrike, Longshot"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Sasquatch",
+            "pathNodes": [
+             "Spiritual Scale / Spirited Away / Striking Balance",
+             "Immune Cycle / Snowballing (Unstoppable)"
+            ],
+            "primaryChamp": "Jabari Panther",
+            "backupChamp": "Absorbing Man, White Tiger, Shang-Chi, Lady Deathstrike, Longshot"
+           }
+          ]
+         }
+        ]
+       },
+       "classOrTagGates": "Class gates by path: Mutant, Cosmic, Science",
+       "source": {
+        "label": "Krain & Mirtle interactive quest maps",
+        "url": "https://krain-mirtle.ru/en/guides/9.3.6"
+       }
       }
      ]
     },
@@ -15628,17 +18974,308 @@
        "bosses": [
         {
          "name": "Moondragon",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Make A Stand"
+          },
+          {
+           "name": "Hard Knock Life"
+          },
+          {
+           "name": "Despair"
+          }
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Jean Grey"
+          },
+          {
+           "champion": "Nick Fury"
+          },
+          {
+           "champion": "Professor X"
+          },
+          {
+           "champion": "Okoye"
+          }
+         ]
         },
         {
          "name": "Shathra",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Cosmic Shielding"
+          },
+          {
+           "name": "Zero to Hero"
+          },
+          {
+           "name": "Drip Feed - Placebo"
+          },
+          {
+           "name": "Stun Immunity"
+          }
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "She-Hulk (Deathless)"
+          },
+          {
+           "champion": "Human Torch"
+          },
+          {
+           "champion": "Void"
+          },
+          {
+           "champion": "Doctor Doom"
+          }
+         ]
         },
         {
          "name": "Joe Fixit",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Bloody Mess"
+          },
+          {
+           "name": "DoT DoT DoT"
+          },
+          {
+           "name": "Fancy Footwork"
+          },
+          {
+           "name": "Bubble Shield"
+          }
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Baron Zemo"
+          },
+          {
+           "champion": "Nick Fury"
+          },
+          {
+           "champion": "Okoye"
+          },
+          {
+           "champion": "Venom"
+          }
+         ]
         }
-       ]
+       ],
+       "pathGuide": {
+        "paths": [
+         {
+          "name": "Path A · Skill gate",
+          "team": "Kingpin, Mole Man, Okoye, Chee'ilth, Shang-Chi, Nick Fury",
+          "notes": "Purified or expired Debuffs give the defender Fury; its block turns Unblockable at intervals.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Captain America (WWII)",
+            "pathNodes": [
+             "Punishment Glutton / DoT Com",
+             "Rapid Metabolism / LD Relationship / Buff Toggle Unblockable"
+            ],
+            "primaryChamp": "Kingpin",
+            "backupChamp": "Mole Man, Okoye, Chee'ilth, Nick Fury"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Jack O'Lantern",
+            "pathNodes": [
+             "Punishment Glutton / DoT Com",
+             "Rapid Metabolism / LD Relationship / Buff Toggle Unblockable"
+            ],
+            "primaryChamp": "Kingpin",
+            "backupChamp": "Mole Man, Okoye, Chee'ilth, Nick Fury"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Beta Ray Bill",
+            "pathNodes": [
+             "Punishment Glutton / DoT Com",
+             "Rapid Metabolism / LD Relationship / Buff Toggle Unblockable"
+            ],
+            "primaryChamp": "Kingpin",
+            "backupChamp": "Mole Man, Okoye, Chee'ilth, Nick Fury"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Abomination (Immortal)",
+            "pathNodes": [
+             "Punishment Glutton / DoT Com",
+             "Rapid Metabolism / LD Relationship / Buff Toggle Unblockable"
+            ],
+            "primaryChamp": "Chee'ilth",
+            "backupChamp": "Okoye, Kingpin, Mole Man"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Medusa",
+            "pathNodes": [
+             "Punishment Glutton / DoT Com",
+             "Rapid Metabolism / LD Relationship / Buff Toggle Unblockable"
+            ],
+            "primaryChamp": "Okoye",
+            "backupChamp": "Chee'ilth, Kingpin, Mole Man"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Mister Fantastic",
+            "pathNodes": [
+             "Punishment Glutton / DoT Com",
+             "Rapid Metabolism / LD Relationship / Buff Toggle Unblockable"
+            ],
+            "primaryChamp": "Okoye",
+            "backupChamp": "Kingpin, Chee'ilth, Mole Man"
+           }
+          ]
+         },
+         {
+          "name": "Path B · Mystic gate",
+          "team": "Spider-Man (Pavitr), Nico Minoru, Shathra, Wiccan, America Chavez, Doctor Doom",
+          "notes": "The defender gains power at range and attack per Buff; interrupt attacks to drop its Nullify immunity.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Carnage",
+            "pathNodes": [
+             "Powerful From Afar / Opportunist",
+             "Steady Perseverance / Missing in Action / Occult Immunity"
+            ],
+            "primaryChamp": "Spider-Man (Pavitr)",
+            "backupChamp": "Nico Minoru, Shathra, Wiccan"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Stryfe",
+            "pathNodes": [
+             "Powerful From Afar / Opportunist",
+             "Steady Perseverance / Missing in Action / Occult Immunity"
+            ],
+            "primaryChamp": "Ironheart",
+            "backupChamp": "Shathra, Wiccan, Nico Minoru"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Gorr",
+            "pathNodes": [
+             "Powerful From Afar / Opportunist",
+             "Steady Perseverance / Missing in Action / Occult Immunity"
+            ],
+            "primaryChamp": "Nico Minoru",
+            "backupChamp": "Spider-Man (Pavitr), Shathra, Wiccan"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Gambit",
+            "pathNodes": [
+             "Powerful From Afar / Opportunist",
+             "Steady Perseverance / Missing in Action / Occult Immunity"
+            ],
+            "primaryChamp": "Shathra",
+            "backupChamp": "Spider-Man (Pavitr), Nico Minoru, Wiccan"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Cosmic Ghost Rider",
+            "pathNodes": [
+             "Powerful From Afar / Opportunist",
+             "Steady Perseverance / Missing in Action / Occult Immunity"
+            ],
+            "primaryChamp": "Spider-Man (Pavitr)",
+            "backupChamp": "Nico Minoru, Shathra, Wiccan"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Magneto (House of X)",
+            "pathNodes": [
+             "Powerful From Afar / Opportunist",
+             "Steady Perseverance / Missing in Action / Occult Immunity"
+            ],
+            "primaryChamp": "Wiccan",
+            "backupChamp": "Nico Minoru, Shathra, Spider-Man (Pavitr)"
+           }
+          ]
+         },
+         {
+          "name": "Path C · Science gate",
+          "team": "Scorpion, The Leader, Anti-Venom, She-Hulk (Deathless), Hulk, Spider-Ham",
+          "notes": "Poison applies every 7 seconds; the defender regenerates without Buffs and resists Heal Block.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Diablo",
+            "pathNodes": [
+             "Vexing Blight / Recurring Poison",
+             "Robust Rivalry / Heal Block Immunity"
+            ],
+            "primaryChamp": "Scorpion",
+            "backupChamp": "The Leader, Anti-Venom, Hulk"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "The Champion",
+            "pathNodes": [
+             "Vexing Blight / Recurring Poison",
+             "Robust Rivalry / Heal Block Immunity"
+            ],
+            "primaryChamp": "The Leader",
+            "backupChamp": "Scorpion, Hulk, Anti-Venom"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Absorbing Man",
+            "pathNodes": [
+             "Vexing Blight / Recurring Poison",
+             "Robust Rivalry / Heal Block Immunity"
+            ],
+            "primaryChamp": "Anti-Venom",
+            "backupChamp": "Scorpion, The Leader, Hulk"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Hyperion",
+            "pathNodes": [
+             "Vexing Blight / Recurring Poison",
+             "Robust Rivalry / Heal Block Immunity"
+            ],
+            "primaryChamp": "She-Hulk (Deathless)",
+            "backupChamp": "Scorpion, Anti-Venom, The Leader"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Old Man Logan",
+            "pathNodes": [
+             "Vexing Blight / Recurring Poison",
+             "Robust Rivalry / Heal Block Immunity"
+            ],
+            "primaryChamp": "The Leader",
+            "backupChamp": "Scorpion, Hulk, Anti-Venom"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Tigra",
+            "pathNodes": [
+             "Vexing Blight / Recurring Poison",
+             "Robust Rivalry / Heal Block Immunity"
+            ],
+            "primaryChamp": "Hulk",
+            "backupChamp": "Scorpion, Anti-Venom, The Leader"
+           }
+          ]
+         }
+        ]
+       },
+       "classOrTagGates": "Class gates by path: Skill, Mystic, Science",
+       "source": {
+        "label": "Krain & Mirtle interactive quest maps",
+        "url": "https://krain-mirtle.ru/en/guides/9.4.1"
+       }
       },
       {
        "id": "9-4-2",
@@ -15652,17 +19289,305 @@
        "bosses": [
         {
          "name": "Spider-Woman (Jessica Drew)",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Danger Zone"
+          },
+          {
+           "name": "Critical Endurance"
+          },
+          {
+           "name": "Made of Rubber"
+          },
+          {
+           "name": "No Retreat"
+          }
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Okoye"
+          },
+          {
+           "champion": "Kate Bishop"
+          },
+          {
+           "champion": "Nick Fury"
+          },
+          {
+           "champion": "Shang-Chi"
+          }
+         ]
         },
         {
          "name": "Arnim Zola",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Buffed Up"
+          },
+          {
+           "name": "Parry (Disintegration)"
+          }
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Karolina Dean"
+          },
+          {
+           "champion": "Angela"
+          },
+          {
+           "champion": "Hercules"
+          },
+          {
+           "champion": "Hulkling"
+          }
+         ]
         },
         {
          "name": "Crossbones",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Empyreal Defiance"
+          },
+          {
+           "name": "Float Like a Butterfly"
+          },
+          {
+           "name": "Block Head"
+          },
+          {
+           "name": "Make A Stand"
+          }
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Jean Grey"
+          },
+          {
+           "champion": "Magneto (House of X)"
+          },
+          {
+           "champion": "Storm"
+          },
+          {
+           "champion": "Onslaught"
+          }
+         ]
         }
-       ]
+       ],
+       "pathGuide": {
+        "paths": [
+         {
+          "name": "Path A · Cosmic gate",
+          "team": "Karolina Dean, Ronan, Vox, Gladiator, Hercules, Medusa",
+          "notes": "Open with a Heavy to drop the Auto-Block shield; armor scaling and Nullify immunity.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Captain America (Sam Wilson)",
+            "pathNodes": [
+             "Cosmic Avalanche / Bear Necessity",
+             "Battery Powered Armor / Empyreal Defiance"
+            ],
+            "primaryChamp": "Karolina Dean",
+            "backupChamp": "Ronan, Vox, Gladiator"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Patriot",
+            "pathNodes": [
+             "Cosmic Avalanche / Bear Necessity",
+             "Battery Powered Armor / Empyreal Defiance"
+            ],
+            "primaryChamp": "Ronan",
+            "backupChamp": "Karolina Dean, Vox, Medusa"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Shocker",
+            "pathNodes": [
+             "Cosmic Avalanche / Bear Necessity",
+             "Battery Powered Armor / Empyreal Defiance"
+            ],
+            "primaryChamp": "Vox",
+            "backupChamp": "Karolina Dean, Medusa, Hercules"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Thor (Ragnarok)",
+            "pathNodes": [
+             "Cosmic Avalanche / Bear Necessity",
+             "Battery Powered Armor / Empyreal Defiance"
+            ],
+            "primaryChamp": "Ronan",
+            "backupChamp": "Karolina Dean, Vox, Medusa"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Galan",
+            "pathNodes": [
+             "Cosmic Avalanche / Bear Necessity",
+             "Battery Powered Armor / Empyreal Defiance"
+            ],
+            "primaryChamp": "Karolina Dean",
+            "backupChamp": "Ronan, Vox, Gladiator"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Iron Man (Infinity War)",
+            "pathNodes": [
+             "Cosmic Avalanche / Bear Necessity",
+             "Battery Powered Armor / Empyreal Defiance"
+            ],
+            "primaryChamp": "Gladiator",
+            "backupChamp": "Karolina Dean, Vox, Medusa"
+           }
+          ]
+         },
+         {
+          "name": "Path B · Tech gate",
+          "team": "Nimrod, Red Skull, Ant-Man (Future), Ironheart, Spider-Man (Stark Enhanced), Warlock",
+          "notes": "Tech champions hit harder with Specials per armor; alternate Specials and fight mid-arena.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Beast",
+            "pathNodes": [
+             "Fractured Arena / Armored Core",
+             "Achilles Heel / Hurt Locker / I Am Root"
+            ],
+            "primaryChamp": "Nimrod",
+            "backupChamp": "Red Skull, Ironheart, Ant-Man (Future)"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Anti-Venom",
+            "pathNodes": [
+             "Fractured Arena / Armored Core",
+             "Achilles Heel / Hurt Locker / I Am Root"
+            ],
+            "primaryChamp": "Red Skull",
+            "backupChamp": "Nimrod, Ironheart, Warlock"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Dazzler",
+            "pathNodes": [
+             "Fractured Arena / Armored Core",
+             "Achilles Heel / Hurt Locker / I Am Root"
+            ],
+            "primaryChamp": "Ant-Man (Future)",
+            "backupChamp": "Nimrod, Ironheart, Warlock"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Hulk",
+            "pathNodes": [
+             "Fractured Arena / Armored Core",
+             "Achilles Heel / Hurt Locker / I Am Root"
+            ],
+            "primaryChamp": "Ironheart",
+            "backupChamp": "Red Skull, Ant-Man (Future), Warlock"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Longshot",
+            "pathNodes": [
+             "Fractured Arena / Armored Core",
+             "Achilles Heel / Hurt Locker / I Am Root"
+            ],
+            "primaryChamp": "Spider-Man (Stark Enhanced)",
+            "backupChamp": "Nimrod, Red Skull, Ironheart"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Gentle",
+            "pathNodes": [
+             "Fractured Arena / Armored Core",
+             "Achilles Heel / Hurt Locker / I Am Root"
+            ],
+            "primaryChamp": "Nimrod",
+            "backupChamp": "Ironheart, Ant-Man (Future), Warlock"
+           }
+          ]
+         },
+         {
+          "name": "Path C · Mutant gate",
+          "team": "Storm, Cyclops (Blue Team), Jean Grey, Onslaught, Kitty Pryde, Storm (Pyramid X)",
+          "notes": "Use Mutants with easy Prowess to strip the combo shield; damage comes from Prowess Specials.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Masacre",
+            "pathNodes": [
+             "Mutual Combo Shield / Combo Conundrum",
+             "Cruel Combos / Special Connoisseur"
+            ],
+            "primaryChamp": "Storm",
+            "backupChamp": "Cyclops (Blue Team), Jean Grey, Onslaught"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Red Hulk",
+            "pathNodes": [
+             "Mutual Combo Shield / Combo Conundrum",
+             "Cruel Combos / Special Connoisseur"
+            ],
+            "primaryChamp": "Cyclops (Blue Team)",
+            "backupChamp": "Storm, Jean Grey, Onslaught"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Red Goblin",
+            "pathNodes": [
+             "Mutual Combo Shield / Combo Conundrum",
+             "Cruel Combos / Special Connoisseur"
+            ],
+            "primaryChamp": "Jean Grey",
+            "backupChamp": "Storm, Cyclops (Blue Team), Onslaught"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Chee'ilth",
+            "pathNodes": [
+             "Mutual Combo Shield / Combo Conundrum",
+             "Cruel Combos / Special Connoisseur"
+            ],
+            "primaryChamp": "Onslaught",
+            "backupChamp": "Storm, Jean Grey, Cyclops (Blue Team)"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Quake",
+            "pathNodes": [
+             "Mutual Combo Shield / Combo Conundrum",
+             "Cruel Combos / Special Connoisseur"
+            ],
+            "primaryChamp": "Storm",
+            "backupChamp": "Jean Grey, Cyclops (Blue Team), Onslaught"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Elsa Bloodstone",
+            "pathNodes": [
+             "Mutual Combo Shield / Combo Conundrum",
+             "Cruel Combos / Special Connoisseur"
+            ],
+            "primaryChamp": "Cyclops (Blue Team)",
+            "backupChamp": "Storm, Jean Grey, Onslaught"
+           }
+          ]
+         }
+        ]
+       },
+       "classOrTagGates": "Class gates by path: Cosmic, Tech, Mutant",
+       "source": {
+        "label": "Krain & Mirtle interactive quest maps",
+        "url": "https://krain-mirtle.ru/en/guides/9.4.2"
+       }
       },
       {
        "id": "9-4-3",
@@ -15676,17 +19601,308 @@
        "bosses": [
         {
          "name": "Apocalypse",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Superiority: Even Footing"
+          },
+          {
+           "name": "Deep Impact"
+          },
+          {
+           "name": "Power Shield"
+          },
+          {
+           "name": "Caltrops"
+          }
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Sentinel"
+          },
+          {
+           "champion": "Nimrod"
+          },
+          {
+           "champion": "Bastion"
+          },
+          {
+           "champion": "Red Skull"
+          }
+         ]
         },
         {
          "name": "Count Nefaria",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Bear Necessity"
+          },
+          {
+           "name": "Evasive Maneuvers"
+          },
+          {
+           "name": "Veiled Aggression"
+          },
+          {
+           "name": "Shocking Force"
+          }
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Okoye"
+          },
+          {
+           "champion": "Nick Fury"
+          },
+          {
+           "champion": "Kate Bishop"
+          },
+          {
+           "champion": "Shang-Chi"
+          }
+         ]
         },
         {
          "name": "Arcade",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Caustic Temper"
+          },
+          {
+           "name": "Drowsy Blocks"
+          },
+          {
+           "name": "Dig Dig Dig"
+          }
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Hulkling"
+          },
+          {
+           "champion": "King Groot"
+          },
+          {
+           "champion": "Medusa"
+          },
+          {
+           "champion": "Angela"
+          }
+         ]
         }
-       ]
+       ],
+       "pathGuide": {
+        "paths": [
+         {
+          "name": "Path A · Skill / Science gate",
+          "team": "Spider-Woman (Jessica Drew), Blade, Captain America (Infinity War), Okoye, Silk, Mole Man",
+          "notes": "Match classes; the defender is stunned after 6 to 12 purifies.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Abomination",
+            "pathNodes": [
+             "Superiority: Even Footing / Head Rush",
+             "Reverberating Performance / Palette Cleanser"
+            ],
+            "primaryChamp": "Spider-Woman (Jessica Drew)",
+            "backupChamp": "Okoye, Silk, Scorpion"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Gwenpool",
+            "pathNodes": [
+             "Superiority: Even Footing / Head Rush",
+             "Reverberating Performance / Palette Cleanser"
+            ],
+            "primaryChamp": "Blade",
+            "backupChamp": "Okoye, Nick Fury, Mole Man"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Human Torch",
+            "pathNodes": [
+             "Superiority: Even Footing / Head Rush",
+             "Reverberating Performance / Palette Cleanser"
+            ],
+            "primaryChamp": "Captain America (Infinity War)",
+            "backupChamp": "Spider-Woman (Jessica Drew), Silk, Spider-Ham"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Black Widow (Deadly Origin)",
+            "pathNodes": [
+             "Superiority: Even Footing / Head Rush",
+             "Reverberating Performance / Palette Cleanser"
+            ],
+            "primaryChamp": "Okoye",
+            "backupChamp": "Nick Fury, Shang-Chi, Mole Man"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Spider-Gwen",
+            "pathNodes": [
+             "Superiority: Even Footing / Head Rush",
+             "Reverberating Performance / Palette Cleanser"
+            ],
+            "primaryChamp": "Okoye",
+            "backupChamp": "Spider-Woman (Jessica Drew), Silk, Scorpion"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Spider-Man (Stealth Suit)",
+            "pathNodes": [
+             "Superiority: Even Footing / Head Rush",
+             "Reverberating Performance / Palette Cleanser"
+            ],
+            "primaryChamp": "Okoye",
+            "backupChamp": "Nick Fury, Blade, Mole Man"
+           }
+          ]
+         },
+         {
+          "name": "Path B · Tech / Mutant gate",
+          "team": "Prowler, Onslaught, Bastion, Ant-Man (Future), Sentinel, Colossus",
+          "notes": "Build power hitting into block and fire Specials into block; bring Bleed immunity.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Punisher 2099",
+            "pathNodes": [
+             "Deep Impact / Power Shield",
+             "Kinetic Instigator / Caltrops"
+            ],
+            "primaryChamp": "Prowler",
+            "backupChamp": "Bastion, Ant-Man (Future), Warlock"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Namor",
+            "pathNodes": [
+             "Deep Impact / Power Shield",
+             "Kinetic Instigator / Caltrops"
+            ],
+            "primaryChamp": "Onslaught",
+            "backupChamp": "Colossus, Iceman, Apocalypse"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Nimrod",
+            "pathNodes": [
+             "Deep Impact / Power Shield",
+             "Kinetic Instigator / Caltrops"
+            ],
+            "primaryChamp": "Bastion",
+            "backupChamp": "Ant-Man (Future), Prowler, Red Skull"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Magneto",
+            "pathNodes": [
+             "Deep Impact / Power Shield",
+             "Kinetic Instigator / Caltrops"
+            ],
+            "primaryChamp": "Onslaught",
+            "backupChamp": "Colossus, Iceman, Bishop"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Psycho-Man",
+            "pathNodes": [
+             "Deep Impact / Power Shield",
+             "Kinetic Instigator / Caltrops"
+            ],
+            "primaryChamp": "Ant-Man (Future)",
+            "backupChamp": "Bastion, Prowler, Warlock"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Northstar",
+            "pathNodes": [
+             "Deep Impact / Power Shield",
+             "Kinetic Instigator / Caltrops"
+            ],
+            "primaryChamp": "Onslaught",
+            "backupChamp": "Colossus, Bishop, Apocalypse"
+           }
+          ]
+         },
+         {
+          "name": "Path C · Mystic / Cosmic gate",
+          "team": "Karolina Dean, Doctor Strange, Gladiator, Nico Minoru, Kushala, Hulkling",
+          "notes": "Use class advantage with Armor Break or Buff Nullify; defender gains Fury when it misses.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Viv Vision",
+            "pathNodes": [
+             "Superiority: Top Dog / Swing and a Miss",
+             "Escalating Armor / Wavering Bravado"
+            ],
+            "primaryChamp": "Karolina Dean",
+            "backupChamp": "Gladiator, Hulkling, Medusa"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Karolina Dean",
+            "pathNodes": [
+             "Superiority: Top Dog / Swing and a Miss",
+             "Escalating Armor / Wavering Bravado"
+            ],
+            "primaryChamp": "Doctor Strange",
+            "backupChamp": "Nico Minoru, Kushala, America Chavez"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Iron Man",
+            "pathNodes": [
+             "Superiority: Top Dog / Swing and a Miss",
+             "Escalating Armor / Wavering Bravado"
+            ],
+            "primaryChamp": "Gladiator",
+            "backupChamp": "Karolina Dean, Hulkling, Medusa"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "King Groot",
+            "pathNodes": [
+             "Superiority: Top Dog / Swing and a Miss",
+             "Escalating Armor / Wavering Bravado"
+            ],
+            "primaryChamp": "Nico Minoru",
+            "backupChamp": "Kushala, Doctor Strange, Doctor Doom"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Red Skull",
+            "pathNodes": [
+             "Superiority: Top Dog / Swing and a Miss",
+             "Escalating Armor / Wavering Bravado"
+            ],
+            "primaryChamp": "Gladiator",
+            "backupChamp": "Karolina Dean, Medusa, Corvus Glaive"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Super-Skrull",
+            "pathNodes": [
+             "Superiority: Top Dog / Swing and a Miss",
+             "Escalating Armor / Wavering Bravado"
+            ],
+            "primaryChamp": "Kushala",
+            "backupChamp": "Nico Minoru, America Chavez, Doctor Doom"
+           }
+          ]
+         }
+        ]
+       },
+       "classOrTagGates": "Class gates by path: Skill or Science, Tech or Mutant, Mystic or Cosmic",
+       "source": {
+        "label": "Krain & Mirtle interactive quest maps",
+        "url": "https://krain-mirtle.ru/en/guides/9.4.3"
+       }
       },
       {
        "id": "9-4-4",
@@ -15700,17 +19916,314 @@
        "bosses": [
         {
          "name": "Phoenix",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Empyreal Defiance"
+          },
+          {
+           "name": "Matador"
+          },
+          {
+           "name": "Power Shield"
+          },
+          {
+           "name": "Boxed In"
+          }
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Onslaught"
+          },
+          {
+           "champion": "Human Torch"
+          },
+          {
+           "champion": "Void"
+          },
+          {
+           "champion": "Hulkling"
+          }
+         ]
         },
         {
          "name": "Jean Grey",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Lifecycle 3"
+          },
+          {
+           "name": "Squeaky Clean"
+          },
+          {
+           "name": "Ride Block"
+          },
+          {
+           "name": "Obstinate Charge"
+          }
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Ironheart"
+          },
+          {
+           "champion": "Magneto (House of X)"
+          },
+          {
+           "champion": "Bastion"
+          },
+          {
+           "champion": "Nimrod"
+          }
+         ]
         },
         {
          "name": "Dark Phoenix",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Always Forward"
+          },
+          {
+           "name": "Tyranny"
+          },
+          {
+           "name": "Mastermind"
+          },
+          {
+           "name": "Obstinate Charge"
+          },
+          {
+           "name": "Bleed Immune"
+          }
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Juggernaut"
+          },
+          {
+           "champion": "Tigra"
+          },
+          {
+           "champion": "America Chavez"
+          },
+          {
+           "champion": "Kushala"
+          }
+         ]
         }
-       ]
+       ],
+       "pathGuide": {
+        "paths": [
+         {
+          "name": "Path A · Tech / Cosmic gate",
+          "team": "Hulkling, Spider-Man (Stark Enhanced), Serpent, Prowler, Ironheart, Venom",
+          "notes": "Specials add Paradox; end combos with a fourth Light to remove a charge. Keep Paradox under 12 and spend power within 8 seconds.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Iron Man (Silver Centurion)",
+            "pathNodes": [
+             "Paradox Breakdown / Paradox: Specials",
+             "Entropic Generator / Beat The Buzzer"
+            ],
+            "primaryChamp": "Hulkling",
+            "backupChamp": "Serpent, Venom, Medusa"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Storm (Pyramid X)",
+            "pathNodes": [
+             "Paradox Breakdown / Paradox: Specials",
+             "Entropic Generator / Beat The Buzzer"
+            ],
+            "primaryChamp": "Spider-Man (Stark Enhanced)",
+            "backupChamp": "Prowler, Ironheart, Bastion"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Ultron",
+            "pathNodes": [
+             "Paradox Breakdown / Paradox: Specials",
+             "Entropic Generator / Beat The Buzzer"
+            ],
+            "primaryChamp": "Serpent",
+            "backupChamp": "Hulkling, Venom, Angela"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Cassandra Nova",
+            "pathNodes": [
+             "Paradox Breakdown / Paradox: Specials",
+             "Entropic Generator / Beat The Buzzer"
+            ],
+            "primaryChamp": "Prowler",
+            "backupChamp": "Ironheart, Spider-Man (Stark Enhanced), Warlock"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Yondu",
+            "pathNodes": [
+             "Paradox Breakdown / Paradox: Specials",
+             "Entropic Generator / Beat The Buzzer"
+            ],
+            "primaryChamp": "Hulkling",
+            "backupChamp": "Serpent, Venom, Medusa"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Havok",
+            "pathNodes": [
+             "Paradox Breakdown / Paradox: Specials",
+             "Entropic Generator / Beat The Buzzer"
+            ],
+            "primaryChamp": "Ironheart",
+            "backupChamp": "Prowler, Warlock, Kang"
+           }
+          ]
+         },
+         {
+          "name": "Path B · Skill / Mutant gate",
+          "team": "Okoye, Onslaught, Jean Grey, Kate Bishop, Nick Fury, Bishop",
+          "notes": "Knockdowns add Paradox and boost Debuff damage, so hold 8 to 10; Heavy knock down after the defender Specials.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Falcon",
+            "pathNodes": [
+             "Paradox: Knock Down / Entropic Extinction",
+             "Cross Counter / Quantum Immunity"
+            ],
+            "primaryChamp": "Okoye",
+            "backupChamp": "Nick Fury, Kate Bishop, Onslaught"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Daredevil (Hell's Kitchen)",
+            "pathNodes": [
+             "Paradox: Knock Down / Entropic Extinction",
+             "Cross Counter / Quantum Immunity"
+            ],
+            "primaryChamp": "Onslaught",
+            "backupChamp": "Jean Grey, Bishop, Domino"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Cassie Lang",
+            "pathNodes": [
+             "Paradox: Knock Down / Entropic Extinction",
+             "Cross Counter / Quantum Immunity"
+            ],
+            "primaryChamp": "Okoye",
+            "backupChamp": "Nick Fury, Kate Bishop, Shang-Chi"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Ronin",
+            "pathNodes": [
+             "Paradox: Knock Down / Entropic Extinction",
+             "Cross Counter / Quantum Immunity"
+            ],
+            "primaryChamp": "Jean Grey",
+            "backupChamp": "Onslaught, Bishop, Archangel"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Luke Cage",
+            "pathNodes": [
+             "Paradox: Knock Down / Entropic Extinction",
+             "Cross Counter / Quantum Immunity"
+            ],
+            "primaryChamp": "Okoye",
+            "backupChamp": "Nick Fury, Kate Bishop, Chee'ilth"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Mister Knight",
+            "pathNodes": [
+             "Paradox: Knock Down / Entropic Extinction",
+             "Cross Counter / Quantum Immunity"
+            ],
+            "primaryChamp": "Onslaught",
+            "backupChamp": "Jean Grey, Bishop, Apocalypse"
+           }
+          ]
+         },
+         {
+          "name": "Path C · Science / Mystic gate",
+          "team": "Doctor Voodoo, Count Nefaria, Shathra, Captain America (Infinity War), Human Torch, Scorpion",
+          "notes": "Every 5 hits adds Paradox and a Heavy removes one; hold 8 to 10. At 3 or more the defender stops gaining passive power.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Air-Walker",
+            "pathNodes": [
+             "Paradox: Combo / Entropic Prowess",
+             "Quantum Surge / Rise to Power"
+            ],
+            "primaryChamp": "Doctor Voodoo",
+            "backupChamp": "Shathra, Kushala, Dormammu"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Dragon Man",
+            "pathNodes": [
+             "Paradox: Combo / Entropic Prowess",
+             "Quantum Surge / Rise to Power"
+            ],
+            "primaryChamp": "Count Nefaria",
+            "backupChamp": "Captain America (Infinity War), Human Torch, Scorpion"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Adam Warlock",
+            "pathNodes": [
+             "Paradox: Combo / Entropic Prowess",
+             "Quantum Surge / Rise to Power"
+            ],
+            "primaryChamp": "Shathra",
+            "backupChamp": "Doctor Voodoo, Kushala, Rintrah"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Sorcerer Supreme",
+            "pathNodes": [
+             "Paradox: Combo / Entropic Prowess",
+             "Quantum Surge / Rise to Power"
+            ],
+            "primaryChamp": "Captain America (Infinity War)",
+            "backupChamp": "Human Torch, Spider-Ham, Silk"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Vision (Aarkus)",
+            "pathNodes": [
+             "Paradox: Combo / Entropic Prowess",
+             "Quantum Surge / Rise to Power"
+            ],
+            "primaryChamp": "Shathra",
+            "backupChamp": "Doctor Voodoo, America Chavez, Rintrah"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Spider-Man (Supreme)",
+            "pathNodes": [
+             "Paradox: Combo / Entropic Prowess",
+             "Quantum Surge / Rise to Power"
+            ],
+            "primaryChamp": "Human Torch",
+            "backupChamp": "Captain America (Infinity War), Spider-Ham, Silk"
+           }
+          ]
+         }
+        ]
+       },
+       "classOrTagGates": "Class gates by path: Tech or Cosmic, Skill or Mutant, Science or Mystic",
+       "source": {
+        "label": "Krain & Mirtle interactive quest maps",
+        "url": "https://krain-mirtle.ru/en/guides/9.4.4"
+       }
       },
       {
        "id": "9-4-5",
@@ -15724,17 +20237,308 @@
        "bosses": [
         {
          "name": "Civil Warrior",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Empyreal Defiance"
+          },
+          {
+           "name": "Confusing Specials"
+          },
+          {
+           "name": "Close Encounters"
+          }
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Vox"
+          },
+          {
+           "champion": "Serpent"
+          },
+          {
+           "champion": "Corvus Glaive"
+          },
+          {
+           "champion": "Medusa"
+          }
+         ]
         },
         {
          "name": "Ægon",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Combo Tango"
+          },
+          {
+           "name": "Reinforcing Rush"
+          },
+          {
+           "name": "Cant Stop Wont Stop"
+          },
+          {
+           "name": "Slow Immunity"
+          }
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Ronan"
+          },
+          {
+           "champion": "Magneto (House of X)"
+          },
+          {
+           "champion": "Doctor Doom"
+          },
+          {
+           "champion": "Storm"
+          }
+         ]
         },
         {
          "name": "Guillotine",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Adaptive Override"
+          },
+          {
+           "name": "Limited Opening"
+          },
+          {
+           "name": "Make A Stand"
+          },
+          {
+           "name": "Harmful Blocks"
+          }
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Captain America (Infinity War)"
+          },
+          {
+           "champion": "Hulk"
+          },
+          {
+           "champion": "Photon"
+          },
+          {
+           "champion": "Scorpion"
+          }
+         ]
         }
-       ]
+       ],
+       "pathGuide": {
+        "paths": [
+         {
+          "name": "Path A · Skill / Cosmic gate",
+          "team": "Chee'ilth, Karolina Dean, Hulkling, Valkyrie, Serpent, Shang-Chi",
+          "notes": "Heavy knockdown to Disarm, intercept to Capture; alternate Specials and intercept for Grit.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "She-Hulk",
+            "pathNodes": [
+             "Weapon: Hel Blade / Disarm: Heavy",
+             "Stoppable (Intercept) / Resonating Aegis"
+            ],
+            "primaryChamp": "Chee'ilth",
+            "backupChamp": "Okoye, Valkyrie, Shang-Chi"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "The Maker",
+            "pathNodes": [
+             "Weapon: Hel Blade / Disarm: Heavy",
+             "Stoppable (Intercept) / Resonating Aegis"
+            ],
+            "primaryChamp": "Karolina Dean",
+            "backupChamp": "Hulkling, Serpent, Angela"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "The Overseer",
+            "pathNodes": [
+             "Weapon: Hel Blade / Disarm: Heavy",
+             "Stoppable (Intercept) / Resonating Aegis"
+            ],
+            "primaryChamp": "Chee'ilth",
+            "backupChamp": "Valkyrie, Nick Fury, Okoye"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Ant-Man (Future)",
+            "pathNodes": [
+             "Weapon: Hel Blade / Disarm: Heavy",
+             "Stoppable (Intercept) / Resonating Aegis"
+            ],
+            "primaryChamp": "Hulkling",
+            "backupChamp": "Karolina Dean, Serpent, Venom"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Titania",
+            "pathNodes": [
+             "Weapon: Hel Blade / Disarm: Heavy",
+             "Stoppable (Intercept) / Resonating Aegis"
+            ],
+            "primaryChamp": "Valkyrie",
+            "backupChamp": "Chee'ilth, Shang-Chi, Okoye"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Ironheart",
+            "pathNodes": [
+             "Weapon: Hel Blade / Disarm: Heavy",
+             "Stoppable (Intercept) / Resonating Aegis"
+            ],
+            "primaryChamp": "Hulkling",
+            "backupChamp": "Karolina Dean, Serpent, Medusa"
+           }
+          ]
+         },
+         {
+          "name": "Path B · Science / Mutant gate",
+          "team": "Storm, Scorpion, Cyclops (Blue Team), Spider-Woman (Jessica Drew), Captain America (Infinity War), Spider-Ham",
+          "notes": "Dodge a Special and follow with a Heavy to take the weapon; build Prowess for stronger stings.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Winter Soldier",
+            "pathNodes": [
+             "Weapon: Micro-Stinger / Disarm: Dodge SP",
+             "Escalating Prowess / Prowess Makes Perfect"
+            ],
+            "primaryChamp": "Storm",
+            "backupChamp": "Cyclops (Blue Team), Onslaught, Bishop"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Kushala",
+            "pathNodes": [
+             "Weapon: Micro-Stinger / Disarm: Dodge SP",
+             "Escalating Prowess / Prowess Makes Perfect"
+            ],
+            "primaryChamp": "Scorpion",
+            "backupChamp": "Spider-Woman (Jessica Drew), Spider-Ham, Human Torch"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Blade",
+            "pathNodes": [
+             "Weapon: Micro-Stinger / Disarm: Dodge SP",
+             "Escalating Prowess / Prowess Makes Perfect"
+            ],
+            "primaryChamp": "Cyclops (Blue Team)",
+            "backupChamp": "Storm, Onslaught, Apocalypse"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Mangog",
+            "pathNodes": [
+             "Weapon: Micro-Stinger / Disarm: Dodge SP",
+             "Escalating Prowess / Prowess Makes Perfect"
+            ],
+            "primaryChamp": "Spider-Woman (Jessica Drew)",
+            "backupChamp": "Scorpion, Spider-Ham, Hulk"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Kate Bishop",
+            "pathNodes": [
+             "Weapon: Micro-Stinger / Disarm: Dodge SP",
+             "Escalating Prowess / Prowess Makes Perfect"
+            ],
+            "primaryChamp": "Storm",
+            "backupChamp": "Onslaught, Cyclops (Blue Team), Bishop"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Werewolf by Night",
+            "pathNodes": [
+             "Weapon: Micro-Stinger / Disarm: Dodge SP",
+             "Escalating Prowess / Prowess Makes Perfect"
+            ],
+            "primaryChamp": "Captain America (Infinity War)",
+            "backupChamp": "Scorpion, Spider-Woman (Jessica Drew), Spider-Ham"
+           }
+          ]
+         },
+         {
+          "name": "Path C · Tech / Mystic gate",
+          "team": "Spider-Man (Stark Enhanced), Doctor Strange, Bastion, Spider-Man (Pavitr), Kushala, Vision",
+          "notes": "Parry or use a Striker, then knock down in the corner to take the weapon; Specials apply Soul Barb, and bring a max rarity relic.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Colossus",
+            "pathNodes": [
+             "Weapon: Infernal Contract / Disarm: Well-Timed Block",
+             "Combat Deja Vu / Empyreal Defiance"
+            ],
+            "primaryChamp": "Spider-Man (Stark Enhanced)",
+            "backupChamp": "Bastion, Nimrod, Red Skull"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Vox",
+            "pathNodes": [
+             "Weapon: Infernal Contract / Disarm: Well-Timed Block",
+             "Combat Deja Vu / Empyreal Defiance"
+            ],
+            "primaryChamp": "Doctor Strange",
+            "backupChamp": "Spider-Man (Pavitr), Kushala, America Chavez"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Storm",
+            "pathNodes": [
+             "Weapon: Infernal Contract / Disarm: Well-Timed Block",
+             "Combat Deja Vu / Empyreal Defiance"
+            ],
+            "primaryChamp": "Bastion",
+            "backupChamp": "Spider-Man (Stark Enhanced), Red Skull, Nimrod"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Venom",
+            "pathNodes": [
+             "Weapon: Infernal Contract / Disarm: Well-Timed Block",
+             "Combat Deja Vu / Empyreal Defiance"
+            ],
+            "primaryChamp": "Spider-Man (Pavitr)",
+            "backupChamp": "Kushala, Doctor Strange, Doctor Doom"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Dani Moonstar",
+            "pathNodes": [
+             "Weapon: Infernal Contract / Disarm: Well-Timed Block",
+             "Combat Deja Vu / Empyreal Defiance"
+            ],
+            "primaryChamp": "Bastion",
+            "backupChamp": "Red Skull, Spider-Man (Stark Enhanced), Warlock"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Sersi",
+            "pathNodes": [
+             "Weapon: Infernal Contract / Disarm: Well-Timed Block",
+             "Combat Deja Vu / Empyreal Defiance"
+            ],
+            "primaryChamp": "Spider-Man (Pavitr)",
+            "backupChamp": "Kushala, America Chavez, Doctor Doom"
+           }
+          ]
+         }
+        ]
+       },
+       "classOrTagGates": "Class gates by path: Skill or Cosmic, Science or Mutant, Tech or Mystic",
+       "source": {
+        "label": "Krain & Mirtle interactive quest maps",
+        "url": "https://krain-mirtle.ru/en/guides/9.4.5"
+       }
       },
       {
        "id": "9-4-6",
@@ -15796,9 +20600,247 @@
          ],
          "suicideFriendly": false,
          "suicideNotes": "Relies heavily on timed Specials, Heavy/Parry reflects, and reduced Willpower in Form 3.",
-         "chapterBoss": true
+         "chapterBoss": true,
+         "bossNodes": [
+          {
+           "name": "Искажение Хроно-Змея"
+          },
+          {
+           "name": "ISO-взрыв"
+          },
+          {
+           "name": "Спецатака 2 (Блок)"
+          }
+         ],
+         "recommendedCounters": [
+          {
+           "champion": "Blade"
+          },
+          {
+           "champion": "Kate Bishop"
+          },
+          {
+           "champion": "Okoye"
+          },
+          {
+           "champion": "Serpent"
+          },
+          {
+           "champion": "Hulkling"
+          }
+         ]
         }
-       ]
+       ],
+       "pathGuide": {
+        "paths": [
+         {
+          "name": "Path A · Skill / Mystic gate",
+          "team": "Kushala, Baron Zemo, Doctor Strange, Okoye, Nico Minoru, Kate Bishop",
+          "notes": "At 10 to 13 Scourge charges fire a Special into the dash or block; power comes only when the defender uses a Special.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Scream",
+            "pathNodes": [
+             "Scourge: Power Gain / Proliferate: Striker",
+             "Matador / Threshold: Root / Eradicate: Parry"
+            ],
+            "primaryChamp": "Kushala",
+            "backupChamp": "Nico Minoru, Doctor Strange, Juggernaut"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Hulk (Ragnarok)",
+            "pathNodes": [
+             "Scourge: Power Gain / Proliferate: Striker",
+             "Matador / Threshold: Root / Eradicate: Parry"
+            ],
+            "primaryChamp": "Baron Zemo",
+            "backupChamp": "Okoye, Kate Bishop, Shang-Chi"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Hela",
+            "pathNodes": [
+             "Scourge: Power Gain / Proliferate: Striker",
+             "Matador / Threshold: Root / Eradicate: Parry"
+            ],
+            "primaryChamp": "Doctor Strange",
+            "backupChamp": "Kushala, Nico Minoru, America Chavez"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Spider-Man (Miles Morales)",
+            "pathNodes": [
+             "Scourge: Power Gain / Proliferate: Striker",
+             "Matador / Threshold: Root / Eradicate: Parry"
+            ],
+            "primaryChamp": "Okoye",
+            "backupChamp": "Nick Fury, Kate Bishop, Chee'ilth"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Proxima Midnight",
+            "pathNodes": [
+             "Scourge: Power Gain / Proliferate: Striker",
+             "Matador / Threshold: Root / Eradicate: Parry"
+            ],
+            "primaryChamp": "Nico Minoru",
+            "backupChamp": "Kushala, Doctor Strange, Juggernaut"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Quicksilver",
+            "pathNodes": [
+             "Scourge: Power Gain / Proliferate: Striker",
+             "Matador / Threshold: Root / Eradicate: Parry"
+            ],
+            "primaryChamp": "Okoye",
+            "backupChamp": "Kate Bishop, Nick Fury, Silver Sable"
+           }
+          ]
+         },
+         {
+          "name": "Path B · Mutant / Cosmic gate",
+          "team": "Jean Grey, Gladiator, Onslaught, Thanos (Deathless), Serpent, Professor X",
+          "notes": "At 10 to 13 charges knock down with a Heavy to reset; bring a way around Miss.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Black Widow (Deadly Origin)",
+            "pathNodes": [
+             "Scourge: Stun Immunity / Proliferate: Combo",
+             "Threshold: Falter / Arrogance - 2"
+            ],
+            "primaryChamp": "Jean Grey",
+            "backupChamp": "Onslaught, Professor X, Dazzler"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Bastion",
+            "pathNodes": [
+             "Scourge: Stun Immunity / Proliferate: Combo",
+             "Threshold: Falter / Arrogance - 2"
+            ],
+            "primaryChamp": "Gladiator",
+            "backupChamp": "Thanos (Deathless), Serpent, Hulkling"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Night Thrasher",
+            "pathNodes": [
+             "Scourge: Stun Immunity / Proliferate: Combo",
+             "Threshold: Falter / Arrogance - 2"
+            ],
+            "primaryChamp": "Onslaught",
+            "backupChamp": "Jean Grey, Professor X, Domino"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Mysterio",
+            "pathNodes": [
+             "Scourge: Stun Immunity / Proliferate: Combo",
+             "Threshold: Falter / Arrogance - 2"
+            ],
+            "primaryChamp": "Thanos (Deathless)",
+            "backupChamp": "Serpent, Gladiator, Angela"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Kingpin",
+            "pathNodes": [
+             "Scourge: Stun Immunity / Proliferate: Combo",
+             "Threshold: Falter / Arrogance - 2"
+            ],
+            "primaryChamp": "Jean Grey",
+            "backupChamp": "Onslaught, Apocalypse, Domino"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Prowler",
+            "pathNodes": [
+             "Scourge: Stun Immunity / Proliferate: Combo",
+             "Threshold: Falter / Arrogance - 2"
+            ],
+            "primaryChamp": "Serpent",
+            "backupChamp": "Gladiator, Hulkling, Thanos (Deathless)"
+           }
+          ]
+         },
+         {
+          "name": "Path C · Tech / Science gate",
+          "team": "The Leader, Ironheart, Anti-Venom, Warlock, Void, Captain America (Infinity War)",
+          "notes": "Reverse regeneration (Petrify or Spectre) and corner knockdowns at 10 to 13 charges; knockdowns reset the Debuff immunity timer.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Doctor Voodoo",
+            "pathNodes": [
+             "Scourge: Regeneration / Proliferate: Dodge",
+             "Root or Rooted / Shed Skin"
+            ],
+            "primaryChamp": "The Leader",
+            "backupChamp": "Anti-Venom, Void, Captain America (Infinity War)"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Sauron",
+            "pathNodes": [
+             "Scourge: Regeneration / Proliferate: Dodge",
+             "Root or Rooted / Shed Skin"
+            ],
+            "primaryChamp": "Ironheart",
+            "backupChamp": "Warlock, Red Skull, Bastion"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Mojo",
+            "pathNodes": [
+             "Scourge: Regeneration / Proliferate: Dodge",
+             "Root or Rooted / Shed Skin"
+            ],
+            "primaryChamp": "Anti-Venom",
+            "backupChamp": "The Leader, Void, Scorpion"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Sabretooth",
+            "pathNodes": [
+             "Scourge: Regeneration / Proliferate: Dodge",
+             "Root or Rooted / Shed Skin"
+            ],
+            "primaryChamp": "Warlock",
+            "backupChamp": "Ironheart, Bastion, Red Skull"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Wiccan",
+            "pathNodes": [
+             "Scourge: Regeneration / Proliferate: Dodge",
+             "Root or Rooted / Shed Skin"
+            ],
+            "primaryChamp": "Void",
+            "backupChamp": "The Leader, Anti-Venom, Human Torch"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Bishop",
+            "pathNodes": [
+             "Scourge: Regeneration / Proliferate: Dodge",
+             "Root or Rooted / Shed Skin"
+            ],
+            "primaryChamp": "Ironheart",
+            "backupChamp": "Warlock, Red Skull, Nimrod"
+           }
+          ]
+         }
+        ]
+       },
+       "classOrTagGates": "Class gates by path: Skill or Mystic, Mutant or Cosmic, Tech or Science",
+       "source": {
+        "label": "Krain & Mirtle interactive quest maps",
+        "url": "https://krain-mirtle.ru/en/guides/9.4.6"
+       }
       }
      ]
     }

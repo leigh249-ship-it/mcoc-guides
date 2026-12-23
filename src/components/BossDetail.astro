@@ -26,7 +26,7 @@ const hasDetail = !!(boss.class || boss.tags || imm || boss.coreMechanicsSummary
 
   {boss.bossNodes && (
     <div class="space-y-1 text-sm"><h4 class="text-xs uppercase tracking-wider text-zinc-500">Boss nodes</h4>
-      <ul class="space-y-0.5 text-zinc-300">{boss.bossNodes.map((n) => <li><strong class="text-zinc-100">{n.name}.</strong> {n.effect}</li>)}</ul></div>
+      <ul class="space-y-0.5 text-zinc-300">{boss.bossNodes.map((n) => <li><strong class="text-zinc-100">{n.name}</strong>{n.effect ? `: ${n.effect}` : null}</li>)}</ul></div>
   )}
   {boss.coreAbilities && (
     <div class="space-y-2 text-sm"><h4 class="text-xs uppercase tracking-wider text-zinc-500">Core abilities</h4>

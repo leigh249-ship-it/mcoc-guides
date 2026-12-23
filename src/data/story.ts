@@ -18,7 +18,7 @@ export interface Boss {
   recommendedCounters?: { champion: string; why?: string }[];
 }
 export interface PathFight { fightNumber: number; defender: string; classes?: string; pathNodes?: string[]; primaryChamp?: string; backupChamp?: string; notes?: string }
-export interface PathGuide { recommendedTeam?: string; globalNotes?: string; paths: { name: string; fights: PathFight[] }[] }
+export interface PathGuide { recommendedTeam?: string; globalNotes?: string; paths: { name: string; team?: string; notes?: string; fights: PathFight[] }[] }
 export interface StoryQuest {
   id: string; act: number | string; chapter: number; questNumber: number; title: string;
   energyPerTile?: number; questType?: string; choiceNodeBeforeBoss?: boolean; releaseDate?: string;
