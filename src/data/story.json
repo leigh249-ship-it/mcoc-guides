@@ -9495,86 +9495,10 @@
         }
        ],
        "keyNotes": "Easy path node rules — Recharge: Blocking builds power for both sides (15% a second for the defender, 10% for you) and normal combat power gain is off. Power Shield: Your basic attacks deal no damage but still build power; Specials deal 400% more. Spite: While you have Buffs the defender gains 18% power a second. Special 2 Bias: The guide notes this defender is less likely to use Special 1. Enhanced Parry: A successful Parry gives you half a bar of power over 5 seconds.",
-       "pathGuide": {
-        "recommendedTeam": "Cosmic Ghost Rider, Hercules, Corvus Glaive, Ghost (with her synergy), Warlock, Spider-Man 2099, Kitty Pryde, Colossus, Archangel, Magneto, Blade, Mole Man, Hit-Monkey, Black Widow (Deadly Origin), Nick Fury, Domino",
-        "globalNotes": "Act 7 global nodes: a Special 3 is active. 6-Star attackers get a permanent +700 Fury (Star Power). Adrenaline Rush gives the attacker up to 100% damage reduction, scaling with Adrenaline, and Hold The Line gives up to +80 Block Proficiency the same way.",
-        "paths": [
-         {
-          "name": "Easy path (the boss follows these fights)",
-          "fights": [
-           {
-            "fightNumber": 1,
-            "defender": "Cyclops",
-            "pathNodes": [
-             "Recharge",
-             "Power Shield",
-             "Spite",
-             "Special 2 Bias",
-             "Enhanced Parry"
-            ]
-           },
-           {
-            "fightNumber": 2,
-            "defender": "Punisher 2099",
-            "pathNodes": [
-             "Recharge",
-             "Power Shield",
-             "Spite",
-             "Special 2 Bias",
-             "Enhanced Parry"
-            ]
-           },
-           {
-            "fightNumber": 3,
-            "defender": "Odin",
-            "pathNodes": [
-             "Recharge",
-             "Power Shield",
-             "Spite",
-             "Special 2 Bias",
-             "Enhanced Parry"
-            ]
-           },
-           {
-            "fightNumber": 4,
-            "defender": "Gambit",
-            "pathNodes": [
-             "Recharge",
-             "Power Shield",
-             "Spite",
-             "Special 2 Bias",
-             "Enhanced Parry"
-            ]
-           },
-           {
-            "fightNumber": 5,
-            "defender": "Gwenpool",
-            "pathNodes": [
-             "Recharge",
-             "Power Shield",
-             "Spite",
-             "Special 2 Bias",
-             "Enhanced Parry"
-            ]
-           },
-           {
-            "fightNumber": 6,
-            "defender": "Knull",
-            "pathNodes": [
-             "Recharge",
-             "Power Shield",
-             "Spite",
-             "Special 2 Bias",
-             "Enhanced Parry"
-            ]
-           }
-          ]
-         }
-        ]
-       },
        "source": {
         "label": "CaptainRaghu, MCOC Guide Blog",
-        "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-4-easy-path.html"
+        "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-4-easy-path.html",
+        "note": "Node notes and boss champion suggestions are based on"
        },
        "suicides": {
         "verdict": "Viable with care",
