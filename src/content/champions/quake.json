@@ -25,5 +25,7 @@
     "long": "Continue chaining Heavy charges to trigger high-Scale Aftershocks (and 5-second Concussions above 4 Scale), or use Special 3 (+6 Scale and 3-second Stun) when you want a large Aftershock spike."
   },
   "defenseTips": "Quake passively Evades Basic Attacks while the opponent is Concussed, and redirects part of Blocked damage back when awakened. The wiki lists True Strike as her main weakness since it prevents her from Evading.",
-  "notableSynergies": []
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Enemies - Level 3 (Iron Patriot, Crossbones) — All Champions: +155 Critical Rating. | Rivals - Level 3 (Karnak, Black Bolt) — All Champions: +115 Critical Damage Rating. | S.H.I.E.L.D. Agents - Level 3 (Hawkeye) — All Champions: +10% Ability Accuracy. | S.H.I.E.L.D. Clearance - Level 10 (Black Widow) — Quake and Black Widow: +15% Ability Accuracy, Duration, and Potency. || Incoming: S.H.I.E.L.D. Survival Gear (Hawkeye) — Hawkeye: Gain Immunity to Poison Debuffs from Non-Mutant Champion. Synergy Champions: +7% Attack Rating. Unique Synergy: Does not stack with duplicate synergies. | Rivals - Level 3 (Medusa) — All Champions: +115 Critical Damage Rating. | Strategic Sabotage (Nick Fury) — All Champions except Nick Fury: If Nick is alive, the first 3 hits thrown by the Opponent have 100% chance to be Evaded. This will not trigger while Blocking or Dashing Back. Unique Synergy: Does not stack with duplicate synergies.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Quake"
 }

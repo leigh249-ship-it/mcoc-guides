@@ -28,5 +28,7 @@
     "long": "Keep Daunted stacks on the opponent through Well-Timed Blocks. His first Light and first Medium Attacks do not make contact."
   },
   "defenseTips": "Opponents with #Psychic Shielding avoid his Delirium. #Metal champions cannot remove Neuroshocks when defending against him.",
-  "notableSynergies": []
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Enemies Lv.3 (Captain America, Spider-Man (Classic), Gambit, Hulk, Wolverine) — All Champions: Gain +155 Critical Rating. | Takeover (Sentinel) — Onslaught: +1290 Block Proficiency. Solo Synergy. | Final Boss (Apocalypse) — Onslaught: When Onslaught’s Combo Meter passes a multiple of 20, gain a non-stacking Crush Charge. Solo Synergy. | Red Onslaught (Red Skull) — Onslaught: Against Skill Champions, while attacking, Onslaught Passively Regenerates 85% of incoming Physical Damage. Solo Synergy. | Close Enough (Cable, Stryfe) — Onslaught: Striking an Opponent or their Block while they are Unstoppable consumes 3 personal Daunted effects and removes the Unstoppable. Cooldown: 20 seconds. Solo Synergy. | Mutant Absorption (Professor X, Magneto, Magneto (House of X)) — Onslaught: When defeating a Mutant Champion, Onslaught Passively Regenerates 15% of his missing Health. Solo Synergy. || Incoming: Charmed, I’m Sure (Enchantress) — Enchantress: Charm effects last an additional +10 seconds. Other Attacking and Defending Synergy Champions: +10% Attack Rating, but -20% Attack Rating when fighting Enchantress. Unique Synergy: Does not stack with duplicate synergies.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Onslaught"
 }

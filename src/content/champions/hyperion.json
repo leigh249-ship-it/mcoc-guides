@@ -27,5 +27,7 @@
     "long": "Use Special 3 to refill Cosmic Charges, and at 3 charges it gives Cosmic Overcharge. Spend 3 charges on Cosmic Healing when he needs Health, remembering he cannot generate charges for 45 seconds afterwards."
   },
   "defenseTips": "His charges turn into Power Gain Buffs, so he builds Power quickly when not at full Power. Poison is useless against him.",
-  "notableSynergies": []
+  "notableSynergies": [],
+  "synergyBonuses": "Outgoing: Enemies - Level 3 (Doctor Strange) — All Champions: +155 Critical Rating. | Enemies - Level 3 (Iron Man) — All Champions: +155 Critical Rating. | Friends - Level 3 (Thor) — All Champions: +130 Armor Rating. || Incoming: Enemies - Level 3 (Colossus) — All Champions: +155 Critical Rating. | Take a Chance On Me (Dazzler) — All Champions: +155 Critical Rating. | Great Guys (Gladiator) — Synergy Champions: While far from the Opponent, gain an indefinite Unstoppable Buff. This Buff will not trigger while being struck by the Opponent, and is removed if either Champion re-enters striking distance. Unique Synergy: Does not stack with duplicate synergies. | Enemies - Level 3 (Iceman) — All Champions: +155 Critical Rating. | Do You Even Lift? (Titania) — Synergy Champions: Increase the potency of Fury effects by 4% for each Synergy Champion present. Max: 20%.",
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Hyperion"
 }
