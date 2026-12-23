@@ -15,11 +15,14 @@ export async function getStaticPaths() {
   }));
 }
 import QuestMap from '../../../components/QuestMap.astro';
+import questMaps from '../../../data/questMaps.json';
+import { offRoute } from '../../../data/mapMatch';
 const { act, actTitle, chapter, quest, prev, next } = Astro.props;
 const champs = new Set((await getCollection('champions')).map((c) => c.id));
 const slugFor = (b: { championId?: string }) => (b.championId && champs.has(b.championId) ? b.championId : null);
 const label = questLabel(act, quest);
 const typeLabel = questTypeLabel(quest);
+const map = (questMaps.quests as unknown as Record<string, Parameters<typeof offRoute>[1]>)[quest.id];
 ---
 <BaseLayout title={`${quest.title} · ${label}`} description={`${label} ${quest.title}: boss line-up and details.`} maxWidth="max-w-4xl">
   <div class="space-y-8">
@@ -73,6 +76,7 @@ const typeLabel = questTypeLabel(quest);
         {quest.pathGuide.paths.map((p) => (
           <div class="space-y-2">
             <p class="text-sm font-semibold text-zinc-200">{p.name}</p>
+            {offRoute(p.fights.map((f) => f.defender), map) && <p class="text-sm text-amber-300">This path may not match the current map: its defenders don't all appear on one route in the full map below.</p>}
             {p.notes && <p class="text-sm text-zinc-300">{p.notes}</p>}
             {p.team && <p class="text-sm text-zinc-400"><span class="text-zinc-500">Suggested champions:</span> {p.team}</p>}
             {p.fights.map((f) => (

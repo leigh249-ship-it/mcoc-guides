@@ -1,14 +1,12 @@
 ---
 import data from '../data/questMaps.json';
+import { sameDefender } from '../data/mapMatch';
 const { id, guideDefenders = [] } = Astro.props;
 type Fight = { d: string; n: string[]; boss?: boolean };
 const all = data.quests as unknown as Record<string, { global: string[]; fights: Fight[]; routes: number[][] }>;
 const nodes = data.nodes as Record<string, string>;
 const map = all[id];
-const norm = (s: string) => s.toLowerCase().replace(/\(legacy\)|\bthe\b/g, '').replace(/[^a-z0-9 ]+/g, ' ').split(/\s+/).filter(Boolean).sort().join(' ');
-const aliases: Record<string, string> = {"Captain Marvel (Movie)":"Captain Marvel","Scarlet Witch (Sigil)":"Scarlet Witch","Scarlet Witch (Classic)":"Scarlet Witch","Iron Man (Silver Centurion)":"Silver Centurion","Mister Knight":"Mr. Knight","Falcon":"Falcon (Joaquin Torres)","Scarlet Witch":"Scarlet Witch (Classic)","Magneto (White Suit)":"Magneto","Black Widow (Classic)":"Black Widow"};
-const known = new Set(map?.fights.map((f) => norm(f.d)) ?? []);
-const unmatched = map ? [...new Set((guideDefenders as string[]).filter((d) => !known.has(norm(d)) && !known.has(norm(aliases[d] ?? d))))] : [];
+const unmatched = map ? [...new Set((guideDefenders as string[]).filter((d) => !map.fights.some((f) => sameDefender(d, f.d))))] : [];
 const used = map ? [...new Set([...map.global, ...map.fights.flatMap((f) => f.n)])].sort() : [];
 const [a, c, q] = id.split('-');
 const pad = (n: string) => n.padStart(2, '0');
