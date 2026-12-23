@@ -5363,6 +5363,12 @@
           ]
          }
         ]
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Special Delivery starts you with 15 combo charges that drain as you land basic attacks. Green Goblin boss: Cramping drains power and hurts you on each hit while you carry a Weakness.",
+        "strategy": "Launch Specials to reset the charges before they run out.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -5695,6 +5701,12 @@
           ]
          }
         ]
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Color Blind drains your health at the start of the fight for each same-class teammate. Brute Force drains health if you go 6 seconds without landing a hit. Juggernaut boss: Caustic Temper can Poison you when you hit.",
+        "strategy": "Do not stack classes on your team, and never go passive.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -5873,6 +5885,12 @@
           ]
          }
         ]
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Hurt Locker hits for half your health if you repeat the same Special without clearing the charge with a Heavy. Electro Luke boss: Combo Party punishes losing your combo.",
+        "strategy": "Alternate Specials, or follow with a Heavy.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -6058,6 +6076,11 @@
           ]
          }
         ]
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "hazards": "Buffet and Eat Crow are on this path; neither was found to damage a Suicides attacker directly. Buffet Nullifies your Buffs and heals the defender.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       }
      ],
@@ -6194,6 +6217,12 @@
        "source": {
         "label": "CaptainRaghu, MCOC Guide Blog",
         "url": "https://www.mcocguideblog.com/2021/06/mcoc-act-7-book-2-chapter-2-easy-path.html"
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Blood in the Water gives the defender +100% Attack while you carry any Debuff, which includes Recoil.",
+        "strategy": "Keep Specials to a minimum while the defender is healthy enough to punish mistakes, and do not get hit.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -6308,6 +6337,12 @@
        "source": {
         "label": "CaptainRaghu, MCOC Guide Blog",
         "url": "https://www.mcocguideblog.com/2021/06/mcoc-act-7-book-2-chapter-2-easy-path.html"
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "hazards": "Power Shield: your basic attacks deal no damage but your Specials hit far harder. Fewer Specials are needed per fight.",
+        "strategy": "Build power on basics, then finish with big Specials and expect Recoil on each one.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -6434,6 +6469,11 @@
        "source": {
         "label": "CaptainRaghu, MCOC Guide Blog",
         "url": "https://www.mcocguideblog.com/2021/06/mcoc-act-7-book-2-chapter-2-easy-path.html"
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Thorns and Rust and Ruin are on this path. Rust and Ruin stacks Armor Break on you when you strike the defender.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -6551,6 +6591,12 @@
        "source": {
         "label": "CaptainRaghu, MCOC Guide Blog",
         "url": "https://www.mcocguideblog.com/2021/06/mcoc-act-7-book-2-chapter-2-easy-path.html"
+       },
+       "suicides": {
+        "verdict": "Risky",
+        "hazards": "Flare gives you +300% Attack but takes your whole health bar as damage over 60 seconds, on top of Suicides damage.",
+        "strategy": "Use class advantage, finish fast, and swap champions often. Skip Liquid Courage if fights run long.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -6671,6 +6717,12 @@
        "source": {
         "label": "CaptainRaghu, MCOC Guide Blog",
         "url": "https://www.mcocguideblog.com/2021/06/mcoc-act-7-book-2-chapter-2-easy-path.html"
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Hurt Locker takes half your health if you repeat a Special without a Heavy. Power Shield means all your damage comes from Specials, so Recoil applies often.",
+        "strategy": "Alternate Specials or clear the charge with a Heavy.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -6845,6 +6897,11 @@
        "source": {
         "label": "CaptainRaghu, MCOC Guide Blog",
         "url": "https://www.mcocguideblog.com/2021/06/mcoc-act-7-book-2-chapter-2-easy-path.html"
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Special Connoisseur and Icarus are on this path. Damage relies on Specials, so Recoil applies often.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       }
      ]
@@ -6975,6 +7032,12 @@
        "source": {
         "label": "CaptainRaghu, MCOC Guide Blog",
         "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-3-easy-path.html"
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Hurt Locker, Special Delivery and Power Shield are on this path.",
+        "strategy": "Alternate Specials, clear Hurt Locker with a Heavy, and keep the combo charges topped up.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -7101,6 +7164,12 @@
        "source": {
         "label": "CaptainRaghu, MCOC Guide Blog",
         "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-3-easy-path.html"
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "hazards": "Buffed Up: the defender takes no damage unless you have 3 Buffs. No self-damage node was found on this path.",
+        "strategy": "Count your Suicides Buffs toward the three.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -7224,6 +7293,11 @@
        "source": {
         "label": "CaptainRaghu, MCOC Guide Blog",
         "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-3-easy-path.html"
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "hazards": "Power Shield means your damage comes from Specials, so Recoil applies each time. Acclimation lets Mutants Purify some damaging Debuffs.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -7350,6 +7424,11 @@
        "source": {
         "label": "CaptainRaghu, MCOC Guide Blog",
         "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-3-easy-path.html"
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "hazards": "No confirmed self-damage node was found on this path. Live Wire could not be checked.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -7470,6 +7549,11 @@
        "source": {
         "label": "CaptainRaghu, MCOC Guide Blog",
         "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-3-easy-path.html"
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "hazards": "Technical Suppression affects Tech attackers and does not damage you. No self-damage node was found.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -7652,6 +7736,11 @@
        "source": {
         "label": "CaptainRaghu, MCOC Guide Blog",
         "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-3-easy-path.html"
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "hazards": "Acid Wash favours Poison damage. No self-damage node was found; Toxicant could not be checked.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       }
      ]
@@ -7776,6 +7865,11 @@
        "source": {
         "label": "CaptainRaghu, MCOC Guide Blog",
         "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-4-easy-path.html"
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "hazards": "No confirmed self-damage node was found on this path. Burnout could not be checked.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -7899,6 +7993,11 @@
        "source": {
         "label": "CaptainRaghu, MCOC Guide Blog",
         "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-4-easy-path.html"
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "hazards": "Power Shield means your damage comes from Specials, so Recoil applies each time. No other self-damage node was found.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -8028,6 +8127,11 @@
        "source": {
         "label": "CaptainRaghu, MCOC Guide Blog",
         "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-4-easy-path.html"
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "hazards": "No self-damage node was found on this path.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -8157,6 +8261,12 @@
        "source": {
         "label": "CaptainRaghu, MCOC Guide Blog",
         "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-4-easy-path.html"
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Spite gives the defender fast power gain while you have Buffs, and Power Shield makes you rely on Specials.",
+        "strategy": "Expect frequent defender Specials and be ready to evade them.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -8289,6 +8399,11 @@
        "source": {
         "label": "CaptainRaghu, MCOC Guide Blog",
         "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-4-easy-path.html"
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "hazards": "No self-damage node was found on this path.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -8464,6 +8579,11 @@
        "source": {
         "label": "CaptainRaghu, MCOC Guide Blog",
         "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-4-easy-path.html"
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "hazards": "No self-damage node was found on this path.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       }
      ]
@@ -8750,6 +8870,12 @@
           ]
          }
         ]
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Defective Defense applies Disorient when you Parry, and The Hood boss has Caltrops, which makes you Bleed when you dash back.",
+        "strategy": "Hold block to clear Disorient, and avoid dashing back against The Hood.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -9316,6 +9442,12 @@
           ]
          }
         ]
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Accident Prone cycles Weakness, Disorient, Armor Break and Special Lock onto you. No health drain was found on the path.",
+        "strategy": "Bring a champion that can clear Debuffs.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -9794,6 +9926,12 @@
           ]
          }
         ]
+       },
+       "suicides": {
+        "verdict": "Risky",
+        "hazards": "Caltrops makes you Bleed every time you dash back unless you are Bleed immune.",
+        "strategy": "With a Bleed-immune Mutant this becomes much safer. Without one, do not attempt it on Suicides.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       }
      ]
@@ -10002,6 +10140,12 @@
           ]
          }
         ]
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "The guide notes mention no health drain. Disorient makes Parry less reliable. The full node list for this quest is not recorded.",
+        "strategy": "Rely on intercepts.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -10121,6 +10265,11 @@
           ]
          }
         ]
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "The guide notes mention no health drain. Watch the unblockable windows on Domino. The full node list for this quest is not recorded.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -10242,6 +10391,12 @@
           ]
          }
         ]
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Joe Fixit reflects damage while Weakened, which stacks badly with Recoil.",
+        "strategy": "Avoid triggering Weakness against Joe Fixit, or choose another boss.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -10359,6 +10514,12 @@
           ]
          }
         ]
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Defenders on this lane bring Coldsnap and reflective armor, both of which cost extra health.",
+        "strategy": "Morningstar is widely rated the easiest boss.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -10469,6 +10630,12 @@
           ]
          }
         ]
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "The lane has Coldsnap, Bleed through block and Reverberation hazards.",
+        "strategy": "Evade rather than block, and bring Coldsnap immunity if you can.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -10659,6 +10826,12 @@
           ]
          }
         ]
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Hulk (Bahamet) causes unavoidable Special chip damage.",
+        "strategy": "Bring a champion that Purifies Debuffs and pack health potions.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       }
      ]
@@ -11181,6 +11354,11 @@
           ]
          }
         ]
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "hazards": "No health-draining node is listed for the recommended lane.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -11333,6 +11511,11 @@
           ]
          }
         ]
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "The guide notes mention no health drain. The full node list for this quest is not recorded.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -11545,6 +11728,12 @@
           ]
          }
         ]
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Sentinel Nanites puts Heal Block and Physical Vulnerability on you when defenders use Specials.",
+        "strategy": "Disarm by stunning, and avoid taking Specials.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -11765,6 +11954,12 @@
           ]
          }
         ]
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Defenders gain Fury up close and turn Unblockable on a timer, so block damage adds up.",
+        "strategy": "Bait Specials and use range to pause the timers.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       }
      ],
@@ -11943,6 +12138,12 @@
           ]
          }
         ]
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Weapon capture requires stacking 3 Debuffs, and captured nodes give the defender Berserk abilities.",
+        "strategy": "Staying Unarmed is the safer choice on Suicides.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -12157,6 +12358,12 @@
           ]
          }
         ]
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "hazards": "No health-draining node is listed for the recommended lane. Stacking Fury makes mistakes costly.",
+        "strategy": "Stun-lock where your champion allows it.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -12329,6 +12536,12 @@
           ]
          }
         ]
+       },
+       "suicides": {
+        "verdict": "Risky",
+        "hazards": "Defender charges inflict Degeneration if you do not keep removing them with intercepts.",
+        "strategy": "Only take it with a champion that controls the charges, such as Spider-Ham.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -12501,6 +12714,12 @@
           ]
          }
         ]
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "The lanes need Shock-immune attackers or a non-Parry stun; blocked and Special damage adds up.",
+        "strategy": "Bring Shock immunity on the bottom lane.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -12657,6 +12876,12 @@
           ]
          }
         ]
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "The guide notes mention no health drain. The full node list for this quest is not recorded.",
+        "strategy": "Reach the combo threshold safely, then burst.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -12840,6 +13065,12 @@
           ]
          }
         ]
+       },
+       "suicides": {
+        "verdict": "Risky",
+        "hazards": "Glykhan is a long, punishing fight with Degeneration on reckless Heavies. Immortality and Indestructible tricks trigger an instant KO.",
+        "strategy": "Clear the lane on Suicides if you like, but consider turning it off for the boss.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       }
      ],
@@ -13286,6 +13517,12 @@
           ]
          }
         ]
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Path 1 (Plasmatic Aura, Combat Deja Vu) has effects that could not be checked. Hulk (Ragnarok) boss: Blood in the Water, and Chum the Waters applies Heal Block when you dodge.",
+        "strategy": "Path 2 (Power Shield) has no confirmed self-damage node.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -13731,6 +13968,12 @@
           ]
          }
         ]
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Path 1: Down and Out takes half your health if you knock the defender down with a Heavy and do not fire a Special within 10 seconds.",
+        "strategy": "Paths 2 and 3 have no confirmed health drain.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -14071,6 +14314,12 @@
           ]
          }
         ]
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Path 1: Blood in the Water punishes carrying Debuffs, including Recoil.",
+        "strategy": "Path 2 has no confirmed self-damage node.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -14404,6 +14653,11 @@
           ]
          }
         ]
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "hazards": "Path 1 (True Lies) affects True Strike and similar abilities and does not damage you.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -14728,6 +14982,12 @@
           ]
          }
         ]
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Path 1: Special Burst Lock Down applies Heal Block and Armor Break when the defender uses a Special. Kraven boss: Down and Out can take half your health.",
+        "strategy": "Against Kraven, follow every Heavy knockdown with a Special.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -15119,6 +15379,11 @@
           ]
          }
         ]
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "hazards": "No confirmed self-damage node was found on the three paths.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       }
      ],
@@ -15490,6 +15755,12 @@
        "source": {
         "label": "Krain & Mirtle interactive quest maps",
         "url": "https://krain-mirtle.ru/en/guides/9.2.1"
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Path B: Elemental Abrasion can Shock Tech attackers.",
+        "strategy": "Paths A and C have no confirmed self-damage node; Path C uses Scourge nodes that could not be checked.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -15819,6 +16090,12 @@
        "source": {
         "label": "Krain & Mirtle interactive quest maps",
         "url": "https://krain-mirtle.ru/en/guides/9.2.2"
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Path A: Chitinous Thorns makes you Bleed when you hit while the defender has Armor. Path B: intercepting with a Medium attack can deal you damage.",
+        "strategy": "Path C has no confirmed self-damage node.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -16148,6 +16425,12 @@
        "source": {
         "label": "Krain & Mirtle interactive quest maps",
         "url": "https://krain-mirtle.ru/en/guides/9.2.3"
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Path A: Accident Prone cycles Debuffs onto you.",
+        "strategy": "Paths B and C have no confirmed self-damage node.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -16483,6 +16766,12 @@
        "source": {
         "label": "Krain & Mirtle interactive quest maps",
         "url": "https://krain-mirtle.ru/en/guides/9.2.4"
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Path B: Brute Force drains your health if you go 6 seconds without landing a hit.",
+        "strategy": "Paths A and C have no confirmed self-damage node.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -16818,6 +17107,12 @@
        "source": {
         "label": "Krain & Mirtle interactive quest maps",
         "url": "https://krain-mirtle.ru/en/guides/9.2.5"
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "hazards": "Path C has Brute Force, which drains health if you stop landing hits.",
+        "strategy": "Paths A and B have no confirmed self-damage node.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -17169,6 +17464,12 @@
        "source": {
         "label": "Krain & Mirtle interactive quest maps",
         "url": "https://krain-mirtle.ru/en/guides/9.2.6"
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "hazards": "Path B: Down and Out takes half your health if you Heavy knockdown and do not fire a Special within 10 seconds.",
+        "strategy": "Paths A and C have no confirmed self-damage node.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       }
      ]
@@ -17462,6 +17763,12 @@
        "source": {
         "label": "Krain & Mirtle interactive quest maps",
         "url": "https://krain-mirtle.ru/en/guides/9.3.1"
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Path A: Buffet Over Time nullifies your Buffs and heals the defender. Path B builds Scourge charges into Regeneration.",
+        "strategy": "Several nodes here could not be checked.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -17747,6 +18054,11 @@
        "source": {
         "label": "Krain & Mirtle interactive quest maps",
         "url": "https://krain-mirtle.ru/en/guides/9.3.2"
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "hazards": "No confirmed self-damage node was found. Several nodes here could not be checked.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -18032,6 +18344,11 @@
        "source": {
         "label": "Krain & Mirtle interactive quest maps",
         "url": "https://krain-mirtle.ru/en/guides/9.3.3"
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Path A is built around Bleed, which adds to Suicides damage. Some nodes here could not be checked.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -18317,6 +18634,11 @@
        "source": {
         "label": "Krain & Mirtle interactive quest maps",
         "url": "https://krain-mirtle.ru/en/guides/9.3.4"
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "hazards": "No confirmed self-damage node was found. Several nodes here could not be checked.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -18602,6 +18924,11 @@
        "source": {
         "label": "Krain & Mirtle interactive quest maps",
         "url": "https://krain-mirtle.ru/en/guides/9.3.5"
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "hazards": "No confirmed self-damage node was found. Several nodes here could not be checked.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -18917,6 +19244,12 @@
        "source": {
         "label": "Krain & Mirtle interactive quest maps",
         "url": "https://krain-mirtle.ru/en/guides/9.3.6"
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Path B adds physical bursts and fatigue through Scourge. Dread Emperor Doom is a single fixed boss.",
+        "strategy": "Paths A and C are the safer options.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       }
      ]
@@ -19275,6 +19608,12 @@
        "source": {
         "label": "Krain & Mirtle interactive quest maps",
         "url": "https://krain-mirtle.ru/en/guides/9.4.1"
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Path C (Science gate): Recurring Poison applies a heavy Poison every 7 seconds. Shathra boss gains Indestructible on a timer.",
+        "strategy": "Take Path A or B, or bring Poison immunity for Path C.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -19587,6 +19926,12 @@
        "source": {
         "label": "Krain & Mirtle interactive quest maps",
         "url": "https://krain-mirtle.ru/en/guides/9.4.2"
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Path B: Hurt Locker takes half your health if you repeat a Special without a Heavy. Arnim Zola boss needs 3 Buffs on you; Crossbones boss reverses controls on blocks.",
+        "strategy": "Paths A and C have no confirmed self-damage node.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -19902,6 +20247,12 @@
        "source": {
         "label": "Krain & Mirtle interactive quest maps",
         "url": "https://krain-mirtle.ru/en/guides/9.4.3"
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Path B: Caltrops makes you Bleed when you dash back. Power Shield also appears, including on Apocalypse. Arcade boss: Caustic Temper can Poison you.",
+        "strategy": "Bring Bleed immunity for Path B, or take another path.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -20223,6 +20574,12 @@
        "source": {
         "label": "Krain & Mirtle interactive quest maps",
         "url": "https://krain-mirtle.ru/en/guides/9.4.4"
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Paradox charges have to be managed on every path.",
+        "strategy": "Keep the charge count inside the range in the path tips.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -20538,6 +20895,12 @@
        "source": {
         "label": "Krain & Mirtle interactive quest maps",
         "url": "https://krain-mirtle.ru/en/guides/9.4.5"
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Civil Warrior boss: Close Encounters drains 3% of your health each second while you are far away.",
+        "strategy": "Stay close against Civil Warrior, or choose another boss.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       },
       {
@@ -20840,6 +21203,12 @@
        "source": {
         "label": "Krain & Mirtle interactive quest maps",
         "url": "https://krain-mirtle.ru/en/guides/9.4.6"
+       },
+       "suicides": {
+        "verdict": "Risky",
+        "hazards": "Scourge charges reach punishing levels if not reset, and the Carina boss is a single long fight with no choice of opponent.",
+        "strategy": "Clear the path on Suicides if you like, and consider turning it off for the boss.",
+        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
        }
       }
      ]

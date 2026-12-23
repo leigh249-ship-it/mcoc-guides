@@ -26,7 +26,7 @@ export interface StoryQuest {
   progressionReq?: string; classOrTagGates?: string; keyNotes?: string;
   difficulty?: { score: number; label: string; why?: string };
   standard?: { teams?: string; strategy?: string };
-  suicides?: { verdict?: string; teams?: string; strategy?: string; masteryTweaks?: string; hazards?: string };
+  suicides?: { verdict?: string; teams?: string; strategy?: string; masteryTweaks?: string; hazards?: string; basis?: string };
   pathGuide?: PathGuide;
   source?: { label: string; url: string };
   rewards?: Record<string, string[]>;
