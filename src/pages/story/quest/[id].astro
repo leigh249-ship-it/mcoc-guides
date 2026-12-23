@@ -14,6 +14,7 @@ export async function getStaticPaths() {
       next: all[i + 1]?.chapter.id === e.chapter.id ? all[i + 1].quest : null },
   }));
 }
+import QuestMap from '../../../components/QuestMap.astro';
 const { act, actTitle, chapter, quest, prev, next } = Astro.props;
 const champs = new Set((await getCollection('champions')).map((c) => c.id));
 const slugFor = (b: { championId?: string }) => (b.championId && champs.has(b.championId) ? b.championId : null);
@@ -107,6 +108,8 @@ const typeLabel = questTypeLabel(quest);
         {quest.routes.map((p) => <div class="rounded-lg bg-zinc-900/70 border border-zinc-800 p-4 text-sm space-y-1"><div class="font-medium text-zinc-100">{p.label}</div>{p.classGate && <p class="text-zinc-300">Class gate: {p.classGate}</p>}</div>)}
       </section>
     )}
+
+    <QuestMap id={quest.id} guideDefenders={quest.pathGuide?.paths.flatMap((p) => p.fights.map((f) => f.defender)) ?? []} />
 
     {quest.source && (
       <p class="text-xs text-zinc-500">Node, defender and champion suggestions are based on <a class="underline text-blue-400" href={quest.source.url} target="_blank" rel="noopener">{quest.source.label}</a>, reworded. Game content may have changed since it was written.</p>

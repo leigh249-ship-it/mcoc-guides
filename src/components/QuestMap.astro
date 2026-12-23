@@ -1,0 +1,41 @@
+---
+import data from '../data/questMaps.json';
+const { id, guideDefenders = [] } = Astro.props;
+type Fight = { d: string; n: string[]; boss?: boolean };
+const all = data.quests as unknown as Record<string, { global: string[]; fights: Fight[]; routes: number[][] }>;
+const nodes = data.nodes as Record<string, string>;
+const map = all[id];
+const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+const known = new Set(map?.fights.map((f) => norm(f.d)) ?? []);
+const unmatched = map ? [...new Set((guideDefenders as string[]).filter((d) => !known.has(norm(d))))] : [];
+const used = map ? [...new Set([...map.global, ...map.fights.flatMap((f) => f.n)])].sort() : [];
+const source = `https://www.mcocvault.com/quests/a${id.split('-')[0].padStart(2, '0')}_ch${id.split('-')[1].padStart(2, '0')}_q${id.split('-')[2].padStart(2, '0')}`;
+---
+{map && (
+  <section class="space-y-3">
+    <h2 class="text-xl font-bold border-b border-zinc-800 pb-2">Full map</h2>
+    {unmatched.length > 0 && (
+      <p class="text-sm text-amber-300">The path guide above names defenders that are not in this map ({unmatched.join(', ')}). Where they differ, check the map.</p>
+    )}
+    {map.global.length > 0 && <p class="text-sm text-zinc-300"><span class="text-zinc-500">Active on the whole map:</span> {map.global.join(', ')}</p>}
+    <details class="text-sm">
+      <summary class="cursor-pointer font-semibold text-zinc-200">Routes ({map.routes.length})</summary>
+      <ol class="mt-2 space-y-1 text-zinc-300">
+        {map.routes.map((r, i) => <li><strong class="text-zinc-100">Route {i + 1}:</strong> {r.map((x) => map.fights[x].d).join(' → ')}</li>)}
+      </ol>
+    </details>
+    <details class="text-sm">
+      <summary class="cursor-pointer font-semibold text-zinc-200">Defenders and their nodes ({map.fights.length})</summary>
+      <ul class="mt-2 space-y-1 text-zinc-300">
+        {map.fights.map((f) => <li><strong class="text-zinc-100">{f.d}{f.boss ? ' (boss)' : ''}:</strong> {f.n.length ? f.n.join(', ') : 'global nodes only'}</li>)}
+      </ul>
+    </details>
+    <details class="text-sm">
+      <summary class="cursor-pointer font-semibold text-zinc-200">What each node does ({used.length})</summary>
+      <dl class="mt-2 space-y-2">
+        {used.map((name) => <div><dt class="text-zinc-100 font-semibold">{name}</dt><dd class="text-zinc-400">{nodes[name]}</dd></div>)}
+      </dl>
+    </details>
+    <p class="text-xs text-zinc-500">Map, defender and node data from <a class="underline text-blue-400" href={source} target="_blank" rel="noopener">MCOC Vault</a>. Game content may have changed since it was collected.</p>
+  </section>
+)}
