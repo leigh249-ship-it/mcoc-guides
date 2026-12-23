@@ -5009,7 +5009,25 @@
          "name": "Black Widow (Deadly Origin)",
          "chapterBoss": false,
          "class": "Skill",
-         "coreMechanics": "Skill boss option on 7-1-1."
+         "coreMechanics": "Skill boss option on 7-1-1.",
+         "bossNodes": [
+          {
+           "name": "Bullet Time",
+           "effect": "Any time the Defender is Stunned, they immediately remove the Stun and gain an Evade Charge which grants a 100% Chance to Evade. Each time a Hit is Evaded 1 Evade Charge is removed. If the Attacker avoids a Basic Attack using the Dexterity Mastery, all Evade Charges are removed, and the Defender is Passively Stunned for 1.5 second(s) per Charge removed."
+          },
+          {
+           "name": "Stun Vulnerability",
+           "effect": "While the Defender is Stunned, the Attacker's Attack Rating is increased by 200% when landing an attack."
+          },
+          {
+           "name": "Tenacity - 3",
+           "effect": "When inflicted with a Debuff, this Defender has a 75% chance to Purify the effect after 0.35 seconds."
+          },
+          {
+           "name": "Enhanced Shock",
+           "effect": "Shock effects on the Attacker gain 40% increased potency."
+          }
+         ]
         },
         {
          "name": "Yondu",
@@ -5070,7 +5088,29 @@
            "champion": "Human Torch"
           }
          ],
-         "weakness": "Human Torch (Mystic class advantage + Nova Flame/Incinerate)."
+         "weakness": "Human Torch (Mystic class advantage + Nova Flame/Incinerate).",
+         "bossNodes": [
+          {
+           "name": "Footloose - 3",
+           "effect": "After activating a Special Attack, the Defender gains an Evade Buff granting a 25% chance to Evade incoming attacks, and an Unstoppable Buff for 7 seconds."
+          },
+          {
+           "name": "Coolant Leak",
+           "effect": "Whenever a Robotic Attacker would gain a Bleed Debuff, they instead gain an Incinerate which deals 85% of the Defender's attack as direct damage over 5 seconds."
+          },
+          {
+           "name": "Juke",
+           "effect": "When the Attacker performs a Combo-Ending Attack, they gain a Juke Charge increasing their Attack Rating by +7%. Max stacks: 10. All Charges are removed when performing the same Combo-Ending Attack twice in a row."
+          },
+          {
+           "name": "Prey on the Weak - 4",
+           "effect": "The Defender gains 5% of their Max Power each time a Buff is Nullified or expires off the Attacker. Armor Break Debuffs Nullify Armor Up Buffs."
+          },
+          {
+           "name": "Unblockable Specials",
+           "effect": "The Defender's Special Attacks are Passively Unblockable. This ability is not affected by Ability Accuracy."
+          }
+         ]
         }
        ],
        "difficulty": {
@@ -5232,7 +5272,25 @@
            "why": "Nullifies Venom's Buffs rapidly."
           }
          ],
-         "weakness": "Bleed-immune attackers (Colossus) and Ghost."
+         "weakness": "Bleed-immune attackers (Colossus) and Ghost.",
+         "bossNodes": [
+          {
+           "name": "No Hit-M...ercy (Buff) - 3",
+           "effect": "When the Defender is knocked down they gain a +350% Cruelty Buff for 10 seconds. While the Defender has a Cruelty Buff, they can perform Critical Hits through the Attacker's Block."
+          },
+          {
+           "name": "Chitinous Thorns",
+           "effect": "Each time the Attacker makes contact with the Defender, the Attacker is inflicted with a Bleed Debuff for each Armor Up Buff on the Defender. Each Bleed deals 50% of the Defender's Attack in Direct Damage over 5 second(s)."
+          },
+          {
+           "name": "Cutting Wires",
+           "effect": "Whenever a Robotic Attacker would gain a Bleed Debuff, they instead gain a Shock Debuff dealing 50% of the Defender's Attack Rating as Direct Damage over 5 seconds."
+          },
+          {
+           "name": "Foresight",
+           "effect": "When the Attacker performs an Intercept, their Attack Rating is increased by 200% for 5 seconds."
+          }
+         ]
         },
         {
          "name": "Rhino",
@@ -5365,10 +5423,10 @@
         ]
        },
        "suicides": {
-        "verdict": "Viable with care",
-        "hazards": "Special Delivery starts you with 15 combo charges that drain as you land basic attacks. Green Goblin boss: Cramping drains power and hurts you on each hit while you carry a Weakness.",
-        "strategy": "Launch Specials to reset the charges before they run out.",
-        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
+        "verdict": "Viable",
+        "hazards": "Route 2 in the full map has no health-draining node that we found. Boss hazards: Venom: Chitinous Thorns (Bleeds you on contact while the defender has Armor Ups); Green Goblin: Cramping (damages you on hit while you carry a Weakness).",
+        "strategy": "Take Route 2 and Rhino (Legacy) or another boss with no listed hazard.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
        }
       },
       {
@@ -5395,7 +5453,25 @@
            "champion": "Captain Marvel"
           }
          ],
-         "weakness": "Magneto (#Metal) and Armor Break Cosmic attackers."
+         "weakness": "Magneto (#Metal) and Armor Break Cosmic attackers.",
+         "bossNodes": [
+          {
+           "name": "Hit Me, I Dare You",
+           "effect": "When Struck the Defender gains a Chitin Charge. At 10 all Charges are Removed and the Defender gains an Armor Up Buff increasing Armor by 50% lasting 30 seconds."
+          },
+          {
+           "name": "Spiked Armor",
+           "effect": "When struck by a Critical Hit, the Defender has an 80% chance to gain a 20% Physical Resistance Buff for 5 seconds. When this triggers, the Attacker takes 6% of the Defender's Attack as Physical Damage."
+          },
+          {
+           "name": "Shockingly Brilliant",
+           "effect": "Any champion inflicted with a Shock Debuff lands guaranteed Critical Hits for the duration of the Shock Debuff."
+          },
+          {
+           "name": "Dulled",
+           "effect": "The Attacker's Critical Rating is reduced by 50% for each Buff on them, and for each Debuff on the Defender."
+          }
+         ]
         },
         {
          "name": "Red Hulk",
@@ -5590,7 +5666,21 @@
          "name": "Wolverine (Weapon X)",
          "chapterBoss": false,
          "class": "Mutant",
-         "coreMechanics": "Mutant boss option on 7-1-4."
+         "coreMechanics": "Mutant boss option on 7-1-4.",
+         "bossNodes": [
+          {
+           "name": "Poison Vulnerability",
+           "effect": "While the Defender is Poisoned, the Attacker's Attack Rating is increased by 200% when landing an attack."
+          },
+          {
+           "name": "Enhanced Bleed - 1",
+           "effect": "Bleed Debuffs on the Attacker gain 40% increased potency"
+          },
+          {
+           "name": "Defender Bias (Aggressive)",
+           "effect": "The Defender is more likely to use Heavy Attacks and Dash Attacks."
+          }
+         ]
         }
        ],
        "difficulty": {
@@ -5703,10 +5793,10 @@
         ]
        },
        "suicides": {
-        "verdict": "Viable with care",
-        "hazards": "Color Blind drains your health at the start of the fight for each same-class teammate. Brute Force drains health if you go 6 seconds without landing a hit. Juggernaut boss: Caustic Temper can Poison you when you hit.",
-        "strategy": "Do not stack classes on your team, and never go passive.",
-        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
+        "verdict": "Viable",
+        "hazards": "Route 1 in the full map has no health-draining node that we found. Boss hazards: Juggernaut: Caustic Temper (can Poison you when you hit).",
+        "strategy": "Take Route 1 and Wolverine (Weapon X) or another boss with no listed hazard.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
        }
       },
       {
@@ -5723,7 +5813,29 @@
          "name": "Punishing Angel",
          "chapterBoss": false,
          "class": "Cosmic",
-         "coreMechanics": "Mashup of Angela and Punisher; Dexing Punisher's Special attacks is the primary hazard."
+         "coreMechanics": "Mashup of Angela and Punisher; Dexing Punisher's Special attacks is the primary hazard.",
+         "bossNodes": [
+          {
+           "name": "Mercy",
+           "effect": "Whenever the Attacker avoids a Hit with the Dexterity Mastery, they gain a Mercy Passive. Executing a Well-Timed Block will remove all Mercy Passives from the Attacker and apply them to the Defender, where they will fall off 1 at a time every 1.5 seconds. The Defender reduces damage taken from all sources by 90% unless they have a Mercy Passive. If the Defender has a Mercy Passive, the Attacker gains +80% Attack Rating for their Special Attacks."
+          },
+          {
+           "name": "Mighty Charge - 1",
+           "effect": "When the Defender Dashes forward they Purify all Debuffs and become Debuff Immune until the end of the Dash Attack."
+          },
+          {
+           "name": "Extend",
+           "effect": "The Defender's Buffs and Debuffs inflicted last 150% longer."
+          },
+          {
+           "name": "Power Buildup - 3",
+           "effect": "When the Defender reaches 2 Bars of Power, they gain an indefinite Prowess Buff every 2 second(s) increasing Special Attack Damage by 100%."
+          },
+          {
+           "name": "Power Overflow",
+           "effect": "If this Defender has 10 Prowess Buffs when they activate a Special Attack it becomes Unblockable."
+          }
+         ]
         },
         {
          "name": "Electro Luke",
@@ -5774,7 +5886,41 @@
            "champion": "Doctor Doom"
           }
          ],
-         "weakness": "Evade counters and regen-reversal attackers."
+         "weakness": "Evade counters and regen-reversal attackers.",
+         "bossNodes": [
+          {
+           "name": "Energy Adoption: Lightning - 1",
+           "effect": "The Defender has a 50% chance to inflict the Attacker with Shock each time the Defender is struck or the Attacker blocks an attack. These effects will not trigger while the Defender is suffering from a Poison Debuff. The Defender also takes 100% reduced damage from Shock effects and gains a Regeneration Buff healing 1% of max health per second until the Shock expires."
+          },
+          {
+           "name": "Poison Vulnerability",
+           "effect": "While the Defender is Poisoned, the Attacker's Attack Rating is increased by 200% when landing an attack."
+          },
+          {
+           "name": "Mutual Spectre",
+           "effect": "Both Champions' Regeneration Rate is reduced by 200%."
+          },
+          {
+           "name": "Power Buildup - 3",
+           "effect": "When the Defender reaches 2 Bars of Power, they gain an indefinite Prowess Buff every 2 second(s) increasing Special Attack Damage by 100%."
+          },
+          {
+           "name": "Power Overflow",
+           "effect": "If this Defender has 10 Prowess Buffs when they activate a Special Attack it becomes Unblockable."
+          },
+          {
+           "name": "Star Power",
+           "effect": "6-star Attackers have their Attack Rating permanently increased by +700."
+          },
+          {
+           "name": "Adrenaline Rush",
+           "effect": "The Attacker gains up to 100% Damage Reduction at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Hold the Line",
+           "effect": "The Attacker gains up to +80% Block Proficiency at all times, scaling with their current Adrenaline."
+          }
+         ]
         }
        ],
        "difficulty": {
@@ -5887,10 +6033,10 @@
         ]
        },
        "suicides": {
-        "verdict": "Viable with care",
-        "hazards": "Hurt Locker hits for half your health if you repeat the same Special without clearing the charge with a Heavy. Electro Luke boss: Combo Party punishes losing your combo.",
-        "strategy": "Alternate Specials, or follow with a Heavy.",
-        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
+        "verdict": "Viable",
+        "hazards": "Route 3 in the full map has no health-draining node that we found.",
+        "strategy": "Take Route 3 and Electro Luke or another boss with no listed hazard.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
        }
       },
       {
@@ -5907,7 +6053,29 @@
          "name": "Ice Phoenix",
          "chapterBoss": false,
          "class": "Cosmic",
-         "coreMechanics": "Mashup of Iceman and Phoenix (Coldsnap/Frostbite mechanics)."
+         "coreMechanics": "Mashup of Iceman and Phoenix (Coldsnap/Frostbite mechanics).",
+         "bossNodes": [
+          {
+           "name": "Cold Fusion",
+           "effect": "Whenever a Cold Snap or Frost Bite expires or is purified by either Champion, the Defender gains 33% of a Bar of Power over 6 second(s)."
+          },
+          {
+           "name": "Encroaching Stun - 3",
+           "effect": "Every 20 seconds the Attacker is inflicted with a Stun Debuff for 3 seconds, unless they are performing a Special Attack when the timer expires. While this Stun is active, the Attacker's Armor Rating is doubled."
+          },
+          {
+           "name": "Power Axis 1",
+           "effect": "The Attacker gains +60% Combat Power Rate while below 1 Bar(s) of Power, but suffers -60% Combat Power Rate while above."
+          },
+          {
+           "name": "Power Buildup - 3",
+           "effect": "When the Defender reaches 2 Bars of Power, they gain an indefinite Prowess Buff every 2 second(s) increasing Special Attack Damage by 100%."
+          },
+          {
+           "name": "Power Overflow",
+           "effect": "If this Defender has 10 Prowess Buffs when they activate a Special Attack it becomes Unblockable."
+          }
+         ]
         },
         {
          "name": "Spider-Witch",
@@ -5939,7 +6107,41 @@
            "why": "Poison immune Science counter."
           }
          ],
-         "weakness": "Quake, Human Torch, Ghost, and Captain America (Infinity War) with Skill synergy."
+         "weakness": "Quake, Human Torch, Ghost, and Captain America (Infinity War) with Skill synergy.",
+         "bossNodes": [
+          {
+           "name": "Star Power",
+           "effect": "6-star Attackers have their Attack Rating permanently increased by +700."
+          },
+          {
+           "name": "Adrenaline Rush",
+           "effect": "The Attacker gains up to 100% Damage Reduction at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Hold the Line",
+           "effect": "The Attacker gains up to +80% Block Proficiency at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Backblast",
+           "effect": "The Attacker's Critical Damage is doubled, however if damage from a critical hit exceeds 5% of the Defenders max health or the Attacker lands 4 or more guaranteed crits throughout the fight, the Attacker suffers from an Incinerate Debuff dealing damage equal to their last crit over 5 seconds."
+          },
+          {
+           "name": "Long Distance Relationship (Stagger)",
+           "effect": "For every 2.2 seconds the Attacker is close to the Defender, the Attacker gains an indefinite Stagger Debuff. Every 2 seconds away from the Defender removes one of these Debuffs."
+          },
+          {
+           "name": "Confusing Specials",
+           "effect": "During the Defender's Special Attacks and just after they end, the Attacker is inflicted with a Reversed Controls Passive. Unaffected by Ability Accuracy modification."
+          },
+          {
+           "name": "Power Buildup - 3",
+           "effect": "When the Defender reaches 2 Bars of Power, they gain an indefinite Prowess Buff every 2 second(s) increasing Special Attack Damage by 100%."
+          },
+          {
+           "name": "Power Overflow",
+           "effect": "If this Defender has 10 Prowess Buffs when they activate a Special Attack it becomes Unblockable."
+          }
+         ]
         },
         {
          "name": "Gwenperion",
@@ -5965,7 +6167,29 @@
            "champion": "Ronan"
           }
          ],
-         "weakness": "Heal Block attackers (Warlock, Mysterio, Magneto), Hulkbuster, and Ronan."
+         "weakness": "Heal Block attackers (Warlock, Mysterio, Magneto), Hulkbuster, and Ronan.",
+         "bossNodes": [
+          {
+           "name": "High Energy Diet - 3",
+           "effect": "The Defender has 99% Energy Resistance, and any Hit that deals Energy Damage Regenerates them for what the damage would have been. While the Defender is affected by an Incinerate, Shock, or Coldsnap Debuff, the Defender gains 100% of a Bar of Power every 10 second(s)."
+          },
+          {
+           "name": "Selective Timestream",
+           "effect": "Every 20 second(s) the Defender’s health is instantly restored to Full and any Debuffs on them are removed, this cannot be prevented with Ability Accuracy Reduction. Incinerate and Shock Debuffs prevent this Regeneration."
+          },
+          {
+           "name": "Indomitable",
+           "effect": "The Defender's healing abilities can't be reversed, when this would occur they're instead only prevented from Healing."
+          },
+          {
+           "name": "Power Buildup - 3",
+           "effect": "When the Defender reaches 2 Bars of Power, they gain an indefinite Prowess Buff every 2 second(s) increasing Special Attack Damage by 100%."
+          },
+          {
+           "name": "Power Overflow",
+           "effect": "If this Defender has 10 Prowess Buffs when they activate a Special Attack it becomes Unblockable."
+          }
+         ]
         }
        ],
        "difficulty": {
@@ -6079,8 +6303,9 @@
        },
        "suicides": {
         "verdict": "Viable",
-        "hazards": "Buffet and Eat Crow are on this path; neither was found to damage a Suicides attacker directly. Buffet Nullifies your Buffs and heals the defender.",
-        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
+        "hazards": "Route 3 in the full map has no health-draining node that we found.",
+        "strategy": "Take Route 3 and Ice Phoenix or another boss with no listed hazard.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
        }
       }
      ],
@@ -6105,11 +6330,67 @@
        "bosses": [
         {
          "name": "Magneto",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Adrenaline Rush",
+           "effect": "The Attacker gains up to 100% Damage Reduction at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Hold the Line",
+           "effect": "The Attacker gains up to +80% Block Proficiency at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Star Power",
+           "effect": "6-star Attackers have their Attack Rating permanently increased by +700."
+          },
+          {
+           "name": "Moth to the Flame",
+           "effect": "Gain 1 Fervor charge when landing a Basic Attack. Charges fall off one at a time when the Attacker is far away from the Defender. Each time the Attacker launches a Special Attack up to 10 Fervor charges are removed, each granting Fury, increasing Attack Rating by 10% for 10 seconds. If 0 Fervor charges remain the Attacker is inflicted with a Degeneration Debuff dealing 50% of the Defenders Attack Rating over 10 seconds."
+          },
+          {
+           "name": "Power Buildup - 3",
+           "effect": "When the Defender reaches 2 Bars of Power, they gain an indefinite Prowess Buff every 2 second(s) increasing Special Attack Damage by 100%."
+          },
+          {
+           "name": "Spite",
+           "effect": "While opponents have active Buffs, this champion activates Power Flood out of Spite, granting 18% Power per second."
+          },
+          {
+           "name": "Defender Bias (Aggressive)",
+           "effect": "The Defender is more likely to use Heavy Attacks and Dash Attacks."
+          },
+          {
+           "name": "Unblockable Specials",
+           "effect": "The Defender's Special Attacks are Passively Unblockable. This ability is not affected by Ability Accuracy."
+          }
+         ]
         },
         {
          "name": "Mole Man",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Fight or Flight",
+           "effect": "Every 12 seconds, the Defender gains an Unstoppable Buff for 4 seconds. If the Attacker is far away from the Defender when this triggers, the Attacker gains Unstoppable instead."
+          },
+          {
+           "name": "Bleed Vulnerability",
+           "effect": "While the Defender is Bleeding, the Attacker's Attack Rating is increased by 200% when landing an attack."
+          },
+          {
+           "name": "Foresight",
+           "effect": "When the Attacker performs an Intercept, their Attack Rating is increased by 200% for 5 seconds."
+          },
+          {
+           "name": "Immunity (Incinerate)",
+           "effect": "The Defender is Immune to Incinerate effects."
+          },
+          {
+           "name": "No Hit-M...ercy (Buff) - 3",
+           "effect": "When the Defender is knocked down they gain a +350% Cruelty Buff for 10 seconds. While the Defender has a Cruelty Buff, they can perform Critical Hits through the Attacker's Block."
+          }
+         ]
         },
         {
          "name": "M.O.D.O.K.",
@@ -6132,6 +6413,28 @@
           },
           {
            "champion": "Corvus Glaive (with the Proxima Midnight synergy)"
+          }
+         ],
+         "bossNodes": [
+          {
+           "name": "Stampede",
+           "effect": "Whenever the Defender blocks an attack, they gain an Overrun Charge. Each Overrun Charge increases Attack Rating and Combat Power Rate by 10%. If the Defender's Heavy Attack is ever interrupted, all active Overrun Charges on the Defender are removed and the Attacker gains an Unblockable Passive for 1 seconds for each Overrun removed. This cannot be prevented by Ability Accuracy modification."
+          },
+          {
+           "name": "Defective Defense",
+           "effect": "Blocking attacks has a 100% chance to apply a Disorient Debuff to the Attacker, reducing Block Proficiency and Defensive Ability Accuracy by 25% for 12 second(s). The chance is reduced by 50% flat if the Block was Well-Timed. The Attacker can dash back and hold block for 1.2 second(s) to remove one of these Debuffs."
+          },
+          {
+           "name": "Spectre of Ailment - 2",
+           "effect": "The Attacker's Regeneration Rate is reduced by 50% for each Non-Damaging Debuff on them."
+          },
+          {
+           "name": "Defender Bias (Aggressive)",
+           "effect": "The Defender is more likely to use Heavy Attacks and Dash Attacks."
+          },
+          {
+           "name": "Immunity (Shock)",
+           "effect": "The Defender is Immune to Shock effects."
           }
          ]
         }
@@ -6219,10 +6522,10 @@
         "url": "https://www.mcocguideblog.com/2021/06/mcoc-act-7-book-2-chapter-2-easy-path.html"
        },
        "suicides": {
-        "verdict": "Viable with care",
-        "hazards": "Blood in the Water gives the defender +100% Attack while you carry any Debuff, which includes Recoil.",
-        "strategy": "Keep Specials to a minimum while the defender is healthy enough to punish mistakes, and do not get hit.",
-        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
+        "verdict": "Viable",
+        "hazards": "Route 1 in the full map has no health-draining node that we found.",
+        "strategy": "Take Route 1 and Mole Man or another boss with no listed hazard.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
        }
       },
       {
@@ -6237,7 +6540,37 @@
        "bosses": [
         {
          "name": "Magneto (House of X)",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Adrenaline Rush",
+           "effect": "The Attacker gains up to 100% Damage Reduction at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Hold the Line",
+           "effect": "The Attacker gains up to +80% Block Proficiency at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Star Power",
+           "effect": "6-star Attackers have their Attack Rating permanently increased by +700."
+          },
+          {
+           "name": "While the Iron is Hot",
+           "effect": "Whenever the Defender is struck while their back is against the wall, the Attacker gains an indefinite Prowess Buff increasing their Special Attack damage by 20%. Max 10 stacks. These Prowesses are consumed on Special Attack activation. The Defender's Defensive Combat Power Rate is increased by 5% for each active Prowess on the Attacker up to 50%."
+          },
+          {
+           "name": "Special Connoisseur",
+           "effect": "The Defender takes 90% reduced damage from all sources, except during the Attacker's Special Attacks if they've had a Prowess effect during the Special."
+          },
+          {
+           "name": "Power Buildup - 3",
+           "effect": "When the Defender reaches 2 Bars of Power, they gain an indefinite Prowess Buff every 2 second(s) increasing Special Attack Damage by 100%."
+          },
+          {
+           "name": "Unblockable Specials",
+           "effect": "The Defender's Special Attacks are Passively Unblockable. This ability is not affected by Ability Accuracy."
+          }
+         ]
         },
         {
          "name": "Guardian",
@@ -6261,11 +6594,51 @@
           {
            "champion": "Angela"
           }
+         ],
+         "bossNodes": [
+          {
+           "name": "Power Shield - 3",
+           "effect": "The Attacker's Basic Attacks deal no damage, but the Attacker gains a +400% Attack Rating during Special Attacks."
+          },
+          {
+           "name": "Aggression (Armor Up)",
+           "effect": "Every 2 seconds, the Defender gains an indefinite +50% Armor Up Passive. When they are struck, reset the timer and remove a stack."
+          },
+          {
+           "name": "Do Not Disturb - 2",
+           "effect": "The Defender has 100% increased Ability Accuracy. Each Non-Damaging Debuff reduces potency by 25%."
+          },
+          {
+           "name": "Heavy-Handed",
+           "effect": "The damage of the Defender's Special Attacks 1 and 2 is increased by 130% of their Armor Rating."
+          },
+          {
+           "name": "Stymied Defenses",
+           "effect": "The Attacker cannot Evade or Auto-Block. Additionally, the Defender's attacks ignore Armor and Resistances."
+          }
          ]
         },
         {
          "name": "Tigra",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Wombo Combo",
+           "effect": "Whenever the Defender activates a Special Attack, the Attacker's Combo Meter is consumed and reset to zero. For each Hit in the Combo Meter consumed, the Defender gains a Passive Prowess, increasing Special Attack by 20% for 8 seconds. Max 30. If the Defender is knocked down while these Prowess are active, they are consumed and deal the Defender Direct Damage equal to 10% of the Attacker's Attack per Prowess consumed."
+          },
+          {
+           "name": "Long Distance Relationship (Stagger)",
+           "effect": "For every 2.2 seconds the Attacker is close to the Defender, the Attacker gains an indefinite Stagger Debuff. Every 2 seconds away from the Defender removes one of these Debuffs."
+          },
+          {
+           "name": "Prey on the Weak - 4",
+           "effect": "The Defender gains 5% of their Max Power each time a Buff is Nullified or expires off the Attacker. Armor Break Debuffs Nullify Armor Up Buffs."
+          },
+          {
+           "name": "Heavy Assault",
+           "effect": "Both Champions' Attack is increased by 500% when using a Heavy Attack. While charging a Heavy Attack, this Defender is Unstoppable, unaffected by Ability Accuracy Reduction."
+          }
+         ]
         }
        ],
        "keyNotes": "Easy path node rules — Power Shield: Your basic attacks deal no damage but still build power; Specials deal 400% more. Life Transfer: You lose 2% max health per second but Lifesteal 125% of damage dealt (changed by class relationships). Spectre of Ailment 1: Your Regeneration drops 33% for each non-damaging Debuff on you.",
@@ -6340,9 +6713,9 @@
        },
        "suicides": {
         "verdict": "Viable",
-        "hazards": "Power Shield: your basic attacks deal no damage but your Specials hit far harder. Fewer Specials are needed per fight.",
-        "strategy": "Build power on basics, then finish with big Specials and expect Recoil on each one.",
-        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
+        "hazards": "Route 1 in the full map has no health-draining node that we found.",
+        "strategy": "Take Route 1 and Tigra or another boss with no listed hazard.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
        }
       },
       {
@@ -6357,7 +6730,37 @@
        "bosses": [
         {
          "name": "Hit-Monkey",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Lifecycle - 1",
+           "effect": "The Defender takes no damage from Damaging Debuffs, and has a Knockout Shield that heals them for 10% of their Max Health whenever they would be Knocked Out. If the Shield is not already disabled, knocking down the Defender disables it for 0.5 seconds. Each time this happens, its downtime increases by 0.5 seconds up to 3.5 seconds."
+          },
+          {
+           "name": "No Hit-M...ercy (Buff) - 3",
+           "effect": "When the Defender is knocked down they gain a +350% Cruelty Buff for 10 seconds. While the Defender has a Cruelty Buff, they can perform Critical Hits through the Attacker's Block."
+          },
+          {
+           "name": "Heavy Assault",
+           "effect": "Both Champions' Attack is increased by 500% when using a Heavy Attack. While charging a Heavy Attack, this Defender is Unstoppable, unaffected by Ability Accuracy Reduction."
+          },
+          {
+           "name": "Immunity (Shock)",
+           "effect": "The Defender is Immune to Shock effects."
+          },
+          {
+           "name": "Adrenaline Rush",
+           "effect": "The Attacker gains up to 100% Damage Reduction at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Hold the Line",
+           "effect": "The Attacker gains up to +80% Block Proficiency at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Star Power",
+           "effect": "6-star Attackers have their Attack Rating permanently increased by +700."
+          }
+         ]
         },
         {
          "name": "Venom the Duck",
@@ -6381,11 +6784,39 @@
           {
            "champion": "Corvus Glaive"
           }
+         ],
+         "bossNodes": [
+          {
+           "name": "Critical Eye",
+           "effect": "Whenever the Attacker lands a Critical Hit on the Defender, the Defender gains an Unblockable Charge, making their next Attack Passively Unblockable. Unblockable Charges are consumed whenever the Defender attacks, regardless of whether the Attack hits. Intercepting the Defender removes all active Unblockable Charges, and gives the Attacker a 10 second Passive Precision increasing Critical Rating by 20% per charge removed. These passive effects cannot be prevented by Ability Accuracy modification."
+          },
+          {
+           "name": "Crit Me With Your Best Shot",
+           "effect": "This Defender takes 100% less damage from Hits that are not Critical."
+          },
+          {
+           "name": "Critical Setup",
+           "effect": "When the Attacker performs the same Combo-Ending Attack twice in a row, the attack is a Guaranteed Critical Hit."
+          },
+          {
+           "name": "Defender Bias (Aggressive)",
+           "effect": "The Defender is more likely to use Heavy Attacks and Dash Attacks."
+          }
          ]
         },
         {
          "name": "Punisher 2099",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Surge Protector",
+           "effect": "Whenever the Defender is struck with a Basic Attack, they gain a Surge Charge. If the Defender activates a Special Attack, any Surge Charges on them are consumed and refund 10% of their spent Power per Charge. If the Defender is struck by a Special Attack, any Surge Charges on them are consumed and inflict a burst of Direct Damage to the Defender equal to 25% of the Attacker's Attack per Charge."
+          },
+          {
+           "name": "Power Struggle",
+           "effect": "The Attacker cannot gain Power during the fight through normal means. Each time the Defender reaches a full Bar of Power, the Attacker is granted one as well and whenever the Defender launches a Special Attack, the Attacker loses an equal amount of Power."
+          }
+         ]
         }
        ],
        "keyNotes": "Easy path node rules — Rust and Ruin: Striking the defender can apply a 10-second Armor Break to you (40% chance); five of them become permanent. Repulsive: Each Debuff on you makes you ignore 30% of your damage (max 90%); with Superiority the damage is reflected to the defender at 200% instead. Thorns: Contact attacks take 15% of the defender's Attack back as Physical damage. Enhanced Abilities: Abilities trigger 50% more often. Superiority: Even Footing: Matching the defender's class gives you Superiority.",
@@ -6471,9 +6902,10 @@
         "url": "https://www.mcocguideblog.com/2021/06/mcoc-act-7-book-2-chapter-2-easy-path.html"
        },
        "suicides": {
-        "verdict": "Viable with care",
-        "hazards": "Thorns and Rust and Ruin are on this path. Rust and Ruin stacks Armor Break on you when you strike the defender.",
-        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
+        "verdict": "Viable",
+        "hazards": "Route 1 in the full map has no health-draining node that we found.",
+        "strategy": "Take Route 1 and Hit-Monkey or another boss with no listed hazard.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
        }
       },
       {
@@ -6488,11 +6920,67 @@
        "bosses": [
         {
          "name": "Abomination (Immortal)",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Adrenaline Rush",
+           "effect": "The Attacker gains up to 100% Damage Reduction at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Hold the Line",
+           "effect": "The Attacker gains up to +80% Block Proficiency at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Star Power",
+           "effect": "6-star Attackers have their Attack Rating permanently increased by +700."
+          },
+          {
+           "name": "Meltdown",
+           "effect": "At the start of the fight, the Attacker is afflicted with a Meltdown Timer for 30 second(s). Whenever the owner of the Meltdown Timer activates a Special Attack, the Meltdown Timer is refreshed and applied to their Opponent with -5 second(s). When the Meltdown Timer reaches zero, it deals it's owner a burst of damage equal to 200% of their Attack. It then resets back to 30 second(s) and applies itself to the Attacker."
+          },
+          {
+           "name": "Hurt Locker",
+           "effect": "Using the same type of Special Attack twice in a row gives the Attacker a Delayed Blast charge for 5 seconds which may be removed by landing a Heavy Attack. If the Blast expires, the Attacker takes 50% of their Health as direct damage."
+          },
+          {
+           "name": "Kinetic Transference - 3",
+           "effect": "Blocked attacks cause the Defender to gain 10% Power. If the Blocked attack dealt 0 damage, the amount of Power gained is doubled."
+          },
+          {
+           "name": "Enhanced Special 1",
+           "effect": "Special 1 deals 30% more damage and the first melee hit or instant projectile hit, such as that from a beam or psychic blast, is Unblockable. Projectiles with flight time, such as an arrow or rock, are not Unblockable."
+          },
+          {
+           "name": "Power Removal",
+           "effect": "The first hit of Defender’s Special Attacks removes 100% of the Attacker's Power."
+          }
+         ]
         },
         {
          "name": "Nova",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Burnout",
+           "effect": "Whenever the Defender activates a Special Attack, they gain a Burnout Charge increasing their Special Attack by 10% per Charge. When the Defender has 10 or more Burnout Charges, 10 are removed and the Defender is passively Power Locked for 10 seconds. Whenever the Attacker activates Dexterity for any hit from the Defender's Special Attacks, the Defender gains an additional Burnout Charge."
+          },
+          {
+           "name": "Time to Strike",
+           "effect": "Whenever the Defender would gain Power or Health while under the effects of a Heal Block or Power Lock, they are instead inflicted with a non-stacking Passive Degen dealing 100% of the Attackers Attack over 3 seconds."
+          },
+          {
+           "name": "Supercharge",
+           "effect": "Every 15 second(s) the Defender activates a Power Gain Buff, granting 20% of their maximum Power over 10 second(s)."
+          },
+          {
+           "name": "Fury",
+           "effect": "When Struck, the Defender has a 10% chance to trigger a Fury Buff for 8 seconds, granting +100 Attack."
+          },
+          {
+           "name": "Defender Bias (Aggressive)",
+           "effect": "The Defender is more likely to use Heavy Attacks and Dash Attacks."
+          }
+         ]
         },
         {
          "name": "Man-Thing",
@@ -6512,6 +7000,28 @@
           },
           {
            "champion": "Quake"
+          }
+         ],
+         "bossNodes": [
+          {
+           "name": "High Energy Diet - 3",
+           "effect": "The Defender has 99% Energy Resistance, and any Hit that deals Energy Damage Regenerates them for what the damage would have been. While the Defender is affected by an Incinerate, Shock, or Coldsnap Debuff, the Defender gains 100% of a Bar of Power every 10 second(s)."
+          },
+          {
+           "name": "Power Shield - 3",
+           "effect": "The Attacker's Basic Attacks deal no damage, but the Attacker gains a +400% Attack Rating during Special Attacks."
+          },
+          {
+           "name": "Flare",
+           "effect": "The Attacker gains +300% Attack Rating but takes 100% of their Max Health as Direct Damage over 60 seconds, affected by Class Relationships."
+          },
+          {
+           "name": "Power Reversal",
+           "effect": "Whenever the Attacker activates a Power Gain Buff, it's removed and replaced with a Power Drain Debuff, draining 50% of the Attackers max Power over 5 seconds."
+          },
+          {
+           "name": "Unblockable Specials",
+           "effect": "The Defender's Special Attacks are Passively Unblockable. This ability is not affected by Ability Accuracy."
           }
          ]
         }
@@ -6593,10 +7103,10 @@
         "url": "https://www.mcocguideblog.com/2021/06/mcoc-act-7-book-2-chapter-2-easy-path.html"
        },
        "suicides": {
-        "verdict": "Risky",
-        "hazards": "Flare gives you +300% Attack but takes your whole health bar as damage over 60 seconds, on top of Suicides damage.",
-        "strategy": "Use class advantage, finish fast, and swap champions often. Skip Liquid Courage if fights run long.",
-        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
+        "verdict": "Viable",
+        "hazards": "Route 2 in the full map has no health-draining node that we found. Boss hazards: Abomination (Immortal): Hurt Locker (burst damage if you repeat a Special without a Heavy); Man-Thing: Flare (drains your whole health bar over 60 seconds).",
+        "strategy": "Take Route 2 and Nova or another boss with no listed hazard.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
        }
       },
       {
@@ -6611,11 +7121,51 @@
        "bosses": [
         {
          "name": "Platinumpool",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Adrenaline Rush",
+           "effect": "The Attacker gains up to 100% Damage Reduction at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Hold the Line",
+           "effect": "The Attacker gains up to +80% Block Proficiency at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Star Power",
+           "effect": "6-star Attackers have their Attack Rating permanently increased by +700."
+          },
+          {
+           "name": "Smorgasbord",
+           "effect": "The Defender has a 100% chance to Purify all incoming Debuffs. Whenever the Defender purifies a Debuff, they gain a Snack Charge. Every 30 seconds, if the Defender has less than 10 Snack Charges they gain a Regen Passive restoring 25% of their health over 6 seconds. If the Defender has 10 or more Snack Charges, they gain a Degeneration Passive, removing 10% of their health over 6 seconds."
+          },
+          {
+           "name": "Draw 5 Cards",
+           "effect": "Platinumpool draws 5 Cards at the start of the fight."
+          },
+          {
+           "name": "Juke",
+           "effect": "When the Attacker performs a Combo-Ending Attack, they gain a Juke Charge increasing their Attack Rating by +7%. Max stacks: 10. All Charges are removed when performing the same Combo-Ending Attack twice in a row."
+          }
+         ]
         },
         {
          "name": "Void",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Set Up and Spike",
+           "effect": "Whenever the Defender is knocked down they remove their active Debuffs. If more than 6 Debuffs are removed, they take 500% of the Attacker's Attack as direct damage. Otherwise, the Attacker takes a burst of physical damage equal to 50% of the Defender's Attack."
+          },
+          {
+           "name": "Safeguard",
+           "effect": "Prevents the Defender from losing more than 1% Health from any source while being Struck or Blocking Hits."
+          },
+          {
+           "name": "Force of Will",
+           "effect": "The Defender is Immune to Ability Accuracy reduction Passives and Debuffs."
+          }
+         ]
         },
         {
          "name": "Dragon Man",
@@ -6638,6 +7188,20 @@
           },
           {
            "champion": "Sunspot"
+          }
+         ],
+         "bossNodes": [
+          {
+           "name": "Stunning Reflection (Poison, Incinerate)",
+           "effect": "At the start of the fight, the Defender receives a permanent Stun shield, while this shield is active the Defender can't be stunned. Every time a Stun is attempted, the Attacker is stunned instead for 3 seconds. The shield will go into a cooldown for 8 seconds if the Defender is inflicted with either Poison or Incinerate. While this cooldown is active, the Attacker gains +40% Attack Rating."
+          },
+          {
+           "name": "Empowered Immunity (Power Gain) - 1",
+           "effect": "Whenever the Defender is Immune to a Debuff, they gain 33% of a Bar of Power."
+          },
+          {
+           "name": "Extend",
+           "effect": "The Defender's Buffs and Debuffs inflicted last 150% longer."
           }
          ]
         }
@@ -6719,10 +7283,10 @@
         "url": "https://www.mcocguideblog.com/2021/06/mcoc-act-7-book-2-chapter-2-easy-path.html"
        },
        "suicides": {
-        "verdict": "Viable with care",
-        "hazards": "Hurt Locker takes half your health if you repeat a Special without a Heavy. Power Shield means all your damage comes from Specials, so Recoil applies often.",
-        "strategy": "Alternate Specials or clear the charge with a Heavy.",
-        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
+        "verdict": "Viable",
+        "hazards": "Route 1 in the full map has no health-draining node that we found.",
+        "strategy": "Take Route 1 and Void or another boss with no listed hazard.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
        }
       },
       {
@@ -6819,6 +7383,20 @@
           {
            "champion": "Doctor Doom"
           }
+         ],
+         "bossNodes": [
+          {
+           "name": "Adrenaline Rush",
+           "effect": "The Attacker gains up to 100% Damage Reduction at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Hold the Line",
+           "effect": "The Attacker gains up to +80% Block Proficiency at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Star Power",
+           "effect": "6-star Attackers have their Attack Rating permanently increased by +700."
+          }
          ]
         }
        ],
@@ -6899,9 +7477,10 @@
         "url": "https://www.mcocguideblog.com/2021/06/mcoc-act-7-book-2-chapter-2-easy-path.html"
        },
        "suicides": {
-        "verdict": "Viable with care",
-        "hazards": "Special Connoisseur and Icarus are on this path. Damage relies on Specials, so Recoil applies often.",
-        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
+        "verdict": "Viable",
+        "hazards": "Route 1 in the full map has no health-draining node that we found.",
+        "strategy": "Take Route 1.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
        }
       }
      ]
@@ -6923,7 +7502,45 @@
        "bosses": [
         {
          "name": "Ultron (Classic)",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Paradox Breakdown",
+           "effect": "Paradox are Cross-Fight Abilities, always live on the Attacker, and reduces their Resistance by 3.5% per Charge. At 12+ Paradox, they are all removed, and the Attacker takes 200% of their modified Attack as a burst of damage"
+          },
+          {
+           "name": "Adrenaline Rush",
+           "effect": "The Attacker gains up to 100% Damage Reduction at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Hold the Line",
+           "effect": "The Attacker gains up to +80% Block Proficiency at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Star Power",
+           "effect": "6-star Attackers have their Attack Rating permanently increased by +700."
+          },
+          {
+           "name": "Armored Assault",
+           "effect": "While the Defender has a Armor Up Buff active they gain +65% attack rating and they become Passively Unblockable."
+          },
+          {
+           "name": "Boost Buff (Armor Up) 3",
+           "effect": "The Defender's Armor Up Buffs gain +75% duration and Ability Accuracy. When struck with a Critical Hit, the Defender will remove 1 Armor Up Buff to reduce the damage to 0."
+          },
+          {
+           "name": "Gifted (Ability Accuracy) - 5",
+           "effect": "The Defender's Ability Accuracy is increased by 200%."
+          },
+          {
+           "name": "Mystic Ward - 3",
+           "effect": "The Attacker's Nullify Ability Accuracy is reduced by 95%."
+          },
+          {
+           "name": "Transducer - 1",
+           "effect": "The Attacker's Offensive Combat Power Rate is increased by 60%, but 1.1% of their Max Power is Passively Power Drained every second."
+          }
+         ]
         },
         {
          "name": "Red Goblin",
@@ -6944,11 +7561,47 @@
           {
            "champion": "Black Widow (Claire Voyant)"
           }
+         ],
+         "bossNodes": [
+          {
+           "name": "Burnout",
+           "effect": "Whenever the Defender activates a Special Attack, they gain a Burnout Charge increasing their Special Attack by 10% per Charge. When the Defender has 10 or more Burnout Charges, 10 are removed and the Defender is passively Power Locked for 10 seconds. Whenever the Attacker activates Dexterity for any hit from the Defender's Special Attacks, the Defender gains an additional Burnout Charge."
+          },
+          {
+           "name": "UNLIMITED POWER!",
+           "effect": "For each Debuff the Defender has suffered since the start of the fight, every 10 seconds they activate a permanent Fury Buff increasing their Attack by 25%. If these Fury Buffs are Nullified or removed in any way, the Defender gains 15% of their max Power for each Buff Nullfied."
+          },
+          {
+           "name": "Time to Strike",
+           "effect": "Whenever the Defender would gain Power or Health while under the effects of a Heal Block or Power Lock, they are instead inflicted with a non-stacking Passive Degen dealing 100% of the Attackers Attack over 3 seconds."
+          }
          ]
         },
         {
          "name": "Taskmaster",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Crit Me With Your Best Shot",
+           "effect": "This Defender takes 100% less damage from Hits that are not Critical."
+          },
+          {
+           "name": "Stymied Defenses",
+           "effect": "The Attacker cannot Evade or Auto-Block. Additionally, the Defender's attacks ignore Armor and Resistances."
+          },
+          {
+           "name": "Bob and Weave - 1",
+           "effect": "All of the Defender's Attacks are Guaranteed Critical Hits. This is disabled for 10 second(s) if the Attacker Dodges or Intercepts the Defender. The Defender can land Critical Hits through Block."
+          },
+          {
+           "name": "Unblockable Specials",
+           "effect": "The Defender's Special Attacks are Passively Unblockable. This ability is not affected by Ability Accuracy."
+          },
+          {
+           "name": "Defender Bias (Aggressive)",
+           "effect": "The Defender is more likely to use Heavy Attacks and Dash Attacks."
+          }
+         ]
         }
        ],
        "keyNotes": "Easy path node rules — Special Delivery: You start with 15 charges, losing one per basic hit and resetting on a Special. Run out and you take heavy Degeneration. Matador: You gain power only when the defender fires a Special (one bar each time). Special 1 Bias: The defender favours Special 1. Power Shield: Your basic attacks deal no damage but still build power; Specials deal 400% more. Hurt Locker: Using the same Special twice in a row plants a 5-second Delayed Blast. Land a Heavy to remove it, or lose 50% health. Tip: For the boss, any power-control champion works.",
@@ -7035,9 +7688,9 @@
        },
        "suicides": {
         "verdict": "Viable with care",
-        "hazards": "Hurt Locker, Special Delivery and Power Shield are on this path.",
-        "strategy": "Alternate Specials, clear Hurt Locker with a Heavy, and keep the combo charges topped up.",
-        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
+        "hazards": "Route 1 in the full map has no health-draining node that we found. Active on the whole map: Paradox Breakdown (burst damage if Paradox charges reach 12). Boss hazards: Ultron (Classic): Paradox Breakdown (burst damage if Paradox charges reach 12).",
+        "strategy": "Take Route 1 and Red Goblin or another boss with no listed hazard.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
        }
       },
       {
@@ -7052,7 +7705,45 @@
        "bosses": [
         {
          "name": "Cosmic Ghost Rider",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Paradox Breakdown",
+           "effect": "Paradox are Cross-Fight Abilities, always live on the Attacker, and reduces their Resistance by 3.5% per Charge. At 12+ Paradox, they are all removed, and the Attacker takes 200% of their modified Attack as a burst of damage"
+          },
+          {
+           "name": "Adrenaline Rush",
+           "effect": "The Attacker gains up to 100% Damage Reduction at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Hold the Line",
+           "effect": "The Attacker gains up to +80% Block Proficiency at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Star Power",
+           "effect": "6-star Attackers have their Attack Rating permanently increased by +700."
+          },
+          {
+           "name": "Steady Buildup - Unblockable",
+           "effect": "The Defender has 100% increased Defensive Ability Accuracy. When the Attacker has 3 or more Debuffs, the Defender becomes Unblockable until the Attacker has 0 Debuffs. Whenever the Attacker Purifies a Debuff, they become Unblockable for 7 second(s)."
+          },
+          {
+           "name": "Special Burst Lock Down - 3",
+           "effect": "When the Defender activates a Special Attack, the Attacker is inflicted with a Heal Block and an Armor Break Debuff reducing Armor Rating by 40%, each lasting 15 seconds."
+          },
+          {
+           "name": "Rise to Power - 3",
+           "effect": "When the Defender is knocked down a 4 second timer starts. While active, each time the Defender lands a hit or strikes into the block, they gain 50% of a Bar of Power."
+          },
+          {
+           "name": "Power Bond",
+           "effect": "Attackers Power draining abilities are 90% less effective"
+          },
+          {
+           "name": "Energize - 1",
+           "effect": "The Defender's Combat Power Rate is increased by 50%."
+          }
+         ]
         },
         {
          "name": "Hulk (Immortal)",
@@ -7082,11 +7773,51 @@
           {
            "champion": "Hercules"
           }
+         ],
+         "bossNodes": [
+          {
+           "name": "Do Not Go Gentle - 1",
+           "effect": "The Attacker gains 1 Damage Reflection Charge for every 5 hits in their Combo Meter. When the Defender would be Knocked Out, a Charge is consumed to prevent it and deal damage to the Attacker equal to the Defender's Attack. Intercepting the Defender removes 2 Charges, and striking with the first hit of a Heavy Attack removes 1 Charge."
+          },
+          {
+           "name": "Ebb and Flow - Heavy",
+           "effect": "The Defender has Protection, reducing all incoming damage by 60%. Hitting the Defender with a Heavy Attack removes the Protection and grants the Attacker a Cruelty Passive, increasing Critical Damage Rating by 30% for 12 second(s). When the Cruelty expires, the Protection returns, and all Debuffs on the Defender are Purified."
+          },
+          {
+           "name": "High Energy Diet - 3",
+           "effect": "The Defender has 99% Energy Resistance, and any Hit that deals Energy Damage Regenerates them for what the damage would have been. While the Defender is affected by an Incinerate, Shock, or Coldsnap Debuff, the Defender gains 100% of a Bar of Power every 10 second(s)."
+          },
+          {
+           "name": "Defender Bias (Aggressive)",
+           "effect": "The Defender is more likely to use Heavy Attacks and Dash Attacks."
+          }
          ]
         },
         {
          "name": "Old Man Logan",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Lazarus",
+           "effect": "The Defender begins the fight with 5 Lazarus Charges. When they would be Knocked Out, a Charge is consumed to heal them for 20% Max Health. Every 20 Hits in the Attacker's Combo Meter removes 1 of these Charges. When the Attacker loses Combo, the Defender gains a Revival Charge."
+          },
+          {
+           "name": "Arrogance - 3",
+           "effect": "Every 10 hits in the Attacker's Combo Meter inflicts them with a Falter Passive for 3 seconds. When the Attacker is struck, a Falter is removed."
+          },
+          {
+           "name": "Lionheart",
+           "effect": "Whenever the Defender's healing abilities would be reduced or reversed by a Debuff, they aren't reversed, gain +300% Potency, and the Defender deals 200% of their Attack as Direct Damage to the Attacker over 5 seconds."
+          },
+          {
+           "name": "Bubble Shield - 3",
+           "effect": "Each time the Attacker Blocks an attack, they are inflicted with an indefinite Bubble Shield Passive, reducing their Block Proficiency by 6%. Every 10 stacks makes the Defender's next attack Passively Unblockable."
+          },
+          {
+           "name": "Return Policy - 3",
+           "effect": "Whenever any of the Defenders Buffs are Nullified they gain 60% of a bar of Power. Armor Break Debuffs Nullify Armor Up Buffs."
+          }
+         ]
         }
        ],
        "keyNotes": "Easy path node rules — Buffed Up: The defender takes no damage unless you have at least 3 Buffs (they can be the same type). Prey on the Feeble 2: When your Buffs are nullified, expire or fail, the defender gains +70% Special damage until its next Special. Shake and Bake: Every 10 seconds you gain a Concussion (-20% Ability Accuracy, max 5). Knocking the defender down clears them. Impatience: A Cosmic attacker's failed Buff always becomes a 7-second Fury (+80% Attack).",
@@ -7166,10 +7897,10 @@
         "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-3-easy-path.html"
        },
        "suicides": {
-        "verdict": "Viable",
-        "hazards": "Buffed Up: the defender takes no damage unless you have 3 Buffs. No self-damage node was found on this path.",
-        "strategy": "Count your Suicides Buffs toward the three.",
-        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
+        "verdict": "Viable with care",
+        "hazards": "Route 1 in the full map has no health-draining node that we found. Active on the whole map: Paradox Breakdown (burst damage if Paradox charges reach 12). Boss hazards: Hulk (Immortal): Do Not Go Gentle (can reflect damage when the defender would be knocked out); Cosmic Ghost Rider: Paradox Breakdown (burst damage if Paradox charges reach 12).",
+        "strategy": "Take Route 1 and Old Man Logan or another boss with no listed hazard.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
        }
       },
       {
@@ -7184,11 +7915,67 @@
        "bosses": [
         {
          "name": "Spider-Man (Stark Enhanced)",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Paradox Breakdown",
+           "effect": "Paradox are Cross-Fight Abilities, always live on the Attacker, and reduces their Resistance by 3.5% per Charge. At 12+ Paradox, they are all removed, and the Attacker takes 200% of their modified Attack as a burst of damage"
+          },
+          {
+           "name": "Adrenaline Rush",
+           "effect": "The Attacker gains up to 100% Damage Reduction at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Hold the Line",
+           "effect": "The Attacker gains up to +80% Block Proficiency at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Star Power",
+           "effect": "6-star Attackers have their Attack Rating permanently increased by +700."
+          },
+          {
+           "name": "Aggression (Fury)",
+           "effect": "Every 2 seconds, the Defender gains an indefinite +120% Fury Passive. When they are struck, reset the timer and remove a stack."
+          },
+          {
+           "name": "Mix Master",
+           "effect": "If the Attacker attempts the same Basic Attack twice in a row the Defender has a 100% chance to Evade the second Attack."
+          },
+          {
+           "name": "Be Like Water - 2",
+           "effect": "Whenever the Defender is inflicted with a non-damaging Debuff, they gain an Unblockable Passive for 8 second(s)."
+          },
+          {
+           "name": "Heavy Assault",
+           "effect": "Both Champions' Attack is increased by 500% when using a Heavy Attack. While charging a Heavy Attack, this Defender is Unstoppable, unaffected by Ability Accuracy Reduction."
+          },
+          {
+           "name": "Stymied Defenses",
+           "effect": "The Attacker cannot Evade or Auto-Block. Additionally, the Defender's attacks ignore Armor and Resistances."
+          }
+         ]
         },
         {
          "name": "Spider-Ham",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Steady Buildup - Fury",
+           "effect": "The Defender has 100% increased Defensive Ability Accuracy. When the Attacker has 3 or more Debuffs, the Defender gains a Fury Passive increasing Attack Rating by 150% until the Attacker has 0 Debuffs. Whenever the Attacker Purifies a Debuff, they gain a Fury Passive, increasing Attack Rating by 100% for 10 second(s)."
+          },
+          {
+           "name": "Stung Once, Twice Shy - 3",
+           "effect": "When the Attacker gains a Bar of Power, they are inflicted with a Power Sting Debuff for 6 seconds that deals 100% of the Defender's Attack Rating as damage."
+          },
+          {
+           "name": "The Best Defense... 3",
+           "effect": "The Defender gains +60% Evade and Auto-Block Ability Accuracy. Triggering Evade or Auto-Block grants the Defender 30% of a Bar of Power."
+          },
+          {
+           "name": "Shifting Immunity - Bleed and Poison",
+           "effect": "The Defender starts the fight with Bleed Immunity, which alternates every 10 second(s) with Poison Immunity. When an Immunity triggers, it Purifies any corresponding effects."
+          }
+         ]
         },
         {
          "name": "Spider-Man (Stealth Suit)",
@@ -7208,6 +7995,28 @@
           },
           {
            "champion": "Apocalypse"
+          }
+         ],
+         "bossNodes": [
+          {
+           "name": "No Hit-M...ercy (Buff) - 3",
+           "effect": "When the Defender is knocked down they gain a +350% Cruelty Buff for 10 seconds. While the Defender has a Cruelty Buff, they can perform Critical Hits through the Attacker's Block."
+          },
+          {
+           "name": "Evasive Maneuvers - 3",
+           "effect": "When the Defender is knocked down they gain an Evade charge for 10 seconds. If the Defender is attacked while this charge is active, it is consumed, granting a 100% chance to Passively Evade. The Evade Charge will not be removed if the Defender is struck while Stunned."
+          },
+          {
+           "name": "Foresight",
+           "effect": "When the Attacker performs an Intercept, their Attack Rating is increased by 200% for 5 seconds."
+          },
+          {
+           "name": "Tenacity - 3",
+           "effect": "When inflicted with a Debuff, this Defender has a 75% chance to Purify the effect after 0.35 seconds."
+          },
+          {
+           "name": "True Focus",
+           "effect": "Defender’s attacks ignore Evade and Miss."
           }
          ]
         }
@@ -7295,9 +8104,10 @@
         "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-3-easy-path.html"
        },
        "suicides": {
-        "verdict": "Viable",
-        "hazards": "Power Shield means your damage comes from Specials, so Recoil applies each time. Acclimation lets Mutants Purify some damaging Debuffs.",
-        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
+        "verdict": "Viable with care",
+        "hazards": "Route 1 in the full map has no health-draining node that we found. Active on the whole map: Paradox Breakdown (burst damage if Paradox charges reach 12). Boss hazards: Spider-Man (Stark Enhanced): Paradox Breakdown (burst damage if Paradox charges reach 12).",
+        "strategy": "Take Route 1 and Spider-Man (Stealth Suit) or another boss with no listed hazard.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
        }
       },
       {
@@ -7332,15 +8142,93 @@
           {
            "champion": "Thing"
           }
+         ],
+         "bossNodes": [
+          {
+           "name": "Paradox Breakdown",
+           "effect": "Paradox are Cross-Fight Abilities, always live on the Attacker, and reduces their Resistance by 3.5% per Charge. At 12+ Paradox, they are all removed, and the Attacker takes 200% of their modified Attack as a burst of damage"
+          },
+          {
+           "name": "Adrenaline Rush",
+           "effect": "The Attacker gains up to 100% Damage Reduction at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Hold the Line",
+           "effect": "The Attacker gains up to +80% Block Proficiency at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Star Power",
+           "effect": "6-star Attackers have their Attack Rating permanently increased by +700."
+          },
+          {
+           "name": "Ebb and Flow - Knock Down",
+           "effect": "The Defender has Protection, reducing all incoming damage by 60%. Knocking down the Defender removes the Protection and grants the Attacker a Fury Passive, increasing Attack Rating by 40% for 12 second(s). When the Fury expires, the Protection returns, and all Debuffs on the Defender are Purified."
+          },
+          {
+           "name": "Steady Perseverance - 3",
+           "effect": "When the Defender activates a Special Attack, they gain a Stun Immunity Buff for 8 second(s) plus 2 second(s) for each of the Defender’s unique Buffs. This Buff is paused during the Defender’s Special Attacks."
+          },
+          {
+           "name": "Feats of Power",
+           "effect": "While the Defender is above 1 Bar of Power, they gain a +200% Fury Buff. While above 2 Bars of Power, a +50% Precision Buff. While at 3 Bars of Power, a +50% Cruelty Buff."
+          },
+          {
+           "name": "Ability Power Rate Alteration Immune",
+           "effect": "The Defender is immune to effects that alter Ability Power Rate, including Petrify."
+          }
          ]
         },
         {
          "name": "Doctor Strange",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Ionized Armor - 2",
+           "effect": "When the Defender finishes a Special Attack, they gain an indefinite Armor Up Buff granting +10% Armor."
+          },
+          {
+           "name": "Ironclad",
+           "effect": "When the Defender is Struck, they deal 20% of the damage they took back to the Attacker for each Armor Up Buff the Defender has."
+          },
+          {
+           "name": "Heavy-Handed",
+           "effect": "The damage of the Defender's Special Attacks 1 and 2 is increased by 130% of their Armor Rating."
+          },
+          {
+           "name": "Confusing Specials",
+           "effect": "During the Defender's Special Attacks and just after they end, the Attacker is inflicted with a Reversed Controls Passive. Unaffected by Ability Accuracy modification."
+          },
+          {
+           "name": "Prey on the Weak - 4",
+           "effect": "The Defender gains 5% of their Max Power each time a Buff is Nullified or expires off the Attacker. Armor Break Debuffs Nullify Armor Up Buffs."
+          }
+         ]
         },
         {
          "name": "Sorcerer Supreme",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Steady Buildup - Unblockable",
+           "effect": "The Defender has 100% increased Defensive Ability Accuracy. When the Attacker has 3 or more Debuffs, the Defender becomes Unblockable until the Attacker has 0 Debuffs. Whenever the Attacker Purifies a Debuff, they become Unblockable for 7 second(s)."
+          },
+          {
+           "name": "Spite",
+           "effect": "While opponents have active Buffs, this champion activates Power Flood out of Spite, granting 18% Power per second."
+          },
+          {
+           "name": "Long Distance Relationship (Stagger)",
+           "effect": "For every 2.2 seconds the Attacker is close to the Defender, the Attacker gains an indefinite Stagger Debuff. Every 2 seconds away from the Defender removes one of these Debuffs."
+          },
+          {
+           "name": "Unblockable Specials",
+           "effect": "The Defender's Special Attacks are Passively Unblockable. This ability is not affected by Ability Accuracy."
+          },
+          {
+           "name": "Prey on the Weak - 4",
+           "effect": "The Defender gains 5% of their Max Power each time a Buff is Nullified or expires off the Attacker. Armor Break Debuffs Nullify Armor Up Buffs."
+          }
+         ]
         }
        ],
        "keyNotes": "Easy path node rules — Redoubled Determination 3: Each Debuff gives the defender +65% Attack and +20% Combat Power Rate; Bleed, Poison and Armor Break count twice. Right Back at It 2: Knocking the defender down with a Heavy or Special gives it 6 seconds of Debuff Immunity. Live Wire: Both fighters' strikes have a 20% chance to Shock. Shock Vulnerability: Your attacks get +200% Attack against a Shocked defender. Thunderstruck: Shock deals 25% more, and other damage to the defender is cut by 90%. Tip: For the boss, bring a champion with no Buffs, or one immune to Stagger and Nullify.",
@@ -7426,9 +8314,10 @@
         "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-3-easy-path.html"
        },
        "suicides": {
-        "verdict": "Viable",
-        "hazards": "No confirmed self-damage node was found on this path. Live Wire could not be checked.",
-        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
+        "verdict": "Viable with care",
+        "hazards": "Route 1 in the full map has no health-draining node that we found. Active on the whole map: Paradox Breakdown (burst damage if Paradox charges reach 12). Boss hazards: Symbiote Supreme: Paradox Breakdown (burst damage if Paradox charges reach 12); Doctor Strange (Legacy): Ironclad (reflects damage while the defender has Armor Ups).",
+        "strategy": "Take Route 1 and Sorcerer Supreme or another boss with no listed hazard.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
        }
       },
       {
@@ -7443,11 +8332,67 @@
        "bosses": [
         {
          "name": "Elsa Bloodstone",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Paradox Breakdown",
+           "effect": "Paradox are Cross-Fight Abilities, always live on the Attacker, and reduces their Resistance by 3.5% per Charge. At 12+ Paradox, they are all removed, and the Attacker takes 200% of their modified Attack as a burst of damage"
+          },
+          {
+           "name": "Adrenaline Rush",
+           "effect": "The Attacker gains up to 100% Damage Reduction at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Hold the Line",
+           "effect": "The Attacker gains up to +80% Block Proficiency at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Star Power",
+           "effect": "6-star Attackers have their Attack Rating permanently increased by +700."
+          },
+          {
+           "name": "Persistent Pressure (2)",
+           "effect": "Defenders under the effect of Unstoppable become Stun Immune, this includes Unstoppable effects triggered outside this node. Every 10 second(s) the Defender gains an Unstoppable buff for 5 second(s). The duration of this buff is reduced by 0.5 second(s) for each Prowess Buff or Passive the Attacker has."
+          },
+          {
+           "name": "Buff Synthesis - Fury/Precision",
+           "effect": "Whenever the Attacker activates a Precision Buff while they have a Fury Buff active, both Buffs are consumed and the Attacker instead gains an indefinite Prowess Buff increasing Special Attack by 50%."
+          },
+          {
+           "name": "Evasive Maneuvers - 3",
+           "effect": "When the Defender is knocked down they gain an Evade charge for 10 seconds. If the Defender is attacked while this charge is active, it is consumed, granting a 100% chance to Passively Evade. The Evade Charge will not be removed if the Defender is struck while Stunned."
+          },
+          {
+           "name": "Tenacity - 3",
+           "effect": "When inflicted with a Debuff, this Defender has a 75% chance to Purify the effect after 0.35 seconds."
+          }
+         ]
         },
         {
          "name": "Warlock",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Ebb and Flow - Heavy",
+           "effect": "The Defender has Protection, reducing all incoming damage by 60%. Hitting the Defender with a Heavy Attack removes the Protection and grants the Attacker a Cruelty Passive, increasing Critical Damage Rating by 30% for 12 second(s). When the Cruelty expires, the Protection returns, and all Debuffs on the Defender are Purified."
+          },
+          {
+           "name": "Redlining - 3",
+           "effect": "While the Attacker has more than 33% of their Max Power, their Combat Power Rate is increased by 100%. If the Attacker has more than 75% of their Max Power, they are immediately Power Drained down to zero."
+          },
+          {
+           "name": "Specialist - 2",
+           "effect": "The Attacker's Special Attack 2 deals 50% more damage, but their other Special Attacks deal 50% less damage."
+          },
+          {
+           "name": "Stage Fright - 2",
+           "effect": "After the Attacker uses a Special Attack, a 15 second timer is started. If the Attacker activates another Special while this timer is active they are inflicted with Passive Direct Damage dealing 50% of their current health as direct damage over 4 seconds."
+          },
+          {
+           "name": "Bubble Shield - 1",
+           "effect": "Each time the Attacker Blocks an attack, they are inflicted with an indefinite Bubble Shield Passive, reducing their Block Proficiency by 2%. Every 10 stacks makes the Defender's next attack Passively Unblockable."
+          }
+         ]
         },
         {
          "name": "Cable",
@@ -7470,6 +8415,28 @@
           },
           {
            "champion": "Hercules"
+          }
+         ],
+         "bossNodes": [
+          {
+           "name": "Surge Protector",
+           "effect": "Whenever the Defender is struck with a Basic Attack, they gain a Surge Charge. If the Defender activates a Special Attack, any Surge Charges on them are consumed and refund 10% of their spent Power per Charge. If the Defender is struck by a Special Attack, any Surge Charges on them are consumed and inflict a burst of Direct Damage to the Defender equal to 25% of the Attacker's Attack per Charge."
+          },
+          {
+           "name": "Supercharge",
+           "effect": "Every 15 second(s) the Defender activates a Power Gain Buff, granting 20% of their maximum Power over 10 second(s)."
+          },
+          {
+           "name": "Gifted (Ability Accuracy) - 5",
+           "effect": "The Defender's Ability Accuracy is increased by 200%."
+          },
+          {
+           "name": "Vigorous Assault",
+           "effect": "While the Defender has a Regen Buff active they gain +65% attack rating and their attacks become Unblockable."
+          },
+          {
+           "name": "Defender Bias (Aggressive)",
+           "effect": "The Defender is more likely to use Heavy Attacks and Dash Attacks."
           }
          ]
         }
@@ -7551,9 +8518,10 @@
         "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-3-easy-path.html"
        },
        "suicides": {
-        "verdict": "Viable",
-        "hazards": "Technical Suppression affects Tech attackers and does not damage you. No self-damage node was found.",
-        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
+        "verdict": "Viable with care",
+        "hazards": "Route 1 in the full map has no health-draining node that we found. Active on the whole map: Paradox Breakdown (burst damage if Paradox charges reach 12). Boss hazards: Elsa Bloodstone: Paradox Breakdown (burst damage if Paradox charges reach 12); Warlock: Stage Fright (costs health if you fire two Specials close together).",
+        "strategy": "Take Route 1 and Cable (Legacy) or another boss with no listed hazard.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
        }
       },
       {
@@ -7652,6 +8620,40 @@
           {
            "champion": "Hercules"
           }
+         ],
+         "bossNodes": [
+          {
+           "name": "Adrenaline Rush",
+           "effect": "The Attacker gains up to 100% Damage Reduction at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Hold the Line",
+           "effect": "The Attacker gains up to +80% Block Proficiency at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Star Power",
+           "effect": "6-star Attackers have their Attack Rating permanently increased by +700."
+          },
+          {
+           "name": "Neuro-Kinetic Paradox - Prowess",
+           "effect": "This Modifier is disabled by default and is only enabled if the associated Linked Node is removed. Each Paradox on the Attacker grants them an indefinite Prowess Buff, increasing Special Attack Damage by 10%. The damage reduction from Kang’s Neuro-Kinetic Suit is increased by 150% at all times. If the Attacker is Tech, Mutant, or Mystic, it is decreased by 25% for each Armor, Prowess, or Power Gain effect on them, to a maximum reduction of -200%."
+          },
+          {
+           "name": "Power Looper",
+           "effect": "This Modifier is disabled by default and is only enabled if the associated Linked Node is removed. Power Loop’s duration is decreased by 15%."
+          },
+          {
+           "name": "Charged Up",
+           "effect": "This Modifier is disabled by default and is only enabled if the associated Linked Node is removed. Power Charges on the Attacker grant an additional 25% Attack Rating during Time Collapse, but grant Kang 35% Attack Rating at all times."
+          },
+          {
+           "name": "Neuro-Kinetic Paradox - Fury",
+           "effect": "This Modifier is disabled by default and is only enabled if the associated Linked Node is removed. Each Paradox on the Attacker grants them an indefinite Fury Buff, increasing Attack Rating by 8%. The damage reduction from Kang’s Neuro-Kinetic Suit is increased by 150% at all times. If the Attacker is Cosmic, Skill, or Science, it is decreased by 25% for each Fury or Precision effect on them, to a maximum reduction of -200%."
+          },
+          {
+           "name": "Conquer the Conqueror",
+           "effect": "This Modifier is disabled by default and is only enabled if the associated Linked Node is removed. The Attacker starts the fight with 15 Parry and 17 Dex Charges. Triggering the corresponding Mastery removes one of the charges. If there were no charges remaining to remove, the Attacker is instead Power and Special Locked for 4 second(s). All charges are restored whenever Time Collapse is triggered, and 7 of each are restored when the Power Lock expires."
+          }
          ]
         }
        ],
@@ -7739,8 +8741,9 @@
        },
        "suicides": {
         "verdict": "Viable",
-        "hazards": "Acid Wash favours Poison damage. No self-damage node was found; Toxicant could not be checked.",
-        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
+        "hazards": "Route 1 in the full map has no health-draining node that we found.",
+        "strategy": "Take Route 1.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
        }
       }
      ]
@@ -7785,15 +8788,97 @@
           {
            "champion": "Hulkbuster"
           }
+         ],
+         "bossNodes": [
+          {
+           "name": "Paradox Breakdown",
+           "effect": "Paradox are Cross-Fight Abilities, always live on the Attacker, and reduces their Resistance by 3.5% per Charge. At 12+ Paradox, they are all removed, and the Attacker takes 200% of their modified Attack as a burst of damage"
+          },
+          {
+           "name": "Adrenaline Rush",
+           "effect": "The Attacker gains up to 100% Damage Reduction at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Hold the Line",
+           "effect": "The Attacker gains up to +80% Block Proficiency at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Star Power",
+           "effect": "6-star Attackers have their Attack Rating permanently increased by +700."
+          },
+          {
+           "name": "Thunderstruck - 2",
+           "effect": "Shock Debuffs and Passives deal 10% more damage to the Defender, and they take 90% less damage from all sources unless they are inflicted with a Shock Debuff or Passive."
+          },
+          {
+           "name": "Shock Vulnerability",
+           "effect": "While the Defender is Shocked, the Attacker's Attack Rating is increased by 200% when landing an attack."
+          },
+          {
+           "name": "High Voltage",
+           "effect": "Tech Attackers: Inflicting a Power Drain, Power Burn, Power Lock, Disintegration, or Suppression effect also inflicts a Shock Passive, dealing 5% of Base Attack as Energy Damage over 15 seconds."
+          },
+          {
+           "name": "Composite Construction",
+           "effect": "All Tech Champions in this fight are Immune to Ability Accuracy Modification."
+          },
+          {
+           "name": "Blood in the Water - 1",
+           "effect": "While the Attacker is suffering from a Debuff, the Defender gains a Passive Fury granting +100% Attack Rating lasting until all Debuffs on the Attacker expire."
+          }
          ]
         },
         {
          "name": "Darkhawk",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Special Connoisseur",
+           "effect": "The Defender takes 90% reduced damage from all sources, except during the Attacker's Special Attacks if they've had a Prowess effect during the Special."
+          },
+          {
+           "name": "Buff Synthesis - Fury/Precision",
+           "effect": "Whenever the Attacker activates a Precision Buff while they have a Fury Buff active, both Buffs are consumed and the Attacker instead gains an indefinite Prowess Buff increasing Special Attack by 50%."
+          },
+          {
+           "name": "Subterfuge - Block",
+           "effect": "Each time the Attacker performs a Well-Timed block they gain a Fury Buff, increasing Attack Rating by 5% for 10 seconds. This cannot be prevented by Ability Accuracy Modification."
+          },
+          {
+           "name": "Immunity (Armor Break)",
+           "effect": "The Defender is Immune to Armor Break Debuffs"
+          },
+          {
+           "name": "Defender Bias (Aggressive)",
+           "effect": "The Defender is more likely to use Heavy Attacks and Dash Attacks."
+          }
+         ]
         },
         {
          "name": "Ultron",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "One Armed Bandit",
+           "effect": "Every 8 second(s), the Defender cycles through a dormant Fury, Armor Up, and Power Gain Buff. Whenever the Defender is knocked down, they activate a Buff of the dormant type for 30 second(s). When the Defender gains 3 Fury, Armor Up or Power Gain Buffs, remove all One Armed Bandit Buffs. For each Buff removed this way, deal Direct Damage to the Defender equal to 200% of the Attacker's Attack Rating."
+          },
+          {
+           "name": "Make A Stand - 3",
+           "effect": "The Defender has indefinite Protection, reducing all damage received by 90%. This goes onto cooldown for 15 seconds when knocked down."
+          },
+          {
+           "name": "The Best Defense... 3",
+           "effect": "The Defender gains +60% Evade and Auto-Block Ability Accuracy. Triggering Evade or Auto-Block grants the Defender 30% of a Bar of Power."
+          },
+          {
+           "name": "Immunity (Armor Break)",
+           "effect": "The Defender is Immune to Armor Break Debuffs"
+          },
+          {
+           "name": "Return Policy - 5",
+           "effect": "Whenever any of the Defenders Buffs are Nullified they gain 100% of a bar of Power. Armor Break Debuffs Nullify Armor Up Buffs."
+          }
+         ]
         }
        ],
        "keyNotes": "Easy path node rules — Burnout: Each defender Special adds +10% Special damage; at 10 charges they are spent and it is Power Locked for 10 seconds. Using Dexterity against its Specials adds an extra charge. Time to Strike: If the defender would gain power or health while Heal Blocked or Power Locked, it takes Degeneration instead. Kinetic Transference 3: Your blocked hits give the defender 10% power, doubled if they dealt no damage. Tip: Damage-over-time, Power Control, Heal Block and Nullify champions are the ones to bring.",
@@ -7867,9 +8952,10 @@
         "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-4-easy-path.html"
        },
        "suicides": {
-        "verdict": "Viable",
-        "hazards": "No confirmed self-damage node was found on this path. Burnout could not be checked.",
-        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
+        "verdict": "Viable with care",
+        "hazards": "Route 1 in the full map has no health-draining node that we found. Active on the whole map: Paradox Breakdown (burst damage if Paradox charges reach 12). Boss hazards: Guillotine 2099: Paradox Breakdown (burst damage if Paradox charges reach 12), Blood in the Water (the defender hits much harder while you carry a Debuff).",
+        "strategy": "Take Route 1 and Darkhawk or another boss with no listed hazard.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
        }
       },
       {
@@ -7884,7 +8970,45 @@
        "bosses": [
         {
          "name": "Sabretooth",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Paradox Breakdown",
+           "effect": "Paradox are Cross-Fight Abilities, always live on the Attacker, and reduces their Resistance by 3.5% per Charge. At 12+ Paradox, they are all removed, and the Attacker takes 200% of their modified Attack as a burst of damage"
+          },
+          {
+           "name": "Adrenaline Rush",
+           "effect": "The Attacker gains up to 100% Damage Reduction at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Hold the Line",
+           "effect": "The Attacker gains up to +80% Block Proficiency at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Star Power",
+           "effect": "6-star Attackers have their Attack Rating permanently increased by +700."
+          },
+          {
+           "name": "Adrenochrome",
+           "effect": "When the Defender activates a Special Attack, they gain a Fury Passive increasing Attack Rating by 1,000% for 20 second(s). This Fury starts paused and unpauses after the Special Attack has finished. For every Debuff on the Defender when they activate a Special, the Fury's duration is reduced by 4 second(s) to a minimum of 1. When this Fury expires, the Defender takes a burst of Damage equal to 200% of the Attacker's Attack."
+          },
+          {
+           "name": "Powerful - 1",
+           "effect": "The Defender is Immune to Power Drain, Power Burn, Power Steal, Power Lock, Special Lock, and Enervate effects."
+          },
+          {
+           "name": "Indomitable",
+           "effect": "The Defender's healing abilities can't be reversed, when this would occur they're instead only prevented from Healing."
+          },
+          {
+           "name": "Immunity (Bleed)",
+           "effect": "The Defender is Immune to Bleed effects."
+          },
+          {
+           "name": "Defender Reluctancy (Special 1)",
+           "effect": "The Defender is less likely to activate Special Attack 1."
+          }
+         ]
         },
         {
          "name": "Crossbones",
@@ -7905,11 +9029,55 @@
           {
            "champion": "Doctor Doom"
           }
+         ],
+         "bossNodes": [
+          {
+           "name": "Galvanize",
+           "effect": "Every 15 second(s) the Defender alternates between Charge-Up and Overcharge. While in Charge-Up, hitting into the Defender's Block inflicts a Shock Debuff on the Attacker dealing 200% of their Attack over 6 second(s). While in Overcharge, all of the Defender's attacks are Unblockable, which cannot be prevented by Ability Accuracy modification."
+          },
+          {
+           "name": "Foresight",
+           "effect": "When the Attacker performs an Intercept, their Attack Rating is increased by 200% for 5 seconds."
+          },
+          {
+           "name": "Rust and Ruin",
+           "effect": "When the Defender is struck, 40% chance to inflict Armor Break on the Attacker, reducing their Armor Rating by 25% over 10 seconds. If the Attacker has 5 or more of these Armor Breaks active on them, they are consumed and turned into an indefinite Armor Break Debuff."
+          },
+          {
+           "name": "Live Wire!",
+           "effect": "Both the Attacker and Defender's strikes have a 20% chance to apply a Shock Debuff, dealing 50% of their base Attack as Energy Damage over 10 seconds."
+          },
+          {
+           "name": "From My Cold Dead Hands",
+           "effect": "Each Buff Nullified, Staggered, or Fatesealed off the Defender inflicts burst of 200% Direct Damage to the Attacker. Armor Break Debuffs Nullify Armor Up Buffs."
+          }
          ]
         },
         {
          "name": "Yellowjacket",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Combo Party - 2",
+           "effect": "The Attacker gains an indefinite +500 Cruelty Buff for every 10 hits in their Combo Meter. If their Combo Meter is set to 0 when struck, all Cruelty Buffs are removed, each dealing 40% of the Defender's Attack as a burst of Direct Damage."
+          },
+          {
+           "name": "Encroaching Stun - 3",
+           "effect": "Every 20 seconds the Attacker is inflicted with a Stun Debuff for 3 seconds, unless they are performing a Special Attack when the timer expires. While this Stun is active, the Attacker's Armor Rating is doubled."
+          },
+          {
+           "name": "Flux Dispersal",
+           "effect": "Each time the Defender is Struck they gain a Dispersal Charge, which reduces all Damage taken from Hits by 5%. Being Struck by a Heavy Attack removes all Charges."
+          },
+          {
+           "name": "Heavy Assault",
+           "effect": "Both Champions' Attack is increased by 500% when using a Heavy Attack. While charging a Heavy Attack, this Defender is Unstoppable, unaffected by Ability Accuracy Reduction."
+          },
+          {
+           "name": "Energize - 2",
+           "effect": "The Defender's Combat Power Rate is increased by 100%."
+          }
+         ]
         }
        ],
        "keyNotes": "Easy path node rules — Arcane Zeal: A Mystic attacker filling a power bar gains +80% Special damage for 15 seconds; Nullifying a defender Buff makes these permanent (max 5). Turtling: If you land nothing for 6 seconds the defender gains Armor Up (max 3). Power Shield 2.0: The defender takes 90% less damage except from Specials, which gain +200% Attack per power bar spent. Static Defence 3: Hitting a defender with Armor Up has a 15% chance to Shock you. Armor Break Immunity: The defender cannot be Armor Broken. Tip: With the Magneto (White) and Odin pre-fight, the guide says any champion can take the boss.",
@@ -7995,9 +9163,10 @@
         "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-4-easy-path.html"
        },
        "suicides": {
-        "verdict": "Viable",
-        "hazards": "Power Shield means your damage comes from Specials, so Recoil applies each time. No other self-damage node was found.",
-        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
+        "verdict": "Viable with care",
+        "hazards": "Route 2 in the full map has no health-draining node that we found. Active on the whole map: Paradox Breakdown (burst damage if Paradox charges reach 12). Boss hazards: Crossbones: From My Cold Dead Hands (burst damage when you strip the defender’s Buffs); Sabretooth: Paradox Breakdown (burst damage if Paradox charges reach 12).",
+        "strategy": "Take Route 2 and Yellowjacket or another boss with no listed hazard.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
        }
       },
       {
@@ -8012,7 +9181,45 @@
        "bosses": [
         {
          "name": "King Groot",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Paradox Breakdown",
+           "effect": "Paradox are Cross-Fight Abilities, always live on the Attacker, and reduces their Resistance by 3.5% per Charge. At 12+ Paradox, they are all removed, and the Attacker takes 200% of their modified Attack as a burst of damage"
+          },
+          {
+           "name": "Adrenaline Rush",
+           "effect": "The Attacker gains up to 100% Damage Reduction at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Hold the Line",
+           "effect": "The Attacker gains up to +80% Block Proficiency at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Star Power",
+           "effect": "6-star Attackers have their Attack Rating permanently increased by +700."
+          },
+          {
+           "name": "Apex Predators",
+           "effect": "Every 30 second(s), all Buffs on both Champions are Nullified. The Champion with the most Buffs Nullified this way gains a Fury Passive, increasing Attack Rating by 500% and an Unblockable Passive, both lasting for 10 second(s). When the Fury expires, the timer restarts. In the event of a tie, both Champions gain the Fury and Unblockable Passives."
+          },
+          {
+           "name": "Tough as Nails",
+           "effect": "Every 3 seconds, the Defender gains a permanent Armor Up Buff increasing Armor Rating by 20% per stack. When the Defender is struck, reset the timer for creating an Armor Up Buff. Max stacks 5."
+          },
+          {
+           "name": "Power Buildup - 3",
+           "effect": "When the Defender reaches 2 Bars of Power, they gain an indefinite Prowess Buff every 2 second(s) increasing Special Attack Damage by 100%."
+          },
+          {
+           "name": "Supercharge",
+           "effect": "Every 15 second(s) the Defender activates a Power Gain Buff, granting 20% of their maximum Power over 10 second(s)."
+          },
+          {
+           "name": "Defender Reluctancy (Special 1)",
+           "effect": "The Defender is less likely to activate Special Attack 1."
+          }
+         ]
         },
         {
          "name": "Mangog",
@@ -8039,11 +9246,47 @@
           {
            "champion": "Anti-Venom"
           }
+         ],
+         "bossNodes": [
+          {
+           "name": "Long Distance Relationship (Stagger)",
+           "effect": "For every 2.2 seconds the Attacker is close to the Defender, the Attacker gains an indefinite Stagger Debuff. Every 2 seconds away from the Defender removes one of these Debuffs."
+          },
+          {
+           "name": "Unstoppable Force",
+           "effect": "The Duration of the Attacker's Unstoppable effects are increased by +100%. Additionally, while the Attacker is Unstoppable they gain a Passive Fury granting +140% Attack Rating."
+          },
+          {
+           "name": "Fight or Flight",
+           "effect": "Every 12 seconds, the Defender gains an Unstoppable Buff for 4 seconds. If the Attacker is far away from the Defender when this triggers, the Attacker gains Unstoppable instead."
+          },
+          {
+           "name": "Boost Buff (Unstoppable) 3",
+           "effect": "The Defender's Unstoppable Buffs gain +75% duration and Ability Accuracy. While an Unstoppable Buff is active, the Defender fights more aggressively."
+          },
+          {
+           "name": "Steady Perseverance - 1",
+           "effect": "When the Defender activates a Special Attack, they gain a Stun Immunity Buff for 4 second(s) plus 2 second(s) for each of the Defender’s unique Buffs. This Buff is paused during the Defender’s Special Attacks."
+          }
          ]
         },
         {
          "name": "Purgatory",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Hubris - 3",
+           "effect": "The Defender reduces all incoming damage by 90%, except during their Special Attacks. When they finish a Special Attack, they take a a burst of Direct Damage equal to 350% of the damage they took during their Special Attack."
+          },
+          {
+           "name": "Power to Cower",
+           "effect": "For every hit on the Attacker's Combo Meter, the Defender's Power Gain is increased by 0.5% and their Special Attack Cost is decreased by -0.5%, up to 50% each. When the Attacker uses Special Attack 3, their Combo Meter is reset."
+          },
+          {
+           "name": "Immunity (Shock)",
+           "effect": "The Defender is Immune to Shock effects."
+          }
+         ]
         }
        ],
        "keyNotes": "Easy path node rules — Cosmic Fracture: A Cosmic attacker's Light hits can Armor Break (50%, or 100% on a Critical). Ionized Armor 2: After each Special the defender gains a lasting +10% Armor Up. Divine Barrier 3: Against Mystic attackers the defender is periodically immune to Nullify, Fateseal and Stagger for 10 seconds. Tactical Recycling: Knockdown turns the defender's Armor Breaks into Armor Up; at 6 it spends them to hit you with Direct damage. Powerful: The defender ignores all Power manipulation.",
@@ -8129,9 +9372,10 @@
         "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-4-easy-path.html"
        },
        "suicides": {
-        "verdict": "Viable",
-        "hazards": "No self-damage node was found on this path.",
-        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
+        "verdict": "Viable with care",
+        "hazards": "Route 1 in the full map has no health-draining node that we found. Active on the whole map: Paradox Breakdown (burst damage if Paradox charges reach 12). Boss hazards: King Groot: Paradox Breakdown (burst damage if Paradox charges reach 12).",
+        "strategy": "Take Route 1 and Mangog or another boss with no listed hazard.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
        }
       },
       {
@@ -8169,15 +9413,85 @@
           {
            "champion": "Mister Negative"
           }
+         ],
+         "bossNodes": [
+          {
+           "name": "Paradox Breakdown",
+           "effect": "Paradox are Cross-Fight Abilities, always live on the Attacker, and reduces their Resistance by 3.5% per Charge. At 12+ Paradox, they are all removed, and the Attacker takes 200% of their modified Attack as a burst of damage"
+          },
+          {
+           "name": "Adrenaline Rush",
+           "effect": "The Attacker gains up to 100% Damage Reduction at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Hold the Line",
+           "effect": "The Attacker gains up to +80% Block Proficiency at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Star Power",
+           "effect": "6-star Attackers have their Attack Rating permanently increased by +700."
+          },
+          {
+           "name": "Oscillate - 2",
+           "effect": "Every 15 seconds, the Defender alternates between a +200% Fury Passive that makes them more aggressive, and a +1,335 Armor Up Passive that also increases Critical Resistance by +1,335 and makes them more defensive. These Passives are unaffected by Ability Accuracy modification."
+          },
+          {
+           "name": "No Surrender! - 1",
+           "effect": "For each empty Bar of Power, the Attacker gains a flat 30% Degeneration Resistance, up to 90%. When the Defender is knocked down, all Degeneration effects on the Attacker are removed, each inflicting one on the Defender, dealing 1,000% Direct Damage over 5 seconds."
+          },
+          {
+           "name": "Subterfuge - Block",
+           "effect": "Each time the Attacker performs a Well-Timed block they gain a Fury Buff, increasing Attack Rating by 5% for 10 seconds. This cannot be prevented by Ability Accuracy Modification."
+          },
+          {
+           "name": "Bubble Shield - 3",
+           "effect": "Each time the Attacker Blocks an attack, they are inflicted with an indefinite Bubble Shield Passive, reducing their Block Proficiency by 6%. Every 10 stacks makes the Defender's next attack Passively Unblockable."
+          }
          ]
         },
         {
          "name": "Annihilus",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Odometer",
+           "effect": "The Attacker's Odometer starts at 0 and goes up to 200, increasing as they dash forwards and backwards and resetting each time they are knocked down by a Special. While the Odometer is below or equal to 100, the Defender reduces all damage based on the Odometer's value. While the Odometer is above 100, the Defender becomes Unblockable and the Attacker gains a Fury increasing Attack Rating based on the Odometer's value."
+          },
+          {
+           "name": "Parry Vulnerability",
+           "effect": "Each time the Attacker lands a successful Parry they gain a Fury Buff, increasing Attack Rating by 75% for 15 seconds. Additionally, the Attacker gains +200% Attack Rating while the Defender is Stunned by Parry."
+          },
+          {
+           "name": "Immovable Object - 1",
+           "effect": "Every 5 hits in the attackers Combo Meter creates 1 Steadfast Buff allowing them to block 1 Unblockable hit. Each Steadfast Buff also provides +5% Block Proficiency during the Defenders Special Attacks."
+          },
+          {
+           "name": "Boost Buff (Unstoppable) 2",
+           "effect": "The Defender's Unstoppable Buffs gain +50% duration and Ability Accuracy. While an Unstoppable Buff is active, the Defender fights more aggressively."
+          }
+         ]
         },
         {
          "name": "Super-Skrull",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Bullet Time",
+           "effect": "Any time the Defender is Stunned, they immediately remove the Stun and gain an Evade Charge which grants a 100% Chance to Evade. Each time a Hit is Evaded 1 Evade Charge is removed. If the Attacker avoids a Basic Attack using the Dexterity Mastery, all Evade Charges are removed, and the Defender is Passively Stunned for 1.5 second(s) per Charge removed."
+          },
+          {
+           "name": "Steady Perseverance - 3",
+           "effect": "When the Defender activates a Special Attack, they gain a Stun Immunity Buff for 8 second(s) plus 2 second(s) for each of the Defender’s unique Buffs. This Buff is paused during the Defender’s Special Attacks."
+          },
+          {
+           "name": "Feats of Power",
+           "effect": "While the Defender is above 1 Bar of Power, they gain a +200% Fury Buff. While above 2 Bars of Power, a +50% Precision Buff. While at 3 Bars of Power, a +50% Cruelty Buff."
+          },
+          {
+           "name": "Stun Vulnerability",
+           "effect": "While the Defender is Stunned, the Attacker's Attack Rating is increased by 200% when landing an attack."
+          }
+         ]
         }
        ],
        "keyNotes": "Easy path node rules — Recharge: Blocking builds power for both sides (15% a second for the defender, 10% for you) and normal combat power gain is off. Power Shield: Your basic attacks deal no damage but still build power; Specials deal 400% more. Spite: While you have Buffs the defender gains 18% power a second. Special 2 Bias: The guide notes this defender is less likely to use Special 1. Enhanced Parry: A successful Parry gives you half a bar of power over 5 seconds.",
@@ -8264,9 +9578,9 @@
        },
        "suicides": {
         "verdict": "Viable with care",
-        "hazards": "Spite gives the defender fast power gain while you have Buffs, and Power Shield makes you rely on Specials.",
-        "strategy": "Expect frequent defender Specials and be ready to evade them.",
-        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
+        "hazards": "Route 1 in the full map has no health-draining node that we found. Active on the whole map: Paradox Breakdown (burst damage if Paradox charges reach 12). Boss hazards: Mojo: Paradox Breakdown (burst damage if Paradox charges reach 12).",
+        "strategy": "Take Route 1 and Annihilus or another boss with no listed hazard.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
        }
       },
       {
@@ -8281,7 +9595,25 @@
        "bosses": [
         {
          "name": "Mister Negative",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Playing Favorites",
+           "effect": "At the start of the fight, the Defender chooses 1 type of Basic Attack: Light, Medium or Heavy. Depending on the Basic Attack chosen, the Attacker gains +100% Attack and +100% Ability Accuracy for that Attack and -100% Attack and Ability Accuracy for the remaining two. Whenever either Champion activates a Special Attack, the Defender will choose a new Basic Attack."
+          },
+          {
+           "name": "Energy Adoption: Fire - 1",
+           "effect": "The Defender has a 50% chance to inflict the Attacker with Incinerate each time the Defender is struck or the Attacker blocks an attack. These effects will not trigger while the Defender is suffering from a Bleed Debuff. The Defender also takes 100% reduced damage from Incinerate effects and gains a Regeneration Buff healing 1% of max health per second until the Incinerate expires."
+          },
+          {
+           "name": "Special Burst Lock Down - 3",
+           "effect": "When the Defender activates a Special Attack, the Attacker is inflicted with a Heal Block and an Armor Break Debuff reducing Armor Rating by 40%, each lasting 15 seconds."
+          },
+          {
+           "name": "Picture of Health",
+           "effect": "The Defender is Immune to Regen Rate Modification."
+          }
+         ]
         },
         {
          "name": "Killmonger",
@@ -8311,11 +9643,67 @@
           {
            "champion": "Rogue"
           }
+         ],
+         "bossNodes": [
+          {
+           "name": "Paradox Breakdown",
+           "effect": "Paradox are Cross-Fight Abilities, always live on the Attacker, and reduces their Resistance by 3.5% per Charge. At 12+ Paradox, they are all removed, and the Attacker takes 200% of their modified Attack as a burst of damage"
+          },
+          {
+           "name": "Adrenaline Rush",
+           "effect": "The Attacker gains up to 100% Damage Reduction at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Hold the Line",
+           "effect": "The Attacker gains up to +80% Block Proficiency at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Star Power",
+           "effect": "6-star Attackers have their Attack Rating permanently increased by +700."
+          },
+          {
+           "name": "Extinction Protocol",
+           "effect": "The inevitable extinction protocol grants the Defender up to +200% Attack based on how full the Attacker's Power Bar is. Each time the Defender activates a Special Attack, their Combat Power Rate increases by 15% for the remainder of the fight."
+          },
+          {
+           "name": "Power Shield - 3",
+           "effect": "The Attacker's Basic Attacks deal no damage, but the Attacker gains a +400% Attack Rating during Special Attacks."
+          },
+          {
+           "name": "No Hit-M...ercy (Passive) - 3",
+           "effect": "When the Defender is knocked down they gain a +350% Cruelty Passive for 10 seconds. While the Defender has a Cruelty Passive, they can perform Critical Hits through the Attacker's Block."
+          },
+          {
+           "name": "Enhanced Parry (Armor Break)",
+           "effect": "Whenever the Attacker performs a Parry, the Defender is inflicted with a non-stacking 1,000 Armor Break Debuff for 15 seconds."
+          },
+          {
+           "name": "Redoubled Determination - 3",
+           "effect": "For each Debuff, Defender gains +65% Attack and +20% Combat Power Rate. Bleed, Poison and Armor Break Debuffs count twice for this effect."
+          }
          ]
         },
         {
          "name": "Namor",
-         "chapterBoss": false
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Crisis of Opportunity",
+           "effect": "Every 20 second(s), the Attacker is afflicted with a Degeneration Passive, dealing 100% of the Defender's Attack Rating over 6 second(s). If the timer expires while the Attacker is performing a Special Attack 1 or 2, instead of being Degenerated, they gain a Fury Passive increasing their Attack Rating by 200% for 12 second(s). If the timer expires while the Defender is performing a Special Attack 1 or 2, the Attacker is still Degenerated and the Defender gains the Fury Passive instead."
+          },
+          {
+           "name": "Biohazard",
+           "effect": "When the Defender is struck, there is a 20% chance to inflict the Attacker with a Bleed Debuff. When the Defender Blocks an attack, there is a 50% chance to inflict a Poison Debuff. Each deals 100% of the Defender's Attack as Direct Damage over 7.5 seconds."
+          },
+          {
+           "name": "Powerful From Afar",
+           "effect": "Each time the Attacker leaves striking distance, the Defender gains a Power Gain Buff, granting 4% of Max Power per second. When entering striking distance the Buff is removed."
+          },
+          {
+           "name": "Defender Bias (Aggressive)",
+           "effect": "The Defender is more likely to use Heavy Attacks and Dash Attacks."
+          }
+         ]
         }
        ],
        "keyNotes": "Easy path node rules — Superiority: Even Footing: Matching the defender's class gives you Superiority. Entry Fee: Each Debuff on the defender can be Purified; each of your Buffs cuts that chance by 30%. Head Rush: Every 12th Debuff the defender Purifies Stuns (every 6th with Superiority). Stun Vulnerability: Your attacks get +200% Attack against a Stunned defender. From My Cold Dead Hands: Removing a defender Buff deals a burst of Direct damage to you. Tip: Cosmic and Tech champions are the suggested classes; Odin pairs well with the Heimdall synergy.",
@@ -8401,9 +9789,10 @@
         "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-4-easy-path.html"
        },
        "suicides": {
-        "verdict": "Viable",
-        "hazards": "No self-damage node was found on this path.",
-        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
+        "verdict": "Viable with care",
+        "hazards": "Route 2 in the full map has no health-draining node that we found. Active on the whole map: Paradox Breakdown (burst damage if Paradox charges reach 12). Boss hazards: Killmonger: Paradox Breakdown (burst damage if Paradox charges reach 12); Namor: Crisis of Opportunity (repeated Degeneration on a timer), Biohazard (can Bleed you on hit or block).",
+        "strategy": "Take Route 2 and Mister Negative or another boss with no listed hazard.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
        }
       },
       {
@@ -8507,6 +9896,44 @@
           {
            "champion": "Silver Surfer"
           }
+         ],
+         "bossNodes": [
+          {
+           "name": "Paradox Breakdown",
+           "effect": "Paradox are Cross-Fight Abilities, always live on the Attacker, and reduces their Resistance by 3.5% per Charge. At 12+ Paradox, they are all removed, and the Attacker takes 200% of their modified Attack as a burst of damage"
+          },
+          {
+           "name": "Adrenaline Rush",
+           "effect": "The Attacker gains up to 100% Damage Reduction at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Hold the Line",
+           "effect": "The Attacker gains up to +80% Block Proficiency at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Star Power",
+           "effect": "6-star Attackers have their Attack Rating permanently increased by +700."
+          },
+          {
+           "name": "Slipstream - Fury and Armor Up",
+           "effect": "This Modifier is disabled by default and is only enabled if the associated Linked Node is removed. When Kang is Wounded, the Attacker gains a Fury and Armor Up Buff, each lasting 20 second(s)."
+          },
+          {
+           "name": "Slipstream - Armor Break and Concussion",
+           "effect": "This Modifier is disabled by default and is only enabled if the associated Linked Node is removed. When Kang is Wounded, he is inflicted with an Armor Break and Concussion Debuff, each lasting 20 second(s)."
+          },
+          {
+           "name": "Slipstream - Prowess",
+           "effect": "This Modifier is disabled by default and is only enabled if the associated Linked Node is removed. When Kang is Wounded, the Attacker gains 3 Prowess Buffs, each increasing Special Attack Damage by 10% for 20 second(s)."
+          },
+          {
+           "name": "Slipstream - Bleed",
+           "effect": "This Modifier is disabled by default and is only enabled if the associated Linked Node is removed. When Kang is Wounded, he is inflicted with 3 Bleed Debuffs, each dealing 50% of the Opponent's Attack Rating as Direct Damage over 20 second(s)."
+          },
+          {
+           "name": "Slipstream - Energize",
+           "effect": "This Modifier is disabled by default and is only enabled if the associated Linked Node is removed. When Kang is Wounded, the Attacker gains an Energize Passive, increasing Combat Power Rate by 20% for 20 second(s)."
+          }
          ]
         }
        ],
@@ -8581,9 +10008,10 @@
         "url": "https://www.mcocguideblog.com/2022/04/mcoc-act-7-book-2-chapter-4-easy-path.html"
        },
        "suicides": {
-        "verdict": "Viable",
-        "hazards": "No self-damage node was found on this path.",
-        "basis": "Estimate based on this quest’s node effects and guide notes. It has not been tested in game."
+        "verdict": "Viable with care",
+        "hazards": "Route 1 in the full map has no health-draining node that we found. Active on the whole map: Paradox Breakdown (burst damage if Paradox charges reach 12). Boss hazards: Kang: Paradox Breakdown (burst damage if Paradox charges reach 12).",
+        "strategy": "Take Route 1.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
        }
       }
      ]
