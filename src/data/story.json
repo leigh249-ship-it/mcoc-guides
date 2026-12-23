@@ -21135,7 +21135,7 @@
    "title": "The Epilogue",
    "energyPerTile": 3,
    "progressionUnlock": "Elder (per Kabam V57.1 Release Notes)",
-   "summary": "First chapter of Book 2 Epilogue ('mini Act' conclusion to Acts 8 and 9). Each quest contains either a choice between 1 of 3 bosses with unique gates, or a Chapter boss from a previous Act with additional Nodes. Headline Epilogue exploration reward is a 7-Star Carina Tivan (per Kabam V57.1 Release Notes).",
+   "summary": "Book 2 Epilogue, the conclusion to Acts 8 and 9, in four chapters. Quests are either a choice between bosses or a single boss fight with added nodes.",
    "chapters": [
     {
      "id": "e-1",
@@ -21395,6 +21395,12 @@
           ]
          }
         ]
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "hazards": "No health-draining node found on the boss options.",
+        "strategy": "Hulkbuster is a choice with no listed hazard.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
        }
       },
       {
@@ -21804,6 +21810,12 @@
           ]
          }
         ]
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "hazards": "No health-draining node found on the boss options.",
+        "strategy": "Superior Iron Man is a choice with no listed hazard.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
        }
       },
       {
@@ -21962,6 +21974,976 @@
           ]
          }
         ]
+       },
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Sadistic Tendencies raises the boss’s Attack for each Debuff on you. Unshackled Bahamet has Fire Blasts, and repeating a Special inflicts Incinerate on you. This is a long custom boss fight, and its own abilities go beyond the map nodes.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       }
+      }
+     ]
+    },
+    {
+     "id": "e-2",
+     "chapter": 2,
+     "title": "Broken Lines",
+     "releaseDate": "2026-08-13",
+     "quests": [
+      {
+       "id": "e-2-1",
+       "act": "E",
+       "chapter": 2,
+       "questNumber": 1,
+       "title": "Nomad and Curse",
+       "releaseDate": "2026-08-13",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "bosses": [
+        {
+         "name": "Maestro",
+         "class": "Cosmic",
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Vicious Mockery - 3",
+           "effect": "When the Defender is inflicted with an Atrophy effect, the Attacker gains a non-stacking 50% Vicious Passive for 2 seconds, paused while an Atrophy is active."
+          },
+          {
+           "name": "Glancing Dancing - Prowess (Buff)",
+           "effect": "When the Defender Glances a hit, the Attacker gains an indefinite +10% Prowess Buff. One of these Prowess Buffs are lost when the Attacker is struck, and all are lost when the Attacker finishes a Special Attack."
+          },
+          {
+           "name": "Brace For Impact (Punish Special) - 2",
+           "effect": "The Defender starts the fight with an indefinite Brace Passive. Punishing their Special Attack disables it for 16 seconds, paused during the Attacker's Special and Heavy Attacks. Not affected by Ability Accuracy."
+          },
+          {
+           "name": "Confusing Specials",
+           "effect": "During the Defender's Special Attacks and just after they end, the Attacker is inflicted with a Reversed Controls Passive. Unaffected by Ability Accuracy modification."
+          },
+          {
+           "name": "Psyched - 2",
+           "effect": "When the Attacker finishes a Special Attack, they become Immune to Delirium and Reversed Controls effects for 8 seconds."
+          },
+          {
+           "name": "Enhanced Warning",
+           "effect": "A third Special Attack has been activated and deals 100% increased damage."
+          },
+          {
+           "name": "Free Spirited - 2",
+           "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
+          }
+         ]
+        },
+        {
+         "name": "Captain America (Infinity War)",
+         "class": "Science",
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Adamant Axiom",
+           "effect": "The effects of Quest and Battlegrounds Nodes cannot have their Ability Accuracy modified."
+          },
+          {
+           "name": "Immunity (Stun)",
+           "effect": "The Defender is Immune to Stun effects."
+          },
+          {
+           "name": "Filibuster - 1",
+           "effect": "At the start of the fight and on a Special 3, the Attacker gains a Steady Passive for 6 seconds, refreshed when the Defender is struck."
+          },
+          {
+           "name": "I Reveal My Trap Card! (Special Attacks)",
+           "effect": "For the duration of the Defender's Special Attacks, the Attacker is inflicted with a Passive Root or Reverse Controls, starting with Root and cycling whenever the Defender finishes a Special Attack."
+          },
+          {
+           "name": "Unblockable Specials",
+           "effect": "The Defender's Special Attacks are Passively Unblockable. This ability is not affected by Ability Accuracy."
+          },
+          {
+           "name": "You Are Already Dead (Light Combo Ender) - 2",
+           "effect": "The final hit of the Defender's Special Attacks inflicts an Imminent Death that Knocks Out the Attacker after 6 seconds and cannot be prevented by any means. Performing a Light Combo Ender safely removes Imminent Death."
+          },
+          {
+           "name": "Parry",
+           "effect": "The Defender's Well-Timed Blocks reduce damage by an additional 25%. If contact is made by Basic Attacks, the Attacker is inflicted with a Stun Debuff for 1 second, increased by up to 1 second with Perfect Block Chance."
+          },
+          {
+           "name": "Predictive Guard",
+           "effect": "When the Attacker performs the same Combo-Ending Attack twice in a row, the attack has a 200% chance to be Auto-Blocked."
+          },
+          {
+           "name": "Perfected Auto-Block",
+           "effect": "The Defender's Auto-Blocks are considered Well-Timed Blocks."
+          },
+          {
+           "name": "Enhanced Warning",
+           "effect": "A third Special Attack has been activated and deals 100% increased damage."
+          },
+          {
+           "name": "Free Spirited - 2",
+           "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
+          }
+         ]
+        },
+        {
+         "name": "Black Widow (Claire Voyant)",
+         "class": "Mystic",
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Curse of Death",
+           "effect": "When the Defender reaches 20 Clairvoyance Charges they are immediately removed and replaced with Death Touch, lasting indefinitely. Death Touch is not affected by Ability Accuracy reduction and can only stack 1 time."
+          },
+          {
+           "name": "Riot (Buff)",
+           "effect": "At the start of the fight, and whenever the Defender is struck with the first hit of a Heavy Attack, they gain an indefinite Unblockable Buff. Whenever they are knocked down by a Special Attack, they gain an Unstoppable Buff. Gaining one of these Buffs removes the other one."
+          },
+          {
+           "name": "Debuff to Defend - 3",
+           "effect": "While the Defender is inflicted with 4 or more Debuffs, the Attacker is Immune to Damage Over Time Debuffs."
+          },
+          {
+           "name": "Chum The Waters - 1",
+           "effect": "Whenever the Attacker Dodges an Attack, both Champions are inflicted with a Heal Block Debuff, a Taunt Debuff lowering their Attack Rating by 10%, and a Disorient Debuff reducing their Defensive Ability Accuracy and Block Proficiency by 10%. These Debuffs last for 7 seconds."
+          },
+          {
+           "name": "Hazard Shift - Rupture, Bleed",
+           "effect": "Striking the Defender has a 40% chance to inflict the Attacker with a Rupture Debuff, dealing 30% of the Defender's Attack in Damage over 7 second(s). Every 12 second(s), this is swapped for a chance to inflict Bleed instead."
+          },
+          {
+           "name": "Combat Déjà vu (Placebo) - 3",
+           "effect": "Whenever the Attacker lands the same type of Basic Attack twice in a row, they gain a Placebo Buff for 5 seconds."
+          },
+          {
+           "name": "Boxed In - 1",
+           "effect": "The maximum allowed distance between Champions is reduced by 70%."
+          },
+          {
+           "name": "Enhanced Warning",
+           "effect": "A third Special Attack has been activated and deals 100% increased damage."
+          },
+          {
+           "name": "Free Spirited - 2",
+           "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
+          }
+         ]
+        }
+       ],
+       "suicides": {
+        "verdict": "Viable",
+        "hazards": "Boss hazards: Black Widow (Claire Voyant): Hazard Shift (your hits can put damage Debuffs on you); Captain America (Infinity War): You Are Already Dead (can knock you out outright after a Special connects).",
+        "strategy": "Maestro is a choice with no listed hazard.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       }
+      },
+      {
+       "id": "e-2-2",
+       "act": "E",
+       "chapter": 2,
+       "questNumber": 2,
+       "title": "Horned Destroyer",
+       "releaseDate": "2026-08-13",
+       "energyPerTile": 3,
+       "questType": "returning-chapter-boss",
+       "bosses": [
+        {
+         "name": "Iron Man (Cerastes)",
+         "class": "Tech",
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Carina's Ultimate Challenges: Fallen Child of the Forge",
+           "effect": "If Carina confronts Cerastes, she gains: • +540% Attack Rating, 60% Damage Resistance, and 75% Plasma Resistance. • Carina’s Armor Breaks gain 300% increased duration. • Carina’s Unblockable Buffs are replaced with Undermine Buffs. They’re still treated as Unblockables by the rest of her abilities."
+          },
+          {
+           "name": "Cerastes Unshackled",
+           "effect": "Unshackled Cerastes gains the following: • Odin cannot help you. • Death Immunity effects also prolong Cerastes’s existence. • When he Auto-Blocks an attack, inflict his Special Attack 2 Plasma. • While not suffering from an Armor Break or Damaging effect, repair times are 100% faster. • Triggering an Overcharge Nullifies 1 Buff on the Attacker. • Phase 2: The Attacker is inflicted with an indefinite Fumble Passive. • Phase 3: For the duration of his Special Attacks, inflict either a Fumble or Crush Passive, starting with Fumble and cycling when the Special Attack finishes. • Phase 4: His Health only drains while the Attacker is within striking distance."
+          },
+          {
+           "name": "Power Plateau",
+           "effect": "Class Power Boosts are disabled."
+          }
+         ]
+        }
+       ],
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Unshackled Cerastes inflicts Plasma when it Auto-Blocks, and later phases add Fumble or Crush. This is a long custom boss fight, and its own abilities go beyond the map nodes.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       }
+      },
+      {
+       "id": "e-2-3",
+       "act": "E",
+       "chapter": 2,
+       "questNumber": 3,
+       "title": "Future and Stitch",
+       "releaseDate": "2026-08-13",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "bosses": [
+        {
+         "name": "Cosmic Ghost Rider",
+         "class": "Cosmic",
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Adamant Axiom",
+           "effect": "The effects of Quest and Battlegrounds Nodes cannot have their Ability Accuracy modified."
+          },
+          {
+           "name": "Apex Predators",
+           "effect": "Every 30 second(s), all Buffs on both Champions are Nullified. The Champion with the most Buffs Nullified this way gains a Fury Passive, increasing Attack Rating by 500% and an Unblockable Passive, both lasting for 10 second(s). When the Fury expires, the timer restarts. In the event of a tie, both Champions gain the Fury and Unblockable Passives."
+          },
+          {
+           "name": "Even Punishment",
+           "effect": "Whenever the Attacker Stuns the Defender, 1 Buff is Nullified off of both the Attacker and the Defender."
+          },
+          {
+           "name": "But A Minor Setback - 4",
+           "effect": "The Defender is Armor Break and Nullify Immune. Knocking Down the Defender disables this Immunity for 10 seconds."
+          },
+          {
+           "name": "Now You See Me - 2",
+           "effect": "Every 8 seconds the Attacker is inflicted with a Falter Debuff giving them a 100% chance to Miss for 3 seconds. If the Attacker lands a hit this timer is reset."
+          },
+          {
+           "name": "While They're Down - 1",
+           "effect": "Each time the Attacker is inflicted with a Non-Damaging Debuff, the Defender gains a Fury Buff granting 120% Attack Rating for 6 seconds. This Fury effect does not stack multiple times."
+          },
+          {
+           "name": "Standing Menacingly",
+           "effect": "While the Attacker is not within striking distance, the Defender's Buffs are paused."
+          },
+          {
+           "name": "Inside Out - 3",
+           "effect": "If near the Defender for 4 seconds, the Attacker is Passively Rooted for 4 seconds."
+          },
+          {
+           "name": "Enhanced Warning",
+           "effect": "A third Special Attack has been activated and deals 100% increased damage."
+          },
+          {
+           "name": "Free Spirited - 2",
+           "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
+          }
+         ]
+        },
+        {
+         "name": "Punisher 2099",
+         "class": "Tech",
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Unblockable Specials",
+           "effect": "The Defender's Special Attacks are Passively Unblockable. This ability is not affected by Ability Accuracy."
+          },
+          {
+           "name": "Crit Me Baby One More Time - 1",
+           "effect": "The Defender takes 30% more damage from Critical Hits, but takes 30% less damage from all sources that are not Critical."
+          },
+          {
+           "name": "Arrow To The Knee - 3",
+           "effect": "The Defender starts the fight with 7 indefinite Cruelty Passives, each increasing Critical Damage Rating by 20%. Interrupting the Defender's Heavy Attack transfers 1 Cruelty Passive to the Attacker."
+          },
+          {
+           "name": "Immovable Object - 1",
+           "effect": "Every 5 hits in the attackers Combo Meter creates 1 Steadfast Buff allowing them to block 1 Unblockable hit. Each Steadfast Buff also provides +5% Block Proficiency during the Defenders Special Attacks."
+          },
+          {
+           "name": "Combo Conundrum (Attacker) - 2",
+           "effect": "When the Attacker performs the same Combo-Ending Attack twice in a row, they gain +10 Combo."
+          },
+          {
+           "name": "Hostile Takedown (Combo Lock) - 2",
+           "effect": "When the Defender finishes a Special Attack, a 8 second timer starts if not already active, and it is removed if they are knocked down. If this timer expires naturally, the Attacker is inflicted with a Combo Lock Passive for 6 seconds."
+          },
+          {
+           "name": "Enhanced Warning",
+           "effect": "A third Special Attack has been activated and deals 100% increased damage."
+          },
+          {
+           "name": "Free Spirited - 2",
+           "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
+          }
+         ]
+        },
+        {
+         "name": "Franken-Castle",
+         "class": "Skill",
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Adamant Axiom",
+           "effect": "The effects of Quest and Battlegrounds Nodes cannot have their Ability Accuracy modified."
+          },
+          {
+           "name": "Special Connoisseur",
+           "effect": "The Defender takes 90% reduced damage from all sources, except during the Attacker's Special Attacks if they've had a Prowess effect during the Special."
+          },
+          {
+           "name": "Mutant Mastery",
+           "effect": "Mutant Attackers: When inflicting a Debuff, there is a 40% chance, plus 20% per Debuff on the Defender, to gain a +30% Prowess Buff until the end of the next Special Attack."
+          },
+          {
+           "name": "Persistent Pressure (2)",
+           "effect": "Defenders under the effect of Unstoppable become Stun Immune, this includes Unstoppable effects triggered outside this node. Every 10 second(s) the Defender gains an Unstoppable buff for 5 second(s). The duration of this buff is reduced by 0.5 second(s) for each Prowess Buff or Passive the Attacker has."
+          },
+          {
+           "name": "I Am Root! (Special Attacks)",
+           "effect": "The Attacker is Passively Rooted during the Defender’s Special Attacks."
+          },
+          {
+           "name": "Combo Tango - 1",
+           "effect": "Both Champions start with an indefinite Combo Shield Passive, and gain +2 Combo Meter each time they are struck."
+          },
+          {
+           "name": "Enhanced Warning",
+           "effect": "A third Special Attack has been activated and deals 100% increased damage."
+          },
+          {
+           "name": "Free Spirited - 2",
+           "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
+          }
+         ]
+        }
+       ],
+       "suicides": {
+        "verdict": "Viable",
+        "hazards": "No health-draining node found on the boss options.",
+        "strategy": "Cosmic Ghost Rider is a choice with no listed hazard.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       }
+      },
+      {
+       "id": "e-2-4",
+       "act": "E",
+       "chapter": 2,
+       "questNumber": 4,
+       "title": "Plague Cloud",
+       "releaseDate": "2026-08-13",
+       "energyPerTile": 3,
+       "questType": "returning-chapter-boss",
+       "bosses": [
+        {
+         "name": "Glykhan",
+         "class": "Superior",
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Carina's Ultimate Challenges: Fallen Child of the Condemned",
+           "effect": "If Carina confronts Glykhan, she gains: • +300% Special Damage and 60% Damage Resistance. • While Below 3 Punishments of Banality, Glykhan gains a Steadfast Buff. • Instead of inflicting Armor Breaks and Corrosions, Carina gains matching Prowess Buffs that still scale with her Persistent ISO-8 Shards."
+          },
+          {
+           "name": "Glykhan Unshackled",
+           "effect": "Unshackled Glykhan gains the following: • When the Attacker gains a Death Immunity effect, Glykhan gains his Special Attack 3. • Prowess Passives granted by Divine Punishment last for 14 seconds, expire one at a time, and are refreshed when adding or removing a Divine Punishment. • Never Back Down Passive triggers in Phase 2 as well. • Phase 3: After the first Special Attack hit, inflict a Reversed Controls Passive until just after the end of the attack."
+          },
+          {
+           "name": "Power Plateau",
+           "effect": "Class Power Boosts are disabled."
+          }
+         ]
+        }
+       ],
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Unshackled Glykhan gains Special 3 if you gain a Death Immunity effect, and reverses your controls in phase 3. This is a long custom boss fight, and its own abilities go beyond the map nodes.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       }
+      }
+     ]
+    },
+    {
+     "id": "e-3",
+     "chapter": 3,
+     "title": "Vicious Variances",
+     "releaseDate": "2026-09-16",
+     "quests": [
+      {
+       "id": "e-3-1",
+       "act": "E",
+       "chapter": 3,
+       "questNumber": 1,
+       "title": "Void and Dark",
+       "releaseDate": "2026-09-16",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "bosses": [
+        {
+         "name": "Lady Deathstrike",
+         "class": "Tech",
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Adaptive Power Shield",
+           "effect": "The Defender takes 90% reduced damage from all sources except Special Attacks. While performing a Special Attack the Attacker gains +200% Attack Rating for each bar of Power spent."
+          },
+          {
+           "name": "On The Prowl - 1",
+           "effect": "When the Attacker gains a Bar of Power, they are Special Locked for 1 second."
+          },
+          {
+           "name": "Fancy Footwork",
+           "effect": "Every 15 seconds, all of the Attacker’s Power is removed unless they are performing a Special Attack or Dodging backwards when this timer expires."
+          },
+          {
+           "name": "Hard Knock Life - 2",
+           "effect": "Every time the Attacker performs a successful Well Timed Block, they gain a Passive Disorient, reducing Defensive Ability Accuracy and Block Proficiency by 10% for 15 seconds."
+          },
+          {
+           "name": "Winded - 1",
+           "effect": "Each time the Defender is knocked down, the Defender suffers an Armor Break Debuff, decreasing their Armor Rating by 50 for 3 seconds."
+          },
+          {
+           "name": "Enhanced Warning",
+           "effect": "A third Special Attack has been activated and deals 100% increased damage."
+          },
+          {
+           "name": "Free Spirited - 2",
+           "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
+          }
+         ]
+        },
+        {
+         "name": "Cassandra Nova",
+         "class": "Mutant",
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Always Forward",
+           "effect": "The Defender cannot heal above the amount of Health they started the fight with."
+          },
+          {
+           "name": "Brace For Impact (Interrupt Heavy) - 2",
+           "effect": "The Defender starts the fight with an indefinite Brace Passive. Interrupting their Heavy Attack disables it for 16 seconds, paused during the Attacker's Special and Heavy Attacks. Not affected by Ability Accuracy."
+          },
+          {
+           "name": "Combo Conundrum (Attacker) - 2",
+           "effect": "When the Attacker performs the same Combo-Ending Attack twice in a row, they gain +10 Combo."
+          },
+          {
+           "name": "Rubber Band - 3",
+           "effect": "Whenever the Attacker's Combo Meter reaches 20, or a multiple of 20, the Defender gains a stacking 5 second Unblockable Buff."
+          },
+          {
+           "name": "Defender Bias (Heavy Attack) - 2",
+           "effect": "The Defender is 10% more likely to use Heavy Attacks."
+          },
+          {
+           "name": "Enhanced Warning",
+           "effect": "A third Special Attack has been activated and deals 100% increased damage."
+          },
+          {
+           "name": "Free Spirited - 2",
+           "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
+          }
+         ]
+        },
+        {
+         "name": "Magik",
+         "class": "Mystic",
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Immunity (Power Sting)",
+           "effect": "The Defender is Immune to Power Sting effects."
+          },
+          {
+           "name": "Special Interference",
+           "effect": "If the Attacker uses the same Special Attack as was last used by the Defender they deal 50% less damage and the Defender becomes Passively Stun Immune for 7 seconds."
+          },
+          {
+           "name": "Stable Decay",
+           "effect": "For each empty Bar of Power, the Attacker gains a flat 30% Degeneration Resistance, up to 90%."
+          },
+          {
+           "name": "Buff Toggle (Unstoppable) 1",
+           "effect": "Every 10 seconds, the Defender gains an Unstoppable Buff for 2 seconds."
+          },
+          {
+           "name": "Setting Boundaries (Placebo)",
+           "effect": "For every 2.2 seconds the Attacker is close to the Defender, the Attacker gains a Placebo Buff for 5 seconds."
+          },
+          {
+           "name": "Enhanced Special 1",
+           "effect": "Special 1 deals 30% more damage and the first melee hit or instant projectile hit, such as that from a beam or psychic blast, is Unblockable. Projectiles with flight time, such as an arrow or rock, are not Unblockable."
+          },
+          {
+           "name": "Defender Bias (Special 2)",
+           "effect": "The Defender is more likely to activate Special Attack 2."
+          },
+          {
+           "name": "Enhanced Warning",
+           "effect": "A third Special Attack has been activated and deals 100% increased damage."
+          },
+          {
+           "name": "Free Spirited - 2",
+           "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
+          }
+         ]
+        }
+       ],
+       "suicides": {
+        "verdict": "Viable",
+        "hazards": "No health-draining node found on the boss options.",
+        "strategy": "Lady Deathstrike is a choice with no listed hazard.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       }
+      },
+      {
+       "id": "e-3-2",
+       "act": "E",
+       "chapter": 3,
+       "questNumber": 2,
+       "title": "Forked Branches",
+       "releaseDate": "2026-09-16",
+       "energyPerTile": 3,
+       "questType": "returning-chapter-boss",
+       "bosses": [
+        {
+         "name": "X-23 (Orochi)",
+         "class": "Mutant",
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Carina's Ultimate Challenges: Fallen Child of the Hunt",
+           "effect": "If Carina confronts Orochi, she gains: • +120% Attack Rating and 30% Damage Resistance. • 4 indefinite +5% Armor Up Buffs. • Max Corrosions are increased by +12, and an additional one is inflicted by each hit of each Special Attack."
+          },
+          {
+           "name": "Orochi Unshackled",
+           "effect": "Unshackled Orochi gains 2 extra Phases, with her normal Phase 6 now becoming Phase 8, and the following: • Special Attacks cost 25% less Power. • Phases 1 to 7: When the Attacker performs an attack within striking distance during or immediately after Orochi’s Special Attacks, she loses 25% of a Bar of Power. • Phase 6 - Aspect of Corruption: All of Orochi’s attacks inflict Degeneration Passives, dealing 2% of her Attack as Direct Damage over 4 seconds. These can be inflicted through non-Well-Timed Blocks. • Phase 7 - Aspect of Torment: Every 15 seconds, paused during the Attacker's Special Attacks and Strikers, if the Attacker is within striking distance, they are inflicted with a Degeneration Passive dealing 15% of Orochi's Attack as Direct Damage over 10 seconds. • Phase 8: Starts at and can exceed 2 Bars of Power."
+          },
+          {
+           "name": "Power Plateau",
+           "effect": "Class Power Boosts are disabled."
+          },
+          {
+           "name": "Powerful - 1",
+           "effect": "The Defender is Immune to Power Drain, Power Burn, Power Steal, Power Lock, Special Lock, and Enervate effects."
+          }
+         ]
+        }
+       ],
+       "suicides": {
+        "verdict": "Risky",
+        "hazards": "Unshackled Orochi adds Degeneration in phases 6 and 7, including through normal blocks. This is a long custom boss fight, and its own abilities go beyond the map nodes.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       }
+      },
+      {
+       "id": "e-3-3",
+       "act": "E",
+       "chapter": 3,
+       "questNumber": 3,
+       "title": "Spark and Ravens",
+       "releaseDate": "2026-09-16",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "bosses": [
+        {
+         "name": "The Destroyer",
+         "class": "Mystic",
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Pressing Matters",
+           "effect": "While the Defender is Unstoppable, they are Stun Immune."
+          },
+          {
+           "name": "Mess With The Bull...",
+           "effect": "Interrupting the Defender's Heavy Attack makes them Angry for 6 seconds. Angry Opponents are more aggressive, Passively Unblockable, and have their Defensive Combat Power Rate reduced by 20%."
+          },
+          {
+           "name": "...You Get The Horns!",
+           "effect": "Whenever the Defender is Intercepted or their Heavy Attack is Interrupted, they gain an indefinite Fury Passive increasing Attack Rating by 50% of their Base Attack. Upon gaining 5 Fury Passives this way, they are all removed and the Attacker gains a Fury Passive increasing Attack Rating by 200% of their Base Attack for 10 seconds."
+          },
+          {
+           "name": "Halt. Stop! Wait!",
+           "effect": "When the Defender's Special Attack are Punished, they are inflicted with a Halt Debuff for 3 seconds per level of the Special Attack."
+          },
+          {
+           "name": "Dig Dig Dig - 1",
+           "effect": "Every 16 seconds, the Defender gains an Undermine Buff for 8 seconds. If the Attacker is out of striking range when this triggers, the Attacker gains Undermine instead."
+          },
+          {
+           "name": "Null Dex",
+           "effect": "The Attacker does not gain a Precision Buff when using the Dexterity Mastery."
+          },
+          {
+           "name": "Defender Bias (Special 2)",
+           "effect": "The Defender is more likely to activate Special Attack 2."
+          },
+          {
+           "name": "Enhanced Warning",
+           "effect": "A third Special Attack has been activated and deals 100% increased damage."
+          },
+          {
+           "name": "Free Spirited - 2",
+           "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
+          }
+         ]
+        },
+        {
+         "name": "Thor (Ragnarok)",
+         "class": "Skill",
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Daunting Power Shield - 2",
+           "effect": "The Defender takes 90% reduced damage from all sources, except during the Attacker's Special Attacks. During the Attacker's Specials, the Defender is inflicted with a 200% Daunted Passive per level of the Special Attack."
+          },
+          {
+           "name": "Shocking Force (Debuff) - 1",
+           "effect": "If the Attacker hasn't landed a hit in 4 seconds they are inflicted with an indefinite Shock Debuff that deals 2% of their Max Health as Energy Damage every second. Striking the Defender removes this Shock and resets the timer."
+          },
+          {
+           "name": "Do Unto Others (Evade)",
+           "effect": "Whenever the Attacker Evades an attack, causes Evade to fail due to Ability Accuracy, or prevents an Evade, they gain a non-stacking 20% Uncanny Passive for 6 seconds. Cooldown: 10 seconds."
+          },
+          {
+           "name": "Predictive Evasion",
+           "effect": "When the Attacker performs the same Combo-Ending Attack twice in a row, the Defender has a 100% chance to Purify all Stun Debuffs and Evade the attack."
+          },
+          {
+           "name": "Special Combo Quest - 2",
+           "effect": "When the Defender activates a Special Attack, they gain +20 Combo. When the Defender's Special Attack is Punished, they lose -30 Combo."
+          },
+          {
+           "name": "Boxed In - 2",
+           "effect": "The maximum allowed distance between Champions is reduced by 50%."
+          },
+          {
+           "name": "Enhanced Warning",
+           "effect": "A third Special Attack has been activated and deals 100% increased damage."
+          },
+          {
+           "name": "Free Spirited - 2",
+           "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
+          }
+         ]
+        },
+        {
+         "name": "Odin",
+         "class": "Cosmic",
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Assault Battery - 1",
+           "effect": "At the start of the fight the Defender takes no damage from any source and instead stores it in a Damage Battery. Whenever the Defender is knocked down by a Special Attack, the Battery is emptied and the Defender immediately takes 200% of the damage stored. Whenever the Attacker is knocked down, the Battery is emptied and the Attacker takes 100% of the damage stored."
+          },
+          {
+           "name": "You Fell For My Trap! (Special Attacks)",
+           "effect": "For the duration of the Defender's Special Attacks, the Attacker is inflicted with either a Crush or Fumble Passive, starting with Crush and cycling when the Defender finishes a Special Attack."
+          },
+          {
+           "name": "I Am Root! (Special Attacks)",
+           "effect": "The Attacker is Passively Rooted during the Defender’s Special Attacks."
+          },
+          {
+           "name": "Obstinate Charge - 2",
+           "effect": "While the Defender is Dashing forwards and during their first Light or Medium Attack in a combo, they are Immune to Stun Debuffs. When the Attacker performs a Well-Timed Block, this Immunity goes on cooldown for 8 seconds."
+          },
+          {
+           "name": "Pumping Iron",
+           "effect": "This Defender takes 60% less damage while the Attacker has no Buffs applied to them. For each Buff the Attacker has active, this damage reduction is decreased by 20% until it reaches 0%. These Buffs can be of the same type."
+          },
+          {
+           "name": "Resist and Defy - 2",
+           "effect": "When the Attacker performs a Combo-Ending Attack, they alternate between a dormant Physical, Energy, or Critical Resistance icon. The Attacker's Well-Timed Blocks grant them a matching Buff with +800 potency for 14 seconds."
+          },
+          {
+           "name": "Overwhelming Odds - 1",
+           "effect": "This Defender gains +10% Attack for each Buff on the them."
+          },
+          {
+           "name": "Enhanced Warning",
+           "effect": "A third Special Attack has been activated and deals 100% increased damage."
+          },
+          {
+           "name": "Free Spirited - 2",
+           "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
+          }
+         ]
+        }
+       ],
+       "suicides": {
+        "verdict": "Viable",
+        "hazards": "Boss hazards: Thor (Ragnarok): Shocking Force (Shocks you if you stop landing hits).",
+        "strategy": "The Destroyer is a choice with no listed hazard.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       }
+      },
+      {
+       "id": "e-3-4",
+       "act": "E",
+       "chapter": 3,
+       "questNumber": 4,
+       "title": "Coiled Storm",
+       "releaseDate": "2026-09-16",
+       "energyPerTile": 3,
+       "questType": "returning-chapter-boss",
+       "bosses": [
+        {
+         "name": "Jane Foster (Lotan)",
+         "class": "Mystic",
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Carina's Ultimate Challenges: Fallen Child of the Storm",
+           "effect": "If Carina confronts Lotan, she gains: • +260% Attack Rating, 50% Damage Resistance and Immunity to Power Steal. • Due to the Chronoserpent’s past influence on Carina, she is able to protect her Power Gain and Unblockable Buffs from Banishment. • Instead of inflicting Armor Breaks and Corrosions, Carina inflicts 5% Weakness and 5% Petrify Debuffs, respectively, that still scale with her Persistent ISO-8 Shards."
+          },
+          {
+           "name": "Lotan Unshackled",
+           "effect": "Unshackled Lotan gains the following: • When the Attacker fills a Bar of Power, Lotan gains 1 Desecrated Charge. • While the Attacker is in the Maelstrom, Lotan Steals 2% of their Max Power every second, unless she is performing a Special Attack. • Phases 2 to 4: Every 30 seconds the Attacker is inflicted with a Sleep Passive for 4 seconds, unless they are performing a Special Attack when the timer expires. The timer is paused during Sanctified, Lotan’s Special Attacks, and while the Attacker is in the Maelstrom and not performing a Special Attack. • Phase 4: The timer is no longer paused while the Attacker is in the Maelstrom."
+          },
+          {
+           "name": "Power Plateau",
+           "effect": "Class Power Boosts are disabled."
+          }
+         ]
+        }
+       ],
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Unshackled Lotan drains your power in the Maelstrom and puts you to Sleep on a timer in later phases. This is a long custom boss fight, and its own abilities go beyond the map nodes.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       }
+      }
+     ]
+    },
+    {
+     "id": "e-4",
+     "chapter": 4,
+     "title": "Last Struggle",
+     "releaseDate": "2026-10-14",
+     "quests": [
+      {
+       "id": "e-4-1",
+       "act": "E",
+       "chapter": 4,
+       "questNumber": 1,
+       "title": "Thinker and Plotter",
+       "releaseDate": "2026-10-14",
+       "energyPerTile": 3,
+       "questType": "boss-choice",
+       "bosses": [
+        {
+         "name": "Iron Man (Infamous)",
+         "class": "Tech",
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Shocking Force (Passive) - 3",
+           "effect": "If the Attacker hasn't landed a hit in 8 seconds they are inflicted with an indefinite Shock Passive that deals 2% of their Max Health as Energy Damage every second. Striking the Defender removes this Shock and resets the timer."
+          },
+          {
+           "name": "Hostile Takedown (Reversed Controls) - 3",
+           "effect": "When the Defender finishes a Special Attack, a 10 second timer starts if not already active, and it is removed if they are knocked down. If this timer expires naturally, the Attacker is inflicted with a Reversed Controls Passive for 6 seconds."
+          },
+          {
+           "name": "Riposte (Prowess) - 2",
+           "effect": "When the Attacker Well-Timed Blocks, they gain 2 dormant Prowess Charges for 4 seconds that expire one at a time. When they activate a Special Attack, these become +10% Prowess Buffs until the end of the Attack."
+          },
+          {
+           "name": "Enhanced Parry (Armor Break)",
+           "effect": "Whenever the Attacker performs a Parry, the Defender is inflicted with a non-stacking 1,000 Armor Break Debuff for 15 seconds."
+          },
+          {
+           "name": "Pristine Armor",
+           "effect": "Armor Break Debuffs are removed shortly after being inflicted on the Defender."
+          },
+          {
+           "name": "Despair - 4",
+           "effect": "Each Debuff on the Attacker reduces their Regeneration Rate by 20%, to a maximum of 100%."
+          },
+          {
+           "name": "Defender Bias (Special 1)",
+           "effect": "The Defender is more likely to activate Special Attack 1."
+          },
+          {
+           "name": "Enhanced Warning",
+           "effect": "A third Special Attack has been activated and deals 100% increased damage."
+          },
+          {
+           "name": "Free Spirited - 2",
+           "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
+          }
+         ]
+        },
+        {
+         "name": "Mister Fantastic",
+         "class": "Science",
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Special Consideration - 2",
+           "effect": "When the Attacker finishes a Special Attack, start a Special Consideration Timer for 40 seconds if not active. If the Attacker activates a different level of Special Attack from the one that started the timer, they take 25% of their Max Health as a burst of Direct Damage and remove the timer."
+          },
+          {
+           "name": "Mix Master",
+           "effect": "If the Attacker attempts the same Basic Attack twice in a row the Defender has a 100% chance to Evade the second Attack."
+          },
+          {
+           "name": "Alert - 2",
+           "effect": "The duration of Stun effects on the Defender are reduced by 60%."
+          },
+          {
+           "name": "Long Distance Relationship (Weakness)",
+           "effect": "For every 2.2 seconds the Attacker is close to the Defender, the Attacker gains an indefinite 10% Weakness Debuff. Every 2 seconds away from the Defender removes one of these Debuffs."
+          },
+          {
+           "name": "Despair - 4",
+           "effect": "Each Debuff on the Attacker reduces their Regeneration Rate by 20%, to a maximum of 100%."
+          },
+          {
+           "name": "Boxed In - 2",
+           "effect": "The maximum allowed distance between Champions is reduced by 50%."
+          },
+          {
+           "name": "Enhanced Warning",
+           "effect": "A third Special Attack has been activated and deals 100% increased damage."
+          },
+          {
+           "name": "Free Spirited - 2",
+           "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
+          }
+         ]
+        },
+        {
+         "name": "Doctor Doom",
+         "class": "Mystic",
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Shocking Force (Debuff) - 2",
+           "effect": "If the Attacker hasn't landed a hit in 6 seconds they are inflicted with an indefinite Shock Debuff that deals 2% of their Max Health as Energy Damage every second. Striking the Defender removes this Shock and resets the timer."
+          },
+          {
+           "name": "Assault Battery - 1",
+           "effect": "At the start of the fight the Defender takes no damage from any source and instead stores it in a Damage Battery. Whenever the Defender is knocked down by a Special Attack, the Battery is emptied and the Defender immediately takes 200% of the damage stored. Whenever the Attacker is knocked down, the Battery is emptied and the Attacker takes 100% of the damage stored."
+          },
+          {
+           "name": "Summon Defenses - 2",
+           "effect": "The Defender starts with 5 Special Countdown Charges, and one is removed when they activate a Special Attack. Once Charges reach 0, the Defender becomes Immune to Stun, Slow, and Petrify effects for 10 seconds, after which the Charges reset to 5."
+          },
+          {
+           "name": "Setting Boundaries (Power Gain)",
+           "effect": "For every 2.2 seconds the Attacker is close to the Defender, the Attacker gains a Power Gain Buff, granting 2% of their Max Power over 5 seconds."
+          },
+          {
+           "name": "Encroaching Root - 1",
+           "effect": "Every 25 seconds the Attacker is Passively Rooted for 4 seconds unless they are performing a Special Attack when the timer expires."
+          },
+          {
+           "name": "Defender Bias (Special 1)",
+           "effect": "The Defender is more likely to activate Special Attack 1."
+          },
+          {
+           "name": "Enhanced Warning",
+           "effect": "A third Special Attack has been activated and deals 100% increased damage."
+          },
+          {
+           "name": "Free Spirited - 2",
+           "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
+          }
+         ]
+        }
+       ],
+       "suicides": {
+        "verdict": "Viable",
+        "hazards": "Boss hazards: Iron Man (Infamous): Shocking Force (Shocks you if you stop landing hits); Doctor Doom: Shocking Force (Shocks you if you stop landing hits).",
+        "strategy": "Mister Fantastic is a choice with no listed hazard.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       }
+      },
+      {
+       "id": "e-4-2",
+       "act": "E",
+       "chapter": 4,
+       "questNumber": 2,
+       "title": "Cosmic Supremacy",
+       "releaseDate": "2026-10-14",
+       "energyPerTile": 3,
+       "questType": "returning-chapter-boss",
+       "bosses": [
+        {
+         "name": "Dread Emperor Doom",
+         "class": "Superior",
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "Carina's Ultimate Challenges: Fallen Child of the Pact",
+           "effect": "If Carina confronts Dread Emperor Doom, she gains: • Immunity to Power Steal. • Inflict an indefinite Slow Debuff. • Inflict an indefinite 80% Petrify Debuff. • When the Aura of Ouroboros expires, Dread Emperor Doom loses 2 Will."
+          },
+          {
+           "name": "Dread Emperor Doom Deems You Worthy",
+           "effect": "Dread Emperor Doom deemed you worthy and won't hold back anymore. Doom gains the following: • Phase 1 to 3: Doom's imposing presence limits how far back the Attacker can Dodge. • Doom has 40 Patience Charges. When struck by Light or Medium Attacks while his Aura of Ouroboros is not active, he loses Patience. When his Patience reaches 0, he regains 4 Will, activates his Aura of Ouroboros, and resets his Patience. • Phase 2: Total Patience is reduced to 30. • Phase 3: Total Patience is reduced to 20. • Phase 4: Total Patience is reduced to 10."
+          },
+          {
+           "name": "Power Plateau",
+           "effect": "Class Power Boosts are disabled."
+          }
+         ]
+        }
+       ],
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "Dread Emperor Doom limits how far you can dodge back and gets harder in later phases. This is a long custom boss fight, and its own abilities go beyond the map nodes.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       }
+      },
+      {
+       "id": "e-4-3",
+       "act": "E",
+       "chapter": 4,
+       "questNumber": 3,
+       "title": "Daughter and Elder",
+       "releaseDate": "2026-10-14",
+       "energyPerTile": 3,
+       "questType": "single-boss",
+       "bosses": [
+        {
+         "name": "Carina (Chronoserpent)",
+         "class": "Superior",
+         "chapterBoss": false
+        }
+       ],
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "The Carina fights can add a final phase that only a Special 3 can finish. This is a long custom boss fight, and its own abilities go beyond the map nodes.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       }
+      },
+      {
+       "id": "e-4-4",
+       "act": "E",
+       "chapter": 4,
+       "questNumber": 4,
+       "title": "Closed Loop",
+       "releaseDate": "2026-10-14",
+       "energyPerTile": 3,
+       "questType": "chapter-boss",
+       "bosses": [
+        {
+         "name": "Chronoserpent",
+         "class": "Superior",
+         "chapterBoss": false,
+         "bossNodes": [
+          {
+           "name": "PRESENTATION!",
+           "effect": "You know what makes a real foe?"
+          },
+          {
+           "name": "Power Plateau",
+           "effect": "Class Power Boosts are disabled."
+          }
+         ]
+        }
+       ],
+       "suicides": {
+        "verdict": "Viable with care",
+        "hazards": "The map lists no combat nodes for the Chronoserpent, so this rating cannot account for the boss’s own abilities.",
+        "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
        }
       }
      ]
