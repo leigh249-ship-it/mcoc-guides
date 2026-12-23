@@ -10,9 +10,7 @@
     "#Size: M",
     "#Carina's Challengers"
   ],
-  "immunities": [
-    "Survival Gear grants Immunity to Poison Debuffs from Non-Mutant Champions)"
-  ],
+  "immunities": ["Only with the S.H.I.E.L.D. Survival Gear synergy: immune to Poison Debuffs from Non-Mutant Champions"],
   "utility": [
     "E.M.P. Arrow: 100% chance to Power Drain 75% of a bar of Power; final hit inflicts 10s Bleed Debuff dealing X Direct Damage. Perfect Release: Arrow attack is a Guaranteed Crit and 100% chance to inflict 8s Suppression Debuff (-50% Combat Power Rate).",
     "Incendiary Arrow: 100% chance to inflict 25s Fragility Debuff (+X Critical Damage Rating when attacking, -50% Block Proficiency); final hit inflicts 2 Bleed Debuffs (15s). Perfect Release: Arrow attack is a Guaranteed Crit and inflicts an additional Fragility Debuff.",

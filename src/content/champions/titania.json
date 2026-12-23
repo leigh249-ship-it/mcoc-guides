@@ -8,9 +8,7 @@
     "#Offensive: Raw Damage",
     "#Size: L"
   ],
-  "immunities": [
-    "Buffs (she is immune to Buffs)"
-  ],
+  "immunities": ["Immune to Buffs"],
   "utility": [
     "Extra Physical Resistance, and all her Debuffs can be inflicted through Block",
     "Haymakers (a Dash, second Medium or Heavy charge): Unblockable, Unstoppable and Indestructible for 4 seconds, with bursts of damage per Debuff on the opponent",

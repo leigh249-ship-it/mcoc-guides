@@ -10,9 +10,7 @@
     "#Avengers",
     "#Size: S"
   ],
-  "immunities": [
-    "gains Bleed potency reduction only via Remembering Budapest synergy)"
-  ],
+  "immunities": ["Only with the Remembering Budapest synergy: incoming Bleed Debuffs have 10% less potency, and another 10% less if Ronin or Hawkeye is dead"],
   "utility": [
     "Special 1 (Flight of the Arachnid): Final hit inflicts 13s Shock Debuff (tiers: 183 / 485 / 1216 / 2437 / 4158 / 10559); ends with 6s Passive Evade (100% chance vs Basic Attacks, removed after triggering).",
     "Spider Bite Combination: Inflicts an Instant Shock (X Energy Damage) when striking Shocked Opponents; if Widow's Insight is active, all hits reduce Defensive Ability Accuracy by 70%.",

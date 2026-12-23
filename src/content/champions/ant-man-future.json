@@ -9,9 +9,7 @@
     "#Control: Denial",
     "#Size: M"
   ],
-  "immunities": [
-    "Incoming Bleed and Incinerate last shorter (Signature Ability; a resistance)"
-  ],
+  "immunities": ["Incoming Bleed and Incinerate last shorter (Signature Ability)"],
   "utility": [
     "10% chance for incoming attacks to Glance",
     "Power Detonation: drains 40% of the opponent's current Power on expiry, then inflicts a Passive that makes hits inflict Disintegration",

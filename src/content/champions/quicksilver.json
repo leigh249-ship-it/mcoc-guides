@@ -8,9 +8,7 @@
     "#Avengers",
     "#10 Year Challenge"
   ],
-  "immunities": [
-    "gains +8.3% Degeneration Resistance per 100 Momentum Charges via Spiritual Uncle synergy with Wiccan)"
-  ],
+  "immunities": ["Only with the Spiritual Uncle synergy (Wiccan): +8.3% Degeneration Resistance per 100 Momentum Charges"],
   "utility": [
     "Special 1 (Hypersonic Trampling): On activation, gains 150 Momentum Charges. Last hit refreshes all Wither and Whiplash stacks. Terminal Velocity: Attack Rating increased by X (146.25 / 389.25 / 975 / 1954.5 / 3334.5 / 8469.75) and attacks become Unblockable except against Well-Timed Blocks.",
     "Special 2 (Beat Down): First hit inflicts 15s Trauma Debuff (hits and Whiplashes deal +70% of recently dealt damage as burst Physical Damage). Terminal Velocity: Terminal Velocity and Whiplash are paused during Special, and last hit doubles Whiplashes on Opponent.",

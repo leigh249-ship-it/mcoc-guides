@@ -7,9 +7,7 @@
     "#X-Men",
     "#Size: M"
   ],
-  "immunities": [
-    "while Dodging back, cannot be struck by attacks)"
-  ],
+  "immunities": ["While Dodging back, cannot be struck by attacks"],
   "utility": [
     "Special 1 (Displacement Strikes): Neyaphem Mode: On activation, gain non-stacking Evasion Passive (+33% Evade chance for 10s). Swashbuckling Mode: Gain 10s 100% Prowess Passive.",
     "Special 2 (Unglaublich Acrobatics): Neyaphem Mode: Reduce Opponent Block Proficiency by -X (1335.71 / 1453.57 / 1571.43 / 1650 / 1767.86 / 2160.71) during attack. Swashbuckling Mode: Inflict 15s Bleed Vulnerability (+50% incoming Bleed potency).",

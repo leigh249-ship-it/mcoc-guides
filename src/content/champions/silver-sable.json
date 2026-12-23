@@ -8,9 +8,7 @@
     "#Psychic Shielding",
     "#Size: S"
   ],
-  "immunities": [
-    "as Attacker, passing over a Sable Mine Purifies 1 non-Damaging Debuff"
-  ],
+  "immunities": ["As Attacker: passing over a Sable Mine Purifies 1 non-Damaging Debuff"],
   "utility": [
     "Special 1 (Bait and Trap): Final hit sets a Sable Mine in front of opponent (arms in 2s, max 3; Defender spawns 1 at Sable's location armed immediately) and inflicts a 20s Tracking Passive.",
     "Special 2 (Split the Bounty): First hit grants non-stacking 20s Cruelty Buff (186 to 10755 by tier). Knocking opponent into a Sable Mine converts up to 15 personal Shock Debuffs into 5s Critical Shock Passives.",

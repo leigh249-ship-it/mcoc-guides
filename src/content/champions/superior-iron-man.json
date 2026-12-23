@@ -8,10 +8,7 @@
     "#Stark Tech",
     "#Illuminati"
   ],
-  "immunities": [
-    "Always Active: Reduces potency of incoming Bleed, Incinerate, and Shock effects by 50% (+15% per unique Superior Buff active",
-    "further advancement reduces Willpower Mastery potency by 75% and increases Bleed/Incinerate/Shock Resistance by 5% per rank)"
-  ],
+  "immunities": ["Always Active: incoming Bleed, Incinerate and Shock effects have 50% less potency (+15% per unique Superior Buff active)","Further advancement: Willpower Mastery is 75% less potent, and Bleed, Incinerate and Shock Resistance rise 5% per rank"],
   "utility": [
     "Special 1 (Repulsor Ray): For each unique Superior Buff on Tony, inflicts an Armor Break Debuff reducing Armor Rating by X (34.69 - 56.12) for 10s. If 2+ unique Superior Buffs are active, gains Superior Power Gain Buff (40% of a Bar of Power over 10s, won't trigger if active).",
     "Special 2 (Uni-Beam): On activation, gains 1 copy of each active Core Superior Buff. Inflicts non-stacking 15s Armor Break Debuff reducing Armor Rating by X (300 - 485.29), with +50% potency per Buff on Tony.",

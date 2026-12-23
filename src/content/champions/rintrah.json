@@ -8,10 +8,7 @@
     "#Offensive: Damage Over Time",
     "#Size: L"
   ],
-  "immunities": [
-    "Stun (at 15 or more Mystical Charges)",
-    "Armor Break is 50% less potent per other Armor Break on him (a resistance)"
-  ],
+  "immunities": ["Stun (at 15 or more Mystical Charges)","Armor Break is 50% less potent per other Armor Break on him"],
   "utility": [
     "Gains Attack Rating per Armor Break Debuff on him",
     "Each hit has a 60% chance to inflict Neutralize (100% and stronger against Cosmic and Superior Champions)",

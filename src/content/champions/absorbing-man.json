@@ -10,11 +10,7 @@
     "#Offensive: Burst",
     "#Size: L"
   ],
-  "immunities": [
-    "Armor Break",
-    "Armor Shattered",
-    "20% Critical Resistance (a resistance, not an immunity)"
-  ],
+  "immunities": ["Armor Break","Armor Shattered","20% Critical Resistance"],
   "utility": [
     "Reduces the duration of the opponent's Indestructible, Immortality, Unstoppable and Unblockable Buffs by 90%",
     "Omni-Morph Forms: his Special Attacks transform him; he starts in Black Uru Form by default, changeable in the Pre-Fight Menu",

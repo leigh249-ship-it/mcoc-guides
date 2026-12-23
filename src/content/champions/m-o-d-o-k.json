@@ -8,9 +8,7 @@
     "#Size: XL",
     "#Cabal"
   ],
-  "immunities": [
-    "incoming Enhanced Adamantium: +1000 Energy Resistance while Force Field is active)"
-  ],
+  "immunities": ["Only with the Enhanced Adamantium synergy (Old Man Logan): +1000 Energy Resistance while Force Field is active"],
   "utility": [
     "SILENCE!: Reduces Opponent's Combat Power Rate by 100% during each hit; Opponent suffers -250% Ability Power Rate and Regeneration Rate during this attack.",
     "Doomsday Blades: Each hit has 60% chance to inflict 2s Bleed Debuff (X Direct Damage, max 3 stacks); Bleed duration increased up to +100% based on Flux.",

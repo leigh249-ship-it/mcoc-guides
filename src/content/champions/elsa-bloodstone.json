@@ -9,13 +9,11 @@
     "#Legion of Monsters",
     "#Midnight Sons"
   ],
-  "immunities": [
-    "inflicts Degen & Passive Heal Block on Non-Mutants when Bleeding)"
-  ],
+  "immunities": [],
   "utility": [
     "Special 1 (Focused Fire): Gains 9s Precision Buff (tiers: 2550 / 2775 / 3150 / 3375 / 4125), paused until next Special Attack; fires two Hellfire Rounds.",
     "The Bigger They Are: Fires a volley of Behemoth Busters (fires Hellfire Rounds instead if out of Behemoth Busters).",
-    "From Dust to Dust: Gains up to 3 Cruelty Buffs (+X Crit Damage Rating each for 22s, expiring one at a time; refreshed whenever Elsa triggers Reloading)."
+    "From Dust to Dust: Gains up to 3 Cruelty Buffs (+X Crit Damage Rating each for 22s, expiring one at a time; refreshed whenever Elsa triggers Reloading).", "Bloodgem Protection: while Elsa is Bleeding, Non-Mutant opponents suffer a Degeneration and are Heal Blocked"
   ],
   "awakening": {
     "summary": "Huntress of the Contest (Passive): Critical Hits with Hellfire Rounds deal +X damage vs Science Champions; Critical Hits with Behemoth Busters deal +X damage vs #Large/#XL Champions; +X Critical Damage Rating on the final node of a Quest."

@@ -9,10 +9,7 @@
     "#Size: XL",
     "#10 Year Challenge"
   ],
-  "immunities": [
-    "Immunity (Always Active): Sentinel bots are Immune to Poison, Bleed, Armor Break, Coldsnap, and Frostbite effects",
-    "Resistance / Reduced Potency (Conditional — Analysis Charges, for every 10 Analysis Charges, Max: 100): +X Armor Rating and Critical Resistance. [Armor Rating / Critical Resistance by tier (2★–7★): 2★: 168.13 | 3★: 182.97 | 4★: 197.8 | 5★: 207.69 | 6★: 222.53 | 7★: 271.98] The potency of incoming Instant Damaging effects from Champions is reduced by 5%"
-  ],
+  "immunities": ["Always Active: Immune to Poison, Bleed, Armor Break, Coldsnap and Frostbite effects","For every 10 Analysis Charges (max 100): +X Armor Rating and Critical Resistance (2★ 168.13, 3★ 182.97, 4★ 197.8, 5★ 207.69, 6★ 222.53, 7★ 271.98)","For every 10 Analysis Charges: incoming Instant Damaging effects from Champions have 5% less potency"],
   "utility": [
     "Special 1 (ISO Fusion): REGULATION: When superheated ISO exceeds safety regulations, disperse towards aggressors. The first hit inflicts a Heal Block Debuff for 16 seconds. Successive hits have a 50% chance to inflict an Armor Break Debuff, reducing Armor Rating by X for 6 seconds. [Armor Rating by tier (2★–7★): 2★: 425 | 3★: 462.5 | 4★: 500 | 5★: 525 | 6★: 562.5 | 7★: 687.5]",
     "Special 2 (ISO Barrage): PACIFICATION: Sacrifice extremities. Saturate tactical short-range missiles with excess ISO and bombard target. Fabricate new extremities. Each hit inflicts an Incinerate Debuff, dealing X Energy Damage over 4 seconds. Each hit also has a 50% chance to inflict an additional Incinerate. [Energy Damage by tier (2★–7★): 2★: 65.1 | 3★: 172.9 | 4★: 433.3 | 5★: 868.7 | 6★: 1481.9 | 7★: 3764.25]",

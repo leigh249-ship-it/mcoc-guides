@@ -9,10 +9,7 @@
     "#Offensive: Damage Over Time",
     "#Size: L"
   ],
-  "immunities": [
-    "Poison",
-    "Bleed damage reduced by 90% (a resistance)"
-  ],
+  "immunities": ["Poison","Bleed damage reduced by 90%"],
   "utility": [
     "Death Spores (max 10, 30 with Death Field): inflicted every 0.5 seconds while near; each lowers Armor Rating and Purify chance by 10%",
     "Death Spores are inflicted 4 times slower against Robots",

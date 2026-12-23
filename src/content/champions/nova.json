@@ -7,9 +7,7 @@
     "#Size: M",
     "#Metal"
   ],
-  "immunities": [
-    "-70% Opponent Attack Rating when struck with True Strike, Unblockable, or guaranteed crits)"
-  ],
+  "immunities": ["Opponents have -70% Attack Rating when Nova is struck with True Strike, Unblockable or guaranteed critical hits"],
   "utility": [
     "Special 1 (Centurion Tackle): Pauses all Fury Buffs for 3.5s. Consumes 25 Nova Charges for 7s Energize Buff (+30% Combat Power Rate); at 75+ Nova Charges gains 7s True Strike Buff.",
     "Special 2 (Gravimetric Cannon): Gains 9s Nova Surge Buff (+100% Nova Charge generation). Consumes up to 50 Nova Charges to deal up to 50% of damage done as burst Energy Damage per hit (+100% potency while personal Unblockable Buff active).",

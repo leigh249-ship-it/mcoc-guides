@@ -10,9 +10,7 @@
     "#Control: Counter",
     "#Size: L"
   ],
-  "immunities": [
-    "+60% Bleed and Poison Resistance, +40% Degeneration Resistance (resistances, not immunities)"
-  ],
+  "immunities": ["+60% Bleed and Poison Resistance, +40% Degeneration Resistance"],
   "utility": [
     "Darkness Passives (every 10 hits on the opponent's Combo, max 8) lower their Combat Power Rate by 15% each",
     "Corruption from his Specials: pauses their Armor Breaks, converts Living Abyss into Armor Breaks, and lowers Combat Power Rate per Armor Break",

@@ -8,9 +8,7 @@
     "#Size: M",
     "#Stark Tech"
   ],
-  "immunities": [
-    "Support Pre-Fight grants 2 Cleanse Charges)"
-  ],
+  "immunities": ["Support Pre-Fight: grants 2 Cleanse Charges, each Purifying a Debuff"],
   "utility": [
     "Special 1 (Blast Barrage): Each shot has 100% chance to inflict Suppression Debuff (-10% Combat Power Rate for 10s, applies on Blocked hits, max 5) and Invalidates 1 Prowess per Suppression applied. Each shot has 60% chance (+60% per Armor Break) to inflict Rupture Debuff dealing X Physical Damage (103.8 / 274.8 / 688.8 / 1380.6 / 2356.2 / 5983.8) over 5.5s.",
     "Special 2 (Shoulder Artillery): 100% chance to inflict an Armor Break Debuff, removing an Armor Up Buff and reducing Armor Rating by X (2550 / 2775 / 3000 / 3150 / 3375 / 4125) for 30s (max 2 stacks).",

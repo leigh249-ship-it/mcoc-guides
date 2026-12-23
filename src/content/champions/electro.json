@@ -8,12 +8,7 @@
     "#Thunderbolts",
     "#Size: S"
   ],
-  "immunities": [
-    "Passive: Full Shock Resistance (takes no damage from Shock",
-    "each Shock grants +X Attack [37.2 / 110.8 / 277.4 / 556 / 948.6] and +15% Static Shock damage",
-    "enemy Shocks gain +75% Ability Accuracy & Duration)",
-    "Also gains +15% Energy Resistance via Energy Conduit - Level 2 synergy with Bishop"
-  ],
+  "immunities": ["Passive: Full Shock Resistance. Takes no damage from Shock effects, and each Shock grants +X Attack (37.2 / 110.8 / 277.4 / 556 / 948.6) and +15% Static Shock damage; enemy Shocks gain +75% Ability Accuracy and Duration","Only with the Energy Conduit - Level 2 synergy (Bishop): +15% Energy Resistance"],
   "utility": [
     "Special 1 (Static Discharge): 60% chance to inflict a 3 second Stun Debuff.",
     "Special 2 (Shock Wave): 70% chance to Stun for 4 seconds.",

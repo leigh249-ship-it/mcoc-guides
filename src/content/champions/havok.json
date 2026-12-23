@@ -8,10 +8,7 @@
     "#Size: M",
     "#X-Men"
   ],
-  "immunities": [
-    "Immunity (Passive): Havok is Immune to all forms of Incinerate",
-    "Resistance (Passive): Havok’s mutation gives him +X Energy Resistance. [Energy Resistance by tier (2★–7★): 2★: 1700 | 3★: 1850 | 4★: 2000 | 5★: 2100 | 6★: 2250 | 7★: 2750] Conditional / Ability-Specific Damage Immunity (Plasma Build Up – Debuff): Champions with an Armor Up Buff, and Havok, receive no damage from this ability"
-  ],
+  "immunities": ["Immune to all forms of Incinerate","Passive: +X Energy Resistance (2★ 1700, 3★ 1850, 4★ 2000, 5★ 2100, 6★ 2250, 7★ 2750)","Plasma Build Up Debuff: Havok, and Champions with an Armor Up Buff, take no damage from it"],
   "utility": [
     "Special 1 (Blast Waves): If Havok has 7+ Stacks of Prowess all hits of his Special Attacks become Unblockable. Converts up to 5 Plasma Charge(s) into Passive Prowess Effects, each increasing Special Attack Damage by 10% and lasting for 13 seconds. Havok releases waves of raw plasma energy, to batter his foes while building up dangerous levels of residual energy in their very cells. On activating this Special Attack Havok gains an Overcharge Passive Effect for the next 9 seconds, granting +1 Plasma Charge(s) per second.",
     "Special 2 (Focused Blast): If Havok has 7+ Stacks of Prowess all hits of his Special Attacks become Unblockable. Converts up to 5 Plasma Charge(s) into Passive Prowess Effects, each increasing Special Attack Damage by 10% and lasting for 13 seconds. Havok harnesses the energy within himself, propelling into the air before releasing a blast of plasma channeled directly towards his opponent. +X Attack as long as the Opponent doesn’t have an active Armor Up Buff. [Attack Rating by tier (2★–7★): 2★: 294 | 3★: 782.25 | 4★: 1960 | 5★: 3928.75 | 6★: 6702.5 | 7★: 17024]",

@@ -7,9 +7,7 @@
     "#Offensive: Raw Damage",
     "#Size: XL"
   ],
-  "immunities": [
-    "Effects that modify Regeneration Rate (except Poison)"
-  ],
+  "immunities": ["Immune to all effects that modify Regeneration Rate, except Poison"],
   "utility": [
     "Base Regeneration Rate starts at 50%",
     "Rage: a Debuff with no effect of its own, gained from taking damage, Evades or Auto-Blocks, and by Purifying Debuffs (60% chance)",

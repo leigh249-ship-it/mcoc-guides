@@ -9,11 +9,7 @@
     "#X-Force",
     "#Size: S"
   ],
-  "immunities": [
-    "Conditional Stun Duration Reduction (resistance, while Lucky Passive is active): Stun expires 35% faster",
-    "Probability Field Passive): Opponents’ Bleed abilities tend to graze and have a 50% chance to be Passively Purified after only 1 second(s)",
-    "Whenever a Bleed is Purified this way, Domino is inspired and gains 10% of her maximum Power instantly"
-  ],
+  "immunities": ["While Lucky is active: Stun Debuffs expire 35% faster","Probability Field (Passive): each Bleed on Domino has a 50% chance to be Purified after 1 second, and each one Purified gives Domino 10% of her maximum Power"],
   "utility": [
     "Special 1 (Stroke of Luck): Domino fires a bullet that strikes a grenade at exactly the right angle to maximize damage. Each hit has 25% chance to inflict Bleed, dealing X Direct Damage over 7 seconds. [Direct Damage by tier (1★–6★): 1★: 207.9 | 2★: 551.1 | 3★: 1380.5 | 4★: 2767.6 | 5★: 4721.2 | 6★: 11992.2] If Domino is Lucky, this attack refreshes all Stun and Bleed effects on the opponent. If the opponent is Unlucky, this attack has +X Attack Rating for each second that passed since the last time Domino hit with a Special Attack this fight. [Attack Rating by tier (1★–6★): 1★: 37.8 | 2★: 100.2 | 3★: 251 | 4★: 503.2 | 5★: 858.4 | 6★: 2180.4]",
     "Special 2 (Auspicious Onslaught): Domino fires four shots in style while upside down and airborne. Each hit has a 25% chance to inflict Bleed, dealing X Direct Damage over 7 seconds. This Bleed does not benefit from the Lucky bonus below. [Direct Damage by tier (1★–6★): 1★: 453.6 | 2★: 1202.4 | 3★: 3012 | 4★: 6038.4 | 5★: 10300.8 | 6★: 26164.8] If Domino is Lucky, this attack has +X Attack Rating if Domino suffered from Bleed at least once this fight. [Attack Rating by tier (1★–6★): 1★: 189 | 2★: 501 | 3★: 1255 | 4★: 2516 | 5★: 4292 | 6★: 10902] If the opponent is Unlucky, they’re inflicted with a Taunt passive by this flashy attack, reducing their Attack by 20% until they are no longer Unlucky.",

@@ -8,10 +8,7 @@
     "#10 Year Challenge",
     "#Marvel Cinematic Universe"
   ],
-  "immunities": [
-    "Heal Block immune (Willpower Mastery is removed and replaced with indefinite +25% DoT Vicious Buffs per rank",
-    "Shadow Magic Buffs trigger Regeneration from matching damaging Debuffs)"
-  ],
+  "immunities": ["Immune to Heal Block","Willpower Mastery is removed; each rank instead grants an indefinite Vicious Buff (+25% Damage over Time potency)","Shadow Magic Buffs grant a Regeneration Buff when Gorr suffers the matching damaging Debuff"],
   "utility": [
     "Special 1 (Slicing Darkness): Pauses Shadow Magic Buffs for 6s after SP1; as Defender, activates all Shadow Magic Buffs on activation.",
     "Special 2 (Grasping at Shadows): Gains a 20s Fury Buff on activation plus 1 extra Fury per unique damaging Debuff on enemy (Fury Buffs refresh on any Special activation).",

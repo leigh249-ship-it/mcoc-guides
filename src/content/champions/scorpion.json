@@ -8,9 +8,7 @@
     "#Offensive: Burst",
     "#Size: M"
   ],
-  "immunities": [
-    "The two damage-over-time effects he did not pick in the Pre-Fight (Shock and Rupture by default)"
-  ],
+  "immunities": ["Immune to the two Damage over Time effects he did not pick in the Pre-Fight (Shock and Rupture by default)"],
   "utility": [
     "Sting Debuffs (max 30 stacks) on Medium Attacks: Poison by default, or Shock or Rupture chosen Pre-Fight",
     "If the opponent triggers a Special while stung, he inflicts a burst of damage per Sting stack",

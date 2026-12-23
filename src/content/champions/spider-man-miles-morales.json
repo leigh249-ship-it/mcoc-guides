@@ -9,9 +9,7 @@
     "#Champions",
     "#Size: S"
   ],
-  "immunities": [
-    "Spider-Sense Charges grant 7% Evade chance each, max 3)"
-  ],
+  "immunities": ["Each Spider-Sense Charge grants a 7% chance to Evade (max 3)"],
   "utility": [
     "Special 1 (Triple Web Shot): Last hit has 100% chance to inflict a Weakness Debuff (-50% Attack Rating for 10s). Camo: Weakness gains +10s duration.",
     "Special 2 (Pow! Thwack! Sizzle!): Final hit has 100% chance to inflict a Shock Debuff causing X Energy Damage (342 / 905.4 / 2269.8 / 4548.6 / 7759.8 / 19710) over 6s. Camo: Shock gains +30% Potency per personal Unique Debuff activated on Opponent this fight.",

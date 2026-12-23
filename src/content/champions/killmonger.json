@@ -8,9 +8,7 @@
     "#Offensive: Burst",
     "#Size: M"
   ],
-  "immunities": [
-    "Additional Critical Resistance (a resistance, not an immunity)"
-  ],
+  "immunities": ["Additional Critical Resistance in base stats"],
   "utility": [
     "Vibranium Armor: Armor Rating from the start of the fight, and gains 15% of missing Power whenever he is Debuffed (disabled while Armor Broken)",
     "Hitting an opponent recovering from a Special Attack grants True Strike for 16 seconds",

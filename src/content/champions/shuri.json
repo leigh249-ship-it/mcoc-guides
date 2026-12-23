@@ -8,10 +8,7 @@
     "#Defensive: Guard",
     "#Size: S"
   ],
-  "immunities": [
-    "Shock and Precision effects that are not her own",
-    "Ability Accuracy cannot be altered"
-  ],
+  "immunities": ["Immune to Shock and Precision effects that are not her own","Ability Accuracy cannot be altered"],
   "utility": [
     "Her attacks are non-contact and deal Energy Damage; she cannot land Critical Hits without her personal Precisions",
     "Kinetic Matrix (max 10 charges): gained when struck or blocking; at max they become Armor Up Passives (up to 20)",

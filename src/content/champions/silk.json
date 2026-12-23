@@ -8,9 +8,7 @@
     "#Defensive: Utility",
     "#Size: S"
   ],
-  "immunities": [
-    "Incoming Rupture and Slow last 90% less (a resistance)"
-  ],
+  "immunities": ["Incoming Rupture and Slow last 90% less"],
   "utility": [
     "Cannot be struck while dodging back; each Dexterity rank gives +200 Critical Rating",
     "Silk-Sense: 100% chance to Evade Special Attacks (25 second cooldown, or until the opponent is struck 20 times)",

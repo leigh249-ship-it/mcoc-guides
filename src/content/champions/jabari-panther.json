@@ -7,9 +7,7 @@
     "#Wakandan",
     "#Size: S"
   ],
-  "immunities": [
-    "Stun Immune while The Hunt is active (also gains Cleanse Passives on attacks to Purify Debuffs"
-  ],
+  "immunities": ["Stun Immune while The Hunt is active","Gains Cleanse Passives on attacks to Purify Debuffs"],
   "utility": [
     "Special 1 (Javelin Violence): On activation inflicts 11s Ensnare Debuff (-30% Ability Accuracy, prevents Evade); activating any Special within 1s of The Hunt grants a non-stacking 9s Fury Buff.",
     "The Pointy End: Pauses the Hunt during this attack (activating any Special and the Hunt within 1s of each other grants a non-stacking 9s Fury Buff increasing Attack Rating by +X).",

@@ -12,16 +12,18 @@ const IMMUNITY_FILTERS = ['Bleed', 'Poison', 'Incinerate', 'Shock', 'Coldsnap', 
 // Works out, per champion, which filter names they are immune to. An entry that is
 // conditional ("while...", "only...", brackets) or only a resistance counts too, but
 // is marked with * so players can tell it isn't a full, unconditional immunity.
-const PARTIAL = /resist|potency|reduced|shorter|less potent|\d+% less|by default|did not pick|\(|\bwhile\b|\bonly\b|\bwhen\b|\bat \d/i;
+const PARTIAL = /resist|potency|reduc|lowers|shorter|less potent|\d+% less|by default|did not pick|\(|\bwhile\b|\bonly\b|\bwhen\b|\bat \d/i;
 function immunityInfo(list: string[]) {
   const full = new Set<string>();
   const partial = new Set<string>();
   const other: string[] = [];
   for (const entry of list) {
+    // "Immune to ... except Poison" is not a Poison immunity.
+    const text = entry.replace(/\b(except|other than) Poison\b/gi, '');
     let matched = false;
     for (const f of IMMUNITY_FILTERS) {
       const re = f === 'Reverse Controls' ? /\breverse(d)? controls\b/i : new RegExp('\\b' + f + '\\b', 'i');
-      if (re.test(entry)) {
+      if (re.test(text)) {
         matched = true;
         (PARTIAL.test(entry) ? partial : full).add(f);
       }

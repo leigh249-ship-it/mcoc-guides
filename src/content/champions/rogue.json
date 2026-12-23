@@ -9,9 +9,7 @@
     "#A-Force",
     "#Size: S"
   ],
-  "immunities": [
-    "Passive: Amalgamated Mutant/Kree physiology decreases the duration of Debuffs by 70% (no full immunities listed)"
-  ],
+  "immunities": ["Passive: Amalgamated Mutant/Kree physiology decreases the duration of Debuffs by 70%"],
   "utility": [
     "Special 1 (Skin-to-skin): Replicates 5 of opponent's active Buffs (excluding Tech opponents and Unstoppable Buffs), preventing opponent from activating them while held (2.5s timer refreshed on hit/block). Second hit deals X Energy Damage (102.48 / 271.6 / 680.96 / 1364.72 / 2328.48) and heals Rogue for 100% of Life Stolen.",
     "Special 2 (Face Punch): Three punches, each with 100% chance to Power Steal 9% of opponent's Power (up to 27% total).",

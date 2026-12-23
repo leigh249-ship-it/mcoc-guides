@@ -7,9 +7,7 @@
     "#Spider-Verse Heroes",
     "#Size: S"
   ],
-  "immunities": [
-    "Nullifies True Strike Buffs when struck)"
-  ],
+  "immunities": ["Nullifies True Strike Buffs when struck"],
   "utility": [
     "Special 1 (Swingin', Thwippin' & Kickin'): 100% chance to gain 10s Passive Trap-Spider (+X Critical Damage Rating [210.11 - 339.89] and 30% chance on attacks to Enervate for 5s); gains 1 Spider-Sense charge after activation.",
     "Special 2 (Whiplash Web Kick): 100% chance to inflict 4s Stun Debuff that also reduces Regeneration Rate and Combat Power Rate by 80% while active.",

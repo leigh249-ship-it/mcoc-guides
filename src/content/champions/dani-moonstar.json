@@ -8,9 +8,7 @@
     "#X-Force",
     "#Size: M"
   ],
-  "immunities": [
-    "The Illusionists synergy grants 20% Physical Resistance Passive on Dexterity)"
-  ],
+  "immunities": ["Only with The Illusionists synergy: dodging with the Dexterity Mastery grants a 20% Physical Resistance Passive for 10 seconds"],
   "utility": [
     "Special 1 (Psyche): First hit inflicts 24s Slow Passive. Just before final hit, gains Unblockable Passive (1s per Neural Arrow). Final hit inflicts non-stacking X Energy Vulnerability Passive for 30s (1700 / 1850 / 2000 / 2100 / 2250 / 2750).",
     "Special 2 (Mirage): Each hit grants 5s 10% Impact Passive (triggers through Block). Activating with 5+ Neural Arrows inflicts 25s 70% Overload Passive.",

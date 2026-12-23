@@ -11,9 +11,7 @@
     "#Size: L",
     "#Carina's Challengers"
   ],
-  "immunities": [
-    "Conditional Immunity (synergy only — Hydra Recruiters outgoing synergy with Punisher 2099 and Red Skull): [Contempt] Gain Immunity to Nullify & Stagger"
-  ],
+  "immunities": ["Only with the Hydra Recruiters synergy (Punisher 2099, Red Skull): Contempt grants immunity to Nullify and Stagger"],
   "utility": [
     "Special 1 (Rout): Strike with overwhelming power. 100% chance to gain a Fury Buff. [Contempt] Gain 2 additional Fury Buff(s).",
     "Special 2 (Incendiary Assault): With a special mix of incendiary rounds, let them burn. This attack Incinerates the enemy, dealing X Energy Damage over 8 seconds. This effect also removes Perfect Block Chance and reduces Block Proficiency by 50% while it's active. [Energy Damage by tier (2★–7★): 2★: 179 | 3★: 505 | 4★: 1193 | 5★: 2536 | 6★: 4326 | 7★: 10986] [Contempt] Inflict an additional Incinerate Debuff.",

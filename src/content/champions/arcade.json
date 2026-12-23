@@ -7,13 +7,7 @@
     "#Villain",
     "#Size: S"
   ],
-  "immunities": [
-    "Conditional Pre-Fight Immunities (vs non-Cosmic",
-    "always active as Defender",
-    "5 Prize Ticket cap as Attacker): Power-Up (1 Ticket) = Incinerate Immunity",
-    "Cheat Code (2 Tickets) = Poison Immunity",
-    "Game Wizard (3 Tickets) = Shock Immunity"
-  ],
+  "immunities": ["Power-Up Pre-Fight (1 Prize Ticket): Incinerate Immunity when not fighting a Cosmic Champion","Cheat Code Pre-Fight (2 Prize Tickets): Poison Immunity when not fighting a Cosmic Champion","Game Wizard Pre-Fight (3 Prize Tickets): Shock Immunity when not fighting a Cosmic Champion","All three Prizes are always active as a Defender"],
   "utility": [
     "Special 1 (Uh Oh): Deploys Poisonous Cloud after 2nd hit; Electricity hits inflict 10s Shock Debuffs.",
     "Special 2 (Most Extreme Challenge!): Flamethrower hits inflict 20s Incinerate Debuffs; as Defender gains 3 Arcade Tokens on final hit (hit, Block, or Dodge).",

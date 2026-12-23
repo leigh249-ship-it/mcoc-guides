@@ -11,9 +11,7 @@
     "#Offensive: Damage Over Time",
     "#Size: M"
   ],
-  "immunities": [
-    "Incoming Bleed and Shock Debuffs suffer -90% potency (a resistance, not an immunity)"
-  ],
+  "immunities": ["Incoming Bleed and Shock Debuffs suffer -90% potency"],
   "utility": [
     "Against #Metal opponents: -70% Ability Accuracy and -105% Regeneration rate, and his abilities gain stronger [Magnet] bonuses",
     "His attacks deal Energy Damage and he gains +10% base Special Attack damage",

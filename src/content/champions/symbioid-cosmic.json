@@ -7,9 +7,7 @@
     "#Symbiote",
     "#Recruit"
   ],
-  "immunities": [
-    "Symbioid Mutation Passive can grant indefinite +X Physical Resistance (max 3 stacks"
-  ],
+  "immunities": ["Symbioid Mutation Passive can grant indefinite +X Physical Resistance Symbiosis Passive (max 3 stacks)"],
   "utility": [
     "Command the Earth — Shared Special Attacks effect: 10% chance to grant an 8s +X Fury Buff.",
     "Uprising Blade — Shares the Special Attacks effect listed for SP1."

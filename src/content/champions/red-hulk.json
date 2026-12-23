@@ -8,11 +8,7 @@
     "#Size: XL",
     "#Thunderbolts"
   ],
-  "immunities": [
-    "Not technically Immune, but Passive removes Poison and Incinerate Debuffs and has 100% chance to convert them to Heat Charges",
-    "Blocking has 60% chance to convert Energy Attacks (including all Mystic attacks) into Heat Charges",
-    "Signature grants Physical Resistance and Incinerate Damage Resistance per Heat Charge"
-  ],
+  "immunities": ["Resists Poison and Incinerate: his Passive removes those Debuffs and turns them into Heat Charges (100% chance)","Blocking has 60% chance to convert Energy Attacks (including all Mystic attacks) into Heat Charges","Signature grants Physical Resistance and Incinerate Damage Resistance per Heat Charge"],
   "utility": [
     "Blistering Assault: Gains 2 additional Heat Charges.",
     "Scorched Earth: Expends 2 Heat Charges to Regenerate X Health.",

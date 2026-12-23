@@ -7,11 +7,7 @@
     "#Size: M",
     "#Carina's Challengers"
   ],
-  "immunities": [
-    "Incoming Poison effects suffer -100% potency (immune to Poison damage)",
-    "+X Energy Resistance (partial tiers: 525 / 562.5 / 687.5)",
-    "Grain of Uru Pre-Fight grants Stun and Armor Break immunity"
-  ],
+  "immunities": ["Incoming Poison effects suffer -100% potency (immune to Poison damage)","+X Energy Resistance (525 to 687.5 by tier)","Grain of Uru (Philosopher's Mix, on a Special Attack): immune to Stun effects and Armor Break Debuffs"],
   "utility": [
     "Special 1 (Double-Edged Elixir): Drinks from flask after attack; drinking 1.5s grants 4s Regeneration Passive; if interrupted, gains Vial of Might and pauses all Poisons on opponent for 10s.",
     "Special 2 (Whelming Surge): Unblockable; first hit reapplies all personal Poisons; deals burst Energy Damage (+20% per Buff and Poison opponent gained this fight, max +500%).",

@@ -8,11 +8,7 @@
     "#Offensive: Burst",
     "#Size: M"
   ],
-  "immunities": [
-    "Power Steal",
-    "Bleed",
-    "90% Shock and Incinerate Resistance (a resistance)"
-  ],
+  "immunities": ["Power Steal","Bleed","90% Shock and Incinerate Resistance"],
   "utility": [
     "Opponents gain Stored Energy from filling a Bar of Power and from Health or Power gains; every 10 becomes an Energy Build Up Debuff",
     "Well-Timed Blocks turn into a 100% Evade (11 second cooldown, ignored against Special Attacks) with a Counter Attack that inflicts 2 Energy Build Ups",

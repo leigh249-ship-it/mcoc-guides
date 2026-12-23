@@ -8,10 +8,7 @@
     "#Illuminati",
     "#Size: L"
   ],
-  "immunities": [
-    "Passive: Resistant to Bleed effects, decreasing their Potency and Duration by 65%. (Base Physical Resistance: 255-337",
-    "Energy Resistance: -157 to -209 in Stats)"
-  ],
+  "immunities": ["Passive: resistant to Bleed effects, reducing their potency and duration by 65%","Base Physical Resistance: 255 to 337","Base Energy Resistance: -157 to -209 (a weakness)"],
   "utility": [
     "Special 1 (Freestyle Combat): Employs Freestyle combat form (Critical hits have 60% chance to inflict X Bleed over 4s). 55% chance to Stun for 1.5 seconds.",
     "Special 2 (Acrobatic Kicks): Employs Acrobatic combat form (85% chance to reduce incoming Physical Critical Damage by 85%, opponent gains 55% less Power when hit). 80% chance to Stun for 2.5 seconds.",

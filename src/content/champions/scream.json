@@ -9,9 +9,7 @@
     "#Symbiote",
     "#Size: M"
   ],
-  "immunities": [
-    "at 6+ Madness Passives, Opponent Stun Debuffs suffer -100% Ability Accuracy)"
-  ],
+  "immunities": ["At 6+ Madness Passives: the opponent's Stun Debuffs suffer -100% Ability Accuracy"],
   "utility": [
     "Special 1 (I Whip My Hair Back and Forth): +X Attack Rating per unique Buff (38, 100.6, 252.2 shown); each hit spends 1 Madness for 20s 100% Fervor Buff (at 0 Madness gains Madness instead); personal Debuffs and non-Regen Buffs paused during Specials.",
     "Special 2 (Hairspray): Consumes all Madness (4+ grants Unblockable Buff for SP2); final 4 hits deal burst Direct Damage (646.65, 1642.5 shown) per personal Debuff on opponent (max 30), +8% potency per Madness consumed.",

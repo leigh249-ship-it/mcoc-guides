@@ -7,9 +7,7 @@
     "#Flying",
     "#Size: M"
   ],
-  "immunities": [
-    "Hybrid Physiology instantly regenerates 40% of non-Crit damage taken during Opponent Specials, +10% flat per Special up to 3x)"
-  ],
+  "immunities": ["Instantly regenerates 40% of damage taken from opponents' Special Attacks (+10% per Special, up to 3 times)"],
   "utility": [
     "Special 1 (Lift Off): [Defensive Instinct]: First hit inflicts non-stacking 20% Special Weakness Debuff for 16s. [Aggressive Instinct]: First hit grants non-stacking +X Fury Passive (72.8 / 193.2 / 484 / 970 / 1655.2 / 4203.6) for 20s and 1 Velocity Charge.",
     "Special 2 (Swift Kicks): [Defensive Instinct]: Pause all non-Damaging Debuffs other than Stun on Opponent during attack and for 6s after. [Aggressive Instinct]: Each hit inflicts a personal Trauma Debuff.",

@@ -7,10 +7,7 @@
     "#Dimensional Being",
     "#Size: M"
   ],
-  "immunities": [
-    "Poison, Coldsnap, and Frostbite immune",
-    "Energy Resistance listed among abilities"
-  ],
+  "immunities": ["Immune to Poison, Frostbite and Coldsnap","Immune to Passive Ability Accuracy modifications","Resists Incinerate: takes no Energy Damage from it and generates 12% of a Bar of Power per second instead"],
   "utility": [
     "Soul Imprisonment: Consumes 1 Persistent Soul Charge to imprison Opponent's Soul (-100% chance to activate Buffs for 15s); Incinerates Opponent for X Energy Damage over 4s, removing Perfect Block Chance and reducing Block Proficiency by 50%.",
     "Aura of Incineration: Activates an Aura of Incineration around himself for 8 seconds.",

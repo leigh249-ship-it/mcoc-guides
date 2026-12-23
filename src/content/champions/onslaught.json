@@ -8,9 +8,7 @@
     "#Defensive: Tank",
     "#Size: XL"
   ],
-  "immunities": [
-    "Incoming Bleed, Incinerate and Shock potency is reduced by 150% (a resistance)"
-  ],
+  "immunities": ["Incoming Bleed, Incinerate and Shock potency is reduced by 150%"],
   "utility": [
     "His Debuffs have 50% more Ability Accuracy against Skill Champions",
     "Neuroshock Passives: both Champions' attacks have a 15% chance to inflict one (more on Critical Hits and Unblockable Specials)",

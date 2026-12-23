@@ -11,9 +11,7 @@
     "#Defenders",
     "#Midnight Sons"
   ],
-  "immunities": [
-    "Stats: High Energy Resistance (425 - 688) and negative Physical Resistance (-425 to -687)"
-  ],
+  "immunities": ["High Energy Resistance (425 to 688 by tier)","Negative Physical Resistance (-425 to -687 by tier, a weakness)"],
   "utility": [
     "Special 1 (Elemental Wizardry): First hit inflicts Coldsnap Debuff (84.6 - 4851 Energy Damage over 2.5s); next 3 hits inflict Incinerate Debuffs (28.2 - 1617 Energy Damage each over 0.5s). Agamotto's Insight Attack bonus is doubled during SP1.",
     "Special 2 (Eldritch Incantation): First 3 hits grant Opponent a 10s Placebo Buff; after final hit, 3 Buffs each have 50% chance to be Nullified. Hoggoth's Wisdom grants +1 Arcane Font per Nullify during SP2.",
