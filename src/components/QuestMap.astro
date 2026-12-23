@@ -5,9 +5,10 @@ type Fight = { d: string; n: string[]; boss?: boolean };
 const all = data.quests as unknown as Record<string, { global: string[]; fights: Fight[]; routes: number[][] }>;
 const nodes = data.nodes as Record<string, string>;
 const map = all[id];
-const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+const norm = (s: string) => s.toLowerCase().replace(/\(legacy\)|\bthe\b/g, '').replace(/[^a-z0-9 ]+/g, ' ').split(/\s+/).filter(Boolean).sort().join(' ');
+const aliases: Record<string, string> = {"Captain Marvel (Movie)":"Captain Marvel","Scarlet Witch (Sigil)":"Scarlet Witch","Scarlet Witch (Classic)":"Scarlet Witch","Iron Man (Silver Centurion)":"Silver Centurion","Mister Knight":"Mr. Knight","Falcon":"Falcon (Joaquin Torres)"};
 const known = new Set(map?.fights.map((f) => norm(f.d)) ?? []);
-const unmatched = map ? [...new Set((guideDefenders as string[]).filter((d) => !known.has(norm(d))))] : [];
+const unmatched = map ? [...new Set((guideDefenders as string[]).filter((d) => !known.has(norm(d)) && !known.has(norm(aliases[d] ?? d))))] : [];
 const used = map ? [...new Set([...map.global, ...map.fights.flatMap((f) => f.n)])].sort() : [];
 const source = `https://www.mcocvault.com/quests/a${id.split('-')[0].padStart(2, '0')}_ch${id.split('-')[1].padStart(2, '0')}_q${id.split('-')[2].padStart(2, '0')}`;
 ---
