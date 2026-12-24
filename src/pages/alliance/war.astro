@@ -1,0 +1,154 @@
+---
+import { getCollection } from 'astro:content';
+import Page from '../../components/alliance/Page.astro';
+import Section from '../../components/alliance/Section.astro';
+import Table from '../../components/alliance/Table.astro';
+import Champs from '../../components/alliance/Champs.astro';
+import map from '../../data/alliance/warMap.json';
+import { kabam, wiki } from '../../data/alliance/sources';
+
+interface Node { boost: string; health: string; buffs: string[]; pool?: string[] }
+const tierList = [
+  ['elite', 'Elite'], ['expert', 'Expert'], ['challenger', 'Challenger'],
+  ['heroic', 'Heroic'], ['intermediate', 'Intermediate'], ['normal', 'Easy / Normal'],
+] as const;
+const tiers = map.tiers as Record<string, Record<string, Node>>;
+const effects = map.effects as Record<string, string>;
+const area = (n: number) => n <= 36 ? 'Paths' : n <= 39 ? 'Mini-boss island 1' : n <= 42 ? 'Mini-boss island 2' : n <= 45 ? 'Mini-boss island 3' : n <= 49 ? 'Final boss island' : 'Final boss';
+const areas = ['Paths', 'Mini-boss island 1', 'Mini-boss island 2', 'Mini-boss island 3', 'Final boss island', 'Final boss'];
+const sorted = (t: string) => Object.entries(tiers[t]).map(([n, v]) => ({ n: Number(n), ...v })).sort((a, b) => a.n - b.n);
+
+const coda = ['Doctor Doom', 'Ghost Rider (Robbie Reyes)', 'Kushala', 'Purgatory', 'Magik', 'Agatha Harkness', 'Scarlet Witch', 'Diablo', 'Dragon Man', 'Mephisto', 'White Tiger', 'Wong', 'Iron Man (Infamous)', 'Star-Lord (Kitty Pryde)', "Jack O'Lantern", 'Omega Sentinel', 'Shuri', 'Peni Parker', 'Mysterio', 'Lady Deathstrike', 'Iron Man (Infinity War)', 'Iron Man', 'The Maker', 'Sentinel'];
+const genesis = ['Sersi', 'Vision (Aarkus)', 'Gorr', 'Captain Marvel', 'Super-Skrull', 'Gwenom', 'Hyperion', 'Terrax', 'Galan', 'Imperiosa', 'Silver Surfer', 'Onslaught', 'Professor X', 'Jean Grey', 'Magneto (House of X)', 'Bishop', 'Colossus (Age of Apocalypse)', 'Beast', 'Colossus', 'Domino', 'Iceman', 'Storm', 'Cyclops (Blue Team)'];
+
+// Champions immune to the damage-over-time effects a node can put on you, from our champion pages.
+const champs = await getCollection('champions');
+const immune = (...effs: string[]) => champs.filter((c) => effs.every((e) => c.data.immunities.includes(e))).map((c) => c.id).sort();
+const counters = [
+  { node: 'Biohazard (Bleed, Poison)', ids: immune('Bleed', 'Poison') },
+  { node: 'Hazard Shift: Shock and Bleed', ids: immune('Shock', 'Bleed') },
+  { node: 'Hazard Shift: Shock and Poison', ids: immune('Shock', 'Poison') },
+  { node: 'Hazard Shift: Incinerate and Poison', ids: immune('Incinerate', 'Poison') },
+  { node: 'Hazard Shift: Incinerate and Bleed', ids: immune('Incinerate', 'Bleed') },
+  { node: 'Hazard Shift: Incinerate and Shock', ids: immune('Incinerate', 'Shock') },
+  { node: 'Hazard Shift: Rupture and Bleed', ids: immune('Rupture', 'Bleed') },
+  { node: 'Hazard Shift: Poison and Coldsnap', ids: immune('Poison', 'Coldsnap') },
+  { node: 'Hazard Shift: Coldsnap and Bleed', ids: immune('Coldsnap', 'Bleed') },
+  { node: 'Hazard Shift: Poison and Rupture', ids: immune('Poison', 'Rupture') },
+].filter((c) => c.ids.length);
+
+const perWin = [
+  ['Tiers 1–2', '1,600', '8,000 Radiance'], ['Tiers 3–5', '1,400', '6,000 Radiance'], ['Tiers 6–9', '1,200', '4,000 Radiance'],
+  ['Tiers 10–12', '1,000', '2,500 Radiance'], ['Tiers 13–15', '800', '1,000 7★ shards'], ['Tiers 16–22', '600', '1,000 5★ shards'],
+];
+const placement = [
+  ['Master 1', '1', '325,000 Radiance'], ['Master 2', '2', '300,000'], ['Master 3', '3', '275,000'], ['Master', '4–10', '225,000'], ['Master', '11–20', '175,000'],
+  ['Platinum 1', '21–50', '125,000'], ['Platinum 2', '51–100', '90,000'], ['Platinum 3', '101–300', '65,000'], ['Platinum 4', '301–500', '50,000'], ['Platinum 5', '501–700', '45,000'], ['Platinum 6', '701–900', '35,000'],
+  ['Gold 1', '901–1,200', '30,000'], ['Gold 2', '1,201–1,500', '25,000'], ['Gold 3', '1,501–2,000', '20,000'], ['Gold 4', '2,001–3,000', '18,000'], ['Gold 5', '3,001–4,000', '16,000'], ['Gold 6', '4,001–5,000', '15,000'],
+  ['Silver 1', '5,001–6,500', '15,000 7★ + 25,000 6★ shards'], ['Silver 2', '6,501–9,000', '12,000 7★ + 22,500 6★ shards'], ['Silver 3', '9,501–12,500', '10,000 7★ + 20,000 6★ shards'],
+  ['Bronze 1', '12,501–15,500', '20,000 6★ + 20,000 5★ shards'], ['Bronze 2', '15,501–18,500', '17,500 6★ + 17,500 5★ shards'], ['Bronze 3', '18,501–21,500', '15,000 6★ + 15,000 5★ shards'],
+  ['Stone 1', '21,501–24,500', '15,000 5★ shards'], ['Stone 2', '24,501–27,500', '12,000 5★ shards'], ['Stone 3', '27,501–30,500', '10,000 5★ shards'], ['Participation', '30,001+', '5,000 5★ shards'],
+];
+---
+<Page
+  title="Alliance War"
+  description="MCOC Alliance War Season 72: how war works, scoring, rewards, every map node and which champions to use."
+  season="Season 72 runs January 8 – February 3, 2027. Pre-season started December 16; wars now are off-season."
+  toc={[{ id: 'season', label: 'This season' }, { id: 'champions', label: 'Champions' }, { id: 'how', label: 'How it works' }, { id: 'scoring', label: 'Scoring' }, { id: 'rewards', label: 'Rewards' }, { id: 'map', label: 'Map and nodes' }, { id: 'effects', label: 'Node effects' }]}
+  sources={[kabam('alliance-war-season-72', 'Season 72'), kabam('alliance-war-season-71', 'Season 71'), kabam('alliance-war-season-56', 'Season 56 (map overhaul)'), kabam('alliance-war-season-62', 'Season 62 (map changes)'), kabam('alliance-war-season-54', 'Season 54 (scoring)'), kabam('alliance-war-trial-seasons', 'Trial Seasons (rewards)'), wiki('Alliance_War')]}
+>
+  <Section title="This season" id="season">
+    <ul class="list-disc pl-5 space-y-1.5 text-sm text-zinc-300">
+      <li><strong>No potions or revives:</strong> attackers heal to full after every fight (Towers healing) in Seasons 71 and 72. A knockout only costs attack bonus.</li>
+      <li><strong>Pre-placed defenders:</strong> Easy, Normal and Intermediate maps are filled entirely by Kabam. Heroic and Challenger get 30 fixed defenders and 20 player slots (two per member). Expert and Elite are fully player-placed. On the fully filled maps both alliances face the same defenders.</li>
+      <li><strong>Battle history:</strong> new in Season 72, you can see which attackers were used against each defender, which died and which got the kill.</li>
+      <li><strong>Bans:</strong> not posted yet. Elite, Expert and Challenger whitelists for Season 72 are the Coda attackers plus Black Widow (Claire Voyant) and Ghost.</li>
+    </ul>
+  </Section>
+
+  <Section title="Champions" id="champions">
+    <h3 class="font-semibold text-zinc-200">Attack with: Coda 2026</h3>
+    <p class="text-sm text-zinc-400">Punish the defender's Special to strip its Unblockables and gain 5 seconds of Unblockable (paused during the defender's Specials). While Unblockable your hits add bursts of Direct Damage worth 40% of Attack.</p>
+    <Champs names={coda} />
+    <h3 class="font-semibold text-zinc-200 pt-3">Defend with: Genesis 2026</h3>
+    <p class="text-sm text-zinc-400">After a Special, the defender is Unblockable. Genesis 1 / 2 / 3 give 4 / 5 / 6 seconds, plus 1 / 2 / 3 seconds per bar of power spent. Ability Accuracy does not change it.</p>
+    <Champs names={genesis} />
+    <h3 class="font-semibold text-zinc-200 pt-3">Immunity picks for debuff nodes</h3>
+    <p class="text-sm text-zinc-400">Champions on this site immune to both effects the node applies.</p>
+    <div class="space-y-2">
+      {counters.map((c) => <div class="text-sm space-y-1"><div class="text-amber-300">{c.node}</div><Champs names={c.ids} /></div>)}
+    </div>
+  </Section>
+
+  <Section title="How it works" id="how">
+    <ul class="list-disc pl-5 space-y-1.5 text-sm text-zinc-300">
+      <li>Leaders and officers enlist one to three battlegroups of up to 10 players. Matchmaking is mostly by War Rating. You need an alliance of five or more and level 17.</li>
+      <li><strong>Placement (24 hours):</strong> each member places up to five defenders; officers can move them. Defenders are locked until you finish the map in Attack.</li>
+      <li><strong>Attack (24 hours):</strong> three attackers. Energy caps at 6 and refills 1 every 45 minutes; a tile costs 1, tiles already explored are free. Each member can use 15 alliance consumables per war.</li>
+      <li>A season is a run of wars; season rewards depend on your tier and season points.</li>
+    </ul>
+  </Section>
+
+  <Section title="Scoring" id="scoring">
+    <Table head={['Source', 'Points']} rows={[
+      ['Attack bonus, per node', '240, minus 80 for each attacker lost on it (0 after three)'],
+      ['Each defender still standing at the end', '250 to the defending alliance'],
+      ['Defender diversity', '30 per unique champion in a battlegroup (rarity does not make a duplicate unique)'],
+      ['Win bonus to season points', '5,000'],
+    ]} />
+  </Section>
+
+  <Section title="Rewards" id="rewards">
+    <h3 class="font-semibold text-zinc-200">Each war (same for 1, 2 or 3 battlegroups)</h3>
+    <Table head={['War tier', 'Essentia for taking part', 'Extra for a win']} rows={perWin} />
+    <h3 class="font-semibold text-zinc-200 pt-3">Season placement</h3>
+    <Table head={['Bracket', 'Alliance rank', 'Each member gets']} rows={placement} />
+    <p class="text-xs text-zinc-500">Masters brackets also get a war title. These tables come from the Trial Seasons announcement (Season 68).</p>
+  </Section>
+
+  <Section title="Map and nodes" id="map">
+    <p class="text-sm text-zinc-400">Easy to Challenger are the Season 71 maps with the defenders Kabam can place on each node. Expert and Elite use the Season 56 map with the Season 62 changes to nodes 16 and 49.</p>
+    <div class="flex flex-wrap gap-2" role="tablist">
+      {tierList.map(([id, label], i) => <button type="button" role="tab" data-tier-tab={id} aria-selected={i === 0 ? 'true' : 'false'} class="px-3 py-1.5 rounded-md text-sm bg-zinc-900 border border-zinc-800 text-zinc-400 aria-selected:text-white aria-selected:border-blue-500">{label}</button>)}
+    </div>
+    {tierList.map(([id, label], i) => (
+      <div data-tier-panel={id} class={i === 0 ? 'space-y-3' : 'space-y-3 hidden'}>
+        {areas.map((a) => (
+          <details open={a === 'Final boss'} class="rounded-lg border border-zinc-800 bg-zinc-900/40">
+            <summary class="cursor-pointer px-3 py-2 text-sm font-medium text-zinc-200">{label}: {a}</summary>
+            <ul class="divide-y divide-zinc-800/80 border-t border-zinc-800">
+              {sorted(id).filter((n) => area(n.n) === a).map((n) => (
+                <li class="px-3 py-2 text-sm space-y-1.5">
+                  <div>
+                    <strong class="text-zinc-100">Node {n.n}</strong>
+                    <span class="text-xs text-zinc-500 ml-2">{[n.health && `Health +${n.health}`, n.boost && `Champion Boost ${n.boost}`].filter(Boolean).join(' · ')}</span>
+                  </div>
+                  <div class="text-amber-300">{n.buffs.map((b, j) => <span title={effects[b]}>{j > 0 ? ' · ' : ''}{b}</span>)}</div>
+                  {n.pool && n.pool.length > 0 && <div><Champs names={n.pool} /></div>}
+                  {!n.pool && (id === 'heroic' || id === 'challenger') && <div class="text-xs text-zinc-500">Player-placed</div>}
+                </li>
+              ))}
+            </ul>
+          </details>
+        ))}
+      </div>
+    ))}
+  </Section>
+
+  <Section title="Node effects" id="effects">
+    <details class="rounded-lg border border-zinc-800 bg-zinc-900/40">
+      <summary class="cursor-pointer px-3 py-2 text-sm font-medium text-zinc-200">Numbers for the war nodes added in Season 56</summary>
+      <dl class="px-3 py-2 space-y-2 text-sm border-t border-zinc-800">
+        {Object.entries(effects).sort().map(([name, text]) => <div><dt class="text-amber-300">{name}</dt><dd class="text-zinc-400">{text}</dd></div>)}
+      </dl>
+    </details>
+    <p class="text-sm text-zinc-400">Other quest nodes are in the <a href="/nodes" class="text-blue-400 hover:underline">node glossary</a>.</p>
+  </Section>
+</Page>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('[data-tier-tab]').forEach((tab) => tab.addEventListener('click', () => {
+    document.querySelectorAll('[data-tier-tab]').forEach((t) => t.setAttribute('aria-selected', String(t === tab)));
+    document.querySelectorAll<HTMLElement>('[data-tier-panel]').forEach((p) => p.classList.toggle('hidden', p.dataset.tierPanel !== tab.dataset.tierTab));
+  }));
+</script>

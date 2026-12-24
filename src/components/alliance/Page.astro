@@ -1,0 +1,31 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  season?: string;
+  toc: { id: string; label: string }[];
+  sources: { label: string; url: string }[];
+}
+const { title, description, season, toc, sources } = Astro.props;
+---
+<BaseLayout title={title} description={description} maxWidth="max-w-6xl">
+  <div class="space-y-10">
+    <header class="border-b border-zinc-800 pb-6 space-y-2">
+      <a href="/alliance" class="text-xs uppercase tracking-wider text-blue-400 font-semibold hover:underline">Alliance &amp; BG</a>
+      <h1 class="text-3xl font-bold">{title}</h1>
+      {season && <p class="text-sm text-amber-300">{season}</p>}
+      <nav class="flex flex-wrap gap-2 pt-2" aria-label="On this page">
+        {toc.map((t) => <a href={`#${t.id}`} class="text-xs px-2.5 py-1 rounded-md bg-zinc-900 border border-zinc-800 text-zinc-300 hover:text-white hover:border-zinc-700">{t.label}</a>)}
+      </nav>
+    </header>
+    <slot />
+    <footer class="border-t border-zinc-900 pt-4 text-xs text-zinc-500 space-y-1">
+      <p>Written in our own words from these sources:</p>
+      <ul class="flex flex-wrap gap-x-4 gap-y-1">
+        {sources.map((s) => <li><a href={s.url} rel="noopener" class="text-zinc-400 hover:text-zinc-100 underline">{s.label}</a></li>)}
+      </ul>
+    </footer>
+  </div>
+</BaseLayout>

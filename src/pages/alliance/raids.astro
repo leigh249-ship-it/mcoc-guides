@@ -1,0 +1,68 @@
+---
+import Page from '../../components/alliance/Page.astro';
+import Section from '../../components/alliance/Section.astro';
+import Table from '../../components/alliance/Table.astro';
+import Champs from '../../components/alliance/Champs.astro';
+import { kabam, academy } from '../../data/alliance/sources';
+
+// January 2026 pools with the July and November 2026 swaps applied.
+const pools = [
+  ['Tactician', ['Doctor Doom', 'Superior Iron Man', 'America Chavez', 'Venom', 'Cosmic Ghost Rider', 'Medusa', 'Vox', 'White Tiger', 'Scream', 'Angela', 'Hyperion', 'Gamora', 'Adam Warlock', 'Mister Negative', 'Dracula', 'Spider-Woman (Jessica Drew)', 'Knull', 'Sersi', 'Doctor Bong', 'Beta Ray Bill']],
+  ['Assault', ['Nick Fury', 'Ironheart', 'Hit-Monkey', 'Storm', 'Cyclops (Blue Team)', 'Domino', 'Falcon (Joaquín Torres)', 'Storm (Pyramid X)', 'Dust', 'Kitty Pryde', 'Werewolf By Night', 'Lizard', 'Northstar', 'Sentinel', 'Spider-Man (Stealth Suit)', 'Shang-Chi', 'Jean Grey', 'Gentle', 'Shatterstar', 'Colossus (Age of Apocalypse)']],
+  ['Vanguard', ['Hulk', 'Iron Man', "Chee'ilth", 'Luke Cage', 'Spider-Ham', 'Ant-Man (Future)', 'Red Skull', 'Warlock', 'Colossus', 'Red Guardian', 'Omega Sentinel', 'Mole Man', 'Rhino', 'Anti-Venom', 'Mr. Knight', 'Baron Zemo', 'Captain America (Sam Wilson)', 'Spider-Punk', 'Sandman', 'Spider-Man (Symbiote)']],
+] as const;
+const bosses = [
+  ['Regular', 'Enforced Doombot (final)', 'Slow and Combo Wave: gaining Role Force gives 15 seconds of Combo Wave and Slows the boss.'],
+  ['Regular', 'Silver Surfer', 'Steadfast for 15 seconds on Role Force.'],
+  ['Regular', 'The Maker', '10% Energize for 15 seconds on Role Force.'],
+  ['Regular', 'Loki', '100% Wither on the boss for 15 seconds on Role Force.'],
+  ['Nightmare', 'Enforced Doombot (final)', 'Slow and Combo Wave, as above.'],
+  ['Nightmare', 'Professor X', 'Vigilance for 15 seconds on Role Force.'],
+  ['Nightmare', 'Cyclops (Blue Team)', '50% Special Power Drain on the boss for 15 seconds on Role Force.'],
+  ['Nightmare', 'Nightcrawler', 'Pursuit for 15 seconds on Role Force.'],
+];
+const penance = [
+  ['Explosive Inexorable', '10% Inexorable; the boss is Stun Immune during Light and Medium attacks and deals direct damage on contact.'],
+  ['Mighty Special', '50% Power Efficiency; Agility during its Specials. Blocking gives you a brief Steadfast.'],
+  ['Stalwart', 'Unstoppable on the last hit of Heavy and Special Attacks and after blocking, with burst damage each time.'],
+  ['Crush', 'Inflicts Crush; unstoppable during dash attacks.'],
+];
+const rewards = [
+  ['Each boss', 'Raid Crystal Shard selector: 15,000 7★ (Paragon and up) or 30,000 6★ shards', '20× Empowered Crystal'],
+  ['Completion', '3,000,000 gold', '6,000,000 gold'],
+  ['Exploration', '2× T6 Class Catalyst crystal, 1× T4 Alpha', '2× T4 Alpha, 1× T7 Basic'],
+];
+const li = 'list-disc pl-5 space-y-1.5 text-sm text-zinc-300';
+---
+<Page
+  title="Alliance Raids"
+  description="MCOC Alliance Raids and Nightmare Raids: roles, current bosses, champion pools, penance and rewards."
+  season="Current Raids: Empire of Doom bosses (from November 16, 2026)."
+  toc={[{ id: 'how', label: 'How it works' }, { id: 'bosses', label: 'Bosses' }, { id: 'champions', label: 'Champion pools' }, { id: 'rewards', label: 'Rewards' }]}
+  sources={[kabam('alliance-quest-raids-update-4', 'Raids, November 2026'), kabam('alliance-quest-raids-update-3', 'Raids, July 2026'), kabam('alliance-quest-raids-update-2', 'Raids, January 2026'), kabam('nightmare-raids', 'Nightmare Raids'), kabam('alliance-quest-raids-deathless', 'Raids 1.3'), kabam('v42-1-release-notes', 'Raids launch'), academy('how-to-play-the-game-alliances-and-multiplayer-modes', 'Alliances')]}
+>
+  <Section title="How it works" id="how">
+    <ul class={li}>
+      <li>A week-long Alliance Quest every fourth week, made of boss fights. Scores and Radiance are listed on the <a href="/alliance/quest#rewards" class="text-blue-400 hover:underline">Alliance Quest page</a>.</li>
+      <li>You pick a role (Vanguard, Assault or Tactician) and bring a champion from that pool. Each lane has a Role Gate, so take the lane that matches.</li>
+      <li>Completing Raid Mission prompts builds Role Charges; gaining Role Force triggers each boss's boon.</li>
+      <li>You can carry only one 100% Raid Revive over from an earlier event.</li>
+      <li><strong>Nightmare Raids</strong> cost the same tickets as regular Raids, are aimed at Valiant players, and add boss phases: every 4% health lost, the boss turns Indestructible and Unblockable for 15 seconds (a Striker hit removes it), gains an Influence and stacks more Penance.</li>
+    </ul>
+  </Section>
+
+  <Section title="Bosses" id="bosses">
+    <Table head={['Map', 'Boss', 'Boon you get']} rows={bosses} />
+    <h3 class="font-semibold text-zinc-200 pt-2">Nightmare penance (when a Penance timer expires)</h3>
+    <Table head={['Penance', 'What the boss gets']} rows={penance} />
+  </Section>
+
+  <Section title="Champion pools" id="champions">
+    {pools.map(([role, names]) => <div class="space-y-1.5"><h3 class="font-semibold text-zinc-200">{role}</h3><Champs names={[...names]} /></div>)}
+  </Section>
+
+  <Section title="Rewards" id="rewards">
+    <p class="text-sm text-zinc-400">Per battlegroup.</p>
+    <Table head={['For', 'Raids', 'Nightmare Raids']} rows={rewards} />
+  </Section>
+</Page>

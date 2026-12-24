@@ -1,0 +1,15 @@
+---
+import { getCollection } from 'astro:content';
+import ChampPill from '../ChampPill.astro';
+
+// Takes champion names as Kabam writes them and links the ones that have a page.
+interface Props { names: string[] }
+const norm = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/æ/gi, 'ae').toLowerCase().replace(/[^a-z0-9]/g, '');
+const all = await getCollection('champions');
+const byName = new Map(all.map((c) => [norm(c.data.name), c.id]));
+const byId = new Set(all.map((c) => c.id));
+const items = Astro.props.names.map((name) => ({ name, id: byId.has(name) ? name : byName.get(norm(name)) }));
+---
+<span class="inline-flex flex-wrap gap-1.5">
+  {items.map((i) => i.id ? <ChampPill id={i.id} /> : <span class="text-xs px-2 py-0.5 rounded-md bg-zinc-900 border border-zinc-800 text-zinc-300">{i.name}</span>)}
+</span>

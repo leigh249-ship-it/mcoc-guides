@@ -1,0 +1,91 @@
+---
+import { getCollection } from 'astro:content';
+import Page from '../../components/alliance/Page.astro';
+import Section from '../../components/alliance/Section.astro';
+import Table from '../../components/alliance/Table.astro';
+import Champs from '../../components/alliance/Champs.astro';
+import { kabam, academy, wiki } from '../../data/alliance/sources';
+
+// Attackers for Whittle Down: how many different debuffs each kit mentions on our champion pages.
+const debuffs = ['Bleed', 'Poison', 'Incinerate', 'Shock', 'Coldsnap', 'Rupture', 'Armor Break', 'Armor Shatter', 'Slow', 'Stagger', 'Fatigue', 'Weakness', 'Concussion', 'Trauma', 'Neutralize', 'Heal Block', 'Power Lock', 'Degeneration', 'Exhaustion', 'Falter', 'Disorient', 'Petrify', 'Plague', 'Wither', 'Suppression'];
+const champs = await getCollection('champions');
+const stackers = champs
+  .map((c) => ({ id: c.id, n: debuffs.filter((d) => c.data.utility.some((u) => u.includes(d) && !/immun|resist|purif/i.test(u))).length }))
+  .filter((c) => c.n >= 4)
+  .sort((a, b) => b.n - a.n || a.id.localeCompare(b.id))
+  .map((c) => c.id);
+
+const metas = [
+  ['Victory Track (all season)', 'Talk to the Hand: charging a Heavy after a non-ender stuns the defender for 0.75 seconds. Victorious Discipline: the defender starts with Spectre, Suppression and Exhaustion for 15 seconds, refreshed on knockdown. Shed Skin 1: 15 seconds after you gain a bar, the defender gets 5 seconds of Debuff Immunity unless you knock them down.'],
+  ['Gladiator weeks 1–2 (Nov 25)', 'Stubborn and Angry 2: hitting an Inexorable defender with a Special gives you +150% Fury. Steady As She Goes 1: blocking gives the defender Inexorable. Null Gain 1: every 20 seconds you take Power and Special Lock unless you land a Special first.'],
+  ['Gladiator weeks 3–4 (Dec 9)', 'Faltering Finishers: the same combo ender twice makes you Falter. Missing the Mark 1: a defender Miss gives you +25% Prowess. Special Coup D\u2019état 2: you start with 60% Cowardice; intercept to move it to the defender.'],
+  ['Gladiator weeks 5–6 (Dec 23 – Jan 6)', 'Talk to the Hand and Victorious Discipline as above. Shed Skin 2: a 10 second timer for 10 seconds of Debuff Immunity. Whittle Down: the defender takes 60% less damage with no debuffs, 20% less reduction per debuff.'],
+];
+const ranks = [
+  ['Uru VI–I', '15,001 and higher numbers'], ['Gamma IV–I', '6,001–15,000'], ['Arcane IV–I', '2,501–6,000'], ['Quantum III–I', '1,001–2,500'], ['Mysterium III–I', '251–1,000'], ['Celestial VI–IV', '4–250'], ['Celestial III–I', 'Ranks 3, 2, 1'],
+];
+const ranked = [
+  ['1', '240, plus Stellar-Forged Doom emote', '20,000', '500'], ['2–10', '200', '18,000', '400'], ['11–30', '160', '16,000', '325'], ['31–100', '120', '14,000', '250'], ['101–250', '100', '12,000', '200'], ['251–500', '80', '10,000', '150'], ['501–1,000', '60', '9,000', '125'], ['1,001–2,000', '50', '8,000', '100'], ['2,001–5,000', '40', '7,000', '80'], ['5,001–10,000', '30', '6,000', '60'],
+];
+const lower = [
+  ['10,001–25,000', '5,000', '20,000', '40 crystals'], ['25,001–50,000', '4,000', '17,500', '30'], ['50,001–100,000', '3,000', '15,000', '20'], ['100,001–200,000', '2,000', '10,000', '10'], ['200,001+', '1,000', '5,000', '—'],
+];
+const factionPoints = [
+  ['Each Gladiator win', '75'], ['Celestial I–VI finish', '5,000 / 4,500 / 4,000 / 3,250 / 2,875 / 2,500'], ['Mysterium I–III', '2,000 / 1,875 / 1,750'], ['Quantum I–III', '1,350 / 1,300 / 1,250'], ['Arcane I–IV', '950 / 925 / 900 / 850'], ['Gamma I–IV', '650 / 625 / 600 / 550'], ['Uru I–VI', '400 / 375 / 350 / 325 / 300 / 200'],
+];
+const solo = [['Win a Gladiator match', '6,500'], ['Win a Victory Track match', '4,000'], ['Finish a Gladiator match', '3,500'], ['Finish a Victory Track match', '2,000'], ['Win an Unranked match', '1,000'], ['Finish an Unranked match', '500']];
+const li = 'list-disc pl-5 space-y-1.5 text-sm text-zinc-300';
+---
+<Page
+  title="Battlegrounds"
+  description="MCOC Battlegrounds Season 44: match rules, buff metas, ranks, rewards, the faction event and which champions to use."
+  season="Season 44 runs November 23, 2026 – January 6, 2027 (six weeks)."
+  toc={[{ id: 'how', label: 'How it works' }, { id: 'metas', label: 'Buff metas' }, { id: 'champions', label: 'Champions' }, { id: 'ladder', label: 'Scoring and ranks' }, { id: 'rewards', label: 'Rewards' }, { id: 'faction', label: 'Faction event' }]}
+  sources={[kabam('battlegrounds-season-44', 'Season 44'), kabam('v60-0-release-notes', 'v60.0 release notes'), academy('what-is-battlegrounds', 'What is Battlegrounds?'), wiki('Battlegrounds')]}
+>
+  <Section title="How it works" id="how">
+    <ul class={li}>
+      <li>One on one, best of three. Open to Proven and up.</li>
+      <li><strong>Deck:</strong> 40 champions since Season 44. Extra decks (up to three) cost 1,000 and 3,000 Units, each with its own mastery loadout.</li>
+      <li><strong>Bans:</strong> five each from the opponent's deck.</li>
+      <li><strong>Draft:</strong> one more pick per phase than before Season 44 (6 instead of 5, then 4 instead of 3). Shuffle Signets can be used three times a match, once per phase.</li>
+      <li><strong>Rounds:</strong> players alternate picking defender then attacker, both fight at the same time with a two minute timer, first to two rounds wins. Picks have 15 seconds; a 15 second prep phase allows pre-fights.</li>
+      <li><strong>Entry:</strong> 90 Elder's Marks for ranked, 5 Energy for unranked.</li>
+    </ul>
+  </Section>
+
+  <Section title="Buff metas" id="metas">
+    <p class="text-sm text-zinc-400">Season 44 fights use 300% defender Health and 100% Attack. Attackers start with 50% Spirit, and ascended 7-stars start with 25% Might.</p>
+    <Table head={['When', 'Buffs']} rows={metas} />
+  </Section>
+
+  <Section title="Champions" id="champions">
+    <p class="text-sm text-zinc-300">For weeks 5–6: knock the defender down often. It refreshes their three starting debuffs (enough to remove Whittle Down) and clears the Shed Skin timer. After those 15 seconds you need three debuffs of your own, and the same debuff stacked counts.</p>
+    <h3 class="font-semibold text-zinc-200">Widest debuff kits</h3>
+    <p class="text-xs text-zinc-500">Champions whose kit on this site uses four or more different debuffs. A starting point for Whittle Down, not a tier list.</p>
+    <Champs names={stackers} />
+  </Section>
+
+  <Section title="Scoring and ranks" id="ladder">
+    <ul class={li}>
+      <li><strong>Victory Track</strong> (Bronze, Silver, Gold, Platinum, Diamond, Vibranium; five tiers each): a win is 2 Victory Medals, a loss costs 1. A Victory Shield protects the medal and is used up either way. You cannot drop a tier.</li>
+      <li><strong>Gladiator's Circuit:</strong> after Vibranium you gain and lose rating on a global leaderboard. No shields. It resets every season.</li>
+    </ul>
+    <Table head={['Division', 'Leaderboard rank']} rows={ranks} />
+  </Section>
+
+  <Section title="Rewards" id="rewards">
+    <h3 class="font-semibold text-zinc-200">Gladiator ranked, Thronebreaker and up</h3>
+    <Table head={['Rank', 'Empowered Crystals', '7★ Titan shards', '7★ sig stones']} rows={ranked} />
+    <Table head={['Rank', '7★ Titan shards', '7★ Hero shards', '7★ sig stone crystals']} rows={lower} />
+    <h3 class="font-semibold text-zinc-200 pt-3">Season 44 solo event</h3>
+    <Table head={['Action', 'Points']} rows={solo} />
+    <p class="text-sm text-zinc-400">Thronebreaker and up: 25 milestones to 450,000 points (7★ shards and crystals, a 7★ Magik (Stellar Forge) piece at 100,000, Titan crystals, Doom's Favored Fighter title). Proven and Cavalier: 25 milestones to 45,000.</p>
+  </Section>
+
+  <Section title="Faction event (Dec 22 – Jan 6)" id="faction">
+    <p class="text-sm text-zinc-300">Alliances are split between Mister Fantastic, Thing, Invisible Woman and Human Torch (Victorious). Only Gladiator wins and finishing rank score. Join your alliance by December 7 for the full event (later joiners unlock 14 days after joining) and stay all season. The usual alliance event rank rewards are off this season.</p>
+    <Table head={['Source', 'Points']} rows={factionPoints} />
+    <p class="text-sm text-zinc-400">Rewards pay out January 12 and scale with both your alliance's rank and your faction's place: top alliance in the winning faction gets 160,000 Radiance, down to 450 for the lowest bracket in the last faction.</p>
+  </Section>
+</Page>

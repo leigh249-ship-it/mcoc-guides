@@ -1,0 +1,120 @@
+---
+import Page from '../../components/alliance/Page.astro';
+import Section from '../../components/alliance/Section.astro';
+import Table from '../../components/alliance/Table.astro';
+import Champs from '../../components/alliance/Champs.astro';
+import { kabam, academy, wiki } from '../../data/alliance/sources';
+
+const pool = ['Proxima Midnight', 'Venompool', 'Adam Warlock', 'Dark Phoenix', 'Ikaris', 'Gorr', 'Gladiator', 'Gamora', 'King Groot', 'King Groot (Deathless)', 'Knull', 'Thanos (Deathless)', 'Vox', 'Beta Ray Bill', 'Imperiosa', 'Cull Obsidian', 'Air-Walker', 'The Serpent', 'Kitty Pryde', 'Northstar', 'Apocalypse', 'Professor X', 'Stryfe', 'Sabretooth', 'Absorbing Man', 'Enchantress', 'Wong', 'Doctor Strange', 'Mojo', 'Purgatory', 'Sasquatch', 'Dragon Man', 'Morningstar', 'Invisible Woman', 'Anti-Venom', 'Mister Fantastic', 'Sandman', 'She-Hulk', 'She-Hulk (Deathless)', 'Spider-Punk', 'Sentry', 'Jessica Jones', 'Blue Marvel', 'Star-Lord (Stellar-Forged)', 'Winter Soldier', 'Attuma', 'Shang-Chi', 'Baron Zemo', 'Hawkeye', 'Ægon', 'Killmonger', 'Guardian', 'Star-Lord', 'Lady Deathstrike', 'Shuri', 'Guillotine 2099', 'Yondu', 'Omega Sentinel', 'Spider-Slayer (J. Jonah Jameson)',
+  'Captain America (Sam Wilson)', 'Iron Man (Infinity War)', 'Moondragon', 'Magneto (House of X)', 'Superior Iron Man', 'Venom the Duck', 'Vision (Aarkus)',
+  'Spider-Man (Symbiote)', 'Howard the Duck', 'Captain Marvel'];
+
+const buffs: [string[], string][] = [
+  [['Professor X'], 'Starting with 1 Cerebro Charge gives 2. Personal Prowess lasts 9 seconds longer.'],
+  [['Omega Sentinel'], 'Non-damaging debuffs on her pause during the opponent\u2019s Specials and 2 seconds after. Armor Ups consumed on a Special add 2 seconds each to debuffs.'],
+  [['Magneto (House of X)'], 'Prowess from hitting and being hit lasts 5 seconds longer, +3 max stacks.'],
+  [['Star-Lord'], 'Starts with a Combo Shield; basic hits give +1 Combo. Elemental Gun uses two elements.'],
+  [['Cull Obsidian'], 'Starting with 1 Persistent Charge gives 3.'],
+  [['Sentry'], 'Starting with 0 Reality Warp gives 3.'],
+  [['Guardian'], 'Force Field Charges last indefinitely up to 8.'],
+  [['Sasquatch'], 'During Wrath of Tanaraq, a Rage gain pauses the Wrath for 2 seconds instead.'],
+  [['Northstar'], 'Starts with 2 Momentum.'],
+  [['Dragon Man'], 'Personal Incinerates become Nova Flames. Hitting a cornered opponent pauses his debuffs for 2 seconds.'],
+  [['Morningstar'], 'Starts with the Special 3 Soul Capture counter active. Heavy attacks give the defender a 3 second Placebo.'],
+  [['Purgatory'], 'Starts with 1 bar of power and a random captured Soul.'],
+  [['Winter Soldier'], 'Always uses every ammo type; an ammo cycle gives +1,000 Precision for 10 seconds. +50% Ability Accuracy.'],
+  [['Killmonger'], 'Armor Break immune; +1,000 Precision during True Strike.'],
+  [['Hawkeye'], 'A failed Bleed becomes a matching Rupture. Basic attacks pause his debuffs for 1 second.'],
+  [['Stryfe'], 'Starting with 0 Persistent Telepathic Charges gives 25. A win keeps 30% of charges.'],
+  [['Air-Walker'], 'Starting with 1 Persistent Power Cosmic gives 2. Inflicts 5 Dark Tide at the start.'],
+  [['Sandman'], 'While Unstable, Resistance Ups only leave when they expire. Debuffs on him last 50% longer.'],
+];
+const rampBuffs = [
+  ['Combo Blasting', 'Start with 10 Combo Shields, lose one when hit. Special damage rises with your combo, up to +50%.'],
+  ['Infuriating Efficiency', 'Each bar of power gained puts a 5 second Rage on the defender. Punishing a Special adds Trauma per non-Trauma debuff (max 5).'],
+  ['Ample Advantage', 'Start with four 20% Amplifies, losing one per Special. When all are gone, gain +50% Fury.'],
+  ['Lingering Pain', 'Damaging effects last twice as long, with a chance of a 50% Vicious buff.'],
+  ['Unbeatable and Free', 'Unstoppable and Unblockable last twice as long; +20% damage while either is active.'],
+  ['Big Fury', 'Furies get +40% flat Ability Accuracy and 25% more potency and duration.'],
+];
+const identities = [
+  ['Section 1', 'Bully (Stifle) 2: while either champion is cornered, you take a 20% Stifle every 2 seconds. Standing Tall 1: knocking the defender down with a Special gives them 5% Inexorable for 6 seconds.'],
+  ['Section 2', 'Brace For Impact 2: the defender starts Braced; interrupt their Heavy to switch it off for 16 seconds. Performance Anxiety 2: a second Special within 15 seconds makes your attacks Glance for 8 seconds.'],
+  ['Section 3', 'Stand Still 2: each dodge gives the defender +20% Fury; at 7 they turn Unstoppable for 5 seconds. Steady Perseverance 1: their Special gives Stun Immunity for 4 seconds, plus 2 per unique buff.'],
+];
+const bosses = [
+  ['Sections 1 and 2 mini-boss: Iron Man (Infamous)', 'Galvanize: every 15 seconds swaps between Charge-Up (hitting block shocks you) and Overcharge (all attacks Unblockable). Immovable Object 2: every 10 combo gives a Steadfast that blocks one Unblockable hit. Critical Interruption: intercepts give you guaranteed crits for 7 seconds. Predictive Guard: repeating a combo ender gets it auto-blocked.'],
+  ['Final boss: Doctor Doom', 'Haazareth Vengeance: knockdowns have a 50% chance to start his Aura for 6 seconds. Power Snack 1: your buffs are Nullified and give him 25% of a bar (7 second cooldown). Stoppable 2: punishing his Special gives you Grit for 10 seconds. Hostile Takedown 3: knock him down within 10 seconds of his Special or your controls reverse.'],
+];
+const rewards = [
+  [1, '36,000 T4 Basic + 5,600 T1 Alpha frags', '100,000', '2× T4 Class crystal'],
+  [2, '54,000 T4 Basic + 8,400 T1 Alpha frags', '125,000', '3× T4 Class crystal'],
+  [3, '72,000 T4 Basic + 11,200 T1 Alpha frags', '150,000', '4× T4 Class crystal'],
+  [4, '72,000 T4 Basic + 11,200 T1 Alpha frags + 4× T4 Class', '200,000', '11,250 T5 Basic + 18,000 T2 Alpha frags'],
+  [5, '72,000 T4 Basic + 11,200 T1 Alpha frags + 5× T4 Class', '250,000', '22,500 T5 Basic + 36,000 T2 Alpha frags'],
+  [6, '22,500 T5 Basic + 36,000 T2 Alpha frags', '300,000', '28,500 T6 Basic + 22,500 T3 Alpha frags, 6 Raid Tickets'],
+  [7, '33,750 T5 Basic + 54,000 T2 Alpha frags', '350,000', '42,750 T6 Basic + 33,750 T3 Alpha frags, 7 Raid Tickets'],
+  [8, '45,000 T5 Basic + 72,000 T2 Alpha frags', '400,000', '57,000 T6 Basic + 45,000 T3 Alpha frags, 8 Raid Tickets'],
+  ['Meta Standard', '90,000 T5 Basic + 144,000 T2 Alpha frags', '1,200,000', '114,000 T6 Basic + 90,000 T3 Alpha frags, 24 Raid Tickets'],
+  ['Meta Hard', '180,000 T5 Basic + 288,000 T2 Alpha frags', '1,600,000', '228,000 T6 Basic + 180,000 T3 Alpha frags, 32 Raid Tickets'],
+];
+const radiance = [
+  ['1', '60,000', '120,000'], ['2–5', '50,000', '100,000'], ['6–10', '42,500', '85,000'], ['11–20', '35,000', '70,000'], ['21–30', '31,000', '62,000'], ['31–45', '21,500', '43,000'], ['46–90', '16,500', '33,000'], ['91–150', '14,000', '28,000'], ['151–250', '12,500', '25,000'], ['251–500', '10,000', '20,000'], ['501–800', '6,000', '12,000'], ['801–1,200', '5,000', '10,000'], ['1,201–1,700', '4,000', '8,000'], ['1,701–2,200', '3,500', '7,000'], ['2,201–2,800', '3,000', '6,000'], ['2,801–3,500', '2,500', '5,000'],
+];
+const li = 'list-disc pl-5 space-y-1.5 text-sm text-zinc-300';
+---
+<Page
+  title="Alliance Quest"
+  description="MCOC Alliance Quest: Maps 1-8, the Rampant Evolution meta map with Doctor Doom, bosses, attacker pool, scoring and rewards."
+  season="Current meta map: Rampant Evolution, Doom edition (live from November 30, 2026)."
+  toc={[{ id: 'how', label: 'How it works' }, { id: 'scoring', label: 'Scoring' }, { id: 'meta', label: 'Meta map' }, { id: 'champions', label: 'Champions' }, { id: 'rewards', label: 'Rewards' }]}
+  sources={[kabam('alliance-quest-rampant-evolution', 'Rampant Evolution, November 2026'), kabam('alliance-quest-rampant-evolution-update', 'Rampant Evolution update'), kabam('alliance-rampant-evolution', 'Rampant Evolution launch'), kabam('alliance-quest-raids-update-3', 'AQ reward update'), kabam('alliance-quest-raids', 'Radiance ranks'), academy('how-to-play-the-game-alliances-and-multiplayer-modes', 'Alliances'), wiki('Alliance_Quest')]}
+>
+  <Section title="How it works" id="how">
+    <ul class={li}>
+      <li>Up to three battlegroups of 10 clear a map together. Leaders and officers pick the difficulty (Map 1–8) and global modifiers, and hand out paths. Higher maps can cost Alliance Tickets to enter.</li>
+      <li>Each quest lasts 24 hours and runs four times a week. Beating the final boss completes it; clearing every tile explores it.</li>
+      <li>Energy caps at 6 and refills 1 every 45 minutes; a tile costs 1, explored tiles are free. Champions stay locked until you reach the final tile.</li>
+      <li>Linked nodes buff other defenders until you destroy them; global nodes buff everyone until that boss dies.</li>
+      <li>Map difficulty matches: 1 Beginner, 2 Normal, 3 Heroic, 4 Master, 5 Epic, 6 Legendary, 7 Mythic, 8 Eternal. Maps 7 and 8 need only nine players per battlegroup to explore.</li>
+      <li><strong>Rotation:</strong> regular AQ every week, plus the meta map in week 2 and <a href="/alliance/raids" class="text-blue-400 hover:underline">Raids</a> in week 4.</li>
+    </ul>
+  </Section>
+
+  <Section title="Scoring" id="scoring">
+    <ul class={li}>
+      <li>Alliance Quest score drives the rank rewards. Global modifiers raise your event score.</li>
+      <li>Combined alliance Prestige raises the milestones you can reach.</li>
+      <li>Honor rewards were removed in 2026; rank rewards are now Essentia and Radiance.</li>
+    </ul>
+  </Section>
+
+  <Section title="Meta map" id="meta">
+    <ul class={li}>
+      <li><strong>Standard</strong> is tuned for Map 5–6 alliances, <strong>Hard</strong> for Map 7–8. One map over a week, roster of two champions, from the tagged pool below.</li>
+      <li>Three sections. Lanes run in two directions from the start, four paths per lane, into the section boss. Every defender in a section shares its buffs; regular defenders are drawn fresh each run.</li>
+      <li>Hard adds +300% Health and +50% Attack. Every Doombot also has Hostile Takedown 3.</li>
+    </ul>
+    <h3 class="font-semibold text-zinc-200 pt-2">Section buffs</h3>
+    <Table head={['Section', 'Buffs']} rows={identities} />
+    <h3 class="font-semibold text-zinc-200 pt-2">Bosses</h3>
+    <Table head={['Boss', 'Buffs']} rows={bosses} />
+  </Section>
+
+  <Section title="Champions" id="champions">
+    <p class="text-sm text-zinc-400">For the Doom map: bring intercept-reliant attackers for the Iron Man bosses (guaranteed crits), keep buff-heavy champions away from Doom (Power Snack), and space your Specials in Section 2.</p>
+    <h3 class="font-semibold text-zinc-200">Champions with their own attacker buff</h3>
+    <ul class="space-y-2">{buffs.map(([who, text]) => <li class="text-sm text-zinc-300 flex flex-wrap items-center gap-2"><Champs names={who} /><span>{text}</span></li>)}</ul>
+    <h3 class="font-semibold text-zinc-200 pt-3">Buffs for every ramp attacker</h3>
+    <Table head={['Buff', 'Effect']} rows={rampBuffs} />
+    <h3 class="font-semibold text-zinc-200 pt-3">Full attacker pool ({pool.length})</h3>
+    <Champs names={pool} />
+  </Section>
+
+  <Section title="Rewards" id="rewards">
+    <h3 class="font-semibold text-zinc-200">Map rewards, per battlegroup</h3>
+    <Table head={['Map', 'Boss kill', 'Gold (full completion)', 'Exploration']} rows={rewards} />
+    <h3 class="font-semibold text-zinc-200 pt-3">Radiance by alliance rank, per player</h3>
+    <Table head={['Rank', 'Regular week', 'Raid week']} rows={radiance} />
+  </Section>
+</Page>
