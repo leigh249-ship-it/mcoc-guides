@@ -10,16 +10,16 @@
     "#10 Year Challenge"
   ],
   "immunities": [
-    "Passive +X Physical Resistance",
+    "Passive +X Physical Resistance (2★ 231.82 / 3★ 252.27 / 4★ 272.73 / 5★ 286.36 / 6★ 306.82 / 7★ 375)",
     "each stack of Spider-Nonsense (max 10) reduces Degeneration potency by 15% and Special Attack damage taken by 5%"
   ],
   "utility": [
     "The Set-Up: Pauses all Porker Poppers on the Opponent until they activate a Special Attack; Taunts the Opponent for 7 seconds afterward.",
-    "The Punchline: Unblockable if Opponent is Taunted; sets Spider-Nonsense to 10 and pauses its reset timer for 7 seconds; places 3 Porker Poppers (9s each, X Direct Damage).",
+    "The Punchline: Unblockable if Opponent is Taunted; sets Spider-Nonsense to 10 and pauses its reset timer for 7 seconds; places 3 Porker Poppers (9s each, X Direct Damage (2★ 118.8 / 3★ 315 / 4★ 790.2 / 5★ 1584 / 6★ 2702.4 / 7★ 6863.4)).",
     "That's All, Folks!: Places 4 Porker Poppers if Opponent has triggered fewer than 15 in the fight; if 15+ triggered, places 1 Porker Popper per triggered Popper (once per fight, max 25; 10s each, X Direct Damage)."
   ],
   "awakening": {
-    "summary": "Hamming It Up (Passive): Whenever Spider-Ham Evades, places a Porker Popper on the Opponent; when struck while Stunned, 30% chance to remove 1 Spider-Nonsense and place a non-stacking Porker Popper (7–14.01s, X Direct Damage); at 10 Spider-Nonsense, lasts an additional 0.2–2s (0.2–1.31s on 2–4★) before resetting."
+    "summary": "Hamming It Up (Passive): Whenever Spider-Ham Evades, places a Porker Popper on the Opponent; when struck while Stunned, 30% chance to remove 1 Spider-Nonsense and place a non-stacking Porker Popper (7–14.01s, X Direct Damage (2★ 69.3 / 3★ 183.75 / 4★ 460.95 / 5★ 924 / 6★ 1576.4 / 7★ 4003.65)); at 10 Spider-Nonsense, lasts an additional 0.2–2s (0.2–1.31s on 2–4★) before resetting."
   },
   "notableSynergies": [],
   "synergyBonuses": "2 Days? Try 30 Years! (Spider-Man (Miles Morales): Spider-Ham resets Spider-Nonsense +3 higher; Miles Spider-Challenge grants +20% Fury 16.1s); Saturday Morning Cartoons (Mojo: Spider-Ham +100% Spider-Nonsense Special reduction when 10+ Poppers trigger; Mojo pauses Anti-Life 1s on Buff expiry/Nullify); Swinester Six's Most Wanted (Spider-Gwen: Spider-Ham +50% Popper & burst damage vs #Sinister Six/#Symbiote; Spider-Gwen starts with Trap/Hunter-Spider vs them); Fourth Wall Crawler (Gwenpool, Goldpool, Platinumpool, Squirrel Girl: Spider-Ham +20% Popper duration; Gwenpool Vigilance vs Bleeding; Goldpool/Platinumpool +10% Fury on Debuff expiry max 10; Squirrel Girl 30% Perfect Block & Bleed); Teammates (Spider-Man (Classic), Spider-Man (Stark Enhanced), Spider-Man (Stealth Suit): +5% Perfect Block Chance). Incoming: Arcade, Beta Ray Bill, Howard the Duck, Mister Negative, Peni Parker, Scorpion, Sersi, Shathra, Spider-Man (Miles Morales), Spider-Man (Pavitr Prabhakar), Spider-Man 2099, Spider-Punk.",

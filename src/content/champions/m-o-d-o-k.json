@@ -11,7 +11,7 @@
   "immunities": ["Only with the Enhanced Adamantium synergy (Old Man Logan): +1000 Energy Resistance while Force Field is active"],
   "utility": [
     "SILENCE!: Reduces Opponent's Combat Power Rate by 100% during each hit; Opponent suffers -250% Ability Power Rate and Regeneration Rate during this attack.",
-    "Doomsday Blades: Each hit has 60% chance to inflict 2s Bleed Debuff (X Direct Damage, max 3 stacks); Bleed duration increased up to +100% based on Flux.",
+    "Doomsday Blades: Each hit has 60% chance to inflict 2s Bleed Debuff (X Direct Damage (2★ 105.6 / 3★ 280.2 / 4★ 702.6 / 5★ 1407.6 / 6★ 2402.4 / 7★ 6100.8), max 3 stacks); Bleed duration increased up to +100% based on Flux.",
     "Thermodynamics: Each rocket has 80% chance to inflict one of: 8s Bleed, 4s Incinerate, 12s Fatigue, 9s Exhaustion, 6s 45% Weakness, 10s Poison, 11s Armor Break, 7s Heal Block, or 11s 85% Concussion."
   ],
   "awakening": {

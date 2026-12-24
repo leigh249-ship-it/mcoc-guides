@@ -16,7 +16,7 @@
   "utility": [
     "Out of Nowhere: Gains Reflection Gas Passive for 4s (+1s per Chemical Gas consumed); stores incoming damage taken and upon expiry reflects 70% to Opponent and Regenerates 100% of damage taken.",
     "Invisible Killer: Gains Illusion Gas Passive for 4s (+1s per Chemical Gas consumed); inflicts Power Drain Debuff (6% max Power/sec) and grants 25% Miss chance (100% while charging Heavy).",
-    "Right Behind You: Gains Frenzy Gas Passive for 10s (+4s per Chemical Gas consumed), granting +X Attack Rating and +300% Poison potency."
+    "Right Behind You: Gains Frenzy Gas Passive for 10s (+4s per Chemical Gas consumed), granting +X Attack Rating (2★ 514.8 / 3★ 1365 / 4★ 3424.2 / 5★ 6864 / 6★ 11710.4 / 7★ 29741.4) and +300% Poison potency."
   ],
   "awakening": {
     "summary": "Lethal Gas (Passive): Generates 1 Chemical Gas every 19.8–6.01 seconds (26–10.11s on 2–4★)."

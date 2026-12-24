@@ -13,7 +13,7 @@
   ],
   "utility": [
     "Id Rend: First hit Purifies all Neuroshock & non-Damaging Debuffs off Opponent and consumes all Psionic Charges, inflicting a personal Neuroshock Passive for each; final hit inflicts 2–4 additional Neuroshock Passives (all Specials pause personal Neuroshock/Daunted/Delirium and inflict 2s 30% Delirium Passive after first hit at 100% as Attacker / 50% as Defender).",
-    "Corpus Fragmenta: On activation, inflicts non-stacking 20s 35% Daunted Passive; each hit deals X burst Energy Damage per Neuroshock on Opponent and per Psionic Charge on Jean; final hit consumes 50% of Psionic Charges (rounded down).",
+    "Corpus Fragmenta: On activation, inflicts non-stacking 20s 35% Daunted Passive; each hit deals X (2★ 42.25 / 3★ 112.25 / 4★ 281.5 / 5★ 564 / 6★ 962.5 / 7★ 2444.25) burst Energy Damage per Neuroshock on Opponent and per Psionic Charge on Jean; final hit consumes 50% of Psionic Charges (rounded down).",
     "Ego Storm: Adds flat +100% strength to Force Field (or reactivates it at full strength), then inflicts a personal Neuroshock Passive for every 20% of Force Field's remaining strength."
   ],
   "awakening": {

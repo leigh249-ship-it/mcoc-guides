@@ -10,7 +10,7 @@
   "utility": [
     "Monkey Business: Has Vigilance if Assassin's Cunning is active and is Unblockable if Primal Rage is active; causing a Miss to fail or breaking Block refreshes both and grants Vigilance and Unblockable until either expires.",
     "Barrels of Monkey: Guaranteed Critical Hits if activated immediately after a Critical Hit; pauses Assassin's Cunning and Primal Rage during the attack.",
-    "Macaque Massacre: Gains a +X Cruelty Buff for 27 seconds; while active, striking the Opponent pauses Assassin's Cunning and Primal Rage for 0.3 seconds."
+    "Macaque Massacre: Gains a +X (2★ 1390.91 / 3★ 1513.64 / 4★ 1636.36 / 5★ 1718.18 / 6★ 1840.91 / 7★ 2250) Cruelty Buff for 27 seconds; while active, striking the Opponent pauses Assassin's Cunning and Primal Rage for 0.3 seconds."
   ],
   "awakening": {
     "summary": "The Monkey, The Myth, The Legend (Passive): While Opponent is at/above 25% HP or #Mercenary, Assassin's Cunning and Primal Rage last 0.5–3.5s (0.5–3s on 2–4★) longer; while Opponent is below 25% HP or #Mercenary, passively reduces their Defensive Ability Accuracy by 10–40.06% (10–30.05% on 2–4★)."

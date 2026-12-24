@@ -11,7 +11,7 @@
   ],
   "utility": [
     "Special 1 (Constituent Hammer): Gains 15s Accelerated Mutation Passive (extra Genetic Memory Debuff) and refreshes Evolved Mutation (if already active, hits deal burst Physical Damage); 1st hit inflicts 20s 40% Petrify Debuff.",
-    "Special 2 (Constituent Spear): On activation, gains 25s +X Fury Passive per Genetic Memory Debuff on opponent, then consumes all but the 2 most recent Genetic Memory Debuffs.",
+    "Special 2 (Constituent Spear): On activation, gains 25s +X (2★ 126.75 / 3★ 333.75 / 4★ 827.25 / 5★ 1658.25 / 6★ 2829.75 / 7★ 7186.5) Fury Passive per Genetic Memory Debuff on opponent, then consumes all but the 2 most recent Genetic Memory Debuffs.",
     "Special 3 (Purge): Inflicts 15s Rupture Debuff; gains non-stacking 25s Evolved Mutation Passive (+4 max Genetic Memory Debuffs, +25% Fury potency and duration)."
   ],
   "awakening": {

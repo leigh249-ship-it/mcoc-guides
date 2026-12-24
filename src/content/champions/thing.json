@@ -12,9 +12,9 @@
     "Bleed, Shock, Armor Break, Armor Shattered, Nullify, Stagger, and Fate Seal immune"
   ],
   "utility": [
-    "Fists of Stone: +X Damage per Rock Stack; at 15+ Rock Stacks removes all & becomes Unblockable; at 20 Rock Stacks inflicts 70% Weakness for 6s. (All Specials let attacks Nullify Unstoppable for 8s.)",
+    "Fists of Stone: +X Damage (2★ 9.05 / 3★ 24.5 / 4★ 61.35 / 5★ 122.95 / 6★ 209.8 / 7★ 532.85) per Rock Stack; at 15+ Rock Stacks removes all & becomes Unblockable; at 20 Rock Stacks inflicts 70% Weakness for 6s. (All Specials let attacks Nullify Unstoppable for 8s.)",
     "Rush Down: Staggers Opponent for 6 seconds; at 15+ Rock Stacks removes all & becomes Unblockable; at 20 Rock Stacks Stuns for 4.5 seconds.",
-    "It's Clobberin' Time!: Unblockable and Unstoppable for 8 seconds; at 15+ Rock Stacks removes all & gains +X Passive Fury for 8s; at 20 Rock Stacks Furies are +100% stronger for 8s."
+    "It's Clobberin' Time!: Unblockable and Unstoppable for 8 seconds; at 15+ Rock Stacks removes all & gains +X (2★ 72.4 / 3★ 196 / 4★ 490.8 / 5★ 983.6 / 6★ 1678.4 / 7★ 4262.8) Passive Fury for 8s; at 20 Rock Stacks Furies are +100% stronger for 8s."
   ],
   "awakening": {
     "summary": "Unbreakable Spirit (Charging Heavy / Stunned / 300%+ Attack hit): Activates Protection for 5 seconds reducing all damage by 20–80% (20–70% on 2–4★) +1% per Rock Stack (20s cooldown; 300%+ hit trigger ignores cooldown)."

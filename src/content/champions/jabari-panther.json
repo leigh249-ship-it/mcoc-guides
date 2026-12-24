@@ -10,7 +10,7 @@
   "immunities": ["Stun Immune while The Hunt is active","Gains Cleanse Passives on attacks to Purify Debuffs"],
   "utility": [
     "Special 1 (Javelin Violence): On activation inflicts 11s Ensnare Debuff (-30% Ability Accuracy, prevents Evade); activating any Special within 1s of The Hunt grants a non-stacking 9s Fury Buff.",
-    "The Pointy End: Pauses the Hunt during this attack (activating any Special and the Hunt within 1s of each other grants a non-stacking 9s Fury Buff increasing Attack Rating by +X).",
+    "The Pointy End: Pauses the Hunt during this attack (activating any Special and the Hunt within 1s of each other grants a non-stacking 9s Fury Buff increasing Attack Rating by +X (2★ 292.8 / 3★ 776 / 4★ 1945.6 / 5★ 3899.2 / 6★ 6652.8 / 7★ 16894.4)).",
     "Special 3 (Gorilla's Favor): Next time The Hunt activates, opponent is Stunned for 4.5s; gains 3 permanent Huntress Charges not removed when The Hunt triggers (max 6)."
   ],
   "awakening": {

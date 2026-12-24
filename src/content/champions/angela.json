@@ -10,12 +10,12 @@
   ],
   "immunities": ["Nullify resistance: each Buff on Angela lowers the opponent's Nullify Ability Accuracy"],
   "utility": [
-    "Can Parry Non-Contact attacks; gains an indefinite Resilience Charge for each 10% Max Health lost, converting 1 into a 10-second Regeneration Buff (X Health) when below Max Health without an active Regeneration Buff.",
-    "Indefinite Huntress Buff changes with current Power: Armor Up below 1 Bar, Fury between 1 and 2 Bars, Precision between 2 and 3 Bars, and 60% Aptitude at 3 Bars; Critical Hits duplicate the active Huntress Buff for 15 seconds (max 1 duplicate per type), and Heavy Attacks gain +X Critical Rating.",
-    "All Special Attacks inflict 1 Armor Break Debuff per Buff on Angela, removing an Armor Up Buff and reducing Armor Rating by +X for 7 seconds.",
-    "Special 1 (Sword of the Stars) grants a +X Fury Buff for 5 seconds, or 20 seconds if Angela already has an active Fury Buff.",
-    "Special 2 (Blades of Ichor) grants a +X Armor Up Buff for 5 seconds, or 20 seconds if Angela already has an active Armor Up Buff.",
-    "Special 3 (Martial Mastery) grants a 60% Aptitude Buff for 5 seconds (30 seconds if she already has an Aptitude Buff) and increases Attack Rating by +X for each Buff active on her during the attack."
+    "Can Parry Non-Contact attacks; gains an indefinite Resilience Charge for each 10% Max Health lost, converting 1 into a 10-second Regeneration Buff (X Health (2★ 106.1 / 3★ 278.9 / 4★ 691.75 / 5★ 1387 / 6★ 2366.7 / 7★ 6011.4)) when below Max Health without an active Regeneration Buff.",
+    "Indefinite Huntress Buff changes with current Power: Armor Up below 1 Bar, Fury between 1 and 2 Bars, Precision between 2 and 3 Bars, and 60% Aptitude at 3 Bars; Critical Hits duplicate the active Huntress Buff for 15 seconds (max 1 duplicate per type), and Heavy Attacks gain +X Critical Rating (2★ 1700 / 3★ 1850 / 4★ 2000 / 5★ 2100 / 6★ 2250 / 7★ 2750).",
+    "All Special Attacks inflict 1 Armor Break Debuff per Buff on Angela, removing an Armor Up Buff and reducing Armor Rating by +X (2★ 188.89 / 3★ 205.56 / 4★ 222.22 / 5★ 233.33 / 6★ 250 / 7★ 305.56) for 7 seconds.",
+    "Special 1 (Sword of the Stars) grants a +X (2★ 154.7 / 3★ 408.85 / 4★ 1019.15 / 5★ 2033.2 / 6★ 3468.85 / 7★ 8809.4) Fury Buff for 5 seconds, or 20 seconds if Angela already has an active Fury Buff.",
+    "Special 2 (Blades of Ichor) grants a +X Armor (2★ 728.57 / 3★ 792.86 / 4★ 857.14 / 5★ 900 / 6★ 964.29 / 7★ 1178.57) Up Buff for 5 seconds, or 20 seconds if Angela already has an active Armor Up Buff.",
+    "Special 3 (Martial Mastery) grants a 60% Aptitude Buff for 5 seconds (30 seconds if she already has an Aptitude Buff) and increases Attack Rating by +X (2★ 91 / 3★ 240.5 / 4★ 599.5 / 5★ 1196 / 6★ 2040.5 / 7★ 5182) for each Buff active on her during the attack."
   ],
   "awakening": {
     "summary": "Battle Focus passively reduces the opponent's Nullify and Auto-Block Ability Accuracy (by tier) per Buff on Angela, and reduces Damaging Debuff Duration per Buff on Angela."

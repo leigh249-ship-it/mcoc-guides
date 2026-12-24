@@ -14,7 +14,7 @@
   "utility": [
     "Special 1 (Duel of Deception): On activation inflicts indefinite Disorient Passive (-25% Block Proficiency, -10% Defensive Ability Accuracy, max 4); final hit inflicts indefinite Bleed Debuff (if opponent is Rooted, pauses Root during SP1 and inflicts 5 extra indefinite Bleed Debuffs).",
     "Special 2 (Explosive Ensnarement): Final hit inflicts a 5s Root Passive (can trigger through Block).",
-    "Special 3 (Masterstroke): Inflicts non-stacking indefinite Sunder Passive (reduces Critical Resistance to 0 and prevents increases); gains +X Attack Rating per indefinite Zemo effect on opponent."
+    "Special 3 (Masterstroke): Inflicts non-stacking indefinite Sunder Passive (reduces Critical Resistance to 0 and prevents increases); gains +X Attack Rating (2★ 26.7 / 3★ 70.8 / 4★ 177.3 / 5★ 355.35 / 6★ 606.3 / 7★ 1539.9) per indefinite Zemo effect on opponent."
   ],
   "awakening": {
     "summary": "The Master Of Evil (Always Active): Gains +100–1000 (+75–750 on 2–4★) Critical Damage Rating and can Crit through Opponent's Block; vs #Heroes, intercepting attacks gain +100–1000 (+75–750 on 2–4★) Critical Rating."

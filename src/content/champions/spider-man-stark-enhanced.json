@@ -12,11 +12,11 @@
   "immunities": [],
   "utility": [
     "Spider Strike: 50% chance to Stun for 2 seconds (+100% chance if Stark AI is active).",
-    "Stick & Shock: Electric webshots have a 70% chance to inflict Shock dealing X Energy Damage over 6.5 seconds (overcharged to deal double damage to Robot Champions).",
+    "Stick & Shock: Electric webshots have a 70% chance to inflict Shock dealing X Energy Damage (1★ 90 / 2★ 173.7 / 3★ 460.8 / 4★ 1154.7 / 5★ 2324.7 / 6★ 3967.2 / 7★ 10075.5) over 6.5 seconds (overcharged to deal double damage to Robot Champions).",
     "Whatever a Spider Can...: 100% chance to Ensnare for 18 seconds, reducing Ability Accuracy by 30% and preventing Passive Evade."
   ],
   "awakening": {
-    "summary": "Hero's Mantra (Passive): Above 50% Health (Great Power), Taunts last +2s and each Poise grants +X Critical Rating; below 50% Health (Great Responsibility), +7% flat Evade chance and each Poise grants +X Block Proficiency."
+    "summary": "Hero's Mantra (Passive): Above 50% Health (Great Power), Taunts last +2s and each Poise grants +X Critical Rating (2★ 19.3-38.15 / 3★ 51.2-101.19 / 4★ 128.3-253.58 / 5★ 284.13-510.4 / 6★ 484.88-871.01 / 7★ 1231.45-2212.12); below 50% Health (Great Responsibility), +7% flat Evade chance and each Poise grants +X Block Proficiency (2★ 34.69-69.97 / 3★ 37.76-76.14 / 4★ 40.82-82.31 / 5★ 49.06-92.86 / 6★ 52.57-99.49 / 7★ 64.25-121.6)."
   },
   "notableSynergies": [],
   "synergyBonuses": "Avengers Tryout (Vulture: Stark Spidey +15% AA while AI active; Vulture +40% Incinerate Damage); Knowledge Share (Iron Man, Hulkbuster: Stark Spidey AI Reboots 30% faster; Hulkbuster +30% Special Damage; Iron Man +15% Special Damage); Contest Noobs (Ms. Marvel (Kamala Khan), Spider-Man (Miles Morales): Stark Spidey Stun/Shock/Ensnare +30% duration; Kamala +30% Fury potency; Miles +20% Personal Debuff potency). Incoming: Blade, Darkhawk, Doctor Octopus, Doctor Strange, Green Goblin, Iron Man (Infinity War), Lizard, Maestro (Cosmic), Mister Negative, Mysterio, Red Goblin, Sandman, Scorpion, Shocker, Spider-Ham, Spider-Man (Classic), Spider-Man (Supreme), Spider-Man 2099, Spider-Slayer (J. Jonah Jameson), Vulture, War Machine.",

@@ -11,9 +11,9 @@
   ],
   "immunities": [],
   "utility": [
-    "Vital Strike: 100% Critical Hit Chance; 100% chance to inflict Bleed (X Direct Damage over 5s); Godslayer grants flat +600% Critical Damage Multiplier.",
-    "The Jade Assassin: 100% Critical Hit Chance; 80% chance to inflict Armor Break (-X Armor Rating, removes 1 Armor Up) for 18s; Godslayer grants +50% Potency, +60% Duration, and +150% AA to Armor Break.",
-    "Godslayer: 100% chance to gain a 14-second True Strike Buff; Godslayer gives 100% chance to inflict Shock (X Energy Damage over 10s, or double-damage Degeneration vs Robots)."
+    "Vital Strike: 100% Critical Hit Chance; 100% chance to inflict Bleed (X Direct Damage (2★ 194 / 3★ 515 / 4★ 1289 / 5★ 2437 / 6★ 4158 / 7★ 10559) over 5s); Godslayer grants flat +600% Critical Damage Multiplier.",
+    "The Jade Assassin: 100% Critical Hit Chance; 80% chance to inflict Armor Break (-X Armor Rating (2★ 323.81 / 3★ 352.38 / 4★ 380.95 / 5★ 400 / 6★ 428.57 / 7★ 523.81), removes 1 Armor Up) for 18s; Godslayer grants +50% Potency, +60% Duration, and +150% AA to Armor Break.",
+    "Godslayer: 100% chance to gain a 14-second True Strike Buff; Godslayer gives 100% chance to inflict Shock (X Energy Damage (2★ 388 / 3★ 1030 / 4★ 2578 / 5★ 4874 / 6★ 8316 / 7★ 21118) over 10s, or double-damage Degeneration vs Robots)."
   ],
   "awakening": {
     "summary": "Deadliest Woman in the Galaxy (Special Attacks - Godslayer Strike): Increases Godslayer Blade activation chance during Specials to 100% and reduces cooldown to 50–20s (50–24.98s on 2–4★)."

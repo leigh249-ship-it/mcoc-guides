@@ -14,7 +14,7 @@
   ],
   "utility": [
     "Eject: First hit grants no Power & Burns 25% Power Bar; Spider-Protocol (11+ Spider-Sense) inflicts a 6s Power Burn Debuff (75% Power Bar); gains +4 Spider-Sense charges (+3 bonus if Opponent fills a Power Bar during the attack).",
-    "Propulsion Punch: Pauses Spider-Sense duration until Special ends; each Web Shooter hit inflicts an instant Incinerate (X Energy Damage per Spider-Sense charge); Spider-Protocol (8+ charges) consumes all charges on last hit for 1 Incinerate Debuff each (X Energy Damage over 8s, removes Perfect Block & -50% Block Proficiency).",
+    "Propulsion Punch: Pauses Spider-Sense duration until Special ends; each Web Shooter hit inflicts an instant Incinerate (X Energy Damage (2★ 23.16 / 3★ 61.44 / 4★ 153.96 / 5★ 308.64 / 6★ 526.56 / 7★ 1337.52) per Spider-Sense charge); Spider-Protocol (8+ charges) consumes all charges on last hit for 1 Incinerate Debuff each (X Energy Damage (2★ 260.55 / 3★ 691.2 / 4★ 1732.05 / 5★ 3472.2 / 6★ 5923.8 / 7★ 15047.1) over 8s, removes Perfect Block & -50% Block Proficiency).",
     "Full Synchronization: Inflicts a 15s Power Burn Debuff (150% Power Bar); restores Sync-Shield at 100% if on cooldown and adds +50% flat strength (max 200%)."
   ],
   "awakening": {

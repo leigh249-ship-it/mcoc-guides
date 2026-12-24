@@ -18,9 +18,9 @@
   ],
   "utility": [
     "Function abilities have a 100% trigger chance unaffected by Ability Accuracy; Function (Evade) Evades incoming attacks for 1.5 seconds every 7 seconds.",
-    "Function (Heal) triggers once per fight when dropping below 50% and 25% Health, granting a 10-second Self-Repair Buff healing X Health (removed if Stunned while active).",
-    "Function (Critical) makes every 5th attack a guaranteed Critical Hit; Function (Damage) makes every 3rd attack inflict a 6-second Bleed Debuff (or matching Degeneration Debuff vs Mutants); Function (Armor) grants a 30-second +X Armor Up Buff every 4th Blocked attack (Well-Timed Blocks count as 4).",
-    "Heavy Attacks trigger Function (Damage) for each unique Function Ultron has used during the fight (5-second cooldown per unique Function); launching any Special triggers Function (Cauterize), removing personal Function (Damage) effects for +X Attack Rating each.",
+    "Function (Heal) triggers once per fight when dropping below 50% and 25% Health, granting a 10-second Self-Repair Buff healing X Health (2★ 621.75 / 3★ 1652.25 / 4★ 4143 / 5★ 8306.75 / 6★ 14174 / 7★ 36002.25) (removed if Stunned while active).",
+    "Function (Critical) makes every 5th attack a guaranteed Critical Hit; Function (Damage) makes every 3rd attack inflict a 6-second Bleed Debuff (or matching Degeneration Debuff vs Mutants); Function (Armor) grants a 30-second +X Armor (2★ 300 / 3★ 326.47 / 4★ 352.94 / 5★ 370.59 / 6★ 397.06 / 7★ 485.29) Up Buff every 4th Blocked attack (Well-Timed Blocks count as 4).",
+    "Heavy Attacks trigger Function (Damage) for each unique Function Ultron has used during the fight (5-second cooldown per unique Function); launching any Special triggers Function (Cauterize), removing personal Function (Damage) effects for +X Attack Rating (2★ 87 / 3★ 231.5 / 4★ 579.5 / 5★ 1162 / 6★ 1982.5 / 7★ 5035.5) each.",
     "Special 1 (Encephalo-Ray) triggers Function (Stun), inflicting a 2-second Stun Debuff.",
     "Special 2 (Attack Routine 11010100) makes the Function (Cauterize) attack bonus linger for 10 seconds after the Special ends and doubles any Function (Damage) Debuffs triggered during the attack.",
     "Special 3 (Eradication) inflicts a 3.5-second Stun Debuff and Power Burns 2 bars of Power, dealing direct damage proportional to Power drained."

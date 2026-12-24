@@ -11,17 +11,17 @@
     "Shock"
   ],
   "utility": [
-    "Passively gains True Accuracy while Frenzy is not active and he is below 10 Monster Mass; Critical Hits inflict a 6-second Bleed (X damage) plus a burst of X Energy Damage if the opponent is Shocked.",
+    "Passively gains True Accuracy while Frenzy is not active and he is below 10 Monster Mass; Critical Hits inflict a 6-second Bleed (X damage) plus a burst of X Energy Damage (2★ 70.4 / 3★ 186.8 / 4★ 468.4 / 5★ 938.4 / 6★ 1601.6 / 7★ 4067.2) if the opponent is Shocked.",
     "Gains Monster Mass (max 20) when inflicted with a Debuff (-70% chance vs Mutants) or when a Debuff fails due to Immunity, Purifying Debuffs after 1 second (0.5 seconds at 5+ Mass); blocking Basic Attacks (non-Well-Timed) consumes 1 Mass for a 0.85-second Unstoppable Buff.",
-    "Gets +X Physical Resistance per Monster Mass, and a 75% chance to Resist a Block Break while at least 1 Monster Mass is active.",
+    "Gets +X Physical Resistance (2★ 300 / 3★ 326.47 / 4★ 352.94 / 5★ 370.59 / 6★ 397.06 / 7★ 485.29) per Monster Mass, and a 75% chance to Resist a Block Break while at least 1 Monster Mass is active.",
     "Activating Unstoppable above 5 Monster Mass or reaching 20 Mass triggers Frenzy, making all hits Guaranteed Critical Hits while Monster Mass expires every 2 seconds and Debuffs cannot be Purified (15-second cooldown after Mass hits 0).",
-    "Heavy Attacks grant 4 Monster Mass and gain up to +X Attack Rating based on missing Health while Frenzied.",
-    "Special 1 (Monster Prod Strike) grants 2 Monster Mass and inflicts a 14-second Shock Debuff dealing X damage.",
-    "Special 2 (Holey Moley Bojutsu) gains +X Critical Damage Rating per hit and +X Attack Rating, and while Frenzied pauses Unstoppable Buffs and becomes Unblockable.",
+    "Heavy Attacks grant 4 Monster Mass and gain up to +X Attack Rating (2★ 132 / 3★ 350.25 / 4★ 878.25 / 5★ 1759.5 / 6★ 3003 / 7★ 7626) based on missing Health while Frenzied.",
+    "Special 1 (Monster Prod Strike) grants 2 Monster Mass and inflicts a 14-second Shock Debuff dealing X (2★ 123.2 / 3★ 326.9 / 4★ 819.7 / 5★ 1642.2 / 6★ 2802.8 / 7★ 7117.6) damage.",
+    "Special 2 (Holey Moley Bojutsu) gains +X Critical Damage Rating (2★ 425 / 3★ 462.5 / 4★ 500 / 5★ 525 / 6★ 562.5 / 7★ 687.5) per hit and +X Attack Rating (2★ 176 / 3★ 467 / 4★ 1171 / 5★ 2346 / 6★ 4004 / 7★ 10168), and while Frenzied pauses Unstoppable Buffs and becomes Unblockable.",
     "Special 3 (Subterranean Frenzy) grants 10 Monster Mass and triggers Frenzy if not on cooldown."
   ],
   "awakening": {
-    "summary": "Giganto Jr.'s Revenge grants up to +X Critical Damage Rating on all attacks based on missing Health, and up to +X Attack Rating while Unstoppable based on missing Health."
+    "summary": "Giganto Jr.'s Revenge grants up to +X Critical Damage Rating (2★ 300-2077.71 / 3★ 326.47-2261.03 / 4★ 352.94-2444.36 / 5★ 370.59-2566.66 / 6★ 397.06-2749.99 / 7★ 485.29-3361.1) on all attacks based on missing Health, and up to +X Attack Rating (2★ 44-176.01 / 3★ 116.75-467.02 / 4★ 292.75-1171.06 / 5★ 586.5-2346.01 / 6★ 1001-4004.02 / 7★ 2542-10168.04) while Unstoppable based on missing Health."
   },
   "rotations": {
     "short": "Build Monster Mass with Heavy Attacks or Special 1 (which also places a 14-second Shock for bonus Energy Damage on Crits), trigger Frenzy, and launch Special 2 for Unblockable guaranteed Critical Hits.",

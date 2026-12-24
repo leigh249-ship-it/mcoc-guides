@@ -14,7 +14,7 @@
   "utility": [
     "Special 1 (Rock Torrent): Gains 20 Attack Charges if below 6 Power Cosmic (or 3 Indestructible Charges until Rock Field expires if at 6+ Power Cosmic); Rock Field after SP1 has flat +40% Armor Break chance.",
     "Meteor Strike: Specials cost 100% less Power then drain Power Bar to 0 while Rock Field is active; last hit grants a Power Gain Buff generating 40% Max Power over 12 seconds (max 1).",
-    "Buried Alive: Inflicts a 2-second Stun Debuff and an Armor Break Debuff (-X Armor Rating for 25s, max 1)."
+    "Buried Alive: Inflicts a 2-second Stun Debuff and an Armor Break Debuff (-X Armor Rating (2★ 1133.33 / 3★ 1233.33 / 4★ 1333.33 / 5★ 1400 / 6★ 1500 / 7★ 1833.33) for 25s, max 1)."
   ],
   "awakening": {
     "summary": "Galactus' Favor (Passive): If Terrax has <1 Power Cosmic at fight start, gains 2; starts each fight with Rock Field active and 33.03–66% (33.08–66% on 2–4★) of Max Power."

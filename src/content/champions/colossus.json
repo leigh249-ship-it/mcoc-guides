@@ -18,12 +18,12 @@
     "Armor Shattered (when not fighting a Tech Champion)"
   ],
   "utility": [
-    "Starts the fight with 2 indefinite Armor Up Buffs plus 1 per X-Men Champion on his team (max 20 personal Armor Up Buffs), each granting +X Armor Rating and +X Critical Damage Rating.",
-    "Well-Timed Blocks grant a 15-second Armor Up Buff and inflict a 1-second Stun Debuff on contact Basic Attacks (or deal X direct damage on Parry if the Parry Mastery is active).",
-    "Heavy Attacks against a Stunned opponent Purify the Stun to grant a 3-second Passive Fury (+X Attack based on Armor), and Special and Heavy Attacks gain up to +X Attack Rating based on Armor Rating.",
+    "Starts the fight with 2 indefinite Armor Up Buffs plus 1 per X-Men Champion on his team (max 20 personal Armor Up Buffs), each granting +X Armor Rating (2★ 188.89 / 3★ 205.56 / 4★ 222.22 / 5★ 233.33 / 6★ 250 / 7★ 305.56) and +X Critical Damage Rating (2★ 52.58 / 3★ 57.22 / 4★ 61.86 / 5★ 64.95 / 6★ 69.59 / 7★ 85.05).",
+    "Well-Timed Blocks grant a 15-second Armor Up Buff and inflict a 1-second Stun Debuff on contact Basic Attacks (or deal X direct damage (2★ 92.5 / 3★ 245.5 / 4★ 614.5 / 5★ 1232 / 6★ 1982.5 / 7★ 5338) on Parry if the Parry Mastery is active).",
+    "Heavy Attacks against a Stunned opponent Purify the Stun to grant a 3-second Passive Fury (+X Attack (2★ 647.5 / 3★ 1718.5 / 4★ 4301.5 / 5★ 8624 / 6★ 13877.5 / 7★ 37366) based on Armor), and Special and Heavy Attacks gain up to +X Attack Rating (2★ 647.5 / 3★ 1718.5 / 4★ 4301.5 / 5★ 8624 / 6★ 13877.5 / 7★ 37366) based on Armor Rating.",
     "Special 1 (Russian Rushdown) grants an indefinite Armor Up Buff and has a flat 5% chance per Armor Up Buff to inflict a 2-second Stun Debuff.",
     "Special 2 (Piotr's Powerful Pummelling) is Unblockable and gives a 50% chance per Armor Up Buff to gain another 15-second Armor Up Buff that can exceed the Max Stack limit.",
-    "Special 3 (Utterly Unbreakable) inflicts an indefinite Passive Fatigue (-X Critical Rating) and activates Organic Steel, increasing damage reduced by Armor and Resistances by 2% per Armor Up Buff and making Colossus Unstoppable while Blocking."
+    "Special 3 (Utterly Unbreakable) inflicts an indefinite Passive Fatigue (-X Critical Rating (2★ 1700 / 3★ 1850 / 4★ 2000 / 5★ 2100 / 6★ 2250 / 7★ 2750)) and activates Organic Steel, increasing damage reduced by Armor and Resistances by 2% per Armor Up Buff and making Colossus Unstoppable while Blocking."
   ],
   "awakening": {
     "summary": "The Mighty Colossus! gives a chance (by tier) to gain a 15-second Armor Up Buff whenever one of his Immunities protects him, and a chance to convert an expiring Armor Up Buff into a permanent one."

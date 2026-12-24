@@ -16,7 +16,7 @@
   ],
   "utility": [
     "Special 1 (Solar Beam): Passively Unblockable and grants no Power below 1 enemy Power Bar (20s cooldown if struck by SP2/SP3); each hit spends 1 Solar Energy for instant Incinerate (Plasma vs Mutants; 3655.5, 6237, 15838.5 shown).",
-    "Close-Quarters Protocol: On activation, converts up to 3 personal Armor Ups into Solar Energy; slows time before each hit — tapping Block converts up to 4 personal Armor Ups into Solar Energy and deals a burst of X Energy Damage (multiplied for each prior burst).",
+    "Close-Quarters Protocol: On activation, converts up to 3 personal Armor Ups into Solar Energy; slows time before each hit — tapping Block converts up to 4 personal Armor Ups into Solar Energy and deals a burst of X Energy Damage (2★ 91.5 / 3★ 242.5 / 4★ 608 / 5★ 1218.5 / 6★ 2079 / 7★ 5279.5) (multiplied for each prior burst).",
     "Special 3 (Awakened Awareness): Indefinite non-stacking Fury Buff (+609.25 / 1039.5 / 2639.75 Attack Rating; unaffected by Ability Accuracy), granting +75% Ability Accuracy and Reversed Controls Immunity while active."
   ],
   "awakening": {

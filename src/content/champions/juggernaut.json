@@ -14,7 +14,7 @@
   ],
   "utility": [
     "Tremor: Activates Crimson Gem of Cyttorak if disabled; gains an Energize Buff (+25% Combat Power Rate) for 10 seconds.",
-    "Aftershock: Activates Crimson Gem of Cyttorak if disabled; each hit deals a burst of X Physical Damage; at Maximum Momentum, 100% chance to gain a +X Fury Buff for 10 seconds.",
+    "Aftershock: Activates Crimson Gem of Cyttorak if disabled; each hit deals a burst of X Physical Damage (2★ 88 / 3★ 233.5 / 4★ 585.5 / 5★ 1173 / 6★ 2002 / 7★ 5084); at Maximum Momentum, 100% chance to gain a +X (2★ 352 / 3★ 934 / 4★ 2342 / 5★ 4692 / 6★ 8008 / 7★ 20336) Fury Buff for 10 seconds.",
     "Avatar of Cyttorak: Activates Crimson Gem of Cyttorak if disabled and prevents it from being removed for 20 seconds; at Maximum Momentum, inflicts a 4-second Stun Debuff."
   ],
   "awakening": {

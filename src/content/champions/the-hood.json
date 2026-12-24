@@ -10,9 +10,9 @@
   ],
   "immunities": ["While Invisible: immune to all Stun effects (Signature Ability)"],
   "utility": [
-    "Eldritch Arc: 100% chance to inflict 7.5s Shock Debuff (X Energy Damage); if Shock expires after its full duration, 100% chance to inflict 3s Stun Debuff.",
+    "Eldritch Arc: 100% chance to inflict 7.5s Shock Debuff (X Energy Damage (2★ 259.5 / 3★ 687 / 4★ 1722 / 5★ 3451.5 / 6★ 5890.5 / 7★ 14959.5)); if Shock expires after its full duration, 100% chance to inflict 3s Stun Debuff.",
     "Occult Onslaught: 100% chance to apply 6.5s Fate Seal (Nullifies all Buffs, prevents new Buffs, reduces Opponent Ability Accuracy by 65%); activates Invisibility at end of attack.",
-    "Dark Pact: +X Attack Rating per full bar of Power the Opponent has; 100% chance to inflict 10s Bleed (X Direct Damage)."
+    "Dark Pact: +X Attack Rating (2★ 129.75 / 3★ 343.5 / 4★ 861 / 5★ 1725.75 / 6★ 2945.25 / 7★ 7479.75) per full bar of Power the Opponent has; 100% chance to inflict 10s Bleed (X Direct Damage (2★ 190.3 / 3★ 503.8 / 4★ 1262.8 / 5★ 2531.1 / 6★ 4319.7 / 7★ 10970.3))."
   ],
   "awakening": {
     "summary": "Dark Dealings (While Invisible): Immune to all Stun effects; firing a Bullet while Invisible has a 25–45% (20–39.99% on 2–4★) chance to Steal 10% of Opponent's current Power and gain twice that amount."
