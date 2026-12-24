@@ -16,6 +16,11 @@
     "At 100% reduction, becomes Immune to Debuffs"
   ],
   "utility": [
+    "How to play: vary your attacks, then strike with the move the Opponent just used to exploit it.",
+    "Varied attacks: lower enemy Ability Accuracy and raise Perfect Block chance until a Special hits him.",
+    "Exploit Weakness: 139.2 to 3156.8 (2★ to 6★) Direct Damage when matched within 10s; 5s cooldown.",
+    "Debuffs: each one weakens the next, up to full Immunity.",
+    "Heavy Attack: ends the Exploit cooldown.",
     "Special 1 (Use their Weaknesses): Causes 5s Bleed dealing X damage (26.1 / 69 / 173.1 / 346.95 / 591.9) per Debuff triggered on opponent this fight (max 10). Gains +X Attack (60.9 / 161 / 403.9 / 809.55 / 1381.1) per Debuff active on either fighter.",
     "Special 2 (Steal their Strengths): Causes 10s Armor Break reducing Armor by X (300 / 326.47 / 352.94 / 370.59 / 397.06) per Buff triggered on opponent this fight (max 10). Gains +X Attack (60.9 / 161 / 403.9 / 809.55 / 1381.1) per Debuff active on either fighter.",
     "Special 3 (Ideal Counter): Auto-triggers active Exploit Weakness target for X additional Direct Damage (139.2 / 368 / 923.2 / 1850.4 / 3156.8). Also inflicts SP1 Bleed (5s, max 10) and SP2 Armor Break (10s, max 10), and gains +X Attack (2★ 60.9 / 3★ 161 / 4★ 403.9 / 5★ 809.55 / 6★ 1381.1) per active Debuff."

@@ -11,6 +11,12 @@
     "Stun Immune while Cap's Shield Auto-Block is active (7s after Special)"
   ],
   "utility": [
+    "How to play: let the Opponent gain Power to build Gamma Power, then fire a Special to enter Cosmic Mode.",
+    "Always Active: immune to Nullify, Fate Seal, Stagger and Poison.",
+    "Gamma Power (max 6): 26.4 to 1525.2 (2★ to 7★) Attack each, from enemy Power Bars.",
+    "Cosmic Mode (3+ stacks): Furies of 44 to 2542 (2★ to 7★) per stack and 116.16 to 6710.88 (2★ to 7★) bursts on Lights.",
+    "Enemy Specials: Special Concussion. Heavy: Taunt.",
+    "After a Special: Auto-Block with Stun Immunity.",
     "Special 1 (Supersonic Impact): Inflicts 1.5s Stun Debuff; Cosmic Mode grants 10s Regeneration Buff (7% missing Health, -10% potency per Bleed on Overseer).",
     "Special 2 (Cleaving Strike): Inflicts 12s Disorient Debuff (-40% Defensive Ability Accuracy scaling with Gamma Power, -50% Block Proficiency); Cosmic Mode grants 12s 25% Energize Buff.",
     "Special 3 (Cosmic Assault): Inflicts 20s Physical Vulnerability Debuff (tiers: 566.67 / 616.67 / 666.67 / 700 / 750 / 916.67)."

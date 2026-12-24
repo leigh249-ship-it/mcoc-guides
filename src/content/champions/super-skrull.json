@@ -11,6 +11,11 @@
     "Immune to Shock, Incinerate, and Special Lock (Armor Up Buffs also grant +89.47 to 144.74 Critical Resistance)"
   ],
   "utility": [
+    "How to play: attack to collect Fury or block to collect Armor; five Buffs trigger Cosmic Energy Overload.",
+    "Always Active: immune to Shock, Incinerate and Special Lock; Furies give 52.58 to 85.05 (2★ to 7★) Block Penetration, Armor Ups 89.47 to 144.74 (2★ to 7★) Critical Resistance.",
+    "Hypnotic Gaze: a repeating Falter that ends in 566.67 to 916.67 (2★ to 7★) Energy Vulnerability.",
+    "Receptor Buffs (max 5): Fury (23.52 to 1360.96 (2★ to 7★)) from hitting, Armor Up (323.81 to 523.81 (2★ to 7★)) from being struck or blocking.",
+    "Overload (15s): Vigilance, Unblockable, Undermine or Nova Fists depending on the mix.",
     "Special 1 (Invisible Boulder Toss): On activation converts up to 5 Fury Buffs into 30s Armor Up Buffs (+323.81 to 523.81 Armor) and refreshes personal Vigilance and Undermine Buffs.",
     "Special 2 (Elastic Firestorm): On activation converts up to 5 Armor Up Buffs into Fury Buffs (+23.52 to 1360.96 Attack); each hit inflicts 5s Incinerate Debuff (205.8 to 11908.4 Energy Damage).",
     "Special 3 (For the Skrull Empire): Gains indefinite non-stacking +60% Aptitude Buff (Armor Up, Fury, Precision) and 100% chance for 3s Stun Debuff."

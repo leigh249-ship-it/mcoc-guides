@@ -10,6 +10,12 @@
     "Yelena is Immune to Poison effects"
   ],
   "utility": [
+    "How to play: build combo to 100 in Observation Mode, then unleash Elimination Mode.",
+    "Always Active: immune to Poison; Combo Shield and Endurance.",
+    "Critical Hits: land through Block with an Instant Bleed (39.46 to 2273.14 (2★ to 7★); 51.8 to 2983.96 (2★ to 7★) against immunity).",
+    "Observation: caps the attacker's Attack and builds combo quickly.",
+    "Elimination: all hits Critical, with a Reversal against Light and Heavy Attacks, while combo drains.",
+    "Heavy Attacks: Bleed Vulnerability.",
     "Special 1 (Pierce Defenses): Load armor-piercing rounds. Aim for suspected weak points. Debilitate target for easier disposal later. On activation, gain an Impact Passive increasing Block Penetration by X for 10 seconds. [Block Penetration by tier (2★–7★): 2★: 1390.91 | 3★: 1513.64 | 4★: 1636.36 | 5★: 1718.18 | 6★: 1840.91 | 7★: 2250] Observation: While this Impact is active, Yelena gains +5 Combo Meter each time she hits her target’s Block. Elimination: While this Impact is active, Yelena can execute a Reversal against Medium Attacks.",
     "Special 2 (Disorient or Dispatch): Lay down suppressing fire. Blind and disorient target with flashbang. Study target's reactions. Eliminate at your discretion. The final hit inflicts a non-stacking Disarm Passive for 15 seconds. This can be inflicted through Block. Observation: Inflicting Disarm grants +50 Combo Meter. Elimination: Inflicting Disarm refreshes all Bleed Vulnerability effects then pauses them for 8 seconds.",
     "Special 3 (Go Dark): Target has been blinded. Switching to night vision. Approaching via blind spot. Target eliminated. Inflict a Critical Bleed Passive dealing X Direct Damage multiplied by Yelena’s Critical Damage Multiplier over 12 seconds. This Bleed starts paused for 12 seconds if Yelena’s target is Indestructible or below 5% Max Health. [Direct Damage by tier (2★–7★): 2★: 277.5 | 3★: 735 | 4★: 1840.5 | 5★: 3688.5 | 6★: 6294 | 7★: 15985.5]"

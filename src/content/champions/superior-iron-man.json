@@ -8,8 +8,16 @@
     "#Stark Tech",
     "#Illuminati"
   ],
-  "immunities": ["Always Active: incoming Bleed, Incinerate and Shock effects have 50% less potency (+15% per unique Superior Buff active)","Further advancement: Willpower Mastery is 75% less potent, and Bleed, Incinerate and Shock Resistance rise 5% per rank"],
+  "immunities": [
+    "Always Active: incoming Bleed, Incinerate and Shock effects have 50% less potency (+15% per unique Superior Buff active)",
+    "Further advancement: Willpower Mastery is 75% less potent, and Bleed, Incinerate and Shock Resistance rise 5% per rank"
+  ],
   "utility": [
+    "How to play: collect different Superior Buffs with second Mediums and Intercepts; more unique ones mean more power.",
+    "Always Active: resists Bleed, Incinerate and Shock; each Buff adds 89.47 to 144.74 (2★ to 7★) Armor and 8.65 to 498.65 (2★ to 7★) Attack.",
+    "Buffs: Armor Up, Energy Resistance, Critical Resistance, Regeneration or Amplify (35s, shorter with more of them).",
+    "Auto-Block: at 3+ unique Buffs, much better at 5+.",
+    "Heavy charge: Instinct, to Parry non-contact attacks.",
     "Special 1 (Repulsor Ray): For each unique Superior Buff on Tony, inflicts an Armor Break Debuff reducing Armor Rating by X (34.69 - 56.12) for 10s. If 2+ unique Superior Buffs are active, gains Superior Power Gain Buff (40% of a Bar of Power over 10s, won't trigger if active).",
     "Special 2 (Uni-Beam): On activation, gains 1 copy of each active Core Superior Buff. Inflicts non-stacking 15s Armor Break Debuff reducing Armor Rating by X (300 - 485.29), with +50% potency per Buff on Tony.",
     "Special 3 (Billion-Dollar Punch): Gains Superior Fury Buff (+86.5 - 4986.5 Attack Rating) for 10s; while active, pauses all other Superior Buffs (won't trigger if active)."

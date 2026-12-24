@@ -10,8 +10,15 @@
     "#10 Year Challenge",
     "#Midnight Sons"
   ],
-  "immunities": ["Resists Wither: consumes up to 1 of each type of Spell to Purify the Debuff"],
+  "immunities": [
+    "Resists Wither: consumes up to 1 of each type of Spell to Purify the Debuff"
+  ],
   "utility": [
+    "How to play: stack up to 3 Eldritch Spells, and charge a Heavy to turn Eldritch Energy into Power.",
+    "Mandalas: Orange, Green, Blue; the fourth Light moves to the next.",
+    "Spells (14s): Balthakk (818.52 to 1324.07 (2★ to 7★) Physical Resistance and Energy on hits), Watoomb (heals from Energy Damage), Valtorr (38.6 to 2229.2 (2★ to 7★) Energy bursts and Unstoppable against Buffs).",
+    "Eldritch Energy (max 100): over time; at max, a Light or Medium on him bursts 308.8 to 17833.6 (2★ to 7★) Energy Damage.",
+    "Heavy charge: massive Power Gain and brief Unstoppable.",
     "Special 1 (Portal Punch): On activation, casts an Eldritch Spell associated with currently active Mandala (Orange: Bastion of Balthakk; Green: Absorption of Watoomb; Blue: Virtue of Valtorr).",
     "Special 2 (Beam of the Octessence): +X Attack Rating (119.66 / 317.44 / 795.46 / 1594.64 / 2720.56 / 6910.52) per active Spell; last 2 hits deal Energy Damage. Unblockable if Unstoppable from Heavy charge. Refreshes all active Spells.",
     "Special 3 (Dimensional Portal World Tour): Final hit applies Fate Seal Debuff for 3s (+1s per active Spell). Refreshes all active Spells (or casts one of each Spell if none active)."

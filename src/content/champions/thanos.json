@@ -11,6 +11,10 @@
   ],
   "immunities": [],
   "utility": [
+    "How to play: a simple heavy hitter who gathers Armor and Fury as the fight goes.",
+    "When struck: 10% chance of a 800 to 1294.12 (2★ to 7★) Armor Up.",
+    "All Attacks: 11% chance of a 101.75 to 5861.35 (2★ to 7★) Attack Fury for 7s.",
+    "Fight start: 16% Power.",
     "Special 1 (Obliterate): Deals True Damage (ignores Armor); 100% chance to inflict 7s Heal Block.",
     "Special 2 (Terminate): Deals True Damage (ignores Armor); 100% chance to inflict 7s Heal Block.",
     "Special 3 (Exterminate): 100% chance to inflict 7s Heal Block."

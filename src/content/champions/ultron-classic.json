@@ -12,6 +12,12 @@
     "Advanced robotics provide full immunity to Poison and Bleed effects"
   ],
   "utility": [
+    "How to play: a straightforward robot with Armor, a timed Evade and Fury.",
+    "Always Active: immune to Poison and Bleed.",
+    "Armor: 3733.33 to 6416.67 (1★ to 7★) Armor Rating each 15% Health lost, and 84.21 to 144.74 (1★ to 7★) by chance while Blocking.",
+    "Evade: every 7s.",
+    "Basic Attacks: 19% Radiation (33.3 to 3726.27 (1★ to 7★) Poison damage).",
+    "Every 5 attacks: a 22.5 to 2517.75 (1★ to 7★) Attack Fury.",
     "Special 1 (Encephalo-Ray): function Heal Block(remove all Poison effects, 1.5 seconds per Poison removed) function Stun(40% chance, 3 seconds) A powerful blast to knock back any opponent foolish enough to be in its way.",
     "Special 2 (Attack Routine 11010100): function Heal Block(remove all Poison effects, 1.5 seconds per Poison removed) function Stun(40% chance, 3 seconds) You don't need advanced algorithms to understand what Ultron is communicating here.",
     "Special 3 (Eradication): function Heal Block(remove all Poison effects, 1.5 seconds per Poison removed) function Stun(40% chance, 3 seconds) Ultron believes that peace can only be achieved by eradicating humanity."

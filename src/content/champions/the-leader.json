@@ -15,6 +15,11 @@
     "Reduces non-SP3 incoming damage by 1% per personal Debuff on opponent (Defender: 3% vs Skill, 4% vs non-Skill)"
   ],
   "utility": [
+    "How to play: stack Spectre and Wither, then keep the Opponent on the open Green Door.",
+    "Always Active: immune to Poison; his Debuffs can't be Purified or Cleansed and reduce incoming damage.",
+    "First Light: Spectre. Third Light: Wither.",
+    "Gamma Radiation: at 100 the Green Door opens, giving a 2.45 to 140.79 (2★ to 7★) Fury per Debuff.",
+    "On the open door: Degeneration bursts of 2.77 to 159.56 (2★ to 7★) per Debuff.",
     "Special 1 (Gamma-infused Aerial Combat): Each hit inflicts 1 Spectre Debuff (works through Block). Final hit inflicts 9s 25% Vitality Passive if opponent's Regen Rate is <=0%.",
     "Special 2 (Gamma Blast Assault): Each hit inflicts 1 Wither Debuff. Final hit inflicts non-stacking 18s Power Dissolve Debuff (4.89 to 281.58 Direct Damage by tier) if opponent's Ability Power Rate is <=0%.",
     "Special 3 (All According to Plan): Inflicts 14s Degeneration Debuff (1956 to 112632 Direct Damage by tier). If Green Door is open, first gains 10 Fury Passives and inflicts indefinite 10% Degeneration Vulnerability Passive (max 3)."

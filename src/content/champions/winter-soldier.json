@@ -10,6 +10,9 @@
   ],
   "immunities": [],
   "utility": [
+    "How to play: switch Ammo to suit the Opponent, and fire Specials while Fury is up.",
+    "All Attacks: 11% chance of a 7s Fury of 86.5 to 1963.5 (2★ to 6★) Attack.",
+    "Ammo: changes after each Special, or dash back and hold Block for 1.5s.",
     "Special 1 (Deuces are Wild): 55% chance to inflict Bleed dealing X Direct Damage (164.35 / 435.1 / 1090.6 / 2185.95 / 3730.65) over 4 seconds (up to 2 Bleeds). Plus active Ammo effect (Armor Piercing / Incendiary / Hollow Point).",
     "Special 2 (1945): 85% chance to inflict Bleed dealing X Direct Damage (198.95 / 526.7 / 1320.2 / 2646.15 / 4516.05) over 4 seconds. Plus active Ammo effect.",
     "Special 3 (Fist of the Red Army): 100% chance to inflict Bleed dealing X Direct Damage (397.9 / 1053.4 / 2640.4 / 5292.3 / 9032.1) over 3.5 seconds. Plus active Ammo effect."

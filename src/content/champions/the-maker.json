@@ -14,6 +14,12 @@
     "Contingency Plans grants 4s Stun Immunity when Tactical Evasion Stun fails or is removed early"
   ],
   "utility": [
+    "How to play: choose Planned Obsolescence before the fight and use the Plasma Mine for damage.",
+    "Always Active: immune to Neuroshock and Reversed Controls; no Critical Hits.",
+    "Planning Charges: persist across a quest; spend up to 3 on Power Drain (30% to 60% (2★ to 7★)), Siphon (12% to 16% (2★ to 7★)) or Cowardice (15% to 25% (2★ to 7★)).",
+    "Well-Timed Blocks: Evade instead, with a Stun (8s cooldown).",
+    "Heavy: Heal Block and 85.5 to 4927.5 (2★ to 7★) Plasma burst.",
+    "Plasma Mine: 209 to 12045 (2★ to 7★) damage and Suppression.",
     "Special 1 (What's Yours is Mine): Deploy a Plasma Mine in front of The Maker.",
     "Special 2 (Elastic Gatling): On activation, removes Plasma Mine recharge. If Opponent is not Blocking, triggering Plasma Mine during SP2 overcharges it (+200% base potency, +40% per personal Suppression) and destroys it. Gain 1 Planning Charge (+1 per 3 Suppressions) on overcharged Mine trigger.",
     "Special 3 (Flexible Schemes): Re-trigger selected Pre-Fight Planned Obsolescence Passives. Moves existing Plasma Mine behind Opponent and empowers it for 12s (auto-recharges every 0.5s)."

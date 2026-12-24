@@ -9,6 +9,11 @@
   ],
   "immunities": [],
   "utility": [
+    "How to play: a long-quest Champion: store Symbiote Buffs in the RNA Bank so he starts later fights stronger.",
+    "Aberration: every full cycle grants a random Buff; repeats are weaker.",
+    "Buffs (12s): Fury (116.35 to 7022.6 (2★ to 7★)), Precision (425 to 687.5 (2★ to 7★)), Power Gain, Armor Up (1133.33 to 1833.33 (2★ to 7★)), Regeneration (232.02 to 13971.51 (2★ to 7★)) or Perfect Block.",
+    "Specials and Heavies: move Buffs into the Bank (3 per fight, 10 per quest), all active at the next fight start.",
+    "Critical Hits: 55% Bleed (143.2 to 8643.2 (2★ to 7★)), or a Degeneration against immunity.",
     "Special 1 (Symbiotic Siphon): Each strike has 85% chance to siphon an additional X Health (10.74 / 28.56 / 71.58 / 149.58 / 255.24 / 648.24) as direct damage and feed it to Aberration (+10% charge).",
     "Special 2 (Caustic Onslaught): 75% chance to apply Toxic Armor Buff to Opponent (+X Armor: 728.57 / 792.86 / 857.14 / 900 / 964.29 / 1178.57 for 15s); striking an Opponent with Toxic Armor deals up to +90% additional direct damage based on Opponent's Armor.",
     "Special 3 (Ravenous Ambush): Does not lock Symbiote Buffs into RNA Bank, instead activates all Symbiote Buffs locked in the RNA Bank."

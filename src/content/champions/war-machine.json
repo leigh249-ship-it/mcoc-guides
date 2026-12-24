@@ -8,8 +8,15 @@
     "#Size: M",
     "#Stark Tech"
   ],
-  "immunities": ["Support Pre-Fight: grants 2 Cleanse Charges, each Purifying a Debuff"],
+  "immunities": [
+    "Support Pre-Fight: grants 2 Cleanse Charges, each Purifying a Debuff"
+  ],
   "utility": [
+    "How to play: pick an Armory Boost before the fight, for him or another Tech Champion.",
+    "Always Active: an Armor Up of 2894.59 to 4682.43 (2★ to 7★) Armor.",
+    "Charges (max 5): 2 per quest, more for wins with #Hero teammates.",
+    "Boosts: Support (2 Cleanses), Fortify (Energy Resistance) or Skirmish (up to 20.76 to 1196.76 (2★ to 7★) Attack and longer Debuffs).",
+    "Heavy Attacks: refresh his Debuffs (20s cooldown).",
     "Special 1 (Blast Barrage): Each shot has 100% chance to inflict Suppression Debuff (-10% Combat Power Rate for 10s, applies on Blocked hits, max 5) and Invalidates 1 Prowess per Suppression applied. Each shot has 60% chance (+60% per Armor Break) to inflict Rupture Debuff dealing X Physical Damage (103.8 / 274.8 / 688.8 / 1380.6 / 2356.2 / 5983.8) over 5.5s.",
     "Special 2 (Shoulder Artillery): 100% chance to inflict an Armor Break Debuff, removing an Armor Up Buff and reducing Armor Rating by X (2550 / 2775 / 3000 / 3150 / 3375 / 4125) for 30s (max 2 stacks).",
     "Special 3 (Heavy Ordnance): 100% chance to inflict a 3.5s Stun Debuff. Gains a Fury Passive (+X Attack Rating: 95.15 / 251.9 / 631.4 / 1265.55 / 2159.85 / 5485.15) for 30s, plus an additional Fury Passive per Armor Break on Opponent."
