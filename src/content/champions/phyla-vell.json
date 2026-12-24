@@ -1,0 +1,35 @@
+{
+  "name": "Phyla-Vell",
+  "class": "Cosmic",
+  "tags": [
+    "#Offensive: Burst",
+    "#Defensive: Utility",
+    "#Hero",
+    "#Guardians of the Galaxy",
+    "#Kree",
+    "#Size: L"
+  ],
+  "statBasis": "6★ Rank 5, Signature 200 (Ascended)",
+  "immunities": [
+    "Immune to Poison and Special Lock",
+    "Takes no damage from Power Burn",
+    "Ability Power Rate cannot be reduced below 100% by non-Mystic Champions"
+  ],
+  "utility": [
+    "How to play: keep the Precision chain going to build Oblivion Energy, then release a Heavy to turn it into Power Gain and a Resonance Buff, and cancel into Special 2 for a big burst. Special 1, especially above 2 bars, builds Energy fast.",
+    "Always Active: her attacks deal Energy Damage. Her Special Attack hits deal True Damage against non-Mystic Champions. Her Offensive Combat Power Rate is reduced by 10% and can't be reduced further against Tech Champions.",
+    "Precision chain (max 10): the first hit of a combo and Combo-Enders grant a +562.5 Precision Buff for 3.5s, refreshed by new ones and paused during Strikers, Specials and her Heavy. Interrupting with a Light or Medium makes the following non-Ending hits grant Precision too, and Dexterity dodges grant one (0.3s cooldown). As a Defender, being struck by the same Basic Attack twice in a row grants one. 3 or more Precisions grant Undermine, and 5 or more give Special Attacks 100% Critical Hit chance.",
+    "Oblivion Energy (max 250): +1 per Buff gained (3 as a Defender), +1 per overstacked Precision, +10 for breaking Auto-Block while Undermine is active (2s cooldown), and up to 50 per bar of Power Drained or Burned.",
+    "Unleash Oblivion: releasing a Heavy (as a Defender, reaching 100 Energy) consumes all Energy for a dormant Resonance that activates on the next Special (20% potency per 10 Energy), and a 0.75s Power Gain of 6.7% Max Power per 10 Energy (up to 67%). She is Immune to Power Drain and Burn while it lasts.",
+    "Special 1 (Enveloping Deterioration): consumes all her Power for up to 20 Oblivion Energy per bar, or 30 if used above 2 bars.",
+    "Special 2 (Embrace Oblivion): only usable with dormant Resonance. Cancelling into it after the second hit of her Heavy grants +796.8 Attack Rating for the Special.",
+    "Special 3 (Inescapable Fate): +324.7 Attack Rating per Buff on her. If the Opponent is at 5% Health or less, it instead deals Direct Damage equal to 5% of their Max Health. Once per fight, her Precisions also last 20% longer."
+  ],
+  "awakening": {
+    "summary": "Martyr of Death: her Resonance is 50% stronger. Against non-Mystic Opponents she gains 3 Oblivion Energy per second while suffering an Energy damage effect. Winning with Special 2 or 3 starts her next fight with 30 Oblivion Energy (doubled if the Opponent was Adam Warlock)."
+  },
+  "defenseTips": "Don't strike her with the same Basic Attack twice in a row, which gives her Precision. Buffs feed her Oblivion Energy, and at 100 she regains about 2 bars of Power almost at once. Don't rely on Poison, Special Lock or Power Burn damage.",
+  "bestRelic": "Ms. Marvel Relic",
+  "synergyBonuses": "No Matter the Cost (Moondragon) — Phyla-Vell: Special 1 used above 2 bars grants 5 more Oblivion Energy per bar, and with Moondragon's Pre-Fight Ability she becomes Immune to Reversed Controls for the Quest. Requires 3★ or higher. Unique Synergy. | A Cost too Great (Moondragon) — Moondragon: when she would be Knocked Out, gain Death Immunity for 6s, and Punishing Specials triggers a Mind Blast. Requires 3★ or higher. Unique Synergy. | Life and Death (Adam Warlock) — Phyla-Vell: starts each fight with 15 Oblivion Energy (25 if that Opponent defeated her before). Adam Warlock: Swiping Up during Special 2 keeps him out of the Stasis Pod and grants a non-stacking +200 Cruelty Buff for 12s. Requires 6★ or higher. Unique Synergy. | Better Luck Next Time (Nova, Star-Lord) — Phyla-Vell: 2 extra Oblivion Energy when gaining a Buff from Quest Nodes. Nova: Intercepts grant 16 extra Nova Charges. Star-Lord: Special 1 pauses Elemental Gun effects for 6s. Requires 5★ or higher. Unique Synergy. | Threats to the Cosmos (Annihilus, Ultron, Thanos, Adam Warlock, Ronan) — Phyla-Vell: +8% Attack Rating against #Villains. Other Synergy Champions: +8% Attack Rating against #Heroes. Requires 4★ or higher. Unique Synergy. | Teammates (Rocket Raccoon, Drax, Mantis, Gamora) — All Champions: +3, 4 or 5% Perfect Block Chance. | Romance (Moondragon) — All Champions: +3, 4 or 5% Combat Power Rate.",
+  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-phyla-vell/"
+}

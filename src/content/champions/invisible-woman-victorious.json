@@ -1,0 +1,26 @@
+{
+  "name": "Invisible Woman (Victorious)",
+  "class": "Science",
+  "tags": [
+    "#Defensive: Utility",
+    "#Villain",
+    "#Size: S",
+    "#Victorious Four"
+  ],
+  "statBasis": "6★ Rank 5, Signature 200 (Ascended)",
+  "utility": [
+    "How to play: build Trauma with long-charged Heavy Attacks, using her Invisibility to charge safely, then keep it paused with Well-Timed Blocks, which also help bring Invisibility off cooldown.",
+    "The Best Offense: Well-Timed Blocks inflict a 4% Trauma Debuff for 20s (max 20) and pause her Traumas for 4s. If she would be struck while charging or performing a Heavy, she gains an Invisibility Passive for 3s (cooldown 20s, or until she Well-Timed Blocks 3 hits). Her Heavy can be charged longer and draws the Opponent in; landing it inflicts up to 10 Traumas based on the charge. Cancelling the charge into a Special keeps building and applies them on its first hit.",
+    "Furious Victory: knocking down the Opponent inflicts a 3s Provoke. A Well-Timed Special Attack (used while the Opponent is attacking or Dashing at you) grants a +1080.5 Fury Passive per Special level for 30s, paused during Specials. Each fight won gives a Persistent Victory Charge (max 3) that makes personal Furies 20% stronger for the rest of the Quest.",
+    "Special 1 (Field Trip): gain a Fury Passive from Furious Victory.",
+    "Special 2 (Force Smash): for each Furious Victory Fury, gain a +432.2 Fury Passive for 2.5s.",
+    "Special 3 (Now You See Me, Now You Don't): inflicts an indefinite 10% Debilitate Debuff per #Victorious Four Champion on the team (max 4)."
+  ],
+  "defenseTips": "Hitting her while she charges or performs a Heavy triggers Invisibility, so be patient when she holds one. Her Well-Timed Blocks put Trauma on you.",
+  "bestRelic": "Morbius Relic",
+  "synergyBonuses": "The Victorious Four – Sue (Human Torch (Victorious), Mister Fantastic (Victorious), Thing (Victorious)) — Invisible Woman (Victorious): with all three present, an Opponent crossing a bar of Power gets a 55% Wither Debuff for 10s, and with 2 or more also a 5% Power Dissolve Debuff. Unique Synergy. | Shielded Strikes – Johnny (Human Torch (Victorious)) — Human Torch (Victorious): Invisible Woman (Victorious)'s Victory Charges also make Human Torch's personal Furies 10% stronger (only the highest rarity Invisible Woman (Victorious) counts). Unique Synergy. | Shielded Strikes – Reed (Mister Fantastic (Victorious)) — Mister Fantastic (Victorious): Invisible Woman (Victorious)'s Victory Charges also make Mister Fantastic's personal Furies 10% stronger (only the highest rarity Invisible Woman (Victorious) counts). Unique Synergy. | Shielded Strikes – Ben (Thing (Victorious)) — Thing (Victorious): Invisible Woman (Victorious)'s Victory Charges also make Thing's personal Furies 10% stronger (only the highest rarity Invisible Woman (Victorious) counts). Unique Synergy. | Guardian of Latveria (Doctor Doom) — Invisible Woman (Victorious): when the Opponent Misses, they take 50% of Attack as a burst of Physical Damage. Unique Synergy. | See Right Through You (Invisible Woman) — All Champions: Heavy Attack hits gain +20% Attack Rating.",
+  "awakening": {
+    "summary": "Together, Victorious: at the start of each fight, inflict a 40% Suppression Debuff per #Victorious Four Champion on the team (max 4), each lasting 4s and expiring one at a time. Gain +195.65 Energy and Physical Resistance for each Debuff on the Opponent, up to 10."
+  },
+  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-the-victorious-four/"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Hobgoblin (Phil Urich)",
+  "class": "Tech",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Villain",
+    "#Size: M"
+  ],
+  "statBasis": "6★ Rank 5, Signature 200 (Ascended)",
+  "immunities": [
+    "Immune to Poison",
+    "Delirium durations reduced by 10% per Maniacal Charge (max 90%)"
+  ],
+  "utility": [
+    "How to play: build Maniacal Charges, charge a Heavy for 0.5s for his Lunatic Laugh, then cancel into Special 2 so his Incinerates tick much faster. At 16 or more Charges his Specials are Unblockable, which helps intercept and punish dashes.",
+    "Sword and Serum: a repeated Light or Medium Attack in a chain inflicts an Incinerate Debuff dealing 1570.8 Energy Damage over 40s. Glancing Hits from him also leave a personal Incinerate (1s cooldown).",
+    "Maniacal Charges (max 30): last 7s, pausing while he charges a Heavy and during the Opponent's Specials. +1 from his third Light Attack, and +1 for stopping a Regeneration with Heal Block or Well-Timed Blocking an Unblockable attack with Steadfast (5s cooldown). At 10 or more he gains Instinct (5 or more against Mutants).",
+    "Lunatic Laugh: charging a Heavy for 0.5s (it can be held longer) makes his Damaging effects on the Opponent tick 250% faster for 10s, paused while charging. Using Special 1 or 2 during or just after starting a Heavy raises this to 500%.",
+    "Own Bag of Tricks: the first hit of a Special triggers a 22s effect based on the last Basic Attack. Light gives Heal Block, Medium gives him Steadfast, Heavy gives a 250 Energy Vulnerability. At 16+ Charges, Specials are Passively Unblockable and trigger all three.",
+    "Special 1 (Winged Mischief): each hit grants +2 Maniacal Charges.",
+    "Special 2 (Death from Above): the final three hits each inflict a 4908.75 Incinerate Passive for 20s, +20% base potency per Charge. Then half his Charges are consumed (2 are regained if Lunatic Laugh is active).",
+    "Special 3 (Bomb Voyage): a 3s Stun, a non-stacking 23562 Incinerate Passive for 20s and +8 Maniacal Charges."
+  ],
+  "awakening": {
+    "summary": "Goblin Knight: starts each fight with 3 Maniacal Charges. Lunatic Laugh also makes his Steadfast and non-Damaging Debuffs expire 50% slower, and his Energy Vulnerability gains 15% flat potency."
+  },
+  "defenseTips": "His repeated Light and Medium hits Incinerate you, so don't Block long chains carelessly. A held Heavy is his Lunatic Laugh, which makes those Incinerates burn much faster. Don't rely on Poison.",
+  "bestRelic": "Sentinel Relic",
+  "synergyBonuses": "My Own Twist (Green Goblin) — Hobgoblin: activating a Striker refreshes his Incinerates. Green Goblin: starts each fight with 50% Spirit and gains 20% when a Striker leaves. Requires 6★ or higher. Unique Synergy. | Laughter Amongst The Stars (Red Goblin) — Hobgoblin: starts each fight with half a bar of Power. Red Goblin: inflicts a Carnage Bomb Incinerate when a Miss, Auto-Block or Evade fails to trigger (3s cooldown). Requires 5★ or higher. Unique Synergy. | Working Overtime (Kingpin) — Hobgoblin: the final hit of Special 2 inflicts Root for 3s. Kingpin: with no Overpower active, his next Overpower Buff lasts 20% longer. | Spidey Enemies (Spider-Man (Classic)) — Hobgoblin and #Spider-Verse Heroes: +155 Critical Rating. | Rivals (Jack O'Lantern, Vulture, Doctor Octopus, Lizard, Silver Sable) — All Champions: +115 Critical Damage Rating.",
+  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-hobgoblin/"
+}

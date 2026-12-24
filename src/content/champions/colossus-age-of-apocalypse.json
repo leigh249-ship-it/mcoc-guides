@@ -1,0 +1,33 @@
+{
+  "name": "Colossus (Age of Apocalypse)",
+  "class": "Mutant",
+  "tags": [
+    "#Defensive: Guard",
+    "#Hero",
+    "#Metal",
+    "#Size: XL",
+    "#X-Men"
+  ],
+  "statBasis": "6★ Rank 5, Signature 200 (Ascended)",
+  "immunities": [
+    "Immune to Disorient, Bleed, Incinerate, Coldsnap and Frostbite"
+  ],
+  "utility": [
+    "How to play: use Special 2 to go Berserk, then throw as many Unstoppable Special 1s as you can before it ends. Double tap Block to use Steel Burst and restart your combo, and chain hits and Strikers to build Osmium Prowess.",
+    "Always Active: the Opponent's Critical Damage Rating is set to 0 when he is Critically Hit or Blocks any hit. Skill Champions' personal Fury Buff and Decelerate Ability Accuracy are reduced by 100%.",
+    "Steel Burst: double tap Block while Rooted, while Dashing forward or during a non-Combo-Ending Basic Attack. It is non-contact, deals 6998.25 Physical Damage, grants 0.75s of Unstoppable, resets the Basic Attack combo and removes Stun. On hit, gain 4 Osmium Prowess. 16s cooldown, which expires at once when he is Rooted.",
+    "Osmium Prowess: his Prowess becomes indefinite Passives (max 30), each +5% Special Damage and +57.69 Armor Rating (plus +57.69 Physical Penetration against Skill Champions), and their Ability Accuracy can't be reduced. He starts with 1 per #X-Men Champion on the team, himself included. After either Champion lands 4 or more consecutive non-Special hits (into the Opponent or their Block), each hit grants 1.",
+    "With 10+ Prowess, Steel Burst's hit inflicts Fear for 16s. With 30+, being hit by a Light or Medium Attack gives a 2.5% chance per Prowess to use Steel Burst, consuming 30 Osmium Prowess (as a Defender it needs 10 and consumes 10).",
+    "Unstoppable: stacks to 1 and pauses during his Special Attacks and Strikers. While Unstoppable, Special Attacks gain +9000 Critical Rating. As a Defender it lasts 2s longer.",
+    "Special 1 (Fists of Fullmetal Fury): a 12s Counterpunch Charge, not spent while Unstoppable, on Well-Timed Blocks of contact non-Special Attacks or on non-final hits of Special Attacks. As a Defender, if it runs out he gains its Unstoppable.",
+    "Special 2 (KRAKABOOOM): a +3952.5 Berserk Passive for 26s and 0.75s of Unstoppable. While Berserk, Unstoppables last 4.25s longer, Steel Burst recharges 75% faster, the Osmium Prowess limit rises by 40, and Skill Opponents' Regeneration Rate can't exceed 0% at or below 5% Health. As an Attacker, Special 2 and 3 are locked while it lasts. All Osmium Prowess is consumed when it ends.",
+    "Special 3 (Armageddon Minus Zero): gain the Berserk Passive with 75% longer duration."
+  ],
+  "awakening": {
+    "summary": "The Mighty Rasputin: being Immune to an effect gives a 49.97% chance to gain Osmium Prowess (0.2s cooldown). When Berserk ends, each Prowess has a 20.04% chance to be kept (up to 15). While he has Osmium Prowess, Physical Thorns damage is reduced by 60%, plus 2% per Prowess."
+  },
+  "defenseTips": "Long strings of hits from either side give him Prowess, and with 10 or more he can Steel Burst into you when you hit him with a Light or Medium and become Unstoppable. Special 2 makes him Berserk. Don't rely on Bleed, Incinerate, Coldsnap, Frostbite or Disorient.",
+  "bestRelic": "Expert Mutant Relic of Ferocity (Magneto statcast)",
+  "synergyBonuses": "Big Shiny Mountain (Magik) — Colossus: starts the fight with 5 extra Osmium Prowess. Magik: when Limbo ends, Instantly Regenerate 40% of the Incinerate and Coldsnap damage taken, and Regeneration Rate can't drop below 90% while healing from Limbo. Requires 6★ or higher. Unique Synergy. | A Terrible Cost (Kitty Pryde, Gambit) — Colossus: +25% Berserk duration. Kitty Pryde: once per Phase, a missed final hit of an Opponent's Special pauses Phase for 0.5s. Gambit: +3 maximum Kinetic Charges. Requires 5★ or higher. Unique Synergy. | Freedom Fighters (Magneto, Sabretooth, Sauron) — Colossus: starting a fight at 60% Health or more, he loses 10% of Max Health and regenerates 15% over 30s. Magneto, Sauron, Sabretooth: count as #Hero instead of #Mercenary or #Villain. All Champions: #Heroes gain 7% more Fury Passive and Prowess potency. Requires 4★ or higher. Unique Synergy. | Boiling Point (Mangog, Sasquatch) — Synergy Champions: +10% Attack Rating and +300 Armor Rating while Berserk, Enraged or during Wrath of Tanaraq. Requires 3★ or higher. Unique Synergy. | Teammates (Rogue, Iceman, Nightcrawler, Jubilee) — All Champions: +5% Perfect Block Chance. | Enemies (Apocalypse, Mister Sinister, Cyclops (Blue Team), Wolverine) — All Champions: +155 Critical Rating.",
+  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-colossus-age-of-apocalypse/"
+}

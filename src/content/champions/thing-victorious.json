@@ -1,0 +1,29 @@
+{
+  "name": "Thing (Victorious)",
+  "class": "Science",
+  "tags": [
+    "#Defensive: Tank",
+    "#Villain",
+    "#Size: XL",
+    "#Victorious Four"
+  ],
+  "statBasis": "6★ Rank 5, Signature 200 (Ascended)",
+  "immunities": [
+    "Immune to Bleed, Shock, Armor Break and Armor Shattered"
+  ],
+  "utility": [
+    "How to play: stay aggressive to build Stone Stacks. At 15 he becomes Unstoppable. Charge a Heavy to turn the stacks into Fragility, which boosts his Critical Hits. You can cash out before 15.",
+    "Stone Stacks (max 15): gained when either Champion is struck or Blocks, lasting 3s and refreshed by new ones. At 15 he gains a 3s Unstoppable Passive, paused while he has stacks; while it is active he gains no stacks and +70% Combat Adrenaline. Charging a Heavy consumes all stacks, each inflicting a +169.35 Fragility Debuff for 20s (max 15).",
+    "Furious Victory: knocking down the Opponent inflicts a 3s Provoke. A Well-Timed Special Attack (used while the Opponent is attacking or Dashing at you) grants a +1080.5 Fury Passive per Special level for 30s, paused during Specials. Each fight won gives a Persistent Victory Charge (max 3) that makes personal Furies 20% stronger for the rest of the Quest.",
+    "Special 1 (Fists of Stone): gain a Fury Passive from Furious Victory.",
+    "Special 2 (Rush Down): for each Furious Victory Fury, gain a +432.2 Fury Passive for 2.5s.",
+    "Special 3 (It's Clobberin' Time!): inflicts an indefinite 10% Debilitate Debuff per #Victorious Four Champion on the team (max 4)."
+  ],
+  "defenseTips": "Trading hits and Blocking both build his Stone Stacks towards Unstoppable. Don't rely on Bleed, Shock or Armor Break.",
+  "bestRelic": "Captain America (Infinity War) Relic",
+  "synergyBonuses": "The Victorious Four – Ben (Human Torch (Victorious), Invisible Woman (Victorious), Mister Fantastic (Victorious)) — Thing (Victorious): with all three present, hits on the Opponent or their Block inflict a 10% Spectre Debuff for 3s (max 15, refreshed by new ones); at max, hitting Block grants them a 50% Vitality Passive for 1s. Unique Synergy. | Hardy Hits – Johnny (Human Torch (Victorious)) — Human Torch (Victorious): Thing (Victorious)'s Victory Charges also make Human Torch's personal Furies 10% stronger (only the highest rarity Thing (Victorious) counts). Unique Synergy. | Hardy Hits – Sue (Invisible Woman (Victorious)) — Invisible Woman (Victorious): Thing (Victorious)'s Victory Charges also make Invisible Woman's personal Furies 10% stronger (only the highest rarity Thing (Victorious) counts). Unique Synergy. | Hardy Hits – Reed (Mister Fantastic (Victorious)) — Mister Fantastic (Victorious): Thing (Victorious)'s Victory Charges also make Mister Fantastic's personal Furies 10% stronger (only the highest rarity Thing (Victorious) counts). Unique Synergy. | Fist of Latveria (Doctor Doom) — Thing (Victorious): reaching 15 Stone Stacks grants a non-stacking +20% Precision Passive for 15s. Unique Synergy. | It's Clobberin' Time! (Thing) — All Champions: Heavy Attack hits gain +20% Attack Rating.",
+  "awakening": {
+    "summary": "Together, Victorious: at the start of each fight, inflict a 40% Suppression Debuff per #Victorious Four Champion on the team (max 4), each lasting 4s and expiring one at a time. Gain +195.65 Energy and Physical Resistance for each Debuff on the Opponent, up to 10."
+  },
+  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-the-victorious-four/"
+}

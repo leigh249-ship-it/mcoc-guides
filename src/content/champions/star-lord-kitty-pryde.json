@@ -1,0 +1,35 @@
+{
+  "name": "Star-Lord (Kitty Pryde)",
+  "class": "Tech",
+  "tags": [
+    "#Offensive: Burst",
+    "#Defensive: Utility",
+    "#Psychic Shielding",
+    "#Hero",
+    "#Size: S",
+    "#Guardians of the Galaxy",
+    "#X-Men"
+  ],
+  "statBasis": "6★ Rank 5, Signature 200 (Ascended)",
+  "immunities": [
+    "Against Mutants: Immune to Delirium and Reversed Controls",
+    "During Phase: Immune to Stun and Neuroshock and takes no Recoil Mastery damage"
+  ],
+  "utility": [
+    "How to play: cycle Light and Medium Attacks to load Element Blasts, keep them refreshed with the fourth Light, Phase by Dashing out of Block, and cash out with Special 2 while Phased with Ambush active.",
+    "Always Active: her Light Attacks don't raise her Combo Meter and she can Parry non-contact attacks. As an Attacker with Special 2 or 3 available, the fourth Light locks her highest Special for 0.5s. Against Mutants her Element Blasts, Phase and Unblockable ignore Ability Accuracy changes.",
+    "Phase Dash: as an Attacker holding Block (any time as a Defender), Dashing while the Opponent has 3 or fewer unique Buffs grants a 1.1s Phase Buff with +964.29 Energy Resistance. She can still Well-Time Block, and it pauses during Dashes, Heavy charges, Strikers, Specials and (as an Attacker) her Basic hits. While Phased, her second Medium, Heavy and Special 2 are Passively Unblockable and the Heavy releases instantly.",
+    "Phase cooldown: if Phase causes 2 Misses or 1 Stun Immunity, it cools down for 20s, plus 15s per earlier cooldown (max 50s). As a Defender it always cools down, and starts that way against Cosmic Champions. As an Attacker, releasing a Heavy ends Phase with no cooldown, and each attack or Well-Timed Block removes 1s from its duration. Neuroshock speeds the cooldown by 300% each (up to 3).",
+    "Element Blasts: 15s Passives, non-stacking, paused during Specials, and the fourth Light refreshes 2. Her second Medium inflicts one based on the Lights and Mediums before it: 1 gives 30% Suppression, 2 gives 20% Power Reroute, 3 gives 870 Battered, 4 gives 30% Cowardice.",
+    "Special 1 (Meteor Heeldrop): with 3 or more Element Blasts (or as a Defender), a +725 Ambush Buff for 15s or until the next Special ends. Ambush raises Attack Rating during Phase, Invisibility or Untouchable and is lost if her Miss fails. The final hit inflicts Heal Block.",
+    "Special 2 (Pew Pew Pew Pew Pew): with 4 or more Element Blasts, she gains Phase. Each hit deals a burst of 187.5 Physical Damage plus one per Element Blast. The final hit removes all Blasts, and Phase ends and cools down.",
+    "Special 3 (My Little Friend): gain Phase, ignoring cooldown, and pause it for 4s. Inflicts an Incinerate dealing 10875 Energy Damage over 30s, +50% base potency per Element Blast, which makes Blasts expire 50% slower."
+  ],
+  "awakening": {
+    "summary": "Pryde of the Guardians: +562.51 Armor Rating per Element Blast on the Opponent, Ambush is 50% stronger, and Mutant Opponents' Inequity Mastery is 80% less effective."
+  },
+  "defenseTips": "As a Defender she Phases by Dashing while you have 3 or fewer unique Buffs, and Phase then goes on cooldown (Cosmic Champions start the fight with it already on cooldown). Don't count on Stun or Neuroshock while she is Phased.",
+  "bestRelic": "Vision battlecast, Spider-Man (Stark Enhanced) statcast",
+  "synergyBonuses": "All-New All-Different (Iron Man, Thing, Captain Marvel, Angela) — Synergy and #Guardians of the Galaxy Champions: at the start of each fight, a Power Gain giving 10% of a bar per such Champion on the team over 10s. Requires 6★ or higher. Unique Synergy. | Way Way Back in the 1980s (Rogue, Dazzler, Longshot, Psylocke) — Synergy Champions: start each fight with 3 indefinite +20% Prowess Passives, losing 1 after each Special. Requires 5★ or higher. Unique Synergy. | Pride (Shatterstar, Moondragon, Phyla-Vell, Karolina Dean, Kitty Pryde) — All Champions: +90 Armor Rating, Block Proficiency, Energy Resistance and Physical Resistance. Requires 4★ or higher. | It's Complicated (Star-Lord, Colossus) — All Champions: +60 Armor Rating and +3% Combat Power Rate. Requires 3★ or higher. | Friends (Agent Venom, Beta Ray Bill, Mantis, Star-Lord (Stellar-Forged)) — All Champions: +130 Armor Rating. | Teammates (Groot, Drax, Gamora, Rocket Raccoon) — All Champions: +5% Perfect Block Chance.",
+  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-star-lord-kitty-pryde/"
+}

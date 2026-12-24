@@ -1,0 +1,31 @@
+{
+  "name": "Shatterstar",
+  "class": "Mutant",
+  "tags": [
+    "#Offensive: Burst",
+    "#Hero",
+    "#Size: M",
+    "#X-Men"
+  ],
+  "statBasis": "6★ Rank 5, Signature 200 (Ascended)",
+  "immunities": [
+    "Incoming Bleed effects have 100% reduced potency",
+    "Poison and Incinerate Debuffs from Quest Nodes have 40% reduced potency (80% in Alliance War)"
+  ],
+  "utility": [
+    "How to play: hold Block to Glance and bait Heavy Attacks, then punish them to stack Daunted. With 6 or more Daunted, rush to 2 bars for Uncanny, use Special 3 early, then spam Special 1.",
+    "Glancing: holding Block for 0.3s grants a 100% Glancing Passive until he stops. His Glances cut the Opponent's Offensive Ability Accuracy by 25% and their damage (0%, or 25% against Skill Champions, plus 5% per Daunted, up to 60%) and remove 1 from their Combo Meter (2 on Special Attack Glances).",
+    "Daunted (max 10): 20% potency, lasting 10 to 5s depending on the stacks already active, expiring one at a time and paused during Specials and Strikers. Against non-Tech Champions their duration can't be lowered and they can't be Purified during his Heavy. Interrupting a Heavy Attack inflicts 2. Either Combo Meter reaching a multiple of 10 inflicts 1 (2 during his Heavy or Special).",
+    "Daunted effects: at 2+, the Opponent Blocking 2 Basic Attacks in a row gets a non-stacking 10% Reckless for 3s. At 4+, gain Pursuit against non-Tech Champions. At 6+, as an Attacker with 2 bars who hasn't used Special 3, gain 40% Uncanny.",
+    "Special 1 (Spinning Blades): each hit inflicts an Instant Bleed dealing 1645.60 Direct Damage, plus 1645.60 per Uncanny on him.",
+    "Special 2 (Force of Will): a non-stacking 10% Uncanny for 20s. The final two hits each inflict an Instant Bleed dealing 7480 Direct Damage.",
+    "Special 3 (Primetime Television): once per fight, gain 2 indefinite 10% Uncanny Passives."
+  ],
+  "awakening": {
+    "summary": "Mojoworld Gladiator: overstacked Daunted becomes a bonus 5.02–15.04% Daunted Passive for 10s (max 4). Also unlocks Cross-Fight Sponsorship on the Pre-Fight screen, once per Quest: the next Mutant or Mystic Champion to take it gets 80% reduced potency on Bleeds from Quest Nodes for 4 fights."
+  },
+  "defenseTips": "Punished Heavy Attacks and Combo Meter milestones put Daunted on you, so be careful when to commit a Heavy. Don't rely on Bleed.",
+  "bestRelic": "Mister Sinister battlecast or Magneto statcast",
+  "synergyBonuses": "Sky-High Ratings (Spiral, Mojo) — Shatterstar: +10% Daunted potency. Spiral: Dancing Blades reduce the Opponent's Ability Power Rate by 20%. Mojo: the Opponent gains a Hater Buff for 8s at the start of each fight. Requires 6★ or higher. Unique Synergy. | Parents of Gaveedra (Longshot, Dazzler) — Shatterstar: the Uncanny from 6+ Daunted is 25% stronger. Longshot: his Incinerates can't be Purified by non-Science Champions. Dazzler: starts each fight with High Tempo for 12s, and using a Special with it grants 10 Tempo. Requires 5★ or higher. Unique Synergy. | Son of Gaveedra (Longshot) — Synergy Champions: +5% Attack Rating. Requires 3★ or higher. Unique Synergy. | Hell on Earth (Mephisto) — Shatterstar: twice per fight, an expiring Daunted is replaced. Mephisto: knocking out #Heroes and #Mercenaries grants +1 Soul Charge. Requires 3★ or higher. Unique Synergy. | Teammates (Deadpool, Cable, Domino, Captain Britain) — All Champions: +5% Perfect Block Chance. Unique Synergy. | Friends (Colossus, Negasonic Teenage Warhead) — All Champions: +130 Armor Rating. Unique Synergy.",
+  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-shatterstar/"
+}

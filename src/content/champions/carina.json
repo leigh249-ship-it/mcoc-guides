@@ -1,0 +1,28 @@
+{
+  "name": "Carina",
+  "class": "Cosmic",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Hero",
+    "#Elder",
+    "#Size: S"
+  ],
+  "statBasis": "7★ Rank 5, Signature 200 (Ascended)",
+  "utility": [
+    "How to play: build Power Gain Buffs with Special 1, whiffs and the first Light hit of a combo, then push past the cap to stack Unblockable Buffs. With 10 or more Unblockables, a Special Attack gives her Myriad (more Attack Rating for each unique Buff), and Special 3 then adds many unique Buffs.",
+    "Elder Physiology (Always Active): she has a Fractured Power Bar. Each time she loses 20% of Max Health she gains a Regeneration Buff healing 10% of Max Health over 10s (each threshold once per fight). She starts each fight with a 3% Safeguard Buff for 3s that is paused until she is struck, and is removed if the Opponent uses a Special 3.",
+    "Growing Power: Power Gain Buffs grant 0.3% of Max Power over 5s (max 20, expiring one at a time and refreshed by a new one). Her first landed Light Attack in a combo grants 2. Whiffing a Basic Attack, or attacking into the Opponent's Special Attack, grants 1.",
+    "Growing Beyond: Power Gains beyond the cap become indefinite Unblockable Buffs. Striking the Opponent consumes one to inflict a 300 Armor Break Debuff for 2s. At 10 or more Unblockables, a Special Attack grants a non-stacking +2171.6 Myriad Buff for 12s.",
+    "Soul of The Contest (max 8): gain a Persistent ISO-8 Shard the first time in a fight she gains Myriad, and each time the Opponent reaches 1% Health. Each Shard raises the base potency and duration of her Debuffs by 12.5% for the rest of the Quest.",
+    "Special 1 (Elder Storm): 3 Amplify Buffs (200% potency for 3s, 100% for 6s, 50% for 12s), and each of the four hits grants 3 Power Gain Buffs. 0.5s cooldown.",
+    "Special 2 (Empyrean Glare): the final 4 hits each inflict a 10858 Corrosion Debuff for 40s (max 8). As a Defender these scale with Base Attack only.",
+    "Special 3 (Battlerealm Seraph): gain 10 Power Gain Buffs and regain Safeguard if inactive, plus stackable True Damage, Zeal and Instinct Buffs, 10% Energize, Rejuvenate and Aptitude Buffs, and +675 Armor Up and Precision Buffs, all for 12s."
+  ],
+  "awakening": {
+    "summary": "Contest of Champions: +300 Critical Rating for each of these tags on the Opponent: #Avengers, #Hydra, #Spider-Verse Heroes, #Sinister Six, #Symbiote, #X-Men, #Brotherhood of Mutants, #Fantastic Four, #Guardians of the Galaxy, #Defenders, #Robot. Persistent ISO-8 Shards beyond the cap inflict indefinite 10% Suppression Passives (max 8)."
+  },
+  "defenseTips": "She has a Fractured Power Bar and regenerates at every 20% of Health lost, which adds roughly 40% to her effective Health. Whiffs build her Power Gains, so don't let her swing at empty air for long, and expect Corrosion from her Special 2.",
+  "bestRelic": "Heimdall or Superior Iron Man Relic",
+  "synergyBonuses": "Stardust (Ægon) — Carina: enters the first fight of each Quest with 2 Persistent ISO-8 Shards. Ægon: Special 1 hits benefit from Passive True Accuracy, and each hit after the first inflicts a 25% Shock Debuff for 3s. Unique Synergy. | Spangles (Civil Warrior) — Carina: enters the first fight of each Quest with 1 Shard. Civil Warrior: personal Fury Buffs last 50% longer. Unique Synergy. | Sauvage (Guillotine) — Carina: enters the first fight of each Quest with 1 Shard. Guillotine: gain a 5% Vicious Passive for each Buff on the Opponent (max 5). Unique Synergy. | Rebirth (Sentinel, Mister Sinister, The Champion, Iron Man (Infinity War), Captain America (Infinity War)) — Synergy Champions: +5% Attack Rating for each unique Class on the team. Unique Synergy. | The Union (Gwenpool, Kang the Conqueror) — Carina: once per fight, if she has no Safeguard, Special 1 or 2 restores it. Gwenpool: 30s into the fight, the next Special Attack grants a +50% Fury Buff for 10s. Kang: Heavy Attacks grant a +10% Fury Passive for 10s (max 5), expiring in reverse during his Specials. Unique Synergy. | The Radiance (Black Widow, Hulk, Iron Man, Punisher) — All Champions: +100 Critical Rating, +75 Physical Resistance, +100 Armor Rating and +75 Critical Damage Rating. | Revelation (Wolverine (X-23), Thor (Jane Foster), Doctor Doom) — All Champions: +3% Health, +75 Energy Resistance and +3% Attack Rating.",
+  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-carina-tivan/"
+}

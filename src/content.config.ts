@@ -86,6 +86,7 @@ const champions = defineCollection({
     defenseTips: z.string().optional(),
     synergyBonuses: z.string().optional(),
     sourceUrl: z.string().optional(),
+    statBasis: z.string().optional(),
     notableSynergies: z
       .array(
         z.object({

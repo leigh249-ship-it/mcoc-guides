@@ -1,0 +1,29 @@
+{
+  "name": "Agatha Harkness",
+  "class": "Mystic",
+  "tags": [
+    "#Offensive: Burst",
+    "#Size: S"
+  ],
+  "statBasis": "6★ Rank 5, Signature 200 (Ascended)",
+  "immunities": [
+    "Immune to Armor Break",
+    "Against non-Science Champions (awakened): regenerates 85% of damage taken from Incinerate, Nova Flame and hits Blocked while suffering them"
+  ],
+  "utility": [
+    "How to play: use Special 1 early to place the Rune Prison, then keep the Opponent inside it as long as possible. Steal Power, intercept often to build Amplifies, and once enough Power is collected, cash out with Special 2 for big damage.",
+    "General Witchcraft: her Medium Attacks are non-contact. Against Cosmic Opponents she gains an indefinite Steadfast Passive while either Champion has 2 or more Buffs. Intercepting or Punishing a Special Attack (by either Champion) grants a 5% Amplify Passive for 15s (max 5, refreshed by a new one). She gains 3% of Max Power when a Buff on the Opponent is Nullified, Staggered or expires. This replaces Mystic Dispersion, but each rank of it raises her personal bursts of Energy Damage by 1%.",
+    "Magical Theft: her Combat Power Rate is reduced by 30%, but striking or being struck by Basic Attacks Power Steals 1% of the Opponent's Max Power (not while they are at 3 bars). When an Atrophied Opponent gains Power Gain, Fury, Precision, Cruelty or Armor Up, she copies it (max 5 each). Well-Timed Blocks and Punishing Specials Destroy an Immortality, Unstoppable or Safeguard Buff, replacing it with a 10s Rubble Buff.",
+    "Rune Prison: an area placed for 15s (paused during Special Attacks, never in the Opponent's corner) where neither Champion is pushed by Strikers or Light, Heavy or Special Attacks. An Opponent inside has a 20% Atrophy Passive and their other Atrophy effects are paused. Once per activation, trying to leave pauses it for 5s (as a Defender it also Roots them for 5s). While either Champion is inside, her Basic Attacks pause her Amplifies for 0.5s and deal a burst of 1141.43 Energy Damage, multiplied by Ability Power Rate (up to 200%). While she is inside, her Buffs last 45% longer and each Amplify grants an extra 5% Amplify.",
+    "All Special Attacks: the first hit Destroys 3 Unstoppable, Safeguard or Immortality Buffs, replacing them with 10s Rubble Buffs.",
+    "Special 1 (Rune Prison): a non-stacking 50% Atrophy Passive for 15s, and places the Rune Prison if it is not active. As a Defender she is more likely to use it when the Prison is down.",
+    "Special 2 and 3 (Dark Magic, Soul Corruption): if she has gained 2 bars of Power through Ability Power Rate (Power gained inside the Prison counts triple), they are Empowered and the counter resets. Empowered inflicts a 3750 Energy Vulnerability for the Special plus 6s per Special level. Each deals 11160.6 Energy Damage in total per Special level, multiplied by Ability Power Rate (up to 200%), and this goes through Block when Empowered (30% of Base Attack as a Defender). The Rune Prison stays paused for 5s afterwards."
+  ],
+  "awakening": {
+    "summary": "Darkhold Knowledge: her Energy Vulnerability is 33% stronger. Against non-Science Champions she regenerates 85% of damage from Incinerate, Nova Flame and Blocked hits while suffering them. When Intercepted by a Basic Attack she knocks herself down, ending your combo (10s cooldown)."
+  },
+  "defenseTips": "Basic Attacks against her let her Power Steal, and Intercepts or Special Punishes by either side build her Amplifies. Stay out of the Rune Prison where you can: it Atrophies you and Roots you when you try to leave. Watch for her Empowered Special 2, which hits through Block.",
+  "bestRelic": "Scarlet Witch Relic",
+  "synergyBonuses": "Mentor (Scarlet Witch (Classic), Scarlet Witch) — Agatha Harkness: charging a Heavy grants three 5% Amplify Passives until the end of her Heavy or Special Attack. Scarlet Witch: personal Buffs last 25% longer. Requires 3★ or higher. Unique Synergy. | Familiar (Black Cat) — Agatha Harkness: can also copy Energize and Pierce Buffs. Black Cat: a non-Damaging Debuff has a 1% chance per Combo Meter to be Purified (max 50%, 5s cooldown). Requires 4★ or higher. Unique Synergy. | Magical Life (Wiccan, Quicksilver) — Agatha Harkness: Intercepts refresh up to 3 personal Buffs (10s cooldown). Wiccan: Intercepts pause active Spell effects and personal Debuffs for 6s (10s cooldown). Quicksilver: Intercepts grant 50 Momentum (10s cooldown). Requires 5★ or higher. Unique Synergy. | The Governess (Invisible Woman) — Agatha Harkness: +560 Block Proficiency. Invisible Woman: Punishing Special Attacks grants a non-stacking +1200 Fury Passive for 15s. Requires 5★ or higher. Unique Synergy. | Witches (Scarlet Witch (Classic), Scarlet Witch, Wiccan, Enchantress, Nico Minoru) — Synergy Champions: +6% Health. | Self-Declared Sorcerer Supremes (Doctor Strange, Sorcerer Supreme, Symbiote Supreme) — All Champions: +5% Perfect Block Chance.",
+  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-agatha-harkness/"
+}

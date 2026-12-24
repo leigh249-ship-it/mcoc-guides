@@ -1,0 +1,30 @@
+{
+  "name": "Human Torch (Victorious)",
+  "class": "Science",
+  "tags": [
+    "#Offensive: Damage Over Time",
+    "#Villain",
+    "#Flying",
+    "#Size: M",
+    "#Victorious Four"
+  ],
+  "statBasis": "6★ Rank 5, Signature 200 (Ascended)",
+  "immunities": [
+    "Immune to Incinerate, Coldsnap and Frostbite"
+  ],
+  "utility": [
+    "How to play: build Ignition Buffs with combos (through Block too), then spend them with a Special Attack to Incinerate. At 20 Buffs the Special inflicts Nova Flame instead. Mystic Opponents that put Buffs on you give extra fuel.",
+    "Flame Alight!: below 20 stacks, his first and fourth Light hits and all Medium and Heavy hits grant an indefinite Ignition Buff, even through Block. The final hit of a Special consumes all Empty Buffs on him (including ones opponents place, such as Placebos or Spider-Seals), inflicting a 1728.8 Incinerate Debuff for 20s per Buff. With at least 20 Buffs on activation, he instead inflicts 100% Nova Flame Debuffs dealing 1901.68 Energy Damage over 5s.",
+    "Furious Victory: knocking down the Opponent inflicts a 3s Provoke. A Well-Timed Special Attack (used while the Opponent is attacking or Dashing at you) grants a +1080.5 Fury Passive per Special level for 30s, paused during Specials. Each fight won gives a Persistent Victory Charge (max 3) that makes personal Furies 20% stronger for the rest of the Quest.",
+    "Special 1 (Hot Head): gain a Fury Passive from Furious Victory.",
+    "Special 2 (Hotshot): for each Furious Victory Fury, gain a +432.2 Fury Passive for 2.5s.",
+    "Special 3 (Supernova): inflicts an indefinite 10% Debilitate Debuff per #Victorious Four Champion on the team (max 4)."
+  ],
+  "defenseTips": "Don't rely on Incinerate, Coldsnap or Frostbite. Buffs you put on him become fuel for his Incinerates and Nova Flames.",
+  "bestRelic": "Human Torch Relic",
+  "synergyBonuses": "The Victorious Four – Johnny (Invisible Woman (Victorious), Mister Fantastic (Victorious), Thing (Victorious)) — Human Torch (Victorious): with all three present, becomes Immune to Nullify, Stagger, Fate Seal and Neutralize, and inflicts a Nova Flame when Immune to one (0.2s cooldown). Unique Synergy. | Burning Bright – Sue (Invisible Woman (Victorious)) — Invisible Woman (Victorious): Human Torch (Victorious)'s Victory Charges also make Invisible Woman's personal Furies 10% stronger (only the highest rarity Human Torch (Victorious) counts). Unique Synergy. | Burning Bright – Reed (Mister Fantastic (Victorious)) — Mister Fantastic (Victorious): Human Torch (Victorious)'s Victory Charges also make Mister Fantastic's personal Furies 10% stronger (only the highest rarity Human Torch (Victorious) counts). Unique Synergy. | Burning Bright – Ben (Thing (Victorious)) — Thing (Victorious): Human Torch (Victorious)'s Victory Charges also make Thing's personal Furies 10% stronger (only the highest rarity Human Torch (Victorious) counts). Unique Synergy. | Beacon of Latveria (Doctor Doom) — Human Torch (Victorious): a personal Incinerate or Nova Flame that expires has a 20% chance to be reinflicted. Unique Synergy. | Hot Ones (Human Torch) — All Champions: Heavy Attack hits gain +20% Attack Rating.",
+  "awakening": {
+    "summary": "Together, Victorious: at the start of each fight, inflict a 40% Suppression Debuff per #Victorious Four Champion on the team (max 4), each lasting 4s and expiring one at a time. Gain +195.65 Energy and Physical Resistance for each Debuff on the Opponent, up to 10."
+  },
+  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-the-victorious-four/"
+}

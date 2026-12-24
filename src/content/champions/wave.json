@@ -1,0 +1,31 @@
+{
+  "name": "Wave",
+  "class": "Science",
+  "tags": [
+    "#Offensive: Raw Damage",
+    "#Hero",
+    "#Size: S"
+  ],
+  "statBasis": "6★ Rank 5, Signature 200 (Ascended)",
+  "immunities": [
+    "Poison and Incinerate durations are reduced by 75%",
+    "Poison cannot reduce her Regeneration Rate"
+  ],
+  "utility": [
+    "How to play: lean on Heavy Attacks. Break off combos to charge one, learn to dash through Special Attacks with Untouchable Wave, and use Battered to boost her Physical Damage. Special 1 builds stacks early and is strongest against a Battered Opponent. Special 3 is best early in longer fights.",
+    "Always Active: her personal Debuffs pause if neither Champion has landed a hit for 2s.",
+    "Furystyle: Intercepting or making an attack Miss grants a +605 Fury Passive for 5s (max 3). Avoiding a hit with the Dexterity Mastery grants this Fury instead of a Precision Buff.",
+    "Heavy Medley: a Heavy Attack charged after a non-Combo-Ending attack Passively Stuns for 0.75s. The 4th hit of a Basic Attack combo (Heavy Attacks count) inflicts a 25% Debilitate Debuff for 8s (max 4, does not affect Stun Debuffs). The first hit of a Heavy inflicts a 250 Physical Vulnerability Debuff for 8s (max 4). Punishing a Special Attack grants +18150 Heavy Proficiency until the final hit of her Heavy, during which Heavies can't Critically Hit.",
+    "Untouchable Wave: readied by Heavy Attacks. Dashing forward during the Opponent's Special Attack makes her Passively Untouchable until shortly after she starts an attack, and it is used up if it causes a Miss. It inflicts a 4s Tracking Debuff, which is also applied at the start of each fight.",
+    "Special 1 (Eskrimador): each hit inflicts a Debilitate and a Physical Vulnerability. During the attack she gains a +605 Fury Passive for each Debuff on the Opponent.",
+    "Special 2 (Overpowering Wave): on hit, a 2420 Battered Debuff for 3.5s if none is active. It pauses during Specials and Strikers until either Champion lands a hit. Battered adds flat damage to every hit, increased by her Attack Damage.",
+    "Special 3 (Queen of the Seven Seas): gain a Paruparo (max 2) and inflict Battered. Each Paruparo raises max Physical Vulnerability and Debilitate stacks by 2 and Battered potency by 25%."
+  ],
+  "awakening": {
+    "summary": "Hydrotherapy: when a non-Instant Poison or Incinerate on her expires, she regenerates 70% of the damage it did over 4s (Degeneration too against Mystic Opponents). Her Debilitate, Tracking and Battered Debuffs become Severe against Mystic Opponents."
+  },
+  "defenseTips": "She cuts Incinerate and Poison durations by 75% and, when awakened, regenerates after they end (Degeneration too for Mystic attackers), so don't rely on those for damage.",
+  "bestRelic": "Hulk Relic",
+  "synergyBonuses": "Splash Attack (Namor, Attuma) — Synergy Champions: every hit includes a splash attack that does nothing. Every 20 hits in the Combo Meter makes the next 2-3 hits thrash, adding 120% of Attack Rating as a burst of Physical Damage. Requires 3★ or higher. Unique Synergy. | Untouchable Heavy (Tigra, Morbius, Kitty Pryde) — Synergy Champions: charging a Heavy outside Special Attacks grants an Untouchable Passive for 1s, paused while charging or until an attack Misses, with a 30s cooldown after a Miss. Kitty Pryde: the first Miss counts as caused by Phase. Morbius: a Miss gives his Heavy Attack the benefits of a Psionic Glide Medium Attack. Requires 6★ or higher. Unique Synergy. | Medley Relay (Quicksilver, Toad, Pixie) — Synergy Champions: backing up to the left wall starts a 30s timer, and if the Opponent hits the right wall in time, gain a +50% Fury Passive for 20s. Requires 4★ or higher. Unique Synergy. | Water Joins Us (Lady Deathstrike, Silver Samurai, Mister Negative) — All Champions: +2% Attack Rating. | Teammates (Silk, Shang-Chi, Spider-Man (Classic)) — All Champions: +3% Perfect Block Chance.",
+  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-wave/"
+}

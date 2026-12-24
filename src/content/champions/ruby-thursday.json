@@ -1,0 +1,30 @@
+{
+  "name": "Ruby Thursday",
+  "class": "Tech",
+  "tags": [
+    "#Defensive: Guard",
+    "#Villain",
+    "#Size: S"
+  ],
+  "statBasis": "6★ Rank 5, Signature 200 (Ascended)",
+  "immunities": [
+    "Immune to Delirium"
+  ],
+  "utility": [
+    "How to play: Special 1 starts Organic Circuitry. Build up to 2 bars of Power and fire Special 2 just before Organic Circuitry runs out, because Special 2 hits harder the longer it has been active. Against bigger health pools, Special 3 is also a good option.",
+    "Always Active: Critical Hits become Instant Ruptures that deal the same Critical Damage. Every third hit does not raise her Combo Meter. The Opponent's True Strike, True Accuracy and True Sense have their Ability Accuracy reduced by 100%. Each Daunted on Ruby lowers the Opponent's Neuroshock Ability Accuracy by a flat 50% (max 150%).",
+    "Punishing your attacks: taking damage while Blocking a Piercing attack inflicts a 10% Disintegration Debuff (2536.5 Direct Damage over 10s). If an Unblockable attack breaks her Block, that damage is increased by 200% (Undermine Block breaks don't count). If it was an Unblockable Basic Attack, a Combo Interruption Passive also knocks her down.",
+    "When struck by a Light 1, Medium 1 or Heavy Attack: a 20% Suppression Passive for 6s (max 2, 0.7s cooldown). Does not trigger if Ruby is Intercepted or the Opponent has Undermine.",
+    "Auto-Block: the final hit of a Special Attack grants it for 6s or until triggered, and she counter-attacks with a laser when it blocks a Basic Attack. As a Defender, losing 20% of Max Health within 8s also grants it.",
+    "Special 1 (Tactical Revolver): a 12s Organic Circuitry Passive, paused during Strikers and Special Attacks. While it is active, hits and non-Well-Timed Blocks inflict an Instant Disintegration dealing Direct Damage that scales with her Armor and Attack Rating (Base Attack as a Defender). Ends with a 15s Special 2 Lock Passive, during which the Opponent is more likely to use Special 1.",
+    "Special 2 (Head Beam): only usable while Organic Circuitry is active, and Passively Unblockable (Mutants can't reduce this). As an Attacker, each hit inflicts a 5% Disintegration Debuff (1014.6 Direct Damage over 3s, max 5). The final hit removes Organic Circuitry and inflicts an Instant Disintegration dealing 3043.8 Direct Damage per second it was active (max 30s). As a Defender that damage is reduced by 66.66% and scales with Base Attack.",
+    "Special 3 (Floating Head): a 25% Disintegration Debuff dealing Direct Damage over time, plus a 25% Energize Passive for 20s."
+  ],
+  "awakening": {
+    "summary": "Enhanced Organic Circuitry: Special 2's Instant Disintegration does 33% more damage. While Organic Circuitry is active, the Opponent's Stun Ability Accuracy is reduced by 50% (not while they have Undermine). The first time she hits their Block after gaining Organic Circuitry, it pauses for 5s."
+  },
+  "defenseTips": "Intercept when starting a combo to avoid her Suppression. Avoid her Unblockable Special 2, and watch the damage through Block while Organic Circuitry is up. Don't break her Block with an Unblockable Basic Attack: she knocks herself down and your combo is cut short.",
+  "bestRelic": "Cruel Tech Relic of Fitness",
+  "synergyBonuses": "Defenders (Doctor Strange, Hulk, Valkyrie) — Ruby Thursday: can use a Pre-Fight Ability to swap her Special 2 Lock Passive for a Special 1 Lock Passive. Doctor Strange, Hulk, Valkyrie: +10% Combat Adrenaline. Requires 5★ or higher. Unique Synergy. | Head Shot (Wasp, Bullseye) — Ruby Thursday: activating Special 1 grants a +560 Armor Up Buff for 15s (max 2). Wasp: a personal Power Sting that deals damage or expires has a 25% chance to re-inflict. Bullseye: gaining a Bar of Power Purifies 1 non-Damaging Debuff, and when the Signature Ability prevents damage on Special activation, gain a non-stacking +4000 Fury Passive for 10s. Requires 4★ or higher. Unique Synergy. | Champions for Hire (Shang-Chi, Black Cat, Misty Knight) — Ruby Thursday: a 25% Suppression Passive is inflicted on her while Organic Circuitry is active above 2 Bars of Power. Shang-Chi, Black Cat, Misty Knight: a non-Damaging Debuff on them grants a 2.5% Energize Passive for 10s (max 10). Requires 3★ or higher. Unique Synergy. | Orb Heads (Mysterio) — Ruby Thursday: an Auto-Block counter-attack inflicts a 560 Physical Vulnerability Debuff for 15s (max 2). Mysterio: Heavy Attacks pause Frenzy Gas for 2s. Requires 6★ or higher. Unique Synergy. | Enemies (She-Hulk, Dazzler, Spider-Gwen) — All Champions: +155 Critical Rating.",
+  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-ruby-thursday/"
+}
