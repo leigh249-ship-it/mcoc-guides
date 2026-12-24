@@ -205,35 +205,61 @@
         "hazards": "Minimal; avoid unnecessary SP1/SP2 on non-immune backups."
       },
       "pathGuide": {
-        "pathName": "Act 5.3.1 — Shortest Outer Path (Avoid Class Gates)",
+        "pathName": "Act 5.3.1: the Dormammu path to Mordo",
         "recommendedTeam": "3-Star Cosmic Ghost Rider, Guillotine 2099, Ghost, Ægon, Colossus (or Nick Fury)",
         "globalNotes": "Global node reduces Non-Mystic attack by 50%. Run full attack boosts and bring high-burst or ramp 3-Stars to keep fights short.",
         "pathFights": [
           {
             "fightNumber": 1,
-            "defender": "Opening Outer Path Defenders (Fights 1–3)",
-            "approxHp": "Act 5.3",
-            "primaryChamp": "Ægon / Guillotine 2099",
-            "backupChamp": "Cosmic Ghost Rider",
-            "notes": "Use early path fights to ramp Ægon's combo or Guillotine 2099 to 100 hits (finish with SP3)."
+            "defender": "Dormammu",
+            "primaryChamp": "3-Star Ægon",
+            "backupChamp": "3-Star Guillotine 2099",
+            "notes": "Use champions that do not rely on Buffs or Power gain."
           },
           {
             "fightNumber": 2,
-            "defender": "Mid-Path Defenders (Fights 4–6)",
-            "approxHp": "Act 5.3",
-            "primaryChamp": "Cosmic Ghost Rider / Ghost",
-            "backupChamp": "Colossus / Nick Fury",
-            "notes": "CGR's Armor Break + SP2 burst bypasses the -50% attack drag cleanly; Ghost phases debuffs and drops massive SP2 crits."
+            "defender": "Scarlet Witch (Classic)",
+            "primaryChamp": "3-Star Ægon",
+            "backupChamp": "3-Star Guillotine 2099",
+            "notes": "Avoid Buff-reliant champions and use Critical Resistance."
           },
           {
             "fightNumber": 3,
-            "defender": "Yellowjacket (Final Boss)",
-            "approxHp": "Act 5.3 Boss",
-            "primaryChamp": "Ghost / Cosmic Ghost Rider",
-            "backupChamp": "Guillotine 2099 / Colossus",
-            "notes": "Bait SP1 (dex the laser cleanly to avoid Power Sting); never throw specials while Power Sting is active—Ghost can phase Stings or CGR bursts him down in 1–2 rotations."
+            "defender": "Guillotine",
+            "primaryChamp": "3-Star Ægon",
+            "backupChamp": "3-Star Guillotine 2099",
+            "notes": "Purify her Bleeds, or use a champion who can shut down her #Metal sword."
+          },
+          {
+            "fightNumber": 4,
+            "defender": "Juggernaut",
+            "primaryChamp": "3-Star Cosmic Ghost Rider",
+            "backupChamp": "3-Star Ghost",
+            "notes": "Remove the Gem of Cyttorak's benefits and avoid Buffs that he can Nullify."
+          },
+          {
+            "fightNumber": 5,
+            "defender": "Loki",
+            "primaryChamp": "3-Star Cosmic Ghost Rider",
+            "backupChamp": "3-Star Ghost",
+            "notes": "Bane: the first hit curses the other side and the curse moves on each hit or after 10 seconds, so end your combos with it on the defender. Cornered: your damage-over-time Debuffs double their Power gain. He steals Buffs, so champions that rely on a few strong Buffs are at risk. Special 2 does nothing unless he has more Health than you."
+          },
+          {
+            "fightNumber": 6,
+            "defender": "Black Widow",
+            "primaryChamp": "3-Star Cosmic Ghost Rider",
+            "backupChamp": "3-Star Ghost",
+            "notes": "Their abilities trigger a little more often. Much harder Critical Hits, so avoid getting clipped. Subtlety is weaker against Mutants, so expect ability-heavy Mutants to trigger more often against her. Her Stun and critical boosts come only from Special Attacks."
+          },
+          {
+            "fightNumber": 7,
+            "defender": "Mordo",
+            "primaryChamp": "3-Star Cosmic Ghost Rider",
+            "backupChamp": "3-Star Ghost",
+            "notes": "Bring a champion with few Buffs, or use Power Sting and Petrify. He is the boss and has his SP3 here."
           }
-        ]
+        ],
+        "mapId": "5-3-1"
       }
     },
     {
@@ -268,43 +294,68 @@
         "hazards": "Constant SP1 spam + zero immunities + low 3-Star HP pool."
       },
       "pathGuide": {
-        "pathName": "Act 5.4.6 — Electro -> Upper-Right Vitality (Vigor) Path -> Ultron",
+        "pathName": "Act 5.4.6: the Vigor path (Green Goblin) to Ultron",
         "recommendedTeam": "3-Star Loki (Solo — Awakened strongly recommended for passive Power Gain to 1 bar)",
         "globalNotes": "On the Vigor (Vitality) path, cast SP3 to place Curse and heavy-refresh Curse to steal Vigor's massive Regeneration (+700 HP/tick) for near-immortality. Avoid getting clipped by Green Goblin.",
         "pathFights": [
           {
             "fightNumber": 1,
-            "defender": "Electro (Entry Gate)",
-            "approxHp": "Act 5.4",
+            "defender": "Green Goblin",
             "primaryChamp": "3-Star Loki",
-            "backupChamp": "None (Solo)",
-            "notes": "Wait for duped Loki's passive Power Gain to reach SP1 and spam SP1 from range—avoid basic attacks to skip Electro's static shock damage back (or take 1–2 revives)."
+            "backupChamp": null,
+            "notes": "Vigor heals half their health every 15 seconds until you push through each 25% mark: heal block, reverse it or burst. Their SP1 hits harder and opens Unblockable. Keep your hits to Special Attacks when Madness leads, and control his Power."
           },
           {
             "fightNumber": 2,
-            "defender": "Green Goblin (Vigor Path Start)",
-            "approxHp": "Act 5.4",
+            "defender": "Nebula",
             "primaryChamp": "3-Star Loki",
-            "backupChamp": "None (Solo)",
-            "notes": "Hardest path fight—if you drop Curse, Vigor heals him to full. Reach SP3 quickly, apply Curse, steal Vigor regen, and keep Curse refreshed with Heavies while baiting SP1."
+            "backupChamp": null,
+            "notes": "Vigor heals half their health every 15 seconds until you push through each 25% mark: heal block, reverse it or burst. Their healing is 50% stronger. Use Shock immunity or Energy Resistance, and Stun her to stop Self-Repair."
           },
           {
             "fightNumber": 3,
-            "defender": "Remaining Vitality / Vigor Path (incl. Phoenix)",
-            "approxHp": "Act 5.4",
+            "defender": "Wolverine",
             "primaryChamp": "3-Star Loki",
-            "backupChamp": "None (Solo)",
-            "notes": "Apply Curse via SP3 and Parry-Heavy to refresh Curse continuously; Loki steals every Vigor Regen buff and Phoenix's Fury buffs, keeping you at 100% HP."
+            "backupChamp": null,
+            "notes": "Vigor heals half their health every 15 seconds until you push through each 25% mark: heal block, reverse it or burst. Bleeds on you hit harder. Use Bleed immunity and remove his Buffs."
           },
           {
             "fightNumber": 4,
-            "defender": "Ultron (Classic) (Final Boss)",
-            "approxHp": "Act 5.4 Boss",
+            "defender": "Wolverine (X-23) (Legacy)",
             "primaryChamp": "3-Star Loki",
-            "backupChamp": "None (Solo)",
-            "notes": "Let Ultron trigger his Fury buff (parry-stun triggers his timer—watch Power Gain/Evade timers), steal Fury with SP1 or Curse (SP3), and shred him in 20–30 combos with stolen Fury damage."
+            "backupChamp": null,
+            "notes": "Vigor heals half their health every 15 seconds until you push through each 25% mark: heal block, reverse it or burst. Bleeds on you hit harder."
+          },
+          {
+            "fightNumber": 5,
+            "defender": "Angela",
+            "primaryChamp": "3-Star Loki",
+            "backupChamp": null,
+            "notes": "Vigor heals half their health every 15 seconds until you push through each 25% mark: heal block, reverse it or burst. Your Nullify is much less reliable. Angela can Parry Non-Contact attacks, converts lost Health into Resilience Regeneration Buffs, and when awakened reduces Nullify, Auto-Block Ability Accuracy, and Damaging Debuff Duration per Buff. Per the wiki Weaknesses section, Fate Seal (e.g., The Hood) and Stagger (e.g., Juggernaut) bypass her Nullify-only Signature protection, and Buff-punishers like Ronan counter her heavy Buff stacking."
+          },
+          {
+            "fightNumber": 6,
+            "defender": "Phoenix (Legacy)",
+            "primaryChamp": "3-Star Loki",
+            "backupChamp": null,
+            "notes": "Vigor heals half their health every 15 seconds until you push through each 25% mark: heal block, reverse it or burst. Their Furies are stronger."
+          },
+          {
+            "fightNumber": 7,
+            "defender": "Night Thrasher",
+            "primaryChamp": "3-Star Loki",
+            "backupChamp": null,
+            "notes": "Much harder Critical Hits, so avoid getting clipped. Purify his Debuffs and control his Power."
+          },
+          {
+            "fightNumber": 8,
+            "defender": "Ultron (Classic)",
+            "primaryChamp": "3-Star Loki",
+            "backupChamp": null,
+            "notes": "Impart gives a rotating Buff that your Debuffs can switch on. Vigor heals half their health every 15 seconds until you push through each 25% mark: heal block, reverse it or burst. Break his Armor and do not rely on Poison or Bleed. Boss: apply Curse and Parry to take his Fury Buffs, then burst. He has his SP3."
           }
-        ]
+        ],
+        "mapId": "5-4-6"
       }
     },
     {
@@ -339,27 +390,61 @@
         "hazards": "Collector unblockable specials/Bane + zero immunities + special reliance."
       },
       "pathGuide": {
-        "pathName": "Act 5.2.6 — Easiest Outer Lane -> The Collector",
+        "pathName": "Act 5.2.6: the Iron Patriot path to The Collector",
         "recommendedTeam": "3-Star Cyclops (Blue Team) + 3-Star Cyclops (New Xavier School)",
         "globalNotes": "Bring BOTH 3-Star Cyclops variants so every Team Revive gives you 2 attackers against The Collector. Manage Bane timers strictly by ending combos right as Bane ticks over.",
         "pathFights": [
           {
             "fightNumber": 1,
-            "defender": "Outer Path Bane Fights (Fights 1–6)",
-            "approxHp": "Act 5.2",
+            "defender": "Iron Patriot",
             "primaryChamp": "3-Star Cyclops (Blue Team)",
             "backupChamp": "3-Star Cyclops (New Xavier School)",
-            "notes": "Play around Bane by timing combos right before the transfer timer expires; push to SP1/SP2 Armor Breaks and chip safely without eating block damage."
+            "notes": "Use Concussion, and outlast his suit after Arc Overload burns it out. A plain fight: build your rhythm."
           },
           {
             "fightNumber": 2,
-            "defender": "The Collector (Final Boss)",
-            "approxHp": "Act 5.2 Boss",
-            "primaryChamp": "3-Star Cyclops (Blue Team) + New Xavier School",
-            "backupChamp": "Both Cyclops (Team Revives)",
-            "notes": "Pure revive-chip sprint: push hard with basic combos and SP1/SP2 beams before Collector reaches Unblockable SP1/SP2 and KOs you. Use Team Revives for maximum efficiency."
+            "defender": "Superior Iron Man",
+            "primaryChamp": "3-Star Cyclops (Blue Team)",
+            "backupChamp": "3-Star Cyclops (New Xavier School)",
+            "notes": "Nullify or Atrophy his Buffs."
+          },
+          {
+            "fightNumber": 3,
+            "defender": "Deadpool",
+            "primaryChamp": "3-Star Cyclops (Blue Team)",
+            "backupChamp": "3-Star Cyclops (New Xavier School)",
+            "notes": "Bleed immunity stops his damage; push him to spend Power, which lowers his Regeneration."
+          },
+          {
+            "fightNumber": 4,
+            "defender": "Deadpool (X-Force)",
+            "primaryChamp": "3-Star Cyclops (Blue Team)",
+            "backupChamp": "3-Star Cyclops (New Xavier School)",
+            "notes": "Cowardice and Weakness hit his Special and Bleed damage; Bleed immunity cuts most of it."
+          },
+          {
+            "fightNumber": 5,
+            "defender": "Hulk",
+            "primaryChamp": "3-Star Cyclops (Blue Team)",
+            "backupChamp": "3-Star Cyclops (New Xavier School)",
+            "notes": "They take less damage the lower they get. Unblockable below 25% health: finish with a Special. Use Skill Critical Hits, which bypass his Resistances, and avoid relying on Stun."
+          },
+          {
+            "fightNumber": 6,
+            "defender": "Iceman",
+            "primaryChamp": "3-Star Cyclops (Blue Team)",
+            "backupChamp": "3-Star Cyclops (New Xavier School)",
+            "notes": "Their Critical Hits can drain a bar of your Power. Every Critical Hit of theirs raises their Critical Rating, so finish quickly. Use Energy Resistance, and reduce Critical Hits."
+          },
+          {
+            "fightNumber": 7,
+            "defender": "The Collector",
+            "primaryChamp": "3-Star Cyclops (Blue Team)",
+            "backupChamp": "3-Star Cyclops (New Xavier School)",
+            "notes": "They favour Heavies and dashes. They favour Heavies and dashes. Heavy Bane (2.5% per second): land a hit to pass it back as fast as you can. Class advantages are reversed here. Boss with SP3. Chip him with Specials and use both Cyclops to get the most from team revives."
           }
-        ]
+        ],
+        "mapId": "5-2-6"
       }
     },
     {
@@ -401,68 +486,61 @@
           {
             "fightNumber": 1,
             "defender": "Superior Iron Man",
-            "approxHp": "Act 6.1",
             "primaryChamp": "5-Star Rogue",
             "backupChamp": "Storm / Gambit",
-            "notes": "Clean opener; Rogue steals buffs/heals via SP1 and refreshes with basic hits."
+            "notes": "Armor Breaks on you are stronger. They favour Heavies and dashes. Nullify or Atrophy his Buffs. Matchup: Clean opener; Rogue steals buffs/heals via SP1 and refreshes with basic hits."
           },
           {
             "fightNumber": 2,
             "defender": "Falcon",
-            "approxHp": "Act 6.1",
             "primaryChamp": "5-Star Rogue",
             "backupChamp": "Wolverine / Jubilee",
-            "notes": "Push Falcon to SP2 (easy dex) to avoid SP1 gunfire chip damage."
+            "notes": "After a Stun runs out they are briefly Stun immune. You cannot heal at all. They Purify your Debuffs and heal (7-second cooldown). Use Critical Resistance, since his damage relies on Criticals. Matchup: Push Falcon to SP2 (easy dex) to avoid SP1 gunfire chip damage."
           },
           {
             "fightNumber": 3,
             "defender": "Sabretooth",
-            "approxHp": "Act 6.1",
             "primaryChamp": "5-Star Rogue",
             "backupChamp": "Gambit / Storm",
-            "notes": "Keep pressure up to out-damage his Regeneration; bait SP1."
+            "notes": "Bleeds on you hit harder. Their Furies are stronger. Bleed immune. Knock out his combo early, and use Bleed immunity. Matchup: Keep pressure up to out-damage his Regeneration; bait SP1."
           },
           {
             "fightNumber": 4,
             "defender": "Venom",
-            "approxHp": "Act 6.1",
             "primaryChamp": "5-Star Rogue",
             "backupChamp": "Jubilee / Storm",
-            "notes": "Bait SP1 consistently; Rogue can replicate/steal his buffs for strong sustain."
+            "notes": "Bleeds on you hit harder. They take less damage the lower they get. Nullify his Buffs or trigger-block them with nodes. Matchup: Bait SP1 consistently; Rogue can replicate/steal his buffs for strong sustain."
           },
           {
             "fightNumber": 5,
             "defender": "She-Hulk",
-            "approxHp": "Act 6.1",
             "primaryChamp": "5-Star Rogue",
             "backupChamp": "Wolverine / Gambit",
-            "notes": "Don't throw specials into her Unstoppable; bait SP1 and maintain Life Steal."
+            "notes": "Their Special damage keeps climbing. Bleed immune. Vigor heals half their health every 15 seconds until you push through each 25% mark: heal block, reverse it or burst. Her damage spikes when she refreshes stacked Furies off your Special Attacks, so limit them. Her Slow counters Unstoppable and Evade defenders, and Petrify reverses Regeneration and Power Gain. Skill champions give her Class disadvantage, so she cannot refresh Furies or apply Slow. She is immune to Poison. Matchup: Don't throw specials into her Unstoppable; bait SP1 and maintain Life Steal."
           },
           {
             "fightNumber": 6,
             "defender": "Old Man Logan",
-            "approxHp": "Act 6.1",
             "primaryChamp": "5-Star Rogue",
             "backupChamp": "Storm / Gambit",
-            "notes": "Bait SP1 (easy dex); Rogue's SP1 sustain shrugs off chip damage cleanly."
+            "notes": "Keep hitting or their Precision stacks. Bleeds on you last twice as long. After a Stun runs out they are briefly Stun immune. Nullify his Regeneration and Fury Buffs. Matchup: Bait SP1 (easy dex); Rogue's SP1 sustain shrugs off chip damage cleanly."
           },
           {
             "fightNumber": 7,
             "defender": "Winter Soldier",
-            "approxHp": "Act 6.1",
             "primaryChamp": "5-Star Rogue",
             "backupChamp": "Wolverine / Storm",
-            "notes": "Push to SP2 or dex SP1 cleanly; heal back to 100% with Rogue before Crossbones."
+            "notes": "Your Buffs are removed and heal them. Their Furies are stronger. You cannot Evade or Auto-Block and their hits ignore Armor. Bane: the first hit curses the other side and the curse moves on each hit or after 10 seconds, so end your combos with it on the defender. Use Bleed immunity or Debuff shrugging. Matchup: Push to SP2 or dex SP1 cleanly; heal back to 100% with Rogue before Crossbones."
           },
           {
             "fightNumber": 8,
-            "defender": "Crossbones (Final Boss)",
-            "approxHp": "Act 6.1 Boss",
+            "defender": "Crossbones",
             "primaryChamp": "5-Star Rogue",
             "backupChamp": "Wolverine / Storm",
-            "notes": "Post-nerf Crossbones has Poison (not Biohazard) + Vigor. Rogue shrinks Poison duration by 70% and heals with SP1; burst hard between Vigor procs (or bring Storm/Gambit for high burst damage)."
+            "notes": "Power Struggle: you gain Power only when the defender fills a bar. You are Poisoned from the start: 60 seconds on the clock without immunity. Every 20 seconds they gain Armor Up and a big Regeneration. Their hits can Stun you. Nullify or Stagger his Furies; Incinerate immunity stops his SP2 damage over time. Matchup: Post-nerf Crossbones has Poison (not Biohazard) + Vigor. Rogue shrinks Poison duration by 70% and heals with SP1; burst hard between Vigor procs (or bring Storm/Gambit for high burst damage)."
           }
-        ]
+        ],
+        "mapId": "6-1-5"
       }
     },
     {
@@ -497,27 +575,75 @@
         "hazards": "Mordo Astral Evade + global Do Not Go Gentle node."
       },
       "pathGuide": {
-        "pathName": "Act 6.2.5 — Portal 9 / Path C (or Portal F Poison Path) -> Mordo",
+        "pathName": "Act 6.2.5: the Hela path (Godslayer) to Mordo",
         "recommendedTeam": "5-Star Hercules, Cosmic Ghost Rider, Corvus Glaive, Captain Marvel (Movie), Medusa (or Hyperion)",
         "globalNotes": "Global Node: Do Not Go Gentle (build charges every 5 hits; intercept or heavy to avoid taking reflected damage). Portal F Poison lane is free for Poison-immune Cosmics (Medusa, CMM, Hyperion, Corvus).",
         "pathFights": [
           {
             "fightNumber": 1,
-            "defender": "Path Defenders (Portal 9 -> Path C: Hela, Moon Knight, Gwenpool, etc. OR Portal F Poison Lane)",
-            "approxHp": "Act 6.2",
-            "primaryChamp": "5-Star Hercules / Corvus Glaive",
-            "backupChamp": "Medusa / Captain Marvel (Movie)",
-            "notes": "Ramp Hercules's Feats of Strength or Corvus's Glaive missions on early fights; Medusa & CMM ignore Poison completely on Portal F."
+            "defender": "Hela",
+            "primaryChamp": "5-Star Hercules",
+            "backupChamp": "5-Star Corvus Glaive",
+            "notes": "Starts with a bar of Power. Harder to Nullify. Godslayer: their Special Criticals hit much harder, so dodge every Special. Much harder Critical Hits, so avoid getting clipped. Her damage is tied to her Fury Buffs, so Nullify and Buff removal hurt her. Striking her with a Heavy Attack removes her Physical Resistance bonus."
           },
           {
             "fightNumber": 2,
-            "defender": "Mordo (Final Boss)",
-            "approxHp": "Act 6.2 Boss",
-            "primaryChamp": "5-Star Hercules / Cosmic Ghost Rider",
-            "backupChamp": "Hyperion / Corvus Glaive",
-            "notes": "Never strike Mordo while Parry-stunned (triggers Astral Evade + Degen). Bait his Heavy attacks and punish with Heavies/intercepts; Hercules True Sense/Immortality or CGR's burst clears him cleanly despite Strength in Numbers."
+            "defender": "Moon Knight",
+            "primaryChamp": "5-Star Hercules",
+            "backupChamp": "5-Star Corvus Glaive",
+            "notes": "Bleeds on you hit harder. Their Furies are stronger. Godslayer: their Special Criticals hit much harder, so dodge every Special. Use Bleed immunity or heavy Armor."
+          },
+          {
+            "fightNumber": 3,
+            "defender": "Gwenpool",
+            "primaryChamp": "5-Star Hercules",
+            "backupChamp": "5-Star Corvus Glaive",
+            "notes": "They throw Specials in order 1, 2, 3. Godslayer: their Special Criticals hit much harder, so dodge every Special. Much harder Critical Hits, so avoid getting clipped. Bleed immunity or Purify removes most of her kit."
+          },
+          {
+            "fightNumber": 4,
+            "defender": "Doctor Voodoo",
+            "primaryChamp": "5-Star Hercules",
+            "backupChamp": "5-Star Corvus Glaive",
+            "notes": "They gain Power by hitting your Block. They Purify your Debuffs and heal (7-second cooldown). Godslayer: their Special Criticals hit much harder, so dodge every Special. Poison immunity does not stop his Nullify; avoid Buff-heavy champions."
+          },
+          {
+            "fightNumber": 5,
+            "defender": "Gamora",
+            "primaryChamp": "5-Star Hercules",
+            "backupChamp": "5-Star Corvus Glaive",
+            "notes": "Buffed while above 75% health. Buffed again below 25% health. Godslayer: their Special Criticals hit much harder, so dodge every Special. Much harder Critical Hits, so avoid getting clipped. Nullify her Buffs."
+          },
+          {
+            "fightNumber": 6,
+            "defender": "Spider-Man (Symbiote)",
+            "primaryChamp": "5-Star Hercules",
+            "backupChamp": "5-Star Corvus Glaive",
+            "notes": "Their Evades cut your Critical Rating. Their hits can Stun you. Godslayer: their Special Criticals hit much harder, so dodge every Special. Much harder Critical Hits, so avoid getting clipped. Nullify or Stagger his Buffs; Power control will not work on him."
+          },
+          {
+            "fightNumber": 7,
+            "defender": "Karnak",
+            "primaryChamp": "5-Star Hercules",
+            "backupChamp": "5-Star Corvus Glaive",
+            "notes": "You cannot heal at all. Huge Armor that each of your hits chips away. Godslayer: their Special Criticals hit much harder, so dodge every Special. Much harder Critical Hits, so avoid getting clipped. Use Energy attacks and pressure him to knock Focus Charges off."
+          },
+          {
+            "fightNumber": 8,
+            "defender": "Colossus",
+            "primaryChamp": "5-Star Hercules",
+            "backupChamp": "5-Star Corvus Glaive",
+            "notes": "After a Stun runs out they are briefly Stun immune. They build Power 50% faster. Godslayer: their Special Criticals hit much harder, so dodge every Special. Much harder Critical Hits, so avoid getting clipped. Their SP2 is stronger and opens Unblockable. Colossus caps enemy Critical Hit damage at 150% of the opponent's Attack rating (refreshing his Armor Ups and giving a 50% chance to gain a 15-second Armor Up) and gains +100% Combat Power Rate when his Ability Accuracy is below 100%. The wiki notes he is weak to Nullify, Armor Break from Tech Champions, and Damage Over Time effects he is not immune to such as Poison, Degeneration, Rupture, and Neuroshock."
+          },
+          {
+            "fightNumber": 9,
+            "defender": "Mordo",
+            "primaryChamp": "5-Star Hercules",
+            "backupChamp": "5-Star Cosmic Ghost Rider",
+            "notes": "Each champion you lose weakens the next, so do not throw bodies at it. Their healing is doubled. Their Furies are stronger. Their Special damage keeps climbing. Their abilities trigger a little more often. Debuffs they put on you last twice as long. They gain Power quickly while you have Buffs. Their Buffs last longer. Every 15 hits gives you a Damage Reflection charge that saves them at knockout, so finish with that in mind. Bring a champion with few Buffs, or use Power Sting and Petrify. Boss: punish Heavies and Specials, and do not strike into his Parry."
           }
-        ]
+        ],
+        "mapId": "6-2-5"
       }
     },
     {
@@ -552,35 +678,75 @@
         "hazards": "Recoil from Fury-building SP1/SP2 + Champion final 10% phase."
       },
       "pathGuide": {
-        "pathName": "Act 6.2.6 — Easy Path Removing Linked Nodes -> The Champion",
+        "pathName": "Act 6.2.6: the short Stark Spider-Man path to The Champion",
         "recommendedTeam": "6-Star Ms. Marvel (Kamala Khan) + 5-Star Ms. Marvel (Kamala Khan) (both allowed on team)",
         "globalNotes": "Bringing both 5-Star and 6-Star Kamala Khan doubles value per Team Revive. Kamala is Poison-immune and stacks strong Fury buffs via SP1/SP2/Heavies.",
         "pathFights": [
           {
             "fightNumber": 1,
-            "defender": "Easy Path Fights (incl. Void, Hulk Ragnarok, Corvus Glaive)",
-            "approxHp": "Act 6.2",
-            "primaryChamp": "6-Star Kamala Khan",
-            "backupChamp": "5-Star Kamala Khan",
-            "notes": "Clear the path removing linked nodes on The Champion; watch Void's debuff timer (purify via combos) and bait SP1 on Hulk Ragnarok & Corvus."
+            "defender": "Spider-Man (Stark Enhanced)",
+            "primaryChamp": "6-Star Ms. Marvel (Kamala Khan)",
+            "backupChamp": null,
+            "notes": "Expect SP2. Karnak shuts down his Evade, and a Cosmic attacker such as Hyperion can deactivate Stark AI."
           },
           {
             "fightNumber": 2,
-            "defender": "The Champion — Phases 1–3 (100% to 10% HP)",
-            "approxHp": "Act 6.2 Boss",
-            "primaryChamp": "6-Star Kamala Khan",
-            "backupChamp": "5-Star Kamala Khan",
-            "notes": "Stack Furies and avoid hitting into his Unstoppable; bait SP1s cleanly and push him down to 10% HP."
+            "defender": "Hyperion",
+            "primaryChamp": "6-Star Ms. Marvel (Kamala Khan)",
+            "backupChamp": null,
+            "notes": "Each Nullify or Stagger makes the next less likely. His charges turn into Power Gain Buffs, so he builds Power quickly when not at full Power. Poison is useless against him."
           },
           {
             "fightNumber": 3,
-            "defender": "The Champion — Final 10% Indestructible Phase",
-            "approxHp": "Act 6.2 Boss",
-            "primaryChamp": "6-Star Kamala Khan",
-            "backupChamp": "5-Star Kamala Khan",
-            "notes": "Dex The Champion's SP1 headbutt 3 times (block first hits, dex the final lunge) to remove all 3 Indestructible charges, then finish him with an SP3 or combo."
+            "defender": "Iceman",
+            "primaryChamp": "6-Star Ms. Marvel (Kamala Khan)",
+            "backupChamp": null,
+            "notes": "Keep hitting or their Armor stacks. Use Energy Resistance, and reduce Critical Hits."
+          },
+          {
+            "fightNumber": 4,
+            "defender": "Blade",
+            "primaryChamp": "6-Star Ms. Marvel (Kamala Khan)",
+            "backupChamp": null,
+            "notes": "They block and dodge more. Bleed immunity cuts off his Power gain."
+          },
+          {
+            "fightNumber": 5,
+            "defender": "Magik",
+            "primaryChamp": "6-Star Ms. Marvel (Kamala Khan)",
+            "backupChamp": null,
+            "notes": "They build Power 50% faster. Bring a champion who does not rely on Buffs or Power gain, and Heal Block her."
+          },
+          {
+            "fightNumber": 6,
+            "defender": "Void",
+            "primaryChamp": "6-Star Ms. Marvel (Kamala Khan)",
+            "backupChamp": null,
+            "notes": "Unblockable below 25% health: finish with a Special. Void is Immune to Incinerate, and every 10 seconds (+4 seconds if one is active) his Intimidating Presence inflicts a random Debuff; the opponent can remove one for every 10 hits on their Combo Meter. Intimidating Presence Debuffs have a 0.6 second delay for each Champion alive on the opponent's team, and the opponent takes Direct Damage per second for every unique Debuff type on them."
+          },
+          {
+            "fightNumber": 7,
+            "defender": "Hulk (Ragnarok)",
+            "primaryChamp": "6-Star Ms. Marvel (Kamala Khan)",
+            "backupChamp": null,
+            "notes": "They Purify and are Debuff immune while dashing. Champions that shrug off Debuffs (Agent Venom, Purify) beat his Enervate and both Stuns, and he has no built-in protection from Bleed or Incinerate. Hyperion's Power Gain and Cosmic Charges hurt him because his damage is all Physical. Be careful throwing Specials into Black Panther (Civil War), since his Stuns are risky against him. He does well against Magik (Heal Block and Face Me), Mephisto (his Incinerate aura keeps Face Me up) and Mordo (an Unstoppable SMASH Heavy punches through Block)."
+          },
+          {
+            "fightNumber": 8,
+            "defender": "Corvus Glaive",
+            "primaryChamp": "6-Star Ms. Marvel (Kamala Khan)",
+            "backupChamp": null,
+            "notes": "High Block Proficiency on your champion makes them stronger. He ignores Bleed, Shock, Coldsnap and Frostbite only while Glaive's Immunity is active, so a Heavy or Special knockdown briefly switches it off for 3 seconds."
+          },
+          {
+            "fightNumber": 9,
+            "defender": "The Champion",
+            "primaryChamp": "6-Star Ms. Marvel (Kamala Khan)",
+            "backupChamp": null,
+            "notes": "The Champion carries the Power Stone. You are Rooted during their SP2. Expect SP2. Nullify his Buffs and use long combos to strip Charges. Stack Fury to push his phases. In the last 10% he is Indestructible: dodge his SP1 three times."
           }
-        ]
+        ],
+        "mapId": "6-2-6"
       }
     },
     {
@@ -622,42 +788,37 @@
           {
             "fightNumber": 1,
             "defender": "Red Hulk",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Guardian",
             "backupChamp": "Sasquatch / Sabretooth",
-            "notes": "High Physical Resistance slows crit champs; Guardian's SP2 Shock bursts bypass it cleanly. Bait SP1."
+            "notes": "High Physical Resistance as Heat Charges stack; great readiness benchmark. Matchup: High Physical Resistance slows crit champs; Guardian's SP2 Shock bursts bypass it cleanly. Bait SP1."
           },
           {
             "fightNumber": 2,
             "defender": "Old Man Logan",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Sasquatch",
             "backupChamp": "Guardian / Sabretooth",
-            "notes": "Clean warm-up; ramp Wrath of Tanaraq (Sasquatch) or Guardian's Force Field charges."
+            "notes": "Mild constant Regen; clean combo-ramping warm-up. Matchup: Clean warm-up; ramp Wrath of Tanaraq (Sasquatch) or Guardian's Force Field charges."
           },
           {
             "fightNumber": 3,
             "defender": "Elektra",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Guardian",
             "backupChamp": "Sasquatch / Old Man Logan",
-            "notes": "Dex SP1 cleanly; avoid blocking below 25% HP (guaranteed crits)."
+            "notes": "Guaranteed Crits <25% HP (even through block!); multi-hit SP1 sai projectiles. Matchup: Dex SP1 cleanly; avoid blocking below 25% HP (guaranteed crits)."
           },
           {
             "fightNumber": 4,
             "defender": "Ms. Marvel (Carol Danvers)",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Guardian",
             "backupChamp": "Sasquatch / Sabretooth",
-            "notes": "Outer-path version (no Enigmatic Debuff-to-Fury); bait SP1 all fight."
+            "notes": "Outer-path version (NO Enigmatic); Poison-immune; scales Attack with Power. Matchup: Outer-path version (no Enigmatic Debuff-to-Fury); bait SP1 all fight."
           },
           {
             "fightNumber": 5,
             "defender": "Unstoppable Colossus",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Sasquatch",
             "backupChamp": "Guardian / Sabretooth",
-            "notes": "Bleed-immune & Unstoppable on specials; Sasquatch's Stagger/big HP handles him cleanly—wait out Unstoppable."
+            "notes": "Bleed-immune & Unstoppable on specials; TURN LEFT THEN RIGHT after this fight for Colossus shortcut! Matchup: Bleed-immune & Unstoppable on specials; Sasquatch's Stagger/big HP handles him cleanly—wait out Unstoppable."
           },
           {
             "fightNumber": 6,
@@ -670,82 +831,72 @@
           {
             "fightNumber": 7,
             "defender": "Falcon",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Guardian",
             "backupChamp": "Sasquatch",
-            "notes": "Guardian's massive Block Proficiency mitigates SP1 chip; still push Falcon to SP2 whenever possible."
+            "notes": "SP1 gunfire deals brutal block chip; Lock-On reduces Defensive AAR. Matchup: Guardian's massive Block Proficiency mitigates SP1 chip; still push Falcon to SP2 whenever possible."
           },
           {
             "fightNumber": 8,
             "defender": "Gamora",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Guardian",
             "backupChamp": "Sasquatch / Sabretooth",
-            "notes": "Clean fight; bait SP1 and never eat Assassination."
+            "notes": "Assassination deals huge burst + Bleed if clipped; breather fight before Magik. Matchup: Clean fight; bait SP1 and never eat Assassination."
           },
           {
             "fightNumber": 9,
             "defender": "Magik",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Sasquatch",
             "backupChamp": "Guardian / Sabretooth",
-            "notes": "Hardest path fight—unavoidable Limbo shreds 4-Stars. Sasquatch's massive HP pool + Regen survives more Limbo cycles; Guardian's Energy Resistance helps too."
+            "notes": "HARDEST PATH 1 FIGHT! Unavoidable Limbo (~1,400+/sec) on every power bar rewinds damage. Matchup: Hardest path fight—unavoidable Limbo shreds 4-Stars. Sasquatch's massive HP pool + Regen survives more Limbo cycles; Guardian's Energy Resistance helps too."
           },
           {
             "fightNumber": 10,
             "defender": "War Machine",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Guardian",
             "backupChamp": "Sasquatch",
-            "notes": "Push to SP2 to avoid SP1 minigun chip; burst through Empty the Clip below 15% HP."
+            "notes": "SP1 minigun unavoidable block chip; <15% HP Empty the Clip spikes Armor/Fury/SP1 spam. Matchup: Push to SP2 to avoid SP1 minigun chip; burst through Empty the Clip below 15% HP."
           },
           {
             "fightNumber": 11,
             "defender": "Ant-Man",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Sasquatch",
             "backupChamp": "Sabretooth / Guardian",
-            "notes": "Glancing ruins standard crits; Sasquatch's Ruptures/Wrath and Guardian's Shock SP2 push damage through."
+            "notes": "Constant Glancing cuts crits/damage by 50% & AAR—drags standard crit champs into Enrage. Matchup: Glancing ruins standard crits; Sasquatch's Ruptures/Wrath and Guardian's Shock SP2 push damage through."
           },
           {
             "fightNumber": 12,
             "defender": "Deadpool (X-Force)",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Guardian",
             "backupChamp": "Sasquatch / Sabretooth",
-            "notes": "Breather fight; bait SP1 and watch for global random Evade."
+            "notes": "Pure breather fight; watch Bleed on specials & global random Evade. Matchup: Breather fight; bait SP1 and watch for global random Evade."
           },
           {
             "fightNumber": 13,
             "defender": "Daredevil (Classic)",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Sasquatch",
             "backupChamp": "Sabretooth / Old Man Logan",
-            "notes": "Auto-evades projectile specials (Guardian SP1/SP2 beams)—use Sasquatch/Sabretooth melee specials or Guardian SP3 only."
+            "notes": "Auto-evades projectile SP1/SP2 (beams, bullets, arrows) at high sig. Matchup: Auto-evades projectile specials (Guardian SP1/SP2 beams)—use Sasquatch/Sabretooth melee specials or Guardian SP3 only."
           },
           {
             "fightNumber": 14,
             "defender": "Venom",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Guardian",
             "backupChamp": "Sasquatch / Sabretooth",
-            "notes": "Aggressive AI with fast SP2; bait SP1 strictly and intercept."
+            "notes": "Very aggressive AI with fast SP2 lunge; stacks Fury/Precision rapidly. Matchup: Aggressive AI with fast SP2; bait SP1 strictly and intercept."
           },
           {
             "fightNumber": 15,
             "defender": "Iron Fist",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Guardian",
             "backupChamp": "Sasquatch / Sabretooth",
-            "notes": "Breather fight; high DPS check, don't get clipped while Armor Broken."
+            "notes": "Paper-thin armor (melts fastest on path), though Armor Breaks punish getting clipped. Matchup: Breather fight; high DPS check, don't get clipped while Armor Broken."
           },
           {
             "fightNumber": 16,
             "defender": "Civil Warrior",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Guardian",
             "backupChamp": "Sasquatch / Sabretooth",
-            "notes": "Guardian's Shock SP2 bypasses Civil Warrior's heavy Armor Up stacks cleanly."
+            "notes": "Heavy Armor Ups, Power Drain specials, Heal Block Heavy; heal up after for Maestro! Matchup: Guardian's Shock SP2 bypasses Civil Warrior's heavy Armor Up stacks cleanly."
           },
           {
             "fightNumber": 17,
@@ -756,7 +907,14 @@
             "notes": "Enigmatic Class Nodes: vs. Tech (Guardian) = random Buffs (can trigger Regen—watch closely!); vs. Mystic (Sasquatch) = Power Flood; vs. Mutant (Sabretooth/OML) = random Bleed/Poison. Bait SP1 (dex beam 1, pause, dex 2–3)."
           }
         ]
-      }
+      },
+      "videos": [
+        {
+          "url": "/special-quests/labyrinth-of-legends/",
+          "title": "Labyrinth of Legends full guide",
+          "by": "this site"
+        }
+      ]
     },
     {
       "id": "vol-1-may-2021-8-inhuman-stamina",
@@ -797,42 +955,37 @@
           {
             "fightNumber": 1,
             "defender": "Red Hulk",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Vox",
             "backupChamp": "4-Star Medusa",
-            "notes": "Heat Charges give high Physical Resistance that slows Medusa down; Vox's Degens bypass it completely. Bait SP1 only."
+            "notes": "High Physical Resistance as Heat Charges stack; great readiness benchmark. Matchup: Heat Charges give high Physical Resistance that slows Medusa down; Vox's Degens bypass it completely. Bait SP1 only."
           },
           {
             "fightNumber": 2,
             "defender": "Old Man Logan",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Medusa",
             "backupChamp": "4-Star Vox",
-            "notes": "Straightforward warm-up fight with mild regen. Keep Armor Shattered (SP1 -> SP3) or Degen stacks rolling."
+            "notes": "Mild constant Regen; clean combo-ramping warm-up. Matchup: Straightforward warm-up fight with mild regen. Keep Armor Shattered (SP1 -> SP3) or Degen stacks rolling."
           },
           {
             "fightNumber": 3,
             "defender": "Elektra",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Medusa",
             "backupChamp": "4-Star Vox",
-            "notes": "Practice SP1 dex timing (dex initial dash, block/dex first sai, dex second sai). Avoid blocking hits below 25% HP (guaranteed crits)."
+            "notes": "Guaranteed Crits <25% HP (even through block!); multi-hit SP1 sai projectiles. Matchup: Practice SP1 dex timing (dex initial dash, block/dex first sai, dex second sai). Avoid blocking hits below 25% HP (guaranteed crits)."
           },
           {
             "fightNumber": 4,
             "defender": "Ms. Marvel (Carol Danvers)",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Medusa",
             "backupChamp": "4-Star Vox",
-            "notes": "Outer-path version (no Enigmatic Debuff-to-Fury node). Bait SP1 all fight so Energy Absorption doesn't spike her attack."
+            "notes": "Outer-path version (NO Enigmatic); Poison-immune; scales Attack with Power. Matchup: Outer-path version (no Enigmatic Debuff-to-Fury node). Bait SP1 all fight so Energy Absorption doesn't spike her attack."
           },
           {
             "fightNumber": 5,
             "defender": "Unstoppable Colossus",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Quake",
             "backupChamp": "4-Star Vox / Medusa",
-            "notes": "Bleed-immune and goes Unstoppable on every special, burning Enrage time. Quake skips specials/Unstoppable entirely; otherwise bait SP1 and wait out Unstoppable."
+            "notes": "Bleed-immune & Unstoppable on specials; TURN LEFT THEN RIGHT after this fight for Colossus shortcut! Matchup: Bleed-immune and goes Unstoppable on every special, burning Enrage time. Quake skips specials/Unstoppable entirely; otherwise bait SP1 and wait out Unstoppable."
           },
           {
             "fightNumber": 6,
@@ -845,82 +998,72 @@
           {
             "fightNumber": 7,
             "defender": "Falcon",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Quake",
             "backupChamp": "4-Star Medusa / Vox",
-            "notes": "SP1 gunfire deals brutal block chip to 4-Stars. Quake bypasses specials completely; with Medusa/Vox, push to SP2 (easy dex) and play aggressively."
+            "notes": "SP1 gunfire deals brutal block chip; Lock-On reduces Defensive AAR. Matchup: SP1 gunfire deals brutal block chip to 4-Stars. Quake bypasses specials completely; with Medusa/Vox, push to SP2 (easy dex) and play aggressively."
           },
           {
             "fightNumber": 8,
             "defender": "Gamora",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Medusa",
             "backupChamp": "4-Star Vox",
-            "notes": "Clean fight, just don't get clipped by Assassination (massive burst/Bleed). Bait SP1 all fight."
+            "notes": "Assassination deals huge burst + Bleed if clipped; breather fight before Magik. Matchup: Clean fight, just don't get clipped by Assassination (massive burst/Bleed). Bait SP1 all fight."
           },
           {
             "fightNumber": 9,
             "defender": "Magik",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Quake",
             "backupChamp": "4-Star Medusa",
-            "notes": "Hardest path fight: unavoidable Limbo shreds 4-Stars. Quake deals damage without giving power (~4–6 revives from Enrage). Do NOT use Vox if clipped by SP1/SP3—Nullify detonates Corrupted Buffs."
+            "notes": "HARDEST PATH 1 FIGHT! Unavoidable Limbo (~1,400+/sec) on every power bar rewinds damage. Matchup: Hardest path fight: unavoidable Limbo shreds 4-Stars. Quake deals damage without giving power (~4–6 revives from Enrage). Do NOT use Vox if clipped by SP1/SP3—Nullify detonates Corrupted Buffs."
           },
           {
             "fightNumber": 10,
             "defender": "War Machine",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Quake",
             "backupChamp": "4-Star Medusa / Vox",
-            "notes": "SP1 minigun causes unavoidable block chip, and below 15% HP Empty the Clip spikes Armor/Fury. Quake skips SP1; with Medusa/Vox, push to SP2 and burst through final 15%."
+            "notes": "SP1 minigun unavoidable block chip; <15% HP Empty the Clip spikes Armor/Fury/SP1 spam. Matchup: SP1 minigun causes unavoidable block chip, and below 15% HP Empty the Clip spikes Armor/Fury. Quake skips SP1; with Medusa/Vox, push to SP2 and burst through final 15%."
           },
           {
             "fightNumber": 11,
             "defender": "Ant-Man",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Vox",
             "backupChamp": "4-Star Quake",
-            "notes": "Constant Glancing kills Medusa's crits and drags fights into Enrage. Vox's Degens ignore Glancing reduction; Quake's Aftershocks bypass Glancing completely."
+            "notes": "Constant Glancing cuts crits/damage by 50% & AAR—drags standard crit champs into Enrage. Matchup: Constant Glancing kills Medusa's crits and drags fights into Enrage. Vox's Degens ignore Glancing reduction; Quake's Aftershocks bypass Glancing completely."
           },
           {
             "fightNumber": 12,
             "defender": "Deadpool (X-Force)",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Medusa",
             "backupChamp": "4-Star Vox",
-            "notes": "Breather fight. Bait SP1 and watch for the global random Evade before throwing specials."
+            "notes": "Pure breather fight; watch Bleed on specials & global random Evade. Matchup: Breather fight. Bait SP1 and watch for the global random Evade before throwing specials."
           },
           {
             "fightNumber": 13,
             "defender": "Daredevil (Classic)",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Medusa",
             "backupChamp": "4-Star Karnak / Vox",
-            "notes": "Auto-evades projectile specials. With Medusa stick to SP1 (melee) and SP3 (cannot be evaded); Karnak's SP1 True Strike shuts down Evade."
+            "notes": "Auto-evades projectile SP1/SP2 (beams, bullets, arrows) at high sig. Matchup: Auto-evades projectile specials. With Medusa stick to SP1 (melee) and SP3 (cannot be evaded); Karnak's SP1 True Strike shuts down Evade."
           },
           {
             "fightNumber": 14,
             "defender": "Venom",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Medusa",
             "backupChamp": "4-Star Vox",
-            "notes": "Very aggressive AI with a fast SP2. Always bait SP1 and intercept to avoid getting pinned in the corner."
+            "notes": "Very aggressive AI with fast SP2 lunge; stacks Fury/Precision rapidly. Matchup: Very aggressive AI with a fast SP2. Always bait SP1 and intercept to avoid getting pinned in the corner."
           },
           {
             "fightNumber": 15,
             "defender": "Iron Fist",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Medusa",
             "backupChamp": "4-Star Vox",
-            "notes": "Breather fight. Low armor and easy-to-dex SP1/SP2—just don't eat a combo while Armor Broken."
+            "notes": "Paper-thin armor (melts fastest on path), though Armor Breaks punish getting clipped. Matchup: Breather fight. Low armor and easy-to-dex SP1/SP2—just don't eat a combo while Armor Broken."
           },
           {
             "fightNumber": 16,
             "defender": "Civil Warrior",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Medusa",
             "backupChamp": "4-Star Vox",
-            "notes": "Tech class + heavy Armor Ups. Medusa's Armor Shattered shuts down his Armor and Tech scaling with class advantage; Vox ignores Armor + Power Drain immune."
+            "notes": "Heavy Armor Ups, Power Drain specials, Heal Block Heavy; heal up after for Maestro! Matchup: Tech class + heavy Armor Ups. Medusa's Armor Shattered shuts down his Armor and Tech scaling with class advantage; Vox ignores Armor + Power Drain immune."
           },
           {
             "fightNumber": 17,
@@ -931,7 +1074,14 @@
             "notes": "Enigmatic Class Nodes: vs. Cosmic (Medusa/Vox/BB) = Nullify on Specials (never get clipped, esp. Vox); vs. Science (Quake) = Shrugs Debuffs (avoid Quake); vs. Skill (Karnak) = reduced AAR. Bait SP1 (dex beam 1, pause, dex 2–3); Combo Shield below 75%."
           }
         ]
-      }
+      },
+      "videos": [
+        {
+          "url": "/special-quests/labyrinth-of-legends/",
+          "title": "Labyrinth of Legends full guide",
+          "by": "this site"
+        }
+      ]
     },
     {
       "id": "vol-1-may-2021-9-dance-off",
@@ -972,42 +1122,37 @@
           {
             "fightNumber": 1,
             "defender": "Red Hulk",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Star-Lord",
             "backupChamp": "None (Solo)",
-            "notes": "Maintain streak and bait SP1; Heat Charges slow early damage until combo scales past 100+."
+            "notes": "High Physical Resistance as Heat Charges stack; great readiness benchmark. Matchup: Maintain streak and bait SP1; Heat Charges slow early damage until combo scales past 100+."
           },
           {
             "fightNumber": 2,
             "defender": "Old Man Logan",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Star-Lord",
             "backupChamp": "None (Solo)",
-            "notes": "Great warm-up to practice holding 150+ combo streaks; watch mild regen."
+            "notes": "Mild constant Regen; clean combo-ramping warm-up. Matchup: Great warm-up to practice holding 150+ combo streaks; watch mild regen."
           },
           {
             "fightNumber": 3,
             "defender": "Elektra",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Star-Lord",
             "backupChamp": "None (Solo)",
-            "notes": "Dex SP1 cleanly and avoid blocking below 25% HP (guaranteed crits)."
+            "notes": "Guaranteed Crits <25% HP (even through block!); multi-hit SP1 sai projectiles. Matchup: Dex SP1 cleanly and avoid blocking below 25% HP (guaranteed crits)."
           },
           {
             "fightNumber": 4,
             "defender": "Ms. Marvel (Carol Danvers)",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Star-Lord",
             "backupChamp": "None (Solo)",
-            "notes": "Outer-path version; bait SP1 strictly so Energy Absorption doesn't kill your block."
+            "notes": "Outer-path version (NO Enigmatic); Poison-immune; scales Attack with Power. Matchup: Outer-path version; bait SP1 strictly so Energy Absorption doesn't kill your block."
           },
           {
             "fightNumber": 5,
             "defender": "Unstoppable Colossus",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Star-Lord",
             "backupChamp": "None (Solo)",
-            "notes": "Wait out Unstoppable after every special; high combo out-scales the wasted Enrage time."
+            "notes": "Bleed-immune & Unstoppable on specials; TURN LEFT THEN RIGHT after this fight for Colossus shortcut! Matchup: Wait out Unstoppable after every special; high combo out-scales the wasted Enrage time."
           },
           {
             "fightNumber": 6,
@@ -1020,82 +1165,72 @@
           {
             "fightNumber": 7,
             "defender": "Falcon",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Star-Lord",
             "backupChamp": "None (Solo)",
-            "notes": "Push Falcon to SP2 whenever possible—SP1 block chip shreds 4-Star Star-Lord."
+            "notes": "SP1 gunfire deals brutal block chip; Lock-On reduces Defensive AAR. Matchup: Push Falcon to SP2 whenever possible—SP1 block chip shreds 4-Star Star-Lord."
           },
           {
             "fightNumber": 8,
             "defender": "Gamora",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Star-Lord",
             "backupChamp": "None (Solo)",
-            "notes": "Clean combo-scaling fight; bait SP1 and never get hit by Assassination."
+            "notes": "Assassination deals huge burst + Bleed if clipped; breather fight before Magik. Matchup: Clean combo-scaling fight; bait SP1 and never get hit by Assassination."
           },
           {
             "fightNumber": 9,
             "defender": "Magik",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Star-Lord",
             "backupChamp": "None (Solo)",
-            "notes": "Brutal Limbo wall—heal up before entering, push maximum combo damage per revive, and expect multiple revives."
+            "notes": "HARDEST PATH 1 FIGHT! Unavoidable Limbo (~1,400+/sec) on every power bar rewinds damage. Matchup: Brutal Limbo wall—heal up before entering, push maximum combo damage per revive, and expect multiple revives."
           },
           {
             "fightNumber": 10,
             "defender": "War Machine",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Star-Lord",
             "backupChamp": "None (Solo)",
-            "notes": "Push strictly to SP2 to avoid SP1 minigun chip; burst hard through the final 15% Empty the Clip phase."
+            "notes": "SP1 minigun unavoidable block chip; <15% HP Empty the Clip spikes Armor/Fury/SP1 spam. Matchup: Push strictly to SP2 to avoid SP1 minigun chip; burst hard through the final 15% Empty the Clip phase."
           },
           {
             "fightNumber": 11,
             "defender": "Ant-Man",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Star-Lord",
             "backupChamp": "None (Solo)",
-            "notes": "Glancing reduces crit scaling—keep streak alive and cycle SP2 for Shock/Armor Break ticks."
+            "notes": "Constant Glancing cuts crits/damage by 50% & AAR—drags standard crit champs into Enrage. Matchup: Glancing reduces crit scaling—keep streak alive and cycle SP2 for Shock/Armor Break ticks."
           },
           {
             "fightNumber": 12,
             "defender": "Deadpool (X-Force)",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Star-Lord",
             "backupChamp": "None (Solo)",
-            "notes": "Breather fight; bait SP1 and watch for global random Evade."
+            "notes": "Pure breather fight; watch Bleed on specials & global random Evade. Matchup: Breather fight; bait SP1 and watch for global random Evade."
           },
           {
             "fightNumber": 13,
             "defender": "Daredevil (Classic)",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Star-Lord",
             "backupChamp": "None (Solo)",
-            "notes": "Auto-evades Star-Lord's projectile SP1/SP2! Rely on basic combos and SP3 only."
+            "notes": "Auto-evades projectile SP1/SP2 (beams, bullets, arrows) at high sig. Matchup: Auto-evades Star-Lord's projectile SP1/SP2! Rely on basic combos and SP3 only."
           },
           {
             "fightNumber": 14,
             "defender": "Venom",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Star-Lord",
             "backupChamp": "None (Solo)",
-            "notes": "Aggressive AI; strictly bait SP1 and intercept cleanly."
+            "notes": "Very aggressive AI with fast SP2 lunge; stacks Fury/Precision rapidly. Matchup: Aggressive AI; strictly bait SP1 and intercept cleanly."
           },
           {
             "fightNumber": 15,
             "defender": "Iron Fist",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Star-Lord",
             "backupChamp": "None (Solo)",
-            "notes": "Fastest fight on the path—low armor melts at 100+ combo."
+            "notes": "Paper-thin armor (melts fastest on path), though Armor Breaks punish getting clipped. Matchup: Fastest fight on the path—low armor melts at 100+ combo."
           },
           {
             "fightNumber": 16,
             "defender": "Civil Warrior",
-            "approxHp": "~1.5M",
             "primaryChamp": "4-Star Star-Lord",
             "backupChamp": "None (Solo)",
-            "notes": "Use SP2 Armor Break / Shock to push through Armor Ups and watch Power Drain."
+            "notes": "Heavy Armor Ups, Power Drain specials, Heal Block Heavy; heal up after for Maestro! Matchup: Use SP2 Armor Break / Shock to push through Armor Ups and watch Power Drain."
           },
           {
             "fightNumber": 17,
@@ -1106,7 +1241,14 @@
             "notes": "Enigmatic vs. Tech (Star-Lord) gives Maestro random Buffs (including Regeneration—quit/restart early if he triggers big Regen!). Bait SP1 (dex beam 1, pause, dex 2–3)."
           }
         ]
-      }
+      },
+      "videos": [
+        {
+          "url": "/special-quests/labyrinth-of-legends/",
+          "title": "Labyrinth of Legends full guide",
+          "by": "this site"
+        }
+      ]
     },
     {
       "id": "vol-2-mar-2022-1-hunk-of-junk",
@@ -1146,93 +1288,89 @@
           {
             "fightNumber": 1,
             "defender": "Winter Soldier",
-            "approxHp": "~545K",
             "primaryChamp": "3-Star Guillotine 2099",
             "backupChamp": "Warlock / Ultron",
-            "notes": "Ramp G2099 to 100 combo and FINISH with SP3 so every following fight starts at 100 combo."
+            "notes": "SP1 gunfire (easy to dex once practiced; deals Bleed if clipped); SP2 deals heavy Bleed if unblocked/clipped. Widely used as MCOC's #1 testing dummy and Level 3 Health Potion farm. Matchup: Ramp G2099 to 100 combo and FINISH with SP3 so every following fight starts at 100 combo."
           },
           {
             "fightNumber": 2,
             "defender": "Captain Marvel",
-            "approxHp": "~550K",
             "primaryChamp": "3-Star Guillotine 2099",
             "backupChamp": "Warlock / Nimrod",
-            "notes": "Start at 100 combo; shred with basic hits and finish with SP3."
+            "notes": "High attack scaling when sitting at 2–3 bars of power; fast recovery after SP2 (don't dash in late or she will counter-intercept you). Matchup: Start at 100 combo; shred with basic hits and finish with SP3."
           },
           {
             "fightNumber": 3,
             "defender": "Juggernaut",
-            "approxHp": "~570K",
             "primaryChamp": "3-Star Guillotine 2099",
             "backupChamp": "Warlock / Dragon Man",
-            "notes": "Bait SP1 and wait out Unstoppable; maintain combo shield and finish with SP3."
+            "notes": "Corner pressure when Unstoppable activates after specials; high block chip on lower-star rosters if pinned against the wall. Matchup: Bait SP1 and wait out Unstoppable; maintain combo shield and finish with SP3."
           },
           {
             "fightNumber": 4,
             "defender": "Rhino",
-            "approxHp": "~575K",
             "primaryChamp": "3-Star Guillotine 2099",
             "backupChamp": "Warlock / Ultron",
-            "notes": "Avoid dashing into Rhino's Unstoppable dash; parry/intercept and finish with SP3."
+            "notes": "Never try to intercept his forward dash (risk of Unblockable/Unstoppable clip); high Physical Resistance drags out pure physical non-crit attackers. Matchup: Avoid dashing into Rhino's Unstoppable dash; parry/intercept and finish with SP3."
           },
           {
             "fightNumber": 5,
             "defender": "Storm",
-            "approxHp": "~555K",
             "primaryChamp": "3-Star Guillotine 2099",
             "backupChamp": "Nimrod / Warlock",
-            "notes": "Nimrod crushes Mutant Storm easily, or sweep with ramped G2099 SP3 finish."
+            "notes": "Lethal SP2 (instant KO on lower-star/lower-HP attackers if you miss the dex timing, especially while holding 2–3 bars of power!). Matchup: Nimrod crushes Mutant Storm easily, or sweep with ramped G2099 SP3 finish."
           },
           {
             "fightNumber": 6,
             "defender": "Vision",
-            "approxHp": "~540K",
             "primaryChamp": "3-Star Guillotine 2099",
             "backupChamp": "Warlock / Ultron",
-            "notes": "Clean fight; bait SP1/SP2 (no Power Burn on blocked hits) and finish with SP3."
+            "notes": "Bleed & Poison immunity shuts down Archangel and pure Bleed/Poison carries; passive Synthesis Power Gain can push him to SP2 quickly. Matchup: Clean fight; bait SP1/SP2 (no Power Burn on blocked hits) and finish with SP3."
           },
           {
             "fightNumber": 7,
             "defender": "Black Panther",
-            "approxHp": "~550K",
             "primaryChamp": "3-Star Guillotine 2099",
             "backupChamp": "Warlock / Ultron",
-            "notes": "Every #Robot is Bleed-immune—pure punching bag; finish with SP3."
+            "notes": "Getting clipped applies heavy stacking Bleeds that can quickly drain non-Bleed-immune champs. Matchup: Every #Robot is Bleed-immune—pure punching bag; finish with SP3."
           },
           {
             "fightNumber": 8,
             "defender": "Scarlet Witch",
-            "approxHp": "~550K",
             "primaryChamp": "3-Star Guillotine 2099",
             "backupChamp": "Warlock / Ultron",
-            "notes": "Every #Robot is Poison-immune; ignore her Veil Poison procs and finish with SP3."
+            "notes": "Second hardest fight in RoL: landing Crits inflicts unpredictable Poison + Heal Block combos (deadly under Suicides!) and can occasionally proc massive Regeneration on her if unlucky. Matchup: Every #Robot is Poison-immune; ignore her Veil Poison procs and finish with SP3."
           },
           {
             "fightNumber": 9,
             "defender": "Wolverine",
-            "approxHp": "~550K",
             "primaryChamp": "3-Star Warlock",
             "backupChamp": "3-Star Guillotine 2099",
-            "notes": "Key fight: Warlock's Techno-Virus Infection shuts down Wolverine's massive Regen completely (or use G2099 SP2 Spectre to reverse/block heals)."
+            "notes": "Standard crit-based attackers without Heal Block, Heal Reversal, Petrify, or massive AAR will literally heal him back to 100% HP forever. You MUST bring a dedicated Wolverine counter. Matchup: Key fight: Warlock's Techno-Virus Infection shuts down Wolverine's massive Regen completely (or use G2099 SP2 Spectre to reverse/block heals)."
           },
           {
             "fightNumber": 10,
             "defender": "Black Bolt",
-            "approxHp": "~560K",
             "primaryChamp": "3-Star Guillotine 2099",
             "backupChamp": "Warlock / Ultron",
-            "notes": "Bait SP1/SP2 (avoid eating stun); finish with SP3."
+            "notes": "Easy victory lap after Wolverine—just don't eat a blocked/unblocked SP1 Stun combo. Matchup: Bait SP1/SP2 (avoid eating stun); finish with SP3."
           },
           {
             "fightNumber": 11,
             "defender": "Hulk (Boss)",
-            "approxHp": "~575K",
             "primaryChamp": "3-Star Guillotine 2099",
             "backupChamp": "Warlock / Dragon Man",
-            "notes": "Bait SP1/SP2 cleanly and finish the run."
+            "notes": "Below 25% HP his attack spikes enormously—blocking combos or getting clipped by SP2 will delete 3*/4*/5* champs instantly. Never get sloppy on the final 20%! Matchup: Bait SP1/SP2 cleanly and finish the run."
           }
         ]
-      }
+      },
+      "videos": [
+        {
+          "url": "/special-quests/realm-of-legends/",
+          "title": "Realm of Legends full guide",
+          "by": "this site"
+        }
+      ]
     },
     {
       "id": "vol-2-mar-2022-2-king-of-the-combo",
@@ -1273,93 +1411,89 @@
           {
             "fightNumber": 1,
             "defender": "Winter Soldier",
-            "approxHp": "~545K",
             "primaryChamp": "3-Star Ægon",
             "backupChamp": "None (Solo)",
-            "notes": "Ramp Ægon's combo as high as possible; use SP1/SP2 only if needed—basic hits build combo fastest."
+            "notes": "SP1 gunfire (easy to dex once practiced; deals Bleed if clipped); SP2 deals heavy Bleed if unblocked/clipped. Widely used as MCOC's #1 testing dummy and Level 3 Health Potion farm. Matchup: Ramp Ægon's combo as high as possible; use SP1/SP2 only if needed—basic hits build combo fastest."
           },
           {
             "fightNumber": 2,
             "defender": "Captain Marvel",
-            "approxHp": "~550K",
             "primaryChamp": "3-Star Ægon",
             "backupChamp": "None (Solo)",
-            "notes": "Continue ramping combo past 150–200 hits; easy SP1/SP2 dexes."
+            "notes": "High attack scaling when sitting at 2–3 bars of power; fast recovery after SP2 (don't dash in late or she will counter-intercept you). Matchup: Continue ramping combo past 150–200 hits; easy SP1/SP2 dexes."
           },
           {
             "fightNumber": 3,
             "defender": "Juggernaut",
-            "approxHp": "~570K",
             "primaryChamp": "3-Star Ægon",
             "backupChamp": "None (Solo)",
-            "notes": "Bait SP1 and wait out Unstoppable; by now True Accuracy/Tenacity starts kicking in."
+            "notes": "Corner pressure when Unstoppable activates after specials; high block chip on lower-star rosters if pinned against the wall. Matchup: Bait SP1 and wait out Unstoppable; by now True Accuracy/Tenacity starts kicking in."
           },
           {
             "fightNumber": 4,
             "defender": "Rhino",
-            "approxHp": "~575K",
             "primaryChamp": "3-Star Ægon",
             "backupChamp": "None (Solo)",
-            "notes": "Don't trade dashes with Rhino's Unstoppable; parry-heavy Fury chains melt him."
+            "notes": "Never try to intercept his forward dash (risk of Unblockable/Unstoppable clip); high Physical Resistance drags out pure physical non-crit attackers. Matchup: Don't trade dashes with Rhino's Unstoppable; parry-heavy Fury chains melt him."
           },
           {
             "fightNumber": 5,
             "defender": "Storm",
-            "approxHp": "~555K",
             "primaryChamp": "3-Star Ægon",
             "backupChamp": "None (Solo)",
-            "notes": "Clean ramp fight; bait SP1/SP2 cleanly."
+            "notes": "Lethal SP2 (instant KO on lower-star/lower-HP attackers if you miss the dex timing, especially while holding 2–3 bars of power!). Matchup: Clean ramp fight; bait SP1/SP2 cleanly."
           },
           {
             "fightNumber": 6,
             "defender": "Vision",
-            "approxHp": "~540K",
             "primaryChamp": "3-Star Ægon",
             "backupChamp": "None (Solo)",
-            "notes": "Easy punching bag; stack heavy Furys and keep combo rolling."
+            "notes": "Bleed & Poison immunity shuts down Archangel and pure Bleed/Poison carries; passive Synthesis Power Gain can push him to SP2 quickly. Matchup: Easy punching bag; stack heavy Furys and keep combo rolling."
           },
           {
             "fightNumber": 7,
             "defender": "Black Panther",
-            "approxHp": "~550K",
             "primaryChamp": "3-Star Ægon",
             "backupChamp": "None (Solo)",
-            "notes": "Above 100 combo Ægon shrugs Black Panther's Bleeds automatically on crits."
+            "notes": "Getting clipped applies heavy stacking Bleeds that can quickly drain non-Bleed-immune champs. Matchup: Above 100 combo Ægon shrugs Black Panther's Bleeds automatically on crits."
           },
           {
             "fightNumber": 8,
             "defender": "Scarlet Witch",
-            "approxHp": "~550K",
             "primaryChamp": "3-Star Ægon",
             "backupChamp": "None (Solo)",
-            "notes": "Ægon's Tenacity shrugs Scarlet Witch's Poison/Weakness debuffs—watch Heal Block/Power Lock."
+            "notes": "Second hardest fight in RoL: landing Crits inflicts unpredictable Poison + Heal Block combos (deadly under Suicides!) and can occasionally proc massive Regeneration on her if unlucky. Matchup: Ægon's Tenacity shrugs Scarlet Witch's Poison/Weakness debuffs—watch Heal Block/Power Lock."
           },
           {
             "fightNumber": 9,
             "defender": "Wolverine",
-            "approxHp": "~550K",
             "primaryChamp": "3-Star Ægon",
             "backupChamp": "None (Solo)",
-            "notes": "Key fight: With 500+ combo, Ægon's Defensive AAR + Despair mastery + guaranteed crits overpower Wolverine's Regen (or spam Heavy Fury chains)."
+            "notes": "Standard crit-based attackers without Heal Block, Heal Reversal, Petrify, or massive AAR will literally heal him back to 100% HP forever. You MUST bring a dedicated Wolverine counter. Matchup: Key fight: With 500+ combo, Ægon's Defensive AAR + Despair mastery + guaranteed crits overpower Wolverine's Regen (or spam Heavy Fury chains)."
           },
           {
             "fightNumber": 10,
             "defender": "Black Bolt",
-            "approxHp": "~560K",
             "primaryChamp": "3-Star Ægon",
             "backupChamp": "None (Solo)",
-            "notes": "Fast melt at 700+ combo; bait SP1 cleanly."
+            "notes": "Easy victory lap after Wolverine—just don't eat a blocked/unblocked SP1 Stun combo. Matchup: Fast melt at 700+ combo; bait SP1 cleanly."
           },
           {
             "fightNumber": 11,
             "defender": "Hulk (Boss)",
-            "approxHp": "~575K",
             "primaryChamp": "3-Star Ægon",
             "backupChamp": "None (Solo)",
-            "notes": "999-combo Ægon shreds Hulk in seconds; bait SP1/SP2."
+            "notes": "Below 25% HP his attack spikes enormously—blocking combos or getting clipped by SP2 will delete 3*/4*/5* champs instantly. Never get sloppy on the final 20%! Matchup: 999-combo Ægon shreds Hulk in seconds; bait SP1/SP2."
           }
         ]
-      }
+      },
+      "videos": [
+        {
+          "url": "/special-quests/realm-of-legends/",
+          "title": "Realm of Legends full guide",
+          "by": "this site"
+        }
+      ]
     },
     {
       "id": "vol-2-mar-2022-3-teams-aplenty",
@@ -1400,93 +1534,89 @@
           {
             "fightNumber": 1,
             "defender": "Winter Soldier",
-            "approxHp": "~545K",
             "primaryChamp": "3-Star She-Hulk",
             "backupChamp": "Captain Marvel (Movie) / Medusa",
-            "notes": "Bait SP1 constantly to stack She-Hulk's Passive Furies for huge burst."
+            "notes": "SP1 gunfire (easy to dex once practiced; deals Bleed if clipped); SP2 deals heavy Bleed if unblocked/clipped. Widely used as MCOC's #1 testing dummy and Level 3 Health Potion farm. Matchup: Bait SP1 constantly to stack She-Hulk's Passive Furies for huge burst."
           },
           {
             "fightNumber": 2,
             "defender": "Captain Marvel",
-            "approxHp": "~550K",
             "primaryChamp": "3-Star She-Hulk",
             "backupChamp": "Medusa / Black Bolt",
-            "notes": "Easy baiting for Fury stacks; watch Energy Absorption if using energy specials."
+            "notes": "High attack scaling when sitting at 2–3 bars of power; fast recovery after SP2 (don't dash in late or she will counter-intercept you). Matchup: Easy baiting for Fury stacks; watch Energy Absorption if using energy specials."
           },
           {
             "fightNumber": 3,
             "defender": "Juggernaut",
-            "approxHp": "~570K",
             "primaryChamp": "3-Star She-Hulk",
             "backupChamp": "Mr. Fantastic / Medusa",
-            "notes": "She-Hulk's Heavy applies Slow, completely shutting down Juggernaut's Unstoppable!"
+            "notes": "Corner pressure when Unstoppable activates after specials; high block chip on lower-star rosters if pinned against the wall. Matchup: She-Hulk's Heavy applies Slow, completely shutting down Juggernaut's Unstoppable!"
           },
           {
             "fightNumber": 4,
             "defender": "Rhino",
-            "approxHp": "~575K",
             "primaryChamp": "3-Star She-Hulk",
             "backupChamp": "Captain Marvel (Movie)",
-            "notes": "Maintain Heavy Slow to stop Rhino's Unstoppable dashes cleanly."
+            "notes": "Never try to intercept his forward dash (risk of Unblockable/Unstoppable clip); high Physical Resistance drags out pure physical non-crit attackers. Matchup: Maintain Heavy Slow to stop Rhino's Unstoppable dashes cleanly."
           },
           {
             "fightNumber": 5,
             "defender": "Storm",
-            "approxHp": "~555K",
             "primaryChamp": "3-Star She-Hulk",
             "backupChamp": "Medusa / Magneto (Red)",
-            "notes": "Fast Fury-stack melt; bait SP1/SP2."
+            "notes": "Lethal SP2 (instant KO on lower-star/lower-HP attackers if you miss the dex timing, especially while holding 2–3 bars of power!). Matchup: Fast Fury-stack melt; bait SP1/SP2."
           },
           {
             "fightNumber": 6,
             "defender": "Vision",
-            "approxHp": "~540K",
             "primaryChamp": "3-Star Magneto (Red)",
             "backupChamp": "3-Star Medusa / She-Hulk",
-            "notes": "Magneto (#Metal) or Medusa (Armor Shattered) obliterates Vision cleanly."
+            "notes": "Bleed & Poison immunity shuts down Archangel and pure Bleed/Poison carries; passive Synthesis Power Gain can push him to SP2 quickly. Matchup: Magneto (#Metal) or Medusa (Armor Shattered) obliterates Vision cleanly."
           },
           {
             "fightNumber": 7,
             "defender": "Black Panther",
-            "approxHp": "~550K",
             "primaryChamp": "3-Star She-Hulk",
             "backupChamp": "Captain Marvel (Movie) / Medusa",
-            "notes": "Parry-combo safely to avoid Bleeds; stack Furies via SP1 baits."
+            "notes": "Getting clipped applies heavy stacking Bleeds that can quickly drain non-Bleed-immune champs. Matchup: Parry-combo safely to avoid Bleeds; stack Furies via SP1 baits."
           },
           {
             "fightNumber": 8,
             "defender": "Scarlet Witch",
-            "approxHp": "~550K",
             "primaryChamp": "3-Star She-Hulk",
             "backupChamp": "Medusa / Captain Marvel (Movie)",
-            "notes": "She-Hulk, Medusa, and CMM are Poison-immune, ignoring Scarlet Witch's worst Veil debuff."
+            "notes": "Second hardest fight in RoL: landing Crits inflicts unpredictable Poison + Heal Block combos (deadly under Suicides!) and can occasionally proc massive Regeneration on her if unlucky. Matchup: She-Hulk, Medusa, and CMM are Poison-immune, ignoring Scarlet Witch's worst Veil debuff."
           },
           {
             "fightNumber": 9,
             "defender": "Wolverine",
-            "approxHp": "~550K",
             "primaryChamp": "3-Star Mr. Fantastic",
             "backupChamp": "3-Star Scarlet Witch / She-Hulk (w/ Despair)",
-            "notes": "Key fight: Apply Mr. Fantastic's Careful Study / Petrify debuffs (SP2 + Heavy refresh) to completely reverse or halt Wolverine's Regen!"
+            "notes": "Standard crit-based attackers without Heal Block, Heal Reversal, Petrify, or massive AAR will literally heal him back to 100% HP forever. You MUST bring a dedicated Wolverine counter. Matchup: Key fight: Apply Mr. Fantastic's Careful Study / Petrify debuffs (SP2 + Heavy refresh) to completely reverse or halt Wolverine's Regen!"
           },
           {
             "fightNumber": 10,
             "defender": "Black Bolt",
-            "approxHp": "~560K",
             "primaryChamp": "3-Star She-Hulk",
             "backupChamp": "Medusa / Captain Marvel (Movie)",
-            "notes": "Clean Fury-stacking fight; bait SP1."
+            "notes": "Easy victory lap after Wolverine—just don't eat a blocked/unblocked SP1 Stun combo. Matchup: Clean Fury-stacking fight; bait SP1."
           },
           {
             "fightNumber": 11,
             "defender": "Hulk (Boss)",
-            "approxHp": "~575K",
             "primaryChamp": "3-Star She-Hulk",
             "backupChamp": "Medusa / Captain Marvel (Movie)",
-            "notes": "Bait SP1/SP2 and burst Hulk down before his low-HP Fury spikes."
+            "notes": "Below 25% HP his attack spikes enormously—blocking combos or getting clipped by SP2 will delete 3*/4*/5* champs instantly. Never get sloppy on the final 20%! Matchup: Bait SP1/SP2 and burst Hulk down before his low-HP Fury spikes."
           }
         ]
-      }
+      },
+      "videos": [
+        {
+          "url": "/special-quests/realm-of-legends/",
+          "title": "Realm of Legends full guide",
+          "by": "this site"
+        }
+      ]
     },
     {
       "id": "vol-2-mar-2022-4-new-heroes-and-foes",
@@ -1520,43 +1650,82 @@
         "hazards": "Medusa's Do You Bleed node; non-Suicides MVP Squirrel Girl gets shredded by Recoil/Poison."
       },
       "pathGuide": {
-        "pathName": "Act 6.3.1 — Portal B Right (Biohazard & Clapback Path) -> Black Bolt -> Medusa",
+        "pathName": "Act 6.3.1: the Invisible Woman (Biohazard) path to Medusa",
         "recommendedTeam": "5-Star King Groot (Biohazard MVP), Ultron (double immune + Bleeds), Squirrel Girl (Medusa MVP), Hyperion (Black Bolt), Joe Fixit / Wolverine",
         "globalNotes": "Never hit opponent blocks on the Biohazard path (inflicts Poison). Duped King Groot shrugs off debuffs with Fury stacks and heals to full; turn OFF Dexterity mastery for Medusa if using Squirrel Girl to prevent Buffet healing.",
         "pathFights": [
           {
             "fightNumber": 1,
-            "defender": "Invisible Woman (Biohazard Start)",
-            "approxHp": "Act 6.3",
+            "defender": "Invisible Woman",
             "primaryChamp": "5-Star King Groot",
-            "backupChamp": "5-Star Ultron",
-            "notes": "Do not hit into block; King Groot shrugs Bleed/Poison with Furys and Ultron is double-immune."
+            "backupChamp": null,
+            "notes": "She plays defensively while the Force Field is up and attacks when it drops. Bleed her so Invisibility does not pause."
           },
           {
             "fightNumber": 2,
-            "defender": "Ghost & Mid-Path Biohazard Defenders (incl. M.O.D.O.K. & Mysterio)",
-            "approxHp": "Act 6.3",
+            "defender": "Ghost",
             "primaryChamp": "5-Star King Groot",
-            "backupChamp": "5-Star Ultron",
-            "notes": "Parry-combo only (never hit blocks); use SP1/SP3 on King Groot for nonstop healing through M.O.D.O.K.'s auto-block and Mysterio's gas."
+            "backupChamp": null,
+            "notes": "Cornered: your damage-over-time Debuffs double their Power gain. Phasing is a miss against most attacks, but Psychic attacks still land. Armor Break stops her Phasing, and opponents with multi-hit Specials give her Power each time they miss."
           },
           {
             "fightNumber": 3,
-            "defender": "Black Bolt (Mini-Boss — Lifecycle + Limber)",
-            "approxHp": "Act 6.3 Mini-Boss",
-            "primaryChamp": "5-Star Hyperion",
-            "backupChamp": "5-Star King Groot / Ultron",
-            "notes": "Knock Black Bolt down with a Heavy or Special right before the kill shot to turn off Lifecycle shield; Hyperion's Power Gain + Heavy/SP1 spam handles him cleanly."
+            "defender": "Hulk",
+            "primaryChamp": "5-Star King Groot",
+            "backupChamp": null,
+            "notes": "Your Buffs can be Nullified and feed their Power. Use Skill Critical Hits, which bypass his Resistances, and avoid relying on Stun."
           },
           {
             "fightNumber": 4,
-            "defender": "Medusa (Final Boss — Do You Bleed + Buffet + Explosive Personality)",
-            "approxHp": "Act 6.3 Boss",
+            "defender": "Green Goblin",
+            "primaryChamp": "5-Star King Groot",
+            "backupChamp": null,
+            "notes": "They Purify your Debuffs and heal (7-second cooldown). Keep your hits to Special Attacks when Madness leads, and control his Power."
+          },
+          {
+            "fightNumber": 5,
+            "defender": "Yellowjacket",
+            "primaryChamp": "5-Star King Groot",
+            "backupChamp": null,
+            "notes": "Her Power Sting never expires. Purify his Debuffs and hold Specials while Stung."
+          },
+          {
+            "fightNumber": 6,
+            "defender": "Doctor Octopus",
+            "primaryChamp": "5-Star King Groot",
+            "backupChamp": null,
+            "notes": "Keep hitting or their Armor stacks. Block Proficiency is his weak point; pressure him before Chemistry Research builds it up."
+          },
+          {
+            "fightNumber": 7,
+            "defender": "M.O.D.O.K.",
+            "primaryChamp": "5-Star King Groot",
+            "backupChamp": null,
+            "notes": "Guaranteed Critical every fifth hit. Break his Force Field, and use Stuns only once it is down."
+          },
+          {
+            "fightNumber": 8,
+            "defender": "Mysterio",
+            "primaryChamp": "5-Star King Groot",
+            "backupChamp": null,
+            "notes": "Striking them can Bleed you and hitting their Block can Poison you. Extra Power gain while the helmet is up. Armor Break him, or knock him down with a Spider-Verse champion to crack his helmet."
+          },
+          {
+            "fightNumber": 9,
+            "defender": "Black Bolt",
+            "primaryChamp": "5-Star Hyperion",
+            "backupChamp": null,
+            "notes": "Damaging Debuffs do nothing and a knockout shield heals them. Each Stun makes the next shorter. Keep hitting or their Regeneration stacks. They can gain Fury when struck. Do not try to reverse their healing: it backfires. Nullify and Buff-removing nodes like Buffet take away his Cruelty and Fury, and Critical Resistance stops him from earning them. His True Damage ignores Armor, so Armor-heavy defenders do not help. Mystic champions are the natural class counter."
+          },
+          {
+            "fightNumber": 10,
+            "defender": "Medusa",
             "primaryChamp": "5-Star Squirrel Girl",
-            "backupChamp": "5-Star Ultron / Joe Fixit",
-            "notes": "Takes damage ONLY while Bleeding. Squirrel Girl has zero buffs (avoids Buffet healing!) and stacks huge Bleeds via Parry-Heavy + SP2; Ultron works as a Suicides-friendly backup (crit Bleeds)."
+            "backupChamp": null,
+            "notes": "Only a Bleeding Medusa takes real damage. Every block of theirs stacks Armor Up toward an explosion. Her Armor Breaks and Bleeds are Debuffs, so champions that shrug Debuffs or punish Armor Break (Dragon Man) blunt her. She gains many Buffs, so opponents that punish Buffs are strong. Be aware her Auto-Block can negate double hits once she has 3 Furies, and that robots lose Combat Power Rate, Ability Power Rate and Ability Accuracy against her Armor Shattered. Boss: bring a reliable Bleed."
           }
-        ]
+        ],
+        "mapId": "6-3-1"
       }
     },
     {
@@ -1591,27 +1760,89 @@
         "hazards": "Zero immunities + constant special rotation vs. Havok Plasma Detonation."
       },
       "pathGuide": {
-        "pathName": "Act 6.3.3 — Far-Right Path (Combo Party / Counter Tactics) -> Havok",
+        "pathName": "Act 6.3.3: the Groot path (Combo Party on Bishop) to Havok",
         "recommendedTeam": "5-Star Doctor Octopus (Solo — Awakened strongly recommended for Power Lock drain/damage)",
         "globalNotes": "Bring 5-Star Doc Ock (awakened helps massively on Havok). Keep Armor Up active via Physics Research to prevent Havok's Plasma Detonation.",
         "pathFights": [
           {
             "fightNumber": 1,
-            "defender": "Far-Right Path Defenders (Combo Party / Counter Tactics, incl. Bishop)",
-            "approxHp": "Act 6.3",
+            "defender": "Groot",
             "primaryChamp": "5-Star Doctor Octopus",
-            "backupChamp": "None (Solo)",
-            "notes": "Maintain clean combos and Power Lock dangerous specials; on Bishop, avoid triggering energy overload and bait/dex SP1–SP2 carefully."
+            "backupChamp": null,
+            "notes": "Nullify his Buffs and do not feed him Criticals."
           },
           {
             "fightNumber": 2,
-            "defender": "Havok (Final Boss — Extinction Protocol)",
-            "approxHp": "Act 6.3 Boss",
+            "defender": "Venom",
             "primaryChamp": "5-Star Doctor Octopus",
-            "backupChamp": "None (Solo)",
-            "notes": "Keep Doc Ock's Armor Up active (stops Plasma Detonation!) and lock Havok in the corner with Power Lock + Heavy refresh cycles so he never reaches SP3."
+            "backupChamp": null,
+            "notes": "Nullify his Buffs or trigger-block them with nodes."
+          },
+          {
+            "fightNumber": 3,
+            "defender": "Thor",
+            "primaryChamp": "5-Star Doctor Octopus",
+            "backupChamp": null,
+            "notes": "Use Shock resistance and avoid long fights, which raise his Fury chance."
+          },
+          {
+            "fightNumber": 4,
+            "defender": "Namor",
+            "primaryChamp": "5-Star Doctor Octopus",
+            "backupChamp": null,
+            "notes": "Bleed and Stun immune opponents feed his Outrage, so he enters IMPERIUS REX faster against them. Power draining effects ruin IMPERIUS REX, because he loses all Outrage once his Power hits 0. Robots do not give him Outrage for failed Bleeds. At high sig, hitting him while he attacks reflects damage back at you."
+          },
+          {
+            "fightNumber": 5,
+            "defender": "Wolverine",
+            "primaryChamp": "5-Star Doctor Octopus",
+            "backupChamp": null,
+            "notes": "Use Bleed immunity and remove his Buffs."
+          },
+          {
+            "fightNumber": 6,
+            "defender": "Ghost Rider",
+            "primaryChamp": "5-Star Doctor Octopus",
+            "backupChamp": null,
+            "notes": "Hit him to interrupt Penance Stare and remove Damnations."
+          },
+          {
+            "fightNumber": 7,
+            "defender": "Storm",
+            "primaryChamp": "5-Star Doctor Octopus",
+            "backupChamp": null,
+            "notes": "She is Shock Immune, which makes her good against Shock defenders and gives her Prowess each time a Shock is blocked. Opponents who Purify Debuffs also give her Prowess, so shrugging Debuffs is not a clean counter."
+          },
+          {
+            "fightNumber": 8,
+            "defender": "Rhino (Legacy)",
+            "primaryChamp": "5-Star Doctor Octopus",
+            "backupChamp": null,
+            "notes": "The old Rhino: do not intercept his forward dash, which can turn him Unstoppable or Unblockable."
+          },
+          {
+            "fightNumber": 9,
+            "defender": "Electro",
+            "primaryChamp": "5-Star Doctor Octopus",
+            "backupChamp": null,
+            "notes": "Attack Skill champions' weakness to Static Shock: use a Skill champion or non-contact attacks."
+          },
+          {
+            "fightNumber": 10,
+            "defender": "Bishop",
+            "primaryChamp": "5-Star Doctor Octopus",
+            "backupChamp": null,
+            "notes": "Your combo gives you Cruelty, but losing it while high hurts badly. Use a Tech champion (he gains no Prowess from their hits) or control his Power so he cannot throw Specials."
+          },
+          {
+            "fightNumber": 11,
+            "defender": "Havok",
+            "primaryChamp": "5-Star Doctor Octopus",
+            "backupChamp": null,
+            "notes": "Cornered: your damage-over-time Debuffs double their Power gain. Do not go 6 seconds without a hit. Their Power gain effects are stronger. Drain or Burn his Power to empty Charges, and use Incinerate-independent damage. Boss with SP3: keep an Armor Up running so his Plasma never detonates."
           }
-        ]
+        ],
+        "mapId": "6-3-3"
       }
     },
     {
@@ -1653,92 +1884,82 @@
           {
             "fightNumber": 1,
             "defender": "Psylocke",
-            "approxHp": "Act 6.4",
             "primaryChamp": "Hulk (Ragnarok)",
             "backupChamp": "Thor (Ragnarok)",
-            "notes": "Masochism path removes Grandmaster's Inflation block (+50% Wounded attack!). Bait SP1 cleanly."
+            "notes": "Masochism path removes Grandmaster's Inflation block (+50% Wounded attack!). Bait SP1 cleanly. Keep some Power; do not let her drain you to 0."
           },
           {
             "fightNumber": 2,
             "defender": "Doctor Octopus",
-            "approxHp": "Act 6.4",
             "primaryChamp": "Hulk (Ragnarok)",
             "backupChamp": "Korg / Thor (Ragnarok)",
-            "notes": "Play around Masochism (trigger Parry heal cooldown, then combo); bait SP1."
+            "notes": "Play around Masochism (trigger Parry heal cooldown, then combo); bait SP1. Block Proficiency is his weak point; pressure him before Chemistry Research builds it up."
           },
           {
             "fightNumber": 3,
             "defender": "Mysterio",
-            "approxHp": "Act 6.4",
             "primaryChamp": "Hulk (Ragnarok)",
             "backupChamp": "Korg",
-            "notes": "Wait out Reflection Gas after SP1; Hulk Ragnarok's Poison immunity + Smash shuts him down."
+            "notes": "Wait out Reflection Gas after SP1; Hulk Ragnarok's Poison immunity + Smash shuts him down. Armor Break him, or knock him down with a Spider-Verse champion to crack his helmet."
           },
           {
             "fightNumber": 4,
             "defender": "Nebula",
-            "approxHp": "Act 6.4",
             "primaryChamp": "Hulk (Ragnarok)",
             "backupChamp": "Thor (Ragnarok)",
-            "notes": "Watch Shock charges when blocking; intercept or parry-bait SP1."
+            "notes": "Watch Shock charges when blocking; intercept or parry-bait SP1. Use Shock immunity or Energy Resistance, and Stun her to stop Self-Repair."
           },
           {
             "fightNumber": 5,
             "defender": "Green Goblin",
-            "approxHp": "Act 6.4",
             "primaryChamp": "Hulk (Ragnarok)",
             "backupChamp": "Korg",
-            "notes": "Poison-immune Hulk Ragnarok ignores Goblin's Poison; bait SP1."
+            "notes": "Poison-immune Hulk Ragnarok ignores Goblin's Poison; bait SP1. Keep your hits to Special Attacks when Madness leads, and control his Power."
           },
           {
             "fightNumber": 6,
             "defender": "Punisher 2099",
-            "approxHp": "Act 6.4",
             "primaryChamp": "Hulk (Ragnarok)",
             "backupChamp": "Thor (Ragnarok)",
-            "notes": "Watch battery power gain; bait SP1 and punish."
+            "notes": "Watch battery power gain; bait SP1 and punish. Keep Buffs up to slow his Battery charge."
           },
           {
             "fightNumber": 7,
             "defender": "Scarlet Witch",
-            "approxHp": "Act 6.4",
             "primaryChamp": "Hulk (Ragnarok)",
             "backupChamp": "Korg",
-            "notes": "Hulk Ragnarok ignores Veil Poison and triggers Face Me! against passive DoT."
+            "notes": "Hulk Ragnarok ignores Veil Poison and triggers Face Me! against passive DoT. Use her random Unblockable chance and punish the Buffs she hands you."
           },
           {
             "fightNumber": 8,
             "defender": "Dormammu",
-            "approxHp": "Act 6.4",
             "primaryChamp": "Hulk (Ragnarok)",
             "backupChamp": "Thor (Ragnarok)",
-            "notes": "Hulk Ragnarok's Face Me! heals back Degeneration damage—MVP counter!"
+            "notes": "Hulk Ragnarok's Face Me! heals back Degeneration damage—MVP counter! Use champions that do not rely on Buffs or Power gain."
           },
           {
             "fightNumber": 9,
             "defender": "Warlock",
-            "approxHp": "Act 6.4",
             "primaryChamp": "Hulk (Ragnarok)",
             "backupChamp": "Thor (Ragnarok)",
-            "notes": "Avoid triggering Regen under Infection; bait SP1 cleanly."
+            "notes": "Avoid triggering Regen under Infection; bait SP1 cleanly. Bleed, Poison, Coldsnap and Frostbite do nothing to him. Opponents with several unique Buffs shorten the Infection by 6 seconds each, and Special Attacks against him cannot crit while his Armor Up is up."
           },
           {
             "fightNumber": 10,
             "defender": "Sentinel",
-            "approxHp": "Act 6.4",
             "primaryChamp": "Hulk (Ragnarok)",
             "backupChamp": "Thor (Ragnarok)",
-            "notes": "Keep Analysis charges low by mixing combos; bait SP1."
+            "notes": "Keep Analysis charges low by mixing combos; bait SP1. Finish quickly and vary your attacks; repetition powers it up."
           },
           {
             "fightNumber": 11,
-            "defender": "The Grandmaster (Final Boss)",
-            "approxHp": "Act 6.4 Boss",
+            "defender": "Grandmaster",
             "primaryChamp": "Hulk (Ragnarok) / Thor (Ragnarok)",
             "backupChamp": "Korg",
             "notes": "Follow all 4 phase prompts (Phase 1 Banning, Phase 2 Grandmaster Says, Phase 3 Reverse Controls, Phase 4 SP1/SP2/SP3 Intercept). Masochism path gives +50% Wounded attack for faster burns!"
           }
-        ]
+        ],
+        "mapId": "6-4-6"
       }
     },
     {
@@ -1780,114 +2001,100 @@
           {
             "fightNumber": 1,
             "defender": "Thing",
-            "approxHp": "2.66M",
             "primaryChamp": "Mysterio / Miles Morales",
             "backupChamp": "Spider-Ham / Knull",
-            "notes": "Count Rock Stacks cleanly (push to 15 and bait SP1); Mysterio Poison-heavy loop or Miles Morales unblockable miss cheese works great."
+            "notes": "At 15 rock stacks he turns Unstoppable. Count them and bait a Special before then. Matchup: Count Rock Stacks cleanly (push to 15 and bait SP1); Mysterio Poison-heavy loop or Miles Morales unblockable miss cheese works great."
           },
           {
             "fightNumber": 2,
             "defender": "Omega Red",
-            "approxHp": "2.66M",
             "primaryChamp": "Spider-Ham / Mysterio",
             "backupChamp": "Knull / Miles Morales",
-            "notes": "Back off regularly to clear Death Spores; Mysterio is Poison-immune and Spider-Ham Porker Poppers melt him."
+            "notes": "Spores build while you stand close and Degenerate you. Back off between combos; Bleeding him speeds them up. Matchup: Back off regularly to clear Death Spores; Mysterio is Poison-immune and Spider-Ham Porker Poppers melt him."
           },
           {
             "fightNumber": 3,
             "defender": "Quake",
-            "approxHp": "5.77M",
             "primaryChamp": "Mysterio / Knull",
             "backupChamp": "Spider-Ham / Scorpion",
-            "notes": "Watch SP1 dexes; Mysterio's 3-gas Heavy -> SP3 Poison loop or Knull's armor breaks chew through her 5.77M HP."
+            "notes": "A very long health bar. Punish Heavy charges at once or you are Concussed. Matchup: Watch SP1 dexes; Mysterio's 3-gas Heavy -> SP3 Poison loop or Knull's armor breaks chew through her 5.77M HP."
           },
           {
             "fightNumber": 4,
             "defender": "Medusa",
-            "approxHp": "2.65M",
             "primaryChamp": "Symbiote Supreme",
             "backupChamp": "Spider-Man Supreme / Knull",
-            "notes": "Symbiote Supreme SP3/SP2 Nullify-Stagger completely deletes Medusa's Furies and Auto-Block."
+            "notes": "Unstoppable every 30 seconds unless you Nullify a buff; Auto-Block at three Furies. Matchup: Symbiote Supreme SP3/SP2 Nullify-Stagger completely deletes Medusa's Furies and Auto-Block."
           },
           {
             "fightNumber": 5,
             "defender": "Mephisto",
-            "approxHp": "2.65M",
             "primaryChamp": "Spider-Gwen / Anti-Venom",
             "backupChamp": "Scorpion / Knull",
-            "notes": "Slow/Incinerate-safe options shine; bait SP1 and stay clear during Aura of Incineration."
+            "notes": "Incinerate aura, your buffs are blocked at the start and he regenerates heavily below 30%. Matchup: Slow/Incinerate-safe options shine; bait SP1 and stay clear during Aura of Incineration."
           },
           {
             "fightNumber": 6,
             "defender": "Captain Marvel (Movie)",
-            "approxHp": "5.77M",
             "primaryChamp": "Symbiote Supreme",
             "backupChamp": "Spider-Man Supreme",
-            "notes": "Symbiote Supreme nullifies Binary buffs for massive Stagger/Bleed damage; dump specials quickly to avoid Power Flood."
+            "notes": "Unstoppable every 30 seconds unless you Nullify, and Indestructible at 25 Binary charges. Matchup: Symbiote Supreme nullifies Binary buffs for massive Stagger/Bleed damage; dump specials quickly to avoid Power Flood."
           },
           {
             "fightNumber": 7,
             "defender": "Ghost",
-            "approxHp": "2.65M",
             "primaryChamp": "Spider-Gwen / Knull",
             "backupChamp": "Anti-Venom / Spider-Ham",
-            "notes": "Don't hit into Phase; Armor Break (Knull) or Slow/baiting heavies keeps Ghost locked down."
+            "notes": "Armor Break her: hitting into her Armor Up ten times steals all your Power. She Phases often. Matchup: Don't hit into Phase; Armor Break (Knull) or Slow/baiting heavies keeps Ghost locked down."
           },
           {
             "fightNumber": 8,
             "defender": "Iron Man (Infinity War)",
-            "approxHp": "2.65M",
             "primaryChamp": "Venom / Knull",
             "backupChamp": "Symbiote Supreme / Scorpion",
-            "notes": "Bring Armor Break or True Strike (Venom below 18% HP / Knull) to bypass IMIW's final 15% Auto-Block."
+            "notes": "Armor Break him. Below 15% he Auto-Blocks and gains Power constantly. Matchup: Bring Armor Break or True Strike (Venom below 18% HP / Knull) to bypass IMIW's final 15% Auto-Block."
           },
           {
             "fightNumber": 9,
             "defender": "Joe Fixit",
-            "approxHp": "5.78M",
             "primaryChamp": "Miles Morales",
             "backupChamp": "Anti-Venom / Knull",
-            "notes": "Miles's Camouflage completely cheeses Joe Fixit's unblockable specials; quit early if he rolls Hearts Regen without heal block."
+            "notes": "Every 10 seconds he gains a buff or you take a debuff; SP3 strips his buffs. His Hearts regeneration can undo a whole run. Matchup: Miles's Camouflage completely cheeses Joe Fixit's unblockable specials; quit early if he rolls Hearts Regen without heal block."
           },
           {
             "fightNumber": 10,
             "defender": "Mordo",
-            "approxHp": "2.65M",
             "primaryChamp": "Knull / Spider-Gwen",
             "backupChamp": "Scorpion / Spider-Ham",
-            "notes": "Never hit into Parry-stun; Knull ignores Astral Evade with True Accuracy or Spider-Gwen Heavy Slow locks him down."
+            "notes": "Astral Evade triggers even from the 1% Abyss Evade, and he builds Power while blocking. Do not hit into his Parry. Matchup: Never hit into Parry-stun; Knull ignores Astral Evade with True Accuracy or Spider-Gwen Heavy Slow locks him down."
           },
           {
             "fightNumber": 11,
             "defender": "Venom the Duck",
-            "approxHp": "5.78M",
             "primaryChamp": "Symbiote Supreme",
             "backupChamp": "Spider-Man Supreme",
-            "notes": "Symbiote Supreme feasts on VtD's stacked buffs via Nullify + Mystic Dispersion."
+            "notes": "Unstoppable every 30 seconds unless you Nullify, with fast-stacking buffs. Matchup: Symbiote Supreme feasts on VtD's stacked buffs via Nullify + Mystic Dispersion."
           },
           {
             "fightNumber": 12,
             "defender": "Howard the Duck",
-            "approxHp": "5.78M",
             "primaryChamp": "Knull / Venom",
             "backupChamp": "Symbiote Supreme / Mysterio",
-            "notes": "Strip ISO-Loader Armor Ups cleanly with Knull/Venom or nullifies."
+            "notes": "Heavy Armor Ups that steal your Power after ten hits. Armor Break early. Matchup: Strip ISO-Loader Armor Ups cleanly with Knull/Venom or nullifies."
           },
           {
             "fightNumber": 13,
             "defender": "Hyperion",
-            "approxHp": "2.66M",
             "primaryChamp": "Symbiote Supreme",
             "backupChamp": "Spider-Man Supreme / Miles Morales",
-            "notes": "Nullify Power Gain buffs continuously with Symbiote Supreme; bait SP1/SP2 aggressively."
+            "notes": "Very fast Power gain towards a lethal SP3. Keep him throwing SP1 and SP2. Matchup: Nullify Power Gain buffs continuously with Symbiote Supreme; bait SP1/SP2 aggressively."
           },
           {
             "fightNumber": 14,
             "defender": "The Champion",
-            "approxHp": "2.66M",
             "primaryChamp": "Symbiote Supreme",
             "backupChamp": "Spider-Man Supreme / Spider-Gwen",
-            "notes": "Keep Stagger/Slow active to shut down Unstoppable; Symbiote Supreme shreds his buffs."
+            "notes": "Unstoppable on a timer and from his own abilities, plus regeneration. Nullify, Stagger or Slow him. Matchup: Keep Stagger/Slow active to shut down Unstoppable; Symbiote Supreme shreds his buffs."
           },
           {
             "fightNumber": 15,
@@ -1898,7 +2105,14 @@
             "notes": "Take the fork right after The Champion straight to Green Goblin! Knull shreds his shield charges and Mysterio's Poisons bypass them completely. QUIT QUEST right after beating Green Goblin—Collector is NOT required!"
           }
         ]
-      }
+      },
+      "videos": [
+        {
+          "url": "/special-quests/abyss-of-legends/",
+          "title": "Abyss of Legends full guide",
+          "by": "this site"
+        }
+      ]
     },
     {
       "id": "vol-2-mar-2022-8-mutant-domination",
@@ -1939,165 +2153,152 @@
           {
             "fightNumber": 1,
             "defender": "Thing",
-            "approxHp": "2.66M",
             "primaryChamp": "Stryfe",
             "backupChamp": "Apocalypse / Onslaught",
-            "notes": "Ramp Stryfe's Telepathic Charges (or Horseman Stryfe via Apocalypse) and manage Thing's 15 Rock Stacks cleanly."
+            "notes": "At 15 rock stacks he turns Unstoppable. Count them and bait a Special before then. Matchup: Ramp Stryfe's Telepathic Charges (or Horseman Stryfe via Apocalypse) and manage Thing's 15 Rock Stacks cleanly."
           },
           {
             "fightNumber": 2,
             "defender": "Omega Red",
-            "approxHp": "2.66M",
             "primaryChamp": "Onslaught / Apocalypse",
             "backupChamp": "Colossus / Kitty Pryde",
-            "notes": "Keep distance to shed Death Spores; Onslaught/Apocalypse/Colossus ignore Bleed cleanly."
+            "notes": "Spores build while you stand close and Degenerate you. Back off between combos; Bleeding him speeds them up. Matchup: Keep distance to shed Death Spores; Onslaught/Apocalypse/Colossus ignore Bleed cleanly."
           },
           {
             "fightNumber": 3,
             "defender": "Quake",
-            "approxHp": "5.77M",
             "primaryChamp": "Stryfe / Kitty Pryde",
             "backupChamp": "Onslaught / Apocalypse",
-            "notes": "Push through 5.77M HP with ramped Stryfe SP2/Heavy loops or Kitty Pryde Phased crits."
+            "notes": "A very long health bar. Punish Heavy charges at once or you are Concussed. Matchup: Push through 5.77M HP with ramped Stryfe SP2/Heavy loops or Kitty Pryde Phased crits."
           },
           {
             "fightNumber": 4,
             "defender": "Medusa",
-            "approxHp": "2.65M",
             "primaryChamp": "Magneto (Red) / Stryfe",
             "backupChamp": "Onslaught / Professor X",
-            "notes": "Watch Auto-Block after 3 hits; Stryfe's concussions/mediums or Onslaught's non-contact hits bypass Auto-Block."
+            "notes": "Unstoppable every 30 seconds unless you Nullify a buff; Auto-Block at three Furies. Matchup: Watch Auto-Block after 3 hits; Stryfe's concussions/mediums or Onslaught's non-contact hits bypass Auto-Block."
           },
           {
             "fightNumber": 5,
             "defender": "Mephisto",
-            "approxHp": "2.65M",
             "primaryChamp": "Onslaught / Kitty Pryde",
             "backupChamp": "Apocalypse / Colossus",
-            "notes": "Incinerate-immune/resistant carries (Kitty Pryde, Colossus, Onslaught) ignore Aura of Incineration."
+            "notes": "Incinerate aura, your buffs are blocked at the start and he regenerates heavily below 30%. Matchup: Incinerate-immune/resistant carries (Kitty Pryde, Colossus, Onslaught) ignore Aura of Incineration."
           },
           {
             "fightNumber": 6,
             "defender": "Captain Marvel (Movie)",
-            "approxHp": "5.77M",
             "primaryChamp": "Stryfe / Onslaught",
             "backupChamp": "Professor X / Kitty Pryde",
-            "notes": "Watch Binary Ignition; Horseman Stryfe or Onslaught Neuroshocks burst through 5.77M HP."
+            "notes": "Unstoppable every 30 seconds unless you Nullify, and Indestructible at 25 Binary charges. Matchup: Watch Binary Ignition; Horseman Stryfe or Onslaught Neuroshocks burst through 5.77M HP."
           },
           {
             "fightNumber": 7,
             "defender": "Ghost",
-            "approxHp": "2.65M",
             "primaryChamp": "Kitty Pryde / Onslaught",
             "backupChamp": "Apocalypse / Stryfe",
-            "notes": "Wait out Ghost's Phase before punishing; Kitty or Onslaught controls the spacing cleanly."
+            "notes": "Armor Break her: hitting into her Armor Up ten times steals all your Power. She Phases often. Matchup: Wait out Ghost's Phase before punishing; Kitty or Onslaught controls the spacing cleanly."
           },
           {
             "fightNumber": 8,
             "defender": "Iron Man (Infinity War)",
-            "approxHp": "2.65M",
             "primaryChamp": "Magneto (Red)",
             "backupChamp": "Onslaught / Stryfe",
-            "notes": "Magneto (#Metal!) completely obliterates Iron Man (Infinity War) with massive SP3 Prowess nukes, bypassing his final 15% Auto-Block."
+            "notes": "Armor Break him. Below 15% he Auto-Blocks and gains Power constantly. Matchup: Magneto (#Metal!) completely obliterates Iron Man (Infinity War) with massive SP3 Prowess nukes, bypassing his final 15% Auto-Block."
           },
           {
             "fightNumber": 9,
             "defender": "Joe Fixit",
-            "approxHp": "5.78M",
             "primaryChamp": "Stryfe / Onslaught",
             "backupChamp": "Apocalypse / Kitty Pryde",
-            "notes": "High-HP 5.78M fight; use Horseman Stryfe or Onslaught—restart if Joe Fixit rolls double Hearts Regen."
+            "notes": "Every 10 seconds he gains a buff or you take a debuff; SP3 strips his buffs. His Hearts regeneration can undo a whole run. Matchup: High-HP 5.78M fight; use Horseman Stryfe or Onslaught—restart if Joe Fixit rolls double Hearts Regen."
           },
           {
             "fightNumber": 10,
             "defender": "Mordo",
-            "approxHp": "2.65M",
             "primaryChamp": "Professor X / Stryfe",
             "backupChamp": "Onslaught / Apocalypse",
-            "notes": "Avoid striking Parry-stun (Astral Evade); Stryfe's invisibility/heavy or Prof X's Vigilance counters Mordo."
+            "notes": "Astral Evade triggers even from the 1% Abyss Evade, and he builds Power while blocking. Do not hit into his Parry. Matchup: Avoid striking Parry-stun (Astral Evade); Stryfe's invisibility/heavy or Prof X's Vigilance counters Mordo."
           },
           {
             "fightNumber": 11,
             "defender": "Venom the Duck",
-            "approxHp": "5.78M",
             "primaryChamp": "Stryfe / Onslaught",
             "backupChamp": "Apocalypse / Kitty Pryde",
-            "notes": "5.78M HP endurance fight; Horseman Stryfe's Telepathic Charges crush through VtD's skirmish cap."
+            "notes": "Unstoppable every 30 seconds unless you Nullify, with fast-stacking buffs. Matchup: 5.78M HP endurance fight; Horseman Stryfe's Telepathic Charges crush through VtD's skirmish cap."
           },
           {
             "fightNumber": 12,
             "defender": "Howard the Duck",
-            "approxHp": "5.78M",
             "primaryChamp": "Magneto (Red)",
             "backupChamp": "Onslaught / Stryfe",
-            "notes": "Magneto destroys #Metal Howard the Duck with SP3 Prowess nukes."
+            "notes": "Heavy Armor Ups that steal your Power after ten hits. Armor Break early. Matchup: Magneto destroys #Metal Howard the Duck with SP3 Prowess nukes."
           },
           {
             "fightNumber": 13,
             "defender": "Hyperion",
-            "approxHp": "2.66M",
             "primaryChamp": "Stryfe / Kitty Pryde",
             "backupChamp": "Onslaught / Apocalypse",
-            "notes": "Bait SP1 aggressively so Hyperion doesn't hit SP3; Kitty phases specials if cornered."
+            "notes": "Very fast Power gain towards a lethal SP3. Keep him throwing SP1 and SP2. Matchup: Bait SP1 aggressively so Hyperion doesn't hit SP3; Kitty phases specials if cornered."
           },
           {
             "fightNumber": 14,
             "defender": "The Champion",
-            "approxHp": "2.66M",
             "primaryChamp": "Stryfe / Onslaught",
             "backupChamp": "Apocalypse / Professor X",
-            "notes": "Bait SP1 and wait out Unstoppable; Horseman Stryfe melts him cleanly."
+            "notes": "Unstoppable on a timer and from his own abilities, plus regeneration. Nullify, Stagger or Slow him. Matchup: Bait SP1 and wait out Unstoppable; Horseman Stryfe melts him cleanly."
           },
           {
             "fightNumber": 15,
             "defender": "Cyclops (Blue Team)",
-            "approxHp": "5.78M",
             "primaryChamp": "Magneto (Red) / Stryfe",
             "backupChamp": "Onslaught / Kitty Pryde",
-            "notes": "Watch unblockable beams during Skirmish; Stryfe or Onslaught drops his 5.78M HP steadily."
+            "notes": "His Specials alternate: Parry the Spreadshot, then dodge the Overcharged one (Unblockable, cannot Miss). Mixing them up is a knockout. Matchup: Watch unblockable beams during Skirmish; Stryfe or Onslaught drops his 5.78M HP steadily."
           },
           {
             "fightNumber": 16,
             "defender": "Loki",
-            "approxHp": "5.78M",
             "primaryChamp": "Stryfe / Onslaught",
             "backupChamp": "Kitty Pryde / Apocalypse",
-            "notes": "Avoid letting Loki steal big buffs (keep buffs minimal or nuke with Onslaught Neuroshocks)."
+            "notes": "Standing near him drains your Power, and four seconds at zero costs 35% of your health. Matchup: Avoid letting Loki steal big buffs (keep buffs minimal or nuke with Onslaught Neuroshocks)."
           },
           {
             "fightNumber": 17,
             "defender": "Ægon",
-            "approxHp": "2.65M",
             "primaryChamp": "Stryfe / Kitty Pryde",
             "backupChamp": "Onslaught / Magneto (Red)",
-            "notes": "Bait SP1 and watch tenacity shrugs; ramped Stryfe/Onslaught handles him cleanly."
+            "notes": "Shorter fight. He shrugs off debuffs and gains Fury when struck. Matchup: Bait SP1 and watch tenacity shrugs; ramped Stryfe/Onslaught handles him cleanly."
           },
           {
             "fightNumber": 18,
             "defender": "Invisible Woman",
-            "approxHp": "2.13M",
             "primaryChamp": "Stryfe / Onslaught",
             "backupChamp": "Apocalypse / Kitty Pryde",
-            "notes": "Wait out Invisibility/Force Field before unloading big specials; non-contact hits from Onslaught help."
+            "notes": "Filling a bar gives you a Power Sting that Stuns on expiry unless she has a debuff. Keep one on her. Matchup: Wait out Invisibility/Force Field before unloading big specials; non-contact hits from Onslaught help."
           },
           {
             "fightNumber": 19,
             "defender": "Cull Obsidian",
-            "approxHp": "5.78M",
             "primaryChamp": "Stryfe / Onslaught",
             "backupChamp": "Kitty Pryde / Apocalypse",
-            "notes": "5.78M HP fight; bait SP1 and watch Rout/Unblockable bursts."
+            "notes": "Unstoppable every 30 seconds unless you Nullify; big Unblockable damage from Rout. Matchup: 5.78M HP fight; bait SP1 and watch Rout/Unblockable bursts."
           },
           {
             "fightNumber": 20,
             "defender": "Nameless Collector (Boss)",
-            "approxHp": "4.21M",
             "primaryChamp": "Stryfe / Kitty Pryde",
             "backupChamp": "Onslaught / Apocalypse",
-            "notes": "Nameless Collector: Ramped Stryfe (invisibility + SP1/SP2 bursts) or Kitty Pryde (Phased survivability) + team revives push him down reliably."
+            "notes": "Burst him before 85%, then no single hit can take more than 1% of his health. Knock him down to clear each Time Warp. From 55% his Specials cannot be avoided by Miss, Evade or Auto-Block. Below 10%, 20 Displacement stacks is a knockout, so only Parry or hit. Matchup: Nameless Collector: Ramped Stryfe (invisibility + SP1/SP2 bursts) or Kitty Pryde (Phased survivability) + team revives push him down reliably."
           }
         ]
-      }
+      },
+      "videos": [
+        {
+          "url": "/special-quests/abyss-of-legends/",
+          "title": "Abyss of Legends full guide",
+          "by": "this site"
+        }
+      ]
     },
     {
       "id": "vol-2-mar-2022-9-carina-s-challengers",
@@ -2138,165 +2339,152 @@
           {
             "fightNumber": 1,
             "defender": "Thing",
-            "approxHp": "2.66M",
             "primaryChamp": "Ægon / Kate Bishop",
             "backupChamp": "Shang-Chi / Stryfe",
-            "notes": "Ramp Ægon's combo early on Thing (or solo with Kate Bishop Coldsnap/Caltrops); count to 15 Rock Stacks."
+            "notes": "At 15 rock stacks he turns Unstoppable. Count them and bait a Special before then. Matchup: Ramp Ægon's combo early on Thing (or solo with Kate Bishop Coldsnap/Caltrops); count to 15 Rock Stacks."
           },
           {
             "fightNumber": 2,
             "defender": "Omega Red",
-            "approxHp": "2.66M",
             "primaryChamp": "Ægon / Shuri",
             "backupChamp": "Kate Bishop / Void",
-            "notes": "Keep distance to shed Death Spores; Shuri's non-contact shocks avoid spore buildup completely."
+            "notes": "Spores build while you stand close and Degenerate you. Back off between combos; Bleeding him speeds them up. Matchup: Keep distance to shed Death Spores; Shuri's non-contact shocks avoid spore buildup completely."
           },
           {
             "fightNumber": 3,
             "defender": "Quake",
-            "approxHp": "5.77M",
             "primaryChamp": "Ægon / Kate Bishop",
             "backupChamp": "Shuri / Shang-Chi",
-            "notes": "5.77M HP punching bag for ramped Ægon or Kate Bishop; bait SP1."
+            "notes": "A very long health bar. Punish Heavy charges at once or you are Concussed. Matchup: 5.77M HP punching bag for ramped Ægon or Kate Bishop; bait SP1."
           },
           {
             "fightNumber": 4,
             "defender": "Medusa",
-            "approxHp": "2.65M",
             "primaryChamp": "Wong / Longshot",
             "backupChamp": "Kate Bishop / Ægon",
-            "notes": "Mystics (Wong / Longshot) handle Medusa's Furies and Auto-Block cleanly."
+            "notes": "Unstoppable every 30 seconds unless you Nullify a buff; Auto-Block at three Furies. Matchup: Mystics (Wong / Longshot) handle Medusa's Furies and Auto-Block cleanly."
           },
           {
             "fightNumber": 5,
             "defender": "Mephisto",
-            "approxHp": "2.65M",
             "primaryChamp": "Void / Human Torch (not tagged — use Shuri / Wong)",
             "backupChamp": "Ægon / Kate Bishop",
-            "notes": "Void's Petrify reverses/halts Mephisto's Regen; Wong/Shuri ignore Aura chip comfortably."
+            "notes": "Incinerate aura, your buffs are blocked at the start and he regenerates heavily below 30%. Matchup: Void's Petrify reverses/halts Mephisto's Regen; Wong/Shuri ignore Aura chip comfortably."
           },
           {
             "fightNumber": 6,
             "defender": "Captain Marvel (Movie)",
-            "approxHp": "5.77M",
             "primaryChamp": "Wong / Longshot",
             "backupChamp": "Kate Bishop / Ægon",
-            "notes": "Mystic control melts Binary buffs; watch CMM's Power Gain."
+            "notes": "Unstoppable every 30 seconds unless you Nullify, and Indestructible at 25 Binary charges. Matchup: Mystic control melts Binary buffs; watch CMM's Power Gain."
           },
           {
             "fightNumber": 7,
             "defender": "Ghost",
-            "approxHp": "2.65M",
             "primaryChamp": "Ægon / Kate Bishop",
             "backupChamp": "Falcon / Shang-Chi",
-            "notes": "Wait out Phase; Falcon's Lock-On shuts down Ghost's Phase and crit mechanics completely!"
+            "notes": "Armor Break her: hitting into her Armor Up ten times steals all your Power. She Phases often. Matchup: Wait out Phase; Falcon's Lock-On shuts down Ghost's Phase and crit mechanics completely!"
           },
           {
             "fightNumber": 8,
             "defender": "Iron Man (Infinity War)",
-            "approxHp": "2.65M",
             "primaryChamp": "Ægon / Shuri",
             "backupChamp": "Kate Bishop / Shang-Chi",
-            "notes": "Ramped Ægon (True Accuracy) or Shuri (unblockable/non-contact shocks) bypasses IMIW's final 15% Auto-Block."
+            "notes": "Armor Break him. Below 15% he Auto-Blocks and gains Power constantly. Matchup: Ramped Ægon (True Accuracy) or Shuri (unblockable/non-contact shocks) bypasses IMIW's final 15% Auto-Block."
           },
           {
             "fightNumber": 9,
             "defender": "Joe Fixit",
-            "approxHp": "5.78M",
             "primaryChamp": "Void / Ægon",
             "backupChamp": "Kate Bishop / Shuri",
-            "notes": "Void shuts down Hearts Regen completely; ramped Ægon or Kate clears his 5.78M HP cleanly."
+            "notes": "Every 10 seconds he gains a buff or you take a debuff; SP3 strips his buffs. His Hearts regeneration can undo a whole run. Matchup: Void shuts down Hearts Regen completely; ramped Ægon or Kate clears his 5.78M HP cleanly."
           },
           {
             "fightNumber": 10,
             "defender": "Mordo",
-            "approxHp": "2.65M",
             "primaryChamp": "Void / Falcon",
             "backupChamp": "Ægon / Kate Bishop",
-            "notes": "Falcon's Lock-On bypasses Astral Evade; Void ticks Mordo down safely without hitting into stun."
+            "notes": "Astral Evade triggers even from the 1% Abyss Evade, and he builds Power while blocking. Do not hit into his Parry. Matchup: Falcon's Lock-On bypasses Astral Evade; Void ticks Mordo down safely without hitting into stun."
           },
           {
             "fightNumber": 11,
             "defender": "Venom the Duck",
-            "approxHp": "5.78M",
             "primaryChamp": "Longshot / Wong",
             "backupChamp": "Ægon / Kate Bishop",
-            "notes": "Longshot SP2 obliterates buff-stacked VtD; Wong sustains endlessly through 5.78M HP."
+            "notes": "Unstoppable every 30 seconds unless you Nullify, with fast-stacking buffs. Matchup: Longshot SP2 obliterates buff-stacked VtD; Wong sustains endlessly through 5.78M HP."
           },
           {
             "fightNumber": 12,
             "defender": "Howard the Duck",
-            "approxHp": "5.78M",
             "primaryChamp": "Ægon / Kate Bishop",
             "backupChamp": "Shuri / Shang-Chi",
-            "notes": "Ramped Ægon or Kate shreds Howard's ISO-Loader Armor Ups cleanly."
+            "notes": "Heavy Armor Ups that steal your Power after ten hits. Armor Break early. Matchup: Ramped Ægon or Kate shreds Howard's ISO-Loader Armor Ups cleanly."
           },
           {
             "fightNumber": 13,
             "defender": "Hyperion",
-            "approxHp": "2.66M",
             "primaryChamp": "Wong / Longshot",
             "backupChamp": "Kate Bishop / Ægon",
-            "notes": "Bait SP1/SP2 aggressively; Longshot/Wong punish his constant Power Gain buffs."
+            "notes": "Very fast Power gain towards a lethal SP3. Keep him throwing SP1 and SP2. Matchup: Bait SP1/SP2 aggressively; Longshot/Wong punish his constant Power Gain buffs."
           },
           {
             "fightNumber": 14,
             "defender": "The Champion",
-            "approxHp": "2.66M",
             "primaryChamp": "Wong / She-Hulk",
             "backupChamp": "Kate Bishop / Ægon",
-            "notes": "She-Hulk's Slow or Wong's sustain controls Unstoppable cleanly."
+            "notes": "Unstoppable on a timer and from his own abilities, plus regeneration. Nullify, Stagger or Slow him. Matchup: She-Hulk's Slow or Wong's sustain controls Unstoppable cleanly."
           },
           {
             "fightNumber": 15,
             "defender": "Cyclops (Blue Team)",
-            "approxHp": "5.78M",
             "primaryChamp": "Ægon / Kate Bishop",
             "backupChamp": "Shuri / Shang-Chi",
-            "notes": "5.78M HP fight; ramped Ægon or Kate clears cleanly—dex beams carefully."
+            "notes": "His Specials alternate: Parry the Spreadshot, then dodge the Overcharged one (Unblockable, cannot Miss). Mixing them up is a knockout. Matchup: 5.78M HP fight; ramped Ægon or Kate clears cleanly—dex beams carefully."
           },
           {
             "fightNumber": 16,
             "defender": "Loki",
-            "approxHp": "5.78M",
             "primaryChamp": "Ægon / Kate Bishop",
             "backupChamp": "Shuri / Void",
-            "notes": "Avoid feeding buffs to Loki; Kate/Shuri/Ægon burn him down steadily."
+            "notes": "Standing near him drains your Power, and four seconds at zero costs 35% of your health. Matchup: Avoid feeding buffs to Loki; Kate/Shuri/Ægon burn him down steadily."
           },
           {
             "fightNumber": 17,
             "defender": "Ægon",
-            "approxHp": "2.65M",
             "primaryChamp": "Ægon / Kate Bishop",
             "backupChamp": "Shang-Chi / Shuri",
-            "notes": "Bait SP1; high-damage carries clear him well inside the skirmish cap."
+            "notes": "Shorter fight. He shrugs off debuffs and gains Fury when struck. Matchup: Bait SP1; high-damage carries clear him well inside the skirmish cap."
           },
           {
             "fightNumber": 18,
             "defender": "Invisible Woman",
-            "approxHp": "2.13M",
             "primaryChamp": "Ægon / Kate Bishop",
             "backupChamp": "Shuri / Falcon",
-            "notes": "Falcon's Lock-On shuts down Invisibility; Shuri/Kate bypass Force Field cleanly."
+            "notes": "Filling a bar gives you a Power Sting that Stuns on expiry unless she has a debuff. Keep one on her. Matchup: Falcon's Lock-On shuts down Invisibility; Shuri/Kate bypass Force Field cleanly."
           },
           {
             "fightNumber": 19,
             "defender": "Cull Obsidian",
-            "approxHp": "5.78M",
             "primaryChamp": "Wong / Longshot",
             "backupChamp": "Kate Bishop / Ægon",
-            "notes": "5.78M HP buff-heavy fight; Wong/Longshot or 999-combo Ægon shreds him."
+            "notes": "Unstoppable every 30 seconds unless you Nullify; big Unblockable damage from Rout. Matchup: 5.78M HP buff-heavy fight; Wong/Longshot or 999-combo Ægon shreds him."
           },
           {
             "fightNumber": 20,
             "defender": "Nameless Collector (Boss)",
-            "approxHp": "4.21M",
             "primaryChamp": "Ægon (MVP) / Falcon",
             "backupChamp": "Kate Bishop / Shang-Chi",
-            "notes": "999-combo Ægon (True Accuracy + massive crits) is the classic Collector nuke; Falcon's Lock-On + Shang-Chi Slow also chip cleanly."
+            "notes": "Burst him before 85%, then no single hit can take more than 1% of his health. Knock him down to clear each Time Warp. From 55% his Specials cannot be avoided by Miss, Evade or Auto-Block. Below 10%, 20 Displacement stacks is a knockout, so only Parry or hit. Matchup: 999-combo Ægon (True Accuracy + massive crits) is the classic Collector nuke; Falcon's Lock-On + Shang-Chi Slow also chip cleanly."
           }
         ]
-      }
+      },
+      "videos": [
+        {
+          "url": "/special-quests/abyss-of-legends/",
+          "title": "Abyss of Legends full guide",
+          "by": "this site"
+        }
+      ]
     },
     {
       "id": "vol-3-eop-jan-2023-1-machine-learning",
