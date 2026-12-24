@@ -401,7 +401,8 @@
            "champion": "Any champion",
            "why": "Block, then combo."
           }
-         ]
+         ],
+         "weakness": "Armor Break immunity, or any champion who does not rely on Armor."
         }
        ],
        "source": {
@@ -1946,7 +1947,8 @@
            "champion": "Any champion",
            "why": "Intercept or counter after blocking."
           }
-         ]
+         ],
+         "weakness": "True Strike, True Accuracy or Slow, which beat his Evade."
         }
        ],
        "source": {
@@ -6392,7 +6394,8 @@
            "champion": "Hercules",
            "why": "Ends the fight quickly."
           }
-         ]
+         ],
+         "weakness": "Nullify or Critical Resistance. Her Buffs return 5 seconds after you remove them."
         }
        ],
        "source": {
@@ -8329,7 +8332,8 @@
            "champion": "Any champion",
            "why": "Class advantage is enough."
           }
-         ]
+         ],
+         "weakness": "Bleed immunity or heavy Armor."
         }
        ],
        "source": {
@@ -16062,7 +16066,8 @@
            "champion": "Magik",
            "why": "Power control and Nullify."
           }
-         ]
+         ],
+         "weakness": "Bleed immunity or heavy Armor."
         }
        ],
        "source": {

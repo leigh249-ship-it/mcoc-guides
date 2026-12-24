@@ -4785,7 +4785,7 @@
                   "name": "Black Widow (Deadly Origin)",
                   "chapterBoss": false,
                   "class": "Skill",
-                  "coreMechanics": "Skill boss option on 7-1-1.",
+                  "coreMechanics": "Stuns do not stick: she removes them and gains an Evade Charge instead. Dex a Basic Attack and she loses every charge and is Stunned for 1.5 seconds per charge, while your hits get 200% more Attack. She Purifies most Debuffs, and Shocks on you are 40% stronger.",
                   "bossNodes": [
                     {
                       "name": "Bullet Time",
@@ -4813,7 +4813,8 @@
                   "countersSource": {
                     "label": "MCOC Guide, Act 7.1 boss counters (2021)",
                     "url": "https://www.mcoc-guide.com/act-7-1-book-2-all-bosses-counters/"
-                  }
+                  },
+                  "weakness": "Parry to give her Evade Charges, then dex a Basic Attack and burst while she is Stunned."
                 },
                 {
                   "name": "Yondu",
@@ -4884,7 +4885,7 @@
                   "name": "Black Widow (Claire Voyant)",
                   "chapterBoss": false,
                   "class": "Mystic",
-                  "coreMechanics": "Mystic boss option on 7-1-1; Human Torch is a fast counter.",
+                  "coreMechanics": "Her Specials cannot be blocked, and after one she gains Unstoppable and a 25% Evade for 7 seconds. Every Buff you lose gives her Power. Alternate your combo enders for up to 70% extra Attack. Robots suffer Incinerate in place of Bleed.",
                   "recommendedCounters": [
                     {
                       "champion": "Human Torch"
@@ -5972,7 +5973,7 @@
                   "name": "Wolverine (Weapon X)",
                   "chapterBoss": false,
                   "class": "Mutant",
-                  "coreMechanics": "Mutant boss option on 7-1-4.",
+                  "coreMechanics": "He is aggressive, with more Heavies and Dashes than usual. His Bleeds hit you 40% harder, and he is Stun Immune while Berserk. While he is Poisoned your hits get 200% more Attack.",
                   "bossNodes": [
                     {
                       "name": "Poison Vulnerability",
@@ -6008,7 +6009,8 @@
                   "countersSource": {
                     "label": "MCOC Guide, Act 7.1 boss counters (2021)",
                     "url": "https://www.mcoc-guide.com/act-7-1-book-2-all-bosses-counters/"
-                  }
+                  },
+                  "weakness": "Poison, which gives your hits 200% more Attack."
                 }
               ],
               "difficulty": {
@@ -6141,7 +6143,7 @@
                   "name": "Punishing Angel",
                   "chapterBoss": false,
                   "class": "Cosmic",
-                  "coreMechanics": "Mashup of Angela and Punisher; Dexing Punisher's Special attacks is the primary hazard.",
+                  "coreMechanics": "Mashup of Angela and Punisher. The boss takes 90% less damage without a Mercy Passive. Dex hits to collect Mercy, then Well-Timed Block to pass it over; it falls off one every 1.5 seconds, and your Specials gain 80% Attack meanwhile. Dashing Purifies all Debuffs. At 2 bars the boss adds a Prowess every 2 seconds, and at 10 the next Special is Unblockable.",
                   "bossNodes": [
                     {
                       "name": "Mercy",
@@ -6180,7 +6182,8 @@
                   "countersSource": {
                     "label": "MCOC Guide, Act 7.1 boss counters (2021)",
                     "url": "https://www.mcoc-guide.com/act-7-1-book-2-all-bosses-counters/"
-                  }
+                  },
+                  "weakness": "Collect Mercy by dexing, pass it over with a Well-Timed Block, then use a Special."
                 },
                 {
                   "name": "Electro Luke",
@@ -6410,7 +6413,7 @@
                   "name": "Ice Phoenix",
                   "chapterBoss": false,
                   "class": "Cosmic",
-                  "coreMechanics": "Mashup of Iceman and Phoenix (Coldsnap/Frostbite mechanics).",
+                  "coreMechanics": "Mashup of Iceman and Phoenix. Each Coldsnap or Frostbite that ends gives the boss a third of a bar. Every 20 seconds you are Stunned for 3 seconds unless you are mid Special. You build Power faster below 1 bar and slower above it. At 2 bars the boss adds a Prowess every 2 seconds, and at 10 the next Special is Unblockable.",
                   "bossNodes": [
                     {
                       "name": "Cold Fusion",
@@ -6456,7 +6459,8 @@
                   "countersSource": {
                     "label": "MCOC Guide, Act 7.1 boss counters (2021)",
                     "url": "https://www.mcoc-guide.com/act-7-1-book-2-all-bosses-counters/"
-                  }
+                  },
+                  "weakness": "Coldsnap and Frostbite immunity. Hold a Special for the 20 second Stun, and bait Specials so the boss stays under 2 bars."
                 },
                 {
                   "name": "Spider-Witch",
@@ -8100,7 +8104,8 @@
                       "name": "Star Power",
                       "effect": "6-star Attackers have their Attack Rating permanently increased by +700."
                     }
-                  ]
+                  ],
+                  "weakness": "Direct hits and well-used Specials; damage over time does nothing. Break each Plot Armor before its 30 second Countdown ends."
                 }
               ],
               "keyNotes": "Easy path node rules — Buff Synthesis: Gaining Precision while you have Fury turns them into a Prowess that adds 50% Special damage. Special Connoisseur: The defender takes 90% less damage except from Specials made with Prowess. Icarus: Hitting or Stunning the defender gives you a 10-second Fury; at eight you Degenerate. Landing an attack clears them. Matador: You gain power only when the defender fires a Special (one bar each time).",
@@ -9599,7 +9604,8 @@
                       "name": "Conquer the Conqueror",
                       "effect": "This Modifier is disabled by default and is only enabled if the associated Linked Node is removed. The Attacker starts the fight with 15 Parry and 17 Dex Charges. Triggering the corresponding Mastery removes one of the charges. If there were no charges remaining to remove, the Attacker is instead Power and Special Locked for 4 second(s). All charges are restored whenever Time Collapse is triggered, and 7 of each are restored when the Power Lock expires."
                     }
-                  ]
+                  ],
+                  "weakness": "Time Collapse. Match the Power Loop’s bar count, or knock him down with the matching Special, then burst. Save a Special 3 for the last 2%."
                 }
               ],
               "keyNotes": "Easy path node rules — Redoubled Determination 2: Each Debuff gives the defender +50% Attack and +15% Combat Power Rate; Bleed, Poison and Armor Break count twice. Poison Vulnerability: Your attacks get +200% Attack against a Poisoned defender. Right Back at It 2: Knocking the defender down with a Heavy or Special gives it 6 seconds of Debuff Immunity. Acid Wash: Poison deals 25% more, and other damage to the defender is cut by 90%. Toxicant: Both fighters' strikes have a 20% chance to Poison, which also cuts recovery by 30%.",
@@ -11530,7 +11536,8 @@
                       "name": "Slipstream - Energize",
                       "effect": "This Modifier is disabled by default and is only enabled if the associated Linked Node is removed. When Kang is Wounded, the Attacker gains an Energize Passive, increasing Combat Power Rate by 20% for 20 second(s)."
                     }
-                  ]
+                  ],
+                  "weakness": "The 20 second Wounded window at 10 Slipstream Charges. Vary your opening strikes, and bring plenty of Buffs and Debuffs."
                 }
               ],
               "keyNotes": "Easy path node rules — Smorgasbord: The defender Purifies every Debuff and collects Snack Charges: under 10 it regenerates every 30 seconds, at 10 or more it Degenerates. Bubble Shield 1: Blocking drains your Block Proficiency; after 10 stacks the next attack is Unblockable. Foresight: Intercepting a dash with a basic attack gives you a 5-second +200% Fury. Tip: Bring champions that apply Debuffs quickly.",
@@ -11981,7 +11988,7 @@
                   "name": "Black Panther (Civil War)",
                   "chapterBoss": false,
                   "class": "Skill",
-                  "coreMechanics": "Boss option on 8-1-2; note that Black Panther (Civil War) later received a champion kit buff after 8.1's initial release.",
+                  "coreMechanics": "He has a 50% chance to Auto-Block Light and Medium Attacks, and each Auto-Block gives him 30% of a bar. Each hit he blocks gives him an Armor Up; at 5 he spends them to take a quarter of your Max Health. He is Bleed Immune with 90% extra Physical Resistance, and his Reflective Matrix turns a Stun back on you.",
                   "bossNodes": [
                     {
                       "name": "Pulling Rank - 6-Stars",
@@ -12047,7 +12054,8 @@
                   "countersSource": {
                     "label": "Krain & Mirtle",
                     "url": "https://krain-mirtle.ru/en/guides/8.1.2"
-                  }
+                  },
+                  "weakness": "Energy damage, or True Strike: gain a Precision Buff while you have an Armor Up Buff."
                 },
                 {
                   "name": "War Machine",
@@ -12278,7 +12286,7 @@
                   "name": "Diablo",
                   "chapterBoss": false,
                   "class": "Mystic",
-                  "coreMechanics": "Shock-weak boss option; Black Widow (Deadly Origin) melts him rapidly with Shocks.",
+                  "coreMechanics": "Touching him can Poison you unless he is Shocked. Bleed and Poison do no damage to him and make him Regenerate. He starts Unblockable; a Special knockdown swaps that for Unstoppable, and a Heavy swaps it back. Knocking him down Purifies your Debuffs. You build Power 60% faster but lose a little every second.",
                   "recommendedCounters": [
                     {
                       "champion": "Black Widow (Deadly Origin)"
@@ -13389,7 +13397,7 @@
                   "name": "Scarlet Witch",
                   "chapterBoss": false,
                   "class": "Mystic",
-                  "coreMechanics": "Reported as the most straightforward of the three 8-2-1 bosses.",
+                  "coreMechanics": "Reported as the most straightforward of the three 8-2-1 bosses. Each Buff on her cuts your Defensive Ability Accuracy by 30%, but Nullifying one gives her 40% of a bar. Her Specials inflict Heal Block and Fate Seal for 10 seconds. If one of your Buffs is Nullified, you are immune to Nullify, Fate Seal and Stagger for 15 seconds. Class Disadvantage gives you 40% more Attack.",
                   "recommendedCounters": [
                     {
                       "champion": "Human Torch",
@@ -13456,7 +13464,7 @@
                   "name": "Vision",
                   "chapterBoss": false,
                   "class": "Tech",
-                  "coreMechanics": "Tech boss option; manageable but slower with Galan.",
+                  "coreMechanics": "Do not repeat the same action twice in a row, or you Falter and Miss. Specials do not count. Every bar either of you gains gives him an Armor Up for 15 seconds, and each one shortens your Debuffs on him by 15%. Purifying or Cleansing a Debuff off yourself costs you Degeneration damage.",
                   "recommendedCounters": [
                     {
                       "champion": "Magneto",
@@ -13645,7 +13653,7 @@
                   "name": "Elektra",
                   "chapterBoss": false,
                   "class": "Skill",
-                  "coreMechanics": "Skill boss option in the 8-2-2 trio.",
+                  "coreMechanics": "She takes 90% less damage unless she is Incinerated, and then your hits get 200% more Attack. Hits from both sides have a 20% chance to Incinerate. When she dashes back you Falter for 3 seconds and any damage you deal is reflected, so wait it out. Her Specials inflict Heal Block and Armor Break.",
                   "bossNodes": [
                     {
                       "name": "Adrenaline Rush",
@@ -13702,7 +13710,8 @@
                       "url": "https://www.youtube.com/watch?v=aCZrSoHwsf0"
                     }
                   ],
-                  "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+                  "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+                  "weakness": "Incinerate, kept on her the whole fight."
                 },
                 {
                   "name": "Domino",
@@ -13755,7 +13764,7 @@
                   "name": "Deadpool (X-Force)",
                   "chapterBoss": false,
                   "class": "Mutant",
-                  "coreMechanics": "Mutant boss option that Warlock can solo cleanly.",
+                  "coreMechanics": "His Regeneration builds every 2 seconds until you hit him, and 10 activations give him a 100% Fury. Each Debuff on him adds 50% Attack and 15% Power gain; Bleed, Poison and Armor Break count twice. Your controls reverse during and just after his Specials. His healing can be stopped but not reversed. Tech champions gain Fury when he tries to heal while Heal Blocked.",
                   "recommendedCounters": [
                     {
                       "champion": "Warlock",
@@ -13921,7 +13930,7 @@
                   "name": "Nimrod",
                   "chapterBoss": false,
                   "class": "Tech",
-                  "coreMechanics": "Tech boss option frequently picked as an easy boss route in community walkthroughs.",
+                  "coreMechanics": "Often picked as the easy choice here. His Specials make him Stun Immune for at least 8 seconds. His Ability Accuracy is doubled, and each non-damaging Debuff on him cuts that bonus by a third. He is immune to Bleed and Poison. Mystics gain a Fury with each bar and Purify themselves when they Nullify him, but he turns immune to Nullify in 10 second spells.",
                   "bossNodes": [
                     {
                       "name": "Adrenaline Rush",
@@ -13978,7 +13987,8 @@
                       "url": "https://www.youtube.com/watch?v=83gSVHgorbo"
                     }
                   ],
-                  "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+                  "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+                  "weakness": "Mystic champions who Nullify his Buffs, or three non-damaging Debuffs to cancel his extra Ability Accuracy."
                 },
                 {
                   "name": "Joe Fixit",
@@ -14027,7 +14037,7 @@
                   "name": "Ronan",
                   "chapterBoss": false,
                   "class": "Cosmic",
-                  "coreMechanics": "Confirmed Ronan (Cosmic), not Ronin.",
+                  "coreMechanics": "Each hit you land gives you a small Fury. Past 10 you take Degeneration, so land a Heavy to reset them. He has a 40% chance to Auto-Block Basic Attacks; 2 Buffs on you remove it. Non-damaging Debuffs make him Unblockable for 6 seconds, and his Specials can Stun. Cosmic champions gain a 40% Fury per unique Buff during their Specials. He is Poison Immune.",
                   "recommendedCounters": [
                     {
                       "champion": "Odin",
@@ -14254,7 +14264,7 @@
                   "name": "Scorpion",
                   "chapterBoss": false,
                   "class": "Science",
-                  "coreMechanics": "Harder boss option in the trio with Scorpion's Evade/Sting threats.",
+                  "coreMechanics": "His Evade is 60% more reliable, and each one gives him 30% of a bar. Hitting your block heals him, and 10 Regenerations make him Unblockable for 10 seconds, so dex instead of blocking or Heal Block him. His Specials Petrify you, more for each bar spent. Skill champions gain a lasting Fury each time they stop his Evade.",
                   "recommendedCounters": [
                     {
                       "champion": "Falcon",
@@ -14293,7 +14303,7 @@
                   "name": "Masacre",
                   "chapterBoss": false,
                   "class": "Skill",
-                  "coreMechanics": "Skill boss option in the 8-2-4 trio.",
+                  "coreMechanics": "Heavies from both sides get 500% more Attack, and he is Unstoppable while charging one. Hitting him can Bleed you, and hitting his block can Poison you. Knock him down and he gains 350% Cruelty for 10 seconds, with critical hits through your block. Each bar either of you gains gives him a Cleanse.",
                   "bossNodes": [
                     {
                       "name": "Biohazard",
@@ -14322,7 +14332,8 @@
                       "url": "https://www.youtube.com/watch?v=5XMANghTHbA"
                     }
                   ],
-                  "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+                  "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+                  "weakness": "Bleed and Poison immunity, and your own Heavy Attacks. Play safe for 10 seconds after each knockdown."
                 }
               ],
               "difficulty": {
@@ -14470,7 +14481,7 @@
                   "name": "Peni Parker",
                   "chapterBoss": false,
                   "class": "Tech",
-                  "coreMechanics": "Tech boss option frequently chosen as an easier alternative to Sersi.",
+                  "coreMechanics": "She takes 60% less damage unless you have Buffs; three Buffs remove the reduction. Keep her off the wall, where she gains Fury and Armor every 3 seconds. Dashing forward Purifies her Debuffs. An Intercept gives you 200% more Attack for 5 seconds. She is Poison and Incinerate Immune.",
                   "bossNodes": [
                     {
                       "name": "Backboard Brawler - 1",
@@ -14503,13 +14514,14 @@
                       "url": "https://www.youtube.com/watch?v=jrnp4mHxUBY"
                     }
                   ],
-                  "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+                  "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+                  "weakness": "Hold 3 or more Buffs and Intercept her."
                 },
                 {
                   "name": "Kitty Pryde",
                   "chapterBoss": false,
                   "class": "Mutant",
-                  "coreMechanics": "Mutant boss option with Phasing/Prowess threats.",
+                  "coreMechanics": "Every 2 seconds without being hit she gains a 50% Prowess, and each hit removes one. Every 15 seconds she swaps between an aggressive Fury phase and a defensive Armor phase. Go 6 seconds without hitting her and you are Incinerated, which cuts your Defensive Ability Accuracy by 80%. With 3 Prowess, her forward dash makes you Miss.",
                   "bossNodes": [
                     {
                       "name": "Aggression (Prowess)",
@@ -14538,7 +14550,8 @@
                       "url": "https://www.youtube.com/watch?v=7I-3zDgP6cw"
                     }
                   ],
-                  "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+                  "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+                  "weakness": "Incinerate immunity and steady hits. Tech champions gain 40% Attack and Cosmic 20%, while Mutants lose 40%."
                 }
               ],
               "difficulty": {
@@ -15689,7 +15702,7 @@
                   "name": "Wong",
                   "chapterBoss": false,
                   "class": "Mystic",
-                  "coreMechanics": "Plays like a standard Wong fight with no tricky surprise mechanics.",
+                  "coreMechanics": "Plays much like a standard Wong fight. Do not answer his Special with the same one, or you deal 50% less damage and he turns Stun Immune for 7 seconds. If you gain Unblockable, Unstoppable, Indestructible, Power Gain or Evade, he copies it. His Buffs cannot be Nullified, Staggered or Fate Sealed. He uses more Heavies. Alternate your combo enders for up to 70% extra Attack.",
                   "recommendedCounters": [
                     {
                       "champion": "Scorpion",
@@ -15980,7 +15993,7 @@
                   "name": "Bishop",
                   "chapterBoss": false,
                   "class": "Mutant",
-                  "coreMechanics": "Standard Bishop Incinerate/Prowess threats; community explicitly warns against bringing Nimrod here.",
+                  "coreMechanics": "Each of his Specials, and each hit of them you dex, adds a Burnout Charge worth 10% Special damage; at 10 they clear and he is Power Locked for 10 seconds. Every 12 seconds you are Rooted, unless you are far away, when he is Rooted instead. Strikers deal bonus damage and give you a Fury. When a Power Lock or Heal Block ends he is immune to Debuffs for 5 seconds. Players warn against bringing Nimrod.",
                   "recommendedCounters": [
                     {
                       "champion": "Iron Man (Infamous)",
@@ -16031,7 +16044,7 @@
                   "name": "Quicksilver",
                   "chapterBoss": false,
                   "class": "Science",
-                  "coreMechanics": "High-speed multi-hit defender with standard Evade and Whiplash threats.",
+                  "coreMechanics": "He Evades while dashing and stacks Whiplash with fast hits. Purifying a Debuff gives him a Fury; an Intercept strips them all and turns them into Degeneration on him. Intercepts also give you guaranteed criticals for 7 seconds. Knocking him down Purifies your Debuffs. Every 5 hits on your combo lets you block one Unblockable hit. Your Buffs last 5 seconds less.",
                   "recommendedCounters": [
                     {
                       "champion": "Nick Fury",
@@ -16554,7 +16567,7 @@
                   "name": "Ægon",
                   "chapterBoss": false,
                   "class": "Skill",
-                  "coreMechanics": "Avoid knockdowns and debuffs to keep the fight clean.",
+                  "coreMechanics": "His combo climbs five hits a second until you Intercept, which pauses it for 5 seconds. Specials from both sides hit harder the higher your own combo is. Any Buff on either side gives him a Cleanse, and knocking him down turns those into Unstoppable, a second for each. Below 30 combo, neither of you loses combo when hit. He is aggressive.",
                   "recommendedCounters": [
                     {
                       "champion": "Hercules",
@@ -16826,7 +16839,7 @@
                   "name": "Professor X",
                   "chapterBoss": false,
                   "class": "Mutant",
-                  "coreMechanics": "Bypass Miss/Falter to keep combos flowing.",
+                  "coreMechanics": "Every 10 hits on your combo you Falter for 3 seconds. True Strike, True Accuracy, True Focus and True Sense do not work. His Special 1 and 2 Root you if you are close. Specials from both sides hit harder the more Power he has, so use yours while he is above 2 bars. His Power cannot be drained, burned, stolen or locked.",
                   "recommendedCounters": [
                     {
                       "champion": "Cosmic Ghost Rider",
@@ -16834,7 +16847,7 @@
                     },
                     {
                       "champion": "Vox",
-                      "why": "Vigilance/True buffs ignore Miss."
+                      "why": "Vigilance ignores Miss."
                     },
                     {
                       "champion": "Kate Bishop",
@@ -16846,14 +16859,14 @@
                     },
                     {
                       "champion": "Hercules",
-                      "why": "True Sense bypasses Miss cleanly."
+                      "why": "High burst damage. True Lies switches off his True Sense here."
                     },
                     {
                       "champion": "Juggernaut",
                       "why": "High burst and Reverse Controls immunity."
                     }
                   ],
-                  "weakness": "Miss/Falter counters (True Sense, Vigilance) and Reverse Controls immunity.",
+                  "weakness": "Falter immunity, Vigilance, and Tech champions.",
                   "bossNodes": [
                     {
                       "name": "Arrogance - 3",
@@ -16885,7 +16898,7 @@
                   "name": "Black Cat",
                   "chapterBoss": false,
                   "class": "Skill",
-                  "coreMechanics": "Avoid intercepting to keep her defensive triggers quiet.",
+                  "coreMechanics": "All her hits are critical, even through block, until you dex or Intercept, which stops it for 6 seconds. Her combo climbs every second and hitting her does not reset it; an Intercept pauses it for 10 seconds. Each bar either of you gains gives her a Cleanse, and each Debuff she clears speeds up her Power for good. You build Power 60% faster but lose a little every second.",
                   "recommendedCounters": [
                     {
                       "champion": "Sunspot",
@@ -16897,14 +16910,14 @@
                     },
                     {
                       "champion": "Juggernaut",
-                      "why": "Unstoppable burst without intercepting."
+                      "why": "Unstoppable burst."
                     },
                     {
                       "champion": "Negasonic Teenage Warhead",
                       "why": "Anti-Skill Mutant control."
                     }
                   ],
-                  "weakness": "Non-intercept Mutant burst.",
+                  "weakness": "Mutant burst, with regular dexes or Intercepts to stop her criticals.",
                   "bossNodes": [
                     {
                       "name": "Adrenaline Rush",
@@ -17633,7 +17646,7 @@
                   "name": "Jessica Jones",
                   "chapterBoss": false,
                   "class": "Science",
-                  "coreMechanics": "Bring a Relic; do not throw the same Special Attack twice in a row.",
+                  "coreMechanics": "Bring a Relic. She gains a Fury every 10 seconds, up to 5. Remove them with a Medium combo ender, the last hit of a Heavy and the last hit of a Special; each works once until you have used all three. Using the same Special twice in a row costs half your Health unless you land a Heavy within 5 seconds. With your back to the wall you cannot dex her Specials. She is Poison Immune.",
                   "recommendedCounters": [
                     {
                       "champion": "Chee'ilth",
@@ -22910,7 +22923,8 @@
                       "name": "Fallen Hero of the Storm",
                       "effect": "When the Attacker fills a Bar of Power, Lotan gains 2 Desecrated Charges. While the Attacker is in the Maelstrom, they are inflicted with a Power Steal Passive, stealing 60% of a Bar of Power over 9 seconds. This cannot be re-inflicted while already active."
                     }
-                  ]
+                  ],
+                  "weakness": "Science champions, whose damaging effects keep their full Ability Accuracy. Clear her Desecrated Charges and burst while she is Sanctified."
                 }
               ],
               "source": {
@@ -25283,7 +25297,8 @@
                       "name": "Aura of Determinacy",
                       "effect": "When the Aura of Ouroboros expires, if neither Champion is performing a Special Attack, Doom regains 6 Will.\\n \\nThis cannot cause Doom to have more Will than he started the fight with."
                     }
-                  ]
+                  ],
+                  "weakness": "The last hit of your Specials removes 4 Will, and hits during his Specials remove 3. Slow and Petrify shorten his Aura."
                 }
               ],
               "classOrTagGates": "Class gates by path: Mutant, Cosmic, Science",
@@ -27874,7 +27889,8 @@
                     {
                       "champion": "Hulkling"
                     }
-                  ]
+                  ],
+                  "weakness": "Chrono Corruption: build 15 or more, then bait her Special 2. Match your class to each form."
                 }
               ],
               "pathGuide": {
@@ -29257,7 +29273,22 @@
                     }
                   ],
                   "coreMechanics": "One Curse at a time gives her Bleed (default), Poison or Incinerate immunity, rotating on your 4th Light Attack. Dodging puts Heal Block, Taunt and Disorient on both of you. Heavy hits make her Unblockable; a Special knockdown swaps that for Unstoppable. At 20 Clairvoyance Charges she gains Death Touch.",
-                  "weakness": "Put 4 or more Debuffs on her to become immune to damage over time Debuffs."
+                  "weakness": "Put 4 or more Debuffs on her to become immune to damage over time Debuffs.",
+                  "recommendedCounters": [
+                    {
+                      "champion": "Scorpion",
+                      "why": "Science. His Stings stack past 4 Debuffs, which makes you immune to damage over time, and they burst when she uses a Special."
+                    },
+                    {
+                      "champion": "Silk",
+                      "why": "Science. Ruptures on her last 90% less, and she has no immunity to feed Clairvoyance."
+                    },
+                    {
+                      "champion": "Human Torch",
+                      "why": "Science class advantage. Also the pick for her in 7.1.1."
+                    }
+                  ],
+                  "countersNote": "Picked from the boss nodes and each champion’s abilities. Not tested in this fight."
                 }
               ],
               "suicides": {
@@ -29335,6 +29366,8 @@
                           "Free Spirited - 2"
                         ],
                         "classes": "Mystic",
+                        "primaryChamp": "Scorpion",
+                        "backupChamp": "Silk",
                         "notes": "Dodging Debuffs both sides, so block where you can. Their Special 3 hits twice as hard, so never let them reach three bars. Watch their Clairvoyance Charges. Against Black Widow (Claire Voyant): Champions with none of her three immunities feed her charges slowly; Power Sting punishes how often she needs Specials."
                       }
                     ]
@@ -30210,7 +30243,26 @@
                     }
                   ],
                   "coreMechanics": "He takes 90% less damage except during your Specials. Go 4 seconds without landing a hit and you are Shocked until you do. Repeating a combo ender Purifies his Stun and Evades it, and his Specials add 20 combo (punishing one removes 30). Shock and Wither immune.",
-                  "weakness": "Special damage and punishes; a Special hit removes his Boon of the Gods."
+                  "weakness": "Special damage and punishes; a Special hit removes his Boon of the Gods.",
+                  "recommendedCounters": [
+                    {
+                      "champion": "Storm",
+                      "why": "Mutant and Shock Immune. Each Shock she blocks adds Prowess for the Specials you need."
+                    },
+                    {
+                      "champion": "Magneto",
+                      "why": "Mutant. Gains Prowess from knockdowns and held Heavies, and Shocks are 90% weaker on him."
+                    },
+                    {
+                      "champion": "Apocalypse",
+                      "why": "Mutant. Each Prowess adds 40% Special damage."
+                    },
+                    {
+                      "champion": "Kitty Pryde",
+                      "why": "Mutant. Stacks up to 20 Prowess before a Special."
+                    }
+                  ],
+                  "countersNote": "Picked from the boss nodes and each champion’s abilities. Not tested in this fight."
                 },
                 {
                   "name": "Odin",
@@ -30314,6 +30366,8 @@
                           "Free Spirited - 2"
                         ],
                         "classes": "Skill",
+                        "primaryChamp": "Storm",
+                        "backupChamp": "Magneto",
                         "notes": "Only Specials do real damage. Hit at least every 4 seconds to keep the Shock off. Vary your combo enders or they Evade. Against Thor (Ragnarok): He is Shock and Wither Immune, and his Shocks (via his Furies) lower your Ability Accuracy over time. Hitting him with a Special Attack removes his Boon of the Gods."
                       }
                     ]
@@ -30499,7 +30553,26 @@
                     }
                   ],
                   "coreMechanics": "Land a hit every 8 seconds or take a permanent Shock until you do. After his Special you have 10 seconds to knock him down before your controls reverse. Armor Breaks fall off fast, each of your Debuffs cuts your healing, and with Armor Up he is Shock and Incinerate immune.",
-                  "weakness": "Parry (it Armor Breaks him) and Well-Timed Blocks that charge Prowess for your Specials."
+                  "weakness": "Parry (it Armor Breaks him) and steady hits. Do not build around the Prowess node: he turns your Prowess into Energy Vulnerability.",
+                  "recommendedCounters": [
+                    {
+                      "champion": "Hulkling",
+                      "why": "Cosmic. Immune to Shock and Power Burn."
+                    },
+                    {
+                      "champion": "Venompool",
+                      "why": "Cosmic. Against Tech he is immune to Shock, Power Burn and Armor Break."
+                    },
+                    {
+                      "champion": "Terrax",
+                      "why": "Cosmic and Shock Immune."
+                    },
+                    {
+                      "champion": "Silver Surfer",
+                      "why": "Cosmic. Shock and Incinerate do no damage to him."
+                    }
+                  ],
+                  "countersNote": "Picked from the boss nodes and each champion’s abilities. Not tested in this fight."
                 },
                 {
                   "name": "Mister Fantastic",
@@ -30540,7 +30613,26 @@
                     }
                   ],
                   "coreMechanics": "Repeat a Basic attack and he Evades it. After your Special, firing a different level within 40 seconds costs a quarter of your Health, yet repeating one stacks Careful Study against it. Your Stuns are 60% shorter, standing close builds Weakness, and your Debuffs cut healing and feed his damage.",
-                  "weakness": "Mix Basic attacks, avoid Debuffs or Purify them, and give him space to shed Weakness."
+                  "weakness": "Mix Basic attacks, avoid Debuffs or Purify them, and give him space to shed Weakness.",
+                  "recommendedCounters": [
+                    {
+                      "champion": "Nick Fury",
+                      "why": "Skill. 10 Tactical Charges Purify his Debuffs, and at 5 he cannot be Evaded."
+                    },
+                    {
+                      "champion": "Mole Man",
+                      "why": "Skill. Purifies Debuffs in about a second, and True Accuracy beats the Evade."
+                    },
+                    {
+                      "champion": "Valkyrie",
+                      "why": "Skill. Up to a 90% chance to Purify non-damaging Debuffs such as Weakness."
+                    },
+                    {
+                      "champion": "Shang-Chi",
+                      "why": "Skill. His Cleansing Strike Purifies 3 Debuffs."
+                    }
+                  ],
+                  "countersNote": "Picked from the boss nodes and each champion’s abilities. Not tested in this fight."
                 },
                 {
                   "name": "Doctor Doom",
@@ -30581,7 +30673,22 @@
                     }
                   ],
                   "coreMechanics": "His damage is banked until a Special knocks him down. After 5 of his Specials he ignores Stun, Slow and Petrify for 10 seconds. Go 6 seconds without a hit and you are Shocked. You are Rooted every 25 seconds unless mid Special. Armor Break, Shatter and Shock do nothing.",
-                  "weakness": "Slow or Petrify to stop his Aura; keep hitting and time Specials over the Root."
+                  "weakness": "Slow or Petrify to stop his Aura; keep hitting and time Specials over the Root.",
+                  "recommendedCounters": [
+                    {
+                      "champion": "She-Hulk",
+                      "why": "Science. Slows with Heavies and Petrifies with Special 2, and both stop his Aura."
+                    },
+                    {
+                      "champion": "Abomination (Immortal)",
+                      "why": "Science. Special 1 Petrifies for 25 seconds."
+                    },
+                    {
+                      "champion": "Thing",
+                      "why": "Science. Immune to Shock, Stagger and Nullify."
+                    }
+                  ],
+                  "countersNote": "Picked from the boss nodes and each champion’s abilities. Not tested in this fight."
                 }
               ],
               "suicides": {
@@ -30591,7 +30698,7 @@
                 "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
               },
               "pathGuide": {
-                "globalNotes": "No path fights: pick one of the bosses. Built from the MCOC Vault map data.",
+                "globalNotes": "No path fights: pick one of the bosses. Champions shown are the counters listed for the boss below. Built from the MCOC Vault map data.",
                 "paths": [
                   {
                     "name": "Boss choice: Iron Man (Infamous)",
@@ -30611,6 +30718,8 @@
                           "Free Spirited - 2"
                         ],
                         "classes": "Tech",
+                        "primaryChamp": "Hulkling",
+                        "backupChamp": "Venompool",
                         "notes": "Hit at least every 8 seconds to keep the Shock off. Knock them down after their Special to avoid reversed controls. Their Special 3 hits twice as hard, so never let them reach three bars. Against Iron Man (Infamous): Armor Break his Armor Up, and use damage that does not need Shock to fail."
                       }
                     ]
@@ -30632,6 +30741,8 @@
                           "Free Spirited - 2"
                         ],
                         "classes": "Science",
+                        "primaryChamp": "Nick Fury",
+                        "backupChamp": "Mole Man",
                         "notes": "Never repeat the same basic attack. Back away regularly to shed the Weakness stacks. Their Special 3 hits twice as hard, so never let them reach three bars. Against Mister Fantastic: His damage and Evade scale with Debuffs, so Purifying them or avoiding Debuff-based matchups helps."
                       }
                     ]
@@ -30653,7 +30764,9 @@
                           "Free Spirited - 2"
                         ],
                         "classes": "Mystic",
-                        "notes": "Hit at least every 4 seconds to keep the Shock off. Stored damage lands when you knock them down with a Special. Save a Special to throw every 25 seconds to avoid the Root. Against Doctor Doom: Armor Break, Armor Shatter and Shock do not work on him."
+                        "primaryChamp": "She-Hulk",
+                        "backupChamp": "Abomination (Immortal)",
+                        "notes": "Hit at least every 6 seconds to keep the Shock off. Stored damage lands when you knock them down with a Special. Save a Special to throw every 25 seconds to avoid the Root. Against Doctor Doom: Armor Break, Armor Shatter and Shock do not work on him."
                       }
                     ]
                   }
