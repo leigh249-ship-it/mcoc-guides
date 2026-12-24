@@ -10,8 +10,8 @@
   "utility": [
     "How to play: stay out of reach of knockdowns long enough to Persuade the Opponent, and complete his three missions each fight.",
     "Always Active: only his first Light and Heavy make contact; Guaranteed Critical Hits miss him unless the Opponent has Class Advantage.",
-    "Missions: Nullify, Power Steal and causing a Miss each inflict Degeneration (569.6 to 32851.2 (2★ to 7★) Direct Damage over 4s); doing all three earns a lasting charge for the quest.",
-    "Persuasive Voice: after 7s he Focuses, cutting enemy Ability Power Rate by 60% and stacking Persuasion; every 20 causes a Miss, and 100 inflicts Black Tongue (less Power gain, 71.2 to 4106.4 (2★ to 7★) more Attack for him).",
+    "Missions: Nullify or Stagger, Power Steal and causing a Miss each inflict Degeneration (569.6 to 32851.2 (2★ to 7★) Direct Damage over 4s). All three grant a Persistent Charge (max 4), each +15% Degeneration duration and -25% opponent Fury Potency for the quest; another comes each time the opponent reaches 1% Health",
+    "Persuasive Voice: after 7s he Focuses, cutting enemy Ability Power Rate by 60% and stacking Persuasion; every 20 causes a Miss (paused during his Specials when attacking), and 100 inflicts Black Tongue: less Power gain and 71.2 to 4106.4 (2★ to 7★) more Attack for him, doubled when attacking",
     "Heavy Attacks: steal Power Gain Buffs and 10% Power.",
     "Special 1 (Unseen blades): On activation and each hit, Nullifies 1 Fury, Cruelty, or Precision Buff (all Buffs if Black Tongue active); if no Buffs Nullified, grants opponent 10s 0-potency Fury Buff.",
     "Special 2 (Environmental Manipulation): Each hit inflicts 4s Passive Degeneration (229.62 / 646.29 / 1616.37 / 3240.48 / 5527.65 / 13243.14); +2 extra Degenerations per hit if opponent has Falter. Final hit refreshes active Falter Debuffs.",
@@ -22,5 +22,12 @@
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Lieutenants of The Black Order (Corvus Glaive, Proxima Midnight, Cull Obsidian) — All Members of Thanos Army: When the fight starts, gain a True Damage Buff allowing Attacks to bypass Armor and Resistances for 30 seconds. Unique Synergy: Does not stack with duplicate synergies. | Cull of The Maw (Cull Obsidian) — Ebony Maw: Charging a Heavy Attack for 0.5 seconds grants the Opponent an indefinite Fury Buff, increasing their Attack Rating by 0%. Cull Obsidian: When 1 or more Thanos' Favor Buffs expire, gain a Fury Buff granting 10% Attack for 10 seconds. Fury Buffs gained in this way will not stack. Unique Synergy: Does not stack with duplicate synergies. | Enemies - Level 3 (Iron Man (Infinity War), Doctor Strange, Hulk (Ragnarok), Spider-Man (Classic)) — All Champions: +155 Critical Rating. | Enemies - Level 3 (Thor (Ragnarok), Heimdall, Loki) — All Champions: +155 Critical Rating. || Incoming: The High Ground (Air-Walker) — Air-Walker: Heavy Charging increases Ability Power Rate by an additional 150%, reduced by 50% for each Persistent Power Cosmic Air-Walker has. Ebony Maw: Start the fight Focused and Persuade the Opponent 15% quicker. Unique Synergy: Does not stack with duplicate synergies. | Display of Strength (Cull Obsidian) — Cull Obsidian: New Mission - Show Your Might: Knockout a Champion while the Rout Buff is active. This mission can only be completed once each Quest. Solo Synergy. | Nemesis - Level 3 (Falcon) — All Champions: +9% Attack Rating. | Enemies - Level 3 (Hulkbuster) — All Champions: +155 Critical Rating. | Unphased (Invisible Woman) — Synergy Champions: When the Opponent Misses, generate 10% of a Bar of Power. Unique Synergy: Does not stack with duplicate synergies. | Miss Me? (Stryfe) — Stryfe: Once per fight after being struck by a Basic Attack the Opponent is inflicted with a Passive Falter for 3 seconds giving them a 100% chance to Miss. Ebony Maw: +15% Attack Rating while the Opponent is suffering from a Falter Debuff. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Ebony_Maw"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Ebony_Maw",
+  "rotations": {
+    "short": "Hold off until he Focuses, then keep fighting without knocking them down: a Heavy or Special 3 breaks Focus. Special 2 while they are Faltering stacks extra Degeneration.",
+    "long": "Complete all three missions every fight to bank charges. Push to 100 Persuasion for Black Tongue, then Special 1 strips every Buff and Special 2 lands during the Falters."
+  },
+  "defenseTips": "Only his first Light and his Heavy make contact, so he is hard to Parry. Knock him down with a Heavy or Special 3 to break his Focus. Class advantage lets guaranteed Critical Hits connect.",
+  "bestRelic": "Ghost Rider battlecast",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-ebony-maw/"
 }

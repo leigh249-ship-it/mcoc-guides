@@ -16,15 +16,21 @@
     "How to play: spend Power on purpose: the lower Imperiosa's Power, the more Buffs they have.",
     "Always Active: Fractured Power Bar; immune to Bleed, Disintegrate and Power Drain. Starts at 75% Power, which drains while nobody has 3 Bars; keep hitting to slow it.",
     "Synthect Buffs: dropping to 2 Bars gives a 6290.9 to 15975.2 (6★ to 7★) Fury, 1 Bar a 1500 to 1833.33 (6★ to 7★) Pierce, and 0 Bars a Power Gain.",
-    "Intercepts, combo enders and Heavies: 4s Special Lock immunity.",
-    "Special 1 (Brilliance of the Founders): On activation, refresh up to 3 Damaging Debuffs on Opponent (prioritizing personal Corrosion Debuff).",
-    "Special 2 (Cruelty of the Founders): Places Synthect Trap in front of Imperiosa lasting 6s; while in Trap, Opponent is Passively Rooted, suffers -150% Stun Ability Accuracy, and is significantly more likely to Block.",
-    "Special 3 (Domination of the Founders): Inflict Corrosion Debuff dealing X Physical Damage (16555 [6-Star] / 42040 [7-Star]) over 20s, paused during Special Attacks."
+    "When either champion lands or Blocks an Intercept or combo ender, or charges a Heavy: 4s Special Lock immunity.",
+    "Special 1 (Brilliance of the Founders): On activation, refreshes up to 3 Damaging Debuffs on the opponent (Corrosion first). With 25% of a bar or less, also triggers the Synthect Power Gain.",
+    "Special 2 (Cruelty of the Founders): Places a 6s Synthect Trap; inside it the opponent is Passively Rooted, has -200% Stun, Shock and Incinerate Ability Accuracy and Blocks far more.",
+    "Special 3 (Domination of the Founders): Inflicts a 23s Corrosion (16448 Physical Damage at 6★), paused during Specials, max 6 stacks."
   ],
   "awakening": {
-    "summary": "The Ascendant Empress - Always Active: Synthect Passives can trigger as Attacker at 10 - 30% potency (not from Nullify, Stagger, or Fateseal). When Auto-Blocked, triggers Synthect Trap directly under Opponent for 3s as well as each Synthect Passive."
+    "summary": "The Ascendant Empress - Always Active: Synthect Passives can trigger when attacking at 30% potency (not from Nullify, Stagger or Fateseal). When Auto-Blocked, triggers the Synthect Trap under the opponent for 3s and each Synthect Passive."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Combined Genius of the Founders (Isophyne, Lumatrix, Solvarch) — Imperiosa: Start each fight with 90% of Max Power. Solo Synergy. | Hive Minds Think Alike (Ant-Man (Future), Ant-Man, Knull, Shathra) — Imperiosa, Ant-Man (Future): At the start of each fight, inflict a 60% Infuriate Passive for 6 seconds. Ant-Man: When Ant-Man is Immune to one or more Damaging effects, he gains 1 Pym Particle. Knull: Armor Break Debuff duration increased by 50%. Shathra: Start each fight with 30 Astral Wasps on the Opponent. Unique Synergy: Does not stack with duplicate synergies. | Many-Armed Menaces (Doctor Octopus, Spiral) — Imperiosa: Gain personal Special Lock Immunity after Dodging a Basic Attack. Doctor Octopus: Increase personal burst damage potency by 15%. Spiral: Increase the Resistance gained from Fervor by 300%. Unique Synergy: Does not stack with duplicate synergies. | Cosmic Forces of The Contest (King Groot, King Groot (Deathless), Venompool, Venom the Duck, Galan) — Imperiosa: Synthect Pierce potency increased by 20%. King Groot, King Groot (Deathless): Pause Furies during Groot’s Specials. Venompool: Inflict a 50% Infuriate Passive while Venompool is outside striking distance and has 2 or more Bars of Power. Venom the Duck: +500 Armor Penetration while the Opponent has Toxic Armor. Galan: Special Attack 3 grants +100 Planetary Mass. Unique Synergy: Does not stack with duplicate synergies. || Incoming: The Founder’s Military Might (Isophyne) — Isophyne: At the start of each fight, Isophyne's Opponent is inflicted with their personal Degeneration Passive, lasting for half of its base duration. Solo Synergy. | The Virtue of Duty (Lumatrix) — Lumatrix: While Invisible, Lumatrix’s fourth Light Attack grants them their personal Unblockable Passive for 2 seconds. Solo Synergy. | Hunger for the Stars (Solvarch) — Solvarch: Build an additional 5 Core Charge for each full Bar of Power remaining when activating a Special Attack. Solo Synergy. | Enemies - Level 3 (Star-Lord (Stellar-Forged)) — All Champions: +155 Critical Rating.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Imperiosa"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Imperiosa",
+  "rotations": {
+    "short": "You start at 75% Power: get to Special 3 in the first few combos, then refresh the Corrosion with Special 1.",
+    "long": "Keep a Special 1 ready to refresh Corrosion while building to the next Special 3 so stacks pile up. Special 2 gives control and hits through Block while draining you toward the Power Gain."
+  },
+  "defenseTips": "Back off as they near full Power so the bar drains, but not so long that they drop below 2 bars and gain Fury. When defending, a Synthect Buff that fails or is removed comes back as a Passive.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-imperiosa/"
 }
