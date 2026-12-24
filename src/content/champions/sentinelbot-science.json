@@ -15,7 +15,7 @@
   "utility": [
     "Abilities: Sentinelbot Hardware: Advanced robotics provides Immunity to Bleed and Poison. Analysis Charges - Max: 50: When the Opponent performs the same action consecutively, Sentinelbot gains 1 Analysis Charge, or 2 with Class Advantage. Actions include Light Attacks, Medium Attacks, Heavy Attacks, Dodging, and Blocking an attack. At 10 or more Analysis Charges, personal Abilities can trigger through Block. At max Analysis Charges, Special Attacks are Passively Unblockable. Hunter of Power: When the Opponent fills a Bar of Power, they are inflicted with a 15% Wither Debuff for 20 seconds. Max stacks: 7. While the Opponent is below a Bar of Power, all personal Debuffs on them are paused.",
     "Special 1 (Crimson Sweep): A focused laser probes defenses, gathering data while debilitating the target. Each hit inflicts a 5% Trauma Debuff for 20 seconds. Max stacks: 7. Any Analysis Charges gained during this Special Attack are doubled.",
-    "Special 2 (Core Super Charge): Fire a salvo of custom explosives, optimized for the Sentinelbot's primary target. On activation, gain a Fury Passive increasing Attack Rating by +X per Analysis Charge for 20 seconds."
+    "Special 2 (Core Super Charge): Fire a salvo of custom explosives, optimized for the Sentinelbot's primary target. On activation, gain a Fury Passive increasing Attack Rating per Analysis Charge for 20 seconds."
   ],
   "awakening": {
     "summary": "Adaptive Matrix - Always Active: When not fighting at Class Disadvantage, Sentinelbot's Attack Rating is increased by 0.1% - 0.5% per Analysis Charge, and the Opponent's is lowered by the same percentage."

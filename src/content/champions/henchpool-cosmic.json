@@ -10,8 +10,8 @@
     "Immune to Armor Break effects"
   ],
   "utility": [
-    "Abilities: Always Active: Immune to Armor Break effects. This champion gains an indefinite Fury Buff every 8 seconds, each increasing Attack Rating by X. Max stacks: 8.",
-    "Special 1 (Swingin', Thwippin' & Kickin'): A spinning heel kick into double boots to the face which is then topped off with a back-flip for style points. This champion gains 2 Buff effects chosen at random, each lasting 10 seconds, from among: X Armor Up: X Precision: X Cruelty: X Physical Resistance: X Regeneration",
+    "Abilities: Always Active: Immune to Armor Break effects. This champion gains an indefinite Fury Buff every 8 seconds, each increasing Attack Rating. Max stacks: 8.",
+    "Special 1 (Swingin', Thwippin' & Kickin'): A spinning heel kick into double boots to the face which is then topped off with a back-flip for style points. This champion gains 2 Buff effects chosen at random, each lasting 10 seconds, from among: Armor Up, Precision, Cruelty, Physical Resistance and Regeneration",
     "Special 2 (Graceful Barrage): Display the agility and grace of a ballerina, with the precision and devastation of a ninja. This champion gains 3 Buff effects, chosen at random, from the same effects as Special Attack 1."
   ],
   "awakening": {

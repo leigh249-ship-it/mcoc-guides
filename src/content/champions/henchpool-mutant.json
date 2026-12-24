@@ -8,7 +8,7 @@
   ],
   "immunities": [],
   "utility": [
-    "Abilities: Always Active: Each time this champion loses 20% of its max Health, it gains a Regeneration Buff, recovering X Health over 5 seconds. Special Attacks: On activation, gain a X Prowess Buff for 15 seconds.",
+    "Abilities: Always Active: Each time this champion loses 20% of its max Health, it gains a Regeneration Buff, recovering Health over 5 seconds. Special Attacks: On activation, gain a Prowess Buff for 15 seconds.",
     "Special 1 (Pym Punch): With the help of Pym Particles, deliver a micro-sized uppercut punch.",
     "Special 2 (Spinnin' Groin Punch): A fancy way to punch someone where it counts."
   ],

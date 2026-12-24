@@ -18,7 +18,7 @@
   "utility": [
     "Groundswell: Final hit inflicts a 4-second Stun Debuff (+100% duration in Gamma Rage); each infliction reduces its duration by 60% until next Gamma Rage.",
     "Thunderclap: Final hit inflicts 1 Trauma Debuff (3s, +5% recent damage burst as Physical) per personal Fury Passive on Hulk (max 20).",
-    "Worldbreaker: If Gamma Rage is not active, gains 10 Fury Passives; if Gamma Rage is active, inflicts an X Physical Vulnerability Debuff for 3 seconds."
+    "Worldbreaker: If Gamma Rage is not active, gains 10 Fury Passives; if Gamma Rage is active, inflicts a 6800 to 11000 (2★ to 7★) Physical Vulnerability Debuff for 3 seconds."
   ],
   "awakening": {
     "summary": "Gamma Brawler (Always Active): Entering Gamma Rage or landing a Heavy during it grants an Unstoppable Passive for 1–5.51s (1–4.5s on 2–4★); gains up to +X (2★ 188.89-2578.57 / 3★ 205.56-2806.1 / 4★ 222.22-3033.62 / 5★ 233.33-8402.12 / 6★ 250-9002.27 / 7★ 305.56-11002.77) Physical and Critical Resistance while Unstoppable based on missing health (-50% potency vs Skill Champions)."

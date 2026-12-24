@@ -11,7 +11,7 @@
     "Shock"
   ],
   "utility": [
-    "Passively gains True Accuracy while Frenzy is not active and he is below 10 Monster Mass; Critical Hits inflict a 6-second Bleed (X damage) plus a burst of X Energy Damage (2★ 70.4 / 3★ 186.8 / 4★ 468.4 / 5★ 938.4 / 6★ 1601.6 / 7★ 4067.2) if the opponent is Shocked.",
+    "Passively gains True Accuracy while Frenzy is not active and he is below 10 Monster Mass; Critical Hits inflict a 6-second Bleed (88 to 5084 (2★ to 7★) damage) plus a burst of Energy Damage (2★ 70.4 / 3★ 186.8 / 4★ 468.4 / 5★ 938.4 / 6★ 1601.6 / 7★ 4067.2) if the opponent is Shocked.",
     "Gains Monster Mass (max 20) when inflicted with a Debuff (-70% chance vs Mutants) or when a Debuff fails due to Immunity, Purifying Debuffs after 1 second (0.5 seconds at 5+ Mass); blocking Basic Attacks (non-Well-Timed) consumes 1 Mass for a 0.85-second Unstoppable Buff.",
     "Gets +X Physical Resistance (2★ 300 / 3★ 326.47 / 4★ 352.94 / 5★ 370.59 / 6★ 397.06 / 7★ 485.29) per Monster Mass, and a 75% chance to Resist a Block Break while at least 1 Monster Mass is active.",
     "Activating Unstoppable above 5 Monster Mass or reaching 20 Mass triggers Frenzy, making all hits Guaranteed Critical Hits while Monster Mass expires every 2 seconds and Debuffs cannot be Purified (15-second cooldown after Mass hits 0).",

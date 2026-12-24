@@ -8,7 +8,7 @@
     "#Recruit"
   ],
   "immunities": [
-    "Symbioid Mutation Passive can grant indefinite +X Physical Resistance Symbiosis Passive (max 3)"
+    "Symbioid Mutation Passive can grant indefinite Physical Resistance Symbiosis Passive (max 3)"
   ],
   "utility": [
     "Shocking Surge — Grants 7s +20% Prowess Passive (max 3) on activation; final hit has 33% chance to inflict a 1.80s Stun Passive.",

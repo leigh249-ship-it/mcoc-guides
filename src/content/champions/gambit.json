@@ -8,7 +8,7 @@
     "#Size: M"
   ],
   "immunities": [
-    "Flak Jacket gives incoming Bleeds -150% potency (ignores 100% Bleed damage while active), +X Armor Rating, and Critical Resistance vs Non-Contact Physical Attacks (tiers: 1133.33-1833.33)",
+    "Flak Jacket gives incoming Bleeds -150% potency (ignores 100% Bleed damage while active), +1133.33 to 1833.33 (2★ to 7★) Armor Rating, plus the same again as Armor Rating and Critical Resistance vs Non-Contact Physical Attacks",
     "Medium, Heavy, SP1, and SP2 cut enemy Passive Degeneration and Direct Damage by 100% for 0.2s"
   ],
   "utility": [

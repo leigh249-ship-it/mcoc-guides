@@ -15,7 +15,7 @@
   "utility": [
     "Bleeding Fracture: 70% chance to inflict Armor Break (-X Armor Rating (2★ 915.38 / 3★ 996.15 / 4★ 1076.92 / 5★ 1130.77 / 6★ 1211.54 / 7★ 1480.77), removes 1 Armor Up) for 14 seconds (all Specials pause Prowess & gain Prowess-scaled bonuses: 1+ +50% AA, 3+ +50% duration, 6+ +50% potency, 9+ -80% Opponent Power).",
     "Bloody Shrapnel: 70% chance to inflict Bleed (or Degeneration vs #Metal) dealing X Direct Damage (2★ 207.6 / 3★ 549.6 / 4★ 1377.6 / 5★ 2761.2 / 6★ 4712.4 / 7★ 11967.6) over 6 seconds; 70% chance for an additional Bleed/Degen if Opponent has Armor Break.",
-    "Cold-Blooded Fusion: 70% chance to gain a Cruelty Buff (+X Crit Damage) for 40 seconds; while active, existing Prowess Buffs remain paused."
+    "Cold-Blooded Fusion: 70% chance to gain a Cruelty Buff (+323.81 to 523.81 (2★ to 7★) Critical Damage) for 40 seconds; while active, existing Prowess Buffs remain paused."
   ],
   "awakening": {
     "summary": "Evolve But Remember (Passive): Bleed and Armor Break Debuffs gain up to +48.3–80.81% (+40–66.65% on 2–4★) duration based on Prowess Special damage bonus (max at +150% Prowess); knocking out an Opponent grants an additional Persistent Charge."

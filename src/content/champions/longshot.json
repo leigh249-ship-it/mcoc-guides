@@ -11,7 +11,7 @@
   "immunities": [],
   "utility": [
     "Final Cut: Consumes 2 Good Karma; cannot Miss or be Auto-Blocked; with Pure of Heart active, first hit inflicts 7 Instant Bleeds (X Direct Damage (2★ 69.2 / 3★ 183.2 / 4★ 459.2 / 5★ 920.4 / 6★ 1570.8 / 7★ 3989.2) each, scaling with Crit Damage multiplier).",
-    "Workers' Compensation: Final hit inflicts Incinerate (X Energy Damage over 12s, removing Perfect Block & -50% Block Proficiency) and Fate Seal while active, removing all Buffs & Bad Karma to deal Passive Incinerates (X Energy Damage over 1s each, max 10, scaling with Crit Damage Rating); with Pure of Heart active, triggers on activation paused until attack ends.",
+    "Workers' Compensation: Final hit inflicts Incinerate (25.95 to 1495.95 (2★ to 7★) Energy Damage over 12s, removing Perfect Block & -50% Block Proficiency) and Fate Seal while active, removing all Buffs & Bad Karma to deal Passive Incinerates (155.7 to 8975.7 (2★ to 7★) Energy Damage over 1s each, max 10, scaling with Crit Damage Rating); with Pure of Heart active, triggers on activation paused until attack ends.",
     "Comedy of Errors: Stuns Opponent for 3.5 seconds; with Pure of Heart active, gains up to +X Attack Rating (2★ 173 / 3★ 458 / 4★ 1148 / 5★ 2301 / 6★ 3927 / 7★ 9973) based on Good Karma."
   ],
   "awakening": {

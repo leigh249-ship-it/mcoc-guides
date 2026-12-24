@@ -10,12 +10,12 @@
     "An enhanced immune system provides full Immunity to Poison"
   ],
   "utility": [
-    "Abilities: Always Active: An enhanced immune system provides full Immunity to Poison. Every 6 seconds, this Champion gains an indefinite X Physical Resistance Passive. Once 4 of these are active, one is lost every 6 seconds instead. Once 0 are active, they start gaining them again. Light Attacks: 20% to inflict a Physical Vulnerability Debuff reducing Physical Resistance by X for 9 seconds.",
+    "Abilities: Always Active: An enhanced immune system provides full Immunity to Poison. Every 6 seconds, this Champion gains an indefinite Physical Resistance Passive. Once 4 of these are active, one is lost every 6 seconds instead. Once 0 are active, they start gaining them again. Light Attacks: 20% to inflict a Physical Vulnerability Debuff reducing Physical Resistance for 9 seconds.",
     "Special 1 (Stomp): When they puts their foot down, everyone listens.",
     "Special 2 (Shorten the Odds): With a stomp of their foot, and a slap of their hands, send two boulders slamming into their Opponent's head at high speed."
   ],
   "awakening": {
-    "summary": "Toxic Aura - Always Active: Toxic fumes in the air sicken the Opponent. Whenever they fill a Bar of Power, 50 - 75.02% chance to be inflicted with an indefinite Poison Debuff, dealing X Direct Damage every 0.5 seconds."
+    "summary": "Toxic Aura - Always Active: Toxic fumes in the air sicken the Opponent. Whenever they fill a Bar of Power, 50 - 75.02% chance to be inflicted with an indefinite Poison Debuff, dealing Direct Damage every 0.5 seconds."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Science Henchemony (Deadpooloid) — All Champions: +90 Physical Resistance. || Incoming: Cosmic Henchemony (Deadpooloid) — All Champions: +4% base Attack Rating. | Mutant Henchemony (Deadpooloid) — All Champions: +7% Special Attack Damage. | Mystic Henchemony (Deadpooloid) — All Champions: +90 Energy Resistance. | Skill Henchemony (Deadpooloid) — All Champions: +90 Critical Rating. | Tech Henchemony (Deadpooloid) — All Champions: +90 Armor.",

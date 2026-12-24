@@ -9,8 +9,8 @@
   "immunities": [],
   "utility": [
     "Abilities: 58% change to Purify incoming Weakness, Fatigue, Exhaustion, Armor Break, Bleed, Poison Debuffs after 1.5 seconds.",
-    "Special 1 (Blast Barrage): Firing their wrist-mounted minigun, bombard the opponent with over 250 rounds in less than 2 seconds. 40% chance on each hit to inflict a permanent Bleed Debuff, dealing X direct damage every 0.5 seconds.",
-    "Special 2 (Shuriken Jutsu): A master of ninjitsu, let fly two deadly shuriken, striking with blinding speed and precision. The final two hits each inflict a permanent Bleed Debuff, dealing X Direct Damage every 0.5 seconds."
+    "Special 1 (Blast Barrage): Firing their wrist-mounted minigun, bombard the opponent with over 250 rounds in less than 2 seconds. 40% chance on each hit to inflict a permanent Bleed Debuff, dealing Direct Damage every 0.5 seconds.",
+    "Special 2 (Shuriken Jutsu): A master of ninjitsu, let fly two deadly shuriken, striking with blinding speed and precision. The final two hits each inflict a permanent Bleed Debuff, dealing Direct Damage every 0.5 seconds."
   ],
   "awakening": {
     "summary": "Final Push - When Attacked: When death looms close, training kicks in and grants a 35 - 99.17% chance to activate a final push, Passively Regenerating all health, then becoming inflicted with Degeneration, dealing 2442 damage over 11 seconds. Only triggers once per fight."

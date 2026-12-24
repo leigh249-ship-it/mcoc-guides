@@ -9,7 +9,7 @@
   ],
   "immunities": [],
   "utility": [
-    "Abilities: Always Active: Generates 3.33% of a Bar of Power every 0.5 seconds. On Opponent Buff Activation: 20% Potency Fury, Precision, Cruelty, Armor Up, and Physical Resistance. Regeneration grants X Health. All Buffs last 10 seconds. 80% chance to Nullify the Opponent's Fury, Armor Up, Regeneration, Cruelty, Precision or Physical Resistance Buffs. When one of those Buffs is Nullified, gain the same Buff with the listed Potency and Duration.",
+    "Abilities: Always Active: Generates 3.33% of a Bar of Power every 0.5 seconds. On Opponent Buff Activation: 20% Potency Fury, Precision, Cruelty, Armor Up, and Physical Resistance. Regeneration grants Health. All Buffs last 10 seconds. 80% chance to Nullify the Opponent's Fury, Armor Up, Regeneration, Cruelty, Precision or Physical Resistance Buffs. When one of those Buffs is Nullified, gain the same Buff with the listed Potency and Duration.",
     "Special 1 (Fracture): Expands their magnetic grasp deep under the arena, impaling their Opponent with metal from below.",
     "Special 2 (Faltinian Triplicate): Orchestrate three Flames of the Faltines in a fiery symphony."
   ],
