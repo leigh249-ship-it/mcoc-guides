@@ -13,15 +13,39 @@ const classes = ['Cosmic', 'Mutant', 'Mystic', 'Science', 'Skill', 'Tech'] as co
 const champions = (await getCollection('champions'))
   .filter((c) => c.data.bestRelic)
   .sort((a, b) => a.data.name.localeCompare(b.data.name));
-const picking = (match: RegExp) => champions.filter((c) => match.test(c.data.bestRelic ?? ''));
 const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const anchor = (s: string) => `bc-${s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/-$/, '')}`;
 
-// The lookahead stops "Hulk" matching Hulkbuster or Hulkling.
-const casts = battlecasts.map((b) => ({ ...b, id: anchor(b.name), wanted: picking(new RegExp(`\\b${escape(b.name)}(?![a-z])`)) }));
+// Picks taken from a third-party chart carry relicSourceUrl and read "A, B or C battlecast; or D statcast".
+const chartUrl = champions.find((c) => c.data.relicSourceUrl)?.data.relicSourceUrl;
+const chartNames = (text: string, kind: 'battlecast' | 'statcast') =>
+  text
+    .split(';')
+    .filter((part) => part.toLowerCase().includes(kind))
+    .flatMap((part) => part.replace(/^\s*or\s+/, '').replace(/\s*(battlecast|statcast)/gi, '').split(/,\s*| or /));
+
+const picks = champions.map((champ) => {
+  const text = champ.data.bestRelic ?? '';
+  if (champ.data.relicSourceUrl) {
+    return {
+      champ,
+      // The chart calls the Hulk Battlecast "Red Hulk".
+      battle: chartNames(text, 'battlecast').map((n) => (n === 'Red Hulk' ? 'Hulk' : n)),
+      stat: chartNames(text, 'statcast').map((n) => statcastPicks.find((s) => s.match.test(`${n} statcast`))?.label ?? n),
+    };
+  }
+  return {
+    champ,
+    // The lookahead stops "Hulk" matching Hulkbuster or Hulkling.
+    battle: battlecasts.filter((b) => new RegExp(`\\b${escape(b.name)}(?![a-z])`).test(text)).map((b) => b.name),
+    stat: statcastPicks.filter((s) => s.match.test(text)).map((s) => s.label),
+  };
+});
+
+const casts = battlecasts.map((b) => ({ ...b, id: anchor(b.name), wanted: picks.filter((p) => p.battle.includes(b.name)).map((p) => p.champ) }));
 const demand = [
   ...casts.map((b) => ({ label: `${b.name} Battlecast`, count: b.wanted.length, href: `#${b.id}` })),
-  ...statcastPicks.map((s) => ({ label: `${s.label} Statcast`, count: picking(s.match).length, href: '#statcasts' })),
+  ...[...new Set(picks.flatMap((p) => p.stat))].map((label) => ({ label: `${label} Statcast`, count: picks.filter((p) => p.stat.includes(label)).length, href: '#statcasts' })),
 ]
   .filter((r) => r.count > 1)
   .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label));
@@ -56,6 +80,7 @@ const link = 'text-blue-400 hover:text-blue-300';
     { label: 'Wiki: Relics', href: `${wiki}Relics` },
     { label: 'Wiki: Radiance', href: `${wiki}Radiance` },
     { label: 'Wiki: Ghost Rider', href: `${wiki}Ghost_Rider` },
+    ...(chartUrl ? [{ label: 'MCOC Guide Blog: relic chart (champion picks)', href: chartUrl }] : []),
   ]}
 >
   <nav class="flex flex-wrap gap-2 text-sm" aria-label="Jump to section">
@@ -84,7 +109,7 @@ const link = 'text-blue-400 hover:text-blue-300';
   <section id="priority" class="scroll-mt-24">
     <h2 class="gi-h2">What to prioritise</h2>
     <ul class="gi-list gi-card">
-      <li>Start with the relics your best champions ask for. The table counts how many champion guides on this site name each one.</li>
+      <li>Start with the relics your best champions ask for. The table counts how many champion guides on this site name each one, including picks taken from <a href={chartUrl} class={link} rel="noopener">MCOC Guide Blog's relic chart</a>.</li>
       <li>Some kits are built around one relic: Bastion gets more Disintegration damage from the Sentinel Battlecast (+10%, doubled against Mutants).</li>
       <li>For Prestige your best 30 relics count, so rank and awaken widely once your favourites are done.</li>
       <li>Put a Statcast where its stat matters. Most boosted stats have diminishing returns, so they do the most on a champion whose stat is low to begin with, or who scales damage off it.</li>
@@ -215,6 +240,7 @@ const link = 'text-blue-400 hover:text-blue-300';
 
   <section id="by-champion" class="scroll-mt-24">
     <h2 class="gi-h2">Best relic by champion ({champions.length})</h2>
+    {chartUrl && <p class="gi-p mb-3">† Recommendation from <a href={chartUrl} class={link} rel="noopener">MCOC Guide Blog's relic chart</a>.</p>}
     <input id="relic-search" type="search" placeholder="Filter by champion or relic..." aria-label="Filter champions" class="w-full rounded-lg bg-zinc-900 border border-zinc-800 px-4 py-2.5 text-sm text-zinc-100 placeholder-zinc-500 focus:outline-none focus:border-blue-500 mb-3" />
     <div class="gi-scroll">
       <table class="gi-table">
@@ -224,7 +250,7 @@ const link = 'text-blue-400 hover:text-blue-300';
             <tr data-pick>
               <td class="font-medium"><a href={`/champions/${c.id}/`} class={link}>{c.data.name}</a></td>
               <td>{c.data.class}</td>
-              <td>{c.data.bestRelic}</td>
+              <td>{c.data.bestRelic}{c.data.relicSourceUrl && ' †'}</td>
             </tr>
           ))}
         </tbody>
