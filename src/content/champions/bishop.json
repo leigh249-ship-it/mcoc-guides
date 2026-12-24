@@ -38,5 +38,7 @@
     "long": "Carry Power and Prowess between fights, and hold Block to turn spare Prowess into Regeneration."
   },
   "defenseTips": "Use a Tech champion (he gains no Prowess from their hits) or control his Power so he cannot throw Specials.",
-  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-bishop/"
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-bishop/",
+  "bestRelic": "Mister Sinister or Storm battlecast; or Domino statcast",
+  "relicSourceUrl": "https://www.mcocguideblog.com/2025/02/mcoc-relic-guide.html"
 }

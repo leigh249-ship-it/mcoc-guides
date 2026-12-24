@@ -31,5 +31,7 @@
     "short": "Use SP2 to Stun and drain the Opponent's Power.",
     "long": "Hold Power for Armor, then cycle SP2 for Power control and SP3 for Heal Block."
   },
-  "defenseTips": "Bring a champion who does not need much Power, and Armor Break him."
+  "defenseTips": "Bring a champion who does not need much Power, and Armor Break him.",
+  "bestRelic": "Green Goblin or Vision battlecast",
+  "relicSourceUrl": "https://www.mcocguideblog.com/2025/02/mcoc-relic-guide.html"
 }

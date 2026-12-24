@@ -33,5 +33,7 @@
     "long": "Stack Bleeds with SP3 at high Critical Rating."
   },
   "defenseTips": "Bleed immunity shuts down most of his damage.",
-  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-hawkeye/"
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-hawkeye/",
+  "bestRelic": "Black Panther or Valkyrie battlecast",
+  "relicSourceUrl": "https://www.mcocguideblog.com/2025/02/mcoc-relic-guide.html"
 }

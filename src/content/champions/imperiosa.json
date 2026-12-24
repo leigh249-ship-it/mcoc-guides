@@ -36,5 +36,7 @@
   "defenseTips": "Back off as they near full Power so the bar drains, but not so long that they drop below 2 bars and gain Fury. When defending, a Synthect Buff that fails or is removed comes back as a Passive.",
   "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-imperiosa/",
   "suicideRating": "Friendly",
-  "suicideNotes": "Bleed immune, so Double Edge is free, and they can use Willpower fully."
+  "suicideNotes": "Bleed immune, so Double Edge is free, and they can use Willpower fully.",
+  "bestRelic": "Thor battlecast; or Terrax statcast",
+  "relicSourceUrl": "https://www.mcocguideblog.com/2025/02/mcoc-relic-guide.html"
 }

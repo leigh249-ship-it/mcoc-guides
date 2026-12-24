@@ -79,7 +79,7 @@ const utility = champ.utility.filter((u) => !u.startsWith(HOW));
       )}
       {champ.bestRelic && (
         <div>
-          <span class="text-zinc-400 block">Best Relic</span>
+          <span class="text-zinc-400 block">{champ.relicSourceUrl ? 'Recommended Relics' : 'Best Relic'}</span>
           <strong>{champ.bestRelic}</strong>
         </div>
       )}
@@ -193,6 +193,9 @@ const utility = champ.utility.filter((u) => !u.startsWith(HOW));
       <p class="text-xs text-zinc-500">Source: <a href={champ.sourceUrl} class="underline hover:text-zinc-300" rel="noopener">{champ.sourceUrl.includes('playcontestofchampions.com') ? 'Kabam Champion Spotlight' : 'MCOC Wiki'}</a></p>
     )}
 
+    {champ.relicSourceUrl && (
+      <p class="text-xs text-zinc-500">Relics: <a href={champ.relicSourceUrl} class="underline hover:text-zinc-300" rel="noopener">MCOC Guide Blog</a></p>
+    )}
     {champ.updateSourceUrl && (
       <p class="text-xs text-zinc-500">Also from: <a href={champ.updateSourceUrl} class="underline hover:text-zinc-300" rel="noopener">Kabam Champion Spotlight</a></p>
     )}

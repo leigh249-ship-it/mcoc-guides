@@ -76,6 +76,8 @@ const champions = defineCollection({
       summary: z.string(),
     }),
     bestRelic: z.string().optional(),
+    // Set when bestRelic comes from a third-party chart; shown as a credit on the page.
+    relicSourceUrl: z.string().optional(),
     rotations: z
       .object({
         short: z.string(),

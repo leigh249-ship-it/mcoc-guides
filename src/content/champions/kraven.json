@@ -34,5 +34,7 @@
     "short": "Use SP1 to set a Trap and push the Opponent into it.",
     "long": "While they are Rooted, dash in, use SP2 to re-trigger the Trap and save SP3 for the Root."
   },
-  "defenseTips": "Stay off his Trap, which Roots you and slows your Power gain. Use Bleed immunity, and do not lean on non-damaging Debuffs: each one shortens the next."
+  "defenseTips": "Stay off his Trap, which Roots you and slows your Power gain. Use Bleed immunity, and do not lean on non-damaging Debuffs: each one shortens the next.",
+  "bestRelic": "Black Widow or Valkyrie battlecast",
+  "relicSourceUrl": "https://www.mcocguideblog.com/2025/02/mcoc-relic-guide.html"
 }

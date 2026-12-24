@@ -37,5 +37,7 @@
     "long": "Stack Poisons to 20 and reapply them with SP2; use SP3 once for the Ingredient bonuses."
   },
   "defenseTips": "Poison immunity and high Energy Resistance shut down most of his damage.",
-  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-diablo/"
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-diablo/",
+  "bestRelic": "Juggernaut battlecast",
+  "relicSourceUrl": "https://www.mcocguideblog.com/2025/02/mcoc-relic-guide.html"
 }

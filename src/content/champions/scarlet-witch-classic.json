@@ -32,5 +32,7 @@
     "long": "Keep Critical Rate high and use SP3 to strip all Buffs."
   },
   "defenseTips": "Avoid Buff-reliant champions and use Critical Resistance.",
-  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-scarlet-witch-classic/"
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-scarlet-witch-classic/",
+  "bestRelic": "Scarlet Witch battlecast; or The Destroyer statcast",
+  "relicSourceUrl": "https://www.mcocguideblog.com/2025/02/mcoc-relic-guide.html"
 }

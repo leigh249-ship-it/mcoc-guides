@@ -33,5 +33,7 @@
     "long": "Build to 10 Hydration for Incinerate immunity, using SP3 for 5 stacks and a long Bleed."
   },
   "defenseTips": "Use Passive Stuns: Stun Debuffs are Purified into Concussions that empower him.",
-  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-attuma/"
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-attuma/",
+  "bestRelic": "Black Panther battlecast; or Moondragon or Punisher statcast",
+  "relicSourceUrl": "https://www.mcocguideblog.com/2025/02/mcoc-relic-guide.html"
 }

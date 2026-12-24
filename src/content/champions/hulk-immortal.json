@@ -39,5 +39,7 @@
     "long": "Store self-damage as Gamma Radiation and use Immortality at 15% or more to heal it."
   },
   "defenseTips": "Use damage over time, which gives no Gamma Radiation, or cut his Defensive Ability Accuracy.",
-  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-hulk-immortal/"
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-hulk-immortal/",
+  "bestRelic": "Red Hulk battlecast",
+  "relicSourceUrl": "https://www.mcocguideblog.com/2025/02/mcoc-relic-guide.html"
 }

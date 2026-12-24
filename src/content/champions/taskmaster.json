@@ -40,5 +40,7 @@
     "long": "Stack effects with Exploits, then use SP1 to Bleed and SP2 to Armor Break."
   },
   "defenseTips": "Do not rely on Debuffs.",
-  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-taskmaster/"
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-taskmaster/",
+  "bestRelic": "Black Panther or Black Widow battlecast",
+  "relicSourceUrl": "https://www.mcocguideblog.com/2025/02/mcoc-relic-guide.html"
 }

@@ -36,5 +36,7 @@
     "short": "Build Fury with hits, then use SP1.",
     "long": "Gain Fury with SP2 and use SP3 for Shocks and a Stun."
   },
-  "defenseTips": "Use Shock immunity; awakened, she replaces Nullified Fury with a Passive."
+  "defenseTips": "Use Shock immunity; awakened, she replaces Nullified Fury with a Passive.",
+  "bestRelic": "Ant-Man battlecast",
+  "relicSourceUrl": "https://www.mcocguideblog.com/2025/02/mcoc-relic-guide.html"
 }
