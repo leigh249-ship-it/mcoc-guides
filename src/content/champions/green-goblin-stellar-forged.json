@@ -11,6 +11,11 @@
   ],
   "immunities": [],
   "utility": [
+    "How to play: put as many different Debuffs on the Opponent as you can; each one raises his Attack.",
+    "Always Active: Fractured Power Bar; Dexterity pauses the Opponent's Debuffs instead of giving Precision.",
+    "As a Defender: starts with four 12% Protections and can apply Debuffs through Block; Guaranteed Critical Hits and Intercepts strip the Protections faster.",
+    "As an Attacker: a +462 Fury for each unique Debuff on the Opponent.",
+    "Basic Attacks: Lights pause his Debuffs, Mediums Exhaust (max 2), Heavies Halt and Incinerate.",
     "Special 1 (Withering Contagion): All matter rots when exposed to time and a barrage of concentrated radiation only speeds up that process. For each unique Debuff on the Opponent, the first five hits each deal a burst of 385 Physical Damage. This damage can be dealt through Block. The final hit inflicts a 50% Wither Debuff for 10 seconds. Max stacks: 2.",
     "Special 2 (Sublimation Through Conflagration): Solid matter can transition directly into gas and the Goblin wants to know if enough heat can induce phenomenon in his enemy. For each unique Debuff on the Opponent, the first hit inflicts a 2887.5 Incinerate Debuff for 10 seconds. Max stacks: 10. The final hit refreshes all personal Debuffs.",
     "Special 3 (Bombarded by Science): Whether through decomposition, physical destruction, or good old fashioned entropy all things come to an end. Inflict a personal Wither, Exhaustion, Halt, and Incinerate Debuff, then pause all personal Debuffs for 10 seconds."

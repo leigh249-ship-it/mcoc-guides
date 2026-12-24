@@ -14,6 +14,11 @@
     "Gains Resistance Up Passive (2077.78 to 3361.11 by tier) for 2s after enemy Specials if opponent has 3+ Debuffs"
   ],
   "utility": [
+    "How to play: build Investigation to 10 by baiting Power gain and applying Debuffs, then punish their Specials.",
+    "Always Active: 425 to 687.5 (2★ to 7★) Physical and Energy Resistance.",
+    "Investigation (max 10): from enemy Power Bars and non-Stun Debuffs. Each makes a Special more likely and cuts their Power and Regeneration.",
+    "When they launch a Special: Weakness per Investigation; with 3+ Debuffs, Resistance Up (2077.78 to 3361.11 (2★ to 7★)), 5+ Unstoppable, 10+ Unblockable.",
+    "Heavy Attack: pauses the Debuffs from Special 1.",
     "Special 1 (A Lesson in Improvisation): Last hit throws a random object (works on Block): Box (4s Stun), Garbage Can (9s Crush), Fire Hydrant (9s 40% Suppression), Pallet (13s Physical Vulnerability), Tire (9s Rupture), Propane Tank (9s Incinerate), Pizza (9s Regen), or Kitchen Sink (all effects at 50% potency).",
     "Special 2 (Hail of Haymakers): On activation, grants a 10s Fury Passive (142.1 to 8213.1 by tier) plus 1 extra Fury per unique SP1 object thrown in the fight (max 5; paused during Specials).",
     "Special 3 (Throwing Punches): Inflicts a 5s Stun Debuff and grants an indefinite non-stacking Indestructible Charge (consumed when struck, except by SP3, for a 2s Indestructible Passive)."

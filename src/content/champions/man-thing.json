@@ -14,6 +14,11 @@
     "Prevents Critical Hits from dealing bonus Damage"
   ],
   "utility": [
+    "How to play: keep Agitation up, Nullify Buffs into Toxic Pustules, then pop them with a Heavy.",
+    "Always Active: immune to Armor Break, Shatter and Bleed; takes no bonus Critical damage.",
+    "Agitation (max 100): from being hit and hitting Buffed Opponents, adding up to 132.8 to 7665.6 (2★ to 7★) Attack and raising Nullify chance.",
+    "Toxic Pustules: Nullified Buffs become them; popping one Poisons (153.55 to 8863.35 (2★ to 7★)) and Armor Breaks (188.89 to 305.56 (2★ to 7★)).",
+    "Charging a Heavy: Unstoppable for 1s.",
     "Special 1 (Armed and Dangerous): On activation and each contact hit (2 hits), 100% chance to place 15s Toxic Pustule Buff on opponent (total 3 Pustules).",
     "Special 2 (Toxic Burst): On activation places 15s Toxic Pustule Buff; 100% chance to Nullify up to 2 Buffs per hit (3 hits = up to 6 Nullifies; Nullified Pustules burst into Poison and Armor Break).",
     "Special 3 (Evil's Bane): 100% chance for 30s Fury Buff (+X Attack based on Agitation: 132.8 - 7665.6), 20s Poison Debuff (244.85 - 14133.45 damage, -30% Regen), and places 2 Toxic Pustule Buffs for 15s (plus 1 on activation)."

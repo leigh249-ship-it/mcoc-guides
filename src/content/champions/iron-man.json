@@ -15,6 +15,11 @@
     "Personal Armor Ups increase Critical Resistance by +8.54 to +70.51 (by tier), cannot be removed by Nullify or Stagger, and their Ability Accuracy can only be modified by Cosmic Champions"
   ],
   "utility": [
+    "How to play: build 12 Armor Ups to start the Arc Reactor, then stay above 12 while you attack.",
+    "Always Active: can Block Mutants' Unblockable Specials.",
+    "Armor Ups (max 20): from the start, every 5 combo and by chance; each gives 323.81 to 523.81 (2★ to 7★) Armor, can't be Nullified, and protects from Coldsnap, Frostbite and Incinerate. Specials and Well-Timed Blocks of Specials pause them.",
+    "Arc Reactor: 158 to 9093 (2★ to 7★) Attack, more per Armor Up over 12, until its 100 Charges run out.",
+    "1-Star version: 11% chance when attacked to gain an Armor Up of +1955.56.",
     "Special 1 (Uni-Beam): Each hit inflicts an Armor Break Debuff, removing one Armor Up and reducing Armor Rating by X (728.57 / 792.86 / 857.14 / 900 / 964.29 / 1178.57) for 20s. Gains 1 Armor Up Buff per Prowess Invalidated during this Special. Arc Reactor: Grants no Power to Opponent.",
     "Special 2 (Smart Missiles): On activation, gains 5 Armor Up Buffs. Activating Arc Reactor during this Special grants 15 Reactor Charges for each Armor Up above 12 stacks.",
     "Special 3 (Micro Missiles Barrage): Gains 7 Armor Up Buffs and refreshes all existing Armor Ups. Inflicts an Incinerate Passive dealing X Energy Damage (474 / 1254 / 3141 / 6294 / 10740 / 27279) over 20s; while active, striking Opponent or their Block pauses all personal and synergy Incinerates for 0.5s."

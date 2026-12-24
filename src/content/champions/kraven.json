@@ -13,6 +13,11 @@
     "Endurance Passive: Each non-damaging Debuff received reduces future non-damaging Debuff duration by 10% (max 8 stacks)"
   ],
   "utility": [
+    "How to play: lay a Trap with Special 1 and push the Opponent into it, then attack with dashes while they are Rooted.",
+    "Heavy Attack: Disorient for 16s.",
+    "Critical Hits: Bleed for 41.76 to 2417.04 (2★ to 7★) Direct Damage over 8s.",
+    "Trap: 130.5 to 7553.25 (2★ to 7★) burst and a 5s Root; while Rooted their Combat Power Rate drops and his dashes are Unstoppable, with 1133.33 to 1833.33 (2★ to 7★) Critical Rating.",
+    "Suppression: trapped Opponents keep less Power gain for the next few fights (not those with Class Advantage).",
     "Special 1 (Hunter Fury): Sets a Trap at opponent's location (arms in 5s; immediate at Kraven's location as Defender). If already Rooted, increases Crit Damage by 147.83 to 239.13 by tier. Pauses Bleeds and grants 20s True Accuracy Buff.",
     "Special 2 (Dirty Tricks): Grants 20s Precision Buff (+875.76 to +1416.67 Crit Rating, max 5). First hit is Unblockable and inflicts 3s Poison (174 to 10071 Direct Damage, -30% healing). Refreshes Bleeds if Rooted; pushing into Trap retriggers Trap.",
     "Special 3 (The Way of the Hunter): Grants Cruelty Buff (+188.89 to +305.56 Crit Damage) until knocked down. If Rooted, opponent gains no Power during SP3 and Cruelty potency doubles; otherwise springs any placed Trap."

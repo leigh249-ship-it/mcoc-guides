@@ -8,6 +8,11 @@
   ],
   "immunities": [],
   "utility": [
+    "How to play: strike with the bat to build 10 Ignition Charges and set it alight, then pile on Incinerates.",
+    "Bat hits (Lights 1 to 3, first Medium, Heavy): 566.67 to 916.67 (2★ to 7★) Block Penetration.",
+    "Ignition Charges: from Critical Hits, Blocks and hitting Incinerated foes; Criticals burst 17.7% to 1021.7% (2★ to 7★) extra Energy Damage per Charge.",
+    "Ignited (20s): 1133.33 to 1833.33 (2★ to 7★) Block Penetration, Power from Blocked hits, and Incinerate of 119.48 to 6896.48 (2★ to 7★) over 5s.",
+    "Incinerate on an immune target: an instant 119.48 to 6896.48 (2★ to 7★) burst instead.",
     "Special 1 (Fuel for the Fire): 100% chance to inflict 12s Disorient Debuff (-50% Defensive Ability Accuracy & Block Proficiency; +200% duration if Opponent has no Incinerate). 100% chance to refresh all active Incinerates. Machete hits have 100% chance to inflict 20s Bleed Debuff (132.75 / 351.75 / 882 / 1768.5 / 3017.25 / 7662.75 Direct Damage).",
     "Special 2 (Sawed off Thunder): +X Attack Rating if Blocked (2367.55 / 6273.34 / 15730.18 / 31540.61 / 53811.65 / 136662.6). +X Block Penetration if Ignited (1133.33 / 1233.33 / 1333.33 / 1400 / 1500 / 1833.33). If striking into a Block, avoids incoming attacks for 1s (100% Miss chance).",
     "Special 3 (Special Sauce): Incinerates enemy for X Energy Damage over 5s (531 / 1407 / 3528 / 7074 / 12069 / 30651), removing Perfect Block Chance and reducing Block Proficiency by 50% while active."

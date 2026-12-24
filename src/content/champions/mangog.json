@@ -13,6 +13,11 @@
     "Enraged SP1: Energy Protection Buff grants full immunity to Shock, Incinerate, Coldsnap, and Frostbite for 15s (paused while Enraged)"
   ],
   "utility": [
+    "How to play: build 10 Hatred, then fire a Special to become Enraged. Charge Heavies whenever it is safe.",
+    "Always Active: immune to Armor Break and Bleed; slower Combat Power Rate but gains Power passively below 2 Bars.",
+    "Hatred (max 10): from 5-hit combos and Nullifies; each adds 188.89 to 305.56 (2★ to 7★) Energy Resistance, 54.39 to 87.98 (2★ to 7★) Armor and 48.97 to 79.22 (2★ to 7★) Critical Rating.",
+    "Enraged: Unstoppable, takes half damage, Specials 1 and 2 are Unblockable.",
+    "Heavy Attack: up to 980 to 56705 (2★ to 7★) Energy Damage by charge time; spends 2 Hatred to Armor Break when not Enraged.",
     "Special 1 (Flurry of Hate): On activation +2 Hatred (bypasses cooldown). 2nd and final hits inflict 14s Stagger Debuff. If Enraged, gains 15s Energy Protection Buff (Shock, Incinerate, Coldsnap, Frostbite immunity; paused while Enraged).",
     "Special 2 (Energy Cannon): Each hit deals burst of X Energy Damage (88.2 - 5103.45). First hit Steals opponent's Power above nearest Full Bar (all Power if <1 Bar) and Mangog gains 100% of Power stolen. If Enraged, final hit inflicts 3s Stun (removed if struck).",
     "Special 3 (Unstoppable Rage And Malice): Nullifies up to 10 Buffs; gains 5s Regeneration Buff (+66.18 - 3831.43 Base Health, +extra per Buff Nullified). If Enraged, inflicts 2s Stun Debuff."

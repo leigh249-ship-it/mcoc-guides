@@ -14,6 +14,10 @@
     "-65% incoming Poison damage (Poison Resistance)"
   ],
   "utility": [
+    "How to play: avoid being struck to keep Focus Charges, then spend them with Heavies, ideally on an opening so they cost nothing.",
+    "Always Active: 507.79 to 672.08 (2★ to 6★) Physical Resistance, 147.83 to 195.65 (2★ to 6★) Block Proficiency against Basic Attacks, shorter Debuffs and weaker Poison.",
+    "Focus (max 3, one every 12s): 1 gives 2077.78 to 2750 (2★ to 6★) Critical Rating, 2 lets hits Crit through Block, 3 adds Bleed bursts.",
+    "Heavy Attack: Fragility for 20s (425 to 562.5 (2★ to 6★) Critical Damage against Fragile foes); free on an Intercept or punish.",
     "Special 1 (Distortion & Focus): 100% chance for 15s True Strike Passive (paused 3s on knockdown; Karnak keeps gaining Focus if struck while active).",
     "Special 2 (The Three Worlds): 100% chance for 30s Passive Fury (+88.5 / 234.5 / 588 / 1179 / 2011.5 Attack; paused 5s on knockdown).",
     "Special 3 (Blind Time): 100% chance for 30s Disorient Debuff (-50% Block Proficiency, -80% Defensive Ability Accuracy)."

@@ -6,7 +6,8 @@
     "#Defensive: Guard",
     "#Villain",
     "#Flying",
-    "#Metal", "#Size: S",
+    "#Metal",
+    "#Size: S",
     "#Dimensional Being"
   ],
   "immunities": [
@@ -14,6 +15,10 @@
     "Cosmic opponents suffer -100% Inexorable Ability Accuracy"
   ],
   "utility": [
+    "How to play: interrupt and punish to place Misery, and weaken the Opponent's Buffs to make them hurt.",
+    "Always Active: Scythe hits on openings place a Misery Buff on the Opponent; time slows for a Hindered Defender's openings.",
+    "Weakened Buffs on them: Degeneration of up to 5070 to 293310 (2★ to 7★) Direct Damage.",
+    "Force Field: starts at 20% of Max Health; charging a Heavy turns Power into more. As an Attacker it blocks Bleed and Rupture.",
     "Special 1 (Negative Energy Beam): Beam hits restore +5% starting Force Field integrity (+2% per Buff on opponent up to 15; Power Gain Buffs count as 3).",
     "Special 2 (Pit to Otherplace): Spawns goblin pit that Hinders opponents inside; while in pit, Misery, Hinder, and Fear pause, Madelyne's Parry Stun expires 100% faster (paused while charging Heavy), and she gains 100% Inexorable Passive (Special Inexorable during Cosmic Specials).",
     "Special 3 (From Limbo With Love): 60s cooldown; Power Steals all full Bars of Power (gains 50% stolen); after 10s, opponent gains a 15s Power Gain Buff (50% Bar) per Bar stolen."

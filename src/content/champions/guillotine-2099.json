@@ -13,6 +13,12 @@
     "Advanced Robotics grants full Bleed and Poison immunity"
   ],
   "utility": [
+    "How to play: build a long combo past 100 and spend Digi-Souls before the fight on the function you want.",
+    "Always Active: immune to Bleed and Poison. Once per fight below 15% Health she repairs using Digi-Souls.",
+    "Digi-Souls: start with 2, spent pre-fight on Huntress (guaranteed Crits), Stability (heal) or Assault (Power Burn); held ones give defense and Armor.",
+    "Non-critical Basic hits can Degenerate (47.75 to 2762 (2★ to 7★) over 3s). Heavy Attacks grant Combo Shields.",
+    "Combo: Attack rises with each hit to 100, then her sword adds Energy bursts (3.82 to 220.96 (2★ to 7★) per extra hit).",
+    "When hit by Light or Medium: 15% chance of Digi-Cloak, making attacks Miss.",
     "Special 1 (Soul Slash): Final hit drains 20% enemy current Power per Digi-Soul (40% per Digi-Soul if attack does not make contact).",
     "Special 2 (LFM 99 Soulsplitter): On activation, 100% chance to inflict a 12s Spectre Debuff (-120% Regeneration Rate).",
     "Special 3 (Soul Digitizer): KOs opponent at or below 5% Max Health (damage cannot be prevented/reduced); if SP3 KOs opponent, starts next fight at 100 Combo Meter."

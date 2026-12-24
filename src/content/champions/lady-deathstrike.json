@@ -16,6 +16,12 @@
     "While Nanobots Regenerator is active, immune to Armor Break and Rupture Debuffs"
   ],
   "utility": [
+    "How to play: don't lose her Armor Ups. They carry her Rupture damage and regeneration against Specials.",
+    "Always Active: Bleed and Poison are 90% weaker; nail attacks Rupture based on Armor Rating.",
+    "Ferocity: charged by Ruptures and being hit; gives 91.5 to 5279.5 (2★ to 7★) Attack and Unblockable Specials. Avoid blocking to keep it up.",
+    "Armor: a self-restoring Armor Up (242.86 to 392.86 (2★ to 7★)) plus more every 25 combo.",
+    "Specials 1 and 2 against her: she regenerates 90% of the damage.",
+    "Second Medium: Heal Block for 6s.",
     "Special 1 (Precise Butchery): On activation, inflicts Torment Debuff for duration of Special (damaging Debuffs last +6s) and pauses all Ruptures during Special. Ferocity: +X Attack Rating (91.5 / 242.5 / 608 / 1218.5 / 2079 / 5279.5) and Torment lasts +8s.",
     "Special 2 (Savage Assault): Gains 25 Ferocity Charges. Ferocity: Regains and pauses Ferocity with +6s duration (re-pauses if no attack blocked for 3s).",
     "Special 3 (Relentless Strikes): Gains non-stacking Relentless Passive (+35% Ferocity Attack Rating bonuses and allows Ruptures through Block) for 30s, paused while Ferocity is active."

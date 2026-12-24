@@ -7,8 +7,14 @@
     "#Flying",
     "#Size: M"
   ],
-  "immunities": ["Instantly regenerates 40% of damage taken from opponents' Special Attacks (+10% per Special, up to 3 times)"],
+  "immunities": [
+    "Instantly regenerates 40% of damage taken from opponents' Special Attacks (+10% per Special, up to 3 times)"
+  ],
   "utility": [
+    "How to play: bait Specials in Redwing's Defensive Instinct, attack in Aggressive Instinct, and fire a Special at 10 Velocity to get both.",
+    "Always Active: instantly heals 40% of damage from enemy Specials (rising with use), not from Critical Hits. Fourth Light Debilitates (max 2).",
+    "Redwing: swaps Instinct on a second Medium or after an enemy Special, lowering Physical Resistance. Defensive gives Block Proficiency and Slows enemy Special users; Aggressive adds Trauma (max 25) to Slowed Opponents.",
+    "Velocity (max 10): from non-damaging Debuffs and enemy Specials; at max, a Special combines both Instincts for 20s.",
     "Special 1 (Lift Off): [Defensive Instinct]: First hit inflicts non-stacking 20% Special Weakness Debuff for 16s. [Aggressive Instinct]: First hit grants non-stacking +X Fury Passive (72.8 / 193.2 / 484 / 970 / 1655.2 / 4203.6) for 20s and 1 Velocity Charge.",
     "Special 2 (Swift Kicks): [Defensive Instinct]: Pause all non-Damaging Debuffs other than Stun on Opponent during attack and for 6s after. [Aggressive Instinct]: Each hit inflicts a personal Trauma Debuff.",
     "Special 3 (Take to the Skies): Gain 5 Velocity Charges. Inflict 2% Special Weakness Debuff for 20s (while active, Trauma Debuffs also grant Velocity Charges)."

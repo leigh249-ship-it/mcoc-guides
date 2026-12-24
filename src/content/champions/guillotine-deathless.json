@@ -10,6 +10,9 @@
   ],
   "immunities": [],
   "utility": [
+    "How to play: feed her blade: the more Health you take, the more Souls and Critical Damage she keeps.",
+    "Souls: starts with 4 (69.59 to 85.05 (6★ to 7★) Critical Damage Rating each), one expires every 10s, and every 5% of the Opponent's Health removed earns another.",
+    "Unblocked Critical Hits: Degeneration of 6112.26 to 15521.73 (6★ to 7★) Direct Damage over 6s.",
     "Special 1 (La Force d'Ancêtres): Guided by the wisdom of those that came before, Guillotine strikes down her foe with a mighty cleaving blow. Dev Notes: Guillotine’s original kit didn’t have any abilities for Special Attack 1.",
     "Special 2 (Coup de Massue): Thrusting her bestowed blade into the earth, Guillotine strikes her opponent, then delivers a heavy overhead slash. The final hit inflicts a 200% Spectre Debuff for 10 seconds, then consumes 2 Souls.",
     "Special 3 (Coup de Grâce): Even a killing blow may be an act of mercy. La Fleur du Mal deals 2% of the Opponent’s Max Health in Direct Damage per Soul. After this attack, 50% of Guillotine’s Souls are consumed, rounded down."

@@ -12,6 +12,11 @@
     "Always Active: Immune to Bleed, Power Drain, and Power Burn effects"
   ],
   "utility": [
+    "How to play: keep at least one Fury alive so Malice stays up; long fights favour him.",
+    "Always Active: immune to Bleed, Power Drain and Power Burn.",
+    "Furies (854.7 to 2170.5 (6★ to 7★) Attack): spent to clear Debuffs, earning Ignition.",
+    "Malice: starts with 3 Furies and grows stronger over 100s; after it ends, 12s to recharge from contact and enemy evasion.",
+    "Heavy Attacks: 284.9 to 723.5 (6★ to 7★) Energy Damage (double on Incinerated foes) and pause Incinerate and Armor Break.",
     "Special 1 (Incendiary Intensity): Each hit inflicts 15s Armor Break Debuff (306.82 [6-Star] / 375 [7-Star], reduces Energy Resistance by 8%, max 10). Malice: spend 1 Fury Buff to make Armor Break indefinite.",
     "Special 2 (Infernal Bombardment): Each breath hit deals burst Energy Damage (2849 [6-Star] / 7235 [7-Star]; doubled vs #Hero Tech). Final hit inflicts 10s Incinerate Debuff (5698 [6-Star] / 14470 [7-Star], max 2; consumes Ignition Buffs for +30% potency each). Malice: spend 1 Fury Buff to double Incinerate duration.",
     "Special 3 (Savagery Unleashed): Gain Regeneration Buff recovering X Health (6814 [6-Star] / 17307.5 [7-Star]) over 3s (paused while Heal Blocked). Malice: spend 1 Fury Buff to increase duration by 50%."

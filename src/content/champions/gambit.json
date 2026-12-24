@@ -12,6 +12,11 @@
     "Medium, Heavy, SP1, and SP2 cut enemy Passive Degeneration and Direct Damage by 100% for 0.2s"
   ],
   "utility": [
+    "How to play: hold Block to charge Kinetic Charges, then charge a Heavy to turn them into Prowess before a Special.",
+    "Kinetic Charges (max 10): gained while Blocking, turned into 16s Prowess Buffs (30% Special damage each) by charging a Heavy.",
+    "Stuns: each cuts the Opponent's Regeneration and Combat Power Rate by 40%; Specials pause them.",
+    "Medium, Heavy and Specials 1 and 2 briefly ignore Degeneration and Direct Damage.",
+    "Flak Jacket: 1133.33 to 1833.33 (2★ to 7★) Armor Rating and Bleed protection until he takes 1152.5 to 74726 (2★ to 7★) damage (Tech hits count double).",
     "Special 1 (Cardshark): 85% chance for 2.5s Stun Debuff (all Specials gain +20% Ability Accuracy vs enemies without Armor Up; Stuns pause during Specials).",
     "Special 2 (Bayou Beatdown): 85% chance for 13s Concussion Debuff (-85% Ability Accuracy, affected by Class).",
     "Special 3 (Royal Flush): 85% chance to inflict up to two 5s Stun Debuffs."

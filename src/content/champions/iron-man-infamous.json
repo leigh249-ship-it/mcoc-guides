@@ -15,6 +15,12 @@
     "Passively Unstoppable and Stun Immune vs last hit of incoming SP1, SP2, and Heavy Attacks"
   ],
   "utility": [
+    "How to play: Shock the Opponent, then consume the Shocks with a charged Heavy to power the Aura of Iron.",
+    "Always Active: Critical Hits become instant Shocks, and Prowess on the Opponent turns into Energy Vulnerability.",
+    "Armor Up: 1133.33 to 1833.33 (2★ to 7★) Armor with immunity to Shock and Incinerate; returns after 12s if lost.",
+    "Mediums: non-contact Shocks of 19 to 1095 (2★ to 7★) Energy Damage.",
+    "Charged Heavy: swaps Shocks for a Stun; the final hit adds Cowardice.",
+    "Aura of Iron: Specials become Unblockable, his Shocks turn into Power Burn, and he resists the last hit of enemy Specials and Heavies.",
     "Special 1 (Zero-Point Barrage): Enters Aura of Iron for 8s on activation (replaces personal Shocks with instant Energy Power Burn); if already active, passively Special Locks opponent for remaining Aura duration.",
     "Special 2 (Aerial Uni-Bombardment): After first hit, gains +X Attack (2★ 47.5 / 3★ 125.75 / 4★ 315.25 / 5★ 631.75 / 6★ 1077.75 / 7★ 2737.5) per filled enemy Power bar; each beam hit inflicts 5s Shock (replaced by instant Energy Power Burn during Aura of Iron).",
     "Special 3 (Wrath of von Doom): Enters Aura of Iron for 24s (cannot end early) and gains +X Critical Rating (2★ 1700 / 3★ 1850 / 4★ 2000 / 5★ 2100 / 6★ 2250 / 7★ 2750) per filled enemy Power bar until Aura expires."

@@ -8,8 +8,17 @@
     "#10 Year Challenge",
     "#Marvel Cinematic Universe"
   ],
-  "immunities": ["Immune to Heal Block","Willpower Mastery is removed; each rank instead grants an indefinite Vicious Buff (+25% Damage over Time potency)","Shadow Magic Buffs grant a Regeneration Buff when Gorr suffers the matching damaging Debuff"],
+  "immunities": [
+    "Immune to Heal Block",
+    "Willpower Mastery is removed; each rank instead grants an indefinite Vicious Buff (+25% Damage over Time potency)",
+    "Shadow Magic Buffs grant a Regeneration Buff when Gorr suffers the matching damaging Debuff"
+  ],
   "utility": [
+    "How to play: cycle Shadow Magic with fourth Lights and stack damaging Debuffs with second Mediums. Good into #God and #Elder.",
+    "Always Active: immune to Heal Block; replaces Willpower with Vicious Buffs; beating a #God or #Elder earns a lasting Heresy (max 3).",
+    "Shadow Magic (30s): Viscera Bleeds (73.6 to 4498 (2★ to 7★)), Venom Poisons (55.2 to 3373.5 (2★ to 7★)), Volt Shocks (92 to 5622.5 (2★ to 7★)), over 18s. Against immunity he applies Degeneration instead (16.56 to 1012.05 (2★ to 7★)), much higher vs Tech.",
+    "When struck: a Regeneration of 16% missing Health, stronger with Heresy.",
+    "Heavy Attack: once per fight with 20+ damaging Debuffs on them, fills his Power.",
     "Special 1 (Slicing Darkness): Pauses Shadow Magic Buffs for 6s after SP1; as Defender, activates all Shadow Magic Buffs on activation.",
     "Special 2 (Grasping at Shadows): Gains a 20s Fury Buff on activation plus 1 extra Fury per unique damaging Debuff on enemy (Fury Buffs refresh on any Special activation).",
     "Special 3 (Godbomb): Gains +X Attack during SP3 per damaging Debuff on enemy (+100% per unique damaging Debuff, +100% vs #Gods, #Elders, and per Heresy stack; partial tiers: 311.4, 531.36, 1349.4 / 519, 885.6, 2249)."

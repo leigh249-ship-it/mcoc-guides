@@ -14,6 +14,12 @@
     "Regeneration Rate cannot be decreased or increased by outside sources"
   ],
   "utility": [
+    "How to play: chain Medium hits and Specials to stack Rage. Self-damage is stored as Gamma Radiation and comes back later.",
+    "Always Active: immune to Poison, Regeneration Rate can't be changed, and Attack rises with lost Health (up to 185 to 10657 (2★ to 7★)).",
+    "Rage (max 25): from Mediums and Special hits, lost after 2s without one. Each adds a 27.75 to 1598.55 (2★ to 7★) burst and hurts him for 32.17 to 1862.87 (2★ to 7★).",
+    "Gamma Radiation: stored from damage taken, especially while Degenerated or self-inflicted.",
+    "Immortality: with 15%+ Radiation a knockout is prevented for 8s (50s cooldown), then he heals the stored amount.",
+    "Heavy Attacks: first hit doubles Rage.",
     "Special 1 (Rampage): Last hit has 60% chance to inflict a 1.75s Stun Debuff (first hit applies a RAGE stack).",
     "Special 2 (Shoulder Bash): First and last hits apply a RAGE stack. Last hit has 100% chance to inflict a 3s Stun Debuff. Inflicts a 15s Suppression Debuff per RAGE stack (-5% Combat Power Rate each, max 14 stacks).",
     "Special 3 (Devil Incarnate): Adds a flat 15% strength to Gamma Radiation. Inflicts a 25% Petrify Debuff for 20s."

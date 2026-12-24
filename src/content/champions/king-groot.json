@@ -11,6 +11,11 @@
     "Always Active: Immunity to Bleed, Power Drain, and Power Burn effects"
   ],
   "utility": [
+    "How to play: keep at least one Fury alive so Malice stays up; long fights favour him.",
+    "Always Active: immune to Bleed, Power Drain and Power Burn.",
+    "Furies (37.5 to 854.7 (2★ to 6★) Attack, 13s): one is spent to Purify each Debuff.",
+    "Malice: starts with 3 Furies, growing stronger over 100s; when it ends it recharges for 13s.",
+    "Heavy Attacks: pause Poison and Armor Break, longer by spending a Fury.",
     "Special 1 (Floral Ferocity): Inflicts up to 3 Armor Break Debuffs (100% chance each, max 10 stacks), removing 1 Armor Up Buff and reducing Armor Rating by X (231.82 - 306.82) for 15s, plus -10% future Armor Up Buff Potency. Malice: Spend 1 Fury Buff to make Armor Break indefinite.",
     "Special 2 (Internal Toxicity): Each hit deals X direct damage (87.5 - 1994.3; tripled vs #Robot). 100% chance to inflict Poison Debuff (-30% healing, X direct damage [250 - 5698] over 10s). Malice: Spend 1 Fury Buff to increase Poison duration by +100%.",
     "Special 3 (Savagery Unleashed): 100% chance to gain Regeneration Buff recovering X Health (298.9 - 6814) over 3s (paused while Heal Blocked). Malice: Spend 1 Fury Buff to increase Buff duration by 50%."

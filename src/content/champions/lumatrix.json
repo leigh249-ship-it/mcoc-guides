@@ -12,6 +12,11 @@
     "Stun Immune while Invisible or performing Special Attack 1"
   ],
   "utility": [
+    "How to play: charge a Heavy to feint into an Evade, turn Invisible, and punish with Cunning stacked.",
+    "Always Active: Fractured Power Bar; immune to Bleed and Rupture.",
+    "Cunning (max 8): from Specials with Power left over and from Evades; at max every hit is a Guaranteed Critical.",
+    "Heavy charge: an Evade Charge that dodges Basic Attacks and Stuns when used.",
+    "Invisibility: 3s after an Evade, with Stun Immunity; 20s cooldown unless ended with a Heavy knockdown.",
     "Special 1 (Dimensional Cloak): On activation, gain 1 Cunning. Just before final hit, activate Invisibility (if already Invisible, also gain Unblockable Passive for 2s).",
     "Special 2 (Spiral Bolt): On activation, gain 3 Cunning (as Defender, also gain Evade Charge paused until SP2 ends). First landed hit grants +X Fury Passive (2800.5 [6-Star] / 7113 [7-Star]) for 20s (+1 additional Fury if Unblockable, max 2).",
     "Special 3 (Refracted Beam Cannon): On activation, gain 7 Cunning, activate Invisibility, and pause it for 10s (will not be removed by Heavy knockdown or Opponent Specials while paused)."

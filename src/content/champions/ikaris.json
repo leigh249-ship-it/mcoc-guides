@@ -12,6 +12,11 @@
     "Reduces Poison damage by 20%"
   ],
   "utility": [
+    "How to play: build Energize with Light Attacks, then keep Incinerate stacks going and pause them with a Heavy.",
+    "Always Active: Basic Attacks deal Energy Damage; immune to Incinerate and Shock, less Poison damage.",
+    "When struck by a Medium: Power Detonation on the Opponent, removed if they launch a Special (10s cooldown).",
+    "Energize (max 10): from Light hits, +70% Combat Power Rate while held. At 7+, losing Power bursts 22.32 to 508.08 (2★ to 6★) Energy Damage per stack.",
+    "Incinerate: 16.74 to 381.06 (2★ to 6★) Energy Damage over 22s, added by Heavy Attacks, which also pause them for 8s.",
     "Special 1 (Meteor Strike): Inflicts 3 Incinerates per hit; final hit removes and reapplies all Incinerates at full duration; at 10 Energize Buffs gains 30s Protection Buff (5% max health damage cap per hit excl. SP3), otherwise gains 30s Armor Up Buff.",
     "Special 2 (Disintegration Beams): Doubles active Incinerates (or applies 10 if none); at 10 Energize Buffs gains 8s Unblockable Buff, otherwise gains 30s Physical Resistance Buff.",
     "Special 3 (Eternal Destruction): True Damage; +X Attack Rating (2★ 22.32 / 3★ 59.28 / 4★ 148.56 / 5★ 297.84 / 6★ 508.08) per unique Buff on Ikaris and per Incinerate on opponent, then consumes all but 10 Incinerates."

@@ -11,6 +11,9 @@
   ],
   "immunities": [],
   "utility": [
+    "How to play: keep any Debuff on the Opponent to switch off their defensive abilities.",
+    "While the Opponent has a Debuff: 85% less Defensive Ability Accuracy.",
+    "Below 15% Health: every hit on the Opponent is a Guaranteed Critical.",
     "Special 1 (Shuriken Jutsu): Guaranteed Crits vs bleeding targets; 75% chance to inflict Bleed dealing X Direct Damage (237.9 / 669.5 / 1675.7 / 3168.1 / 5730.4) over 7s. If Bleed fails due to Immunity, inflicts 9s Armor Break (-X Armor: 1133.33 / 1233.33 / 1333.33 / 1400 / 1500).",
     "Special 2 (Sai Assault): 85% chance to inflict Bleed dealing X Direct Damage (256.2 / 721 / 1804.6 / 3411.8 / 6171.2) over 7s. If Bleed fails due to Immunity, inflicts 9s Armor Break (-X Armor: 1133.33 / 1233.33 / 1333.33 / 1400 / 1500).",
     "Special 3 (Strikes of the Shinobi): 100% chance to inflict Bleed dealing X Direct Damage (484.95 / 1364.75 / 3415.85 / 6458.05 / 11681.2) over 3s. If Bleed fails due to Immunity, inflicts 9s Armor Break (-X Armor: 1133.33 / 1233.33 / 1333.33 / 1400 / 1500)."
