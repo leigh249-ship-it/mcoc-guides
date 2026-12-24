@@ -1,0 +1,93 @@
+---
+import GameInfoPage from '../../components/GameInfoPage.astro';
+import { titleGroups } from '../../data/titles';
+
+const wiki = 'https://marvel-contestofchampions.fandom.com/wiki/';
+
+const milestones = [
+  { name: 'Challenger', need: 'Act 1.1', alt: '', unlocks: 'Better objective crystals and Sigil' },
+  { name: 'Contender', need: 'Act 2.1', alt: '', unlocks: 'Contender difficulty, better daily, free and objective crystals, Premium Hero discount' },
+  { name: 'Proven', need: 'Act 3.2', alt: '', unlocks: 'Proven difficulty, cheaper potions, better daily and free crystals, Premium Hero discount' },
+  { name: 'Conqueror', need: 'Act 4.4', alt: '5× 5-star at Rank 3', unlocks: 'Conqueror difficulty, better daily and free crystals, Premium Hero discount' },
+  { name: 'The Uncollected', need: 'Act 5.2', alt: '5× 6-star at Rank 2', unlocks: 'Uncollected difficulty, Grandmaster calendar and crystal, relics, Uncollected relic, arena and golden crystals' },
+  { name: 'Cavalier', need: 'Act 6.1', alt: '5× 6-star at Rank 3', unlocks: 'Cavalier difficulty and crystal, Grandmaster calendar upgrade and discount, cheaper potions' },
+  { name: 'Thronebreaker', need: 'Act 6.4, or 1× 6-star at Rank 3', alt: '5× 6-star at Rank 4', unlocks: 'Thronebreaker difficulty, calendar and relic crystal, Cavalier crystal discount' },
+  { name: 'Paragon', need: 'Act 7.4, or 3× 6-star at Rank 4', alt: '5× 7-star at Rank 2', unlocks: 'Paragon difficulty, calendar and crystal' },
+  { name: 'Valiant', need: 'Act 8.3 and 2× 7-star at Rank 3', alt: '', unlocks: 'Valiant calendar, better daily and free crystals' },
+  { name: 'Elder', need: 'Act 9.4 and 3× 7-star at Rank 5', alt: '', unlocks: 'Elder calendar, better daily and free crystals' },
+];
+
+const total = titleGroups.reduce((n, g) => n + g.titles.length, 0);
+---
+
+<GameInfoPage
+  title="Titles & Progression"
+  description="MCOC story milestones from Challenger to Elder, their requirements and unlocks, and how every summoner title was earned."
+  intro="Progression titles are permanent account upgrades. Other titles are cosmetic, shown on your profile and picked in the Title Selector."
+  sources={[
+    { label: 'Wiki: Story Milestones', href: `${wiki}Story_Milestones` },
+    { label: 'Wiki: Titles', href: `${wiki}Titles` },
+  ]}
+  maxWidth="max-w-6xl"
+>
+  <section id="milestones">
+    <h2 class="gi-h2">Story milestones</h2>
+    <p class="gi-p mb-3">"Act 6.4" means Act 6, Chapter 4 completed. Either column gets you the milestone.</p>
+    <div class="gi-scroll">
+      <table class="gi-table">
+        <thead><tr><th>Title</th><th>Requirement</th><th>Or</th><th>Unlocks</th></tr></thead>
+        <tbody>
+          {milestones.map((m) => <tr><td class="font-medium whitespace-nowrap">{m.name}</td><td>{m.need}</td><td>{m.alt}</td><td>{m.unlocks}</td></tr>)}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="titles" class="scroll-mt-24">
+    <h2 class="gi-h2">All other titles ({total})</h2>
+    <p class="gi-p mb-3">Rarity runs Common, Uncommon, Rare, Epic. Legend, Creator, Kabam, Mythic, Veteran and Bastion titles also put a badge under your profile picture. Many titles came from past events and can't be earned now.</p>
+    <input id="title-search" type="search" placeholder="Filter by title, rarity or how it was earned..." aria-label="Filter titles" class="w-full rounded-lg bg-zinc-900 border border-zinc-800 px-4 py-2.5 text-sm text-zinc-100 placeholder-zinc-500 focus:outline-none focus:border-blue-500" />
+    <div class="space-y-2 mt-4">
+      {titleGroups.map((g) => (
+        <details id={g.id} data-title-group class="rounded-xl bg-zinc-900/70 border border-zinc-800 scroll-mt-24">
+          <summary class="cursor-pointer px-4 py-3 font-semibold text-zinc-100">{g.title} <span class="text-xs font-normal text-zinc-500">{g.titles.length}</span></summary>
+          <div class="px-4 pb-4">
+            {g.note && <p class="gi-p mb-3">{g.note}</p>}
+            <div class="gi-scroll">
+              <table class="gi-table">
+                <thead><tr><th>Title</th><th>Rarity</th><th>Earned by</th></tr></thead>
+                <tbody>
+                  {g.titles.map((t) => (
+                    <tr data-title={`${t.name} ${t.rarity} ${t.how}`.toLowerCase()}><td class="font-medium">{t.name}</td><td>{t.rarity}</td><td>{t.how}</td></tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </details>
+      ))}
+    </div>
+    <p id="title-empty" class="hidden text-center py-8 text-sm text-zinc-400">No titles match.</p>
+  </section>
+
+  <script is:inline>
+    (function () {
+      var input = document.getElementById('title-search');
+      input.addEventListener('input', function () {
+        var q = input.value.trim().toLowerCase(), any = false;
+        document.querySelectorAll('[data-title-group]').forEach(function (group) {
+          var shown = 0;
+          group.querySelectorAll('[data-title]').forEach(function (row) {
+            var hit = !q || row.getAttribute('data-title').indexOf(q) > -1;
+            row.hidden = !hit;
+            if (hit) shown++;
+          });
+          group.hidden = !shown;
+          group.open = !!q && shown > 0;
+          if (shown) any = true;
+        });
+        document.getElementById('title-empty').classList.toggle('hidden', any);
+      });
+    })();
+  </script>
+</GameInfoPage>

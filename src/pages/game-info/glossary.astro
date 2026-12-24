@@ -1,0 +1,95 @@
+---
+import { getCollection } from 'astro:content';
+import GameInfoPage from '../../components/GameInfoPage.astro';
+import { termGroups } from '../../data/glossaryTerms';
+import { effectGroups } from '../../data/glossaryEffects';
+
+const wiki = 'https://marvel-contestofchampions.fandom.com/wiki/';
+const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+
+const champions = await getCollection('champions');
+const pageFor = new Map(champions.map((c) => [norm(c.data.name), `/champions/${c.id}/`]));
+
+const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const groups = [
+  ...termGroups.map((g) => ({ id: g.id, title: g.title, count: g.terms.length })),
+  ...effectGroups.map((g) => ({ id: g.id, title: g.title, count: g.effects.length })),
+];
+---
+
+<GameInfoPage
+  title="Buff, Debuff & Effect Glossary"
+  description="What every MCOC buff, debuff and ability does, and which champions have each immunity, charge and mode."
+  intro="Numbers such as potency and duration depend on the champion, so check their page for those."
+  sources={[
+    { label: 'Wiki: Beneficial Effects', href: `${wiki}Category:Beneficial_Effects` },
+    { label: 'Wiki: Detrimental Effects', href: `${wiki}Category:Detrimental_Effects` },
+    { label: 'Wiki: Abilities', href: `${wiki}Category:Abilities` },
+  ]}
+  maxWidth="max-w-6xl"
+>
+  <input id="glossary-search" type="search" placeholder="Filter by effect, wording or champion..." aria-label="Filter the glossary" class="w-full rounded-lg bg-zinc-900 border border-zinc-800 px-4 py-2.5 text-sm text-zinc-100 placeholder-zinc-500 focus:outline-none focus:border-blue-500" />
+  <nav class="flex flex-wrap gap-x-4 gap-y-1 text-sm mt-3 mb-2">
+    {groups.map((g) => <a href={`#${g.id}`} class="text-blue-400 hover:text-blue-300">{g.title} ({g.count})</a>)}
+  </nav>
+
+  {termGroups.map((g) => (
+    <section id={g.id} data-group class="scroll-mt-24">
+      <h2 class="gi-h2">{g.title}</h2>
+      <dl class="grid gap-2 md:grid-cols-2">
+        {g.terms.map((t) => (
+          <div id={slug(t.name)} data-entry class="gi-card scroll-mt-24">
+            <dt class="font-semibold text-zinc-100">{t.name}</dt>
+            <dd class="gi-p mt-1">{t.text}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+  ))}
+
+  {effectGroups.map((g) => (
+    <section id={g.id} data-group class="scroll-mt-24">
+      <h2 class="gi-h2">{g.title}</h2>
+      <dl class="grid gap-2 md:grid-cols-2">
+        {g.effects.map((e) => (
+          <div data-entry class="gi-card">
+            <dt class="font-semibold text-zinc-100">{e.name}</dt>
+            <dd class="gi-p mt-1">
+              {e.champions.map((name, i) => {
+                const href = pageFor.get(norm(name));
+                return (
+                  <Fragment>
+                    {i > 0 && ', '}
+                    {href ? <a href={href} class="text-blue-400 hover:text-blue-300">{name}</a> : name}
+                  </Fragment>
+                );
+              })}
+            </dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+  ))}
+
+  <p id="glossary-empty" class="hidden text-center py-8 text-sm text-zinc-400">Nothing matches.</p>
+
+  <script is:inline>
+    (function () {
+      var input = document.getElementById('glossary-search');
+      var entries = Array.prototype.map.call(document.querySelectorAll('[data-entry]'), function (el) {
+        return [el, el.textContent.toLowerCase()];
+      });
+      input.addEventListener('input', function () {
+        var q = input.value.trim().toLowerCase();
+        entries.forEach(function (e) { e[0].hidden = !!q && e[1].indexOf(q) === -1; });
+        var any = false;
+        document.querySelectorAll('[data-group]').forEach(function (group) {
+          var hit = !!group.querySelector('[data-entry]:not([hidden])');
+          group.hidden = !hit;
+          if (hit) any = true;
+        });
+        document.getElementById('glossary-empty').classList.toggle('hidden', any);
+      });
+    })();
+  </script>
+</GameInfoPage>

@@ -1,0 +1,81 @@
+---
+import GameInfoPage from '../../components/GameInfoPage.astro';
+
+const wiki = 'https://marvel-contestofchampions.fandom.com/wiki/';
+const news = 'https://playcontestofchampions.com/news/';
+
+const costs = [
+  { level: 'A1', t2: '', t3: '', cls: '1', champ: '1' },
+  { level: 'A3', t2: '500', t3: '200', cls: '20', champ: '2' },
+  { level: 'A4', t2: '500', t3: '500', cls: '30', champ: '2' },
+];
+---
+
+<GameInfoPage
+  title="Ascension"
+  description="MCOC ascension: Primordial Dust for 4 to 6-star champions, and 7-star Ascension levels, costs, ISO-Burst and sources."
+  intro="Ascension raises a champion's stats beyond the normal rank cap. It works one way for 4 to 6-star champions and another for selected 7-stars."
+  sources={[
+    { label: 'Wiki: Upgrading', href: `${wiki}Upgrading` },
+    { label: 'Kabam: Ascension has arrived', href: `${news}ascension-has-arrived/` },
+    { label: 'Kabam: Ascension power scaling', href: `${news}ascension-power-scaling/` },
+    { label: 'Kabam: Ascension insights', href: `${news}ascension-insights/` },
+    { label: 'Kabam: December 4th livestream summary', href: `${news}december-4th-livestream-summary/` },
+    { label: 'Kabam: Latverian Vaults Banquet', href: `${news}the-latverian-vaults-banquet-details/` },
+    { label: 'Kabam: V41.1 release notes', href: `${news}v41-1-release-notes/` },
+  ]}
+>
+  <section>
+    <h2 class="gi-h2">4, 5 and 6-star</h2>
+    <ul class="gi-list gi-card">
+      <li>Costs <strong>Primordial Dust</strong> and Gold.</li>
+      <li><strong>Tier 1 Dust</strong> ascends 4 and 5-stars. <strong>Tier 2 Dust</strong> ascends 6-stars.</li>
+      <li>Raises Attack, Health and Champion Rating (which can affect Arena scores and matchmaking). It does <strong>not</strong> raise Prestige.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="gi-h2">7-star</h2>
+    <ul class="gi-list gi-card">
+      <li>Only champions that Kabam has enabled for Ascension.</li>
+      <li>Needs <strong>Primordial Dust</strong>, <strong>champion-specific Ascension Tokens</strong> and <strong>class Ascension Tokens</strong>.</li>
+      <li>Each level raises Attack, Health, Prestige and Challenge Rating (unlike 6-star Ascension, which has no CR gain).</li>
+      <li>11 levels are planned. <strong>A4</strong> is the current cap.</li>
+      <li>A1 and A2 together are worth slightly less than one rank: a Rank 5 A0 champion still has a little more Attack and Health than a Rank 4 A2, and a clearly lower CR.</li>
+      <li>Champions that aren't enabled yet keep their ranks when they later become ascendable.</li>
+    </ul>
+    <h3 class="font-semibold text-zinc-100 mt-5 mb-2">Level costs</h3>
+    <div class="gi-scroll">
+      <table class="gi-table">
+        <thead><tr><th>Level</th><th>T2 Dust</th><th>T3 Dust</th><th>Class tokens</th><th>Champion tokens</th></tr></thead>
+        <tbody>
+          {costs.map((c) => <tr><td class="font-medium">{c.level}</td><td>{c.t2}</td><td>{c.t3}</td><td>{c.cls}</td><td>{c.champ}</td></tr>)}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="gi-h2">ISO-Burst</h2>
+    <p class="gi-p gi-card">Ascended 7-stars get a <strong>Might bar</strong>, on attack and defense. It charges over time and raises damage the fuller it is. When full, the champion enters <strong>ISO-Burst</strong> automatically for a bigger boost while the bar drains, then the cycle repeats. Whether it beats an extra rank on damage depends on how you play.</p>
+  </section>
+
+  <section>
+    <h2 class="gi-h2">Who can be ascended and where it comes from</h2>
+    <ul class="gi-list gi-card">
+      <li><strong>Base pool</strong>: Empowered Grace and Greater Empowered Crystals. A champion's first pull arrives as a Cluster Drop with its A1 materials, which are used automatically.</li>
+      <li><strong>New champions</strong>: standard releases from Lizard onward (plus Doctor Strange) are ascendable. Pulls from their featured Valiant crystals include A1 materials.</li>
+      <li><strong>Super Duper box</strong>: six champions whose ascension materials come only from this box, opened with shards from 7-star duplicates (more from max-signature Titan Crystal duplicates). No repeats until you have all six.</li>
+      <li>Events, sagas and offers also give tokens and Dust.</li>
+    </ul>
+    <h3 class="font-semibold text-zinc-100 mt-5 mb-2">Launch base pool</h3>
+    <ul class="gi-list gi-card">
+      <li><strong>Cosmic</strong>: Vision (Aarkus), Adam Warlock, Sersi, Nova, Gorr</li>
+      <li><strong>Mutant</strong>: Toad, Bishop, Gentle, Emma Frost, Storm (Pyramid X)</li>
+      <li><strong>Mystic</strong>: Mojo, Sasquatch, The Destroyer, Kindred, Man-Thing</li>
+      <li><strong>Science</strong>: Spider-Punk, High Evolutionary, Mister Negative, Mister Fantastic, Sandman</li>
+      <li><strong>Skill</strong>: Baron Zemo, Korg, Black Panther (Civil War), Patriot, Jabari Panther</li>
+      <li><strong>Tech</strong>: Peni Parker, Howard the Duck, Lady Deathstrike, Iron Man (Infamous), Captain America (Sam Wilson)</li>
+    </ul>
+  </section>
+</GameInfoPage>

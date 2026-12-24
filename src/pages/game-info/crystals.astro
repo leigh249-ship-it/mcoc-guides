@@ -1,0 +1,92 @@
+---
+import GameInfoPage from '../../components/GameInfoPage.astro';
+import { crystalGroups, shardCosts } from '../../data/crystals';
+
+const wiki = 'https://marvel-contestofchampions.fandom.com/wiki/';
+---
+
+<GameInfoPage
+  title="Crystals"
+  description="MCOC crystal drop rates, how to get each crystal and shard costs: champion, relic, rank-up gem, catalyst, daily and resource crystals."
+  intro="Crystals hold champions or resources. You buy them, build them from shards or earn them, and most keep until you open them."
+  sources={[
+    { label: 'Wiki: Crystal', href: `${wiki}Crystal` },
+    { label: 'Wiki: Crystal Shard', href: `${wiki}Crystal_Shard` },
+  ]}
+  maxWidth="max-w-6xl"
+>
+  <input id="crystal-search" type="search" placeholder="Filter by crystal, source or drop (e.g. 7★, Units, Alpha)..." aria-label="Filter crystals" class="w-full rounded-lg bg-zinc-900 border border-zinc-800 px-4 py-2.5 text-sm text-zinc-100 placeholder-zinc-500 focus:outline-none focus:border-blue-500" />
+
+  <nav class="flex flex-wrap gap-2 text-sm" aria-label="Jump to group">
+    {[...crystalGroups, { id: 'shards', title: 'Shard costs' }, { id: 'featured', title: 'Featured and grouped' }].map((g) => (
+      <a href={`#${g.id}`} class="px-3 py-1.5 rounded-lg border border-zinc-800 bg-zinc-900 text-zinc-300 hover:border-blue-500">{g.title}</a>
+    ))}
+  </nav>
+
+  {crystalGroups.map((g) => (
+    <section id={g.id} data-crystal-group class="scroll-mt-24">
+      <h2 class="gi-h2">{g.title}</h2>
+      {g.note && <p class="gi-p mb-3">{g.note}</p>}
+      <div class="gi-scroll">
+        <table class="gi-table">
+          <thead>
+            <tr>
+              <th>Crystal</th>
+              {g.crystals.some((c) => c.get) && <th>How to get it</th>}
+              {g.crystals.some((c) => c.drops) && <th>Drops</th>}
+            </tr>
+          </thead>
+          <tbody>
+            {g.crystals.map((c) => (
+              <tr data-crystal={`${c.name} ${c.get} ${c.drops}`.toLowerCase()}>
+                <td class="font-medium">{c.name}</td>
+                {g.crystals.some((x) => x.get) && <td>{c.get}</td>}
+                {g.crystals.some((x) => x.drops) && <td>{c.drops}</td>}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  ))}
+
+  <p id="crystal-empty" class="hidden text-center py-8 text-sm text-zinc-400">No crystals match.</p>
+
+  <section id="shards" class="scroll-mt-24">
+    <h2 class="gi-h2">Shard costs</h2>
+    <p class="gi-p mb-3">Shards come from quests, arenas, duplicate or sold champions and shard crystals. Some event shards also unlock an event quest. Shard crystals earn fewer alliance event points than regular ones.</p>
+    <div class="gi-scroll">
+      <table class="gi-table">
+        <thead><tr><th>Crystal</th><th>Shards</th></tr></thead>
+        <tbody>{shardCosts.map(([name, cost]) => <tr><td>{name}</td><td class="whitespace-nowrap">{cost}</td></tr>)}</tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="featured" class="scroll-mt-24">
+    <h2 class="gi-h2">Featured and grouped champion crystals</h2>
+    <p class="gi-p gi-card">
+      Featured crystals raise your odds on the current new champions, and grouped crystals limit the pool to a theme or a set of classes. Their line-ups change too often to copy here: see the wiki's <a class="underline" href={`${wiki}List_of_Featured_Champion_Crystals`} rel="noopener">featured</a> and <a class="underline" href={`${wiki}List_of_Grouped_Champion_Crystals`} rel="noopener">grouped</a> crystal lists.
+    </p>
+  </section>
+
+  <script is:inline>
+    (function () {
+      var input = document.getElementById('crystal-search');
+      input.addEventListener('input', function () {
+        var q = input.value.trim().toLowerCase(), any = false;
+        document.querySelectorAll('[data-crystal-group]').forEach(function (group) {
+          var shown = 0;
+          group.querySelectorAll('[data-crystal]').forEach(function (row) {
+            var hit = !q || row.getAttribute('data-crystal').indexOf(q) > -1;
+            row.hidden = !hit;
+            if (hit) shown++;
+          });
+          group.hidden = !shown;
+          if (shown) any = true;
+        });
+        document.getElementById('crystal-empty').classList.toggle('hidden', any);
+      });
+    })();
+  </script>
+</GameInfoPage>

@@ -1,0 +1,52 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  intro: string;
+  /** Pages the facts came from, credited at the foot of the page. */
+  sources: { label: string; href: string }[];
+  maxWidth?: 'max-w-4xl' | 'max-w-6xl';
+}
+
+const { title, description, intro, sources, maxWidth = 'max-w-4xl' } = Astro.props;
+---
+
+<BaseLayout title={title} description={description} maxWidth={maxWidth}>
+  <div class="space-y-8">
+    <header class="border-b border-zinc-800 pb-6">
+      <p class="text-xs uppercase tracking-wider text-blue-400 font-semibold"><a href="/game-info/" class="hover:underline">Game Info</a></p>
+      <h1 class="text-3xl font-bold mt-1">{title}</h1>
+      <p class="text-sm text-zinc-400 mt-2">{intro}</p>
+    </header>
+
+    <slot />
+
+    <footer class="border-t border-zinc-800 pt-4 text-xs text-zinc-500 space-y-1" data-pagefind-ignore>
+      <p>
+        Sources:{' '}
+        {sources.map((s, i) => (
+          <>
+            {i > 0 && ' · '}
+            <a href={s.href} rel="noopener" class="text-zinc-400 hover:text-zinc-200 underline">{s.label}</a>
+          </>
+        ))}
+      </p>
+      <p>Wiki content is available under CC BY-SA. Summaries here are written in our own words.</p>
+    </footer>
+  </div>
+</BaseLayout>
+
+<style is:global>
+  .gi-card { border-radius: 0.75rem; background: rgb(24 24 27 / 0.7); border: 1px solid rgb(39 39 42); padding: 1.25rem; }
+  .gi-h2 { font-size: 1.25rem; font-weight: 700; color: rgb(244 244 245); margin-bottom: 0.75rem; scroll-margin-top: 6rem; }
+  .gi-list { list-style: disc; margin-left: 1.25rem; font-size: 0.875rem; line-height: 1.6; color: rgb(212 212 216); }
+  .gi-list > li + li { margin-top: 0.35rem; }
+  .gi-list strong { color: rgb(244 244 245); }
+  .gi-p { font-size: 0.875rem; line-height: 1.6; color: rgb(212 212 216); }
+  .gi-scroll { overflow-x: auto; border-radius: 0.75rem; border: 1px solid rgb(39 39 42); }
+  .gi-table { width: 100%; font-size: 0.875rem; border-collapse: collapse; }
+  .gi-table th { text-align: left; font-weight: 600; color: rgb(161 161 170); background: rgb(24 24 27); padding: 0.5rem 0.75rem; white-space: nowrap; }
+  .gi-table td { padding: 0.5rem 0.75rem; border-top: 1px solid rgb(39 39 42); color: rgb(212 212 216); vertical-align: top; }
+</style>

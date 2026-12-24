@@ -1,0 +1,90 @@
+---
+import GameInfoPage from '../../components/GameInfoPage.astro';
+
+const wiki = 'https://marvel-contestofchampions.fandom.com/wiki/';
+
+// From the wiki's Upgrading chart. Each entry is [max level at this rank, cost to the next rank].
+// Cost codes are kind + tier + quantity: B = Basic, C = Class, A = Alpha.
+const chart: [number, [number, string?][]][] = [
+  [1, [[10, 'B1x1'], [20]]],
+  [2, [[10, 'B1x2'], [20, 'B1x3 C1x2'], [30]]],
+  [3, [[10, 'B2x3 C1x1'], [20, 'B2x5 C2x1'], [30, 'B3x3 C2x2'], [40]]],
+  [4, [[10, 'B3x4 C2x3'], [20, 'B3x5 C3x1 A1x1'], [30, 'B4x3 C3x2 A1x1'], [40, 'B4x5 C4x3 A1x2'], [50]]],
+  [5, [[25, 'B4x2 C3x3 A1x5'], [35, 'B4x4 C4x3 A1x5 A2x2'], [45, 'B4x6 C4x4 A1x6 A2x4'], [55, 'B5x2 C4x6 A1x6 A2x6'], [65]]],
+  [6, [[25, 'B4x7 C4x7 B5x3 A2x7'], [35, 'B5x4 C4x8 C5x1 A2x8'], [45, 'B6x3 B5x5 C5x2 A3x3'], [55, 'B6x6 C6x3 C5x3 A3x6'], [65]]],
+  [7, [[25, 'B6x7 C6x4 C5x4 A3x7'], [35, 'B6x8 C6x5 C5x5 A3x8 A4x3'], [45, 'B7x3 B6x9 C6x6 A3x9 A4x4'], [55, 'B7x4 C6x7 A4x6 A5x3'], [65, 'B7x6 C7x4 A4x9 A5x4'], [75]]],
+];
+const kinds: Record<string, [string, string]> = {
+  B: ['Basic', 'bg-zinc-800 text-zinc-200 border-zinc-700'],
+  C: ['Class', 'bg-blue-950 text-blue-200 border-blue-900'],
+  A: ['Alpha', 'bg-amber-950 text-amber-200 border-amber-900'],
+};
+const parse = (cost: string) =>
+  cost.split(' ').map((code) => {
+    const [, k, tier, qty] = code.match(/^([BCA])(\d)x(\d+)$/)!;
+    return { label: `${qty}× T${tier} ${kinds[k][0]}`, style: kinds[k][1] };
+  });
+---
+
+<GameInfoPage
+  title="Rank-Up & Catalysts"
+  description="MCOC catalyst costs for every rank from 1-star to 7-star, max levels, rank-up gems, rank down tickets and special catalysts."
+  intro="Level a champion with ISO-8 and Gold to the cap of its rank, then rank up with catalysts and Gold (or a Rank Up Gem)."
+  sources={[
+    { label: 'Wiki: Upgrading', href: `${wiki}Upgrading` },
+    { label: 'Wiki: Catalyst', href: `${wiki}Catalyst` },
+  ]}
+>
+  <nav class="flex flex-wrap gap-2 text-sm" aria-label="Jump to rarity">
+    {chart.map(([star]) => <a href={`#star-${star}`} class="px-3 py-1.5 rounded-lg border border-zinc-800 bg-zinc-900 text-zinc-300 hover:border-blue-500">{star}★</a>)}
+  </nav>
+
+  {chart.map(([star, ranks]) => (
+    <section id={`star-${star}`} class="scroll-mt-24">
+      <h2 class="gi-h2">{star}-Star</h2>
+      <div class="gi-scroll">
+        <table class="gi-table">
+          <thead><tr><th>Rank</th><th>Level cap</th><th>Catalysts to the next rank</th></tr></thead>
+          <tbody>
+            {ranks.map(([level, cost], i) => (
+              <tr>
+                <td class="font-medium whitespace-nowrap">R{i + 1}{cost && ` → R${i + 2}`}</td>
+                <td>{level}</td>
+                <td>
+                  {cost ? (
+                    <div class="flex flex-wrap gap-1.5">
+                      {parse(cost).map((c) => <span class={`px-2 py-0.5 rounded border text-xs whitespace-nowrap ${c.style}`}>{c.label}</span>)}
+                    </div>
+                  ) : (
+                    <span class="text-zinc-500">Highest rank</span>
+                  )}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  ))}
+
+  <section>
+    <h2 class="gi-h2">Catalyst types</h2>
+    <ul class="gi-list gi-card">
+      <li><strong>Basic</strong>: any class. Tiers 1–7.</li>
+      <li><strong>Class</strong> (Cosmic, Mutant, Mystic, Science, Skill, Tech): must match the champion's class. Tiers 1–7.</li>
+      <li><strong>Alpha</strong>: needed from 4-star up. Tiers 1–5.</li>
+      <li><strong>Karnak</strong> is the exception: he needs both Cosmic and Skill class catalysts.</li>
+      <li><strong>Klyntar Katalyst</strong>: only for Summoned Symbioid and Summoned Symbiote, from limited-time events (Blood and Venom: Symbiomancer in 2018, Cosmic Eclipse in 2021).</li>
+      <li><strong>Cygnus Catalyst</strong>: only for Carina (Cosmic), from the Epilogue and its solo objectives.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="gi-h2">Other rank items</h2>
+    <ul class="gi-list gi-card">
+      <li><strong>Rank Up Gem</strong>: ranks up a fully leveled champion without catalysts. Each gem only covers a specific rank. Themed gems also exist, among them Ægon, Arcade Games, Ascendable Champion, Empire of Doom, Founders' War, Glorious Games, Omega, Pump It Up, Romance, Spider-Verse and Tooth and Claw.</li>
+      <li><strong>Rank Down Ticket</strong>: lowers a champion's rank and returns the catalysts spent on it.</li>
+      <li>Units can buy some upgrade resources or speed up progress, depending on the offers running.</li>
+    </ul>
+  </section>
+</GameInfoPage>

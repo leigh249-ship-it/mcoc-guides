@@ -3,6 +3,7 @@ import '../styles/global.css';
 import { storyMenu } from '../data/storyMenu';
 import { specialQuestsMenu } from '../data/specialQuests';
 import { carinaMenu } from '../data/carina';
+import { gameInfoMenu } from '../data/gameInfoMenu';
 
 interface Props {
   title: string;
@@ -23,6 +24,7 @@ const navLinks = [
   { label: 'Champions', href: '/champions' },
   { label: 'Mastery Guide', href: '/mastery-guide' },
   { label: 'Nodes', href: '/nodes' },
+  { label: 'Game Info', href: '/game-info', children: gameInfoMenu },
 ];
 
 const currentPath = Astro.url.pathname;
@@ -178,6 +180,7 @@ const shareImage = new URL('/og-image.png', Astro.site).href;
           <a href="/special-quests/" class="hover:text-zinc-100">Special Quests</a>
           <a href="/carina/" class="hover:text-zinc-100">Carina's Challenges</a>
           <a href="/carina/suicides-guide/" class="hover:text-zinc-100">Suicides Guide</a>
+          <a href="/game-info/" class="hover:text-zinc-100">Game Info</a>
           <a href="https://github.com/leigh249-ship-it/mcoc-guides/issues" rel="noopener" class="hover:text-zinc-100">Report an error</a>
         </nav>
         <p>MCOC Guides — Unofficial community resource. Not affiliated with Kabam.</p>

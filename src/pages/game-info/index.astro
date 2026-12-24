@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { gameInfoPages } from '../../data/gameInfoMenu';
+---
+
+<BaseLayout title="Game Info" description="MCOC reference pages: relics, rank-up materials, ascension and more." maxWidth="max-w-4xl">
+  <div class="space-y-6">
+    <header class="border-b border-zinc-800 pb-6">
+      <h1 class="text-3xl font-bold">Game Info</h1>
+      <p class="text-sm text-zinc-400 mt-2">How the Contest's systems work, what they cost and where they come from.</p>
+    </header>
+    <div class="grid sm:grid-cols-2 gap-4">
+      {gameInfoPages.map((p) => (
+        <a href={`${p.href}/`} class="block rounded-xl bg-zinc-900/70 border border-zinc-800 p-5 hover:border-blue-500/60 transition">
+          <h2 class="font-semibold text-zinc-100">{p.label}</h2>
+          <p class="text-sm text-zinc-400 mt-1">{p.note}</p>
+        </a>
+      ))}
+    </div>
+  </div>
+</BaseLayout>

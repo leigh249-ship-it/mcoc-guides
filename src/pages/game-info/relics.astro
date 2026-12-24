@@ -1,0 +1,118 @@
+---
+import GameInfoPage from '../../components/GameInfoPage.astro';
+
+const wiki = 'https://marvel-contestofchampions.fandom.com/wiki/';
+const news = 'https://playcontestofchampions.com/news/';
+
+// Release groups from the wiki's Relics page.
+const battlecasts = [
+  { date: 'November 2022', names: { Cosmic: ['Thor', 'Venom'], Mutant: ['Storm', 'Wolverine'], Mystic: ['Juggernaut', 'Scarlet Witch'], Science: ['Hulk'], Skill: ['Black Panther', 'Winter Soldier'], Tech: ['Hulkbuster', 'Vision'] } },
+  { date: 'January 2023', names: { Mystic: ['Iron Fist'], Science: ['Captain America (WWII)'], Skill: ['Valkyrie'] } },
+  { date: 'March 2023', names: { Cosmic: ['Ms. Marvel'], Mutant: ['Gambit'], Tech: ['Sentinel'] } },
+  { date: 'May 2023', names: { Cosmic: ['Gamora'], Skill: ['Black Widow'], Tech: ['Green Goblin'] } },
+  { date: 'July 2023', names: { Mutant: ['Mister Sinister'], Mystic: ['Ghost Rider'], Science: ['Spider-Man 2099'] } },
+];
+const classes = ['Cosmic', 'Mutant', 'Mystic', 'Science', 'Skill', 'Tech'] as const;
+const namesFor = (names: Record<string, string[] | undefined>, c: string) => names[c]?.join(', ');
+
+// Statues that Kabam's champion spotlights (or the wiki, for Kushala) name, with the stats they give.
+const statcasts = [
+  { name: 'Bullseye', boosts: 'Critical Rating' },
+  { name: 'Captain America (Infinity War)', boosts: 'Block Proficiency (primary), with a Critical Rating secondary variant' },
+  { name: 'Doctor Doom', boosts: 'Cuts through Energy Resistance' },
+  { name: 'Hulkling', boosts: 'Armor Penetration (Cosmic)' },
+  { name: 'Human Torch', boosts: 'Energy Resistance (primary), with an Energy Penetration secondary variant' },
+  { name: 'Kushala', boosts: 'Energy Resistance' },
+  { name: 'Magneto', boosts: 'Special Damage and Critical Damage Rating, on the Expert Mutant Relic of Ferocity variant' },
+  { name: 'Morbius', boosts: 'Physical Penetration (primary), with an Energy Penetration secondary variant' },
+  { name: 'Spider-Man (Stark Enhanced)', boosts: 'Physical Penetration (primary)' },
+];
+---
+
+<GameInfoPage
+  title="Relics"
+  description="MCOC relics: how Battlecasts and Statcasts work, how to rank and level them, binding costs and the full Battlecast list."
+  intro="A relic binds to a champion of its class, adds a Striker and boosts the champion's abilities or stats. There are two types: Battlecasts (2022) and Statcasts (2025)."
+  sources={[
+    { label: 'Wiki: Relics', href: `${wiki}Relics` },
+    { label: 'Kabam: What are Relics?', href: `${news}what-are-relics/` },
+    { label: 'Kabam: Statcast Relics dev diary', href: `${news}dev-diary-statcast-relics/` },
+    { label: 'Kabam: champion spotlights', href: news },
+    { label: 'Kabam: V57.1 release notes', href: `${news}v57-1-release-notes/` },
+    { label: 'Wiki: Ghost Rider', href: `${wiki}Ghost_Rider` },
+  ]}
+>
+  <section>
+    <h2 class="gi-h2">Rules that apply to every relic</h2>
+    <ul class="gi-list gi-card">
+      <li>A relic only binds to a champion of the <strong>same class</strong>. Any champion of that class gets the Striker.</li>
+      <li>A lower rarity relic works on a higher rarity champion (a 3-star Storm relic on a 6-star Jubilee). A higher rarity relic <strong>cannot</strong> go on a lower rarity champion.</li>
+      <li>Fill the Striker gauge by landing hits, then tap it. The Striker performs a combo you can chain into your own combo or Special.</li>
+      <li>A duplicate awakens the relic, unlocking and raising its <strong>Innate ability</strong>. A higher signature level also means more Prestige.</li>
+      <li><strong>Alloys</strong> and Gold rank a relic up. <strong>Embers</strong> level its slots, with no Gold cost; same-class Embers give bonus experience. A higher rank raises the slot level cap.</li>
+      <li>Your top 5 relics count towards account Prestige whoever they are bound to, for about 10–15% of the total.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="gi-h2">Statcasts</h2>
+    <ul class="gi-list gi-card">
+      <li>Added in version 52.0 (August 2025) at <strong>5, 6 and 7-star</strong> rarity.</li>
+      <li>Each has a large boost to one <strong>primary</strong> stat and a smaller boost to a <strong>secondary</strong> stat.</li>
+      <li>Every rune slot has a single option, so there is nothing to choose between.</li>
+      <li>Rune effects are <strong>active on defense</strong>. Defenders still can't use Strikers.</li>
+      <li>A statue is one class plus one primary stat. The first batch had 2 statues per class, each with 5 secondary variants (60 relics per rarity). Twelve more statues, again with 5 variants each, followed in October 2025.</li>
+      <li>They have their own shards and crystals. Alloys, Embers and relic gems (awakening, innate, rank-up) work on both types.</li>
+      <li>Version 57.1 made Innate and relic level scaling more linear: the maximum is unchanged and lower levels are better than before.</li>
+      <li>Most boosted stats have diminishing returns, so they do the most on a champion whose stat is low to begin with, or who scales damage off it.</li>
+    </ul>
+    <h3 class="font-semibold text-zinc-100 mt-5 mb-2">Statcasts named by Kabam and the wiki</h3>
+    <div class="gi-scroll">
+      <table class="gi-table">
+        <thead><tr><th>Statue</th><th>Boosts</th></tr></thead>
+        <tbody>
+          {statcasts.map((s) => <tr><td class="font-medium">{s.name}</td><td>{s.boosts}</td></tr>)}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="gi-h2">Battlecasts</h2>
+    <ul class="gi-list gi-card">
+      <li>Rarities <strong>3 to 6-star</strong>.</li>
+      <li>Each has a Striker, an Innate ability, <strong>Ability slots</strong> and <strong>Attribute slots</strong>. You inscribe a rune in each slot and can swap between a slot's runes freely.</li>
+      <li>Higher rarities have more or better slots.</li>
+      <li>They only work while attacking.</li>
+      <li>At launch they worked in Arenas, Battlegrounds, Incursions, monthly Event Quests, Side Quests, Realm of Legends and Labyrinth of Legends, and not in Alliance Quest, Alliance War, Back Issues, Abyss of Legends or Story Quests.</li>
+      <li>Kabam has no plans for new Battlecasts.</li>
+    </ul>
+    <div class="gi-scroll mt-4">
+      <table class="gi-table">
+        <thead>
+          <tr><th>Released</th>{classes.map((c) => <th>{c}</th>)}</tr>
+        </thead>
+        <tbody>
+          {battlecasts.map((r) => (
+            <tr>
+              <td class="whitespace-nowrap">{r.date}</td>
+              {classes.map((c) => <td>{namesFor(r.names, c)}</td>)}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="gi-p mt-3">The wiki also has a page for an Ant-Man Battlecast.</p>
+  </section>
+
+  <section>
+    <h2 class="gi-h2">Moving relics between champions</h2>
+    <p class="gi-p mb-3">The first few swaps are free. The price rises with each further swap, counted across all your relics, and falls back to 0 over time.</p>
+    <div class="gi-scroll">
+      <table class="gi-table">
+        <thead><tr><th>Swap</th><th>1–6</th><th>7</th><th>8</th><th>9</th><th>10</th></tr></thead>
+        <tbody><tr><td>Units</td><td>0</td><td>20</td><td>40</td><td>75</td><td>100</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+</GameInfoPage>
