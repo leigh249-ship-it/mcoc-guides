@@ -4590,177 +4590,157 @@
       "pathGuide": {
         "pathName": "The Ordeal (Enhanced Grandmaster's Gauntlet) — All 20 Fights + Nameless Thanos (No Skip Portals)",
         "recommendedTeam": "7-Star Jean Grey (MVP), Nico Minoru (MVP), Medusa, Cassie Lang, Cyclops (or White Magneto / Peni / Shuri)",
-        "globalNotes": "Exact same 21 defenders/nodes as Grandmaster's Gauntlet, tuned massively higher for 7-Stars—NO skip portals allowed. Turn Suicides OFF (Void/Mojo/Terrax punish Recoil).",
+        "globalNotes": "Same 21 defenders and nodes as the Grandmaster's Gauntlet, with far higher stats and no skip portals. Turn Suicides off where the verdict below says so.",
         "pathFights": [
           {
             "fightNumber": 1,
             "defender": "Doctor Doom",
-            "approxHp": "Path 1",
             "primaryChamp": "7-Star Peni Parker / Cassie Lang",
             "backupChamp": "Hulk / Medusa",
-            "notes": "Watch Bubble Shield & Micro-Reflect; Peni or Cassie solos Doom cleanly."
+            "notes": "Hits can be Glanced and reflected; medium champions cannot be Glanced on intercepts or Heavies. Every ten blocks makes his next attack Unblockable. Matchup: Watch Bubble Shield & Micro-Reflect; Peni or Cassie solos Doom cleanly."
           },
           {
             "fightNumber": 2,
             "defender": "Terrax",
-            "approxHp": "Path 1",
             "primaryChamp": "7-Star Nico Minoru (MVP)",
             "backupChamp": "Kushala / Hulkling",
-            "notes": "Nico Minoru with Absorb prefight or Heavy-spam solos Terrax while shrugging Rock Field chip."
+            "notes": "He gains Power quickly, more so when you leave striking distance. Stay close and keep him from stacking to SP3. Matchup: Nico Minoru with Absorb prefight or Heavy-spam solos Terrax while shrugging Rock Field chip."
           },
           {
             "fightNumber": 3,
             "defender": "Vision",
-            "approxHp": "Path 1",
             "primaryChamp": "7-Star Medusa (MVP)",
             "backupChamp": "Cassie Lang / Spider-Woman",
-            "notes": "One Medusa SP1 Armor Shattered turns Ordeal Vision into a Realm of Legends punching bag!"
+            "notes": "He fires SP1, SP2 and SP3 in order. Plan your burst around the lethal SP3. Matchup: One Medusa SP1 Armor Shattered turns Ordeal Vision into a Realm of Legends punching bag!"
           },
           {
             "fightNumber": 4,
             "defender": "M.O.D.O.K.",
-            "approxHp": "Path 1",
             "primaryChamp": "7-Star Jean Grey / Medusa",
             "backupChamp": "Okoye / Hulk",
-            "notes": "Watch Stun Vulnerability + Enhanced SP1; Jean Grey or Medusa bursts right through Auto-Block."
+            "notes": "Parrying stacks Disorient, so parry sparingly. You hit far harder while he is Stunned, and SP1 is your strong Special. Matchup: Watch Stun Vulnerability + Enhanced SP1; Jean Grey or Medusa bursts right through Auto-Block."
           },
           {
             "fightNumber": 5,
             "defender": "Spider-Ham",
-            "approxHp": "Path 1",
             "primaryChamp": "7-Star Jean Grey / Shuri",
             "backupChamp": "Professor X / Cyclops",
-            "notes": "Only hit block when Nonsense > 6 (avoids Evade) and Heavy after SP1 for space; Jean Grey solos at 100% HP."
+            "notes": "Immune to all debuffs, including Stun. Blocks and dodges a lot and both sides gain Power fast. Matchup: Only hit block when Nonsense > 6 (avoids Evade) and Heavy after SP1 for space; Jean Grey solos at 100% HP."
           },
           {
             "fightNumber": 6,
             "defender": "Wolverine (Weapon X)",
-            "approxHp": "Path 2",
             "primaryChamp": "7-Star Jean Grey / Kushala",
             "backupChamp": "Joaquin Torres (Falcon)",
-            "notes": "Jean Grey solos cleanly; Joaquin's anti-Unstoppable + non-regen red damage also excels."
+            "notes": "Longer buffs, stronger regeneration and less damage taken as his health drops. Matchup: Jean Grey solos cleanly; Joaquin's anti-Unstoppable + non-regen red damage also excels."
           },
           {
             "fightNumber": 7,
             "defender": "Thing",
-            "approxHp": "Path 2",
             "primaryChamp": "7-Star Nico Minoru (Incinerate Prefight)",
             "backupChamp": "Hulk / Jean Grey",
-            "notes": "Count Rock Stacks to 15 and bait SP1; Nico with Incinerate prefight solos cleanly."
+            "notes": "Bleed and Poison immunity alternate, his Specials are Unblockable and he swaps Fury and Armor Up. Matchup: Count Rock Stacks to 15 and bait SP1; Nico with Incinerate prefight solos cleanly."
           },
           {
             "fightNumber": 8,
             "defender": "Korg",
-            "approxHp": "Path 2",
             "primaryChamp": "7-Star Jean Grey (MVP)",
             "backupChamp": "White Magneto (Prefight) + Cyclops",
-            "notes": "White Magneto's Passive Stun prefight + Jean Grey trivializes Korg completely!"
+            "notes": "The same basic attack twice in a row is Evaded. Heavy attacks clear the charges that cut your damage. Matchup: White Magneto's Passive Stun prefight + Jean Grey trivializes Korg completely!"
           },
           {
             "fightNumber": 9,
             "defender": "Dragon Man",
-            "approxHp": "Path 2",
             "primaryChamp": "7-Star Cassie Lang / Jean Grey",
             "backupChamp": "Nico Minoru / Medusa",
-            "notes": "Respect Cornered + Power Gain; Cassie's Power Sting/Taunt controls him cleanly."
+            "notes": "Stun immune, and he grows stronger each time he fills a bar. Finish quickly. Matchup: Respect Cornered + Power Gain; Cassie's Power Sting/Taunt controls him cleanly."
           },
           {
             "fightNumber": 10,
             "defender": "Black Panther (Civil War)",
-            "approxHp": "Path 2",
             "primaryChamp": "7-Star Nico Minoru",
             "backupChamp": "Jean Grey / Medusa",
-            "notes": "Wait out BPCW's Cleanse charges before throwing SP2 bursts."
+            "notes": "Armor Up makes him Unblockable and comes with regeneration. Stunning him Stuns you, and he Evades after Specials. Matchup: Wait out BPCW's Cleanse charges before throwing SP2 bursts."
           },
           {
             "fightNumber": 11,
             "defender": "Nightcrawler",
-            "approxHp": "Path 3",
             "primaryChamp": "7-Star Jean Grey",
             "backupChamp": "Cyclops / White Magneto Prefight",
-            "notes": "Only hit Nightcrawler while Stunned (or switch to Swashbuckling); Jean Grey solos easily."
+            "notes": "High Evade and Auto-Block, and each trigger gives him Power. He swaps Precision and Cruelty. Matchup: Only hit Nightcrawler while Stunned (or switch to Swashbuckling); Jean Grey solos easily."
           },
           {
             "fightNumber": 12,
             "defender": "Spider-Gwen",
-            "approxHp": "Path 3",
             "primaryChamp": "7-Star Cyclops / Jean Grey",
             "backupChamp": "Shuri / Spider-Woman",
-            "notes": "Do NOT parry carelessly (punishes stun/evade); Cyclops True Accuracy or Jean Grey clears cleanly."
+            "notes": "Stunning her backfires, damage on a Stunned Gwen is reflected, and each Evade gives her Power. Matchup: Do NOT parry carelessly (punishes stun/evade); Cyclops True Accuracy or Jean Grey clears cleanly."
           },
           {
             "fightNumber": 13,
             "defender": "Domino",
-            "approxHp": "Path 3",
             "primaryChamp": "7-Star Jean Grey (MVP)",
             "backupChamp": "Guardian (Sig 200) / Shuri",
-            "notes": "Jean Grey solos Domino cleanly; Sig 200 Guardian mitigates Critical Failure chip."
+            "notes": "Only Specials deal damage and you gain a bar only when she uses one. Each Stun is shorter than the last. Matchup: Jean Grey solos Domino cleanly; Sig 200 Guardian mitigates Critical Failure chip."
           },
           {
             "fightNumber": 14,
             "defender": "Mojo",
-            "approxHp": "Path 3",
             "primaryChamp": "7-Star Cassie Lang",
             "backupChamp": "Nico Minoru / Jean Grey",
-            "notes": "Cassie's low-buff kit + Power Stings solo Ordeal Mojo without feeding Followers!"
+            "notes": "He completes his prompt every 20 seconds. Standing close builds Stagger; back off to remove it. Matchup: Cassie's low-buff kit + Power Stings solo Ordeal Mojo without feeding Followers!"
           },
           {
             "fightNumber": 15,
-            "defender": "Immortal Abomination",
-            "approxHp": "Path 3",
+            "defender": "Abomination (Immortal)",
             "primaryChamp": "7-Star Nico Minoru (Poison Immunity Prefight)",
             "backupChamp": "Medusa / Hulkling",
-            "notes": "Nico's Poison Immunity prefight + massive SP3 damage off iBom's own Poisons melts him!"
+            "notes": "He can Purify Bleeds and turn them on you, and hits harder for each debuff. Dashing back twice in a row Disorients you. Matchup: Nico's Poison Immunity prefight + massive SP3 damage off iBom's own Poisons melts him!"
           },
           {
             "fightNumber": 16,
             "defender": "Apocalypse",
-            "approxHp": "Path 4",
             "primaryChamp": "7-Star Nico Minoru (Adrenaline Prefight)",
             "backupChamp": "Jean Grey / Medusa",
-            "notes": "Adrenaline prefight heals back SP1 block chip if you don't dex Apoc's SP1."
+            "notes": "Damage over time on you makes him fire Specials sooner. Without it he hoards Power, so watch for SP3. Matchup: Adrenaline prefight heals back SP1 block chip if you don't dex Apoc's SP1."
           },
           {
             "fightNumber": 17,
             "defender": "Sasquatch",
-            "approxHp": "Path 4",
             "primaryChamp": "7-Star Jean Grey (3/3 Despair)",
             "backupChamp": "Nico Minoru / Medusa",
-            "notes": "Run 3/3 Despair and do NOT throw SP1 below 40% HP to avoid massive Regen spikes."
+            "notes": "Damaging debuffs do nothing, a knockout shield heals him and a triggered buff is Nullified. Finish him with a Heavy or Special. Matchup: Run 3/3 Despair and do NOT throw SP1 below 40% HP to avoid massive Regen spikes."
           },
           {
             "fightNumber": 18,
             "defender": "Killmonger",
-            "approxHp": "Path 4",
             "primaryChamp": "7-Star Jean Grey / Medusa",
             "backupChamp": "Karolina Dean / Cyclops",
-            "notes": "Medusa's Armor Shattered shuts down Reverberation cleanly; watch Killmonger's Power Gain."
+            "notes": "You gain Power only while he has a debuff, and blocking gives you Bleeds. Matchup: Medusa's Armor Shattered shuts down Reverberation cleanly; watch Killmonger's Power Gain."
           },
           {
             "fightNumber": 19,
             "defender": "Void",
-            "approxHp": "Path 4",
             "primaryChamp": "7-Star Jean Grey / Cyclops",
             "backupChamp": "Nico Minoru / White Magneto",
-            "notes": "Use Heavies to keep distance and avoid Long Distance Relationship; clear Void debuffs every 10 hits."
+            "notes": "Only Specials deal damage, standing close stacks Weakness and his Bleed and Poison immunity alternates. Matchup: Use Heavies to keep distance and avoid Long Distance Relationship; clear Void debuffs every 10 hits."
           },
           {
             "fightNumber": 20,
             "defender": "Nick Fury",
-            "approxHp": "Path 4",
             "primaryChamp": "7-Star Cyclops / Jean Grey",
             "backupChamp": "Nico Minoru / Medusa",
-            "notes": "Use Kinetic Transference to push Nick Fury to SP2 so Tactical Charges stay low."
+            "notes": "He regenerates every 15 seconds and has a second life. Stay aggressive; SP1 is awkward to dodge. Matchup: Use Kinetic Transference to push Nick Fury to SP2 so Tactical Charges stay low."
           },
           {
             "fightNumber": 21,
             "defender": "Nameless Thanos (Boss)",
-            "approxHp": "Boss",
             "primaryChamp": "7-Star Nico Minoru (MVP) + Jean Grey",
             "backupChamp": "Full 7-Star #Hero Team",
-            "notes": "Nameless Thanos: Wait out Phase 1 Bleed aura, hold block to prevent specials in Phase 2 (Reverse Controls, Stun Immune <40%), and intercept for Safeguard before SP3 in Phase 3."
+            "notes": "No Power until 95% health, then stones add up to three bars at 65% and 30%. Back off while he has Death Touch. Matchup: Nameless Thanos: Wait out Phase 1 Bleed aura, hold block to prevent specials in Phase 2 (Reverse Controls, Stun Immune <40%), and intercept for Safeguard before SP3 in Phase 3."
           }
-        ]
+        ],
+        "mapId": "me_grandmastergauntlet_2"
       }
     },
     {
@@ -4797,177 +4777,157 @@
       "pathGuide": {
         "pathName": "The Ordeal (Enhanced Grandmaster's Gauntlet) — All 20 Fights + Nameless Thanos (No Skip Portals)",
         "recommendedTeam": "7-Star Onslaught (MVP), Serpent (MVP), Deathless She-Hulk (Thanos Solo MVP), Mister Sinister, Bastion (or Absorbing Man / Crossbones / Deathless Thanos)",
-        "globalNotes": "Much more Suicides-friendly than Ordeal Heroes thanks to Bastion, D-Thanos, D-She-Hulk, and Sinister. Deathless She-Hulk's SP2 Wither loop can solo Nameless Thanos!",
+        "globalNotes": "Same 21 defenders and nodes as the Grandmaster's Gauntlet, with far higher stats and no skip portals.",
         "pathFights": [
           {
             "fightNumber": 1,
             "defender": "Doctor Doom",
-            "approxHp": "Path 1",
             "primaryChamp": "7-Star Onslaught",
             "backupChamp": "Mister Sinister / Serpent",
-            "notes": "Onslaught's Neuroshocks & non-contact hits bypass Bubble Shield/Micro-Reflect cleanly."
+            "notes": "Hits can be Glanced and reflected; medium champions cannot be Glanced on intercepts or Heavies. Every ten blocks makes his next attack Unblockable. Matchup: Onslaught's Neuroshocks & non-contact hits bypass Bubble Shield/Micro-Reflect cleanly."
           },
           {
             "fightNumber": 2,
             "defender": "Terrax",
-            "approxHp": "Path 1",
             "primaryChamp": "7-Star Absorbing Man",
             "backupChamp": "Serpent / Bastion",
-            "notes": "Absorbing Man's Magma/Uru forms shrug Terrax's Rock Field and Armor Breaks easily."
+            "notes": "He gains Power quickly, more so when you leave striking distance. Stay close and keep him from stacking to SP3. Matchup: Absorbing Man's Magma/Uru forms shrug Terrax's Rock Field and Armor Breaks easily."
           },
           {
             "fightNumber": 3,
             "defender": "Vision",
-            "approxHp": "Path 1",
             "primaryChamp": "7-Star Deathless She-Hulk",
             "backupChamp": "Bastion / Nimrod",
-            "notes": "Deathless She-Hulk's Wither & Trauma shut down Vision's Power Bond completely!"
+            "notes": "He fires SP1, SP2 and SP3 in order. Plan your burst around the lethal SP3. Matchup: Deathless She-Hulk's Wither & Trauma shut down Vision's Power Bond completely!"
           },
           {
             "fightNumber": 4,
             "defender": "M.O.D.O.K.",
-            "approxHp": "Path 1",
             "primaryChamp": "7-Star Serpent",
             "backupChamp": "Onslaught / Bastion",
-            "notes": "Serpent's True Focus ignores Auto-Block and deletes M.O.D.O.K. safely."
+            "notes": "Parrying stacks Disorient, so parry sparingly. You hit far harder while he is Stunned, and SP1 is your strong Special. Matchup: Serpent's True Focus ignores Auto-Block and deletes M.O.D.O.K. safely."
           },
           {
             "fightNumber": 5,
             "defender": "Spider-Ham",
-            "approxHp": "Path 1",
             "primaryChamp": "7-Star Onslaught",
             "backupChamp": "Crossbones / Mister Sinister",
-            "notes": "Onslaught shreds Spider-Ham without needing special spam into Porker Poppers."
+            "notes": "Immune to all debuffs, including Stun. Blocks and dodges a lot and both sides gain Power fast. Matchup: Onslaught shreds Spider-Ham without needing special spam into Porker Poppers."
           },
           {
             "fightNumber": 6,
             "defender": "Wolverine (Weapon X)",
-            "approxHp": "Path 2",
             "primaryChamp": "7-Star Bastion / Nimrod",
             "backupChamp": "Serpent / Onslaught",
-            "notes": "Tech #Villains (Bastion/Nimrod) obliterate Mutant Weapon X's Regen & Unstoppable."
+            "notes": "Longer buffs, stronger regeneration and less damage taken as his health drops. Matchup: Tech #Villains (Bastion/Nimrod) obliterate Mutant Weapon X's Regen & Unstoppable."
           },
           {
             "fightNumber": 7,
             "defender": "Thing",
-            "approxHp": "Path 2",
             "primaryChamp": "7-Star Deathless She-Hulk",
             "backupChamp": "Onslaught / Mister Sinister",
-            "notes": "D-She-Hulk's Slow/Trauma manages Rock Stacks cleanly; bait SP1 at 15."
+            "notes": "Bleed and Poison immunity alternate, his Specials are Unblockable and he swaps Fury and Armor Up. Matchup: D-She-Hulk's Slow/Trauma manages Rock Stacks cleanly; bait SP1 at 15."
           },
           {
             "fightNumber": 8,
             "defender": "Korg",
-            "approxHp": "Path 2",
             "primaryChamp": "7-Star Onslaught (MVP)",
             "backupChamp": "Serpent / Mister Sinister",
-            "notes": "Onslaught's non-contact hits ignore Korg's Thorns completely!"
+            "notes": "The same basic attack twice in a row is Evaded. Heavy attacks clear the charges that cut your damage. Matchup: Onslaught's non-contact hits ignore Korg's Thorns completely!"
           },
           {
             "fightNumber": 9,
             "defender": "Dragon Man",
-            "approxHp": "Path 2",
             "primaryChamp": "7-Star Deathless She-Hulk",
             "backupChamp": "Serpent / Onslaught",
-            "notes": "D-She-Hulk's Wither + Trauma melt Dragon Man while shutting down Power Gain."
+            "notes": "Stun immune, and he grows stronger each time he fills a bar. Finish quickly. Matchup: D-She-Hulk's Wither + Trauma melt Dragon Man while shutting down Power Gain."
           },
           {
             "fightNumber": 10,
             "defender": "Black Panther (Civil War)",
-            "approxHp": "Path 2",
             "primaryChamp": "7-Star Absorbing Man / Serpent",
             "backupChamp": "Onslaught / Mister Sinister",
-            "notes": "Wait out Cleanse charges before unloading specials; Serpent True Focus bypasses Reflective Armor."
+            "notes": "Armor Up makes him Unblockable and comes with regeneration. Stunning him Stuns you, and he Evades after Specials. Matchup: Wait out Cleanse charges before unloading specials; Serpent True Focus bypasses Reflective Armor."
           },
           {
             "fightNumber": 11,
             "defender": "Nightcrawler",
-            "approxHp": "Path 3",
             "primaryChamp": "7-Star Serpent (MVP)",
             "backupChamp": "Onslaught / Bastion",
-            "notes": "Serpent's True Focus completely shuts down Nightcrawler's Evade!"
+            "notes": "High Evade and Auto-Block, and each trigger gives him Power. He swaps Precision and Cruelty. Matchup: Serpent's True Focus completely shuts down Nightcrawler's Evade!"
           },
           {
             "fightNumber": 12,
             "defender": "Spider-Gwen",
-            "approxHp": "Path 3",
             "primaryChamp": "7-Star Serpent",
             "backupChamp": "Onslaught / Mister Sinister",
-            "notes": "Serpent ignores Spider-Gwen's Evade cleanly—just avoid sloppy Parries."
+            "notes": "Stunning her backfires, damage on a Stunned Gwen is reflected, and each Evade gives her Power. Matchup: Serpent ignores Spider-Gwen's Evade cleanly—just avoid sloppy Parries."
           },
           {
             "fightNumber": 13,
             "defender": "Domino",
-            "approxHp": "Path 3",
             "primaryChamp": "7-Star Onslaught / Bastion",
             "backupChamp": "Mister Sinister / Nimrod",
-            "notes": "Onslaught's Neuroshocks and Tech counters (Bastion/Nimrod) ignore Domino's Critical Failure."
+            "notes": "Only Specials deal damage and you gain a bar only when she uses one. Each Stun is shorter than the last. Matchup: Onslaught's Neuroshocks and Tech counters (Bastion/Nimrod) ignore Domino's Critical Failure."
           },
           {
             "fightNumber": 14,
             "defender": "Mojo",
-            "approxHp": "Path 3",
             "primaryChamp": "7-Star Onslaught",
             "backupChamp": "Deathless She-Hulk / Mister Sinister",
-            "notes": "Onslaught's passive Neuroshocks & low buffs solo Ordeal Mojo safely."
+            "notes": "He completes his prompt every 20 seconds. Standing close builds Stagger; back off to remove it. Matchup: Onslaught's passive Neuroshocks & low buffs solo Ordeal Mojo safely."
           },
           {
             "fightNumber": 15,
-            "defender": "Immortal Abomination",
-            "approxHp": "Path 3",
+            "defender": "Abomination (Immortal)",
             "primaryChamp": "7-Star Deathless She-Hulk (MVP)",
             "backupChamp": "Bastion / Nimrod / Deathless Thanos",
-            "notes": "Poison-immune D-She-Hulk (or double-immune Bastion/D-Thanos) destroys iBom completely!"
+            "notes": "He can Purify Bleeds and turn them on you, and hits harder for each debuff. Dashing back twice in a row Disorients you. Matchup: Poison-immune D-She-Hulk (or double-immune Bastion/D-Thanos) destroys iBom completely!"
           },
           {
             "fightNumber": 16,
             "defender": "Apocalypse",
-            "approxHp": "Path 4",
             "primaryChamp": "7-Star Serpent",
             "backupChamp": "Bastion / Onslaught",
-            "notes": "Serpent's cheat-death + massive burst crushes Apocalypse cleanly."
+            "notes": "Damage over time on you makes him fire Specials sooner. Without it he hoards Power, so watch for SP3. Matchup: Serpent's cheat-death + massive burst crushes Apocalypse cleanly."
           },
           {
             "fightNumber": 17,
             "defender": "Sasquatch",
-            "approxHp": "Path 4",
             "primaryChamp": "7-Star Onslaught",
             "backupChamp": "Mister Sinister / Deathless She-Hulk",
-            "notes": "Keep Neuroshocks/Degens paused; watch Wrath of Tanaraq and Regen below 40%."
+            "notes": "Damaging debuffs do nothing, a knockout shield heals him and a triggered buff is Nullified. Finish him with a Heavy or Special. Matchup: Keep Neuroshocks/Degens paused; watch Wrath of Tanaraq and Regen below 40%."
           },
           {
             "fightNumber": 18,
             "defender": "Killmonger",
-            "approxHp": "Path 4",
             "primaryChamp": "7-Star Crossbones (MVP)",
             "backupChamp": "Onslaught / Bastion",
-            "notes": "Crossbones's AAR ignores Killmonger's Reverberation completely; Onslaught Neuroshocks also work slowly."
+            "notes": "You gain Power only while he has a debuff, and blocking gives you Bleeds. Matchup: Crossbones's AAR ignores Killmonger's Reverberation completely; Onslaught Neuroshocks also work slowly."
           },
           {
             "fightNumber": 19,
             "defender": "Void",
-            "approxHp": "Path 4",
             "primaryChamp": "7-Star Onslaught / Serpent",
             "backupChamp": "Kingpin / Mister Sinister",
-            "notes": "Use Heavy attacks to prevent Long Distance Relationship; Onslaught/Kingpin clear Void debuffs cleanly."
+            "notes": "Only Specials deal damage, standing close stacks Weakness and his Bleed and Poison immunity alternates. Matchup: Use Heavy attacks to prevent Long Distance Relationship; Onslaught/Kingpin clear Void debuffs cleanly."
           },
           {
             "fightNumber": 20,
             "defender": "Nick Fury",
-            "approxHp": "Path 4",
             "primaryChamp": "7-Star Onslaught",
             "backupChamp": "Mister Sinister / Serpent",
-            "notes": "Push Nick Fury to SP2 via Kinetic Transference and melt him with Neuroshocks/Degens."
+            "notes": "He regenerates every 15 seconds and has a second life. Stay aggressive; SP1 is awkward to dodge. Matchup: Push Nick Fury to SP2 via Kinetic Transference and melt him with Neuroshocks/Degens."
           },
           {
             "fightNumber": 21,
             "defender": "Nameless Thanos (Boss)",
-            "approxHp": "Boss",
             "primaryChamp": "7-Star Deathless She-Hulk (CHEESE SOLO!)",
             "backupChamp": "Onslaught / Serpent",
-            "notes": "Nameless Thanos: Onslaught cheeses Phase 1 Bleed aura, and Deathless She-Hulk's SP2 Withers completely shut off Thanos's Power Gain—heavy-spam him in the corner for an easy solo!"
+            "notes": "No Power until 95% health, then stones add up to three bars at 65% and 30%. Back off while he has Death Touch. Matchup: Nameless Thanos: Onslaught cheeses Phase 1 Bleed aura, and Deathless She-Hulk's SP2 Withers completely shut off Thanos's Power Gain—heavy-spam him in the corner for an easy solo!"
           }
-        ]
+        ],
+        "mapId": "me_grandmastergauntlet_2"
       }
     },
     {
@@ -5004,170 +4964,157 @@
       "pathGuide": {
         "pathName": "Abyss of Legends — Path 1 (Easy Path, 20 Fights)",
         "recommendedTeam": "7-Star Nico Minoru (or Kushala), Medusa (Ghost/IMIW MVP), Northstar (or Sentry / Chee'ilth / Beta Ray Bill for Collector), White Magneto (Prefight)",
-        "globalNotes": "7-Star R3/R4 stats melt Abyss HP well inside skirmish limits. Bring 1 Mystic buff-controller, 1 Cosmic Armor Breaker (Medusa), and 1 Collector Slow/Grit counter.",
+        "globalNotes": "7-Star R3/R4 stats melt Abyss HP well inside skirmish limits. Bring 1 Mystic buff-controller, 1 Cosmic Armor Breaker (Medusa), and 1 Collector Slow/Grit counter. Every defender can Evade (1%) and Stun on hit, SP3 is unlocked and lethal, class disadvantage caps your damage per hit, and 8 seconds without an attack triggers Rampage.",
         "pathFights": [
           {
             "fightNumber": 1,
             "defender": "Thing",
-            "approxHp": "2.66M",
             "primaryChamp": "7-Star Northstar / Sentry",
             "backupChamp": "Spider-Man (Stark Enhanced) / Chee'ilth",
-            "notes": "Count to 15 Rock Stacks and bait SP1; 7-Star R3/R4 DPS shreds Thing inside 1–2 rotations."
+            "notes": "At 15 rock stacks he turns Unstoppable. Count them and bait a Special before then. Matchup: Count to 15 Rock Stacks and bait SP1; 7-Star R3/R4 DPS shreds Thing inside 1–2 rotations."
           },
           {
             "fightNumber": 2,
             "defender": "Omega Red",
-            "approxHp": "2.66M",
             "primaryChamp": "7-Star Northstar / Warlock",
             "backupChamp": "Stark Spidey / Hulkling",
-            "notes": "Back off to drop Death Spores; Warlock is double-immune and Northstar solos cleanly."
+            "notes": "Spores build while you stand close and Degenerate you. Back off between combos; Bleeding him speeds them up. Matchup: Back off to drop Death Spores; Warlock is double-immune and Northstar solos cleanly."
           },
           {
             "fightNumber": 3,
             "defender": "Quake",
-            "approxHp": "5.77M",
             "primaryChamp": "7-Star Chee'ilth / Okoye",
             "backupChamp": "Stark Spidey / Medusa",
-            "notes": "5.77M HP punching bag for 7-Star Skill/Cosmic burst carries; bait SP1."
+            "notes": "A very long health bar. Punish Heavy charges at once or you are Concussed. Matchup: 5.77M HP punching bag for 7-Star Skill/Cosmic burst carries; bait SP1."
           },
           {
             "fightNumber": 4,
             "defender": "Medusa",
-            "approxHp": "2.65M",
             "primaryChamp": "7-Star Nico Minoru / Kushala",
             "backupChamp": "Black Widow (Claire Voyant)",
-            "notes": "Mystic nullifiers delete Medusa's Furies & Auto-Block effortlessly."
+            "notes": "Unstoppable every 30 seconds unless you Nullify a buff; Auto-Block at three Furies. Matchup: Mystic nullifiers delete Medusa's Furies & Auto-Block effortlessly."
           },
           {
             "fightNumber": 5,
             "defender": "Mephisto",
-            "approxHp": "2.65M",
             "primaryChamp": "7-Star Nico Minoru / Hulkling",
             "backupChamp": "Black Widow (CV) / Kitty Pryde",
-            "notes": "Incinerate-immune/resistant carries ignore Aura of Incineration cleanly."
+            "notes": "Incinerate aura, your buffs are blocked at the start and he regenerates heavily below 30%. Matchup: Incinerate-immune/resistant carries ignore Aura of Incineration cleanly."
           },
           {
             "fightNumber": 6,
             "defender": "Captain Marvel (Movie)",
-            "approxHp": "5.77M",
             "primaryChamp": "7-Star Nico Minoru / Kushala",
             "backupChamp": "Black Widow (Claire Voyant)",
-            "notes": "Keep CMM's Binary buffs controlled/nullified; watch Power Flood."
+            "notes": "Unstoppable every 30 seconds unless you Nullify, and Indestructible at 25 Binary charges. Matchup: Keep CMM's Binary buffs controlled/nullified; watch Power Flood."
           },
           {
             "fightNumber": 7,
             "defender": "Ghost",
-            "approxHp": "2.65M",
             "primaryChamp": "7-Star Medusa (MVP)",
             "backupChamp": "Kushala / Joaquin Torres",
-            "notes": "Medusa's Armor Shattered shuts down Ghost's Phase & Tech kit completely!"
+            "notes": "Armor Break her: hitting into her Armor Up ten times steals all your Power. She Phases often. Matchup: Medusa's Armor Shattered shuts down Ghost's Phase & Tech kit completely!"
           },
           {
             "fightNumber": 8,
             "defender": "Iron Man (Infinity War)",
-            "approxHp": "2.65M",
             "primaryChamp": "7-Star Medusa (MVP)",
             "backupChamp": "Hulkling / Sentry",
-            "notes": "Medusa's Armor Shattered turns IMIW (including final 15% Auto-Block) into an easy solo."
+            "notes": "Armor Break him. Below 15% he Auto-Blocks and gains Power constantly. Matchup: Medusa's Armor Shattered turns IMIW (including final 15% Auto-Block) into an easy solo."
           },
           {
             "fightNumber": 9,
             "defender": "Joe Fixit",
-            "approxHp": "5.78M",
             "primaryChamp": "7-Star Nico Minoru / Chee'ilth",
             "backupChamp": "Okoye / Sentry",
-            "notes": "5.78M HP; watch Hearts Regen—Nico/Chee'ilth burst straight through."
+            "notes": "Every 10 seconds he gains a buff or you take a debuff; SP3 strips his buffs. His Hearts regeneration can undo a whole run. Matchup: 5.78M HP; watch Hearts Regen—Nico/Chee'ilth burst straight through."
           },
           {
             "fightNumber": 10,
             "defender": "Mordo",
-            "approxHp": "2.65M",
             "primaryChamp": "7-Star White Magneto (Prefight) + Carry",
             "backupChamp": "Northstar / Sentry",
-            "notes": "Apply White Magneto's Passive Stun prefight—completely bypasses Mordo's Astral Evade!"
+            "notes": "Astral Evade triggers even from the 1% Abyss Evade, and he builds Power while blocking. Do not hit into his Parry. Matchup: Apply White Magneto's Passive Stun prefight—completely bypasses Mordo's Astral Evade!"
           },
           {
             "fightNumber": 11,
             "defender": "Venom the Duck",
-            "approxHp": "5.78M",
             "primaryChamp": "7-Star Nico Minoru / Kushala",
             "backupChamp": "Black Widow (CV)",
-            "notes": "Mystic buff-control obliterates Venom the Duck's 5.78M HP."
+            "notes": "Unstoppable every 30 seconds unless you Nullify, with fast-stacking buffs. Matchup: Mystic buff-control obliterates Venom the Duck's 5.78M HP."
           },
           {
             "fightNumber": 12,
             "defender": "Howard the Duck",
-            "approxHp": "5.78M",
             "primaryChamp": "7-Star Medusa",
             "backupChamp": "Hulkling / Sentry",
-            "notes": "Medusa Armor Shatters Howard's ISO-Loader Armor Ups cleanly."
+            "notes": "Heavy Armor Ups that steal your Power after ten hits. Armor Break early. Matchup: Medusa Armor Shatters Howard's ISO-Loader Armor Ups cleanly."
           },
           {
             "fightNumber": 13,
             "defender": "Hyperion",
-            "approxHp": "2.66M",
             "primaryChamp": "7-Star Nico Minoru / Kushala",
             "backupChamp": "Black Widow (CV)",
-            "notes": "Control Hyperion's Power Gain buffs and bait SP1/SP2 aggressively."
+            "notes": "Very fast Power gain towards a lethal SP3. Keep him throwing SP1 and SP2. Matchup: Control Hyperion's Power Gain buffs and bait SP1/SP2 aggressively."
           },
           {
             "fightNumber": 14,
             "defender": "The Champion",
-            "approxHp": "2.66M",
             "primaryChamp": "7-Star Nico Minoru / Kushala",
             "backupChamp": "She-Hulk / Chee'ilth",
-            "notes": "Strip/prevent Unstoppable with Mystic control or Slow."
+            "notes": "Unstoppable on a timer and from his own abilities, plus regeneration. Nullify, Stagger or Slow him. Matchup: Strip/prevent Unstoppable with Mystic control or Slow."
           },
           {
             "fightNumber": 15,
             "defender": "Cyclops (Blue Team)",
-            "approxHp": "5.78M",
             "primaryChamp": "7-Star Sentry / Okoye",
             "backupChamp": "Medusa / Chee'ilth",
-            "notes": "5.78M HP straightforward 7-Star DPS check; dex Cyclops beams cleanly."
+            "notes": "His Specials alternate: Parry the Spreadshot, then dodge the Overcharged one (Unblockable, cannot Miss). Mixing them up is a knockout. Matchup: 5.78M HP straightforward 7-Star DPS check; dex Cyclops beams cleanly."
           },
           {
             "fightNumber": 16,
             "defender": "Loki",
-            "approxHp": "5.78M",
             "primaryChamp": "7-Star Chee'ilth / Okoye",
             "backupChamp": "Sentry / Northstar",
-            "notes": "Low-buff Skill/Science carries avoid feeding Loki stolen buffs."
+            "notes": "Standing near him drains your Power, and four seconds at zero costs 35% of your health. Matchup: Low-buff Skill/Science carries avoid feeding Loki stolen buffs."
           },
           {
             "fightNumber": 17,
             "defender": "Ægon",
-            "approxHp": "2.65M",
             "primaryChamp": "7-Star Medusa / Sentry",
             "backupChamp": "Chee'ilth / Okoye",
-            "notes": "7-Star attack rating blows past Ægon well inside Abyss skirmish caps."
+            "notes": "Shorter fight. He shrugs off debuffs and gains Fury when struck. Matchup: 7-Star attack rating blows past Ægon well inside Abyss skirmish caps."
           },
           {
             "fightNumber": 18,
             "defender": "Invisible Woman",
-            "approxHp": "2.13M",
             "primaryChamp": "7-Star Chee'ilth / Northstar",
             "backupChamp": "Medusa / Sentry",
-            "notes": "Wait out Invisibility/Force Field; Grit/True Accuracy counters shine."
+            "notes": "Filling a bar gives you a Power Sting that Stuns on expiry unless she has a debuff. Keep one on her. Matchup: Wait out Invisibility/Force Field; Grit/True Accuracy counters shine."
           },
           {
             "fightNumber": 19,
             "defender": "Cull Obsidian",
-            "approxHp": "5.78M",
             "primaryChamp": "7-Star Nico Minoru / Kushala",
             "backupChamp": "Black Widow (CV)",
-            "notes": "Mystic nullifiers feast on Cull Obsidian's massive buff stack."
+            "notes": "Unstoppable every 30 seconds unless you Nullify; big Unblockable damage from Rout. Matchup: Mystic nullifiers feast on Cull Obsidian's massive buff stack."
           },
           {
             "fightNumber": 20,
             "defender": "Nameless Collector (Boss)",
-            "approxHp": "4.21M",
             "primaryChamp": "7-Star Northstar / Beta Ray Bill / Sentry",
             "backupChamp": "Chee'ilth / White Magneto Prefight",
-            "notes": "Nameless Collector: White Magneto prefight + Passive Slow (Northstar), Grit (Beta Ray Bill / Chee'ilth), or Sentry Halt drastically cut revives!"
+            "notes": "Burst him before 85%, then no single hit can take more than 1% of his health. Knock him down to clear each Time Warp. From 55% his Specials cannot be avoided by Miss, Evade or Auto-Block. Below 10%, 20 Displacement stacks is a knockout, so only Parry or hit. Matchup: Nameless Collector: White Magneto prefight + Passive Slow (Northstar), Grit (Beta Ray Bill / Chee'ilth), or Sentry Halt drastically cut revives!"
           }
         ]
-      }
+      },
+      "videos": [
+        {
+          "url": "/special-quests/abyss-of-legends/",
+          "title": "Abyss of Legends full guide",
+          "by": "this site"
+        }
+      ]
     },
     {
       "id": "vol-4-mar-2026-4-and-it-gazes-back-abyss-villains",
@@ -5203,170 +5150,157 @@
       "pathGuide": {
         "pathName": "Abyss of Legends — Path 1 (Easy Path, 20 Fights)",
         "recommendedTeam": "7-Star Purgatory (Collector MVP — capture Ægon's soul!), Mister Sinister (Path MVP), Serpent, Onslaught, Deathless She-Hulk (or Deathless Thanos / Shathra)",
-        "globalNotes": "One of the cleanest 7-Star Suicides runs too! Make sure Purgatory takes the kill on Ægon (Fight 17) to unlock her Collector-shredding Skill Soul.",
+        "globalNotes": "One of the cleanest 7-Star Suicides runs too! Make sure Purgatory takes the kill on Ægon (Fight 17) to unlock her Collector-shredding Skill Soul. Every defender can Evade (1%) and Stun on hit, SP3 is unlocked and lethal, class disadvantage caps your damage per hit, and 8 seconds without an attack triggers Rampage.",
         "pathFights": [
           {
             "fightNumber": 1,
             "defender": "Thing",
-            "approxHp": "2.66M",
             "primaryChamp": "7-Star Mister Sinister",
             "backupChamp": "Deathless She-Hulk / Onslaught",
-            "notes": "Parry-Heavy SP1 Degens melt Thing while keeping Rock Stacks cleanly at 15."
+            "notes": "At 15 rock stacks he turns Unstoppable. Count them and bait a Special before then. Matchup: Parry-Heavy SP1 Degens melt Thing while keeping Rock Stacks cleanly at 15."
           },
           {
             "fightNumber": 2,
             "defender": "Omega Red",
-            "approxHp": "2.66M",
             "primaryChamp": "7-Star Mister Sinister / Onslaught",
             "backupChamp": "Deathless Thanos / Bastion",
-            "notes": "Bleed-immune/resistant carries ignore Omega Red's Spores cleanly."
+            "notes": "Spores build while you stand close and Degenerate you. Back off between combos; Bleeding him speeds them up. Matchup: Bleed-immune/resistant carries ignore Omega Red's Spores cleanly."
           },
           {
             "fightNumber": 3,
             "defender": "Quake",
-            "approxHp": "5.77M",
             "primaryChamp": "7-Star Mister Sinister / Shathra",
             "backupChamp": "Onslaught / Serpent",
-            "notes": "5.77M HP melts under Sinister's paused Degens or Shathra's Power Sting bursts."
+            "notes": "A very long health bar. Punish Heavy charges at once or you are Concussed. Matchup: 5.77M HP melts under Sinister's paused Degens or Shathra's Power Sting bursts."
           },
           {
             "fightNumber": 4,
             "defender": "Medusa",
-            "approxHp": "2.65M",
             "primaryChamp": "7-Star Shathra / Purgatory",
             "backupChamp": "Onslaught / Serpent",
-            "notes": "Mystic control or non-contact Neuroshocks ignore Medusa's Auto-Block."
+            "notes": "Unstoppable every 30 seconds unless you Nullify a buff; Auto-Block at three Furies. Matchup: Mystic control or non-contact Neuroshocks ignore Medusa's Auto-Block."
           },
           {
             "fightNumber": 5,
             "defender": "Mephisto",
-            "approxHp": "2.65M",
             "primaryChamp": "7-Star Purgatory (MVP) / Onslaught",
             "backupChamp": "Mister Sinister / Serpent",
-            "notes": "Purgatory is Incinerate-immune and gains a permanent Mystic Soul on Mephisto!"
+            "notes": "Incinerate aura, your buffs are blocked at the start and he regenerates heavily below 30%. Matchup: Purgatory is Incinerate-immune and gains a permanent Mystic Soul on Mephisto!"
           },
           {
             "fightNumber": 6,
             "defender": "Captain Marvel (Movie)",
-            "approxHp": "5.77M",
             "primaryChamp": "7-Star Shathra / Purgatory",
             "backupChamp": "Onslaught / Serpent",
-            "notes": "Keep CMM's Binary buffs under control; Shathra shreds buff-heavy Cosmics."
+            "notes": "Unstoppable every 30 seconds unless you Nullify, and Indestructible at 25 Binary charges. Matchup: Keep CMM's Binary buffs under control; Shathra shreds buff-heavy Cosmics."
           },
           {
             "fightNumber": 7,
             "defender": "Ghost",
-            "approxHp": "2.65M",
             "primaryChamp": "7-Star Serpent / Scream",
             "backupChamp": "Mister Sinister / Onslaught",
-            "notes": "Serpent's True Focus ignores Ghost's Phase completely!"
+            "notes": "Armor Break her: hitting into her Armor Up ten times steals all your Power. She Phases often. Matchup: Serpent's True Focus ignores Ghost's Phase completely!"
           },
           {
             "fightNumber": 8,
             "defender": "Iron Man (Infinity War)",
-            "approxHp": "2.65M",
             "primaryChamp": "7-Star Scream / Venom / Serpent",
             "backupChamp": "Bastion / Deathless Thanos",
-            "notes": "Armor Break / True Focus deletes IMIW's final 15% Auto-Block effortlessly."
+            "notes": "Armor Break him. Below 15% he Auto-Blocks and gains Power constantly. Matchup: Armor Break / True Focus deletes IMIW's final 15% Auto-Block effortlessly."
           },
           {
             "fightNumber": 9,
             "defender": "Joe Fixit",
-            "approxHp": "5.78M",
             "primaryChamp": "7-Star Mister Sinister",
             "backupChamp": "Deathless She-Hulk / Onslaught",
-            "notes": "5.78M HP; Sinister's massive Degens out-race any Joe Fixit Hearts rolls."
+            "notes": "Every 10 seconds he gains a buff or you take a debuff; SP3 strips his buffs. His Hearts regeneration can undo a whole run. Matchup: 5.78M HP; Sinister's massive Degens out-race any Joe Fixit Hearts rolls."
           },
           {
             "fightNumber": 10,
             "defender": "Mordo",
-            "approxHp": "2.65M",
             "primaryChamp": "7-Star Serpent / Mister Sinister",
             "backupChamp": "Onslaught / Purgatory",
-            "notes": "Don't hit into Parry-stun; Serpent True Focus or Sinister Heavy loops clear Mordo safely."
+            "notes": "Astral Evade triggers even from the 1% Abyss Evade, and he builds Power while blocking. Do not hit into his Parry. Matchup: Don't hit into Parry-stun; Serpent True Focus or Sinister Heavy loops clear Mordo safely."
           },
           {
             "fightNumber": 11,
             "defender": "Venom the Duck",
-            "approxHp": "5.78M",
             "primaryChamp": "7-Star Shathra / Purgatory",
             "backupChamp": "Mister Sinister / Onslaught",
-            "notes": "Shathra melts VtD's buffs; Sinister easily solos 5.78M HP."
+            "notes": "Unstoppable every 30 seconds unless you Nullify, with fast-stacking buffs. Matchup: Shathra melts VtD's buffs; Sinister easily solos 5.78M HP."
           },
           {
             "fightNumber": 12,
             "defender": "Howard the Duck",
-            "approxHp": "5.78M",
             "primaryChamp": "7-Star Scream / Serpent",
             "backupChamp": "Deathless Thanos / Bastion",
-            "notes": "Crush Howard's Armor Ups and collect a Tech Soul if using Purgatory!"
+            "notes": "Heavy Armor Ups that steal your Power after ten hits. Armor Break early. Matchup: Crush Howard's Armor Ups and collect a Tech Soul if using Purgatory!"
           },
           {
             "fightNumber": 13,
             "defender": "Hyperion",
-            "approxHp": "2.66M",
             "primaryChamp": "7-Star Shathra / Purgatory",
             "backupChamp": "Serpent / Onslaught",
-            "notes": "Bait SP1/SP2 aggressively and punish Power Gain buffs."
+            "notes": "Very fast Power gain towards a lethal SP3. Keep him throwing SP1 and SP2. Matchup: Bait SP1/SP2 aggressively and punish Power Gain buffs."
           },
           {
             "fightNumber": 14,
             "defender": "The Champion",
-            "approxHp": "2.66M",
             "primaryChamp": "7-Star Deathless She-Hulk / Shathra",
             "backupChamp": "Mister Sinister / Serpent",
-            "notes": "D-She-Hulk Slow or Mystic control shuts down Unstoppable cleanly."
+            "notes": "Unstoppable on a timer and from his own abilities, plus regeneration. Nullify, Stagger or Slow him. Matchup: D-She-Hulk Slow or Mystic control shuts down Unstoppable cleanly."
           },
           {
             "fightNumber": 15,
             "defender": "Cyclops (Blue Team)",
-            "approxHp": "5.78M",
             "primaryChamp": "7-Star Mister Sinister / Onslaught",
             "backupChamp": "Deathless Thanos / Serpent",
-            "notes": "5.78M HP straightforward solo; dex beams cleanly."
+            "notes": "His Specials alternate: Parry the Spreadshot, then dodge the Overcharged one (Unblockable, cannot Miss). Mixing them up is a knockout. Matchup: 5.78M HP straightforward solo; dex beams cleanly."
           },
           {
             "fightNumber": 16,
             "defender": "Loki",
-            "approxHp": "5.78M",
             "primaryChamp": "7-Star Mister Sinister / Deathless She-Hulk",
             "backupChamp": "Onslaught / Serpent",
-            "notes": "Low-buff Degen/Trauma rotations deny Loki buff steals."
+            "notes": "Standing near him drains your Power, and four seconds at zero costs 35% of your health. Matchup: Low-buff Degen/Trauma rotations deny Loki buff steals."
           },
           {
             "fightNumber": 17,
             "defender": "Ægon",
-            "approxHp": "2.65M",
             "primaryChamp": "7-Star Purgatory (MUST CAPTURE ÆGON'S SOUL!)",
             "backupChamp": "Mister Sinister",
-            "notes": "CRITICAL SETUP: Finish Ægon with Purgatory so she captures his Skill Soul—gives Passive Slow/huge damage for Collector!"
+            "notes": "Shorter fight. He shrugs off debuffs and gains Fury when struck. Matchup: CRITICAL SETUP: Finish Ægon with Purgatory so she captures his Skill Soul—gives Passive Slow/huge damage for Collector!"
           },
           {
             "fightNumber": 18,
             "defender": "Invisible Woman",
-            "approxHp": "2.13M",
             "primaryChamp": "7-Star Serpent / Mister Sinister",
             "backupChamp": "Onslaught / Deathless She-Hulk",
-            "notes": "Serpent's True Focus ignores Invisibility completely!"
+            "notes": "Filling a bar gives you a Power Sting that Stuns on expiry unless she has a debuff. Keep one on her. Matchup: Serpent's True Focus ignores Invisibility completely!"
           },
           {
             "fightNumber": 19,
             "defender": "Cull Obsidian",
-            "approxHp": "5.78M",
             "primaryChamp": "7-Star Shathra / Mister Sinister",
             "backupChamp": "Deathless Thanos / Serpent",
-            "notes": "5.78M HP buff-heavy fight; Shathra or Sinister solos easily."
+            "notes": "Unstoppable every 30 seconds unless you Nullify; big Unblockable damage from Rout. Matchup: 5.78M HP buff-heavy fight; Shathra or Sinister solos easily."
           },
           {
             "fightNumber": 20,
             "defender": "Nameless Collector (Boss)",
-            "approxHp": "4.21M",
             "primaryChamp": "7-Star Purgatory (MVP w/ Ægon Soul)",
             "backupChamp": "Deathless Thanos / Mister Sinister",
-            "notes": "Nameless Collector: Ramped Purgatory with Ægon's Skill Soul + Tech/Mystic souls obliterates Collector in very few revives!"
+            "notes": "Burst him before 85%, then no single hit can take more than 1% of his health. Knock him down to clear each Time Warp. From 55% his Specials cannot be avoided by Miss, Evade or Auto-Block. Below 10%, 20 Displacement stacks is a knockout, so only Parry or hit. Matchup: Nameless Collector: Ramped Purgatory with Ægon's Skill Soul + Tech/Mystic souls obliterates Collector in very few revives!"
           }
         ]
-      }
+      },
+      "videos": [
+        {
+          "url": "/special-quests/abyss-of-legends/",
+          "title": "Abyss of Legends full guide",
+          "by": "this site"
+        }
+      ]
     },
     {
       "id": "vol-4-mar-2026-5-hero-among-gods-epoch-heroes",
@@ -5407,204 +5341,180 @@
           {
             "fightNumber": 1,
             "defender": "Hulkling",
-            "approxHp": "Section 1",
             "primaryChamp": "7-Star Sentry / Medusa / Hulkling",
             "backupChamp": "Heimdall / Gladiator",
-            "notes": "Great opener to ramp Sentry or Heimdall's persistent charges; watch Hulkling's Indestructible/Pierce."
+            "notes": "He takes almost no damage except from SP1 and SP2 landing on his Block, and keeps heavy Protection until knocked down. Heroes get Superiority here, which boosts Specials into his Block. Matchup: Great opener to ramp Sentry or Heimdall's persistent charges; watch Hulkling's Indestructible/Pierce."
           },
           {
             "fightNumber": 2,
             "defender": "Absorbing Man",
-            "approxHp": "Section 1",
             "primaryChamp": "7-Star Spider-Woman / Sentry",
             "backupChamp": "Joaquin Torres / Captain America (IW)",
-            "notes": "Manage Abs Man's form immunities cleanly; Spider-Woman/Sentry shred him safely."
+            "notes": "Immune to damaging effects. Keep hitting (6 seconds idle drains you) and knock him down with a Heavy to swap your damage between Physical and Energy. Parry gives an Armor Break. Matchup: Manage Abs Man's form immunities cleanly; Spider-Woman/Sentry shred him safely."
           },
           {
             "fightNumber": 3,
-            "defender": "Infamous Iron Man",
-            "approxHp": "Section 1",
+            "defender": "Iron Man (Infamous)",
             "primaryChamp": "7-Star Stark Spidey / Silk / Sentry",
             "backupChamp": "Spider-Woman / Jean Grey",
-            "notes": "Reversed Buffed Up / Empyreal Defiance: bring low-buff attackers so you don't trigger Armor/Heavy resist."
+            "notes": "Three or more unique buffs on you means no damage to him, and being immune to anything costs half your health. After each of his Specials, knock him down with a Heavy within 10 seconds. Matchup: Reversed Buffed Up / Empyreal Defiance: bring low-buff attackers so you don't trigger Armor/Heavy resist."
           },
           {
             "fightNumber": 4,
             "defender": "Onslaught",
-            "approxHp": "Section 1",
             "primaryChamp": "7-Star Hulkling / Dazzler / Silk",
             "backupChamp": "Sentry / Jean Grey",
-            "notes": "Watch Neuroshocks and non-contact specials; Hulkling/Dazzler burst cleanly."
+            "notes": "Buffs on you and debuffs on him lower your Critical Rating. Intercept while you hold the Power Sting from filling a bar to pass it to him. He is Unstoppable on Heavies. Matchup: Watch Neuroshocks and non-contact specials; Hulkling/Dazzler burst cleanly."
           },
           {
             "fightNumber": 5,
             "defender": "Jessica Jones",
-            "approxHp": "Section 1",
             "primaryChamp": "7-Star Hulkling / Okoye",
             "backupChamp": "Silk / Joaquin Torres",
-            "notes": "Respect Jessica's Physical Resistance & Unstoppable bursts; bait SP1."
+            "notes": "Knock her down after you fill a bar or she turns Debuff Immune. Criticals matter, Protection stacks need Heavy or Special enders, and losing your combo while stacked hurts badly. Matchup: Respect Jessica's Physical Resistance & Unstoppable bursts; bait SP1."
           },
           {
             "fightNumber": 6,
             "defender": "Jabari Panther",
-            "approxHp": "Section 1",
             "primaryChamp": "7-Star Jean Grey / Prowler",
             "backupChamp": "Cyclops / Dazzler / Karolina Dean",
-            "notes": "Watch Cleanse/Hunt timers; Jean Grey or Prowler (Falter-safe) keeps the fight safe."
+            "notes": "Falter arrives every 15 seconds unless you are out of range, Stagger builds up close, and striking your Block heals her. Hit a Light combo ender to stop her Cleanse, and never repeat a Special. Matchup: Watch Cleanse/Hunt timers; Jean Grey or Prowler (Falter-safe) keeps the fight safe."
           },
           {
             "fightNumber": 7,
             "defender": "Nebula",
-            "approxHp": "Section 2",
             "primaryChamp": "7-Star Medusa / Sentry / Hulkling",
             "backupChamp": "Okoye / Heimdall",
-            "notes": "BUFFED UP ROADBLOCK (min 3 buffs to deal damage!): Medusa, Hulkling, Sentry, or Okoye-dex strat clears cleanly."
+            "notes": "She Auto-Blocks basics unless you hold several buffs. Do not fall far behind (Root), and do not Purify or Cleanse debuffs off yourself. Matchup: BUFFED UP ROADBLOCK (min 3 buffs to deal damage!): Medusa, Hulkling, Sentry, or Okoye-dex strat clears cleanly."
           },
           {
             "fightNumber": 8,
             "defender": "Northstar",
-            "approxHp": "Section 2",
             "primaryChamp": "7-Star Karolina Dean / Jean Grey",
             "backupChamp": "Prowler / Sam Wilson / Ironheart",
-            "notes": "MISS ROADBLOCK: Bring a reliable Miss/True Accuracy counter (Karolina, Jean Grey, Ironheart, or Prowler)."
+            "notes": "Basic attacks do nothing and Specials only unlock during or after a dash or a punish. Every ten blocks makes her next attack Unblockable. Matchup: MISS ROADBLOCK: Bring a reliable Miss/True Accuracy counter (Karolina, Jean Grey, Ironheart, or Prowler)."
           },
           {
             "fightNumber": 9,
-            "defender": "Destroyer",
-            "approxHp": "Section 2",
+            "defender": "The Destroyer",
             "primaryChamp": "7-Star Silk / Stark Spidey",
             "backupChamp": "Joaquin Torres / Jean Grey",
-            "notes": "Watch Power Gain/Unstoppable; Silk's Slow + burst solos Destroyer cleanly."
+            "notes": "Unblockable every 12 seconds goes to whoever is in range when it triggers. Punishing his Heavy gives you Grit; SP1 Roots you. Matchup: Watch Power Gain/Unstoppable; Silk's Slow + burst solos Destroyer cleanly."
           },
           {
             "fightNumber": 10,
             "defender": "Photon",
-            "approxHp": "Section 2",
             "primaryChamp": "7-Star Okoye / Stark Spidey",
             "backupChamp": "Medusa / Cyclops / Ironheart",
-            "notes": "Respect Pure Light Form Untouchable/Unblockable; Okoye or Medusa shreds her."
+            "notes": "Power generates on its own and three bars removes half your health, so spend at one or two. Wait 15 seconds between Specials and never sit at zero Power. Matchup: Respect Pure Light Form Untouchable/Unblockable; Okoye or Medusa shreds her."
           },
           {
             "fightNumber": 11,
             "defender": "Adam Warlock",
-            "approxHp": "Section 2",
             "primaryChamp": "7-Star Medusa / Sentry / Okoye",
             "backupChamp": "Heimdall / Hulkling",
-            "notes": "BUFFED UP ROADBLOCK (min 3 buffs to deal damage!): Keep 3+ buffs up with Medusa/Sentry/Hulkling and watch Sovereignty Pod."
+            "notes": "He takes no damage with fewer than three buffs on you. Do not intercept with a Medium, and keep your Power below his. Matchup: BUFFED UP ROADBLOCK (min 3 buffs to deal damage!): Keep 3+ buffs up with Medusa/Sentry/Hulkling and watch Sovereignty Pod."
           },
           {
             "fightNumber": 12,
             "defender": "Ægon",
-            "approxHp": "Section 2",
             "primaryChamp": "7-Star Dazzler / Jean Grey",
             "backupChamp": "Sentry / Heimdall",
-            "notes": "Watch Tenacity shrugs and combo scaling; Dazzler/Jean Grey burst him fast."
+            "notes": "Your hits deal nothing: only inflicting non-Stun debuffs damages him. Intercept a dash with a basic for Bulwark. Matchup: Watch Tenacity shrugs and combo scaling; Dazzler/Jean Grey burst him fast."
           },
           {
             "fightNumber": 13,
             "defender": "Cassie Lang",
-            "approxHp": "Section 3",
             "primaryChamp": "7-Star Dazzler / Medusa",
             "backupChamp": "Cyclops / Black Bolt",
-            "notes": "Watch Power Stings when throwing specials & Crush; Dazzler or Medusa cleans her up."
+            "notes": "Every 15 seconds she swaps between Evading basics and making Specials Miss, so attack with whichever is open. Do not dodge back twice in a row. Matchup: Watch Power Stings when throwing specials & Crush; Dazzler or Medusa cleans her up."
           },
           {
             "fightNumber": 14,
             "defender": "Gwenpool",
-            "approxHp": "Section 3",
             "primaryChamp": "7-Star Dazzler / Cyclops",
             "backupChamp": "Medusa / Jean Grey",
-            "notes": "Play cleanly around Bleeds and Gwenpool's SP survivability cap."
+            "notes": "Your controls reverse on a cycle, you gain Power only when she uses a Special, and her Specials are Unblockable. End a Light combo to clear Imminent Death. Matchup: Play cleanly around Bleeds and Gwenpool's SP survivability cap."
           },
           {
             "fightNumber": 15,
             "defender": "Iron Fist",
-            "approxHp": "Section 3",
             "primaryChamp": "7-Star Karolina Dean / Cyclops",
             "backupChamp": "Jean Grey / Medusa",
-            "notes": "Parry specials, don't hit 10 charges, and Heavy after dodging final special hit to strip Protection."
+            "notes": "No buffs for you and no debuffs on him. Land a Heavy to strip his Protection, keep the pressure gauge up with basic hits and be on a Special when the Root timer ends. Matchup: Parry specials, don't hit 10 charges, and Heavy after dodging final special hit to strip Protection."
           },
           {
             "fightNumber": 16,
             "defender": "Toad",
-            "approxHp": "Section 3",
             "primaryChamp": "7-Star Medusa / Jean Grey",
             "backupChamp": "Dazzler / Hulkling",
-            "notes": "Alternate SP1/SP2 cleanly; Medusa's Poison immunity + SP2 stun makes Toad easy."
+            "notes": "Immune to Shock. Do not strip his regeneration and do not let him hold three Prowess (Unblockable Specials). Intercepting removes Prowess. Matchup: Alternate SP1/SP2 cleanly; Medusa's Poison immunity + SP2 stun makes Toad easy."
           },
           {
             "fightNumber": 17,
             "defender": "Heimdall",
-            "approxHp": "Section 3",
             "primaryChamp": "7-Star Medusa / Sentry / Dazzler",
             "backupChamp": "Heimdall / Jean Grey",
-            "notes": "True Accuracy helps; watch Matador/Power Drain and random Heavy spam."
+            "notes": "He stores all early damage until a Special knocks him down. Interrupt his Heavy to break his Brace, and do not dash back twice in a row. Matchup: True Accuracy helps; watch Matador/Power Drain and random Heavy spam."
           },
           {
             "fightNumber": 18,
             "defender": "Prowler",
-            "approxHp": "Section 3",
             "primaryChamp": "7-Star Jean Grey / Sentry",
             "backupChamp": "Medusa / Karolina Dean",
-            "notes": "Manage double Power Removal timers; Jean Grey safely punishes Prowler's specials."
+            "notes": "Your Power is drained on two timers, so spend it early. Keep striking him (or you are Incinerated) and do not repeat a Special. Matchup: Manage double Power Removal timers; Jean Grey safely punishes Prowler's specials."
           },
           {
             "fightNumber": 19,
             "defender": "Spider-Ham",
-            "approxHp": "Section 4",
             "primaryChamp": "7-Star Sentry / Karolina Dean",
             "backupChamp": "Jean Grey / Spider-Woman",
-            "notes": "Avoid throwing specials while Porker Poppers are stacked; Sentry/Karolina handle cleanly."
+            "notes": "You are Heal Blocked. Use the Special the node asks for, and remember that Purifying or being immune to a debuff damages you. Matchup: Avoid throwing specials while Porker Poppers are stacked; Sentry/Karolina handle cleanly."
           },
           {
             "fightNumber": 20,
             "defender": "Viv Vision",
-            "approxHp": "Section 4",
             "primaryChamp": "7-Star Karolina Dean / Kushala",
             "backupChamp": "Hulkling / Medusa",
-            "notes": "Control Viv's Solar Energy/Phase cleanly; watch Power Drain."
+            "notes": "Armor Break immune. A well-timed block can trigger her Phase, you are Rooted during her Specials and must block their contact hits. Use a Special after a Heavy knockdown. Matchup: Control Viv's Solar Energy/Phase cleanly; watch Power Drain."
           },
           {
             "fightNumber": 21,
             "defender": "Annihilus",
-            "approxHp": "Section 4",
             "primaryChamp": "7-Star Sentry / Okoye / Medusa",
             "backupChamp": "Hulkling / Heimdall",
-            "notes": "BUFFED UP ROADBLOCK (min 3 buffs): Keep 3+ buffs active and avoid getting cornered by Stifle/Unstoppable!"
+            "notes": "No damage to him with fewer than three buffs on you. Well-block his projectiles, and do not Purify debuffs. Matchup: BUFFED UP ROADBLOCK (min 3 buffs): Keep 3+ buffs active and avoid getting cornered by Stifle/Unstoppable!"
           },
           {
             "fightNumber": 22,
             "defender": "Mole Man",
-            "approxHp": "Section 4",
             "primaryChamp": "7-Star Jean Grey (MVP) / Karolina Dean",
             "backupChamp": "Spider-Woman / Okoye",
-            "notes": "HUBRIS / FRENZY ROADBLOCK: Jean Grey or Karolina Dean handles Mole Man's True Accuracy & Unstoppable cleanly (1-shot capable!)."
+            "notes": "Stun immune. He takes real damage only during his own Specials, then takes a burst afterwards. Step away to shed Fatigue and watch the Bubble Shield from blocking. Matchup: HUBRIS / FRENZY ROADBLOCK: Jean Grey or Karolina Dean handles Mole Man's True Accuracy & Unstoppable cleanly (1-shot capable!)."
           },
           {
             "fightNumber": 23,
             "defender": "Dani Moonstar",
-            "approxHp": "Section 4",
             "primaryChamp": "7-Star Jean Grey (MVP)",
             "backupChamp": "Karolina Dean / Sentry",
-            "notes": "Jean Grey counters Dani's Illusion/Falter cleanly for an easy 1-shot!"
+            "notes": "Do not remove or block her buffs, or you lose a quarter of your health. Intercepts pause her combo build, and blocking builds Falter. Matchup: Jean Grey counters Dani's Illusion/Falter cleanly for an easy 1-shot!"
           },
           {
             "fightNumber": 24,
             "defender": "Tigra",
-            "approxHp": "Section 4",
             "primaryChamp": "7-Star Kushala / Jean Grey",
             "backupChamp": "Karolina Dean / Sentry",
-            "notes": "Parry-Heavy + SP3 rotation; dex SP1 cleanly to avoid Neutralize/Rupture melt."
+            "notes": "Immune to damaging effects. Unblockable goes to whoever is in range, staying close too long Neutralizes you, and immunities cost health. Keep her off the wall. Matchup: Parry-Heavy + SP3 rotation; dex SP1 cleanly to avoid Neutralize/Rupture melt."
           },
           {
             "fightNumber": 25,
             "defender": "Ares (Boss)",
-            "approxHp": "Boss",
             "primaryChamp": "7-Star Stellar-Forged Star-Lord / Heimdall",
             "backupChamp": "Jean Grey / Sentry / Full Team",
-            "notes": "Ares Boss: Persistent pre-fight Furies/Cruelties (Stellar Star-Lord & Heimdall) bypass Ares's buff caps! SP1 (orange Axe): Dex, Parry, Parry, Light, Dex. SP2 (blue Sword): Parry, Parry, Light, Dex, Dex, Swipe Up."
+            "notes": "Answer every hit of his SP1 and SP2 with the right input: Sword is a well-timed block, Axe a dodge, Spear a Light attack, Minigun a swipe up or down. SP1 (orange axe): dodge, parry, parry, light, dodge. SP2 (blue sword): parry, parry, light, dodge, dodge, swipe. SP3 is a knockout. Phases: your health percentage cannot exceed his; he then favours two-bar Specials; from 60% punish only with the Act of Aggression the fight picks; from 30% he gains Haste; at 1% keep avoiding Special hits and intercepting to strip his Immortality. Matchup: Ares Boss: Persistent pre-fight Furies/Cruelties (Stellar Star-Lord & Heimdall) bypass Ares's buff caps! SP1 (orange Axe): Dex, Parry, Parry, Light, Dex. SP2 (blue Sword): Parry, Parry, Light, Dex, Dex, Swipe Up."
           }
-        ]
+        ],
+        "mapId": "me_pain2024_fin_quest"
       }
     },
     {
@@ -5646,204 +5556,180 @@
           {
             "fightNumber": 1,
             "defender": "Hulkling",
-            "approxHp": "Section 1",
             "primaryChamp": "7-Star Serpent / Shathra",
             "backupChamp": "Onslaught / Deathless Thanos",
-            "notes": "Ramp Serpent's charges early; Shathra feasts on Hulkling's buffs."
+            "notes": "He takes almost no damage except from SP1 and SP2 landing on his Block, and keeps heavy Protection until knocked down. Heroes get Superiority here, which boosts Specials into his Block. Matchup: Ramp Serpent's charges early; Shathra feasts on Hulkling's buffs."
           },
           {
             "fightNumber": 2,
             "defender": "Absorbing Man",
-            "approxHp": "Section 1",
             "primaryChamp": "7-Star Onslaught / Deathless She-Hulk",
             "backupChamp": "Mister Sinister / Serpent",
-            "notes": "Onslaught's Neuroshocks bypass Abs Man's form resistances cleanly."
+            "notes": "Immune to damaging effects. Keep hitting (6 seconds idle drains you) and knock him down with a Heavy to swap your damage between Physical and Energy. Parry gives an Armor Break. Matchup: Onslaught's Neuroshocks bypass Abs Man's form resistances cleanly."
           },
           {
             "fightNumber": 3,
-            "defender": "Infamous Iron Man",
-            "approxHp": "Section 1",
+            "defender": "Iron Man (Infamous)",
             "primaryChamp": "7-Star Onslaught / Mister Sinister",
             "backupChamp": "Deathless She-Hulk / Count Nefaria",
-            "notes": "Reversed Buffed Up: low-buff Villain carries (Onslaught, Sinister, D-She-Hulk) dominate iDoom cleanly."
+            "notes": "Three or more unique buffs on you means no damage to him, and being immune to anything costs half your health. After each of his Specials, knock him down with a Heavy within 10 seconds. Matchup: Reversed Buffed Up: low-buff Villain carries (Onslaught, Sinister, D-She-Hulk) dominate iDoom cleanly."
           },
           {
             "fightNumber": 4,
             "defender": "Onslaught",
-            "approxHp": "Section 1",
             "primaryChamp": "7-Star Mister Sinister / Deathless She-Hulk",
             "backupChamp": "Bastion / Serpent",
-            "notes": "Sinister's Regen/Degens or Bastion's Tech kit handles Onslaught smoothly."
+            "notes": "Buffs on you and debuffs on him lower your Critical Rating. Intercept while you hold the Power Sting from filling a bar to pass it to him. He is Unstoppable on Heavies. Matchup: Sinister's Regen/Degens or Bastion's Tech kit handles Onslaught smoothly."
           },
           {
             "fightNumber": 5,
             "defender": "Jessica Jones",
-            "approxHp": "Section 1",
             "primaryChamp": "7-Star Serpent / Onslaught",
             "backupChamp": "Mister Sinister / Deathless Thanos",
-            "notes": "Serpent's True Focus + burst tears through Jessica Jones's Physical Resistance."
+            "notes": "Knock her down after you fill a bar or she turns Debuff Immune. Criticals matter, Protection stacks need Heavy or Special enders, and losing your combo while stacked hurts badly. Matchup: Serpent's True Focus + burst tears through Jessica Jones's Physical Resistance."
           },
           {
             "fightNumber": 6,
             "defender": "Jabari Panther",
-            "approxHp": "Section 1",
             "primaryChamp": "7-Star Bastion / Onslaught",
             "backupChamp": "Mister Sinister / Serpent",
-            "notes": "Watch Cleanse/Hunt timers; Bastion or Onslaught clears Jabari reliably."
+            "notes": "Falter arrives every 15 seconds unless you are out of range, Stagger builds up close, and striking your Block heals her. Hit a Light combo ender to stop her Cleanse, and never repeat a Special. Matchup: Watch Cleanse/Hunt timers; Bastion or Onslaught clears Jabari reliably."
           },
           {
             "fightNumber": 7,
             "defender": "Nebula",
-            "approxHp": "Section 2",
             "primaryChamp": "7-Star Serpent / Deathless Thanos",
             "backupChamp": "Venom / Scream",
-            "notes": "BUFFED UP ROADBLOCK (min 3 buffs): Serpent, Deathless Thanos, or Venom easily keeps 3+ buffs active."
+            "notes": "She Auto-Blocks basics unless you hold several buffs. Do not fall far behind (Root), and do not Purify or Cleanse debuffs off yourself. Matchup: BUFFED UP ROADBLOCK (min 3 buffs): Serpent, Deathless Thanos, or Venom easily keeps 3+ buffs active."
           },
           {
             "fightNumber": 8,
             "defender": "Northstar",
-            "approxHp": "Section 2",
             "primaryChamp": "7-Star Serpent (MVP)",
             "backupChamp": "Bastion / Mister Sinister",
-            "notes": "MISS ROADBLOCK: Serpent's True Focus completely bypasses Northstar's Miss/Glancing mechanics!"
+            "notes": "Basic attacks do nothing and Specials only unlock during or after a dash or a punish. Every ten blocks makes her next attack Unblockable. Matchup: MISS ROADBLOCK: Serpent's True Focus completely bypasses Northstar's Miss/Glancing mechanics!"
           },
           {
             "fightNumber": 9,
-            "defender": "Destroyer",
-            "approxHp": "Section 2",
+            "defender": "The Destroyer",
             "primaryChamp": "7-Star Deathless She-Hulk / Onslaught",
             "backupChamp": "Serpent / Count Nefaria",
-            "notes": "D-She-Hulk's Slow/Wither controls Destroyer's Power Gain & Unstoppable cleanly."
+            "notes": "Unblockable every 12 seconds goes to whoever is in range when it triggers. Punishing his Heavy gives you Grit; SP1 Roots you. Matchup: D-She-Hulk's Slow/Wither controls Destroyer's Power Gain & Unstoppable cleanly."
           },
           {
             "fightNumber": 10,
             "defender": "Photon",
-            "approxHp": "Section 2",
             "primaryChamp": "7-Star Serpent / Onslaught",
             "backupChamp": "Bastion / Mister Sinister",
-            "notes": "Serpent True Focus bypasses Pure Light Untouchable; Onslaught Neuroshocks shred her."
+            "notes": "Power generates on its own and three bars removes half your health, so spend at one or two. Wait 15 seconds between Specials and never sit at zero Power. Matchup: Serpent True Focus bypasses Pure Light Untouchable; Onslaught Neuroshocks shred her."
           },
           {
             "fightNumber": 11,
             "defender": "Adam Warlock",
-            "approxHp": "Section 2",
             "primaryChamp": "7-Star Serpent / Deathless Thanos",
             "backupChamp": "Venom / Scream",
-            "notes": "BUFFED UP ROADBLOCK (min 3 buffs): Maintain 3+ buffs and manage Sovereignty Pod cleanly."
+            "notes": "He takes no damage with fewer than three buffs on you. Do not intercept with a Medium, and keep your Power below his. Matchup: BUFFED UP ROADBLOCK (min 3 buffs): Maintain 3+ buffs and manage Sovereignty Pod cleanly."
           },
           {
             "fightNumber": 12,
             "defender": "Ægon",
-            "approxHp": "Section 2",
             "primaryChamp": "7-Star Onslaught / Serpent",
             "backupChamp": "Mister Sinister / Deathless She-Hulk",
-            "notes": "Burst Ægon down quickly before his combo/Tenacity scales."
+            "notes": "Your hits deal nothing: only inflicting non-Stun debuffs damages him. Intercept a dash with a basic for Bulwark. Matchup: Burst Ægon down quickly before his combo/Tenacity scales."
           },
           {
             "fightNumber": 13,
             "defender": "Cassie Lang",
-            "approxHp": "Section 3",
             "primaryChamp": "7-Star Serpent (MVP)",
             "backupChamp": "Onslaught / Bastion",
-            "notes": "Once Serpent throws SP1, Cassie cannot Evade or trigger Miss—watch Power Stings."
+            "notes": "Every 15 seconds she swaps between Evading basics and making Specials Miss, so attack with whichever is open. Do not dodge back twice in a row. Matchup: Once Serpent throws SP1, Cassie cannot Evade or trigger Miss—watch Power Stings."
           },
           {
             "fightNumber": 14,
             "defender": "Gwenpool",
-            "approxHp": "Section 3",
             "primaryChamp": "7-Star Onslaught / Mister Sinister",
             "backupChamp": "Serpent / Bastion",
-            "notes": "Manage Bleeds and Gwenpool's special survivability cleanly."
+            "notes": "Your controls reverse on a cycle, you gain Power only when she uses a Special, and her Specials are Unblockable. End a Light combo to clear Imminent Death. Matchup: Manage Bleeds and Gwenpool's special survivability cleanly."
           },
           {
             "fightNumber": 15,
             "defender": "Iron Fist",
-            "approxHp": "Section 3",
             "primaryChamp": "7-Star Onslaught / Mister Sinister",
             "backupChamp": "Serpent / Deathless She-Hulk",
-            "notes": "Parry specials, stay under 10 charges, and Heavy after final special hit to strip Protection."
+            "notes": "No buffs for you and no debuffs on him. Land a Heavy to strip his Protection, keep the pressure gauge up with basic hits and be on a Special when the Root timer ends. Matchup: Parry specials, stay under 10 charges, and Heavy after final special hit to strip Protection."
           },
           {
             "fightNumber": 16,
             "defender": "Toad",
-            "approxHp": "Section 3",
             "primaryChamp": "7-Star Deathless She-Hulk / Bastion",
             "backupChamp": "Onslaught / Mister Sinister",
-            "notes": "Poison-immune D-She-Hulk or double-immune Bastion trivializes Toad—alternate SP1/SP2."
+            "notes": "Immune to Shock. Do not strip his regeneration and do not let him hold three Prowess (Unblockable Specials). Intercepting removes Prowess. Matchup: Poison-immune D-She-Hulk or double-immune Bastion trivializes Toad—alternate SP1/SP2."
           },
           {
             "fightNumber": 17,
             "defender": "Heimdall",
-            "approxHp": "Section 3",
             "primaryChamp": "7-Star Serpent (MVP)",
             "backupChamp": "Onslaught / Deathless Thanos",
-            "notes": "Serpent loves Matador and True Focus bypasses Heimdall's Auto-Block; watch Power Drain."
+            "notes": "He stores all early damage until a Special knocks him down. Interrupt his Heavy to break his Brace, and do not dash back twice in a row. Matchup: Serpent loves Matador and True Focus bypasses Heimdall's Auto-Block; watch Power Drain."
           },
           {
             "fightNumber": 18,
             "defender": "Prowler",
-            "approxHp": "Section 3",
             "primaryChamp": "7-Star Serpent / Onslaught",
             "backupChamp": "Bastion / Mister Sinister",
-            "notes": "Manage double Power Removal timers and punish SP1 spacing cleanly."
+            "notes": "Your Power is drained on two timers, so spend it early. Keep striking him (or you are Incinerated) and do not repeat a Special. Matchup: Manage double Power Removal timers and punish SP1 spacing cleanly."
           },
           {
             "fightNumber": 19,
             "defender": "Spider-Ham",
-            "approxHp": "Section 4",
             "primaryChamp": "7-Star Onslaught / Deathless She-Hulk",
             "backupChamp": "Mister Sinister / Count Nefaria",
-            "notes": "Avoid throwing specials into Porker Poppers; Sinister/Onslaught basic/heavy loops excel."
+            "notes": "You are Heal Blocked. Use the Special the node asks for, and remember that Purifying or being immune to a debuff damages you. Matchup: Avoid throwing specials into Porker Poppers; Sinister/Onslaught basic/heavy loops excel."
           },
           {
             "fightNumber": 20,
             "defender": "Viv Vision",
-            "approxHp": "Section 4",
             "primaryChamp": "7-Star Serpent / Deathless Thanos",
             "backupChamp": "Onslaught / Bastion",
-            "notes": "Serpent True Focus ignores Viv's Phase; watch Solar Energy Power Drain."
+            "notes": "Armor Break immune. A well-timed block can trigger her Phase, you are Rooted during her Specials and must block their contact hits. Use a Special after a Heavy knockdown. Matchup: Serpent True Focus ignores Viv's Phase; watch Solar Energy Power Drain."
           },
           {
             "fightNumber": 21,
             "defender": "Annihilus",
-            "approxHp": "Section 4",
             "primaryChamp": "7-Star Serpent / Deathless Thanos",
             "backupChamp": "Venom / Scream",
-            "notes": "BUFFED UP ROADBLOCK (min 3 buffs): Keep 3+ buffs active and avoid Stifle/Unstoppable corner traps!"
+            "notes": "No damage to him with fewer than three buffs on you. Well-block his projectiles, and do not Purify debuffs. Matchup: BUFFED UP ROADBLOCK (min 3 buffs): Keep 3+ buffs active and avoid Stifle/Unstoppable corner traps!"
           },
           {
             "fightNumber": 22,
             "defender": "Mole Man",
-            "approxHp": "Section 4",
             "primaryChamp": "7-Star Onslaught / Mister Sinister",
             "backupChamp": "Serpent / Deathless She-Hulk",
-            "notes": "HUBRIS ROADBLOCK: Sinister/Onslaught control Mole Man's Frenzy/Unstoppable cleanly."
+            "notes": "Stun immune. He takes real damage only during his own Specials, then takes a burst afterwards. Step away to shed Fatigue and watch the Bubble Shield from blocking. Matchup: HUBRIS ROADBLOCK: Sinister/Onslaught control Mole Man's Frenzy/Unstoppable cleanly."
           },
           {
             "fightNumber": 23,
             "defender": "Dani Moonstar",
-            "approxHp": "Section 4",
             "primaryChamp": "7-Star Serpent / Bastion",
             "backupChamp": "Onslaught / Mister Sinister",
-            "notes": "Serpent True Focus or Bastion's Tech counters bypass Dani's Falter/Illusion."
+            "notes": "Do not remove or block her buffs, or you lose a quarter of your health. Intercepts pause her combo build, and blocking builds Falter. Matchup: Serpent True Focus or Bastion's Tech counters bypass Dani's Falter/Illusion."
           },
           {
             "fightNumber": 24,
             "defender": "Tigra",
-            "approxHp": "Section 4",
             "primaryChamp": "7-Star Onslaught / Deathless She-Hulk",
             "backupChamp": "Serpent / Bastion",
-            "notes": "Dex SP1 cleanly and keep heavy/SP3 control so Tigra never loops Neutralize."
+            "notes": "Immune to damaging effects. Unblockable goes to whoever is in range, staying close too long Neutralizes you, and immunities cost health. Keep her off the wall. Matchup: Dex SP1 cleanly and keep heavy/SP3 control so Tigra never loops Neutralize."
           },
           {
             "fightNumber": 25,
             "defender": "Ares (Boss)",
-            "approxHp": "Boss",
             "primaryChamp": "7-Star Deathless Thanos / Serpent",
             "backupChamp": "Onslaught / Deathless She-Hulk / Full Team",
-            "notes": "Ares Boss: Learn Ares's weapon glows! SP1 (orange Axe): Dex, Parry, Parry, Light, Dex. SP2 (blue Sword): Parry, Parry, Light, Dex, Dex, Swipe Up. D-Thanos & Serpent carry phases strongly."
+            "notes": "Answer every hit of his SP1 and SP2 with the right input: Sword is a well-timed block, Axe a dodge, Spear a Light attack, Minigun a swipe up or down. SP1 (orange axe): dodge, parry, parry, light, dodge. SP2 (blue sword): parry, parry, light, dodge, dodge, swipe. SP3 is a knockout. Phases: your health percentage cannot exceed his; he then favours two-bar Specials; from 60% punish only with the Act of Aggression the fight picks; from 30% he gains Haste; at 1% keep avoiding Special hits and intercepting to strip his Immortality. Matchup: Ares Boss: Learn Ares's weapon glows! SP1 (orange Axe): Dex, Parry, Parry, Light, Dex. SP2 (blue Sword): Parry, Parry, Light, Dex, Dex, Swipe Up. D-Thanos & Serpent carry phases strongly."
           }
-        ]
+        ],
+        "mapId": "me_pain2024_fin_quest"
       }
     },
     {

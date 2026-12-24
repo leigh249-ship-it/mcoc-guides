@@ -173,11 +173,11 @@ const desc = volume ? `Carina's Challenges ${volume.name}: all ${volume.challeng
         </section>
       )}
 
-      {challenge.videos && (
+      {(challenge.videos || map) && (
         <section class="space-y-2">
-          <h2 class="text-xl font-bold border-b border-zinc-800 pb-2">Videos and sources</h2>
+          <h2 class="text-xl font-bold border-b border-zinc-800 pb-2">{challenge.videos ? 'Videos and sources' : 'Sources'}</h2>
           <ul class="text-sm space-y-1">
-            {challenge.videos.map((v) => <li><a href={v.url} target="_blank" rel="noopener" class="text-blue-400 hover:underline">{v.title}</a> <span class="text-zinc-500">by {v.by}</span></li>)}
+            {challenge.videos?.map((v) => <li><a href={v.url} target="_blank" rel="noopener" class="text-blue-400 hover:underline">{v.title}</a> <span class="text-zinc-500">by {v.by}</span></li>)}
           </ul>
           {map && <p class="text-xs text-zinc-500">Node text: <a href={vaultUrl} target="_blank" rel="noopener" class="hover:underline">MCOC Vault</a>.</p>}
         </section>
