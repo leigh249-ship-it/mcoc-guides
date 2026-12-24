@@ -87,7 +87,7 @@ const label = 'text-xs uppercase tracking-wider text-zinc-500';
             <div class="flex items-center justify-between gap-2"><span class="font-medium text-zinc-100">Suicides</span><span class={`text-xs px-2 py-1 rounded border ${verdictStyle[f.suicides.verdictKey] ?? ''}`}>{f.suicides.verdict}</span></div>
             <p class="text-zinc-300"><span class="text-purple-400">Team:</span> {f.suicides.teams}</p>
             <p class="text-zinc-300">{f.suicides.strategy}</p>
-            <p class="text-zinc-400"><span class="text-zinc-500">Hazards:</span> {f.suicides.hazards}</p>
+            {f.suicides.hazards && <p class="text-zinc-400"><span class="text-zinc-500">Hazards:</span> {f.suicides.hazards}</p>}
           </div>
         </article>
       ))}

@@ -23,6 +23,7 @@
     "2 second Passive Stun on Special 3"
   ],
   "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity and no healing.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Awakened for Indomitable Will; Shock chance rises with sig level",

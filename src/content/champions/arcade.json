@@ -33,6 +33,7 @@
   "synergyBonuses": "Claws (Kraven, Black Cat, Wolverine: Arcade Auto-Block grants 3s +80% Fury Buff; Black Cat starts with 3s Combo Shield Passive; Kraven Bleed Immune & personal Bleeds +50% duration / -33% potency; Wolverine -20% Opponent Evade Ability Accuracy per personal Bleed); The Battlerealm's Funniest Home Videos (Spider-Ham, Mojo: +5% Max Power on any knockdown, 10s CD); The Most Dangerous Game (Spiral, Dazzler, Longshot, Nightcrawler, Colossus: +4% Attack during SP1/SP2 per living Synergy Champion); Avengers Arena (Darkhawk, Elsa Bloodstone, Captain Britain, Wolverine (X-23): +115 Crit Damage Rating); My Revenge (Spider-Man (Classic), Storm, Wolverine, Gambit, Cyclops (Blue Team): +155 Crit Rating). || Incoming: Sharp Dressed Men (Mr. Knight) — All Champions: +155 Critical Rating.",
   "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Arcade",
   "suicideRating": "Neutral",
+  "suicideNotes": "Spend 2 Prize Tickets on the Poison immunity prize to make Liquid Courage free (not against Cosmic Champions).",
   "rotations": {
     "short": "Collect Arcade Tokens with Poison Clouds and spend Prize Tickets before the fight for the immunity you need.",
     "long": "Reach 10 Tokens to Auto-Block, park the Booby Trap under them and keep Debuffs up for Despair and Inequity."

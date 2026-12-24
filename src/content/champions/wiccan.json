@@ -21,6 +21,7 @@
     "Regeneration on Special 1"
   ],
   "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity; the Regeneration on Special 1 offsets a little of the damage.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Awakened for Spell Mastery",

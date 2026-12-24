@@ -93,7 +93,6 @@
    "chapter": 1,
    "quest": "1.1 – 1.6",
    "title": "Obscured Entrance (Rounds 1–6)",
-   "globalNode": "None",
    "notableDefendersAndBosses": "Low-PI warm-up fights; 1.2 features a 1-energy Hawkeye useful for fast daily Solo Event testing.",
    "recommendedChamps": "Any 3*/4*+ roster",
    "difficulty": "1/5 - Easy"
@@ -102,7 +101,7 @@
    "chapter": 2,
    "quest": "2.1 – 2.6",
    "title": "Shadowed Path (Rounds 1–6)",
-   "globalNode": "None (Local Power Gain / Unblockable nodes in late rounds)",
+   "globalNode": "Local Power Gain and Unblockable nodes in late rounds only",
    "notableDefendersAndBosses": "Gradual step-up in health and local specials (e.g., 2.5 Enhanced Power Gain); straightforward clear with modern 4*/5* champs.",
    "recommendedChamps": "Any 4*/5*+ roster",
    "difficulty": "2/5 - Moderate"
@@ -849,7 +848,6 @@
    "quest": "4.4",
    "fightNumber": 8,
    "defender": "Thanos (Boss)",
-   "globalNode": "None (Kinetic Reactor)",
    "localNodes": "Kinetic Reactor, Debuff Immunity (No Spiked Armor)",
    "difficulty": {
     "score": 3,

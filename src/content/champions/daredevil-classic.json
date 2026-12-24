@@ -31,5 +31,7 @@
     "long": "Chain Special Attacks to keep the Critical Rating boost up."
   },
   "defenseTips": "Use True Strike or True Accuracy against his Evade, or Critical Resistance.",
-  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-daredevil-classic/"
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-daredevil-classic/",
+  "bestRelic": "Bullseye statcast",
+  "relicSourceUrl": "https://www.mcocguideblog.com/2025/02/mcoc-relic-guide.html"
 }

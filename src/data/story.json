@@ -28346,7 +28346,6 @@
            "phase": 4,
            "name": "Final Objective",
            "hpRange": "5% Health and Below",
-           "healthCap": "None",
            "mechanics": "At phase start, Scytalis Purifies all Debuffs and gains Corrupted Armor. For the rest of the fight Scytalis has a 100% chance to Evade Heavy Attacks even while Stunned. Traps only arm themselves after 7.50 seconds at the end of Special Attack 2. Corrupted Armor can no longer be removed by Traps. Knocking Scytalis into her own Traps grants a Prowess Passive (+10% Special Attack Damage). Cracks form on Corrupted Armor allowing each hit of a Special Attack to remove 10% damage reduction while a Prowess is active. Each Special Attack hit consumes a Prowess effect.",
            "strategy": "Bait SP2 and wait 7.5s for the Trap to arm. Never use Heavy attacks; knock her into the Trap with a Special Attack to build Prowess and strip 10% Damage Reduction per Special hit until she falls."
           }
@@ -28827,7 +28826,6 @@
            "phase": 4,
            "name": "Gamma Meltdown",
            "hpRange": "10% Health and Below",
-           "healthCap": "None",
            "removalRule": "No Removal Charge required. Each reflected Radiation Blast strips 20% of Corrupted Armor's damage reduction (increased by +5% per Well-Timed Block reflection).",
            "strategy": "Play ping-pong with green Radiation Blasts using Parry or Heavy attacks while Dexing red/orange Fire Blasts. Each bounce chips down the green armor potency counter until his Corrupted Armor drops and you finish him."
           }

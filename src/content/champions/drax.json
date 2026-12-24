@@ -31,5 +31,7 @@
     "long": "Chain Specials to stack Fury Buffs; SP3 guarantees Fury and Bleed."
   },
   "defenseTips": "Nullify his Fury Buffs; Bleed immunity cuts the rest.",
-  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-drax/"
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-drax/",
+  "bestRelic": "Superior Iron Man statcast",
+  "relicSourceUrl": "https://www.mcocguideblog.com/2025/02/mcoc-relic-guide.html"
 }

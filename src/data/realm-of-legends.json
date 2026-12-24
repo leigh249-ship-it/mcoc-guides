@@ -147,7 +147,7 @@
     "verdictKey": "optimal",
     "teams": "Ghost, Corvus Glaive, Guillotine 2099, Kitty Pryde, Omega Red, Hercules, Ægon, Colossus, Warlock",
     "strategy": "Fastest way to melt Winter Soldier (especially for Level 3 Health Potion farming). Double-immunes (G2099, Warlock, Ultron) and Ghost/Kitty/Corvus clear him in 25–45 seconds with +60% attack.",
-    "hazards": "None—just avoid unnecessary SP1/SP2 spam on non-immune ramp champs."
+    "hazards": "Just avoid unnecessary SP1/SP2 spam on non-immune ramp champs."
    }
   },
   {
@@ -174,7 +174,7 @@
     "verdictKey": "optimal",
     "teams": "Ghost, Corvus Glaive, Guillotine 2099, Kitty Pryde, Omega Red, Hercules, Ægon, Warlock",
     "strategy": "Zero Suicides hazards; +60% attack speeds up both full clears and WS -> CM potion farming loops. Finish with G2099 SP3 if carrying combo forward.",
-    "hazards": "None (Poison immunity only affects Poison attackers, not your Suicides)."
+    "hazards": "Poison immunity only affects Poison attackers, not your Suicides."
    }
   },
   {
@@ -282,7 +282,7 @@
     "verdictKey": "optimal",
     "teams": "Corvus Glaive, Medusa, Magneto (Red — SP3 nuke), Ghost, Guillotine 2099, Warlock, Hulkling, Ægon",
     "strategy": "Free Suicides melt—Magneto SP3 ignores Recoil, Corvus gains a Tech charge & bursts fast, and Medusa/Hulkling ignore Poison.",
-    "hazards": "None (double immunity only blocks Bleed/Poison damage, not your Suicides)."
+    "hazards": "Double immunity only blocks Bleed/Poison damage, not your Suicides."
    }
   },
   {
@@ -308,8 +308,7 @@
     "verdict": "Optimal (Keep ON)",
     "verdictKey": "optimal",
     "teams": "Omega Red, Colossus, Kitty Pryde, Ghost, Guillotine 2099, Warlock, Ultron, Ægon, Onslaught",
-    "strategy": "Complete punching bag under Suicides—especially for Bleed-immune Mutants & #Robots.",
-    "hazards": "None."
+    "strategy": "Complete punching bag under Suicides—especially for Bleed-immune Mutants & #Robots."
    }
   },
   {
@@ -389,8 +388,7 @@
     "verdict": "Optimal (Keep ON)",
     "verdictKey": "optimal",
     "teams": "Any Suicides Carry (Ghost, Corvus, G2099, Kitty, Ægon, Hercules, Warlock, Omega Red)",
-    "strategy": "Free speed-clear—push to SP2 so his own self-damage stacks on top of your +60% Suicides attack.",
-    "hazards": "None."
+    "strategy": "Free speed-clear—push to SP2 so his own self-damage stacks on top of your +60% Suicides attack."
    }
   },
   {

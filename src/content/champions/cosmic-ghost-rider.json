@@ -20,6 +20,7 @@
     "Controllable Buffs: Armor Up, Fury, Precision, Cruelty, Power Gain, Unblockable, Vigilance, Aptitude"
   ],
   "suicideRating": "Friendly",
+  "suicideNotes": "Bleed immune, so Double Edge is free.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Awakened for Damnation (Cosmic Vengeance)",

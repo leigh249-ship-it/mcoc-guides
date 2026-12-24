@@ -66,7 +66,7 @@ const label = 'text-xs uppercase tracking-wider text-zinc-500';
           <div class="rounded-lg bg-zinc-900/70 border border-zinc-800 p-4 text-sm space-y-1.5">
             <div class="flex items-baseline justify-between gap-2"><strong class="text-zinc-100">{c.title}</strong><span class="text-xs text-zinc-500 shrink-0">{c.difficulty}</span></div>
             <p class="text-xs text-purple-300">Quest {c.quest}</p>
-            <p class="text-zinc-300"><span class="text-zinc-500">Global node:</span> {c.globalNode}</p>
+            {c.globalNode && <p class="text-zinc-300"><span class="text-zinc-500">Global node:</span> {c.globalNode}</p>}
             <p class="text-zinc-300"><span class="text-zinc-500">Notable fights:</span> {c.notableDefendersAndBosses}</p>
             <p class="text-zinc-200"><span class="text-purple-400">Use:</span> {c.recommendedChamps}</p>
           </div>
@@ -88,7 +88,7 @@ const label = 'text-xs uppercase tracking-wider text-zinc-500';
                 <strong class="text-zinc-100">Fight {f.fightNumber}: {f.defender}</strong>
                 <span class={`text-xs px-2 py-1 rounded border ${diffStyle(f.difficulty.score)}`}>{f.difficulty.rating}</span>
               </div>
-              <p class="text-xs text-zinc-400"><span class="text-zinc-500">Global node:</span> {f.globalNode} · <span class="text-zinc-500">Local nodes:</span> {f.localNodes}</p>
+              <p class="text-xs text-zinc-400">{f.globalNode && <><span class="text-zinc-500">Global node:</span> {f.globalNode} · </>}<span class="text-zinc-500">Local nodes:</span> {f.localNodes}</p>
               <p class="text-zinc-300"><span class="text-purple-400">Use:</span> {f.standard.primaryChamps}</p>
               <p class="text-zinc-400"><span class="text-zinc-500">Backup:</span> {f.standard.backupChamps}</p>
               <p class="text-zinc-300">{f.standard.strategy}</p>

@@ -30,8 +30,7 @@ const picks = champions.map((champ) => {
   if (champ.data.relicSourceUrl) {
     return {
       champ,
-      // The chart calls the Hulk Battlecast "Red Hulk".
-      battle: chartNames(text, 'battlecast').map((n) => (n === 'Red Hulk' ? 'Hulk' : n)),
+      battle: chartNames(text, 'battlecast'),
       stat: chartNames(text, 'statcast').map((n) => statcastPicks.find((s) => s.match.test(`${n} statcast`))?.label ?? n),
     };
   }

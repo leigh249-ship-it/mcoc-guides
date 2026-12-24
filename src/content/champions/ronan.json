@@ -35,5 +35,7 @@
     "long": "Chain Stuns, use Heavies to strip Armor and SP2 against heavy Buffs."
   },
   "defenseTips": "Use Stun immunity or Limber.",
-  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-ronan/"
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-ronan/",
+  "bestRelic": "Superior Iron Man statcast",
+  "relicSourceUrl": "https://www.mcocguideblog.com/2025/02/mcoc-relic-guide.html"
 }

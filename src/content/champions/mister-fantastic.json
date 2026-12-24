@@ -18,6 +18,7 @@
     "Fury scaling with opponent Debuffs"
   ],
   "suicideRating": "Friendly",
+  "suicideNotes": "No Bleed or Poison immunity and no healing.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Awakened for The Smartest Man in the Battlerealm",

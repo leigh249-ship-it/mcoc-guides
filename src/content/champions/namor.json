@@ -20,6 +20,7 @@
     "Thorns-style Energy damage return with Signature"
   ],
   "suicideRating": "Friendly",
+  "suicideNotes": "No Bleed or Poison immunity; the Regeneration on his Specials offsets a little of the damage.",
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Awakened for Hydrokinetic Armor; damage reduction scales with sig level",
