@@ -5,7 +5,7 @@ export interface Battlecast {
   name: string;
   cls: 'Cosmic' | 'Mutant' | 'Mystic' | 'Science' | 'Skill' | 'Tech';
   released?: string;
-  prestige: number;
+  prestige?: number;
   striker: string;
   innate: string;
   abilities: [string, string][];
@@ -56,6 +56,13 @@ export const battlecasts: Battlecast[] = [
     ],
     attributes: ['+7.2% Fury and Cruelty duration', '+4.8% Fury and Cruelty Ability Accuracy', '+2.4% Fury and Cruelty potency'],
     bonusFor: 'Gamora, Hyperion, King Groot',
+  },
+  {
+    name: 'The Cosmic Egg', cls: 'Cosmic', released: 'October 2025',
+    striker: 'Venom the Duck: the first hit activates every Symbiote Buff locked in the RNA Bank, which holds up to 6.',
+    innate: 'RNA Mutation: Buffs activated from the RNA Bank last longer.',
+    abilities: [['Toxic Armor Chance', 'Toxic Armor Buffs gain Ability Accuracy.']],
+    attributes: ['Three slots, each choosing from RNA Fury, Precision, Power Rate, Armor Up, Regeneration or Perfect Block: start a fight with that Buff banked if none is there'],
   },
   {
     name: 'Storm', cls: 'Mutant', released: 'November 2022', prestige: 1736,
@@ -269,40 +276,67 @@ export const battlecasts: Battlecast[] = [
   },
 ];
 
-// The twelve August 2025 sets. Each set is one class and primary stat, with five secondary variants.
-export interface StatcastSet {
-  set: string;
-  primary: string;
-  variants: [string, string][];
-  statue?: string;
-}
+// Every Statcast statue: one class and primary stat, with five secondary variants.
+// Stats from MCOC Vault's game data; the first batch matches Kabam's academy page apart from the two Mystic sets noted on the page.
+const stat: Record<string, string> = {
+  AP: 'Armor Penetration', AR: 'Armor', BP: 'Block Proficiency', CD: 'Critical Damage', CR: 'Critical Rating', CS: 'Critical Resistance',
+  EP: 'Energy Penetration', ER: 'Energy Resistance', PP: 'Physical Penetration', PR: 'Physical Resistance', SD: 'Special Damage',
+};
 
-const variants = (list: string): [string, string][] =>
-  list.split(', ').map((v) => v.split('=') as [string, string]);
+export const statcastSets = `
+Piercing Cosmic|Hulkling|Armor Penetration|Finesse=CR, Talent=SD, Insulation=ER, Ferocity=CD, Blocking=BP
+Armoured Cosmic|Superior Iron Man|Armor|Finesse=CR, Talent=SD, Insulation=ER, Ferocity=CD, Blocking=BP
+Shielded Cosmic|Heimdall|Block Proficiency|Penetration=AP, Impact=PP, Conduction=EP, Ferocity=CD, Protection=AR
+Sturdy Cosmic|Terrax|Critical Resistance|Penetration=AP, Impact=PP, Conduction=EP, Ferocity=CD, Protection=AR
+Expert Mutant|Magneto|Special Damage|Penetration=AP, Ferocity=CD, Insulation=ER, Toughness=PR, Blocking=BP
+Armoured Mutant|Colossus|Armor|Penetration=AP, Ferocity=CD, Insulation=ER, Toughness=PR, Blocking=BP
+Conductive Mutant|Domino|Energy Penetration|Impact=PP, Ferocity=CD, Insulation=ER, Toughness=PR, Protection=AR
+Sturdy Mutant|Apocalypse|Critical Resistance|Impact=PP, Ferocity=CD, Insulation=ER, Toughness=PR, Protection=AR
+Shielded Mystic|The Destroyer|Block Proficiency|Finesse=CR, Ferocity=CD, Insulation=ER, Blunting=CS, Protection=AR
+Insulated Mystic|Kushala|Energy Resistance|Finesse=CR, Ferocity=CD, Toughness=PR, Blunting=CS, Protection=AR
+Armoured Mystic|Unstoppable Colossus|Armor|Impact=PP, Talent=SD, Ferocity=CD, Blunting=CS, Blocking=BP
+Conductive Mystic|Doctor Doom|Energy Penetration|Impact=PP, Talent=SD, Ferocity=CD, Blunting=CS, Blocking=BP
+Shielded Science|Captain America (Infinity War)|Block Proficiency|Finesse=CR, Ferocity=CD, Insulation=ER, Blunting=CS, Protection=AR
+Tough Science|Thing|Physical Resistance|Finesse=CR, Ferocity=CD, Insulation=ER, Blunting=CS, Protection=AR
+Impactful Science|Morbius|Physical Penetration|Conduction=EP, Toughness=PR, Blunting=CS, Protection=AR, Blocking=BP
+Insulated Science|Human Torch|Energy Resistance|Conduction=EP, Toughness=PR, Blunting=CS, Protection=AR, Blocking=BP
+Precise Skill|Bullseye|Critical Rating|Ferocity=CD, Talent=SD, Insulation=ER, Blunting=CS, Protection=AR
+Tough Skill|Punisher|Physical Resistance|Ferocity=CD, Talent=SD, Insulation=ER, Blunting=CS, Protection=AR
+Cruel Skill|Karnak|Critical Damage|Finesse=CR, Impact=PP, Conduction=EP, Toughness=PR, Protection=AR
+Insulated Skill|Moondragon|Energy Resistance|Finesse=CR, Impact=PP, Conduction=EP, Toughness=PR, Protection=AR
+Cruel Tech|Prowler|Critical Damage|Finesse=CR, Talent=SD, Insulation=ER, Toughness=PR, Protection=AR
+Sturdy Tech|Iron Man|Critical Resistance|Finesse=CR, Talent=SD, Insulation=ER, Toughness=PR, Protection=AR
+Impactful Tech|Spider-Man (Stark Enhanced)|Physical Penetration|Penetration=AP, Conduction=EP, Toughness=PR, Blunting=CS, Protection=AR
+Insulated Tech|Red Skull|Energy Resistance|Penetration=AP, Conduction=EP, Toughness=PR, Blunting=CS, Protection=AR
+`
+  .trim()
+  .split('\n')
+  .map((line) => {
+    const [set, statue, primary, list] = line.split('|');
+    const variants = list.split(', ').map((v) => {
+      const [name, code] = v.split('=');
+      return [name, stat[code]];
+    });
+    return { set, statue, primary, variants };
+  });
 
-export const statcastSets: StatcastSet[] = [
-  { set: 'Piercing Cosmic', primary: 'Armor Penetration', statue: 'Hulkling', variants: variants('Finesse=Critical Rate, Talent=Special Damage, Insulation=Energy Resistance, Ferocity=Critical Damage, Blocking=Block Proficiency') },
-  { set: 'Armoured Cosmic', primary: 'Armor', variants: variants('Finesse=Critical Rate, Talent=Special Damage, Insulation=Energy Resistance, Ferocity=Critical Damage, Blocking=Block Proficiency') },
-  { set: 'Expert Mutant', primary: 'Special Damage', statue: 'Magneto', variants: variants('Penetration=Armor Penetration, Ferocity=Critical Damage, Insulation=Energy Resistance, Toughness=Physical Resistance, Blocking=Block Proficiency') },
-  { set: 'Armoured Mutant', primary: 'Armor', variants: variants('Penetration=Armor Penetration, Ferocity=Critical Damage, Insulation=Energy Resistance, Toughness=Physical Resistance, Blocking=Block Proficiency') },
-  { set: 'Shielded Mystic', primary: 'Block Proficiency', variants: variants('Finesse=Critical Rate, Ferocity=Armor Penetration, Insulation=Physical Resistance, Blunting=Critical Resistance, Protection=Armor') },
-  { set: 'Insulated Mystic', primary: 'Energy Resistance', statue: 'Kushala', variants: variants('Finesse=Critical Rate, Ferocity=Armor Penetration, Toughness=Physical Resistance, Blunting=Critical Resistance, Protection=Armor') },
-  { set: 'Shielded Science', primary: 'Block Proficiency', statue: 'Captain America (Infinity War)', variants: variants('Finesse=Critical Rate, Ferocity=Critical Damage, Insulation=Energy Resistance, Blunting=Critical Resistance, Protection=Armor') },
-  { set: 'Tough Science', primary: 'Physical Resistance', variants: variants('Finesse=Critical Rate, Ferocity=Critical Damage, Insulation=Energy Resistance, Blunting=Critical Resistance, Protection=Armor') },
-  { set: 'Precise Skill', primary: 'Critical Rating', statue: 'Bullseye', variants: variants('Ferocity=Critical Damage, Talent=Special Damage, Insulation=Energy Resistance, Blunting=Critical Resistance, Protection=Armor') },
-  { set: 'Tough Skill', primary: 'Physical Resistance', variants: variants('Ferocity=Critical Damage, Talent=Special Damage, Insulation=Energy Resistance, Blunting=Critical Resistance, Protection=Armor') },
-  { set: 'Cruel Tech', primary: 'Critical Damage', variants: variants('Finesse=Critical Rate, Talent=Special Damage, Insulation=Energy Resistance, Toughness=Physical Resistance, Protection=Armor') },
-  { set: 'Sturdy Tech', primary: 'Critical Resistance', variants: variants('Finesse=Critical Rate, Talent=Special Damage, Insulation=Energy Resistance, Toughness=Physical Resistance, Protection=Armor') },
-];
-
-// Statues from later batches that Kabam's champion spotlights name.
-export const laterStatues = [
-  { name: 'Doctor Doom', cls: 'Mystic', boosts: 'Energy Penetration' },
-  { name: 'Heimdall', cls: 'Cosmic', boosts: 'Block Proficiency, with Critical Damage and Physical Penetration variants' },
-  { name: 'Human Torch', cls: 'Science', boosts: 'Energy Resistance, with an Energy Penetration variant' },
-  { name: 'Karnak', cls: 'Skill', boosts: 'An offensive stat; Kabam suggests it for Thor (Ragnarok)' },
-  { name: 'Morbius', cls: 'Science', boosts: 'Physical Penetration, with an Energy Penetration variant' },
-  { name: 'Spider-Man (Stark Enhanced)', cls: 'Tech', boosts: 'Physical Penetration' },
+// Rank-up costs, the same for Battlecasts and Statcasts (datamined, via MCOC Vault).
+// [stars, from rank, basic alloy, class alloy, celestial alloy, gold]
+export const relicRankCosts: [number, number, string, string, string, string][] = [
+  [3, 1, '2 × T1', '', '', '250,000'],
+  [4, 1, '3 × T1', '', '', '300,000'],
+  [4, 2, '2 × T2', '1 × T1', '', '600,000'],
+  [5, 1, '3 × T2', '2 × T1', '', '500,000'],
+  [5, 2, '3 × T3', '2 × T2', '', '750,000'],
+  [5, 3, '4 × T3', '3 × T2', '2 × T1', '850,000'],
+  [6, 1, '5 × T3', '4 × T2', '4 × T1', '750,000'],
+  [6, 2, '3 × T4', '5 × T2', '5 × T1', '950,000'],
+  [6, 3, '4 × T4', '2 × T3', '6 × T1', '1,100,000'],
+  [6, 4, '5 × T4', '4 × T3', '3 × T2', '1,250,000'],
+  [7, 1, '5 × T4', '3 × T3', '4 × T2', '800,000'],
+  [7, 2, '3 × T5', '5 × T3', '5 × T2', '1,200,000'],
+  [7, 3, '4 × T5', '2 × T4', '6 × T2', '1,600,000'],
+  [7, 4, '5 × T5', '4 × T4', '3 × T3', '1,840,000'],
 ];
 
 // Names champion pages use for Statcasts.

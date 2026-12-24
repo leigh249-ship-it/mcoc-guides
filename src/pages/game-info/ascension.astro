@@ -3,12 +3,20 @@ import GameInfoPage from '../../components/GameInfoPage.astro';
 
 const wiki = 'https://marvel-contestofchampions.fandom.com/wiki/';
 const news = 'https://playcontestofchampions.com/news/';
+const vault = 'https://mcocvault.com/progression';
+
+// 4 to 6-star, one-time cost (datamined, via MCOC Vault).
+const oneTime = [
+  { stars: 4, gain: '30%', dust: '50 × Tier 1', gold: '100,000' },
+  { stars: 5, gain: '20%', dust: '100 × Tier 1', gold: '500,000' },
+  { stars: 6, gain: '22%', dust: '200 × Tier 2', gold: '900,000' },
+];
 
 const costs = [
-  { level: 'A1', t2: '', t3: '', cls: '1', champ: '1' },
-  { level: 'A2', t2: '500', t3: '', cls: '10', champ: '2' },
-  { level: 'A3', t2: '500', t3: '200', cls: '20', champ: '2' },
-  { level: 'A4', t2: '500', t3: '500', cls: '30', champ: '2' },
+  { level: 'A1', t2: '', t3: '', cls: '1', champ: '1', gold: '' },
+  { level: 'A2', t2: '500', t3: '', cls: '10', champ: '2', gold: '100,000' },
+  { level: 'A3', t2: '500', t3: '200', cls: '20', champ: '2', gold: '100,000' },
+  { level: 'A4', t2: '500', t3: '500', cls: '30', champ: '2', gold: '100,000' },
 ];
 ---
 
@@ -18,6 +26,7 @@ const costs = [
   intro="Ascension raises a champion's stats beyond the normal rank cap. It works one way for 4 to 6-star champions and another for selected 7-stars."
   sources={[
     { label: 'Wiki: Upgrading', href: `${wiki}Upgrading` },
+    { label: 'MCOC Vault: datamined ascension figures', href: vault },
     { label: 'Kabam: Ascension has arrived', href: `${news}ascension-has-arrived/` },
     { label: 'Kabam: Ascension power scaling', href: `${news}ascension-power-scaling/` },
     { label: 'Kabam: Ascension insights', href: `${news}ascension-insights/` },
@@ -40,6 +49,16 @@ const costs = [
       <li><strong>Tier 1 Dust</strong> ascends 4 and 5-stars. <strong>Tier 2 Dust</strong> ascends 6-stars.</li>
       <li>Raises Attack, Health and Champion Rating (which can affect Arena scores and matchmaking). It does <strong>not</strong> raise Prestige.</li>
     </ul>
+    <h3 class="font-semibold text-zinc-100 mt-5 mb-2">Cost</h3>
+    <p class="gi-p mb-3">Datamined figures from <a href={vault} class="text-blue-400 hover:text-blue-300" rel="noopener">MCOC Vault</a>.</p>
+    <div class="gi-scroll">
+      <table class="gi-table">
+        <thead><tr><th>Stars</th><th>Attack and Health</th><th>Primordial Dust</th><th>Gold</th></tr></thead>
+        <tbody>
+          {oneTime.map((o) => <tr><td class="font-medium">{o.stars}★</td><td>+{o.gain}</td><td>{o.dust}</td><td>{o.gold}</td></tr>)}
+        </tbody>
+      </table>
+    </div>
   </section>
 
   <section>
@@ -47,7 +66,7 @@ const costs = [
     <ul class="gi-list gi-card">
       <li>Only champions that Kabam has enabled for Ascension.</li>
       <li>Needs <strong>Primordial Dust</strong>, <strong>champion-specific Ascension Tokens</strong> and <strong>class Ascension Tokens</strong>.</li>
-      <li>Each level raises Attack, Health, Prestige and Challenge Rating (+15 per level). 4 to 6-star Ascension has no CR gain.</li>
+      <li>Each level adds <strong>8%</strong> Attack and Health, raises Prestige and adds 15 Challenge Rating. 4 to 6-star Ascension has no CR gain.</li>
       <li>Ascension ends at <strong>A6</strong>, cut from the 11 levels first planned. <strong>A4</strong> is the current cap.</li>
       <li>A2 to A6 each take 2 champion tokens. A1 takes no Dust.</li>
       <li>Inventory caps on Tier 1 and Tier 2 Dust have been removed.</li>
@@ -57,9 +76,9 @@ const costs = [
     <h3 class="font-semibold text-zinc-100 mt-5 mb-2">Level costs</h3>
     <div class="gi-scroll">
       <table class="gi-table">
-        <thead><tr><th>Level</th><th>T2 Dust</th><th>T3 Dust</th><th>Class tokens</th><th>Champion tokens</th></tr></thead>
+        <thead><tr><th>Level</th><th>T2 Dust</th><th>T3 Dust</th><th>Class tokens</th><th>Champion tokens</th><th>Gold</th></tr></thead>
         <tbody>
-          {costs.map((c) => <tr><td class="font-medium">{c.level}</td><td>{c.t2}</td><td>{c.t3}</td><td>{c.cls}</td><td>{c.champ}</td></tr>)}
+          {costs.map((c) => <tr><td class="font-medium">{c.level}</td><td>{c.t2}</td><td>{c.t3}</td><td>{c.cls}</td><td>{c.champ}</td><td>{c.gold}</td></tr>)}
         </tbody>
       </table>
     </div>
