@@ -5626,8 +5626,419 @@
        },
        "pathGuide": {
         "recommendedTeam": "Easy Path (Blaze / Power Shield): Rogue, Black Widow (Claire Voyant), Ghost (with Wasp synergy), Corvus Glaive, Hyperion, Magik, Heimdall (safety net). Boss swap: Colossus, Sorcerer Supreme, Black Widow (Claire Voyant), or unduped Doctor Doom for Vision (Aarkus).",
-        "globalNotes": "Star Power, Adrenaline Rush, Hold the Line. Includes 1 Choice Node before the boss. Willpower helps offset Blaze drain.",
-        "paths": []
+        "globalNotes": "Star Power, Adrenaline Rush, Hold the Line. Includes 1 Choice Node before the boss. Willpower helps offset Blaze drain. Built from the MCOC Vault map data.",
+        "paths": [
+         {
+          "name": "Path 1: Special Connoisseur",
+          "notes": "They take 90% less damage except during Specials in which you have had a Prowess effect. Bleed and Poison immunity swap every 10 seconds. Mutants build the Prowess by inflicting Debuffs. Leads to Red Hulk.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Sentry",
+            "classes": "Science",
+            "pathNodes": [
+             "Special Connoisseur",
+             "Mutant Mastery",
+             "Shifting Immunity - Bleed and Poison"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Black Panther (Civil War)",
+            "classes": "Skill",
+            "pathNodes": [
+             "Special Connoisseur",
+             "Mutant Mastery",
+             "Shifting Immunity - Bleed and Poison"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Rocket Raccoon",
+            "classes": "Tech",
+            "pathNodes": [
+             "Special Connoisseur",
+             "Mutant Mastery",
+             "Shifting Immunity - Bleed and Poison"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Nova",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Special Connoisseur",
+             "Mutant Mastery",
+             "Shifting Immunity - Bleed and Poison"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Thor (Jane Foster)",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Special Connoisseur",
+             "Mutant Mastery",
+             "Shifting Immunity - Bleed and Poison"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Venompool",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Special Connoisseur",
+             "Mutant Mastery",
+             "Shifting Immunity - Bleed and Poison"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Path 2: Gimme",
+          "notes": "They take 75% less damage and ignore damage over time, but your healing hits them for 400% of the amount. Life Transfer heals you as you hit and drains you every second, so keep attacking. Each Debuff on them raises their Attack. Leads to Red Hulk.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Black Bolt",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Life Transfer",
+             "Gimme",
+             "Redoubled Determination - 2",
+             "Wavering Spectre"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Ægon",
+            "classes": "Skill",
+            "pathNodes": [
+             "Life Transfer",
+             "Gimme",
+             "Redoubled Determination - 2",
+             "Wavering Spectre"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "She-Hulk",
+            "classes": "Science",
+            "pathNodes": [
+             "Life Transfer",
+             "Gimme",
+             "Redoubled Determination - 2",
+             "Wavering Spectre"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Thor (Ragnarok) (Legacy)",
+            "pathNodes": [
+             "Life Transfer",
+             "Gimme",
+             "Redoubled Determination - 2",
+             "Wavering Spectre"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Squirrel Girl",
+            "classes": "Skill",
+            "pathNodes": [
+             "Life Transfer",
+             "Gimme",
+             "Redoubled Determination - 2",
+             "Wavering Spectre"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Mojo",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Life Transfer",
+             "Gimme",
+             "Redoubled Determination - 2",
+             "Wavering Spectre"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Path 3: Blaze",
+          "notes": "Basic attacks do no damage, Specials hit far harder and Blaze drains all your Health over 30 seconds. Fire often and stay under 2 bars for the faster Power gain. Leads to Vision (Aarkus). Another route here has Hyperion as fight 3 and Vision as fight 4.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Gambit",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Blaze",
+             "Power Axis 2",
+             "Power Shield - 3"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Karnak",
+            "classes": "Skill",
+            "pathNodes": [
+             "Blaze",
+             "Power Axis 2",
+             "Power Shield - 3"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Captain America",
+            "classes": "Science",
+            "pathNodes": [
+             "Blaze",
+             "Power Axis 2",
+             "Power Shield - 3"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Falcon",
+            "classes": "Skill",
+            "pathNodes": [
+             "Blaze",
+             "Power Axis 2",
+             "Power Shield - 3"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Sorcerer Supreme",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Blaze",
+             "Power Axis 2",
+             "Power Shield - 3"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Joe Fixit",
+            "classes": "Science",
+            "pathNodes": [
+             "Blaze",
+             "Power Axis 2",
+             "Power Shield - 3"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Path 4: No healing",
+          "notes": "Permanent Heal Block. Land a hit every 6 seconds or you are Armor Broken. Hitting their Block feeds them Power, double if it deals no damage. Leads to Hulkbuster. Another route here has Elsa Bloodstone as fight 3 and Spider-Man (Symbiote) as fight 4.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Black Widow",
+            "classes": "Skill",
+            "pathNodes": [
+             "Crumbling Armor",
+             "The Gloves Are Off",
+             "Kinetic Transference - 1",
+             "Heal Block - Advanced"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Cyclops (New Xavier School)",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Crumbling Armor",
+             "The Gloves Are Off",
+             "Kinetic Transference - 1",
+             "Heal Block - Advanced"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Spider-Gwen",
+            "classes": "Science",
+            "pathNodes": [
+             "Crumbling Armor",
+             "The Gloves Are Off",
+             "Kinetic Transference - 1",
+             "Heal Block - Advanced"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Rogue",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Crumbling Armor",
+             "The Gloves Are Off",
+             "Kinetic Transference - 1",
+             "Heal Block - Advanced"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Spider-Man (Stark Enhanced)",
+            "classes": "Tech",
+            "pathNodes": [
+             "Crumbling Armor",
+             "The Gloves Are Off",
+             "Kinetic Transference - 1",
+             "Heal Block - Advanced"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Hit-Monkey",
+            "classes": "Skill",
+            "pathNodes": [
+             "Crumbling Armor",
+             "The Gloves Are Off",
+             "Kinetic Transference - 1",
+             "Heal Block - Advanced"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Path 5: Stun Vulnerability",
+          "notes": "Your attacks deal far more while they are Stunned, so Parry and punish. They have a small chance to Evade and Stun you, and each Evade Disorients you. Leads to Hulkbuster. Another route here has Spider-Gwen as fight 3 and Rogue as fight 4.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Star-Lord",
+            "classes": "Tech",
+            "pathNodes": [
+             "Mesmerize",
+             "Dizzy",
+             "Stun Vulnerability"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Spider-Man (Classic)",
+            "classes": "Science",
+            "pathNodes": [
+             "Mesmerize",
+             "Dizzy",
+             "Stun Vulnerability"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Elsa Bloodstone",
+            "classes": "Skill",
+            "pathNodes": [
+             "Mesmerize",
+             "Dizzy",
+             "Stun Vulnerability"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Spider-Man (Symbiote)",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Mesmerize",
+             "Dizzy",
+             "Stun Vulnerability"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Ronin",
+            "classes": "Skill",
+            "pathNodes": [
+             "Mesmerize",
+             "Dizzy",
+             "Stun Vulnerability"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Namor",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Mesmerize",
+             "Dizzy",
+             "Stun Vulnerability"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Path 6: Power Sting",
+          "notes": "They take 90% less damage unless Power Stung, which Science attackers apply with Well-Timed Blocks. Triggered Buffs are Nullified and give them Power. Every 15 seconds, having more Power than them swaps your bars. Leads to Vision (Aarkus). Another route here has Captain America as fight 3 and Falcon as fight 4.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Doctor Strange (Legacy)",
+            "pathNodes": [
+             "That's Gonna Sting",
+             "Backfire",
+             "Power Alternator",
+             "Power Snack - 1"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Cable (Legacy)",
+            "pathNodes": [
+             "That's Gonna Sting",
+             "Backfire",
+             "Power Alternator",
+             "Power Snack - 1"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Hyperion",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "That's Gonna Sting",
+             "Backfire",
+             "Power Alternator",
+             "Power Snack - 1"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Vision",
+            "classes": "Tech",
+            "pathNodes": [
+             "That's Gonna Sting",
+             "Backfire",
+             "Power Alternator",
+             "Power Snack - 1"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Phoenix (Legacy)",
+            "pathNodes": [
+             "That's Gonna Sting",
+             "Backfire",
+             "Power Alternator",
+             "Power Snack - 1"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Loki",
+            "classes": "Mystic",
+            "pathNodes": [
+             "That's Gonna Sting",
+             "Backfire",
+             "Power Alternator",
+             "Power Snack - 1"
+            ]
+           }
+          ]
+         }
+        ]
        }
       },
       {
@@ -10298,6 +10709,465 @@
         "hazards": "Route 1 in the full map has no health-draining node that we found. Active on the whole map: Paradox Breakdown (burst damage if Paradox charges reach 12). Boss hazards: Mojo: Paradox Breakdown (burst damage if Paradox charges reach 12).",
         "strategy": "Take Route 1 and Annihilus or another boss with no listed hazard.",
         "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       },
+       "pathGuide": {
+        "globalNotes": "Active on the whole map: Paradox Breakdown, Adrenaline Rush, Hold the Line, Star Power. Built from the MCOC Vault map data.",
+        "paths": [
+         {
+          "name": "Path 1: Buff Paradox",
+          "notes": "Each Buff you gain adds Paradox, worth +30% Special damage; knocking them down removes one. At 2 or fewer they gain Power far faster. Every Buff of yours that expires raises their Special damage. Leads to Mojo or Annihilus.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Squirrel Girl",
+            "classes": "Skill",
+            "pathNodes": [
+             "Paradox: Buffs",
+             "Entropic Prowess (2)",
+             "Quantum Power",
+             "Prey on the Feeble - 1"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Spider-Ham",
+            "classes": "Science",
+            "pathNodes": [
+             "Paradox: Buffs",
+             "Entropic Prowess (2)",
+             "Quantum Power",
+             "Prey on the Feeble - 1"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Thor (Ragnarok) (Legacy)",
+            "pathNodes": [
+             "Paradox: Buffs",
+             "Entropic Prowess (2)",
+             "Quantum Power",
+             "Prey on the Feeble - 1"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Spider-Man (Miles Morales)",
+            "classes": "Science",
+            "pathNodes": [
+             "Paradox: Buffs",
+             "Entropic Prowess (2)",
+             "Quantum Power",
+             "Prey on the Feeble - 1"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Black Widow (Deadly Origin)",
+            "classes": "Skill",
+            "pathNodes": [
+             "Paradox: Buffs",
+             "Entropic Prowess (2)",
+             "Quantum Power",
+             "Prey on the Feeble - 1"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Heimdall",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Paradox: Buffs",
+             "Entropic Prowess (2)",
+             "Quantum Power",
+             "Prey on the Feeble - 1"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Path 2: Power Shield",
+          "notes": "Only Specials deal damage. Blocking is where Power comes from (they generate it faster than you), and a Parry gives you half a bar. Any active Buff on you, that one included, floods them with Power. Leads to Super-Skrull or Mojo. Another route here has Hulkbuster as fight 1 and Air-Walker as fight 2 and Green Goblin as fight 3.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Cyclops (Blue Team) (Legacy)",
+            "pathNodes": [
+             "Power Shield - 3",
+             "Recharge",
+             "Enhanced Parry (Power Gain) - 2",
+             "Spite",
+             "Defender Bias (Special 2)"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Punisher 2099",
+            "classes": "Tech",
+            "pathNodes": [
+             "Power Shield - 3",
+             "Recharge",
+             "Enhanced Parry (Power Gain) - 2",
+             "Spite",
+             "Defender Bias (Special 2)"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Odin",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Power Shield - 3",
+             "Recharge",
+             "Enhanced Parry (Power Gain) - 2",
+             "Spite",
+             "Defender Bias (Special 2)"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Gambit",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Power Shield - 3",
+             "Recharge",
+             "Enhanced Parry (Power Gain) - 2",
+             "Spite",
+             "Defender Bias (Special 2)"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Gwenpool",
+            "classes": "Skill",
+            "pathNodes": [
+             "Power Shield - 3",
+             "Recharge",
+             "Enhanced Parry (Power Gain) - 2",
+             "Spite",
+             "Defender Bias (Special 2)"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Knull",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Power Shield - 3",
+             "Recharge",
+             "Enhanced Parry (Power Gain) - 2",
+             "Spite",
+             "Defender Bias (Special 2)"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Path 3: Matador, then Block Paradox",
+          "notes": "Fights 1-3: you only gain Power when they fire a Special; build Fervor with Basics and hold more than 10 charges before firing. Fights 4-6: Well-Timed Blocks build Paradox (keep 3 or more), and Dexterity stacks Fury charges that turn their attacks Unblockable at 10. Leads to Annihilus. Another route here has Cyclops (Blue Team) (Legacy) as fight 1 and Punisher 2099 as fight 2 and Odin as fight 3.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Hulkbuster",
+            "classes": "Tech",
+            "pathNodes": [
+             "Moth to the Flame",
+             "Matador - 3",
+             "Power Buildup - 3",
+             "Defender Bias (Aggressive)"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Air-Walker",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Moth to the Flame",
+             "Matador - 3",
+             "Power Buildup - 3",
+             "Defender Bias (Aggressive)"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Green Goblin",
+            "classes": "Tech",
+            "pathNodes": [
+             "Moth to the Flame",
+             "Matador - 3",
+             "Power Buildup - 3",
+             "Defender Bias (Aggressive)"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Mister Sinister",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Paradox: Block",
+             "Entropic Prowess (2)",
+             "Quantum Glimpse",
+             "Counterstrike - 1",
+             "Prey on the Weak - 4"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Elsa Bloodstone",
+            "classes": "Skill",
+            "pathNodes": [
+             "Paradox: Block",
+             "Entropic Prowess (2)",
+             "Quantum Glimpse",
+             "Counterstrike - 1",
+             "Prey on the Weak - 4"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Vision (Aarkus)",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Paradox: Block",
+             "Entropic Prowess (2)",
+             "Quantum Glimpse",
+             "Counterstrike - 1",
+             "Prey on the Weak - 4"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Path 4: Block Paradox, then Matador",
+          "notes": "Fights 1-3: Well-Timed Blocks build Paradox (keep 3 or more), and Dexterity stacks Fury charges that turn their attacks Unblockable at 10. Fights 4-6: you only gain Power when they fire a Special; build Fervor with Basics and hold more than 10 charges before firing. Leads to Super-Skrull.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Venompool",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Paradox: Block",
+             "Entropic Prowess (2)",
+             "Quantum Glimpse",
+             "Counterstrike - 1",
+             "Prey on the Weak - 4"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Agent Venom",
+            "classes": "Skill",
+            "pathNodes": [
+             "Paradox: Block",
+             "Entropic Prowess (2)",
+             "Quantum Glimpse",
+             "Counterstrike - 1",
+             "Prey on the Weak - 4"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Wasp",
+            "classes": "Science",
+            "pathNodes": [
+             "Paradox: Block",
+             "Entropic Prowess (2)",
+             "Quantum Glimpse",
+             "Counterstrike - 1",
+             "Prey on the Weak - 4"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Jubilee",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Moth to the Flame",
+             "Matador - 3",
+             "Power Buildup - 3",
+             "Defender Bias (Aggressive)"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Ikaris",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Moth to the Flame",
+             "Matador - 3",
+             "Power Buildup - 3",
+             "Defender Bias (Aggressive)"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Magneto (House of X)",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Moth to the Flame",
+             "Matador - 3",
+             "Power Buildup - 3",
+             "Defender Bias (Aggressive)"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Path 5: Superiority, then Nullify",
+          "notes": "Fights 1-3: class advantage matters; your Debuffs burn your Power, which gives you Fury, and they gain stats with every bar. Fights 4-6: Debuffs on you give them a huge Fury and losing Buffs hurts. Science attackers cannot be Nullified; Incinerate and Poison immunity help. Leads to Super-Skrull.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Spider-Man (Classic)",
+            "classes": "Science",
+            "pathNodes": [
+             "Superiority: Top Dog",
+             "Cut Your Losses",
+             "Grudge Tax",
+             "Aspect of Evolution",
+             "Science Ascendancy - 3"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Loki",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Superiority: Top Dog",
+             "Cut Your Losses",
+             "Grudge Tax",
+             "Aspect of Evolution",
+             "Science Ascendancy - 3"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Mister Fantastic",
+            "classes": "Science",
+            "pathNodes": [
+             "Superiority: Top Dog",
+             "Cut Your Losses",
+             "Grudge Tax",
+             "Aspect of Evolution",
+             "Science Ascendancy - 3"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Omega Red",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Eat Crow",
+             "Bait and Switch",
+             "Hazard Shift - Incinerate, Poison",
+             "Schadenfreude - 3",
+             "Shatter - 3"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Doctor Doom",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Eat Crow",
+             "Bait and Switch",
+             "Hazard Shift - Incinerate, Poison",
+             "Schadenfreude - 3",
+             "Shatter - 3"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Silver Centurion",
+            "classes": "Tech",
+            "pathNodes": [
+             "Eat Crow",
+             "Bait and Switch",
+             "Hazard Shift - Incinerate, Poison",
+             "Schadenfreude - 3",
+             "Shatter - 3"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Path 6: Nullify, then Superiority",
+          "notes": "Fights 1-3: Debuffs on you give them a huge Fury and losing Buffs hurts. Science attackers cannot be Nullified; Incinerate and Poison immunity help. Fights 4-6: class advantage matters; your Debuffs burn your Power, which gives you Fury, and they gain stats with every bar. Leads to Super-Skrull or Annihilus.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Black Widow (Claire Voyant)",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Eat Crow",
+             "Bait and Switch",
+             "Hazard Shift - Incinerate, Poison",
+             "Schadenfreude - 3",
+             "Shatter - 3"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "War Machine",
+            "classes": "Tech",
+            "pathNodes": [
+             "Eat Crow",
+             "Bait and Switch",
+             "Hazard Shift - Incinerate, Poison",
+             "Schadenfreude - 3",
+             "Shatter - 3"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Tigra",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Eat Crow",
+             "Bait and Switch",
+             "Hazard Shift - Incinerate, Poison",
+             "Schadenfreude - 3",
+             "Shatter - 3"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "The Hood",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Superiority: Top Dog",
+             "Cut Your Losses",
+             "Grudge Tax",
+             "Aspect of Evolution",
+             "Science Ascendancy - 3"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Sentry",
+            "classes": "Science",
+            "pathNodes": [
+             "Superiority: Top Dog",
+             "Cut Your Losses",
+             "Grudge Tax",
+             "Aspect of Evolution",
+             "Science Ascendancy - 3"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Mordo",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Superiority: Top Dog",
+             "Cut Your Losses",
+             "Grudge Tax",
+             "Aspect of Evolution",
+             "Science Ascendancy - 3"
+            ]
+           }
+          ]
+         }
+        ]
        }
       },
       {
@@ -19220,6 +20090,251 @@
         "hazards": "Route 1 in the full map has no health-draining node that we found.",
         "strategy": "Take Route 1.",
         "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       },
+       "pathGuide": {
+        "globalNotes": "Built from the MCOC Vault map data.",
+        "paths": [
+         {
+          "name": "Path 1: Bleed them",
+          "notes": "They take less damage until they carry 3 Debuffs, and you hit far harder while they Bleed. Your Critical Hits make their next attack Unblockable until you Intercept. No healing, and their Specials Tranquilize your Buffs. Leads to X-23 (Orochi).",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "She-Hulk",
+            "classes": "Science",
+            "pathNodes": [
+             "Critical Eye",
+             "Whittle Down",
+             "Bleed Vulnerability",
+             "Special Burst Tranquilize - 2",
+             "Heal Block - Passive",
+             "Defender Bias (Aggressive)"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Thor (Jane Foster)",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Critical Eye",
+             "Whittle Down",
+             "Bleed Vulnerability",
+             "Special Burst Tranquilize - 2",
+             "Heal Block - Passive",
+             "Defender Bias (Aggressive)"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Sentry",
+            "classes": "Science",
+            "pathNodes": [
+             "Critical Eye",
+             "Whittle Down",
+             "Bleed Vulnerability",
+             "Special Burst Tranquilize - 2",
+             "Heal Block - Passive",
+             "Defender Bias (Aggressive)"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Scarlet Witch",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Critical Eye",
+             "Whittle Down",
+             "Bleed Vulnerability",
+             "Special Burst Tranquilize - 2",
+             "Heal Block - Passive",
+             "Defender Bias (Aggressive)"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Venom",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Critical Eye",
+             "Whittle Down",
+             "Bleed Vulnerability",
+             "Special Burst Tranquilize - 2",
+             "Heal Block - Passive",
+             "Defender Bias (Aggressive)"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Void",
+            "classes": "Science",
+            "pathNodes": [
+             "Critical Eye",
+             "Whittle Down",
+             "Bleed Vulnerability",
+             "Special Burst Tranquilize - 2",
+             "Heal Block - Passive",
+             "Defender Bias (Aggressive)"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Path 2: Scourge",
+          "notes": "Scourge builds every 2 seconds, giving them Unstoppable chances and cutting your resistances. Intercepts pause it and each dodged Special hit removes 5. A Striker hit within 3 seconds of their Special gives you Fury. Leads to X-23 (Orochi).",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Air-Walker",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "SCOURGE - Unstoppable",
+             "SCOURGE - Vulnerability",
+             "PROLIFERATE - Intercept",
+             "CLARIFY - Dodge Special Attack",
+             "Defender Bias (Special 1)",
+             "Strike Out - 2"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Corvus Glaive",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "SCOURGE - Unstoppable",
+             "SCOURGE - Vulnerability",
+             "PROLIFERATE - Intercept",
+             "CLARIFY - Dodge Special Attack",
+             "Defender Bias (Special 1)",
+             "Strike Out - 2"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Sorcerer Supreme",
+            "classes": "Mystic",
+            "pathNodes": [
+             "SCOURGE - Unstoppable",
+             "SCOURGE - Vulnerability",
+             "PROLIFERATE - Intercept",
+             "CLARIFY - Dodge Special Attack",
+             "Defender Bias (Special 1)",
+             "Strike Out - 2"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Psycho-Man",
+            "classes": "Tech",
+            "pathNodes": [
+             "SCOURGE - Unstoppable",
+             "SCOURGE - Vulnerability",
+             "PROLIFERATE - Intercept",
+             "CLARIFY - Dodge Special Attack",
+             "Defender Bias (Special 1)",
+             "Strike Out - 2"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Wiccan",
+            "classes": "Mystic",
+            "pathNodes": [
+             "SCOURGE - Unstoppable",
+             "SCOURGE - Vulnerability",
+             "PROLIFERATE - Intercept",
+             "CLARIFY - Dodge Special Attack",
+             "Defender Bias (Special 1)",
+             "Strike Out - 2"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Spider-Man (Supreme)",
+            "classes": "Mystic",
+            "pathNodes": [
+             "SCOURGE - Unstoppable",
+             "SCOURGE - Vulnerability",
+             "PROLIFERATE - Intercept",
+             "CLARIFY - Dodge Special Attack",
+             "Defender Bias (Special 1)",
+             "Strike Out - 2"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Path 3: Loose Cannon",
+          "notes": "They take 70% less damage except for 25 seconds after they fire a Special, so bait early. Each Special also makes them Stun immune, longer per Buff. Keep your Spirit full or it drains. Mystic Strikers Daunt them; a Heavy keeps the Daunt going. Leads to X-23 (Orochi).",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Adam Warlock",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Ruinous Ritual - 3",
+             "Loose Cannon - 2",
+             "Steady Perseverance - 3",
+             "Transistor - 1"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Nimrod",
+            "classes": "Tech",
+            "pathNodes": [
+             "Ruinous Ritual - 3",
+             "Loose Cannon - 2",
+             "Steady Perseverance - 3",
+             "Transistor - 1"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Hulkling",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Ruinous Ritual - 3",
+             "Loose Cannon - 2",
+             "Steady Perseverance - 3",
+             "Transistor - 1"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Stryfe",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Ruinous Ritual - 3",
+             "Loose Cannon - 2",
+             "Steady Perseverance - 3",
+             "Transistor - 1"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Iron Man (Infamous)",
+            "classes": "Tech",
+            "pathNodes": [
+             "Ruinous Ritual - 3",
+             "Loose Cannon - 2",
+             "Steady Perseverance - 3",
+             "Transistor - 1"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Annihilus",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Ruinous Ritual - 3",
+             "Loose Cannon - 2",
+             "Steady Perseverance - 3",
+             "Transistor - 1"
+            ]
+           }
+          ]
+         }
+        ]
        }
       }
      ],
@@ -19444,6 +20559,250 @@
         "hazards": "Route 1 in the full map has no health-draining node that we found.",
         "strategy": "Take Route 1 and Kate Bishop or another boss with no listed hazard.",
         "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       },
+       "pathGuide": {
+        "globalNotes": "Active on the whole map: Adrenaline Rush, Hold the Line, Pulling Rank - 7-Stars, Free Spirited - 2. Built from the MCOC Vault map data.",
+        "paths": [
+         {
+          "name": "Path 1: Adaptive Power Shield",
+          "notes": "Only Specials do real damage, more per bar spent. A Protection stacks every 14 seconds until your Striker hits them while you have Prowess. They turn Unstoppable every 10 seconds (Prowess shortens it). Your Stuns Nullify a Buff from both sides. Leads to Toad.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Elsa Bloodstone",
+            "classes": "Skill",
+            "pathNodes": [
+             "Vanquished Vanguard - 2",
+             "Adaptive Power Shield",
+             "Roll With The Punches",
+             "Persistent Pressure",
+             "Even Punishment"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Sandman",
+            "classes": "Science",
+            "pathNodes": [
+             "Vanquished Vanguard - 2",
+             "Adaptive Power Shield",
+             "Roll With The Punches",
+             "Persistent Pressure",
+             "Even Punishment"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Scarlet Witch",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Vanquished Vanguard - 2",
+             "Adaptive Power Shield",
+             "Roll With The Punches",
+             "Persistent Pressure",
+             "Even Punishment"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Kingpin",
+            "classes": "Skill",
+            "pathNodes": [
+             "Vanquished Vanguard - 2",
+             "Adaptive Power Shield",
+             "Roll With The Punches",
+             "Persistent Pressure",
+             "Even Punishment"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Joe Fixit",
+            "classes": "Science",
+            "pathNodes": [
+             "Vanquished Vanguard - 2",
+             "Adaptive Power Shield",
+             "Roll With The Punches",
+             "Persistent Pressure",
+             "Even Punishment"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Mole Man",
+            "classes": "Skill",
+            "pathNodes": [
+             "Vanquished Vanguard - 2",
+             "Adaptive Power Shield",
+             "Roll With The Punches",
+             "Persistent Pressure",
+             "Even Punishment"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Path 2: Scourge",
+          "notes": "Intercept to pause Scourge and knock them down with a Heavy to strip 3. At 10 or more, fire Special 3 to Eradicate. Scourge gives Auto-Block chance and cuts your Buff accuracy. Hold 3 Buffs or they take up to 60% less damage. Leads to Rintrah or Kate Bishop.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Viv Vision",
+            "classes": "Tech",
+            "pathNodes": [
+             "SCOURGE - Auto-Block",
+             "SCOURGE - Neutralize",
+             "PROLIFERATE - Intercept",
+             "CLARIFY - Heavy Knockdown",
+             "ERADICATE - Special Attack 3",
+             "Pumping Iron"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Sauron",
+            "classes": "Mutant",
+            "pathNodes": [
+             "SCOURGE - Auto-Block",
+             "SCOURGE - Neutralize",
+             "PROLIFERATE - Intercept",
+             "CLARIFY - Heavy Knockdown",
+             "ERADICATE - Special Attack 3",
+             "Pumping Iron"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Valkyrie",
+            "classes": "Skill",
+            "pathNodes": [
+             "SCOURGE - Auto-Block",
+             "SCOURGE - Neutralize",
+             "PROLIFERATE - Intercept",
+             "CLARIFY - Heavy Knockdown",
+             "ERADICATE - Special Attack 3",
+             "Pumping Iron"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Nebula",
+            "classes": "Tech",
+            "pathNodes": [
+             "SCOURGE - Auto-Block",
+             "SCOURGE - Neutralize",
+             "PROLIFERATE - Intercept",
+             "CLARIFY - Heavy Knockdown",
+             "ERADICATE - Special Attack 3",
+             "Pumping Iron"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Deadpool (X-Force)",
+            "classes": "Mutant",
+            "pathNodes": [
+             "SCOURGE - Auto-Block",
+             "SCOURGE - Neutralize",
+             "PROLIFERATE - Intercept",
+             "CLARIFY - Heavy Knockdown",
+             "ERADICATE - Special Attack 3",
+             "Pumping Iron"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Red Skull",
+            "classes": "Tech",
+            "pathNodes": [
+             "SCOURGE - Auto-Block",
+             "SCOURGE - Neutralize",
+             "PROLIFERATE - Intercept",
+             "CLARIFY - Heavy Knockdown",
+             "ERADICATE - Special Attack 3",
+             "Pumping Iron"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Path 3: Purifying defenders",
+          "notes": "Once every 7 seconds a Debuff on them is Purified and heals them, you are permanently Fumbled and their Specials leave them Unblockable unless Shocked. Intercept Dash attacks with Basics for huge Block Proficiency. Tech attackers add Shock with their damaging effects. Leads to Kate Bishop or Rintrah.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Gambit",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Elemental Abrasion",
+             "Masochism Over Time - 1",
+             "Fighting Dirty",
+             "Face Me, Coward!",
+             "Reinforcing Rush"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Black Widow (Deadly Origin)",
+            "classes": "Skill",
+            "pathNodes": [
+             "Elemental Abrasion",
+             "Masochism Over Time - 1",
+             "Fighting Dirty",
+             "Face Me, Coward!",
+             "Reinforcing Rush"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Luke Cage",
+            "classes": "Science",
+            "pathNodes": [
+             "Elemental Abrasion",
+             "Masochism Over Time - 1",
+             "Fighting Dirty",
+             "Face Me, Coward!",
+             "Reinforcing Rush"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Cyclops (New Xavier School)",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Elemental Abrasion",
+             "Masochism Over Time - 1",
+             "Fighting Dirty",
+             "Face Me, Coward!",
+             "Reinforcing Rush"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Punisher (Legacy)",
+            "pathNodes": [
+             "Elemental Abrasion",
+             "Masochism Over Time - 1",
+             "Fighting Dirty",
+             "Face Me, Coward!",
+             "Reinforcing Rush"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Northstar",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Elemental Abrasion",
+             "Masochism Over Time - 1",
+             "Fighting Dirty",
+             "Face Me, Coward!",
+             "Reinforcing Rush"
+            ]
+           }
+          ]
+         }
+        ]
        }
       },
       {
@@ -19622,6 +20981,257 @@
         "hazards": "Route 1 in the full map has no health-draining node that we found. Boss hazards: Cassie Lang: Cold Turkey (damages you when a Debuff is Purified off you); Shuri: Brute Force (drains health if you stop landing hits); Nightcrawler: Ticking Time Bomb (burst damage from building Fuse charges).",
         "strategy": "Take Route 1 and Cassie Lang as the least dangerous boss.",
         "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       },
+       "pathGuide": {
+        "globalNotes": "Active on the whole map: Adrenaline Rush, Hold the Line, Pulling Rank - 7-Stars, Free Spirited - 2. Built from the MCOC Vault map data.",
+        "paths": [
+         {
+          "name": "Path 1: Scourge",
+          "notes": "Cornering them pauses Scourge and each Well-Timed Block strips 2. At 10 or more, punish a Special with a Heavy to Eradicate. They start Unblockable and your opening Heavy brings it back; a Special knockdown swaps it for Unstoppable. Leads to Shuri, Cassie Lang or Nightcrawler.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Red Guardian",
+            "classes": "Science",
+            "pathNodes": [
+             "SCOURGE - Prowess",
+             "SCOURGE - Fatigue",
+             "PROLIFERATE - Cornered",
+             "CLARIFY - Well-Timed Block",
+             "ERADICATE - Punish Special with Heavy",
+             "Riot (Passive)"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Iron Fist",
+            "classes": "Mystic",
+            "pathNodes": [
+             "SCOURGE - Prowess",
+             "SCOURGE - Fatigue",
+             "PROLIFERATE - Cornered",
+             "CLARIFY - Well-Timed Block",
+             "ERADICATE - Punish Special with Heavy",
+             "Riot (Passive)"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Gamora",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "SCOURGE - Prowess",
+             "SCOURGE - Fatigue",
+             "PROLIFERATE - Cornered",
+             "CLARIFY - Well-Timed Block",
+             "ERADICATE - Punish Special with Heavy",
+             "Riot (Passive)"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Red Hulk",
+            "classes": "Science",
+            "pathNodes": [
+             "SCOURGE - Prowess",
+             "SCOURGE - Fatigue",
+             "PROLIFERATE - Cornered",
+             "CLARIFY - Well-Timed Block",
+             "ERADICATE - Punish Special with Heavy",
+             "Riot (Passive)"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Mangog",
+            "classes": "Mystic",
+            "pathNodes": [
+             "SCOURGE - Prowess",
+             "SCOURGE - Fatigue",
+             "PROLIFERATE - Cornered",
+             "CLARIFY - Well-Timed Block",
+             "ERADICATE - Punish Special with Heavy",
+             "Riot (Passive)"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "She-Hulk",
+            "classes": "Science",
+            "pathNodes": [
+             "SCOURGE - Prowess",
+             "SCOURGE - Fatigue",
+             "PROLIFERATE - Cornered",
+             "CLARIFY - Well-Timed Block",
+             "ERADICATE - Punish Special with Heavy",
+             "Riot (Passive)"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Path 2: Careful blocking",
+          "notes": "Do not Well-Timed Block twice within 9 seconds or you Falter. A Medium Intercept Nullifies your Buffs and bursts you. Blocking erodes your Block Proficiency. Protection stacks until a Striker lands while you hold 3 Buffs. Leads to Cassie Lang or Shuri.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Vulture",
+            "classes": "Tech",
+            "pathNodes": [
+             "Overwhelmed Opposition - 2",
+             "Dazed and Confused - 3",
+             "Resistance Is Futile - 3",
+             "Don't Interrupt Me! - 2",
+             "Bubble Shield - 3"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Colossus",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Overwhelmed Opposition - 2",
+             "Dazed and Confused - 3",
+             "Resistance Is Futile - 3",
+             "Don't Interrupt Me! - 2",
+             "Bubble Shield - 3"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Kraven",
+            "classes": "Skill",
+            "pathNodes": [
+             "Overwhelmed Opposition - 2",
+             "Dazed and Confused - 3",
+             "Resistance Is Futile - 3",
+             "Don't Interrupt Me! - 2",
+             "Bubble Shield - 3"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Civil Warrior",
+            "classes": "Tech",
+            "pathNodes": [
+             "Overwhelmed Opposition - 2",
+             "Dazed and Confused - 3",
+             "Resistance Is Futile - 3",
+             "Don't Interrupt Me! - 2",
+             "Bubble Shield - 3"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Namor",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Overwhelmed Opposition - 2",
+             "Dazed and Confused - 3",
+             "Resistance Is Futile - 3",
+             "Don't Interrupt Me! - 2",
+             "Bubble Shield - 3"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Mysterio",
+            "classes": "Tech",
+            "pathNodes": [
+             "Overwhelmed Opposition - 2",
+             "Dazed and Confused - 3",
+             "Resistance Is Futile - 3",
+             "Don't Interrupt Me! - 2",
+             "Bubble Shield - 3"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Path 3: Thorns",
+          "notes": "Each contact Bleeds you once per Armor Up on them, and they gain Armor Up every 10 seconds. Bring Bleed immunity or a Mutant (90% Bleed Resistance and Fury for shrugging Bleed off). You cannot Nullify them. Leads to Cassie Lang or Nightcrawler.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Agent Venom",
+            "classes": "Skill",
+            "pathNodes": [
+             "Seeing Red",
+             "Chitinous Thorns",
+             "Enhanced Bleed - 2",
+             "Escalating Armor (Buff) - 3",
+             "Winded - 1",
+             "Empyreal Defiance"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "The Leader",
+            "classes": "Science",
+            "pathNodes": [
+             "Seeing Red",
+             "Chitinous Thorns",
+             "Enhanced Bleed - 2",
+             "Escalating Armor (Buff) - 3",
+             "Winded - 1",
+             "Empyreal Defiance"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Kushala",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Seeing Red",
+             "Chitinous Thorns",
+             "Enhanced Bleed - 2",
+             "Escalating Armor (Buff) - 3",
+             "Winded - 1",
+             "Empyreal Defiance"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Blade",
+            "classes": "Skill",
+            "pathNodes": [
+             "Seeing Red",
+             "Chitinous Thorns",
+             "Enhanced Bleed - 2",
+             "Escalating Armor (Buff) - 3",
+             "Winded - 1",
+             "Empyreal Defiance"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Quake",
+            "classes": "Science",
+            "pathNodes": [
+             "Seeing Red",
+             "Chitinous Thorns",
+             "Enhanced Bleed - 2",
+             "Escalating Armor (Buff) - 3",
+             "Winded - 1",
+             "Empyreal Defiance"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Nick Fury",
+            "classes": "Skill",
+            "pathNodes": [
+             "Seeing Red",
+             "Chitinous Thorns",
+             "Enhanced Bleed - 2",
+             "Escalating Armor (Buff) - 3",
+             "Winded - 1",
+             "Empyreal Defiance"
+            ]
+           }
+          ]
+         }
+        ]
        }
       },
       {
@@ -19804,6 +21414,263 @@
         "hazards": "Route 2 in the full map has no health-draining node that we found. Boss hazards: Storm: Harmful Thoughts (timed blocks Bleed both fighters).",
         "strategy": "Take Route 2 and Spider-Man (Classic) or another boss with no listed hazard.",
         "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       },
+       "pathGuide": {
+        "globalNotes": "Active on the whole map: Adrenaline Rush, Hold the Line, Pulling Rank - 7-Stars, Free Spirited - 2. Built from the MCOC Vault map data.",
+        "paths": [
+         {
+          "name": "Path 1: Scourge",
+          "notes": "Hitting their Block pauses Scourge and a Special 1 knockdown strips 5. At 10 or more, Well-Timed Block a hit of their Special to Eradicate. Firing the same Special twice in a row plants a blast: clear it with a Heavy or lose half your Health. Leads to Iron Man (Infamous) or Spider-Man (Classic).",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "America Chavez",
+            "classes": "Mystic",
+            "pathNodes": [
+             "SCOURGE - Power Steal",
+             "SCOURGE - Degeneration",
+             "PROLIFERATE - Strike into Block",
+             "CLARIFY - Special 1 Knockdown",
+             "ERADICATE - Well-Timed Block Special",
+             "Hurt Locker"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Hercules",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "SCOURGE - Power Steal",
+             "SCOURGE - Degeneration",
+             "PROLIFERATE - Strike into Block",
+             "CLARIFY - Special 1 Knockdown",
+             "ERADICATE - Well-Timed Block Special",
+             "Hurt Locker"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Vision (Age of Ultron)",
+            "classes": "Tech",
+            "pathNodes": [
+             "SCOURGE - Power Steal",
+             "SCOURGE - Degeneration",
+             "PROLIFERATE - Strike into Block",
+             "CLARIFY - Special 1 Knockdown",
+             "ERADICATE - Well-Timed Block Special",
+             "Hurt Locker"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Wong",
+            "classes": "Mystic",
+            "pathNodes": [
+             "SCOURGE - Power Steal",
+             "SCOURGE - Degeneration",
+             "PROLIFERATE - Strike into Block",
+             "CLARIFY - Special 1 Knockdown",
+             "ERADICATE - Well-Timed Block Special",
+             "Hurt Locker"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Odin",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "SCOURGE - Power Steal",
+             "SCOURGE - Degeneration",
+             "PROLIFERATE - Strike into Block",
+             "CLARIFY - Special 1 Knockdown",
+             "ERADICATE - Well-Timed Block Special",
+             "Hurt Locker"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Mojo",
+            "classes": "Mystic",
+            "pathNodes": [
+             "SCOURGE - Power Steal",
+             "SCOURGE - Degeneration",
+             "PROLIFERATE - Strike into Block",
+             "CLARIFY - Special 1 Knockdown",
+             "ERADICATE - Well-Timed Block Special",
+             "Hurt Locker"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Path 2: Bleed required",
+          "notes": "Without a Bleed on them they take 90% less damage, turn Unstoppable and keep their Protection (strip it with a Striker while they Bleed). You cannot heal and take a rotating Debuff every 5 seconds; Skill attackers Purify with Critical Hits. Leads to Spider-Man (Classic) or Storm.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Hulk (Immortal)",
+            "classes": "Science",
+            "pathNodes": [
+             "Bleeding Blockade - 2",
+             "Bloody Mess - 3",
+             "Crimson Rage",
+             "Heal Prevention",
+             "Accident Prone",
+             "Martial Discipline"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "White Tiger",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Bleeding Blockade - 2",
+             "Bloody Mess - 3",
+             "Crimson Rage",
+             "Heal Prevention",
+             "Accident Prone",
+             "Martial Discipline"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Mister Negative",
+            "classes": "Science",
+            "pathNodes": [
+             "Bleeding Blockade - 2",
+             "Bloody Mess - 3",
+             "Crimson Rage",
+             "Heal Prevention",
+             "Accident Prone",
+             "Martial Discipline"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Gladiator",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Bleeding Blockade - 2",
+             "Bloody Mess - 3",
+             "Crimson Rage",
+             "Heal Prevention",
+             "Accident Prone",
+             "Martial Discipline"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "The Hood",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Bleeding Blockade - 2",
+             "Bloody Mess - 3",
+             "Crimson Rage",
+             "Heal Prevention",
+             "Accident Prone",
+             "Martial Discipline"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Spot",
+            "classes": "Science",
+            "pathNodes": [
+             "Bleeding Blockade - 2",
+             "Bloody Mess - 3",
+             "Crimson Rage",
+             "Heal Prevention",
+             "Accident Prone",
+             "Martial Discipline"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Path 3: Armor Up",
+          "notes": "They cannot be Armor Broken and stack Armor Up unless struck, which speeds their Power and shortens your Debuffs, so stay on them. Mystics Nullify a Buff by knocking them down while not Stunned. Ability Accuracy reduction does nothing. Leads to Storm or Iron Man (Infamous).",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Silver Surfer",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Battery Powered Armor - 3",
+             "Tough as Nails",
+             "Immunity (Armor Break)",
+             "Power Of Will",
+             "Stalwart Shield",
+             "The Doppler Shift - 1"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Guardian",
+            "classes": "Tech",
+            "pathNodes": [
+             "Battery Powered Armor - 3",
+             "Tough as Nails",
+             "Immunity (Armor Break)",
+             "Power Of Will",
+             "Stalwart Shield",
+             "The Doppler Shift - 1"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Annihilus",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Battery Powered Armor - 3",
+             "Tough as Nails",
+             "Immunity (Armor Break)",
+             "Power Of Will",
+             "Stalwart Shield",
+             "The Doppler Shift - 1"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Omega Red",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Battery Powered Armor - 3",
+             "Tough as Nails",
+             "Immunity (Armor Break)",
+             "Power Of Will",
+             "Stalwart Shield",
+             "The Doppler Shift - 1"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Hulkbuster",
+            "classes": "Tech",
+            "pathNodes": [
+             "Battery Powered Armor - 3",
+             "Tough as Nails",
+             "Immunity (Armor Break)",
+             "Power Of Will",
+             "Stalwart Shield",
+             "The Doppler Shift - 1"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Knull",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Battery Powered Armor - 3",
+             "Tough as Nails",
+             "Immunity (Armor Break)",
+             "Power Of Will",
+             "Stalwart Shield",
+             "The Doppler Shift - 1"
+            ]
+           }
+          ]
+         }
+        ]
        }
       },
       {
@@ -19986,6 +21853,251 @@
         "hazards": "Route 2 in the full map has no health-draining node that we found. Boss hazards: Titania: Embrace Your Fate (burst damage if you purify or are immune to a Debuff).",
         "strategy": "Take Route 2 and Baron Zemo or another boss with no listed hazard.",
         "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       },
+       "pathGuide": {
+        "globalNotes": "Active on the whole map: Adrenaline Rush, Hold the Line, Pulling Rank - 7-Stars, Free Spirited - 2. Built from the MCOC Vault map data.",
+        "paths": [
+         {
+          "name": "Path 1: Keep hitting",
+          "notes": "Land a hit at least every 6 seconds or take heavy damage. Stay out of corners, which charges their Power. Do not dash back twice in quick succession or they regenerate. They cannot be Heal Blocked. Leads to Absorbing Man, Titania or Baron Zemo.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Man-Thing",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Bully (Power Gain) - 1",
+             "Brute Force",
+             "Never Back Down - 1",
+             "Active Regeneration",
+             "Defender Bias (Aggressive)"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Carnage",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Bully (Power Gain) - 1",
+             "Brute Force",
+             "Never Back Down - 1",
+             "Active Regeneration",
+             "Defender Bias (Aggressive)"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Ghost",
+            "classes": "Tech",
+            "pathNodes": [
+             "Bully (Power Gain) - 1",
+             "Brute Force",
+             "Never Back Down - 1",
+             "Active Regeneration",
+             "Defender Bias (Aggressive)"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Sasquatch",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Bully (Power Gain) - 1",
+             "Brute Force",
+             "Never Back Down - 1",
+             "Active Regeneration",
+             "Defender Bias (Aggressive)"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Hyperion",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Bully (Power Gain) - 1",
+             "Brute Force",
+             "Never Back Down - 1",
+             "Active Regeneration",
+             "Defender Bias (Aggressive)"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Kindred",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Bully (Power Gain) - 1",
+             "Brute Force",
+             "Never Back Down - 1",
+             "Active Regeneration",
+             "Defender Bias (Aggressive)"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Path 2: Heal Block",
+          "notes": "A Heal Block lets your Striker strip their Protection and stops their Unblockable charges. Tech attackers inflict it with damaging effects. Avoid Debuffs that reduce or reverse healing: Lionheart boosts it and damages you. Leads to Titania or Absorbing Man.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Apocalypse",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Abated Aegis - 2",
+             "Engineered Fracture",
+             "Arc Overload - 3",
+             "Reinvigorated (Unblockable) - 2",
+             "Lionheart"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Ægon",
+            "classes": "Skill",
+            "pathNodes": [
+             "Abated Aegis - 2",
+             "Engineered Fracture",
+             "Arc Overload - 3",
+             "Reinvigorated (Unblockable) - 2",
+             "Lionheart"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Morbius",
+            "classes": "Science",
+            "pathNodes": [
+             "Abated Aegis - 2",
+             "Engineered Fracture",
+             "Arc Overload - 3",
+             "Reinvigorated (Unblockable) - 2",
+             "Lionheart"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Kitty Pryde",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Abated Aegis - 2",
+             "Engineered Fracture",
+             "Arc Overload - 3",
+             "Reinvigorated (Unblockable) - 2",
+             "Lionheart"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Killmonger",
+            "classes": "Skill",
+            "pathNodes": [
+             "Abated Aegis - 2",
+             "Engineered Fracture",
+             "Arc Overload - 3",
+             "Reinvigorated (Unblockable) - 2",
+             "Lionheart"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Havok",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Abated Aegis - 2",
+             "Engineered Fracture",
+             "Arc Overload - 3",
+             "Reinvigorated (Unblockable) - 2",
+             "Lionheart"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Path 3: Power Shield Turbo",
+          "notes": "They take 90% less damage except from Special 1 and 2 hits into their Block. Light combo enders strip 2 Scourge and punishing a Special pauses it. At 10 or more, a Special into their Block also Eradicates. Leads to Titania or Baron Zemo.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Crossbones",
+            "classes": "Skill",
+            "pathNodes": [
+             "SCOURGE - Cleanse",
+             "SCOURGE - Unblockable",
+             "PROLIFERATE - Punish Special",
+             "CLARIFY - Light Combo Ender",
+             "ERADICATE - Special into Block",
+             "Super Power Shield Turbo 2.0"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Hulk",
+            "classes": "Science",
+            "pathNodes": [
+             "SCOURGE - Cleanse",
+             "SCOURGE - Unblockable",
+             "PROLIFERATE - Punish Special",
+             "CLARIFY - Light Combo Ender",
+             "ERADICATE - Special into Block",
+             "Super Power Shield Turbo 2.0"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Doctor Doom",
+            "classes": "Mystic",
+            "pathNodes": [
+             "SCOURGE - Cleanse",
+             "SCOURGE - Unblockable",
+             "PROLIFERATE - Punish Special",
+             "CLARIFY - Light Combo Ender",
+             "ERADICATE - Special into Block",
+             "Super Power Shield Turbo 2.0"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Masacre",
+            "classes": "Skill",
+            "pathNodes": [
+             "SCOURGE - Cleanse",
+             "SCOURGE - Unblockable",
+             "PROLIFERATE - Punish Special",
+             "CLARIFY - Light Combo Ender",
+             "ERADICATE - Special into Block",
+             "Super Power Shield Turbo 2.0"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "The Overseer",
+            "classes": "Science",
+            "pathNodes": [
+             "SCOURGE - Cleanse",
+             "SCOURGE - Unblockable",
+             "PROLIFERATE - Punish Special",
+             "CLARIFY - Light Combo Ender",
+             "ERADICATE - Special into Block",
+             "Super Power Shield Turbo 2.0"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Misty Knight",
+            "classes": "Skill",
+            "pathNodes": [
+             "SCOURGE - Cleanse",
+             "SCOURGE - Unblockable",
+             "PROLIFERATE - Punish Special",
+             "CLARIFY - Light Combo Ender",
+             "ERADICATE - Special into Block",
+             "Super Power Shield Turbo 2.0"
+            ]
+           }
+          ]
+         }
+        ]
        }
       },
       {
@@ -20172,6 +22284,256 @@
         "hazards": "Route 2 in the full map has no health-draining node that we found. Boss hazards: Medusa: Down and Out (burst damage if a Heavy knockdown is not followed by a Special); Black Bolt: Don't Interrupt Me (intercepting with a Medium attack can deal you damage); Karnak: Stage Fright (costs health if you fire two Specials close together), Brute Force (drains health if you stop landing hits).",
         "strategy": "Take Route 2 and Medusa as the least dangerous boss.",
         "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       },
+       "pathGuide": {
+        "globalNotes": "Active on the whole map: Adrenaline Rush, Hold the Line, Pulling Rank - 7-Stars, Free Spirited - 2. Built from the MCOC Vault map data.",
+        "paths": [
+         {
+          "name": "Path 1: Scourge",
+          "notes": "Intercepts strip 3 Scourge and Strikers pause it. At 10 or more, fire a Special while they are dashing to Eradicate. Land a hit at least every 6 seconds or take heavy damage. Leads to Karnak, Black Bolt or Medusa.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Stryfe",
+            "classes": "Mutant",
+            "pathNodes": [
+             "SCOURGE - Regeneration (Passive)",
+             "SCOURGE - Power Efficiency",
+             "PROLIFERATE - Striker",
+             "CLARIFY - Intercept",
+             "ERADICATE - Dash Special Activate",
+             "Brute Force"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Patriot",
+            "classes": "Skill",
+            "pathNodes": [
+             "SCOURGE - Regeneration (Passive)",
+             "SCOURGE - Power Efficiency",
+             "PROLIFERATE - Striker",
+             "CLARIFY - Intercept",
+             "ERADICATE - Dash Special Activate",
+             "Brute Force"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Hulk (Ragnarok)",
+            "classes": "Science",
+            "pathNodes": [
+             "SCOURGE - Regeneration (Passive)",
+             "SCOURGE - Power Efficiency",
+             "PROLIFERATE - Striker",
+             "CLARIFY - Intercept",
+             "ERADICATE - Dash Special Activate",
+             "Brute Force"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Emma Frost (Legacy)",
+            "pathNodes": [
+             "SCOURGE - Regeneration (Passive)",
+             "SCOURGE - Power Efficiency",
+             "PROLIFERATE - Striker",
+             "CLARIFY - Intercept",
+             "ERADICATE - Dash Special Activate",
+             "Brute Force"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Hit-Monkey",
+            "classes": "Skill",
+            "pathNodes": [
+             "SCOURGE - Regeneration (Passive)",
+             "SCOURGE - Power Efficiency",
+             "PROLIFERATE - Striker",
+             "CLARIFY - Intercept",
+             "ERADICATE - Dash Special Activate",
+             "Brute Force"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Bishop",
+            "classes": "Mutant",
+            "pathNodes": [
+             "SCOURGE - Regeneration (Passive)",
+             "SCOURGE - Power Efficiency",
+             "PROLIFERATE - Striker",
+             "CLARIFY - Intercept",
+             "ERADICATE - Dash Special Activate",
+             "Brute Force"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Path 2: Occult Immunity",
+          "notes": "Nullify, Stagger and Fate Seal only work for 15 seconds after you Intercept or interrupt. At 5 Buffs they turn Indestructible, so strip Buffs in that window. A Striker while they have 2 or fewer Buffs removes their Protection. Leads to Black Bolt, Medusa or Karnak.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Cosmic Ghost Rider",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Destroyed Defense - 2",
+             "Occult Immunity - Interrupt",
+             "Immunity (Armor Break)",
+             "Power Armor - 1",
+             "Snowballing (Indestructible) - 1"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Silver Centurion",
+            "classes": "Tech",
+            "pathNodes": [
+             "Destroyed Defense - 2",
+             "Occult Immunity - Interrupt",
+             "Immunity (Armor Break)",
+             "Power Armor - 1",
+             "Snowballing (Indestructible) - 1"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Air-Walker",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Destroyed Defense - 2",
+             "Occult Immunity - Interrupt",
+             "Immunity (Armor Break)",
+             "Power Armor - 1",
+             "Snowballing (Indestructible) - 1"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Magneto",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Destroyed Defense - 2",
+             "Occult Immunity - Interrupt",
+             "Immunity (Armor Break)",
+             "Power Armor - 1",
+             "Snowballing (Indestructible) - 1"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Prowler",
+            "classes": "Tech",
+            "pathNodes": [
+             "Destroyed Defense - 2",
+             "Occult Immunity - Interrupt",
+             "Immunity (Armor Break)",
+             "Power Armor - 1",
+             "Snowballing (Indestructible) - 1"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "The Champion",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Destroyed Defense - 2",
+             "Occult Immunity - Interrupt",
+             "Immunity (Armor Break)",
+             "Power Armor - 1",
+             "Snowballing (Indestructible) - 1"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Path 3: Armor Break",
+          "notes": "They take 75% less damage unless Armor Broken, and are immune to it until knocked down. Knock them down, then Armor Break (Cosmic Light attacks can). With Armor Up they are Unblockable; every 15 combo banks a block against that. Leads to Karnak, Black Bolt or Medusa.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Shocker",
+            "classes": "Tech",
+            "pathNodes": [
+             "Natural Armor - 2",
+             "Cosmic Fracture",
+             "But A Minor Setback - 1",
+             "Immovable Object - 3",
+             "Escalating Armor (Buff) - 3",
+             "Armored Assault"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Professor X",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Natural Armor - 2",
+             "Cosmic Fracture",
+             "But A Minor Setback - 1",
+             "Immovable Object - 3",
+             "Escalating Armor (Buff) - 3",
+             "Armored Assault"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Shang-Chi",
+            "classes": "Skill",
+            "pathNodes": [
+             "Natural Armor - 2",
+             "Cosmic Fracture",
+             "But A Minor Setback - 1",
+             "Immovable Object - 3",
+             "Escalating Armor (Buff) - 3",
+             "Armored Assault"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Spider-Man (Stark Enhanced)",
+            "classes": "Tech",
+            "pathNodes": [
+             "Natural Armor - 2",
+             "Cosmic Fracture",
+             "But A Minor Setback - 1",
+             "Immovable Object - 3",
+             "Escalating Armor (Buff) - 3",
+             "Armored Assault"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Archangel",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Natural Armor - 2",
+             "Cosmic Fracture",
+             "But A Minor Setback - 1",
+             "Immovable Object - 3",
+             "Escalating Armor (Buff) - 3",
+             "Armored Assault"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Psycho-Man",
+            "classes": "Tech",
+            "pathNodes": [
+             "Natural Armor - 2",
+             "Cosmic Fracture",
+             "But A Minor Setback - 1",
+             "Immovable Object - 3",
+             "Escalating Armor (Buff) - 3",
+             "Armored Assault"
+            ]
+           }
+          ]
+         }
+        ]
        }
       },
       {
@@ -20312,6 +22674,251 @@
         "hazards": "Route 1 in the full map has no health-draining node that we found.",
         "strategy": "Take Route 1.",
         "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       },
+       "pathGuide": {
+        "globalNotes": "Built from the MCOC Vault map data.",
+        "paths": [
+         {
+          "name": "Path 1: Critical only",
+          "notes": "Critical Hits deal 30% more and everything else 60% less. A damaging Debuff running out makes them immune to more for 9 seconds, and Debuffs ending feed them Power. Skill attackers gain Precision when an immunity stops a Debuff. Leads to Jane Foster (Lotan).",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Sentry",
+            "classes": "Science",
+            "pathNodes": [
+             "Fool Me Once (Damaging Debuff) - 3",
+             "Adverse Reaction - 1",
+             "Crit Me Baby One More Time - 2",
+             "Double Down",
+             "Adamant Axiom"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Doctor Voodoo",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Fool Me Once (Damaging Debuff) - 3",
+             "Adverse Reaction - 1",
+             "Crit Me Baby One More Time - 2",
+             "Double Down",
+             "Adamant Axiom"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Venom",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Fool Me Once (Damaging Debuff) - 3",
+             "Adverse Reaction - 1",
+             "Crit Me Baby One More Time - 2",
+             "Double Down",
+             "Adamant Axiom"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Scorpion",
+            "classes": "Science",
+            "pathNodes": [
+             "Fool Me Once (Damaging Debuff) - 3",
+             "Adverse Reaction - 1",
+             "Crit Me Baby One More Time - 2",
+             "Double Down",
+             "Adamant Axiom"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Diablo",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Fool Me Once (Damaging Debuff) - 3",
+             "Adverse Reaction - 1",
+             "Crit Me Baby One More Time - 2",
+             "Double Down",
+             "Adamant Axiom"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Photon",
+            "classes": "Science",
+            "pathNodes": [
+             "Fool Me Once (Damaging Debuff) - 3",
+             "Adverse Reaction - 1",
+             "Crit Me Baby One More Time - 2",
+             "Double Down",
+             "Adamant Axiom"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Path 2: No Buffs",
+          "notes": "A triggered Buff is Nullified and gives them a full bar. After a Heavy knockdown, fire a Special within 10 seconds or lose half your Health. Power control does not work. Petrify, Wither or Suppression plus a Striker removes their Protection. Leads to Jane Foster (Lotan).",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Symbiote Supreme",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Wilted Ward - 2",
+             "One-Two Punch",
+             "Power Snack - 4",
+             "Down and Out - 1",
+             "Powerful - 1"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Spider-Man (Symbiote)",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Wilted Ward - 2",
+             "One-Two Punch",
+             "Power Snack - 4",
+             "Down and Out - 1",
+             "Powerful - 1"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Ultron",
+            "classes": "Tech",
+            "pathNodes": [
+             "Wilted Ward - 2",
+             "One-Two Punch",
+             "Power Snack - 4",
+             "Down and Out - 1",
+             "Powerful - 1"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Mephisto",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Wilted Ward - 2",
+             "One-Two Punch",
+             "Power Snack - 4",
+             "Down and Out - 1",
+             "Powerful - 1"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Super-Skrull",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Wilted Ward - 2",
+             "One-Two Punch",
+             "Power Snack - 4",
+             "Down and Out - 1",
+             "Powerful - 1"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Spider-Man (Supreme)",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Wilted Ward - 2",
+             "One-Two Punch",
+             "Power Snack - 4",
+             "Down and Out - 1",
+             "Powerful - 1"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Path 3: Scourge",
+          "notes": "Combo multiples of 5 pause Scourge and punishing a Special strips 2. At 10 or more, any knockdown Eradicates. Scourge gives them Stun Immunity chances. A Heavy knockdown opens a 15 second window to Nullify, Stagger or Fate Seal. Leads to Jane Foster (Lotan).",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Terrax",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "SCOURGE - Stun Immunity",
+             "SCOURGE - Pierce, Power Gain, Armor Up",
+             "PROLIFERATE - Combo Threshold",
+             "CLARIFY - Punish Special",
+             "ERADICATE - Knockdown",
+             "Occult Immunity - Heavy"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Lady Deathstrike",
+            "classes": "Tech",
+            "pathNodes": [
+             "SCOURGE - Stun Immunity",
+             "SCOURGE - Pierce, Power Gain, Armor Up",
+             "PROLIFERATE - Combo Threshold",
+             "CLARIFY - Punish Special",
+             "ERADICATE - Knockdown",
+             "Occult Immunity - Heavy"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Captain Marvel",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "SCOURGE - Stun Immunity",
+             "SCOURGE - Pierce, Power Gain, Armor Up",
+             "PROLIFERATE - Combo Threshold",
+             "CLARIFY - Punish Special",
+             "ERADICATE - Knockdown",
+             "Occult Immunity - Heavy"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Dani Moonstar",
+            "classes": "Mutant",
+            "pathNodes": [
+             "SCOURGE - Stun Immunity",
+             "SCOURGE - Pierce, Power Gain, Armor Up",
+             "PROLIFERATE - Combo Threshold",
+             "CLARIFY - Punish Special",
+             "ERADICATE - Knockdown",
+             "Occult Immunity - Heavy"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Yondu",
+            "classes": "Tech",
+            "pathNodes": [
+             "SCOURGE - Stun Immunity",
+             "SCOURGE - Pierce, Power Gain, Armor Up",
+             "PROLIFERATE - Combo Threshold",
+             "CLARIFY - Punish Special",
+             "ERADICATE - Knockdown",
+             "Occult Immunity - Heavy"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Vision (Aarkus)",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "SCOURGE - Stun Immunity",
+             "SCOURGE - Pierce, Power Gain, Armor Up",
+             "PROLIFERATE - Combo Threshold",
+             "CLARIFY - Punish Special",
+             "ERADICATE - Knockdown",
+             "Occult Immunity - Heavy"
+            ]
+           }
+          ]
+         }
+        ]
        }
       }
      ]
@@ -20507,6 +23114,256 @@
         "hazards": "Route 1 in the full map has no health-draining node that we found. Boss hazards: Loki: You Are Already Dead (can knock you out outright after a Special connects).",
         "strategy": "Take Route 1 and Korg or another boss with no listed hazard.",
         "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       },
+       "pathGuide": {
+        "globalNotes": "Active on the whole map: WARNING, Hold the Line, Adrenaline Rush, Pulling Rank - 7-Stars, Free Spirited - 2. Built from the MCOC Vault map data.",
+        "paths": [
+         {
+          "name": "Path 1: Spirit: Root",
+          "notes": "Spirit fills on its own and each Dodge costs 15%. Below full you have huge Precision; full, you are Rooted, so spend it on your Striker before then. While they hold a Combo Shield they are Unblockable; gaining Prowess removes it. Leads to Loki.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Moon Knight",
+            "classes": "Skill",
+            "pathNodes": [
+             "Spiritual Scale (Precision, Root)",
+             "Spirited Away (Dodge)",
+             "Striking Balance (Power Gain)",
+             "Spiritual Hubris (Striker Lock) - 1",
+             "Mutual Combo Shield",
+             "Combo Breaking Prowess - 1"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Void",
+            "classes": "Science",
+            "pathNodes": [
+             "Spiritual Scale (Precision, Root)",
+             "Spirited Away (Dodge)",
+             "Striking Balance (Power Gain)",
+             "Spiritual Hubris (Striker Lock) - 1",
+             "Mutual Combo Shield",
+             "Combo Breaking Prowess - 1"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Kate Bishop",
+            "classes": "Skill",
+            "pathNodes": [
+             "Spiritual Scale (Precision, Root)",
+             "Spirited Away (Dodge)",
+             "Striking Balance (Power Gain)",
+             "Spiritual Hubris (Striker Lock) - 1",
+             "Mutual Combo Shield",
+             "Combo Breaking Prowess - 1"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Cosmic Ghost Rider",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Spiritual Scale (Precision, Root)",
+             "Spirited Away (Dodge)",
+             "Striking Balance (Power Gain)",
+             "Spiritual Hubris (Striker Lock) - 1",
+             "Mutual Combo Shield",
+             "Combo Breaking Prowess - 1"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Hulk",
+            "classes": "Science",
+            "pathNodes": [
+             "Spiritual Scale (Precision, Root)",
+             "Spirited Away (Dodge)",
+             "Striking Balance (Power Gain)",
+             "Spiritual Hubris (Striker Lock) - 1",
+             "Mutual Combo Shield",
+             "Combo Breaking Prowess - 1"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Misty Knight",
+            "classes": "Skill",
+            "pathNodes": [
+             "Spiritual Scale (Precision, Root)",
+             "Spirited Away (Dodge)",
+             "Striking Balance (Power Gain)",
+             "Spiritual Hubris (Striker Lock) - 1",
+             "Mutual Combo Shield",
+             "Combo Breaking Prowess - 1"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Path 2: Scourge",
+          "notes": "Special knockdowns pause Scourge. At 10 or more, punish a Special with a Heavy to Eradicate. Every 5 charges Roots you. After a Heavy knockdown, including that punish, you have 10 seconds to fire a Special or take a big burst. Leads to Korg.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Absorbing Man",
+            "classes": "Mystic",
+            "pathNodes": [
+             "SCOURGE - Unblockable",
+             "SCOURGE - Regeneration (Passive)",
+             "PROLIFERATE - Special Knockdown",
+             "ERADICATE - Punish Special with Heavy",
+             "THRESHOLD - Root",
+             "Down and Out - 1"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Angela",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "SCOURGE - Unblockable",
+             "SCOURGE - Regeneration (Passive)",
+             "PROLIFERATE - Special Knockdown",
+             "ERADICATE - Punish Special with Heavy",
+             "THRESHOLD - Root",
+             "Down and Out - 1"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Iron Fist",
+            "classes": "Mystic",
+            "pathNodes": [
+             "SCOURGE - Unblockable",
+             "SCOURGE - Regeneration (Passive)",
+             "PROLIFERATE - Special Knockdown",
+             "ERADICATE - Punish Special with Heavy",
+             "THRESHOLD - Root",
+             "Down and Out - 1"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Cull Obsidian",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "SCOURGE - Unblockable",
+             "SCOURGE - Regeneration (Passive)",
+             "PROLIFERATE - Special Knockdown",
+             "ERADICATE - Punish Special with Heavy",
+             "THRESHOLD - Root",
+             "Down and Out - 1"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Ghost",
+            "classes": "Tech",
+            "pathNodes": [
+             "SCOURGE - Unblockable",
+             "SCOURGE - Regeneration (Passive)",
+             "PROLIFERATE - Special Knockdown",
+             "ERADICATE - Punish Special with Heavy",
+             "THRESHOLD - Root",
+             "Down and Out - 1"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Mojo",
+            "classes": "Mystic",
+            "pathNodes": [
+             "SCOURGE - Unblockable",
+             "SCOURGE - Regeneration (Passive)",
+             "PROLIFERATE - Special Knockdown",
+             "ERADICATE - Punish Special with Heavy",
+             "THRESHOLD - Root",
+             "Down and Out - 1"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Path 3: Buffet",
+          "notes": "Standing close gives you Placebo Buffs, and every 7 seconds a Buff you trigger can be Nullified to heal them. Their Specials are Unblockable, a Buff you are immune to Concusses you, and reducing or reversing their healing turns it on you. Leads to Heimdall.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Rogue",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Setting Boundaries (Placebo)",
+             "Buffet Over Time - 2",
+             "Unblockable Specials",
+             "Traumatic Therapy - 1",
+             "Lionheart"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Masacre",
+            "classes": "Skill",
+            "pathNodes": [
+             "Setting Boundaries (Placebo)",
+             "Buffet Over Time - 2",
+             "Unblockable Specials",
+             "Traumatic Therapy - 1",
+             "Lionheart"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Gentle",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Setting Boundaries (Placebo)",
+             "Buffet Over Time - 2",
+             "Unblockable Specials",
+             "Traumatic Therapy - 1",
+             "Lionheart"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "The Hood",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Setting Boundaries (Placebo)",
+             "Buffet Over Time - 2",
+             "Unblockable Specials",
+             "Traumatic Therapy - 1",
+             "Lionheart"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Black Cat",
+            "classes": "Skill",
+            "pathNodes": [
+             "Setting Boundaries (Placebo)",
+             "Buffet Over Time - 2",
+             "Unblockable Specials",
+             "Traumatic Therapy - 1",
+             "Lionheart"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Emma Frost (Legacy)",
+            "pathNodes": [
+             "Setting Boundaries (Placebo)",
+             "Buffet Over Time - 2",
+             "Unblockable Specials",
+             "Traumatic Therapy - 1",
+             "Lionheart"
+            ]
+           }
+          ]
+         }
+        ]
        }
       },
       {
@@ -20702,6 +23559,256 @@
         "hazards": "Route 3 in the full map has no health-draining node that we found. Boss hazards: Iron Man (Infinity War): Shocking Force (Shocks you if you stop landing hits); Captain America (Infinity War): Destructive Feedback (returns stored damage if the defender touches you).",
         "strategy": "Take Route 3 and Cyclops (Blue Team) or another boss with no listed hazard.",
         "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       },
+       "pathGuide": {
+        "globalNotes": "Active on the whole map: WARNING, Hold the Line, Adrenaline Rush, Pulling Rank - 7-Stars, Free Spirited - 2. Built from the MCOC Vault map data.",
+        "paths": [
+         {
+          "name": "Path 1: Scourge",
+          "notes": "Dodging their Special hits pauses Scourge. At 10 or more, send a Special into their Block to Eradicate. Every 5 charges you Falter. Firing two Specials within 15 seconds costs half your current Health. Leads to Cyclops (Blue Team).",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Spider-Man (Miles Morales)",
+            "classes": "Science",
+            "pathNodes": [
+             "SCOURGE - Neutralize",
+             "SCOURGE - Endurance",
+             "PROLIFERATE - Special Dodge",
+             "ERADICATE - Special into Block",
+             "THRESHOLD - Falter",
+             "Stage Fright - 2"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Bastion",
+            "classes": "Tech",
+            "pathNodes": [
+             "SCOURGE - Neutralize",
+             "SCOURGE - Endurance",
+             "PROLIFERATE - Special Dodge",
+             "ERADICATE - Special into Block",
+             "THRESHOLD - Falter",
+             "Stage Fright - 2"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Invisible Woman",
+            "classes": "Science",
+            "pathNodes": [
+             "SCOURGE - Neutralize",
+             "SCOURGE - Endurance",
+             "PROLIFERATE - Special Dodge",
+             "ERADICATE - Special into Block",
+             "THRESHOLD - Falter",
+             "Stage Fright - 2"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Prowler",
+            "classes": "Tech",
+            "pathNodes": [
+             "SCOURGE - Neutralize",
+             "SCOURGE - Endurance",
+             "PROLIFERATE - Special Dodge",
+             "ERADICATE - Special into Block",
+             "THRESHOLD - Falter",
+             "Stage Fright - 2"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Spider-Man (Supreme)",
+            "classes": "Mystic",
+            "pathNodes": [
+             "SCOURGE - Neutralize",
+             "SCOURGE - Endurance",
+             "PROLIFERATE - Special Dodge",
+             "ERADICATE - Special into Block",
+             "THRESHOLD - Falter",
+             "Stage Fright - 2"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Spot",
+            "classes": "Science",
+            "pathNodes": [
+             "SCOURGE - Neutralize",
+             "SCOURGE - Endurance",
+             "PROLIFERATE - Special Dodge",
+             "ERADICATE - Special into Block",
+             "THRESHOLD - Falter",
+             "Stage Fright - 2"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Path 2: Spirit: Untouchable",
+          "notes": "Do not let the gauge sit empty without a Striker or you lose Health fast. Full, they are Untouchable, so use your Striker. Each Intercept costs 15% Spirit. Their Well-Timed Blocks can Stun you and they cannot be Nullified. Leads to Captain America (Infinity War).",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Omega Sentinel",
+            "classes": "Tech",
+            "pathNodes": [
+             "Spiritual Scale (Prowess, Untouchable)",
+             "Spirited Away (Intercept)",
+             "Striking Balance (DoT)",
+             "Spiritual Hubris (Striker and Special Locks) - 1",
+             "Parry",
+             "Empyreal Defiance"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Arcade",
+            "classes": "Tech",
+            "pathNodes": [
+             "Spiritual Scale (Prowess, Untouchable)",
+             "Spirited Away (Intercept)",
+             "Striking Balance (DoT)",
+             "Spiritual Hubris (Striker and Special Locks) - 1",
+             "Parry",
+             "Empyreal Defiance"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Medusa",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Spiritual Scale (Prowess, Untouchable)",
+             "Spirited Away (Intercept)",
+             "Striking Balance (DoT)",
+             "Spiritual Hubris (Striker and Special Locks) - 1",
+             "Parry",
+             "Empyreal Defiance"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Captain America (Sam Wilson)",
+            "classes": "Tech",
+            "pathNodes": [
+             "Spiritual Scale (Prowess, Untouchable)",
+             "Spirited Away (Intercept)",
+             "Striking Balance (DoT)",
+             "Spiritual Hubris (Striker and Special Locks) - 1",
+             "Parry",
+             "Empyreal Defiance"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Thor (Ragnarok) (Legacy)",
+            "pathNodes": [
+             "Spiritual Scale (Prowess, Untouchable)",
+             "Spirited Away (Intercept)",
+             "Striking Balance (DoT)",
+             "Spiritual Hubris (Striker and Special Locks) - 1",
+             "Parry",
+             "Empyreal Defiance"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Scream",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Spiritual Scale (Prowess, Untouchable)",
+             "Spirited Away (Intercept)",
+             "Striking Balance (DoT)",
+             "Spiritual Hubris (Striker and Special Locks) - 1",
+             "Parry",
+             "Empyreal Defiance"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Path 3: Adaptive Power Shield",
+          "notes": "Only Specials do real damage. After each one, fill a bar within 6 seconds or they steal 40% of your maximum Power. They are Unblockable for 4 seconds in every 8 and cannot be Neutralized. Leads to Iron Man (Infinity War).",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Hyperion",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Immunity (Neutralize)",
+             "Defender Bias (Special 1 and 2)",
+             "Adaptive Power Shield",
+             "Power Outage (Power Steal) - 2",
+             "Buff Toggle (Unblockable) 3"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Storm",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Immunity (Neutralize)",
+             "Defender Bias (Special 1 and 2)",
+             "Adaptive Power Shield",
+             "Power Outage (Power Steal) - 2",
+             "Buff Toggle (Unblockable) 3"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Dragon Man",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Immunity (Neutralize)",
+             "Defender Bias (Special 1 and 2)",
+             "Adaptive Power Shield",
+             "Power Outage (Power Steal) - 2",
+             "Buff Toggle (Unblockable) 3"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Terrax",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Immunity (Neutralize)",
+             "Defender Bias (Special 1 and 2)",
+             "Adaptive Power Shield",
+             "Power Outage (Power Steal) - 2",
+             "Buff Toggle (Unblockable) 3"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Tigra",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Immunity (Neutralize)",
+             "Defender Bias (Special 1 and 2)",
+             "Adaptive Power Shield",
+             "Power Outage (Power Steal) - 2",
+             "Buff Toggle (Unblockable) 3"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Hulkling",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Immunity (Neutralize)",
+             "Defender Bias (Special 1 and 2)",
+             "Adaptive Power Shield",
+             "Power Outage (Power Steal) - 2",
+             "Buff Toggle (Unblockable) 3"
+            ]
+           }
+          ]
+         }
+        ]
        }
       },
       {
@@ -21178,6 +24285,257 @@
         "hazards": "Route 1 in the full map has no health-draining node that we found. Boss hazards: Namor: Blood in the Water (the defender hits much harder while you carry a Debuff).",
         "strategy": "Take Route 1 and Red Goblin or another boss with no listed hazard.",
         "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       },
+       "pathGuide": {
+        "globalNotes": "Active on the whole map: WARNING, Hold the Line, Adrenaline Rush, Pulling Rank - 7-Stars, Free Spirited - 2. Built from the MCOC Vault map data.",
+        "paths": [
+         {
+          "name": "Path 1: Spirit: Unblockable",
+          "notes": "Below full Spirit you have Fury; full, they are Unblockable, so fire your Striker. Well-Timed Blocks cost 15% Spirit. Raise your combo by 15 every 15 seconds or lose Power, and be mid Special when the Root timer ends. Leads to Red Goblin.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Quicksilver",
+            "classes": "Science",
+            "pathNodes": [
+             "Spiritual Scale (Fury, Unblockable)",
+             "Spirited Away (Well-Timed Block)",
+             "Striking Balance (Power Gain)",
+             "Spiritual Hubris (Striker Lock) - 2",
+             "Showtime! (Power Drain) - 1",
+             "Encroaching Root - 1"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "The Champion",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Spiritual Scale (Fury, Unblockable)",
+             "Spirited Away (Well-Timed Block)",
+             "Striking Balance (Power Gain)",
+             "Spiritual Hubris (Striker Lock) - 2",
+             "Showtime! (Power Drain) - 1",
+             "Encroaching Root - 1"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Anti-Venom",
+            "classes": "Science",
+            "pathNodes": [
+             "Spiritual Scale (Fury, Unblockable)",
+             "Spirited Away (Well-Timed Block)",
+             "Striking Balance (Power Gain)",
+             "Spiritual Hubris (Striker Lock) - 2",
+             "Showtime! (Power Drain) - 1",
+             "Encroaching Root - 1"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Corvus Glaive",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Spiritual Scale (Fury, Unblockable)",
+             "Spirited Away (Well-Timed Block)",
+             "Striking Balance (Power Gain)",
+             "Spiritual Hubris (Striker Lock) - 2",
+             "Showtime! (Power Drain) - 1",
+             "Encroaching Root - 1"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Squirrel Girl",
+            "classes": "Skill",
+            "pathNodes": [
+             "Spiritual Scale (Fury, Unblockable)",
+             "Spirited Away (Well-Timed Block)",
+             "Striking Balance (Power Gain)",
+             "Spiritual Hubris (Striker Lock) - 2",
+             "Showtime! (Power Drain) - 1",
+             "Encroaching Root - 1"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Scorpion",
+            "classes": "Science",
+            "pathNodes": [
+             "Spiritual Scale (Fury, Unblockable)",
+             "Spirited Away (Well-Timed Block)",
+             "Striking Balance (Power Gain)",
+             "Spiritual Hubris (Striker Lock) - 2",
+             "Showtime! (Power Drain) - 1",
+             "Encroaching Root - 1"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Path 2: Hubris",
+          "notes": "They take 90% less damage except during their Specials, then take 350% of what you dealt in that window as a burst. Have damage over time running before they fire. Immunities turn them Unstoppable, and they ignore Debuffs while cornered. Leads to Namor.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Spiral",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Hubris - 3",
+             "Middle Ground",
+             "Tearing Mockery",
+             "Empowered Immunity (Unstoppable)",
+             "Defender Bias (Special 1 and 2)"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Northstar",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Hubris - 3",
+             "Middle Ground",
+             "Tearing Mockery",
+             "Empowered Immunity (Unstoppable)",
+             "Defender Bias (Special 1 and 2)"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Ikaris",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Hubris - 3",
+             "Middle Ground",
+             "Tearing Mockery",
+             "Empowered Immunity (Unstoppable)",
+             "Defender Bias (Special 1 and 2)"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Wong",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Hubris - 3",
+             "Middle Ground",
+             "Tearing Mockery",
+             "Empowered Immunity (Unstoppable)",
+             "Defender Bias (Special 1 and 2)"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Apocalypse",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Hubris - 3",
+             "Middle Ground",
+             "Tearing Mockery",
+             "Empowered Immunity (Unstoppable)",
+             "Defender Bias (Special 1 and 2)"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Longshot",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Hubris - 3",
+             "Middle Ground",
+             "Tearing Mockery",
+             "Empowered Immunity (Unstoppable)",
+             "Defender Bias (Special 1 and 2)"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Path 3: Scourge",
+          "notes": "Strikers pause Scourge. At 10 or more, knock them down with a Heavy to Eradicate. Every 5 charges reverses your controls. They gain a Power Gain Buff every 20 seconds. Leads to Mister Negative.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Phoenix",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "SCOURGE - Regeneration (Buff)",
+             "SCOURGE - Suppression",
+             "PROLIFERATE - Striker",
+             "ERADICATE - Heavy Knockdown",
+             "THRESHOLD - Reversed Controls",
+             "Supercharge - 1"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Nimrod",
+            "classes": "Tech",
+            "pathNodes": [
+             "SCOURGE - Regeneration (Buff)",
+             "SCOURGE - Suppression",
+             "PROLIFERATE - Striker",
+             "ERADICATE - Heavy Knockdown",
+             "THRESHOLD - Reversed Controls",
+             "Supercharge - 1"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Annihilus",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "SCOURGE - Regeneration (Buff)",
+             "SCOURGE - Suppression",
+             "PROLIFERATE - Striker",
+             "ERADICATE - Heavy Knockdown",
+             "THRESHOLD - Reversed Controls",
+             "Supercharge - 1"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Ironheart",
+            "classes": "Tech",
+            "pathNodes": [
+             "SCOURGE - Regeneration (Buff)",
+             "SCOURGE - Suppression",
+             "PROLIFERATE - Striker",
+             "ERADICATE - Heavy Knockdown",
+             "THRESHOLD - Reversed Controls",
+             "Supercharge - 1"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Wolverine",
+            "classes": "Mutant",
+            "pathNodes": [
+             "SCOURGE - Regeneration (Buff)",
+             "SCOURGE - Suppression",
+             "PROLIFERATE - Striker",
+             "ERADICATE - Heavy Knockdown",
+             "THRESHOLD - Reversed Controls",
+             "Supercharge - 1"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Gorr",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "SCOURGE - Regeneration (Buff)",
+             "SCOURGE - Suppression",
+             "PROLIFERATE - Striker",
+             "ERADICATE - Heavy Knockdown",
+             "THRESHOLD - Reversed Controls",
+             "Supercharge - 1"
+            ]
+           }
+          ]
+         }
+        ]
        }
       },
       {
@@ -21600,6 +24958,257 @@
         "hazards": "Route 2 in the full map has no health-draining node that we found.",
         "strategy": "Take Route 2.",
         "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       },
+       "pathGuide": {
+        "globalNotes": "Built from the MCOC Vault map data.",
+        "paths": [
+         {
+          "name": "Path 1: Spirit: Root and locks",
+          "notes": "Keep a Striker equipped and Spirit above empty or you lose Health fast. A full gauge Roots you and locks Specials and Strikers, so spend it first. Slow, Heal Block and Stun immunity rotate every 15 seconds. Leads to Dread Emperor Doom.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Unstoppable Colossus",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Spiritual Scale (Precision, Root)",
+             "Spirited Away (Well-Timed Block)",
+             "Striking Balance (DoT)",
+             "Spiritual Hubris (Striker and Special Locks) - 2",
+             "Immune Cycle (Slow/Heal Block/Stun) - 2",
+             "Buff Toggle (Unstoppable) 1"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Gladiator",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Spiritual Scale (Precision, Root)",
+             "Spirited Away (Well-Timed Block)",
+             "Striking Balance (DoT)",
+             "Spiritual Hubris (Striker and Special Locks) - 2",
+             "Immune Cycle (Slow/Heal Block/Stun) - 2",
+             "Buff Toggle (Unstoppable) 1"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Hulk (Ragnarok)",
+            "classes": "Science",
+            "pathNodes": [
+             "Spiritual Scale (Precision, Root)",
+             "Spirited Away (Well-Timed Block)",
+             "Striking Balance (DoT)",
+             "Spiritual Hubris (Striker and Special Locks) - 2",
+             "Immune Cycle (Slow/Heal Block/Stun) - 2",
+             "Buff Toggle (Unstoppable) 1"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Mangog",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Spiritual Scale (Precision, Root)",
+             "Spirited Away (Well-Timed Block)",
+             "Striking Balance (DoT)",
+             "Spiritual Hubris (Striker and Special Locks) - 2",
+             "Immune Cycle (Slow/Heal Block/Stun) - 2",
+             "Buff Toggle (Unstoppable) 1"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Knull",
+            "classes": "Cosmic",
+            "pathNodes": [
+             "Spiritual Scale (Precision, Root)",
+             "Spirited Away (Well-Timed Block)",
+             "Striking Balance (DoT)",
+             "Spiritual Hubris (Striker and Special Locks) - 2",
+             "Immune Cycle (Slow/Heal Block/Stun) - 2",
+             "Buff Toggle (Unstoppable) 1"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Werewolf By Night",
+            "classes": "Mystic",
+            "pathNodes": [
+             "Spiritual Scale (Precision, Root)",
+             "Spirited Away (Well-Timed Block)",
+             "Striking Balance (DoT)",
+             "Spiritual Hubris (Striker and Special Locks) - 2",
+             "Immune Cycle (Slow/Heal Block/Stun) - 2",
+             "Buff Toggle (Unstoppable) 1"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Path 2: Scourge",
+          "notes": "Heavy knockdowns pause Scourge. At 10 or more, Well-Timed Block a hit of their Special to Eradicate. Every 5 charges makes them Unblockable; every 15 combo banks a block against that. Leads to Dread Emperor Doom.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Havok",
+            "classes": "Mutant",
+            "pathNodes": [
+             "SCOURGE - Physical Damage Burst",
+             "SCOURGE - Fatigue",
+             "PROLIFERATE - Heavy Knockdown",
+             "ERADICATE - Well-Timed Block Special",
+             "THRESHOLD - Unblockable",
+             "Immovable Object - 3"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "America Chavez",
+            "classes": "Mystic",
+            "pathNodes": [
+             "SCOURGE - Physical Damage Burst",
+             "SCOURGE - Fatigue",
+             "PROLIFERATE - Heavy Knockdown",
+             "ERADICATE - Well-Timed Block Special",
+             "THRESHOLD - Unblockable",
+             "Immovable Object - 3"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Elsa Bloodstone",
+            "classes": "Skill",
+            "pathNodes": [
+             "SCOURGE - Physical Damage Burst",
+             "SCOURGE - Fatigue",
+             "PROLIFERATE - Heavy Knockdown",
+             "ERADICATE - Well-Timed Block Special",
+             "THRESHOLD - Unblockable",
+             "Immovable Object - 3"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Professor X",
+            "classes": "Mutant",
+            "pathNodes": [
+             "SCOURGE - Physical Damage Burst",
+             "SCOURGE - Fatigue",
+             "PROLIFERATE - Heavy Knockdown",
+             "ERADICATE - Well-Timed Block Special",
+             "THRESHOLD - Unblockable",
+             "Immovable Object - 3"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Morningstar",
+            "classes": "Mystic",
+            "pathNodes": [
+             "SCOURGE - Physical Damage Burst",
+             "SCOURGE - Fatigue",
+             "PROLIFERATE - Heavy Knockdown",
+             "ERADICATE - Well-Timed Block Special",
+             "THRESHOLD - Unblockable",
+             "Immovable Object - 3"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Jean Grey",
+            "classes": "Mutant",
+            "pathNodes": [
+             "SCOURGE - Physical Damage Burst",
+             "SCOURGE - Fatigue",
+             "PROLIFERATE - Heavy Knockdown",
+             "ERADICATE - Well-Timed Block Special",
+             "THRESHOLD - Unblockable",
+             "Immovable Object - 3"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Path 3: Purify and Power",
+          "notes": "Half of your Debuffs are Purified almost at once. Be out of range when Danger Zone ticks and the Unblockable goes to you. After each Special, fill a bar within 8 seconds or lose Power, which also costs Health. Leads to Dread Emperor Doom.",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Moondragon",
+            "classes": "Skill",
+            "pathNodes": [
+             "Tenacity - 2",
+             "Danger Zone - 2",
+             "Power Outage (Power Drain) - 1",
+             "Power Extortion - 2",
+             "Do Unto Others (Miss)"
+            ]
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Morbius",
+            "classes": "Science",
+            "pathNodes": [
+             "Tenacity - 2",
+             "Danger Zone - 2",
+             "Power Outage (Power Drain) - 1",
+             "Power Extortion - 2",
+             "Do Unto Others (Miss)"
+            ]
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Dani Moonstar",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Tenacity - 2",
+             "Danger Zone - 2",
+             "Power Outage (Power Drain) - 1",
+             "Power Extortion - 2",
+             "Do Unto Others (Miss)"
+            ]
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Jabari Panther",
+            "classes": "Skill",
+            "pathNodes": [
+             "Tenacity - 2",
+             "Danger Zone - 2",
+             "Power Outage (Power Drain) - 1",
+             "Power Extortion - 2",
+             "Do Unto Others (Miss)"
+            ]
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Stryfe",
+            "classes": "Mutant",
+            "pathNodes": [
+             "Tenacity - 2",
+             "Danger Zone - 2",
+             "Power Outage (Power Drain) - 1",
+             "Power Extortion - 2",
+             "Do Unto Others (Miss)"
+            ]
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Patriot",
+            "classes": "Skill",
+            "pathNodes": [
+             "Tenacity - 2",
+             "Danger Zone - 2",
+             "Power Outage (Power Drain) - 1",
+             "Power Extortion - 2",
+             "Do Unto Others (Miss)"
+            ]
+           }
+          ]
+         }
+        ]
        }
       }
      ]
@@ -25186,6 +28795,78 @@
         "hazards": "Boss hazards: Black Widow (Claire Voyant): Hazard Shift (your hits can put damage Debuffs on you); Captain America (Infinity War): You Are Already Dead (can knock you out outright after a Special connects).",
         "strategy": "Maestro is a choice with no listed hazard.",
         "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       },
+       "pathGuide": {
+        "globalNotes": "No path fights: pick one of the bosses. Champions shown are the counters listed for the boss below. Built from the MCOC Vault map data.",
+        "paths": [
+         {
+          "name": "Boss choice: Maestro",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Maestro",
+            "pathNodes": [
+             "Vicious Mockery - 3",
+             "Glancing Dancing - Prowess (Buff)",
+             "Brace For Impact (Punish Special) - 2",
+             "Confusing Specials",
+             "Psyched - 2",
+             "Enhanced Warning",
+             "Free Spirited - 2"
+            ],
+            "classes": "Cosmic",
+            "primaryChamp": "Enchantress",
+            "backupChamp": "Kindred"
+           }
+          ]
+         },
+         {
+          "name": "Boss choice: Captain America (Infinity War)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Captain America (Infinity War)",
+            "pathNodes": [
+             "Adamant Axiom",
+             "Immunity (Stun)",
+             "Filibuster - 1",
+             "I Reveal My Trap Card! (Special Attacks)",
+             "Unblockable Specials",
+             "You Are Already Dead (Light Combo Ender) - 2",
+             "Parry",
+             "Predictive Guard",
+             "Perfected Auto-Block",
+             "Enhanced Warning",
+             "Free Spirited - 2"
+            ],
+            "classes": "Science",
+            "primaryChamp": "Baron Zemo",
+            "backupChamp": "Arnim Zola"
+           }
+          ]
+         },
+         {
+          "name": "Boss choice: Black Widow (Claire Voyant)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Black Widow (Claire Voyant)",
+            "pathNodes": [
+             "Curse of Death",
+             "Riot (Buff)",
+             "Debuff to Defend - 3",
+             "Chum The Waters - 1",
+             "Hazard Shift - Rupture, Bleed",
+             "Combat Déjà vu (Placebo) - 3",
+             "Boxed In - 1",
+             "Enhanced Warning",
+             "Free Spirited - 2"
+            ],
+            "classes": "Mystic"
+           }
+          ]
+         }
+        ]
        }
       },
       {
@@ -25248,6 +28929,28 @@
         "verdict": "Viable with care",
         "hazards": "Unshackled Cerastes inflicts Plasma when it Auto-Blocks, and later phases add Fumble or Crush. This is a long custom boss fight, and its own abilities go beyond the map nodes.",
         "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       },
+       "pathGuide": {
+        "globalNotes": "No path fights: the quest is the boss alone. Champions shown are the counters listed for the boss below. Built from the MCOC Vault map data.",
+        "paths": [
+         {
+          "name": "Boss fight",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Iron Man (Cerastes)",
+            "pathNodes": [
+             "Carina's Ultimate Challenges: Fallen Child of the Forge",
+             "Cerastes Unshackled",
+             "Power Plateau"
+            ],
+            "classes": "Tech",
+            "primaryChamp": "Venom",
+            "backupChamp": "Knull"
+           }
+          ]
+         }
+        ]
        }
       },
       {
@@ -25435,6 +29138,77 @@
         "hazards": "No health-draining node found on the boss options.",
         "strategy": "Cosmic Ghost Rider is a choice with no listed hazard.",
         "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       },
+       "pathGuide": {
+        "globalNotes": "No path fights: pick one of the bosses. Champions shown are the counters listed for the boss below. Built from the MCOC Vault map data.",
+        "paths": [
+         {
+          "name": "Boss choice: Cosmic Ghost Rider",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Cosmic Ghost Rider",
+            "pathNodes": [
+             "Adamant Axiom",
+             "Apex Predators",
+             "Even Punishment",
+             "But A Minor Setback - 4",
+             "Now You See Me - 2",
+             "While They're Down - 1",
+             "Standing Menacingly",
+             "Inside Out - 3",
+             "Enhanced Warning",
+             "Free Spirited - 2"
+            ],
+            "classes": "Cosmic",
+            "primaryChamp": "Spider-Man (Symbiote)",
+            "backupChamp": "Odin"
+           }
+          ]
+         },
+         {
+          "name": "Boss choice: Punisher 2099",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Punisher 2099",
+            "pathNodes": [
+             "Unblockable Specials",
+             "Crit Me Baby One More Time - 1",
+             "Arrow To The Knee - 3",
+             "Immovable Object - 1",
+             "Combo Conundrum (Attacker) - 2",
+             "Hostile Takedown (Combo Lock) - 2",
+             "Enhanced Warning",
+             "Free Spirited - 2"
+            ],
+            "classes": "Tech",
+            "primaryChamp": "Yelena Belova"
+           }
+          ]
+         },
+         {
+          "name": "Boss choice: Franken-Castle",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Franken-Castle",
+            "pathNodes": [
+             "Adamant Axiom",
+             "Special Connoisseur",
+             "Mutant Mastery",
+             "Persistent Pressure (2)",
+             "I Am Root! (Special Attacks)",
+             "Combo Tango - 1",
+             "Enhanced Warning",
+             "Free Spirited - 2"
+            ],
+            "classes": "Skill",
+            "primaryChamp": "Dani Moonstar"
+           }
+          ]
+         }
+        ]
        }
       },
       {
@@ -25494,6 +29268,28 @@
         "verdict": "Viable with care",
         "hazards": "Unshackled Glykhan gains Special 3 if you gain a Death Immunity effect, and reverses your controls in phase 3. This is a long custom boss fight, and its own abilities go beyond the map nodes.",
         "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       },
+       "pathGuide": {
+        "globalNotes": "No path fights: the quest is the boss alone. Champions shown are the counters listed for the boss below. Built from the MCOC Vault map data.",
+        "paths": [
+         {
+          "name": "Boss fight",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Glykhan",
+            "pathNodes": [
+             "Carina's Ultimate Challenges: Fallen Child of the Condemned",
+             "Glykhan Unshackled",
+             "Power Plateau"
+            ],
+            "classes": "Superior",
+            "primaryChamp": "Storm",
+            "backupChamp": "Storm (Pyramid X)"
+           }
+          ]
+         }
+        ]
        }
       }
      ]
@@ -25660,6 +29456,73 @@
         "hazards": "No health-draining node found on the boss options.",
         "strategy": "Lady Deathstrike is a choice with no listed hazard.",
         "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       },
+       "pathGuide": {
+        "globalNotes": "No path fights: pick one of the bosses. Champions shown are the counters listed for the boss below. Built from the MCOC Vault map data.",
+        "paths": [
+         {
+          "name": "Boss choice: Lady Deathstrike",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Lady Deathstrike",
+            "pathNodes": [
+             "Adaptive Power Shield",
+             "On The Prowl - 1",
+             "Fancy Footwork",
+             "Hard Knock Life - 2",
+             "Winded - 1",
+             "Enhanced Warning",
+             "Free Spirited - 2"
+            ],
+            "classes": "Tech",
+            "primaryChamp": "Doctor Strange"
+           }
+          ]
+         },
+         {
+          "name": "Boss choice: Cassandra Nova",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Cassandra Nova",
+            "pathNodes": [
+             "Always Forward",
+             "Brace For Impact (Interrupt Heavy) - 2",
+             "Combo Conundrum (Attacker) - 2",
+             "Rubber Band - 3",
+             "Defender Bias (Heavy Attack) - 2",
+             "Enhanced Warning",
+             "Free Spirited - 2"
+            ],
+            "classes": "Mutant",
+            "primaryChamp": "Shuri"
+           }
+          ]
+         },
+         {
+          "name": "Boss choice: Magik",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Magik",
+            "pathNodes": [
+             "Immunity (Power Sting)",
+             "Special Interference",
+             "Stable Decay",
+             "Buff Toggle (Unstoppable) 1",
+             "Setting Boundaries (Placebo)",
+             "Enhanced Special 1",
+             "Defender Bias (Special 2)",
+             "Enhanced Warning",
+             "Free Spirited - 2"
+            ],
+            "classes": "Mystic",
+            "primaryChamp": "Spider-Man (Classic)"
+           }
+          ]
+         }
+        ]
        }
       },
       {
@@ -25733,6 +29596,29 @@
         "verdict": "Risky",
         "hazards": "Unshackled Orochi adds Degeneration in phases 6 and 7, including through normal blocks. This is a long custom boss fight, and its own abilities go beyond the map nodes.",
         "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       },
+       "pathGuide": {
+        "globalNotes": "No path fights: the quest is the boss alone. Champions shown are the counters listed for the boss below. Built from the MCOC Vault map data.",
+        "paths": [
+         {
+          "name": "Boss fight",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "X-23 (Orochi)",
+            "pathNodes": [
+             "Carina's Ultimate Challenges: Fallen Child of the Hunt",
+             "Orochi Unshackled",
+             "Power Plateau",
+             "Powerful - 1"
+            ],
+            "classes": "Mutant",
+            "primaryChamp": "Lady Deathstrike",
+            "backupChamp": "Sentinel"
+           }
+          ]
+         }
+        ]
        }
       },
       {
@@ -25896,6 +29782,75 @@
         "hazards": "Boss hazards: Thor (Ragnarok): Shocking Force (Shocks you if you stop landing hits).",
         "strategy": "The Destroyer is a choice with no listed hazard.",
         "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       },
+       "pathGuide": {
+        "globalNotes": "No path fights: pick one of the bosses. Champions shown are the counters listed for the boss below. Built from the MCOC Vault map data.",
+        "paths": [
+         {
+          "name": "Boss choice: The Destroyer",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "The Destroyer",
+            "pathNodes": [
+             "Pressing Matters",
+             "Mess With The Bull...",
+             "...You Get The Horns!",
+             "Halt. Stop! Wait!",
+             "Dig Dig Dig - 1",
+             "Null Dex",
+             "Defender Bias (Special 2)",
+             "Enhanced Warning",
+             "Free Spirited - 2"
+            ],
+            "classes": "Mystic",
+            "primaryChamp": "Scorpion"
+           }
+          ]
+         },
+         {
+          "name": "Boss choice: Thor (Ragnarok)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Thor (Ragnarok)",
+            "pathNodes": [
+             "Daunting Power Shield - 2",
+             "Shocking Force (Debuff) - 1",
+             "Do Unto Others (Evade)",
+             "Predictive Evasion",
+             "Special Combo Quest - 2",
+             "Boxed In - 2",
+             "Enhanced Warning",
+             "Free Spirited - 2"
+            ],
+            "classes": "Skill"
+           }
+          ]
+         },
+         {
+          "name": "Boss choice: Odin",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Odin",
+            "pathNodes": [
+             "Assault Battery - 1",
+             "You Fell For My Trap! (Special Attacks)",
+             "I Am Root! (Special Attacks)",
+             "Obstinate Charge - 2",
+             "Pumping Iron",
+             "Resist and Defy - 2",
+             "Overwhelming Odds - 1",
+             "Enhanced Warning",
+             "Free Spirited - 2"
+            ],
+            "classes": "Cosmic",
+            "primaryChamp": "Thanos"
+           }
+          ]
+         }
+        ]
        }
       },
       {
@@ -25965,6 +29920,28 @@
         "verdict": "Viable with care",
         "hazards": "Unshackled Lotan drains your power in the Maelstrom and puts you to Sleep on a timer in later phases. This is a long custom boss fight, and its own abilities go beyond the map nodes.",
         "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       },
+       "pathGuide": {
+        "globalNotes": "No path fights: the quest is the boss alone. Champions shown are the counters listed for the boss below. Built from the MCOC Vault map data.",
+        "paths": [
+         {
+          "name": "Boss fight",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Jane Foster (Lotan)",
+            "pathNodes": [
+             "Carina's Ultimate Challenges: Fallen Child of the Storm",
+             "Lotan Unshackled",
+             "Power Plateau"
+            ],
+            "classes": "Mystic",
+            "primaryChamp": "Joe Fixit",
+            "backupChamp": "Spider-Ham"
+           }
+          ]
+         }
+        ]
        }
       }
      ]
@@ -26118,6 +30095,72 @@
         "hazards": "Boss hazards: Iron Man (Infamous): Shocking Force (Shocks you if you stop landing hits); Doctor Doom: Shocking Force (Shocks you if you stop landing hits).",
         "strategy": "Mister Fantastic is a choice with no listed hazard.",
         "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       },
+       "pathGuide": {
+        "globalNotes": "No path fights: pick one of the bosses. Built from the MCOC Vault map data.",
+        "paths": [
+         {
+          "name": "Boss choice: Iron Man (Infamous)",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Iron Man (Infamous)",
+            "pathNodes": [
+             "Shocking Force (Passive) - 3",
+             "Hostile Takedown (Reversed Controls) - 3",
+             "Riposte (Prowess) - 2",
+             "Enhanced Parry (Armor Break)",
+             "Pristine Armor",
+             "Despair - 4",
+             "Defender Bias (Special 1)",
+             "Enhanced Warning",
+             "Free Spirited - 2"
+            ],
+            "classes": "Tech"
+           }
+          ]
+         },
+         {
+          "name": "Boss choice: Mister Fantastic",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Mister Fantastic",
+            "pathNodes": [
+             "Special Consideration - 2",
+             "Mix Master",
+             "Alert - 2",
+             "Long Distance Relationship (Weakness)",
+             "Despair - 4",
+             "Boxed In - 2",
+             "Enhanced Warning",
+             "Free Spirited - 2"
+            ],
+            "classes": "Science"
+           }
+          ]
+         },
+         {
+          "name": "Boss choice: Doctor Doom",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Doctor Doom",
+            "pathNodes": [
+             "Shocking Force (Debuff) - 2",
+             "Assault Battery - 1",
+             "Summon Defenses - 2",
+             "Setting Boundaries (Power Gain)",
+             "Encroaching Root - 1",
+             "Defender Bias (Special 1)",
+             "Enhanced Warning",
+             "Free Spirited - 2"
+            ],
+            "classes": "Mystic"
+           }
+          ]
+         }
+        ]
        }
       },
       {
@@ -26179,6 +30222,28 @@
         "verdict": "Viable with care",
         "hazards": "Dread Emperor Doom limits how far you can dodge back and gets harder in later phases. This is a long custom boss fight, and its own abilities go beyond the map nodes.",
         "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       },
+       "pathGuide": {
+        "globalNotes": "No path fights: the quest is the boss alone. Champions shown are the counters listed for the boss below. Built from the MCOC Vault map data.",
+        "paths": [
+         {
+          "name": "Boss fight",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Dread Emperor Doom",
+            "pathNodes": [
+             "Carina's Ultimate Challenges: Fallen Child of the Pact",
+             "Dread Emperor Doom Deems You Worthy",
+             "Power Plateau"
+            ],
+            "classes": "Superior",
+            "primaryChamp": "Quicksilver",
+            "backupChamp": "Silk"
+           }
+          ]
+         }
+        ]
        }
       },
       {
@@ -26210,6 +30275,56 @@
         "verdict": "Viable with care",
         "hazards": "The Carina fights can add a final phase that only a Special 3 can finish. This is a long custom boss fight, and its own abilities go beyond the map nodes.",
         "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       },
+       "pathGuide": {
+        "globalNotes": "No path fights: the boss is fought in three forms. Champions shown are the counters listed for the boss below. Built from the MCOC Vault map data.",
+        "paths": [
+         {
+          "name": "Mutant and Mystic fight",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Carina (Chronoserpent)",
+            "pathNodes": [
+             "Carina's Ultimate Challenges: Embracing Balance",
+             "I'll Face Myself: Diligent and Arrogant"
+            ],
+            "classes": "Superior",
+            "primaryChamp": "Carina"
+           }
+          ]
+         },
+         {
+          "name": "Science and Tech fight",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Carina (Chronoserpent)",
+            "pathNodes": [
+             "Carina's Ultimate Challenges: Embracing the Unknown",
+             "I'll Face Myself: Unique and Withdrawn"
+            ],
+            "classes": "Superior",
+            "primaryChamp": "Carina"
+           }
+          ]
+         },
+         {
+          "name": "Skill and Cosmic fight",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Carina (Chronoserpent)",
+            "pathNodes": [
+             "Carina's Ultimate Challenges: Embracing Ideals",
+             "I'll Face Myself: Pragmatic and Calloused"
+            ],
+            "classes": "Superior",
+            "primaryChamp": "Carina"
+           }
+          ]
+         }
+        ]
        }
       },
       {
@@ -26267,6 +30382,27 @@
         "verdict": "Viable with care",
         "hazards": "The map lists no combat nodes for the Chronoserpent, so this rating cannot account for the boss’s own abilities.",
         "basis": "Estimate based on the node effects in MCOC Vault’s map data. It has not been tested in game."
+       },
+       "pathGuide": {
+        "globalNotes": "No path fights: the quest is the boss alone. Champions shown are the counters listed for the boss below. Built from the MCOC Vault map data.",
+        "paths": [
+         {
+          "name": "Boss fight",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Chronoserpent",
+            "pathNodes": [
+             "PRESENTATION!",
+             "Power Plateau"
+            ],
+            "classes": "Superior",
+            "primaryChamp": "Guillotine 2099",
+            "backupChamp": "Peni Parker"
+           }
+          ]
+         }
+        ]
        }
       }
      ]
