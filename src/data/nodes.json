@@ -570,5 +570,233 @@
   "wavering-spectre": {
     "name": "Wavering Spectre",
     "summary": "You get a 200% Spectre Debuff for 10 seconds, on and off every 10 seconds."
+  },
+  "ancient-knowledge": {
+    "name": "Ancient Knowledge",
+    "summary": "Attackers that are not Mystic lose 50% base Attack."
+  },
+  "arc-converter": {
+    "name": "Arc Converter",
+    "summary": "With Stark Tech AI active, the defender gains a bar of Power when damaged by a Special."
+  },
+  "bane": {
+    "name": "Bane",
+    "summary": "First hit curses the other fighter, draining a share of current health every second (0.5% to 2.5% by tier). The curse passes on when its holder lands a hit, or after 10 seconds."
+  },
+  "bane-of-damballah": {
+    "name": "Bane of Damballah",
+    "summary": "While you hold any Buff, the defender deals 50% more damage with 10% Life Steal."
+  },
+  "bane-of-hells-kitchen": {
+    "name": "Bane of Hell's Kitchen",
+    "summary": "Defender Heavy Attacks gain 60% Attack and cannot trigger a Passive Evade."
+  },
+  "breakthrough": {
+    "name": "Breakthrough",
+    "summary": "Defender has 5,000 extra Armor Rating, stripped by 200 with each hit you land."
+  },
+  "brute-force": {
+    "name": "Brute Force",
+    "summary": "Go 6 seconds without landing a hit and you take Direct Damage until you land one. Class affects the strength."
+  },
+  "burden-of-might": {
+    "name": "Burden of Might",
+    "summary": "Each of your Buffs cuts your Combat Power Rate by 15%; losing a Buff drains 25% Power."
+  },
+  "chair-larceny": {
+    "name": "Chair Larceny",
+    "summary": "Raises maximum Flux by 25%."
+  },
+  "collar-tech-v": {
+    "name": "Collar Tech V",
+    "summary": "Tech champions slow enemy Combat Power Rate by 18%."
+  },
+  "cornered": {
+    "name": "Cornered",
+    "summary": "Damage over time Debuffs on the defender double its Power gain while they last."
+  },
+  "critical-focus": {
+    "name": "Critical Focus",
+    "summary": "Your Critical Rating rises by up to 25% with your Power."
+  },
+  "deaths-embrace": {
+    "name": "Death's Embrace",
+    "summary": "Every 30 seconds Hela gains a Fury, and gaining Fury makes her Unstoppable for 5 seconds. Her Spirits drain slowly."
+  },
+  "defender-bias-all-or-nothing": {
+    "name": "Defender Bias (All or Nothing)",
+    "summary": "Defender rarely fires Special 1 or 2 and pushes for Special 3."
+  },
+  "enhanced-armor-break": {
+    "name": "Enhanced Armor Break",
+    "summary": "Armor Break on you is 40% stronger."
+  },
+  "enhanced-buff-duration": {
+    "name": "Enhanced Buff Duration",
+    "summary": "Defender Buffs last 20% longer."
+  },
+  "enhanced-energy-attacks": {
+    "name": "Enhanced Energy Attacks",
+    "summary": "Defender Energy hits gain 40% base Attack."
+  },
+  "enhanced-force-field": {
+    "name": "Enhanced Force Field",
+    "summary": "Force Field charges only come off to Heavy or Unblockable hits."
+  },
+  "enhanced-fury": {
+    "name": "Enhanced Fury",
+    "summary": "Defender Furies are 40% stronger."
+  },
+  "enhanced-poison": {
+    "name": "Enhanced Poison",
+    "summary": "Poisons on you are 40% stronger."
+  },
+  "enhanced-precision": {
+    "name": "Enhanced Precision",
+    "summary": "Defender Precision is 40% stronger."
+  },
+  "enhanced-recovery": {
+    "name": "Enhanced Recovery",
+    "summary": "Defender Regeneration is 50% stronger."
+  },
+  "feats-of-power": {
+    "name": "Feats of Power",
+    "summary": "Defender gains a 200% Fury above 1 bar, 50% Precision above 2 and 50% Cruelty at 3."
+  },
+  "fire-of-hades": {
+    "name": "Fire of Hades",
+    "summary": "Every 30 seconds Mephisto lights his Aura of Incineration for 10 seconds."
+  },
+  "fissure": {
+    "name": "Fissure",
+    "summary": "Each defender hit stacks a 1% Armor Break on you."
+  },
+  "flare": {
+    "name": "Flare",
+    "summary": "You gain 300% Attack but lose all your health over 60 seconds. Class affects the drain."
+  },
+  "gifted-ability-accuracy": {
+    "name": "Gifted (Ability Accuracy)",
+    "summary": "Defender has 20% more Ability Accuracy."
+  },
+  "impart": {
+    "name": "Impart",
+    "summary": "Ultron holds a random inactive Buff that changes every 7.5 seconds; your Debuffs switch it on or refresh it."
+  },
+  "insecurity": {
+    "name": "Insecurity",
+    "summary": "A Taunt on you drains 50% of your Power over 3 seconds."
+  },
+  "kinetic-instigator": {
+    "name": "Kinetic Instigator",
+    "summary": "You gain 5.5% Power for each hit into the defender's block."
+  },
+  "kinetic-reactor": {
+    "name": "Kinetic Reactor",
+    "summary": "The defender gains 5.5% Power for each hit into your block."
+  },
+  "life-transfer": {
+    "name": "Life Transfer",
+    "summary": "You heal 125% of damage dealt (class affects it) but lose 2% of max health per second."
+  },
+  "limber": {
+    "name": "Limber",
+    "summary": "Each Stun on the defender makes the next ones 10% shorter."
+  },
+  "masochism": {
+    "name": "Masochism",
+    "summary": "Debuffs on the defender are Purified (7 second cooldown) and heal it 5%."
+  },
+  "maximum-overdrive": {
+    "name": "Maximum Overdrive",
+    "summary": "Punisher 2099 gains 25% Power at every exact 25% of Battery."
+  },
+  "mirror-image": {
+    "name": "Mirror Image",
+    "summary": "Every 7 seconds the defender copies Cruelty, Precision, Resistance, Fury, Armor Up and Regeneration Buffs for 6 seconds."
+  },
+  "mystic-ward": {
+    "name": "Mystic Ward",
+    "summary": "Your Nullify Ability Accuracy is cut by 65%."
+  },
+  "oppressive-curse": {
+    "name": "Oppressive Curse",
+    "summary": "Blocking Morningstar gives her a Soul Charge."
+  },
+  "optimist": {
+    "name": "Optimist",
+    "summary": "Below 25% health the defender gains Fury, Armor Up and Life Steal."
+  },
+  "overclocked": {
+    "name": "Overclocked",
+    "summary": "Attackers that are not Tech lose 50% base Attack."
+  },
+  "pessimist": {
+    "name": "Pessimist",
+    "summary": "Above 75% health the defender gains Fury, Armor Up and Life Steal."
+  },
+  "physical-perfection": {
+    "name": "Physical Perfection",
+    "summary": "Attackers that are not Skill lose 50% base Attack."
+  },
+  "plagued-mind": {
+    "name": "Plagued Mind",
+    "summary": "Your Power is drained every 30 seconds."
+  },
+  "power-reserve": {
+    "name": "Power Reserve",
+    "summary": "Specials cost both fighters 50% less Power."
+  },
+  "power-start": {
+    "name": "Power Start",
+    "summary": "Defender starts the fight with 1 or 2 bars of Power."
+  },
+  "rage": {
+    "name": "Rage",
+    "summary": "Each hit is capped at 2.5% of max health; hitting the cap gives a Fury, and 5 make the defender Unblockable. Ability Accuracy changes do not affect it."
+  },
+  "resistor": {
+    "name": "Resistor",
+    "summary": "Each Energy or Physical hit gives the defender 20% of that Resistance and removes one of the other. Mix damage types."
+  },
+  "role-reversal": {
+    "name": "Role Reversal",
+    "summary": "Class advantages are reversed."
+  },
+  "singularity": {
+    "name": "Singularity",
+    "summary": "M.O.D.O.K. crits every 5th attack instead of every 7th."
+  },
+  "spiked-armor": {
+    "name": "Spiked Armor",
+    "summary": "Your Critical hits can give the defender 20% Physical Resistance and return 6% of its Attack to you."
+  },
+  "spirit-of-justice": {
+    "name": "Spirit of Justice",
+    "summary": "Ghost Rider gains 50% Judgment Ability Accuracy."
+  },
+  "spite": {
+    "name": "Spite",
+    "summary": "While you hold Buffs, the defender gains 18% Power per second."
+  },
+  "split-atom": {
+    "name": "Split Atom",
+    "summary": "Attackers that are not Science lose 50% base Attack."
+  },
+  "stellar-pulse": {
+    "name": "Stellar Pulse",
+    "summary": "Attackers that are not Cosmic lose 50% base Attack."
+  },
+  "tyranny": {
+    "name": "Tyranny",
+    "summary": "Villains gain Power as normal; Heroes gain none."
+  },
+  "vitality-rush": {
+    "name": "Vitality Rush",
+    "summary": "Whoever starts with more health gains Attack equal to the difference."
+  },
+  "x-gene": {
+    "name": "X-Gene",
+    "summary": "Attackers that are not Mutant lose 50% base Attack."
   }
 }
