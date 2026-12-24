@@ -21,12 +21,14 @@ const navLinks = [
   { label: 'Special Quests', href: '/special-quests', children: specialQuestsMenu },
   { label: "Carina's", href: '/carina', children: carinaMenu },
   { label: 'Champions', href: '/champions' },
-  { label: 'Tier Lists', href: '/tier-lists' },
   { label: 'Mastery Guide', href: '/mastery-guide' },
   { label: 'Nodes', href: '/nodes' },
 ];
 
 const currentPath = Astro.url.pathname;
+const fullTitle = `${title} — MCOC Guides`;
+const pageUrl = new URL(currentPath, Astro.site).href;
+const shareImage = new URL('/og-image.png', Astro.site).href;
 ---
 
 <!doctype html>
@@ -35,7 +37,23 @@ const currentPath = Astro.url.pathname;
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
-    <title>{title} — MCOC Guides</title>
+    <title>{fullTitle}</title>
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#09090b" />
+
+    <!-- Preview shown when a link is shared. -->
+    {!currentPath.startsWith('/404') && <link rel="canonical" href={pageUrl} />}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="MCOC Guides" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:image" content={shareImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
 
     <link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
 

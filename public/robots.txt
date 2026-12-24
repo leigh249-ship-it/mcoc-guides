@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mcoc-guides.leigh249.workers.dev/sitemap.xml
