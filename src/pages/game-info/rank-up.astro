@@ -1,5 +1,6 @@
 ---
 import GameInfoPage from '../../components/GameInfoPage.astro';
+import { karnakCosts, superiorGroups, carinaCygnus } from '../../data/rankUpSpecials';
 
 const wiki = 'https://marvel-contestofchampions.fandom.com/wiki/';
 
@@ -33,11 +34,24 @@ const parse = (cost: string) =>
   sources={[
     { label: 'Wiki: Upgrading', href: `${wiki}Upgrading` },
     { label: 'Wiki: Catalyst', href: `${wiki}Catalyst` },
+    { label: 'MCOC Vault (datamined special costs)', href: 'https://mcocvault.com/progression' },
   ]}
 >
-  <nav class="flex flex-wrap gap-2 text-sm" aria-label="Jump to rarity">
+  <nav class="flex flex-wrap gap-2 text-sm" aria-label="Jump to section">
     {chart.map(([star]) => <a href={`#star-${star}`} class="px-3 py-1.5 rounded-lg border border-zinc-800 bg-zinc-900 text-zinc-300 hover:border-blue-500">{star}★</a>)}
+    <a href="#karnak" class="px-3 py-1.5 rounded-lg border border-zinc-800 bg-zinc-900 text-zinc-300 hover:border-blue-500">Karnak</a>
+    <a href="#superior" class="px-3 py-1.5 rounded-lg border border-zinc-800 bg-zinc-900 text-zinc-300 hover:border-blue-500">Superior</a>
   </nav>
+
+  <section>
+    <h2 class="gi-h2">Where MCOC Vault differs</h2>
+    <p class="text-sm text-zinc-400 mb-3">The tables below follow the wiki. MCOC Vault's datamined costs differ at three steps:</p>
+    <ul class="gi-list gi-card">
+      <li><strong>2★ R2 → R3</strong>: 1× T1 Class (wiki: 2×).</li>
+      <li><strong>3★ R1 → R2</strong>: 2× T1 Class (wiki: 1×).</li>
+      <li><strong>5★ R2 → R3</strong>: no T2 Alpha (wiki: 2×).</li>
+    </ul>
+  </section>
 
   {chart.map(([star, ranks]) => (
     <section id={`star-${star}`} class="scroll-mt-24">
@@ -67,6 +81,46 @@ const parse = (cost: string) =>
     </section>
   ))}
 
+  <section id="karnak" class="scroll-mt-24">
+    <h2 class="gi-h2">Karnak</h2>
+    <p class="text-sm text-zinc-400 mb-3">Karnak splits the class catalysts between Skill and Cosmic. Basic, Alpha and Gold are the same as for other champions, and ranks not listed here take Skill only. Datamined by MCOC Vault.</p>
+    <div class="gi-scroll">
+      <table class="gi-table">
+        <thead><tr><th>Rank</th><th>Class catalysts</th></tr></thead>
+        <tbody>
+          {karnakCosts.map(([star, rank, cost]) => (
+            <tr>
+              <td class="font-medium whitespace-nowrap">{star}★ R{rank} → R{rank + 1}</td>
+              <td>{cost}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="superior" class="scroll-mt-24">
+    <h2 class="gi-h2">Superior champions</h2>
+    <p class="text-sm text-zinc-400 mb-3">MCOC Vault files these under a "Superior" class. It marks all of them as hidden and can't confirm that you can get any of them. In its data they pay the same as other champions, in the class catalyst shown.</p>
+    <div class="gi-scroll">
+      <table class="gi-table">
+        <thead><tr><th>Class catalyst</th><th>Champions</th></tr></thead>
+        <tbody>
+          {superiorGroups.map((g) => (
+            <tr>
+              <td class="font-medium whitespace-nowrap">{g.catalyst}</td>
+              <td>{g.champions.join(', ')}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <ul class="gi-list gi-card mt-3">
+      <li><strong>Maestro</strong>: at 6★ and 7★, Vault also lists a Cosmic catalyst cost.</li>
+      <li><strong>Nameless</strong>: at 6★, Vault lists less than other champions pay: 1× T6 Basic and 1× T3 Alpha for R3 → R4, and 2× T6 Basic, 1× T6 Mystic and 2× T3 Alpha for R4 → R5.</li>
+    </ul>
+  </section>
+
   <section>
     <h2 class="gi-h2">Catalyst types</h2>
     <ul class="gi-list gi-card">
@@ -75,7 +129,7 @@ const parse = (cost: string) =>
       <li><strong>Alpha</strong>: needed from 4-star up. Tiers 1–5.</li>
       <li><strong>Karnak</strong> is the exception: he needs both Cosmic and Skill class catalysts.</li>
       <li><strong>Klyntar Katalyst</strong>: only for Summoned Symbioid and Summoned Symbiote, from limited-time events (Blood and Venom: Symbiomancer in 2018, Cosmic Eclipse in 2021).</li>
-      <li><strong>Cygnus Catalyst</strong>: only for Carina (Cosmic), from the Epilogue and its solo objectives.</li>
+      <li><strong>Cygnus Catalyst</strong>: only for Carina (Cosmic), from the Epilogue and its solo objectives. MCOC Vault lists {carinaCygnus.join(', ')} for Carina's five 7★ rank-ups (R1 to R6), with the usual Gold and no other catalysts.</li>
     </ul>
   </section>
 
