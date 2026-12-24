@@ -59,19 +59,19 @@
          "bossNodes": [
           {
            "name": "Decimation",
-           "effect": "Increases defender threat and punish window alongside No Retreat."
+           "effect": "Starts the fight with a Fury Buff against Mutant Champions, granting +15% Attack Rating."
           },
           {
-           "name": "Oscillate",
-           "effect": "Alternates between aggressive Fury and defensive Armor phases."
+           "name": "Wavering Conditioning",
+           "effect": "Every 15 seconds, the Defender alternates between being more aggressive and being more defensive."
           },
           {
            "name": "Optimist",
-           "effect": "Grants buffs when defender health drops below 25%."
+           "effect": "Gains Fury, Armor Up, and Health Steal as long as they remain below 25% HP."
           },
           {
            "name": "Indomitable",
-           "effect": "Prevents heal reversal effects (Heal Block and heal reduction still apply)."
+           "effect": "The Defender's healing abilities can't be reversed, when this would occur they're instead only prevented from Healing."
           }
          ],
          "coreMechanics": "Sabretooth's 3-hit Heavy and long-reach Specials are hazardous under No Retreat—block the first two hits of his SP1 or SP2, dex the final hit, and punish. Indomitable blocks heal reversal, so you must Heal Block, stop healing with Void, or out-damage his passive Regeneration.",
@@ -227,24 +227,28 @@
          "class": "Tech",
          "bossNodes": [
           {
-           "name": "Aggression: Armor",
-           "effect": "Gains stacking Armor Up buffs over time until struck."
+           "name": "Combo Party - 2",
+           "effect": "The Attacker gains an indefinite +500 Cruelty Buff for every 10 hits in their Combo Meter. If their Combo Meter is set to 0 when struck, all Cruelty Buffs are removed, each dealing 40% of the Defender's Attack as a burst of Direct Damage."
           },
           {
-           "name": "Spry",
-           "effect": "Grants Evade chance and punishes missed attacks."
+           "name": "Aggression (Armor Up)",
+           "effect": "Every 2 seconds, the Defender gains an indefinite +50% Armor Up Passive. When they are struck, reset the timer and remove a stack."
+          },
+          {
+           "name": "Spry (Debuff)",
+           "effect": "When the Defender Evades an attack, the Attacker is inflicted with a Fatigue Debuff reducing their Critical Rating by 1,000 for 15 seconds."
           },
           {
            "name": "E.M.P. Modification",
-           "effect": "Converts attacker buffs into Shock damage when defender throws Specials."
+           "effect": "Whenever the attacker gains a Buff, the Defender gains an Overclock charge. Max 10 stacks. For each charge, the Defender deals +15% Energy Damage with each strike. Defender's Special Attacks convert all charges into Passive Shocks, each dealing 25% of Attack as Energy Damage over 10 seconds."
+          },
+          {
+           "name": "Backup Recovery - 2",
+           "effect": "When brought below 50% Health the Defender gains a burst of 25% Power. If a reduction to Ability Accuracy prevents this, the Defender instead recovers 20% Max Health."
           },
           {
            "name": "Spite",
-           "effect": "Grants defender Power Gain whenever the attacker has an active buff."
-          },
-          {
-           "name": "Backup Recovery",
-           "effect": "Triggers additional Regeneration."
+           "effect": "While opponents have active Buffs, this champion activates Power Flood out of Spite, granting 18% Power per second."
           }
          ],
          "coreMechanics": "At 10 hits, global Combo Party grants you a Cruelty buff that triggers both Spite (Power Gain) and E.M.P. Modification (Shock on Specials), while dropping your combo deals burst damage. Use Robot ability accuracy reduction, Shock immunity/Face Me, or buff-free Quake/Void control.",
@@ -493,28 +497,32 @@
          "class": "Tech",
          "bossNodes": [
           {
-           "name": "Aggression: Cruelty",
-           "effect": "Gains stacking Cruelty buffs over time until struck."
+           "name": "WARNING",
+           "effect": "The Defender has a Special Attack 3 in this fight. Make them spend Power before they reach 3 bars."
           },
           {
-           "name": "Limber (20%)",
-           "effect": "Reduces Stun duration by 20% each time defender is stunned."
+           "name": "Limber - 1",
+           "effect": "Each time the Defender receives a Stun Debuff, they reduce the Duration of further Stun Debuffs by 10%."
           },
           {
-           "name": "Critical",
-           "effect": "Increases Critical Rating."
+           "name": "Stymied Defenses",
+           "effect": "The Attacker cannot Evade or Auto-Block. Additionally, the Defender's attacks ignore Armor and Resistances."
           },
           {
-           "name": "Enhanced Crits",
-           "effect": "Increases Critical Damage."
+           "name": "Aggression (Cruelty)",
+           "effect": "Every 2 seconds, the Defender gains an indefinite +150% Cruelty Passive. When they are struck, reset the timer and remove a stack."
+          },
+          {
+           "name": "Feeling Blessed (Precision)",
+           "effect": "The Defender starts the fight with an Indefinite 28% Precision Buff. If this is removed, it returns after 5 seconds."
+          },
+          {
+           "name": "Gifted (Criticals)",
+           "effect": "The Defender's Critical Rating and Critical Damage Rating are increased by +40%."
           },
           {
            "name": "Godslayer",
-           "effect": "Special Attacks benefit from 50% increased Critical Hit Damage."
-          },
-          {
-           "name": "True Strike",
-           "effect": "Ignores Armor, Resistances, Auto-Block, and Evade."
+           "effect": "The Defender's Special Attacks gain +50% Critical Hit Damage."
           }
          ],
          "coreMechanics": "Rated the easiest boss in Act 6.1. Do not get hit—Aggression: Cruelty, Enhanced Crits, and Godslayer deal massive damage—so bait SP1/SP2, wait out Phase, and intercept or punish cleanly.",
@@ -730,24 +738,28 @@
          "class": "Mystic",
          "bossNodes": [
           {
-           "name": "Force of Will",
-           "effect": "Defender's Ability Accuracy cannot be reduced."
+           "name": "Close Encounters - 2",
+           "effect": "While close to the Defender the Attacker Regenerates 2% of their Max Health every second. While far away from the Defender, the Attacker takes Direct Damage equal to 2% of their Max Health every second."
           },
           {
-           "name": "Buff Duration (40%)",
-           "effect": "Increases the duration of defender buffs by 40%."
+           "name": "WARNING",
+           "effect": "The Defender has a Special Attack 3 in this fight. Make them spend Power before they reach 3 bars."
           },
           {
-           "name": "Enhanced Special 1",
-           "effect": "Boosts Special 1 damage and effectiveness."
+           "name": "Enhanced Buff Duration - 3",
+           "effect": "Buffs on the Defender gain 40% increased duration."
           },
           {
            "name": "Dulled",
-           "effect": "Reduces attacker Critical Damage."
+           "effect": "The Attacker's Critical Rating is reduced by 50% for each Buff on them, and for each Debuff on the Defender."
           },
           {
-           "name": "Limber (10%)",
-           "effect": "Reduces Stun duration by 10% per Stun."
+           "name": "Limber - 1",
+           "effect": "Each time the Defender receives a Stun Debuff, they reduce the Duration of further Stun Debuffs by 10%."
+          },
+          {
+           "name": "Enhanced Special 1",
+           "effect": "Special 1 deals 30% more damage and the first melee hit or instant projectile hit, such as that from a beam or psychic blast, is Unblockable. Projectiles with flight time, such as an arrow or rock, are not Unblockable."
           }
          ],
          "coreMechanics": "Very straightforward boss fight. Stay close to benefit from Close Encounters Regeneration, dex his SP1/SP2 cleanly so he does not steal buffs or place Curse, and transition away from Parry once Limber stacks.",
@@ -899,27 +911,23 @@
          "class": "Skill",
          "bossNodes": [
           {
-           "name": "Biohazard",
-           "effect": "Inflicts Bleed when struck and Poison when hitting into defender's block."
+           "name": "Power Struggle",
+           "effect": "The Attacker cannot gain Power during the fight through normal means. Each time the Defender reaches a full Bar of Power, the Attacker is granted one as well and whenever the Defender launches a Special Attack, the Attacker loses an equal amount of Power."
           },
           {
-           "name": "Vigor",
-           "effect": "Periodically triggers a massive Regeneration buff based on base health."
+           "name": "Time Trial (Poison) - 2",
+           "effect": "At the start of the fight, the Attacker is inflicted with a Poison Debuff dealing 100% of their Max Health over 60 seconds."
+          },
+          {
+           "name": "Arc Overload - 1",
+           "effect": "At the start of the fight and then every 20 seconds, the Defender gains a 25% Armor Up Buff and a Regeneration Buff, healing 25% of their Max Health. These Buffs last for 6 seconds."
           },
           {
            "name": "Stun",
-           "effect": "Adds Stun hazard on boss fight."
-          },
-          {
-           "name": "Bane 2 (Linked Node — removed on Easy Path)",
-           "effect": "Transfers Degeneration between combatants unless removed by taking the Easy Path."
-          },
-          {
-           "name": "Force of Will (Linked Node — removable on right-side path)",
-           "effect": "Prevents Ability Accuracy Reduction unless removed via the right-side path."
+           "effect": "Defender’s attacks have a 10% chance to inflict a Stun Debuff for 1.5 seconds."
           }
          ],
-         "coreMechanics": "Requires a Bleed-immune or Bleed-resistant champion that can out-damage Vigor or Nullify/Fate Seal it without hitting into Crossbones' block (which inflicts Biohazard Poison). Global Power Struggle makes reaching SP2 difficult, so SP1-focused or non-Special damage loops excel.",
+         "coreMechanics": "You cannot build Power normally: you only get a bar when Crossbones fills one, and lose the same amount when he fires. Time Trial Poisons you for 100% of your Health over 60 seconds and he regenerates 25% every 20 seconds, so bring Poison immunity or burst him fast with basic-attack damage.",
          "recommendedCounters": [
           {
            "champion": "Ghost",
@@ -970,7 +978,7 @@
            "why": "Bleed-immune while in Diamond Form."
           }
          ],
-         "weakness": "Bleed-immune/resistant high-damage attackers (Ghost, Omega Red, Iceman, Kushala) that never hit into his block and can out-damage or Nullify Vigor."
+         "weakness": "Poison-immune attackers with high basic-attack damage."
         }
        ],
        "difficulty": {
@@ -1096,36 +1104,40 @@
          "class": "Tech",
          "bossNodes": [
           {
-           "name": "Stun Immunity",
-           "effect": "Defender cannot be stunned."
-          },
-          {
-           "name": "Fisticuffs 3",
-           "effect": "For the first 30 seconds of the fight, neither champion can gain buffs or suffer debuffs."
-          },
-          {
-           "name": "Plagued Mind",
-           "effect": "Periodically drains attacker Power."
-          },
-          {
            "name": "Mutant Pursuit",
-           "effect": "Grants Sentinel special advantages against Mutant attackers."
+           "effect": "Reduces opponent's Attack with Specials by 25% when facing a target of the Mutant Class."
           },
           {
            "name": "Skill Training",
-           "effect": "Grants Sentinel special advantages against Skill attackers."
+           "effect": "Increases Critical Resistance by 25% when facing a target of the Skill Class."
           },
           {
            "name": "Science Research",
-           "effect": "Grants Sentinel special advantages against Science attackers."
+           "effect": "Reduces the duration of the target's Debuff effects by 50% when facing a target of the Science Class."
           },
           {
            "name": "Mystic Observation",
-           "effect": "Grants Sentinel special advantages against Mystic attackers."
+           "effect": "Reduces the duration of the target's Power Lock effects by 50% and generate 50% Power each time a Power Lock expires when facing a target of the Mystic Class."
           },
           {
            "name": "Tech Advancement",
-           "effect": "Grants Sentinel special advantages against Tech attackers."
+           "effect": "Abilities that cause Sentinel to lose Power are 30% less effective when facing a target of the Tech Class."
+          },
+          {
+           "name": "Fool Me Once (Stun) - 1",
+           "effect": "Whenever a Stun expires naturally on the Defender, they become Immune to Stun effects for 5 seconds. Cooldown 3 seconds."
+          },
+          {
+           "name": "Plagued Mind - 1",
+           "effect": "Attacker's Power is drained every 30 seconds."
+          },
+          {
+           "name": "Fisticuffs - 1",
+           "effect": "Neither Champion can activate Buffs or Debuffs for the first 10 seconds of the fight."
+          },
+          {
+           "name": "Repetitive Hate - 2",
+           "effect": "Each time the Attacker throws the same Special in a row, the Defender gains a Fury Passive granting 50% Attack. If the Attacker lands a Heavy Attack remove 1 of these Fury’s."
           }
          ],
          "coreMechanics": "Every class except Cosmic triggers a class-specific Sentinel penalty node. Bait and dex SP1 cleanly, survive the 30-second Fisticuffs 3 opening without relying on buffs/debuffs, and manage Plagued Mind power drain.",
@@ -1317,23 +1329,27 @@
          "class": "Mystic",
          "bossNodes": [
           {
-           "name": "Prey on the Weak - 1",
-           "effect": "Gains 1% Max Power whenever a Buff is Nullified, expired, or removed off the Attacker."
+           "name": "Lifecycle - 3",
+           "effect": "The Defender takes no damage from Damaging Debuffs, and has a Knockout Shield that heals them for 10% of their Max Health whenever they would be Knocked Out. If the Shield is not already disabled, knocking down the Defender disables it for 0.8 seconds. Each time this happens, its downtime increases by 0.8 seconds up to 5.6 seconds."
           },
           {
-           "name": "Pilfer (Regeneration) - 3",
-           "effect": "20% chance to Nullify Attacker Buffs for 20% Power over 2s (3x chance on Regeneration)."
+           "name": "Prey on the Weak - 1",
+           "effect": "The Defender gains 1% of their Max Power each time a Buff is Nullified or expires off the Attacker. Armor Break Debuffs Nullify Armor Up Buffs."
+          },
+          {
+           "name": "Focused Nullify (Regeneration) - 1",
+           "effect": "Any Buff activated by the Attacker has a 10% chance to be Nullified and grant the Defender 8% of Max Power over 2 seconds. Tripled chance against Regeneration Buffs."
           },
           {
            "name": "Force of Will",
-           "effect": "Immune to Ability Accuracy Reduction passives and debuffs."
+           "effect": "The Defender is Immune to Ability Accuracy reduction Passives and Debuffs."
           },
           {
-           "name": "Opportunist - 3",
-           "effect": "+50% Attack per Buff on the Defender."
+           "name": "Opportunist - 1",
+           "effect": "This Defender gains +10% Attack on Hit for each Buff on them."
           }
          ],
-         "coreMechanics": "Knock down Symbiote Supreme to disable Lifecycle before the KO hit (pairing a Heavy with SP3 helps if timing is tight). Avoid buff-heavy champions that feed Pilfer, Prey on the Weak, and Symbiote Supreme's Nullify.",
+         "coreMechanics": "Damaging Debuffs do nothing and a Knockout Shield heals him 10% unless you knock him down just before the finishing hit. Every Buff you trigger risks being Nullified into Power for him, and Buffs that expire feed him too.",
          "recommendedCounters": [
           {
            "champion": "Spider-Man (Stark Enhanced)",
@@ -1368,7 +1384,7 @@
            "why": "Petrify suppresses Lifecycle healing."
           }
          ],
-         "weakness": "Non-buff-reliant heavy-spammers, stun-lockers, and Heal Block counters."
+         "weakness": "Buff-light heavy spammers, stun-lockers and Heal Block."
         }
        ],
        "difficulty": {
@@ -1491,23 +1507,27 @@
          "class": "Mutant",
          "bossNodes": [
           {
-           "name": "Prey on the Weak - 4",
-           "effect": "Gains 5% Max Power whenever a Buff is Nullified, expired, or removed off the Attacker."
+           "name": "Critical Focus",
+           "effect": "The Attacker's Critical Rating is increased by up to 25%, based on their current Power."
+          },
+          {
+           "name": "Prey on the Weak - 2",
+           "effect": "The Defender gains 2% of their Max Power each time a Buff is Nullified or expires off the Attacker. Armor Break Debuffs Nullify Armor Up Buffs."
           },
           {
            "name": "Genetic Perfection",
-           "effect": "Starts with 3 random Passive Effects from his Signature Ability."
+           "effect": "Mister Sinister begins the fight with 3 random Passive Effects from his Signature Ability."
           },
           {
-           "name": "Caustic Temper",
-           "effect": "Attacker must have an active Fury buff to deal normal damage."
+           "name": "Caustic Temper - 1",
+           "effect": "The Defender takes 90% less damage if the Attacker doesn't have a Fury effect. When struck, the Defender has a 50% chance to inflict a Poison Debuff dealing 5% of the Attacker's Max Health as Direct Damage over 10 seconds."
           },
           {
-           "name": "E.M.P. Modification",
-           "effect": "Inflicts passive Shock damage on the Attacker when Defender uses Specials or interacts with buffs."
+           "name": "Dex-Fury - 1",
+           "effect": "Whenever the Attacker activates Dexterity for any hit from the Defender's Special Attacks, the Attacker gains a stacking 40% Fury Buff, Max 10 for 7 seconds, paused during the Defender's Special Attacks."
           }
          ],
-         "coreMechanics": "Combines Backblast, Caustic Temper (Fury required), E.M.P. Modification (Shock), and Sinister's Poison/Debuff transfer. Post-Sinister buff, DoT debuffs inflicted on him convert to Degeneration when transferred back—making Robots (immune to transferred Degens) like Warlock with Ultron/Vision Fury synergy the safest counter.",
+         "coreMechanics": "He takes 90% less damage unless you have a Fury active, and striking him can Poison you. Keep a Fury up through the whole fight. His random signature passives and Poison/Debuff transfer make Debuff-immune Robots the safest pick.",
          "recommendedCounters": [
           {
            "champion": "Warlock",
@@ -1542,7 +1562,7 @@
            "why": "With Skill synergy to shrug debuffs plus Fury synergy."
           }
          ],
-         "weakness": "Robots or Poison-immune champions with an active Fury buff (either built-in or via Ultron/Vision or Heimdall + Angela/Hela synergy)."
+         "weakness": "Robots or Poison-immune champions with a reliable Fury."
         }
        ],
        "difficulty": {
@@ -1642,24 +1662,28 @@
          "class": "Mutant",
          "bossNodes": [
           {
-           "name": "Recovery",
-           "effect": "Healing and Regeneration recover 150% more Health."
+           "name": "Rising Sun (2)",
+           "effect": "When the Defender is Struck, the Attacker gains a Fury Buff granting 2.5% Attack Rating for 25 seconds. Once the Attacker has 10 Fury Buffs, any additional ones will inflict them with a stacking Passive Degeneration dealing 12% the Defender's Attack over 4 seconds. If the Attacker lands a Heavy Attack their Fury Buffs are removed."
+          },
+          {
+           "name": "Enhanced Recovery - 3",
+           "effect": "Regeneration effects on the Defender gain 150% increased potency."
           },
           {
            "name": "Enhanced Special 1",
-           "effect": "Boosts Special 1 damage and effectiveness."
+           "effect": "Special 1 deals 30% more damage and the first melee hit or instant projectile hit, such as that from a beam or psychic blast, is Unblockable. Projectiles with flight time, such as an arrow or rock, are not Unblockable."
           },
           {
            "name": "Enhanced Special 2",
-           "effect": "Boosts Special 2 damage and effectiveness."
+           "effect": "Special 2 deals 20% more damage and the first melee hit or instant projectile hit, such as that from a beam or psychic blast, is Unblockable. Projectiles with flight time, such as an arrow or rock, are not Unblockable."
           },
           {
            "name": "Debilitate",
-           "effect": "Extends the duration of debuffs inflicted by the Defender."
+           "effect": "Debuffs inflicted by the Defender have +100% duration."
           },
           {
-           "name": "Limber",
-           "effect": "Reduces Stun duration each time the Defender is stunned."
+           "name": "Limber - 1",
+           "effect": "Each time the Defender receives a Stun Debuff, they reduce the Duration of further Stun Debuffs by 10%."
           }
          ],
          "coreMechanics": "Manage global Icarus with frequent Heavy attacks so Furies do not expire or exceed 8 stacks, while avoiding Omega Red's Death Spores and Life Steal (boosted 150% by Recovery). Robots or burst SP2 nukers like Corvus Glaive and Ghost end the fight quickly.",
@@ -1806,16 +1830,28 @@
          "class": "Skill",
          "bossNodes": [
           {
-           "name": "Empowered Immunity",
-           "effect": "Gains 33% of a Bar of Power whenever he would receive a debuff he is immune to."
+           "name": "WARNING",
+           "effect": "The Defender has a Special Attack 3 in this fight. Make them spend Power before they reach 3 bars."
           },
           {
-           "name": "Stun Immunity",
-           "effect": "Defender cannot be stunned."
+           "name": "Empowered Immunity (Power Gain) - 1",
+           "effect": "Whenever the Defender is Immune to a Debuff, they gain 33% of a Bar of Power."
+          },
+          {
+           "name": "Fool Me Once (Stun) - 1",
+           "effect": "Whenever a Stun expires naturally on the Defender, they become Immune to Stun effects for 5 seconds. Cooldown 3 seconds."
           },
           {
            "name": "Force of Will",
-           "effect": "Immune to Ability Accuracy Reduction."
+           "effect": "The Defender is Immune to Ability Accuracy reduction Passives and Debuffs."
+          },
+          {
+           "name": "Unblockable Finale",
+           "effect": "Attacks are unblockable as long as Health remains below 25%."
+          },
+          {
+           "name": "Destructive Feedback - 1",
+           "effect": "At the start of the fight, the Defender gains a Kinetic Shield preventing and storing all damage, except from Special Attack 3, for 10 seconds. If the Defender strikes the Attacker or their Block while this Shield is active, all stored damage is dealt to the Attacker. When the shield expires, all stored damage is dealt to the Defender. The Shield has a 25 second cooldown."
           }
          ],
          "coreMechanics": "Never get hit or even block/parry while Destructive Feedback's 10-second Kinetic Shield is active, or all stored damage reflects straight onto you. Play passively or intercept during the shield, bait Kingpin's easy SP1, and unload damage during the 15-second cooldown (or use SP3, which bypasses shield storage).",
@@ -1902,50 +1938,42 @@
          "bossNodes": [
           {
            "name": "Strength in Numbers - 1",
-           "effect": "12.50% penalty per KO'd teammate on your roster."
+           "effect": "For each Member of the Attacker's team that is knocked out, the Attacker suffers a 12.5% Attack and Ability Accuracy reduction."
           },
           {
-           "name": "Recovery (150%)",
-           "effect": "Increases Regeneration effectiveness by 150%."
+           "name": "Enhanced Recovery - 2",
+           "effect": "Regeneration effects on the Defender gain 100% increased potency."
           },
           {
            "name": "Enhanced Fury",
-           "effect": "Increases Fury potency."
+           "effect": "Fury Buffs on the Defender gain 40% increased potency."
           },
           {
-           "name": "Stupefy",
-           "effect": "Extends Stun duration."
+           "name": "Escalating Prowess (Buff) - 3",
+           "effect": "Every 10 seconds, the Defender gains an indefinite +5% Prowess Buff."
           },
           {
-           "name": "Enhanced Abilities (20%)",
-           "effect": "Increases Defender Ability Accuracy by 20%."
+           "name": "Gifted (Ability Accuracy) - 1",
+           "effect": "The Defender's Ability Accuracy is increased by 20%."
           },
           {
            "name": "Debilitate",
-           "effect": "Extends Defender debuff durations."
+           "effect": "Debuffs inflicted by the Defender have +100% duration."
           },
           {
            "name": "Spite",
-           "effect": "Grants Defender Power Gain whenever Attacker has an active buff."
+           "effect": "While opponents have active Buffs, this champion activates Power Flood out of Spite, granting 18% Power per second."
           },
           {
-           "name": "Buff Duration",
-           "effect": "Extends Defender buff durations."
+           "name": "Enhanced Buff Duration - 2",
+           "effect": "Buffs on the Defender gain 30% increased duration."
           },
           {
-           "name": "Enhanced Special 1",
-           "effect": "Boosts Special 1 damage."
-          },
-          {
-           "name": "Special Delivery",
-           "effect": "Requires throwing Specials within 15 hits or suffer Passive Degeneration."
-          },
-          {
-           "name": "Hurt Locker",
-           "effect": "Throwing the same Special twice in a row inflicts a 5s Delayed Blast timer (50% Max HP damage unless cleared with a Heavy)."
+           "name": "Do Not Go Gentle - 3",
+           "effect": "The Attacker gains 1 Damage Reflection Charge for every 15 hits in their Combo Meter. When the Defender would be Knocked Out, a Charge is consumed to prevent it and deal damage to the Attacker equal to the Defender's Attack. Intercepting the Defender removes 2 Charges, and striking with the first hit of a Heavy Attack removes 1 Charge."
           }
          ],
-         "coreMechanics": "Keep your whole team alive to avoid Strength in Numbers penalties, alternate SP1 and SP2 for Hurt Locker while resetting Special Delivery, strike Mordo during his Power Gain to cancel it, and respect Astral Evade when stunned (or bypass it with Slow/Quake).",
+         "coreMechanics": "Keep your team alive: each KO costs you 12.5% Attack and Ability Accuracy. Hold no Buffs if you can (Spite gives him 18% Power per second while you have one). On a finishing blow he spends a Do Not Go Gentle charge to survive and reflect his Attack, so intercept or open with a Heavy to strip charges first.",
          "recommendedCounters": [
           {
            "champion": "Quake",
@@ -1980,7 +2008,7 @@
            "why": "With Ghost Rider synergy, Danger Sense suppresses Mordo's abilities."
           }
          ],
-         "weakness": "Slow champions (Spider-Gwen, She-Hulk, Stealth Suit), Quake, and Wasp's chained Heavy."
+         "weakness": "Slow champions (Spider-Gwen, She-Hulk, Stealth Suit), Quake and Wasp."
         }
        ],
        "difficulty": {
@@ -2315,27 +2343,15 @@
          "class": "Cosmic",
          "bossNodes": [
           {
-           "name": "Do You Bleed?",
-           "effect": "Takes 100% less damage from all sources except Blocked attacks and Bleed effects."
-          },
-          {
-           "name": "Buffet - 1",
-           "effect": "Every 7s, the next Buff triggered by the Attacker is Nullified and Medusa heals 5% Max Health."
-          },
-          {
-           "name": "Fury",
-           "effect": "10% chance when struck to gain +100 Attack Fury for 8s."
+           "name": "Bloody Mess - 3",
+           "effect": "Bleed effects deal 25% more damage to the Defender, and they take 90% less damage from all sources unless they are inflicted with a Bleed effect."
           },
           {
            "name": "Explosive Personality",
-           "effect": "Blocking builds Armor Up (+25% Armor); at 5 stacks, explodes for 25% of Attacker's Max Health."
-          },
-          {
-           "name": "Bleed Vulnerability",
-           "effect": "+200% Attack Rating while Medusa is Bleeding."
+           "effect": "When the Defender Blocks an attack, they gain an Indefinite 25% Armor Up Buff. Upon reaching 5 stacks of these Armor Ups, they are removed and the Attacker takes a burst of Direct Damage equal to 25% of their Max Health."
           }
          ],
-         "coreMechanics": "Pure Bleed-only damage check. Avoid triggering Buffs (including Dexterity Precision buffs that feed Buffet every 7s) and avoid hitting into her block (Explosive Personality). High-volume Bleed champions without frequent Buffs crush her.",
+         "coreMechanics": "Only Bleed lets you do real damage: without an active Bleed she takes 90% less. Do not let five of her Armor Ups build from blocked hits, or you take 25% of your Health in one burst.",
          "recommendedCounters": [
           {
            "champion": "Symbiote Supreme",
@@ -2378,7 +2394,7 @@
            "why": "Heavy-spam stacks Bleeds quickly."
           }
          ],
-         "weakness": "High-volume, low-buff Bleed attackers (Symbiote Supreme, Nick Fury, Gwenpool, Killmonger, Warlock)."
+         "weakness": "Heavy, reliable Bleed attackers that rarely hit into her Block."
         }
        ],
        "difficulty": {
@@ -2546,24 +2562,24 @@
          "class": "Skill",
          "bossNodes": [
           {
-           "name": "Shank",
-           "effect": "Striking block has a 40% chance to inflict Bleed (up to 1% Defender Attack over 10s)."
+           "name": "WARNING",
+           "effect": "The Defender has a Special Attack 3 in this fight. Make them spend Power before they reach 3 bars."
           },
           {
-           "name": "Tactical Adjustment",
-           "effect": "When Attacker is immune to a Bleed they receive, Nick has a 75% chance to gain 1 Tactical Charge (reduced to 25% against Mutants)."
+           "name": "Shank - 1",
+           "effect": "When striking into the Defenders block, the Attacker has a 40% chance to be inflicted with a Bleed Debuff dealing up to 1% of the Defenders Attack as direct damage over 10 seconds."
           },
           {
-           "name": "Immunity",
-           "effect": "Immune to all Debuff effects."
+           "name": "Immunity (Incinerate)",
+           "effect": "The Defender is Immune to Incinerate effects."
           },
           {
-           "name": "Empowered Immunity",
-           "effect": "Gains 33% of a bar of power whenever he would receive a debuff he is immune to."
+           "name": "Empowered Immunity (Power Gain) - 1",
+           "effect": "Whenever the Defender is Immune to a Debuff, they gain 33% of a Bar of Power."
           },
           {
            "name": "Bloodletting",
-           "effect": "+100% Bleed duration."
+           "effect": "The duration of Bleed Debuffs on the Attacker increases by +100%."
           }
          ],
          "coreMechanics": "Debuff-immune Nick Fury. Use Empowered Immunity intentionally (e.g., via Parry or Incinerates) to push him past SP1 to his easier-to-dex SP2. Mutants minimize Tactical Adjustment charges if Bleed-immune (Colossus), and Willpower turns Shank's tiny Bleed into net healing for non-bleed-immunes.",
@@ -2748,24 +2764,20 @@
          "class": "Mutant",
          "bossNodes": [
           {
-           "name": "Cornered",
-           "effect": "DoT Debuffs give Havok +300% Power Gain."
+           "name": "WARNING",
+           "effect": "The Defender has a Special Attack 3 in this fight. Make them spend Power before they reach 3 bars."
           },
           {
-           "name": "Force of Will",
-           "effect": "Immune to Ability Accuracy Reduction passives and debuffs."
-          },
-          {
-           "name": "Extinction Protocol",
-           "effect": "Up to +200% Attack based on Attacker's Power Bar fullness; each Special Havok throws increases his Combat Power Rate by +15%."
+           "name": "Cornered - 1",
+           "effect": "Whenever a damage over time Debuff is applied to the Defender, they gain 100% more power for the duration of that Debuff."
           },
           {
            "name": "Crumbling Armor",
-           "effect": "Not landing a hit in 6s applies Armor Break (-250 Armor); triggering Armor Up while Armor Broken triggers an additional Armor Break; landing a hit removes 1 Armor Break and resets the timer."
+           "effect": "If the Attacker hasn't landed a hit in 6 seconds they receive an Armor Break Debuff, reducing their Armor by 250. If an Armor Break is active on the Attacker when they trigger an Armor Up Buff, that Armor Up is immediately removed. Landing a hit removes an Armor Break and resets the timer."
           },
           {
-           "name": "Improved Power Gain",
-           "effect": "+50% Power Gain from all Power Gain effects."
+           "name": "Enhanced Power Gain - 1",
+           "effect": "Power Gain effects on the Defender gain 50% increased potency."
           }
          ],
          "coreMechanics": "Havok's Plasma Detonation destroys attackers without an active Armor Up buff (or Incinerate immunity), while Crumbling Armor punishes passive play by breaking Armor. Push Havok to SP2 (easier to evade than SP1) and avoid DoT debuffs that feed Cornered.",
@@ -2968,27 +2980,23 @@
          "bossNodes": [
           {
            "name": "Indomitable",
-           "effect": "Healing cannot be reversed (only blocked or prevented)."
+           "effect": "The Defender's healing abilities can't be reversed, when this would occur they're instead only prevented from Healing."
           },
           {
-           "name": "Armor Break Immunity",
-           "effect": "Immune to Armor Break Debuffs."
+           "name": "Immunity (Armor Break)",
+           "effect": "The Defender is Immune to Armor Break Debuffs"
           },
           {
            "name": "Enhanced Armor Up",
-           "effect": "+40% Armor Up effectiveness."
+           "effect": "Armor Up Buffs on the Defender gain 40% increased potency."
           },
           {
-           "name": "Improved Power Gain",
-           "effect": "+50% Power Gain."
+           "name": "Enhanced Power Gain - 1",
+           "effect": "Power Gain effects on the Defender gain 50% increased potency."
           },
           {
-           "name": "Arc Overload 2.0",
-           "effect": "At start of fight and every 20s, gains Armor Up (+25% Armor) and Regeneration (25% Max Health) for 6s."
-          },
-          {
-           "name": "Plagued Mind",
-           "effect": "Drains Attacker's Power every 30s."
+           "name": "Arc Overload - 1",
+           "effect": "At the start of the fight and then every 20 seconds, the Defender gains a 25% Armor Up Buff and a Regeneration Buff, healing 25% of their Max Health. These Buffs last for 6 seconds."
           }
          ],
          "coreMechanics": "Indomitable means Void's Petrify blocks rather than reverses Arc Overload healing. Below 15% HP, bait his aggressive SP1s and use Heavy/Unblockable or #Metal shutdown to bypass Auto-Block.",
@@ -3197,23 +3205,19 @@
          "bossNodes": [
           {
            "name": "Tunnel Vision",
-           "effect": "Performing the same action twice in a row inflicts Falter (next attack misses; removed on miss; Specials do not count)."
+           "effect": "When the Attacker performs the same action twice in a row and they do not have a Falter Debuff applied to them from this Node, they have a 100% chance to gain a Falter Debuff, which causes them to Miss their current attack. When the Attacker's strikes Miss, this Falter Debuff is removed. Special Attacks do not count as actions towards this effect."
           },
           {
-           "name": "Matador",
-           "effect": "Attacker gains 1 Bar of Power only when Mysterio activates a Special Attack."
+           "name": "Matador - 3",
+           "effect": "When the Defender activates a Special Attack, the Attacker generates a fixed 1 Bar of Power, ignoring Power Rate. This is the only way the Attacker can gain Power in this fight."
           },
           {
            "name": "Enhanced Visibility",
-           "effect": "+50% Power Gain while Mysterio's helmet is active."
+           "effect": "While Mysterio's helmet is active all Power gained from landing or receiving attacks is increased by 50%."
           },
           {
            "name": "Toxic Behavior",
-           "effect": "Holding 3 Chemical Gas for 8s inflicts a Poison Debuff on the Attacker."
-          },
-          {
-           "name": "Armor Break Immunity",
-           "effect": "Immune to Armor Break Debuffs."
+           "effect": "If Mysterio has 3 Chemical Gas for 8 seconds they are automatically converted into a Poison Debuff on the Attacker."
           }
          ],
          "coreMechanics": "Alternate inputs (Parry -> Light -> Heavy, or whiff 1 hit to clear Falter) to manage Tunnel Vision, wait out SP1 Reflection Gas, and bait Specials for Matador power. Poison-immune attackers ignore Toxic Behavior, Spider-Verse champions disable his helmet, and Magneto shreds him as a #Metal defender.",
@@ -3416,27 +3420,27 @@
          "class": "Science",
          "bossNodes": [
           {
-           "name": "Crit Me With Your Best Shot",
-           "effect": "Takes 0 damage from non-critical hits."
+           "name": "Crit Me Baby One More Time - 3",
+           "effect": "The Defender takes 30% more damage from Critical Hits, but takes 90% less damage from all sources that are not Critical."
           },
           {
-           "name": "Destructive Feedback",
-           "effect": "Every 15s, gains a 10s Kinetic Shield. Stored damage expires as non-crit burst (0 damage to Cap IW), while hitting or blocking during the shield reflects lethal damage back."
+           "name": "Destructive Feedback - 2",
+           "effect": "At the start of the fight, the Defender gains a Kinetic Shield preventing and storing all damage, except from Special Attack 3, for 10 seconds. If the Defender strikes the Attacker or their Block while this Shield is active, all stored damage is dealt to the Attacker. When the shield expires, all stored damage is dealt to the Defender. The Shield has a 20 second cooldown."
           },
           {
-           "name": "UNLIMITED POWER!",
-           "effect": "Each Debuff grants Cap Fury (+25% Attack); Nullifying or removing Fury grants him +15% Power per debuff."
+           "name": "Aggression (Fury)",
+           "effect": "Every 2 seconds, the Defender gains an indefinite +120% Fury Passive. When they are struck, reset the timer and remove a stack."
           },
           {
-           "name": "Surging Vengeance",
-           "effect": "Forces Cap to throw Specials in strict order: SP1 -> SP2 -> SP3."
+           "name": "Electric Fluctuations - 2",
+           "effect": "The duration of the Attacker's Buffs is reduced by 3.5 seconds, and if they are a Robot they suffer 60% reduced Ability Accuracy."
           },
           {
-           "name": "Electric Fluctuations 3",
-           "effect": "Additional boss shock/power hazard."
+           "name": "Defender Bias (Rising)",
+           "effect": "The Defender is more likely to activate their Special Attacks in order from 1 to 3 in a loop."
           }
          ],
-         "coreMechanics": "Effectively indestructible during the 10s Destructive Feedback Kinetic Shield—never attack or block into it. Glancing overrides guaranteed crits (even Ghost phased hits can Glance for 0). Avoid Mystic Nullifiers (UNLIMITED POWER! feeds power) and plan for the forced Surging Vengeance SP3.",
+         "coreMechanics": "Only Critical Hits matter: everything else does 90% less. Stop attacking while the 10-second Kinetic Shield is up, or one hit from him returns all the stored damage. Keep striking him to stop his Fury stacking, and expect his Specials in 1, 2, 3 order, so plan for the SP3.",
          "recommendedCounters": [
           {
            "champion": "Ghost",
@@ -3467,7 +3471,7 @@
            "why": "Power control delays or manages the forced SP3."
           }
          ],
-         "weakness": "Guaranteed-crit attackers paired with SP3 survival (Ghost + Hood synergy, Killmonger, Gwenpool)."
+         "weakness": "Guaranteed-Critical attackers that can survive SP3 (Ghost with Hood synergy, Killmonger, Gwenpool)."
         }
        ],
        "difficulty": {
@@ -3630,23 +3634,23 @@
          "bossNodes": [
           {
            "name": "Protection Shielding - 2",
-           "effect": "Damage from a single source is capped at 4% max health; shield shuts down for 8 seconds after triggering."
+           "effect": "If the Defender would lose more than 4% health from a single source that damage is capped and the Protection shield shuts down for 8 seconds."
           },
           {
-           "name": "Enhanced Energy Attack",
-           "effect": "Energy Attacks inflict 40% more damage."
+           "name": "Fool Me Once (Stun) - 1",
+           "effect": "Whenever a Stun expires naturally on the Defender, they become Immune to Stun effects for 5 seconds. Cooldown 3 seconds."
           },
           {
-           "name": "Matador",
-           "effect": "Attacker gains 1 Bar of Power every time the Defender activates a Special Attack (only way Attacker can gain Power)."
+           "name": "Enhanced Energy Attacks",
+           "effect": "The Defender’s hits that deal Energy Damage gain Attack Rating based on +40% of their Base Attack Rating."
           },
           {
-           "name": "Stun Immunity",
-           "effect": "Defender cannot be stunned."
+           "name": "Heal Block - Debuff",
+           "effect": "The Attacker is permanently affected by a Heal Block Debuff."
           },
           {
-           "name": "Heal Block Debuff",
-           "effect": "Prevents healing."
+           "name": "Matador - 3",
+           "effect": "When the Defender activates a Special Attack, the Attacker generates a fixed 1 Bar of Power, ignoring Power Rate. This is the only way the Attacker can gain Power in this fight."
           }
          ],
          "coreMechanics": "Trigger Protection Shielding - 2 to open an 8-second uncapped damage window, bait Specials to gain Power under Matador, and bring Coldsnap immunity or Phasing to avoid +40% boosted Coldsnap/Frostbite damage.",
@@ -3845,23 +3849,27 @@
          "class": "Skill",
          "bossNodes": [
           {
-           "name": "Combo Shield",
-           "effect": "Combo Meter is not reset after being struck by an attack."
+           "name": "Unwavering Combo",
+           "effect": "The Defender's Combo Meter is not reset after being struck."
           },
           {
-           "name": "Aspect of Death",
-           "effect": "When Defender activates a Special Attack, their successful hits become lethal for 4s (+1s per KO'd Attacker teammate)."
+           "name": "On The Prowl - 1",
+           "effect": "When the Attacker gains a Bar of Power, they are Special Locked for 1 second."
           },
           {
-           "name": "Prove Yourself",
-           "effect": "Defender is Indestructible while Attacker's Combo is below 15."
+           "name": "Prove Yourself - 2",
+           "effect": "The Defender takes no damage while the Attacker's Combo Meter is below 10."
           },
           {
            "name": "Unblockable Specials",
-           "effect": "All Special Attacks are Unblockable."
+           "effect": "The Defender's Special Attacks are Passively Unblockable. This ability is not affected by Ability Accuracy."
+          },
+          {
+           "name": "Power Efficiency",
+           "effect": "The Defender's Special Attacks cost 50% less Power."
           }
          ],
-         "coreMechanics": "Build and maintain a 15+ combo to bypass Prove Yourself (Combo Shield protects your meter), evade every Unblockable Special cleanly and stay untouched during the 4s Aspect of Death window, and watch Thor (Ragnarok)'s Auto-Block against backdraft intercepts.",
+         "coreMechanics": "He takes no damage while your Combo is below 10, and you are Special Locked for 1 second each time you gain a bar. His Specials are Unblockable and cost half Power, so dex every one and watch for Auto-Block on intercepts.",
          "recommendedCounters": [
           {
            "champion": "Doctor Doom",
@@ -3896,7 +3904,7 @@
            "why": "Bypasses Prove Yourself and Specials via Quake & Bake."
           }
          ],
-         "weakness": "Power control champions (Doctor Doom, Magik, Doctor Voodoo, Vision) that stop him from throwing Unblockable Aspect of Death Specials."
+         "weakness": "Power control (Doctor Doom, Magik, Doctor Voodoo, Vision) to stop the Specials."
         }
        ],
        "difficulty": {
@@ -4049,27 +4057,27 @@
          "class": "Tech",
          "bossNodes": [
           {
-           "name": "Raptor Upgrades",
-           "effect": "Darkhawk starts in Null Mode; while in Null Mode, his Light and Medium attacks are Unblockable."
+           "name": "Iso-Infused",
+           "effect": "+50% Attack and Health"
           },
           {
            "name": "Force of Will",
-           "effect": "Immune to Ability Accuracy Modification."
+           "effect": "The Defender is Immune to Ability Accuracy reduction Passives and Debuffs."
           },
           {
-           "name": "Hurt Locker",
-           "effect": "Using the same Special Attack twice in a row causes Attacker to lose 50% health (avoid by landing a Heavy within 5s)."
+           "name": "Repetitive Hate - 2",
+           "effect": "Each time the Attacker throws the same Special in a row, the Defender gains a Fury Passive granting 50% Attack. If the Attacker lands a Heavy Attack remove 1 of these Fury’s."
           },
           {
            "name": "Power Efficiency",
-           "effect": "Defender's Special Attacks cost 50% less Power."
+           "effect": "The Defender's Special Attacks cost 50% less Power."
           },
           {
            "name": "Lionheart",
-           "effect": "Healing-reduction/reversal debuffs are not reversed; instead heal gains +300% potency and deals 200% attack Direct Damage over 5s."
+           "effect": "Whenever the Defender's healing abilities would be reduced or reversed by a Debuff, they aren't reversed, gain +300% Potency, and the Defender deals 200% of their Attack as Direct Damage to the Attacker over 5 seconds."
           }
          ],
-         "coreMechanics": "Starts immediately in Unblockable Null Mode with half-cost Specials via Power Efficiency. Survive or melt through Null Mode, alternate Specials (or Heavy-clear) for Hurt Locker, and avoid heal-reversal debuffs due to Lionheart.",
+         "coreMechanics": "He opens in Unblockable Null Mode with half-cost Specials and +50% Attack and Health. Do not repeat the same Special back to back (it feeds him Fury; a Heavy removes one), and do not use heal reversal: Lionheart turns it into a 300% stronger heal plus damage to you.",
          "recommendedCounters": [
           {
            "champion": "Human Torch",
@@ -4100,7 +4108,7 @@
            "why": "Armor Shatter shuts down Tech abilities and modes."
           }
          ],
-         "weakness": "Human Torch (Nova Flame/Incinerate), Captain Marvel (25 charges), and Medusa (Armor Shatter)."
+         "weakness": "Human Torch (Nova Flame), Captain Marvel (25 charges) and Medusa (Armor Shatter)."
         }
        ],
        "difficulty": {
@@ -4258,31 +4266,23 @@
          "class": "Cosmic",
          "bossNodes": [
           {
-           "name": "Close Encounters",
-           "effect": "Close to Defender = Attacker regenerates 1% Max Health/sec; far away = Attacker degenerates 3% Max Health/sec."
-          },
-          {
-           "name": "Crumbling Armor",
-           "effect": "Failing to land a hit periodically inflicts Armor Break (-250 Armor); triggering Armor Up while Armor Broken triggers an additional Armor Break; landing a hit removes one and resets the timer."
+           "name": "Close Encounters - 3",
+           "effect": "While close to the Defender the Attacker Regenerates 1% of their Max Health every second. While far away from the Defender, the Attacker takes Direct Damage equal to 3% of their Max Health every second."
           },
           {
            "name": "Enhanced Armor Break",
-           "effect": "Armor Break abilities are 40% more effective."
+           "effect": "Armor Break Debuffs on the Attacker gain 40% increased potency."
           },
           {
            "name": "Heavy-Hitter",
-           "effect": "Heavy Attacks cannot be interrupted."
-          },
-          {
-           "name": "Energy Sensitive",
-           "effect": "Gains additional Energy Charges when blocking, struck, or activating SP1."
+           "effect": "The Defender is Unstoppable during Heavy Attacks. This cannot be prevented by Ability Accuracy Reduction."
           },
           {
            "name": "Down but Not Out",
-           "effect": "Gains 3 Energy Charges when knocked down."
+           "effect": "When Captain Marvel is knocked down she gains 3 Energy Charges."
           }
          ],
-         "coreMechanics": "Persistent Energy Charges carry across revives/deaths. Stay close for Close Encounters healing, keep landing hits to clear Crumbling Armor, and Nullify/Stagger her Binary Ignition buffs immediately.",
+         "coreMechanics": "Stay close: you regenerate 1% Health per second near her and take 3% per second when far away. Her Energy Charges persist between attempts and every knockdown gives her 3 more, so avoid knocking her down and Nullify or Stagger Binary.",
          "recommendedCounters": [
           {
            "champion": "Symbiote Supreme",
@@ -4305,7 +4305,7 @@
            "why": "Power-lock and Nullify keep her under control in Close Encounters range."
           }
          ],
-         "weakness": "Mystic Nullify/Stagger/Buff-Immunity counters (Symbiote Supreme, Doctor Doom, Black Widow (Claire Voyant))."
+         "weakness": "Nullify, Stagger or Buff Immunity (Symbiote Supreme, Doctor Doom, Black Widow (Claire Voyant))."
         }
        ],
        "difficulty": {
@@ -4472,7 +4472,7 @@
          "bossNodes": [
           {
            "name": "Limber",
-           "effect": "Reduces Stun duration each time the Defender is stunned."
+           "effect": "Each Stun on the Defender shortens the next one, so stun-locking fades as the fight goes on."
           },
           {
            "name": "Armor Break Immunity",
@@ -5044,16 +5044,32 @@
          "class": "Tech",
          "bossNodes": [
           {
-           "name": "Super Masochism",
-           "effect": "Every 5 seconds the next Stun, Bleed, Poison, Shock, Incinerate, Coldsnap, or Rupture debuff is purified and reflected onto the attacker, regenerating 5% of Yondu's Max HP (knocking him down refreshes and extends the cooldown by 1s)."
+           "name": "Super-Masochism 1",
+           "effect": "When the Defender is inflicted with a Stun, Bleed, Poison, Shock, Incinerate, Coldsnap, or Rupture Debuff, it is immediately Purified and applied to the Attacker. Each time this effect triggers, the Defender will Regenerate 5% of their Max Health. This ability has a 5 second cooldown. Knocking Down the Defender refreshes the cooldown and increases future cooldown timers by 1 second(s)."
           },
           {
            "name": "Feats of Power",
-           "effect": "Interacts with power gain/special thresholds."
+           "effect": "While the Defender is above 1 Bar of Power, they gain a +200% Fury Buff. While above 2 Bars of Power, a +50% Precision Buff. While at 3 Bars of Power, a +50% Cruelty Buff."
+          },
+          {
+           "name": "Rich get Richer (Power) - 1",
+           "effect": "Whichever Champion has more Unique Buffs gains 5% of a Bar of Power per second."
           },
           {
            "name": "Foresight",
-           "effect": "Intercepting grants a 3-4 second Passive Fury (+300% damage)."
+           "effect": "When the Attacker performs an Intercept, their Attack Rating is increased by 200% for 5 seconds."
+          },
+          {
+           "name": "Star Power",
+           "effect": "6-star Attackers have their Attack Rating permanently increased by +700."
+          },
+          {
+           "name": "Adrenaline Rush",
+           "effect": "The Attacker gains up to 100% Damage Reduction at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Hold the Line",
+           "effect": "The Attacker gains up to +80% Block Proficiency at all times, scaling with their current Adrenaline."
           }
          ],
          "coreMechanics": "Avoid Parry and debuff-reliant attackers so Super Masochism does not heal Yondu. Intercept (or Ghost phase-retaliate) to trigger Foresight's +300% damage burst and end the fight quickly.",
@@ -5211,20 +5227,20 @@
          "class": "Tech",
          "bossNodes": [
           {
-           "name": "Redlining",
-           "effect": "Above 33% Max Power, attacker gains +100% Combat Power Rate; exceeding 75% Max Power immediately drains attacker power to 0."
+           "name": "Redlining - 3",
+           "effect": "While the Attacker has more than 33% of their Max Power, their Combat Power Rate is increased by 100%. If the Attacker has more than 75% of their Max Power, they are immediately Power Drained down to zero."
           },
           {
            "name": "Power Reserve",
-           "effect": "Special attacks cost less power, keeping the attacker cycling between 1 and 2 bars of power."
-          },
-          {
-           "name": "Debilitate",
-           "effect": "Extends debuff duration."
+           "effect": "Special Attacks for both Champions cost 50% less Power."
           },
           {
            "name": "Cramping",
-           "effect": "Punishes defensive/special habits."
+           "effect": "While under the effects of a Weakness Debuff, 10% of the Attacker's Power is Drained every Second, additionally they suffer 25% of the Defenders Attack as Damage each time they land a Hit."
+          },
+          {
+           "name": "Debilitate",
+           "effect": "Debuffs inflicted by the Defender have +100% duration."
           }
          ],
          "coreMechanics": "Stay below 75% Max Power (just above 2 bars) so Redlining does not drain your power to zero. Power Reserve keeps you above 1 bar so SP2 power-control attackers (Magik, Doctor Voodoo, Vision, Hulkbuster, Ant-Man (Future)) can lock Green Goblin down safely.",
@@ -5488,8 +5504,32 @@
          "class": "Science",
          "bossNodes": [
           {
-           "name": "Buffet",
-           "effect": "Nullifies attacker Buffs to regenerate health."
+           "name": "Defective Defense",
+           "effect": "Blocking attacks has a 100% chance to apply a Disorient Debuff to the Attacker, reducing Block Proficiency and Defensive Ability Accuracy by 25% for 12 second(s). The chance is reduced by 50% flat if the Block was Well-Timed. The Attacker can dash back and hold block for 1.2 second(s) to remove one of these Debuffs."
+          },
+          {
+           "name": "Buffet - 1",
+           "effect": "When the Attacker triggers a Buff, it is immediately Nullified and the Defender Regenerates 5% of their Max Health. This Ability has a 7 second cooldown."
+          },
+          {
+           "name": "Power Focus 1",
+           "effect": "The Defender gains +60% Combat Power Rate while below 1 Bar of Power, but suffers -80% Combat Power Rate while above."
+          },
+          {
+           "name": "Foresight",
+           "effect": "When the Attacker performs an Intercept, their Attack Rating is increased by 200% for 5 seconds."
+          },
+          {
+           "name": "Star Power",
+           "effect": "6-star Attackers have their Attack Rating permanently increased by +700."
+          },
+          {
+           "name": "Adrenaline Rush",
+           "effect": "The Attacker gains up to 100% Damage Reduction at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Hold the Line",
+           "effect": "The Attacker gains up to +80% Block Proficiency at all times, scaling with their current Adrenaline."
           }
          ],
          "coreMechanics": "Features Buffet regeneration; bring Heal Block/reversal, Nick Fury, or Human Torch pre-fight.",
@@ -5510,16 +5550,20 @@
          "class": "Cosmic",
          "bossNodes": [
           {
-           "name": "Power Reversal",
-           "effect": "Gaining Power Gain buffs drains your power to zero."
-          },
-          {
-           "name": "Power Shield",
-           "effect": "Basic attacks deal no damage; Special attacks deal vastly increased damage."
-          },
-          {
            "name": "Special Burst Lock Down - 2",
-           "effect": "When Vision (Aarkus) activates a Special, inflicts 10s Heal Block and -35% Armor Break on the attacker."
+           "effect": "When the Defender activates a Special Attack, the Attacker is inflicted with a Heal Block and an Armor Break Debuff reducing Armor Rating by 35%, each lasting 10 seconds."
+          },
+          {
+           "name": "Power Shield - 3",
+           "effect": "The Attacker's Basic Attacks deal no damage, but the Attacker gains a +400% Attack Rating during Special Attacks."
+          },
+          {
+           "name": "Power Reversal",
+           "effect": "Whenever the Attacker activates a Power Gain Buff, it's removed and replaced with a Power Drain Debuff, draining 50% of the Attackers max Power over 5 seconds."
+          },
+          {
+           "name": "Fissure",
+           "effect": "Each of the Defender's attacks tear and rupture the Attacker's Armor, inflicting a stacking 1% Armor Break."
           }
          ],
          "coreMechanics": "Because Special Burst Lock Down applies Armor Break (which lets Vision (Aarkus) inflict lethal Coldsnap) and Power Reversal punishes Power Gain buffs, bring an Armor Break- and Coldsnap-immune attacker (Colossus) or a Mystic Nullify/Stagger champion without Power Gain buffs (Sorcerer Supreme, Black Widow (Claire Voyant), unduped Doctor Doom using SP2 only).",
@@ -5602,12 +5646,20 @@
          "class": "Mystic",
          "bossNodes": [
           {
-           "name": "Caustic Temper",
-           "effect": "Requires active Fury buff to deal full damage (and Poison immunity/management)."
+           "name": "Caustic Temper (Buff) - 3",
+           "effect": "The Defender takes 90% less damage if the Attacker doesn't have a Fury Buff. When struck, the Defender has a 50% chance to inflict a Poison Debuff dealing 15% of the Attacker's Max Health as Direct Damage over 10 seconds."
           },
           {
-           "name": "Rising Sun",
-           "effect": "Builds Fury buffs that must be cleared via Heavy attacks to avoid Degeneration."
+           "name": "Rising Sun (2)",
+           "effect": "When the Defender is Struck, the Attacker gains a Fury Buff granting 2.5% Attack Rating for 25 seconds. Once the Attacker has 10 Fury Buffs, any additional ones will inflict them with a stacking Passive Degeneration dealing 12% the Defender's Attack over 4 seconds. If the Attacker lands a Heavy Attack their Fury Buffs are removed."
+          },
+          {
+           "name": "Juke",
+           "effect": "When the Attacker performs a Combo-Ending Attack, they gain a Juke Charge increasing their Attack Rating by +7%. Max stacks: 10. All Charges are removed when performing the same Combo-Ending Attack twice in a row."
+          },
+          {
+           "name": "Unblockable Specials",
+           "effect": "The Defender's Special Attacks are Passively Unblockable. This ability is not affected by Ability Accuracy."
           }
          ],
          "coreMechanics": "Caustic Temper + Rising Sun combo: knock Juggernaut down with Heavy attacks periodically to clear Rising Sun Furies before they cause Degeneration, while controlling Unstoppable.",
@@ -5631,16 +5683,36 @@
          "class": "Cosmic",
          "bossNodes": [
           {
+           "name": "Star Power",
+           "effect": "6-star Attackers have their Attack Rating permanently increased by +700."
+          },
+          {
+           "name": "Adrenaline Rush",
+           "effect": "The Attacker gains up to 100% Damage Reduction at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Hold the Line",
+           "effect": "The Attacker gains up to +80% Block Proficiency at all times, scaling with their current Adrenaline."
+          },
+          {
            "name": "Rust and Ruin",
-           "effect": "40% chance when struck to inflict -25% Armor Break for 10s; at 5+ stacks converts into an indefinite Armor Break."
+           "effect": "When the Defender is struck, 40% chance to inflict Armor Break on the Attacker, reducing their Armor Rating by 25% over 10 seconds. If the Attacker has 5 or more of these Armor Breaks active on them, they are consumed and turned into an indefinite Armor Break Debuff."
           },
           {
            "name": "Lazarus",
-           "effect": "Prevents KO once and regenerates health unless finished cleanly."
+           "effect": "The Defender begins the fight with 5 Lazarus Charges. When they would be Knocked Out, a Charge is consumed to heal them for 20% Max Health. Every 20 Hits in the Attacker's Combo Meter removes 1 of these Charges. When the Attacker loses Combo, the Defender gains a Revival Charge."
+          },
+          {
+           "name": "Heavy Assault",
+           "effect": "Both Champions' Attack is increased by 500% when using a Heavy Attack. While charging a Heavy Attack, this Defender is Unstoppable, unaffected by Ability Accuracy Reduction."
+          },
+          {
+           "name": "Counterstrike - 1",
+           "effect": "Using the Dexterity Mastery to avoid an attack grants the Attacker a Fury Charge, increasing their Attack Rating by 5% per Charge. At 10 Fury Charges all Charges are lost and the Defender’s attacks are Passively Unblockable for 15 seconds. These effects cannot be prevented by Ability Accuracy modification."
           },
           {
            "name": "Enhanced Fury",
-           "effect": "Increases potency of Hela's Fury buffs."
+           "effect": "Fury Buffs on the Defender gain 40% increased potency."
           }
          ],
          "coreMechanics": "Nullify Hela's constant Fury buffs with Mystic champions and save an SP3 to finish her below 20% HP (ideally 3-4%) cleanly past Lazarus.",
@@ -5891,12 +5963,24 @@
          "class": "Science",
          "bossNodes": [
           {
-           "name": "Arrogance",
-           "effect": "Every 10 hits on the Attacker's Combo Meter afflicts them with a 3-second Falter Passive (attacks Miss); removed if struck."
+           "name": "Arrogance - 3",
+           "effect": "Every 10 hits in the Attacker's Combo Meter inflicts them with a Falter Passive for 3 seconds. When the Attacker is struck, a Falter is removed."
           },
           {
-           "name": "Combo Party",
-           "effect": "Grants permanent Crit Damage every 10 hits, but getting struck removes all stacks and deals heavy burst damage."
+           "name": "Combo Party - 2",
+           "effect": "The Attacker gains an indefinite +500 Cruelty Buff for every 10 hits in their Combo Meter. If their Combo Meter is set to 0 when struck, all Cruelty Buffs are removed, each dealing 40% of the Defender's Attack as a burst of Direct Damage."
+          },
+          {
+           "name": "Critical Setup",
+           "effect": "When the Attacker performs the same Combo-Ending Attack twice in a row, the attack is a Guaranteed Critical Hit."
+          },
+          {
+           "name": "Power Buildup - 3",
+           "effect": "When the Defender reaches 2 Bars of Power, they gain an indefinite Prowess Buff every 2 second(s) increasing Special Attack Damage by 100%."
+          },
+          {
+           "name": "Power Overflow",
+           "effect": "If this Defender has 10 Prowess Buffs when they activate a Special Attack it becomes Unblockable."
           }
          ],
          "coreMechanics": "Mashup of Luke Cage (Indestructible on cooldown) and Electro (Electrostatic shock return damage + Electro Specials). Watch your combo meter at 10 hits so Arrogance Falter does not cause a Miss into a lethal Combo Party counter—or use Falcon's Redwing Lock-On to disable both Static Shock and Arrogance completely.",
@@ -10675,12 +10759,40 @@
          "class": "Tech",
          "bossNodes": [
           {
+           "name": "Pulling Rank - 6-Stars",
+           "effect": "6-Star Attackers gain a permanent Attack Bonus based on their Rank ranging from +100 to +2,000."
+          },
+          {
+           "name": "Pulling Rank - 7-Stars",
+           "effect": "7-Star Attackers gain a permanent Attack Bonus based on their Rank ranging from +800 to +2,800."
+          },
+          {
+           "name": "Adrenaline Rush",
+           "effect": "The Attacker gains up to 100% Damage Reduction at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Hold the Line",
+           "effect": "The Attacker gains up to +80% Block Proficiency at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Steady Perseverance - 1",
+           "effect": "When the Defender activates a Special Attack, they gain a Stun Immunity Buff for 4 second(s) plus 2 second(s) for each of the Defender’s unique Buffs. This Buff is paused during the Defender’s Special Attacks."
+          },
+          {
+           "name": "Debuff Synthesis - Stun/Bleed",
+           "effect": "Whenever the Attacker applies a Bleed Debuff to the opponent while the Defender is suffering from a Stun Debuff, both Debuffs are consumed and the Defender is afflicted with a Poison Debuff dealing 200% of the Attacker's Attack as Direct Damage over 15 seconds, and reducing health recovery by 30%."
+          },
+          {
            "name": "Poison Vulnerability",
-           "effect": "Takes significantly increased damage while suffering from Poison; parrying him while he is Bleeding also inflicts Poison."
+           "effect": "While the Defender is Poisoned, the Attacker's Attack Rating is increased by 200% when landing an attack."
+          },
+          {
+           "name": "Critical Setup",
+           "effect": "When the Attacker performs the same Combo-Ending Attack twice in a row, the attack is a Guaranteed Critical Hit."
           },
           {
            "name": "Return Policy - 5",
-           "effect": "Nullifying a buff from Red Skull grants him a Bar of Power."
+           "effect": "Whenever any of the Defenders Buffs are Nullified they gain 100% of a bar of Power. Armor Break Debuffs Nullify Armor Up Buffs."
           }
          ],
          "coreMechanics": "Do not bring Nullify champions (Return Policy feeds him SP3). Inflict Poison directly—or apply Bleed and Parry to convert into Poison—to capitalize on Poison Vulnerability, while playing around his post-Special Stun Immunity.",
@@ -10726,8 +10838,20 @@
          "class": "Mystic",
          "bossNodes": [
           {
-           "name": "Caltrops",
-           "effect": "Dashing back inflicts Bleed."
+           "name": "Caltrops - 4",
+           "effect": "When the Attacker Dodges back, they are inflicted with a Bleed Debuff dealing 50% of the Defender's Attack Rating as Direct Damage over 6 seconds."
+          },
+          {
+           "name": "Prey on the Feeble - 3",
+           "effect": "Whenever the Attacker's Buffs are nullified, expire, or fail to trigger due to reduced Ability Accuracy, the Defender gains a Passive Prowess increasing Special Attack damage by 100% until their next Special Attack."
+          },
+          {
+           "name": "Prowess Puncture - 4",
+           "effect": "Each time the Defender gains Prowess they also gain a non-stacking Passive Impact charge, granting 90% Block Penetration for 5 seconds."
+          },
+          {
+           "name": "Foresight",
+           "effect": "When the Attacker performs an Intercept, their Attack Rating is increased by 200% for 5 seconds."
           }
          ],
          "coreMechanics": "Features Caltrops alongside The Hood's Invisibility/Hex kit; Bleed-immune attackers, Ghost, or Archangel clear him with minimal trouble.",
@@ -11020,11 +11144,11 @@
          "bossNodes": [
           {
            "name": "Superiority: Scoundrel",
-           "effect": "Superiority grants bonuses from other Nodes.\\nThe Attacker gains Superiority if they are a #Villain."
+           "effect": "Superiority grants bonuses from other Nodes. The Attacker gains Superiority if they are a #Villain."
           },
           {
            "name": "Repulsive",
-           "effect": "For each Debuff on the Attacker, up to 3, they take -30% damage when striking the Defender.\\nSuperiority: For each Debuff on the Attacker, up to 3, deal back 120% of damage taken while striking the Defender as Direct Damage."
+           "effect": "For each Debuff on the Attacker, up to 3, they take -30% damage when striking the Defender. Superiority: For each Debuff on the Attacker, up to 3, deal back 120% of damage taken while striking the Defender as Direct Damage."
           },
           {
            "name": "Ironclad",
@@ -11047,23 +11171,23 @@
          "bossNodes": [
           {
            "name": "Newton's Law",
-           "effect": "Triggers Unstoppable/momentum interaction on knockdowns or hits."
+           "effect": "Whenever the Defender is knocked down they gain a non-stacking Unstoppable Passive lasting 20 seconds. Intercepting the Defender's Light or Medium Attack while they are Unstoppable inflicts a 15 second Passive Slow on the Defender, and transfers the Unstoppable to the Attacker for 20 seconds."
           },
           {
-           "name": "Fuel to the Fire",
-           "effect": "Rewards/escalates interaction with debuffs and attacks."
-          },
-          {
-           "name": "Clean Slate",
-           "effect": "Goes Debuff Immune after throwing Special attacks."
-          },
-          {
-           "name": "Shock Immunity",
-           "effect": "Immune to Shock effects."
+           "name": "Fuel the Fire",
+           "effect": "Whenever the Defender gains a Fury Effect they become Passively Unstoppable for 5 seconds. If they already have an Unstoppable effect they become Passively Unblockable for 5 seconds."
           },
           {
            "name": "Unstoppable Force",
-           "effect": "Gains Unstoppable when struck or knocked down; intercepting inflicts an 18-second Slow debuff that removes active Unstoppables."
+           "effect": "The Duration of the Attacker's Unstoppable effects are increased by +100%. Additionally, while the Attacker is Unstoppable they gain a Passive Fury granting +140% Attack Rating."
+          },
+          {
+           "name": "Clean Slate - 1",
+           "effect": "When the Defender finishes a Special Attack, they gain a Debuff Immunity Passive for 4 second(s). The duration of this Debuff Immunity is reduced by 2 second(s) for each Debuff that was active when this effect was applied."
+          },
+          {
+           "name": "Immunity (Shock)",
+           "effect": "The Defender is Immune to Shock effects."
           }
          ],
          "coreMechanics": "She-Hulk goes Unstoppable when hit or knocked down and gains Debuff Immunity after Specials. Intercept her dash-ins (or use assisted-intercept champions like Elsa Bloodstone) to inflict an 18-second Slow that strips Unstoppable, or bring a dedicated Slow attacker like Shang-Chi.",
@@ -11291,7 +11415,7 @@
           },
           {
            "name": "Tech Ascendancy - 3",
-           "effect": "Tech Attackers gain +40% Attack Rating, and Cosmic Attackers gain +20% Attack Rating.\\nMutant Attackers lose -40% Attack Rating."
+           "effect": "Tech Attackers gain +40% Attack Rating, and Cosmic Attackers gain +20% Attack Rating. Mutant Attackers lose -40% Attack Rating."
           },
           {
            "name": "Return Policy - 5",
@@ -11305,22 +11429,34 @@
          "class": "Tech",
          "bossNodes": [
           {
-           "name": "Hard Knock Life",
-           "effect": "Punishes knockdowns/defensive triggers alongside Concussion."
+           "name": "Impatience",
+           "effect": "Whenever a Cosmic Attacker fails to trigger a Buff due to chance, they have a 100% chance to trigger a Fury Buff instead, increasing Attack by 80% for 7 second(s). This cannot trigger itself."
           },
           {
-           "name": "Concussion",
-           "effect": "Reduces Attacker Ability Accuracy."
+           "name": "Sixth Sense - 3",
+           "effect": "The Defender has a 50% chance to Auto-Block all Medium and Light Attacks."
+          },
+          {
+           "name": "Concussive Resonance - 2",
+           "effect": "Striking into the Defender's Block or Auto-Block causes the Attacker to be inflicted with a Concussion Debuff, reducing their Ability Accuracy by 15% for 15 second(s). Max 5 Stacks."
+          },
+          {
+           "name": "Hard Knock Life - 2",
+           "effect": "Every time the Attacker performs a successful Well Timed Block, they gain a Passive Disorient, reducing Defensive Ability Accuracy and Block Proficiency by 10% for 15 seconds."
+          },
+          {
+           "name": "Rich get Richer (Power) - 1",
+           "effect": "Whichever Champion has more Unique Buffs gains 5% of a Bar of Power per second."
           }
          ],
-         "coreMechanics": "Heavy Ability Accuracy Reduction via Concussion + Hard Knock Life makes him slower than Mister Sinister, but he is #Metal—Magneto can Parry while Stunned, charge Heavy to 40 Prowess (watching out for his Control Box heavy mode), and finish him with SP3s.",
+         "coreMechanics": "He Auto-Blocks half of your Light and Medium attacks, and each hit into his Block cuts your Ability Accuracy by 15% (up to 5 stacks). Well-Timed Blocks also Disorient you. Cosmic attackers gain Fury when a Buff fails to trigger. He is #Metal, so Magneto can Parry, charge Heavy to 40 Prowess and finish with SP3.",
          "recommendedCounters": [
           {
            "champion": "Magneto",
            "why": "Magnetism overrides #Metal mechanics and 40-Prowess SP3s melt him."
           }
          ],
-         "weakness": "#Metal counters (Magneto) and Ability Accuracy Reduction-immune attackers."
+         "weakness": "#Metal counters (Magneto) and attackers that do not rely on Ability Accuracy."
         }
        ],
        "difficulty": {
@@ -11556,20 +11692,24 @@
          "class": "Cosmic",
          "bossNodes": [
           {
-           "name": "Energy Adoption - Ice",
-           "effect": "Applies Coldsnap interactions on energy/hits."
+           "name": "Energy Adoption: Ice - 2",
+           "effect": "The Defender has a 50% chance to inflict the Attacker with Coldsnap each time the Defender is struck or the Attacker blocks an attack. These effects will not trigger while the Defender is suffering from an Armor Break Debuff. The Defender also takes 100% reduced damage from Coldsnap effects and gains a Regeneration Buff healing 1% of max health per second until the Coldsnap expires."
           },
           {
-           "name": "Be Like Water",
-           "effect": "Gains Unblockable whenever a non-damaging debuff (including Parry Stun) is applied."
+           "name": "Be Like Water - 2",
+           "effect": "Whenever the Defender is inflicted with a non-damaging Debuff, they gain an Unblockable Passive for 8 second(s)."
           },
           {
-           "name": "Ebb and Flow - Knockdown",
-           "effect": "Protection is removed when Proxima Midnight is knocked down."
+           "name": "Ebb and Flow - Knock Down",
+           "effect": "The Defender has Protection, reducing all incoming damage by 60%. Knocking down the Defender removes the Protection and grants the Attacker a Fury Passive, increasing Attack Rating by 40% for 12 second(s). When the Fury expires, the Protection returns, and all Debuffs on the Defender are Purified."
+          },
+          {
+           "name": "Clean Sweep",
+           "effect": "Each time the Attacker knocks the Defender down, all Debuffs on the Attacker are Purified."
           },
           {
            "name": "Enhanced Special 1",
-           "effect": "Special 1 deals increased damage."
+           "effect": "Special 1 deals 30% more damage and the first melee hit or instant projectile hit, such as that from a beam or psychic blast, is Unblockable. Projectiles with flight time, such as an arrow or rock, are not Unblockable."
           }
          ],
          "coreMechanics": "Knock her down to remove Protection and purify debuffs (including Coldsnap). Because non-damaging debuffs trigger Be Like Water Unblockable, either wait out Unblockable after parrying, use Magneto (House of X) passive-Stun pre-fight (passive Stuns do not trigger Be Like Water), or solo her safely with Magneto (with 3/3 Pacify).",
@@ -11745,20 +11885,40 @@
          "class": "Cosmic",
          "bossNodes": [
           {
-           "name": "Aggressive",
-           "effect": "Plays very aggressively, creating frequent intercept openings."
+           "name": "Pulling Rank - 6-Stars",
+           "effect": "6-Star Attackers gain a permanent Attack Bonus based on their Rank ranging from +100 to +2,000."
           },
           {
-           "name": "Combo Party",
-           "effect": "Grants a Cruelty buff every 10 hits on the Combo Meter."
+           "name": "Pulling Rank - 7-Stars",
+           "effect": "7-Star Attackers gain a permanent Attack Bonus based on their Rank ranging from +800 to +2,800."
+          },
+          {
+           "name": "Adrenaline Rush",
+           "effect": "The Attacker gains up to 100% Damage Reduction at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Hold the Line",
+           "effect": "The Attacker gains up to +80% Block Proficiency at all times, scaling with their current Adrenaline."
           },
           {
            "name": "Critical Eye",
-           "effect": "Intercepting grants Precision."
+           "effect": "Whenever the Attacker lands a Critical Hit on the Defender, the Defender gains an Unblockable Charge, making their next Attack Passively Unblockable. Unblockable Charges are consumed whenever the Defender attacks, regardless of whether the Attack hits. Intercepting the Defender removes all active Unblockable Charges, and gives the Attacker a 10 second Passive Precision increasing Critical Rating by 20% per charge removed. These passive effects cannot be prevented by Ability Accuracy modification."
           },
           {
-           "name": "Buff Synthesis",
-           "effect": "Grants a Steadfast buff to handle Unblockable attacks."
+           "name": "Combo Party - 2",
+           "effect": "The Attacker gains an indefinite +500 Cruelty Buff for every 10 hits in their Combo Meter. If their Combo Meter is set to 0 when struck, all Cruelty Buffs are removed, each dealing 40% of the Defender's Attack as a burst of Direct Damage."
+          },
+          {
+           "name": "Buff Synthesis - Cruelty/Precision",
+           "effect": "Whenever the Attacker activates a Precision Buff while they have a Cruelty Buff active, both are removed and the Attacker instead gains a Steadfast Buff for 10 seconds, allowing them to Block Unblockable Attacks."
+          },
+          {
+           "name": "Make A Stand - 1",
+           "effect": "The Defender has indefinite Protection, reducing all damage received by 50%. This goes onto cooldown for 15 seconds when knocked down."
+          },
+          {
+           "name": "Defender Bias (Aggressive)",
+           "effect": "The Defender is more likely to use Heavy Attacks and Dash Attacks."
           }
          ],
          "coreMechanics": "Very aggressive fight where you must knock him down with a Heavy after baiting SP1 to drop his Protection before throwing Specials. Power-locking him in the corner with Magik (SP2 + corner intercepts, SP1 to dispel Invulnerability) is long (~250-300 hits) but very safe.",
@@ -13310,7 +13470,7 @@
           },
           {
            "name": "Oscillate - 1",
-           "effect": "Every 15 seconds, the Defender alternates between a +100% Fury Passive that makes them more aggressive, and a +500 Armor Up Passive that also increases Critical Resistance by +500 and makes them more defensive.\\nThese Passives are unaffected by Ability Accuracy modification."
+           "effect": "Every 15 seconds, the Defender alternates between a +100% Fury Passive that makes them more aggressive, and a +500 Armor Up Passive that also increases Critical Resistance by +500 and makes them more defensive. These Passives are unaffected by Ability Accuracy modification."
           },
           {
            "name": "Quickspark",
@@ -13322,7 +13482,7 @@
           },
           {
            "name": "Tech Ascendancy - 3",
-           "effect": "Tech Attackers gain +40% Attack Rating, and Cosmic Attackers gain +20% Attack Rating.\\nMutant Attackers lose -40% Attack Rating."
+           "effect": "Tech Attackers gain +40% Attack Rating, and Cosmic Attackers gain +20% Attack Rating. Mutant Attackers lose -40% Attack Rating."
           }
          ],
          "recommendedCounters": [
@@ -14713,7 +14873,7 @@
           },
           {
            "name": "Cosmic Ascendancy - 3",
-           "effect": "Cosmic Attackers gain +40% Attack Rating, and Mystic Attackers gain +20% Attack Rating.\\nTech Attackers lose -40% Attack Rating."
+           "effect": "Cosmic Attackers gain +40% Attack Rating, and Mystic Attackers gain +20% Attack Rating. Tech Attackers lose -40% Attack Rating."
           },
           {
            "name": "Level Headed",
@@ -16903,28 +17063,28 @@
          "class": "Science",
          "bossNodes": [
           {
-           "name": "Here Comes the Boom",
-           "effect": "Grants Hulk (Ragnarok) Fury when debuffs are applied to the attacker."
+           "name": "Here Comes the Boom - 3",
+           "effect": "The Defender starts the fight Passively Special Locked. This Special Lock is removed only while the Defender is suffering from a Taunt effect, or while they have at least 100% of their Max Power."
           },
           {
-           "name": "Chum the Waters",
-           "effect": "Hulk (Ragnarok) will not throw Specials unless Taunted; dashing back to evade applies Taunt."
+           "name": "Chum The Waters - 1",
+           "effect": "Whenever the Attacker Dodges an Attack, both Champions are inflicted with a Heal Block Debuff, a Taunt Debuff lowering their Attack Rating by 10%, and a Disorient Debuff reducing their Defensive Ability Accuracy and Block Proficiency by 10%. These Debuffs last for 7 seconds."
           },
           {
-           "name": "Counter Strike",
-           "effect": "Evading/dexing Hulk grants the attacker a Fury, up to 10; on the 11th evade, Furies are removed and Hulk goes Unblockable for 10 seconds."
+           "name": "Counterstrike - 2",
+           "effect": "Using the Dexterity Mastery to avoid an attack grants the Attacker a Fury Charge, increasing their Attack Rating by 10% per Charge. At 7 Fury Charges all Charges are lost and the Defender’s attacks are Passively Unblockable for 12 seconds. These effects cannot be prevented by Ability Accuracy modification."
           },
           {
-           "name": "Blood Drive",
-           "effect": "Rewards Skill champions inflicting Bleed."
+           "name": "Blood Drive - 3",
+           "effect": "Whenever a Skill Attacker inflicts a Bleed, they also inflict a non-stacking Slow Passive lasting 5 seconds. Whenever this Slow prevents an Evade or Unstoppable effect, the Attacker gains a Vicious Passive, increasing the potency of Damage Debuffs by 20% for 9 seconds."
           },
           {
-           "name": "Third Law",
-           "effect": "If the attacker gains Unstoppable or Unblockable, Hulk gains the same."
+           "name": "Third Law - 2",
+           "effect": "Whenever the attacker gains an Unblockable, Unstoppable, Indestructible, Power Gain or Evade effect, the Defender gains a Buff that is a version of that effect, lasting for 10 second(s). Power Gain grants 10% of max Power and has a max stacks of 5, and evade grants 20% chance to evade. Power Gain from Mystic Dispersion does not interact with this effect."
           },
           {
-           "name": "Blood in the Water",
-           "effect": "Applying Bleed also inflicts Slow on Hulk (Ragnarok), shutting down his Unstoppable and Evade."
+           "name": "Blood in the Water - 2",
+           "effect": "While the Attacker is suffering from a Debuff, the Defender gains a Passive Fury granting +150% Attack Rating lasting until all Debuffs on the Attacker expire."
           }
          ],
          "coreMechanics": "You must apply Taunt (via dexing/evading or a Taunt champion) so Hulk throws Specials before reaching SP3, while keeping Bleed active to maintain Slow via Blood in the Water. Track Counter Strike stacks so you are not caught by the 11th-evade Unblockable.",
@@ -17020,12 +17180,40 @@
          "class": "Cosmic",
          "bossNodes": [
           {
-           "name": "Eldritch Star",
-           "effect": "Nullifying buffs inflicts Fate Seal."
+           "name": "Adrenaline Rush",
+           "effect": "The Attacker gains up to 100% Damage Reduction at all times, scaling with their current Adrenaline."
           },
           {
-           "name": "Occult Divinity",
-           "effect": "Silver Surfer gains Nullify, Fate Seal, and Stagger immunity unless you punish his Special attacks."
+           "name": "Hold the Line",
+           "effect": "The Attacker gains up to +80% Block Proficiency at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Pulling Rank - 7-Stars",
+           "effect": "7-Star Attackers gain a permanent Attack Bonus based on their Rank ranging from +800 to +2,800."
+          },
+          {
+           "name": "Free Spirited - 3",
+           "effect": "The Attacker's Offensive Spirit Gain Rate is increased 100%."
+          },
+          {
+           "name": "Eldritch Scar - 1",
+           "effect": "Whenever a Mystic Attacker Nullifies a Buff on the Defender, they inflict a Neutralize Passive of 30% potency for 20 second(s). Max 5. Whenever a Buff on the Defender is prevented by these Neutralizes, the Attacker Passively gains 3% of their Max Power."
+          },
+          {
+           "name": "Prey on the Weak - 3",
+           "effect": "The Defender gains 3% of their Max Power each time a Buff is Nullified or expires off the Attacker. Armor Break Debuffs Nullify Armor Up Buffs."
+          },
+          {
+           "name": "Occult Immunity - Punish Special",
+           "effect": "The Defender is immune to Nullify, Stagger and Fateseal. Punishing the Defender's Special Attack disables this immunity for 15 seconds."
+          },
+          {
+           "name": "Steady Perseverance - 2",
+           "effect": "When the Defender activates a Special Attack, they gain a Stun Immunity Buff for 6 second(s) plus 2 second(s) for each of the Defender’s unique Buffs. This Buff is paused during the Defender’s Special Attacks."
+          },
+          {
+           "name": "Defender Bias (Aggressive)",
+           "effect": "The Defender is more likely to use Heavy Attacks and Dash Attacks."
           }
          ],
          "coreMechanics": "Bait and punish Silver Surfer's Special attacks to disable Occult Divinity, then let Mystic Nullify, Stagger, or Fate Seal champions tear through his Buffs via Eldritch Star.",
@@ -17217,16 +17405,28 @@
          },
          "bossNodes": [
           {
-           "name": "Escalating Prowess",
-           "effect": "Storm (Pyramid X) builds Prowess throughout the fight."
+           "name": "Escalating Prowess (Buff) - 4",
+           "effect": "Every 5 seconds, the Defender gains an indefinite +5% Prowess Buff."
           },
           {
-           "name": "Rise to Power",
-           "effect": "Grants extra power for 3-4 seconds if hit immediately after being knocked down."
+           "name": "Prowess Makes Perfect (Buff) - 1",
+           "effect": "While the Defender has a Prowess effect, knocking them down with a Heavy Attack Invalidates 1 Prowess and grants the Attacker a 50% Prowess Buff for 15 seconds."
           },
           {
-           "name": "Shock Immunity",
-           "effect": "Immune to Shock effects."
+           "name": "Rise to Power - 2",
+           "effect": "When the Defender is knocked down a 4 second timer starts. While active, each time the Defender lands a hit or strikes into the block, they gain 30% of a Bar of Power."
+          },
+          {
+           "name": "Immunity (Shock)",
+           "effect": "The Defender is Immune to Shock effects."
+          },
+          {
+           "name": "Empyreal Defiance",
+           "effect": "Defenders are immune to the effects of Nullify, Stagger, Fate Seal, Buff Immunity, Neutralize and cannot have their Buff Ability Accuracy Modified."
+          },
+          {
+           "name": "Defender Bias (Aggressive)",
+           "effect": "The Defender is more likely to use Heavy Attacks and Dash Attacks."
           }
          ],
          "coreMechanics": "Do not push her to SP2 (lethal with stacked Prowess); bait SP1 repeatedly and wait 3-4 seconds after knocking her down before attacking so Rise to Power does not feed her power. Shock Immunity blocks standard Shock Techs, though Nimrod with Omega Sentinel synergy converts Shock Immunity triggers into Incinerates.",
@@ -17386,7 +17586,7 @@
           },
           {
            "name": "Mutant Ascendancy - 2",
-           "effect": "Mutant Attackers gain +30% Attack Rating, and Tech Attackers gain +15% Attack Rating.\\nSkill Attackers lose -10% Attack Rating."
+           "effect": "Mutant Attackers gain +30% Attack Rating, and Tech Attackers gain +15% Attack Rating. Skill Attackers lose -10% Attack Rating."
           }
          ]
         }
@@ -17637,23 +17837,27 @@
          "bossNodes": [
           {
            "name": "Martial Discipline",
-           "effect": "Critical hits purify debuffs."
+           "effect": "Skill Attackers: Every 5 Critical Hits, Purify all non-personal non-Damaging Debuffs, unaffected by Ability Accuracy."
           },
           {
-           "name": "Staggering Beauty",
-           "effect": "Inflicts Fate Seal when close to the defender."
+           "name": "Insult To Injury - 2",
+           "effect": "Each Debuff on the Attacker reduces their Defensive Ability Accuracy by -15%."
           },
           {
-           "name": "Concussive Resonance",
-           "effect": "Triggers retaliation damage if you hit into his block."
+           "name": "Long Distance Relationship (Stagger)",
+           "effect": "For every 2.2 seconds the Attacker is close to the Defender, the Attacker gains an indefinite Stagger Debuff. Every 2 seconds away from the Defender removes one of these Debuffs."
           },
           {
-           "name": "Redlining",
-           "effect": "Power Drains when above 2 bars of power."
+           "name": "Concussive Resonance - 1",
+           "effect": "Striking into the Defender's Block or Auto-Block causes the Attacker to be inflicted with a Concussion Debuff, reducing their Ability Accuracy by 10% for 10 second(s). Max 5 Stacks."
+          },
+          {
+           "name": "Redlining - 3",
+           "effect": "While the Attacker has more than 33% of their Max Power, their Combat Power Rate is increased by 100%. If the Attacker has more than 75% of their Max Power, they are immediately Power Drained down to zero."
           },
           {
            "name": "Foresight",
-           "effect": "Intercepting grants a Fury."
+           "effect": "When the Attacker performs an Intercept, their Attack Rating is increased by 200% for 5 seconds."
           }
          ],
          "coreMechanics": "Do not hit into The Overseer's block (avoids retaliation damage), stay below 2 bars of power for Redlining, and intercept to build Fury via Foresight using high-crit Skill champions.",
@@ -18142,16 +18346,44 @@
          "class": "Mystic",
          "bossNodes": [
           {
-           "name": "Aggressive Regeneration",
-           "effect": "Continuously regenerates health unless hit or reversed."
+           "name": "Adrenaline Rush",
+           "effect": "The Attacker gains up to 100% Damage Reduction at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Hold the Line",
+           "effect": "The Attacker gains up to +80% Block Proficiency at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Pulling Rank - 7-Stars",
+           "effect": "7-Star Attackers gain a permanent Attack Bonus based on their Rank ranging from +800 to +2,800."
+          },
+          {
+           "name": "Free Spirited - 3",
+           "effect": "The Attacker's Offensive Spirit Gain Rate is increased 100%."
+          },
+          {
+           "name": "Aggression (Regeneration)",
+           "effect": "Every 2 seconds, the Defender gains an indefinite Regeneration Passive that heals for 0.25% of their Max Health every second. When they are struck, reset the timer and remove a stack."
+          },
+          {
+           "name": "Reinvigorated (Fury) - 2",
+           "effect": "Every time a Regeneration Buff or Passive is activated, if the Defender is not Heal Blocked the Defender gains a dormant Vigor Charge. Once the Defender reaches 10 Vigor Charges they're consumed and the Defender gains a Passive Fury granting +100% Attack for 7 seconds."
           },
           {
            "name": "Ebb and Flow - Intercept",
-           "effect": "Protection is removed on Intercept and returns after 12 seconds, purifying all debuffs."
+           "effect": "The Defender has Protection, reducing all incoming damage by 60%. Intercepting the Defender removes the Protection and grants the Attacker a Fury Passive, increasing Attack Rating by 40% for 12 second(s). When the Fury expires, the Protection returns, and all Debuffs on the Defender are Purified."
           },
           {
-           "name": "Footloose",
-           "effect": "Gains Unstoppable and Evade after throwing a Special attack."
+           "name": "One Too Many Hits - 2",
+           "effect": "When the Defender gains a Bar of Power, the Attacker is inflicted with a Power Sting Debuff for 6 seconds. Power Sting triggers and is removed if the Attacker activates a Special Attack, dealing direct damage equal to 50% of the Defender’s Attack."
+          },
+          {
+           "name": "Performance Anxiety - 3",
+           "effect": "After the Attacker uses a Special Attack, a 15 second timer is started. If the Attacker activates another Special while this timer is active they are inflicted with an Unsteady Debuff, causing their attacks to Glance for 10 seconds."
+          },
+          {
+           "name": "Footloose - 3",
+           "effect": "After activating a Special Attack, the Defender gains an Evade Buff granting a 25% chance to Evade incoming attacks, and an Unstoppable Buff for 7 seconds."
           }
          ],
          "coreMechanics": "Normally requires intercepting to drop Protection and dealing with Footloose Unstoppable/Evade plus Aggressive Regeneration. However, awakened Void completely cheeses her: do NOT intercept (so Protection stays up and never resets to purify your debuffs), just Parry/stall to stack Petrifies and Fear of the Void so Aggressive Regeneration melts her to death.",
@@ -18437,8 +18669,44 @@
          "class": "Science",
          "bossNodes": [
           {
-           "name": "Brain Drain",
-           "effect": "Inflicts Neuroshock when a Special attack is activated."
+           "name": "Adrenaline Rush",
+           "effect": "The Attacker gains up to 100% Damage Reduction at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Hold the Line",
+           "effect": "The Attacker gains up to +80% Block Proficiency at all times, scaling with their current Adrenaline."
+          },
+          {
+           "name": "Pulling Rank - 7-Stars",
+           "effect": "7-Star Attackers gain a permanent Attack Bonus based on their Rank ranging from +800 to +2,800."
+          },
+          {
+           "name": "Free Spirited - 3",
+           "effect": "The Attacker's Offensive Spirit Gain Rate is increased 100%."
+          },
+          {
+           "name": "Brain Drain - 3",
+           "effect": "Whenever either Champion gains a Bar of Power they are inflicted with 3 dormant Neuroshock Charges. Whenever a Champion activates a Special Attack, any dormant Charges on them are removed, and the Charges on their Opponent become active Neuroshock Passives dealing 25% of Attack as Energy Damage over 3 seconds."
+          },
+          {
+           "name": "Double Down",
+           "effect": "Whenever a Skill Attacker fails to apply a Debuff to the Defender due to an Immunity, they gain a Precision Buff increasing Critical Rating by +1,433 for 10 second(s)."
+          },
+          {
+           "name": "Act of War - 2",
+           "effect": "At the start of the fight, the Attacker's Block Proficiency decays to 0 over 30 seconds. At zero the Defender becomes Passively Unblockable. The Attacker's Block Proficiency resets to full whenever they activate a Striker."
+          },
+          {
+           "name": "Clean Slate - 1",
+           "effect": "When the Defender finishes a Special Attack, they gain a Debuff Immunity Passive for 4 second(s). The duration of this Debuff Immunity is reduced by 2 second(s) for each Debuff that was active when this effect was applied."
+          },
+          {
+           "name": "Defender Bias (Aggressive)",
+           "effect": "The Defender is more likely to use Heavy Attacks and Dash Attacks."
+          },
+          {
+           "name": "Spectraitor - 2",
+           "effect": "When either Champion finishes their Heavy Attack, both Champions are inflicted with a 50% Spectre Debuff for 5 seconds."
           }
          ],
          "coreMechanics": "Centers around managing Brain Drain Neuroshock on Special activation alongside Striker interactions and Sandman's Unstable/Unstoppable kit.",
@@ -18466,15 +18734,23 @@
          "bossNodes": [
           {
            "name": "Ebb and Flow - Heavy",
-           "effect": "Protection is removed by knocking Kraven down with a Heavy attack."
+           "effect": "The Defender has Protection, reducing all incoming damage by 60%. Hitting the Defender with a Heavy Attack removes the Protection and grants the Attacker a Cruelty Passive, increasing Critical Damage Rating by 30% for 12 second(s). When the Cruelty expires, the Protection returns, and all Debuffs on the Defender are Purified."
           },
           {
-           "name": "Down and Out",
-           "effect": "After knocking the defender down, you must hit them with a Special attack within the timer or lose 50% HP."
+           "name": "While the Iron is Hot",
+           "effect": "Whenever the Defender is struck while their back is against the wall, the Attacker gains an indefinite Prowess Buff increasing their Special Attack damage by 20%. Max 10 stacks. These Prowesses are consumed on Special Attack activation. The Defender's Defensive Combat Power Rate is increased by 5% for each active Prowess on the Attacker up to 50%."
           },
           {
-           "name": "Strike While the Iron is Hot",
-           "effect": "Landing hits while Kraven is in his corner grants Prowess."
+           "name": "Down and Out - 1",
+           "effect": "Whenever the Attacker knocks the Defender down with a Heavy Attack, they have 10 seconds to use a Special Attack or they take 50% of their max Health as a burst of Direct Damage."
+          },
+          {
+           "name": "Escalating Assault - 1",
+           "effect": "Every 6 seconds the Defender gains an Unblockable Charge, up to 5. A Charge is consumed whenever they attack, regardless if it hits or not, to make the attack Passively Unblockable. Unaffected by Ability Accuracy."
+          },
+          {
+           "name": "Defender Bias (Special 2)",
+           "effect": "The Defender is more likely to activate Special Attack 2."
           }
          ],
          "coreMechanics": "Push Kraven to his corner to stack Prowess via Strike While the Iron is Hot, knock him down with a Heavy to drop Ebb and Flow Protection, and immediately follow up with a Special attack to satisfy Down and Out without losing 50% HP. Watch his Trap placement and note he still throws SP1 despite SP2 bias.",
@@ -18496,12 +18772,28 @@
          "class": "Tech",
          "bossNodes": [
           {
-           "name": "Power Detonation",
-           "effect": "Applies Power Detonate that must be cleared by throwing Specials."
+           "name": "Ego-Test - 1",
+           "effect": "Every 15 seconds the Attacker is afflicted with a 10 second 100% Power Detonation Passive. Whenever the Attacker activates a Special Attack, future timers are decreased by 2 second(s) to a minimum of 3 second(s). Intercepting the Defender's Dash Attack pauses these Power Detonations for 7 second(s)."
           },
           {
-           "name": "Loose Cannon",
-           "effect": "Grants Unstoppable/defensive pressure."
+           "name": "To Defenestrate Is To Care",
+           "effect": "The final hit of the Attacker's Heavy Attack grants the Defender an Unstoppable Passive and a Sleep Passive for 0.3 seconds. An Attacker's Special Attack activated during this time is Passively Unblockable and gains 100% of their Base Attack Rating."
+          },
+          {
+           "name": "Loose Cannon - 1",
+           "effect": "The Defender starts the fight with a Protection Passive, reducing all incoming damage by 50%. Whenever the Defender finishes a Special Attack, the Shield goes on cooldown for 30 second(s). This cooldown is paused during the Defender's Special Attacks."
+          },
+          {
+           "name": "Special Interference",
+           "effect": "If the Attacker uses the same Special Attack as was last used by the Defender they deal 50% less damage and the Defender becomes Passively Stun Immune for 7 seconds."
+          },
+          {
+           "name": "Defender Bias (Heavy Attack) - 3",
+           "effect": "The Defender is 15% more likely to use Heavy Attacks."
+          },
+          {
+           "name": "Defender Bias (Aggressive)",
+           "effect": "The Defender is more likely to use Heavy Attacks and Dash Attacks."
           }
          ],
          "coreMechanics": "Features Power Detonation, Loose Cannon, and Stun Immunity if you repeat the same Special. Kabam later removed the original post-Special Heavy knockdown node and patched the early Venom/single-hit Heavy corner-spam cheese (reported patched by December 2024).",
@@ -19990,7 +20282,7 @@
          "bossNodes": [
           {
            "name": "WARNING",
-           "effect": "A third Special Attack has been activated!"
+           "effect": "The Defender has a Special Attack 3 in this fight. Make them spend Power before they reach 3 bars."
           },
           {
            "name": "Hold the Line",
@@ -20171,7 +20463,7 @@
          "bossNodes": [
           {
            "name": "WARNING",
-           "effect": "A third Special Attack has been activated!"
+           "effect": "The Defender has a Special Attack 3 in this fight. Make them spend Power before they reach 3 bars."
           },
           {
            "name": "Hold the Line",
@@ -20360,7 +20652,7 @@
          "bossNodes": [
           {
            "name": "WARNING",
-           "effect": "A third Special Attack has been activated!"
+           "effect": "The Defender has a Special Attack 3 in this fight. Make them spend Power before they reach 3 bars."
           },
           {
            "name": "Hold the Line",
@@ -20639,7 +20931,7 @@
          "bossNodes": [
           {
            "name": "WARNING",
-           "effect": "A third Special Attack has been activated!"
+           "effect": "The Defender has a Special Attack 3 in this fight. Make them spend Power before they reach 3 bars."
           },
           {
            "name": "Hold the Line",
@@ -20820,7 +21112,7 @@
          "bossNodes": [
           {
            "name": "WARNING",
-           "effect": "A third Special Attack has been activated!"
+           "effect": "The Defender has a Special Attack 3 in this fight. Make them spend Power before they reach 3 bars."
           },
           {
            "name": "Hold the Line",
@@ -21118,7 +21410,7 @@
          "bossNodes": [
           {
            "name": "WARNING",
-           "effect": "A third Special Attack has been activated!"
+           "effect": "The Defender has a Special Attack 3 in this fight. Make them spend Power before they reach 3 bars."
           },
           {
            "name": "Hold the Line",
@@ -23566,20 +23858,36 @@
          },
          "bossNodes": [
           {
-           "name": "Alternating Root / Reverse Controls",
-           "effect": "Each Special Attack alternates between inflicting Root and Reverse Controls, shown by a grey icon under the Attacker's health bar."
+           "name": "Power Of Will",
+           "effect": "The Defender's Ability Accuracy cannot be reduced."
           },
           {
-           "name": "Made of Rubber",
-           "effect": "Reflects damage back to the Attacker; each Debuff active on Hulkbuster reduces reflected damage."
+           "name": "Despair - 5",
+           "effect": "Each Debuff on the Attacker reduces their Regeneration Rate by 25%, to a maximum of 100%."
           },
           {
-           "name": "Stun Shield",
-           "effect": "Absorbs the first Parry without stunning; the second Parry removes it and stuns Hulkbuster."
+           "name": "Made of Rubber - 2",
+           "effect": "For each Debuff active on the Defender, the Attacker ignores 20% of the damage they would take while striking the Defender, up to a max of 80%."
           },
           {
-           "name": "Shock Guaranteed Crits",
-           "effect": "While the Attacker suffers from a Shock Debuff, every hit Hulkbuster lands is a guaranteed Critical Hit."
+           "name": "Shockingly Brilliant",
+           "effect": "Any champion inflicted with a Shock Debuff lands guaranteed Critical Hits for the duration of the Shock Debuff."
+          },
+          {
+           "name": "I Reveal My Trap Card! (Special Attacks)",
+           "effect": "For the duration of the Defender's Special Attacks, the Attacker is inflicted with a Passive Root or Reverse Controls, starting with Root and cycling whenever the Defender finishes a Special Attack."
+          },
+          {
+           "name": "Obstinate Charge - 2",
+           "effect": "While the Defender is Dashing forwards and during their first Light or Medium Attack in a combo, they are Immune to Stun Debuffs. When the Attacker performs a Well-Timed Block, this Immunity goes on cooldown for 8 seconds."
+          },
+          {
+           "name": "Enhanced Warning",
+           "effect": "The Defender has a Special Attack 3 that deals 100% more damage. Bait their SP1 or SP2 so they never reach 3 bars."
+          },
+          {
+           "name": "Free Spirited - 2",
+           "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
           }
          ],
          "coreMechanics": "Defensive Iron Wall mode stacks up to 4 Armor Up Buffs, triggers Self-Repair below 15% HP (canceled by Stun), inflicts Shock on Heavy attacks and when struck by Critical Hits, and starts every Special Attack Unblockable. Managing alternating Root/Reverse Controls while keeping Debuffs stacked is mandatory.",
@@ -23621,16 +23929,32 @@
          ],
          "bossNodes": [
           {
-           "name": "Brace for Impact",
-           "effect": "Cannot be knocked down by the final hit of Heavy or Special Attacks until Brace is removed by punishing her Special Attack."
+           "name": "Brace For Impact (Punish Special) - 1",
+           "effect": "The Defender starts the fight with an indefinite Brace Passive. Punishing their Special Attack disables it for 20 seconds, paused during the Attacker's Special and Heavy Attacks. Not affected by Ability Accuracy."
           },
           {
-           "name": "Buff Nullify Power Gain",
-           "effect": "Nullifies Attacker Buffs and grants Scarlet Witch 1 Bar of Power after 7 Nullifies."
+           "name": "Nullify Thy Strengths - 1",
+           "effect": "When the Defender is struck, they have a 20% chance to Nullify a Buff on the Attacker."
           },
           {
-           "name": "Enhanced Parry",
-           "effect": "Grants the Attacker a small Power Gain when landing a Parry."
+           "name": "Enhanced Parry (Power Gain) - 2",
+           "effect": "Whenever the Attacker performs a Parry, they gain a non-stacking Power Gain Buff, granting 50% of a Bar of Power over 5 seconds."
+          },
+          {
+           "name": "Nullify Countdown - 1",
+           "effect": "Once the Defender Nullifies 7 Buff(s), they gain a Power Gain Buff granting 50% of Max Power over 10 second(s)."
+          },
+          {
+           "name": "Limber - 1",
+           "effect": "Each time the Defender receives a Stun Debuff, they reduce the Duration of further Stun Debuffs by 10%."
+          },
+          {
+           "name": "Enhanced Warning",
+           "effect": "The Defender has a Special Attack 3 that deals 100% more damage. Bait their SP1 or SP2 so they never reach 3 bars."
+          },
+          {
+           "name": "Free Spirited - 2",
+           "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
           }
          ],
          "coreMechanics": "In-game Sigil Scarlet Witch. All attacks deal Energy Damage. Special activations build Instability, which fuels Chaos Surge Buffs every 4s and triggers Degeneration if 6+ Instability persist for 10s. Well-Timed Blocks Nullify Buffs. Brace for Impact prevents knockdowns until her Special is punished.",
@@ -23675,20 +23999,40 @@
          },
          "bossNodes": [
           {
-           "name": "Boxed In",
-           "effect": "Forces close-quarters fighting and prevents creating distance."
+           "name": "Adamant Axiom",
+           "effect": "The effects of Quest and Battlegrounds Nodes cannot have their Ability Accuracy modified."
           },
           {
-           "name": "Periodic Unstoppable & Stun Immunity",
-           "effect": "Gains an Unstoppable Buff every few seconds and becomes Stun Immune while Unstoppable."
+           "name": "Boxed In - 2",
+           "effect": "The maximum allowed distance between Champions is reduced by 50%."
           },
           {
-           "name": "Special-Punish Grit",
-           "effect": "Punishing Hulk's Special Attacks grants a 6s Grit Passive, letting the Attacker ignore Unstoppable."
+           "name": "Pressing Matters",
+           "effect": "While the Defender is Unstoppable, they are Stun Immune."
           },
           {
-           "name": "Matador",
-           "effect": "Grants the Attacker a full Bar of Power whenever Hulk throws a Special Attack."
+           "name": "Lullaby",
+           "effect": "When Struck, Hulk has a 20% chance to ready a SMASH for his next attack."
+          },
+          {
+           "name": "Buff Toggle (Unstoppable) 2",
+           "effect": "Every 9 seconds, the Defender gains an Unstoppable Buff for 3 seconds."
+          },
+          {
+           "name": "Stoppable (Punish Special) - 1",
+           "effect": "Punishing the Defender's Special Attack grants the Attacker a Grit Passive for 6 seconds, paused during the Attacker's Special Attacks and while the Striker is active."
+          },
+          {
+           "name": "Matador - 3",
+           "effect": "When the Defender activates a Special Attack, the Attacker generates a fixed 1 Bar of Power, ignoring Power Rate. This is the only way the Attacker can gain Power in this fight."
+          },
+          {
+           "name": "Enhanced Warning",
+           "effect": "The Defender has a Special Attack 3 that deals 100% more damage. Bait their SP1 or SP2 so they never reach 3 bars."
+          },
+          {
+           "name": "Free Spirited - 2",
+           "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
           }
          ],
          "coreMechanics": "Builds Crowd Excitement from hits and Specials; at 100 Crowd Excitement, all attacks SMASH and grant Unstoppable. Face Me regenerates 70% of damage taken from passive DOT effects. Combined with Boxed In and periodic Unstoppable/Stun Immunity, the fight centers on punishing Specials for Grit and Matador Power.",
@@ -23895,8 +24239,20 @@
          },
          "bossNodes": [
           {
-           "name": "Evade-Bypass Reversal",
-           "effect": "Triggers Reversal against the Attacker whenever an ability attempts to bypass Scytalis's Evade."
+           "name": "Carina's Ultimate Challenges: Fallen Child of the Veil",
+           "effect": "If Carina confronts Scytalis, she gains: • +870% Attack Rating and 70% Damage Resistance. • When Scytalis Evades, Carina gains Unstoppable and Indestructible Buffs for 1 second."
+          },
+          {
+           "name": "Scytalis Unshackled",
+           "effect": "Unshackled Scytalis gains the following: • Basic Attacks deals -20% damage, but personal Sabotage effects deal +100% damage. • Purify Stun Debuffs before attempting an Evade. • If her Evade is prevented, she executes a Reversal and gains 38% of a Bar of Power. • After performing an Evade or Reversal, inflict a Beeper Debuff for 1 second. • Phase 2 onwards: After being struck by Basic Attacks 8 times while not Trapped, if not active already, she gains a 30% Inexorable Passive for 4 seconds."
+          },
+          {
+           "name": "Despair - 5",
+           "effect": "Each Debuff on the Attacker reduces their Regeneration Rate by 25%, to a maximum of 100%."
+          },
+          {
+           "name": "Stay Awhile and Listen (Passive) - 1",
+           "effect": "When inflicted with a Root effect, the Attacker is inflicted with a Special Lock Passive for 2 seconds."
           }
          ],
          "recommendedCounters": [
@@ -24000,20 +24356,36 @@
          },
          "bossNodes": [
           {
-           "name": "Permanent Fumble",
-           "effect": "Prevents Dexterity from working on Special Attacks; attempting to Dex results in taking hits/damage."
+           "name": "Physical Overclock Wrath",
+           "effect": "Tech and Skill Attackers gain 25% Attack Rating."
           },
           {
-           "name": "Breach (Specials)",
-           "effect": "Inflicts Breach during Specials so only Well-Timed Blocks (Parries) prevent damage."
+           "name": "Face Me, Coward!",
+           "effect": "The Attacker is inflicted with an indefinite Fumble Passive, unaffected by Ability Accuracy."
           },
           {
-           "name": "Matador",
-           "effect": "Grants the Attacker half a Bar of Power whenever Superior Iron Man throws a Special Attack."
+           "name": "See The Light",
+           "effect": "During the Defender's Special Attacks, the Attacker is inflicted with a Breach Passive."
           },
           {
-           "name": "Distance Power Gain",
-           "effect": "Grants Superior Iron Man a Power Gain Buff whenever the Attacker leaves striking distance."
+           "name": "Powerful From Afar",
+           "effect": "Each time the Attacker leaves striking distance, the Defender gains a Power Gain Buff, granting 4% of Max Power per second. When entering striking distance the Buff is removed."
+          },
+          {
+           "name": "Matador - 2",
+           "effect": "When the Defender activates a Special Attack, the Attacker generates a fixed 50% of a Bar of Power, ignoring Power Rate. This is the only way the Attacker can gain Power in this fight."
+          },
+          {
+           "name": "Defender Bias (Special 1 and 2)",
+           "effect": "This Defender is more likely to activate Special Attacks 1 and 2."
+          },
+          {
+           "name": "Enhanced Warning",
+           "effect": "The Defender has a Special Attack 3 that deals 100% more damage. Bait their SP1 or SP2 so they never reach 3 bars."
+          },
+          {
+           "name": "Free Spirited - 2",
+           "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
           }
          ],
          "coreMechanics": "Stacks up to 8 unique Superior Buffs that grant Armor, Attack, and DOT resistance, plus Auto-Block at 3+ unique Buffs (100% + Parry at 5+). On this node set, the fight flips into a Parry-the-Special loop using Matador and Distance Power Gain.",
@@ -24058,20 +24430,40 @@
          },
          "bossNodes": [
           {
-           "name": "Natural Armor",
-           "effect": "Boosts defender Armor Up effects."
+           "name": "Natural Armor - 2",
+           "effect": "Armor Break Debuffs inflicted on the Defender are 25% more potent, however, the Defender takes 75% less damage from all sources unless they are inflicted with an Armor Break Debuff."
           },
           {
-           "name": "Extended Armor Breaks",
-           "effect": "Attacker Armor Breaks gain +25% potency and +100% duration."
+           "name": "Extended Armor Breaks (Attacker) - 3",
+           "effect": "The Attacker's Armor Break Debuffs gain 100% increased duration."
           },
           {
-           "name": "Proximity Falter",
-           "effect": "Inflicts Falter on the Attacker when close and on the defender when far away."
+           "name": "Special Burst Lock Down (Attacker) - 2",
+           "effect": "When the Attacker activates a Special Attack, the Defender is inflicted with a Heal Block and an Armor Break Debuff reducing Armor Rating by 35%, each lasting 10 seconds."
           },
           {
-           "name": "Periodic Power Gain",
-           "effect": "Grants Sam Wilson a Power Gain Buff every 15 seconds."
+           "name": "Defender Bias (Special 2)",
+           "effect": "The Defender is more likely to activate Special Attack 2."
+          },
+          {
+           "name": "Limited Opening (Stun) - 2",
+           "effect": "The Defender starts the fight with 1 Limited Opening Charges, and while at 0 Charges they are Immune to Stun effects. 1 Charge is added when Intercepted, and a Charge is removed when a Stun naturally expires off them."
+          },
+          {
+           "name": "Diversion - 1",
+           "effect": "Every 15 seconds, the Attacker is inflicted with a Falter Passive for 4 seconds. If the Attacker is out of striking range when this triggers, the Defender is inflicted with the Falter for 4 seconds instead."
+          },
+          {
+           "name": "Avarice",
+           "effect": "Every 15 second(s) the Defender gains a Power Gain Passive, granting 15% of Max Power over 8 second(s)."
+          },
+          {
+           "name": "Enhanced Warning",
+           "effect": "The Defender has a Special Attack 3 that deals 100% more damage. Bait their SP1 or SP2 so they never reach 3 bars."
+          },
+          {
+           "name": "Free Spirited - 2",
+           "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
           }
          ],
          "coreMechanics": "Stacks up to 5 indefinite Armor Up Buffs (10% chance per Armor Up to Auto-Block Specials, up to 75%, or 100% vs Prowess). Inflicts instant Ruptures instead of Crits and builds Sapped Charges into Power Drain; SP2 deals heavy Rupture damage through block.",
@@ -24099,12 +24491,36 @@
          ],
          "bossNodes": [
           {
-           "name": "Special 2 Focus",
-           "effect": "Attacker Special 2 deals +50% damage; other Special Attacks deal -50% damage."
+           "name": "Specialist - 2",
+           "effect": "The Attacker's Special Attack 2 deals 50% more damage, but their other Special Attacks deal 50% less damage."
           },
           {
-           "name": "Post-Special Root Timer",
-           "effect": "After each defender Special Attack, a 6s timer starts and inflicts 4s Root unless the defender is knocked down before it expires."
+           "name": "Missed Opportunity - 1",
+           "effect": "Each Dodged hit during a Special Attack grants the Attacker a stacking 20% Energy Resistance Buff for 10 seconds. The Attacker's Physical Resistance is reduced by 5% per stack of Energy Resistance Buff on them."
+          },
+          {
+           "name": "Faltering Finishers",
+           "effect": "When the Attacker performs the same Combo-Ending Attack twice in a row, the Defender is inflicted with a Falter Debuff for 2 seconds."
+          },
+          {
+           "name": "Hard Knock Life - 1",
+           "effect": "Every time the Attacker performs a successful Well Timed Block, they gain a Passive Disorient, reducing Defensive Ability Accuracy and Block Proficiency by 5% for 15 seconds."
+          },
+          {
+           "name": "Hostile Takedown (Root) - 1",
+           "effect": "When the Defender finishes a Special Attack, a 6 second timer starts if not already active, and it is removed if they are knocked down. If this timer expires naturally, the Attacker is inflicted with a Root Passive for 4 seconds."
+          },
+          {
+           "name": "Stay Awhile and Listen (Debuff) - 2",
+           "effect": "When inflicted with a Root effect, the Attacker is inflicted with a Special Lock Debuff for 3 seconds."
+          },
+          {
+           "name": "Enhanced Warning",
+           "effect": "The Defender has a Special Attack 3 that deals 100% more damage. Bait their SP1 or SP2 so they never reach 3 bars."
+          },
+          {
+           "name": "Free Spirited - 2",
+           "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
           }
          ],
          "coreMechanics": "Baton hits deal Energy Damage and inflict Shock; Widow's Insight boosts Shock and reduces Defensive Ability Accuracy; SP1 grants a 6s Passive Evade that counter-attacks with Flashbang and Sabotage. Knocking her down within 6s of each Special is required to avoid Root.",
@@ -24296,8 +24712,20 @@
          "chapterBoss": true,
          "bossNodes": [
           {
-           "name": "SP3 Power-Drain Cooldown",
-           "effect": "Reaching 3 Bars of Power starts a timer; if the Attacker does not throw a Special before it expires, all Power is drained and then regenerated back."
+           "name": "Carina's Ultimate Challenges: Fallen Child of the Glow",
+           "effect": "If Carina confronts Bahamet, she gains: • +720% Attack Rating, 70% Damage Resistance, and Immunity to Incinerate. • 25 indefinite Cleanse Buffs. • Carina’s Unblockable Buffs are replaced with Guaranteed Critical Buffs. They’re still treated as Unblockables by the rest of her abilities."
+          },
+          {
+           "name": "Bahamet Unshackled",
+           "effect": "Unshackled Bahamet gains the following: • Immunity to Decelerate, Halt, and Slow effects. • The Attacker cannot gain Undermine, Rout, or Grit effects. • Gamma Build Up timer is reduced by 2 seconds, and it is paused during Strikers. • When the Attacker activates a Special Attack, they gain an indefinite +20% Fury Passive. Repeating the same Special removes 1 Fury instead and inflicts his personal Incinerate Debuff. • Fire Blasts can occur from Phase 2 onwards and its base chance is set to 10%. When it fails to trigger, its chance increases by +5% flat. • When a Fire Blast triggers, the chance resets to 10%, and all but 3 Volatility Charges are consumed to Passively gain 30% of a Bar of Power per Charge consumed."
+          },
+          {
+           "name": "Sadistic Tendencies - 1",
+           "effect": "This Defender gains +10% Attack for each Debuff on the Attacker."
+          },
+          {
+           "name": "Power Savings",
+           "effect": "When the Attacker reaches 3 Bars of Power a 3 second timer starts. If they do not activate a Special Attack before it expires, their Power is set to zero and they generate 100% of their Max Power over 6 seconds."
           }
          ],
          "recommendedCounters": [
@@ -24419,7 +24847,7 @@
           },
           {
            "name": "Enhanced Warning",
-           "effect": "A third Special Attack has been activated and deals 100% increased damage."
+           "effect": "The Defender has a Special Attack 3 that deals 100% more damage. Bait their SP1 or SP2 so they never reach 3 bars."
           },
           {
            "name": "Free Spirited - 2",
@@ -24494,7 +24922,7 @@
           },
           {
            "name": "Enhanced Warning",
-           "effect": "A third Special Attack has been activated and deals 100% increased damage."
+           "effect": "The Defender has a Special Attack 3 that deals 100% more damage. Bait their SP1 or SP2 so they never reach 3 bars."
           },
           {
            "name": "Free Spirited - 2",
@@ -24558,7 +24986,7 @@
           },
           {
            "name": "Enhanced Warning",
-           "effect": "A third Special Attack has been activated and deals 100% increased damage."
+           "effect": "The Defender has a Special Attack 3 that deals 100% more damage. Bait their SP1 or SP2 so they never reach 3 bars."
           },
           {
            "name": "Free Spirited - 2",
@@ -24683,7 +25111,7 @@
           },
           {
            "name": "Enhanced Warning",
-           "effect": "A third Special Attack has been activated and deals 100% increased damage."
+           "effect": "The Defender has a Special Attack 3 that deals 100% more damage. Bait their SP1 or SP2 so they never reach 3 bars."
           },
           {
            "name": "Free Spirited - 2",
@@ -24746,7 +25174,7 @@
           },
           {
            "name": "Enhanced Warning",
-           "effect": "A third Special Attack has been activated and deals 100% increased damage."
+           "effect": "The Defender has a Special Attack 3 that deals 100% more damage. Bait their SP1 or SP2 so they never reach 3 bars."
           },
           {
            "name": "Free Spirited - 2",
@@ -24792,7 +25220,7 @@
           },
           {
            "name": "Enhanced Warning",
-           "effect": "A third Special Attack has been activated and deals 100% increased damage."
+           "effect": "The Defender has a Special Attack 3 that deals 100% more damage. Bait their SP1 or SP2 so they never reach 3 bars."
           },
           {
            "name": "Free Spirited - 2",
@@ -24917,7 +25345,7 @@
           },
           {
            "name": "Enhanced Warning",
-           "effect": "A third Special Attack has been activated and deals 100% increased damage."
+           "effect": "The Defender has a Special Attack 3 that deals 100% more damage. Bait their SP1 or SP2 so they never reach 3 bars."
           },
           {
            "name": "Free Spirited - 2",
@@ -24959,7 +25387,7 @@
           },
           {
            "name": "Enhanced Warning",
-           "effect": "A third Special Attack has been activated and deals 100% increased damage."
+           "effect": "The Defender has a Special Attack 3 that deals 100% more damage. Bait their SP1 or SP2 so they never reach 3 bars."
           },
           {
            "name": "Free Spirited - 2",
@@ -25009,7 +25437,7 @@
           },
           {
            "name": "Enhanced Warning",
-           "effect": "A third Special Attack has been activated and deals 100% increased damage."
+           "effect": "The Defender has a Special Attack 3 that deals 100% more damage. Bait their SP1 or SP2 so they never reach 3 bars."
           },
           {
            "name": "Free Spirited - 2",
@@ -25148,7 +25576,7 @@
           },
           {
            "name": "Enhanced Warning",
-           "effect": "A third Special Attack has been activated and deals 100% increased damage."
+           "effect": "The Defender has a Special Attack 3 that deals 100% more damage. Bait their SP1 or SP2 so they never reach 3 bars."
           },
           {
            "name": "Free Spirited - 2",
@@ -25194,7 +25622,7 @@
           },
           {
            "name": "Enhanced Warning",
-           "effect": "A third Special Attack has been activated and deals 100% increased damage."
+           "effect": "The Defender has a Special Attack 3 that deals 100% more damage. Bait their SP1 or SP2 so they never reach 3 bars."
           },
           {
            "name": "Free Spirited - 2",
@@ -25237,7 +25665,7 @@
           },
           {
            "name": "Enhanced Warning",
-           "effect": "A third Special Attack has been activated and deals 100% increased damage."
+           "effect": "The Defender has a Special Attack 3 that deals 100% more damage. Bait their SP1 or SP2 so they never reach 3 bars."
           },
           {
            "name": "Free Spirited - 2",
@@ -25380,7 +25808,7 @@
           },
           {
            "name": "Enhanced Warning",
-           "effect": "A third Special Attack has been activated and deals 100% increased damage."
+           "effect": "The Defender has a Special Attack 3 that deals 100% more damage. Bait their SP1 or SP2 so they never reach 3 bars."
           },
           {
            "name": "Free Spirited - 2",
@@ -25419,7 +25847,7 @@
           },
           {
            "name": "Enhanced Warning",
-           "effect": "A third Special Attack has been activated and deals 100% increased damage."
+           "effect": "The Defender has a Special Attack 3 that deals 100% more damage. Bait their SP1 or SP2 so they never reach 3 bars."
           },
           {
            "name": "Free Spirited - 2",
@@ -25458,7 +25886,7 @@
           },
           {
            "name": "Enhanced Warning",
-           "effect": "A third Special Attack has been activated and deals 100% increased damage."
+           "effect": "The Defender has a Special Attack 3 that deals 100% more damage. Bait their SP1 or SP2 so they never reach 3 bars."
           },
           {
            "name": "Free Spirited - 2",
@@ -25579,7 +26007,7 @@
          "bossNodes": [
           {
            "name": "PRESENTATION!",
-           "effect": "You know what makes a real foe?"
+           "effect": "The scripted final boss: the Chronoserpent fights with his full phased kit, including 20 health bars and Major and Minor Modes."
           },
           {
            "name": "Power Plateau",
