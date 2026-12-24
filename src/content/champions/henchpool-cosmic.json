@@ -15,9 +15,18 @@
     "Special 2 (Graceful Barrage): Display the agility and grace of a ballerina, with the precision and devastation of a ninja. This champion gains 3 Buff effects, chosen at random, from the same effects as Special Attack 1."
   ],
   "awakening": {
-    "summary": "Sunder Strikes - All Attacks: Planetary power allows all attacks to rip through opponents and Passively reduce their Armor Rating by 16 - 85.04% of their current Rating."
+    "summary": "Sunder Strikes - All Attacks: Planetary power allows all attacks to rip through opponents and Passively reduce their Armor Rating by 16 - 85.04% of their current Rating.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Armor reduction on all attacks."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Cosmic Henchemony (Deadpooloid) — All Champions: +4% base Attack Rating. || Incoming: Mutant Henchemony (Deadpooloid) — All Champions: +7% Special Attack Damage. | Mystic Henchemony (Deadpooloid) — All Champions: +90 Energy Resistance. | Science Henchemony (Deadpooloid) — All Champions: +90 Physical Resistance. | Skill Henchemony (Deadpooloid) — All Champions: +90 Critical Rating. | Tech Henchemony (Deadpooloid) — All Champions: +90 Armor.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Henchpool_(Cosmic)"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Henchpool_(Cosmic)",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity and no healing.",
+  "rotations": {
+    "short": "Use SP1 or SP2.",
+    "long": "Stay in the fight to stack Fury Buffs, then use SP2."
+  },
+  "defenseTips": "Nullify its Fury Buffs early."
 }

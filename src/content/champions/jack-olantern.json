@@ -21,7 +21,9 @@
     "Special 1: pushes the opponent back. Special 2: 2 Incinerates and 2 Poisons per final hit. Special 3: Precision and 12 Inflamed Passives"
   ],
   "awakening": {
-    "summary": "A Flame Imperishable gives a Bulwark Buff during the opponent's Special Attacks, and Regeneration while he suffers Energy Damaging Passives."
+    "summary": "A Flame Imperishable gives a Bulwark Buff during the opponent's Special Attacks, and Regeneration while he suffers Energy Damaging Passives.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Bulwark against Specials and Regeneration from Energy damage."
   },
   "rotations": {
     "short": "Pile on Damaging effects to get Inflamed Passives, then throw Special 2 for Incinerates and Poisons.",
@@ -31,5 +33,7 @@
   "synergyBonuses": "Outgoing: Terrors in the Night (Werewolf By Night, Morbius, Kindred) — Jack O'Lantern: Potency of the Cowardice Debuff is increased by 50%. Werewolf by Night, Kindred, Morbius: Chilling Howl, Nightmare Outbreak and Psionic Glide inflict a 15% Weakness Debuff for 15 seconds. These cannot re-trigger if active. Unique Synergy: Does not stack with duplicate synergies. | Pumpkin Spice Bombings (Green Goblin, Red Goblin) — Jack O'Lantern: Special 2 only inflicts Poison Debuffs, replacing the Incinerate Debuffs. Red Goblin: Special 2 produces an extra Carnage Bomb per Carnage Bomb hit. Green Goblin: Pumpkin Bomb effects from Special Attacks have their chance increased to 100%. This does not increase the chance of Super Bombs. Unique Synergy: Does not stack with duplicate synergies. | Candle Heads (Human Torch, Ghost Rider, Kushala) — Synergy Champions: When Immune to an Incinerate effect, gain a non-stacking +15% Bulwark Passive increasing Block Proficiency by 725 for 15 seconds. Unique Synergy: Does not stack with duplicate synergies. | Enemies - Level 3 (Spider-Man (Classic), Captain America, Moon Knight) — All Champions: +155 Critical Rating. | Nemesis - Level 3 (Punisher, Deadpool, Agent Venom) — All Champions: +6% Attack Rating.",
   "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Jack_O'Lantern",
   "bestRelic": "Green Goblin battlecast (Striker helps in every matchup) or Sentinel",
-  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-jack-o-lantern/"
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-jack-o-lantern/",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Awakened, he Regenerates while suffering Energy damage, but has no Bleed or Poison immunity."
 }

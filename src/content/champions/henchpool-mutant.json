@@ -13,9 +13,18 @@
     "Special 2 (Spinnin' Groin Punch): A fancy way to punch someone where it counts."
   ],
   "awakening": {
-    "summary": "Overrun - Special Attacks: Enhanced and empowered genetics allow Special Attacks to become Unblockable as long as the opponent is above 75 - 48.46% Health."
+    "summary": "Overrun - Special Attacks: Enhanced and empowered genetics allow Special Attacks to become Unblockable as long as the opponent is above 75 - 48.46% Health.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Unblockable Specials while the Opponent is at high Health."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Mutant Henchemony (Deadpooloid) — All Champions: +7% Special Attack Damage. || Incoming: Cosmic Henchemony (Deadpooloid) — All Champions: +4% base Attack Rating. | Mystic Henchemony (Deadpooloid) — All Champions: +90 Energy Resistance. | Science Henchemony (Deadpooloid) — All Champions: +90 Physical Resistance. | Skill Henchemony (Deadpooloid) — All Champions: +90 Critical Rating. | Tech Henchemony (Deadpooloid) — All Champions: +90 Armor.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Henchpool_(Mutant)"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Henchpool_(Mutant)",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Gains Regeneration each time it loses 20% of Max Health.",
+  "rotations": {
+    "short": "Use SP1 or SP2.",
+    "long": "Use Specials while the Opponent is at high Health, when they can be Unblockable."
+  },
+  "defenseTips": "Finish it quickly with big hits, and Heal Block its Regeneration."
 }

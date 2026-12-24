@@ -17,9 +17,19 @@
     "Special 3 (The Destroyer): 100% chance to gain 8s Fury Buff (+55.5 to 1260.9 (2★ to 6★) Attack); 100% chance to inflict Bleed Debuff dealing X Direct Damage (407 / 1080.2 / 2549.8 / 5420.8 / 9246.6) over 5.5s."
   ],
   "awakening": {
-    "summary": "Enthrall - All Attacks: Fixed 12% chance to cumulatively increase Attack by X (18.5-86.51 [2-Star] / 49.1-229.6 [3-Star] / 115.9-541.96 [4-Star] / 295.68-1232.73 [5-Star] / 504.36-2102.74 [6-Star]) for 6s with each activation."
+    "summary": "Enthrall - All Attacks: Fixed 12% chance to cumulatively increase Attack by X (18.5-86.51 [2-Star] / 49.1-229.6 [3-Star] / 115.9-541.96 [4-Star] / 295.68-1232.73 [5-Star] / 504.36-2102.74 [6-Star]) for 6s with each activation.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds a chance to stack extra Attack when Fury activates."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Yes! We Shall Guard the Galaxy Together! (Star-Lord, Gamora, Groot, Rocket Raccoon) — #Guardian Champions: +7% Attack Rating. | Enemies - Level 3 (Ronan) — All Champions: +155 Critical Rating. | Rivals - Level 3 (Gamora) — All Champions: +115 Critical Damage Rating. | Teammates - Level 3 (Agent Venom) — All Champions: +5% Perfect Block Chance. | Teammates - Level 3 (Star-Lord) — All Champions: +5% Perfect Block Chance. || Incoming: Goldie (Adam Warlock) — Synergy Champions: +115 Critical Rating. Unique Synergy: Does not stack with duplicate synergies. | Possible Futures (Doctor Strange) — Doctor Strange: +40% increased Nullify Ability Accuracy. Drax: Start each fight with an indefinite +500 Precision Buff. Synergy Champions: There is a 1 in 14,000,605 chance to also start with an indefinite +1000% Fury Buff. Unique Synergy: Does not stack with duplicate synergies. | The Deadliest Force in the Galaxy Just Got Deadlier (Gamora) — #Guardian Champions: +7% Attack Rating. | Teammates - Level 3 (Gamora) — All Champions: +5% Perfect Block Chance. | We Are Groot! (Groot) — #Guardian Champions: +7% Attack Rating. | Teammates - Level 3 (Groot) — All Champions: +5% Perfect Block Chance. | Deathless Nemesis (King Groot (Deathless)) — Synergy Champions: For each unique Synergy Champion on the team, all Champions gain +1% Attack Rating and +9 Critical Damage Rating. Unique Synergy: Does not stack with duplicate synergies. | This One Won't Let Anything Go Over Your Head! (Mantis) — Mantis: Mantis’ Sleep inflicted by charging Heavy Attack has its duration increased by 0.5 seconds flat. Drax: Drax can now Parry non-contact hits. Unique Synergy: Does not stack with duplicate synergies. | Beach Bods (Namor) — All Champions: Each member of this Synergy increases the team's Attack Rating by +8% for as long as they are alive (max 24%). Unique Synergy: Does not stack with duplicate synergies. | Nemesis - Level 3 (Nebula) — All Champions: +6% Attack Rating. | Phalanx Feud (Nova) — Nova: Increase the potency of Fury Buffs by 15%. Drax: When performing a Dash Attack, 30% chance to gain an Aptitude Buff increasing the Potency of Fury Buffs by 15% for 12 seconds. Unique Synergy: Does not stack with duplicate synergies. | Me and These Idiots are Gonna Obliterate You! (Rocket Raccoon) — #Guardian Champions: +7% Attack Rating. | Teammates - Level 3 (Rocket Raccoon) — All Champions: +5% Perfect Block Chance. | We're the Flarking Guardians of the Galaxy! (Star-Lord) — #Guardian Champions: +7% Attack Rating. | Teammates - Level 3 (Star-Lord) — All Champions: +5% Perfect Block Chance. | Enemies - Level 3 (The Champion) — All Champions: +155 Critical Rating. | Do You Even Lift? (Titania) — Synergy Champions: Increase the potency of Fury effects by 4% for each Synergy Champion present. Max: 20%.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Drax"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Drax",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No immunity or healing.",
+  "rotations": {
+    "short": "Use SP2 for Fury and a Bleed chance.",
+    "long": "Chain Specials to stack Fury Buffs; SP3 guarantees Fury and Bleed."
+  },
+  "defenseTips": "Nullify his Fury Buffs; Bleed immunity cuts the rest.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-drax/"
 }

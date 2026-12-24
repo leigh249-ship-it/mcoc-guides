@@ -22,9 +22,19 @@
     "Special 3 (Eternal Destruction): True Damage; +X Attack Rating (2★ 22.32 / 3★ 59.28 / 4★ 148.56 / 5★ 297.84 / 6★ 508.08) per unique Buff on Ikaris and per Incinerate on opponent, then consumes all but 10 Incinerates."
   ],
   "awakening": {
-    "summary": "Energy Backblast (Always Active): Whenever Opponent tries to apply an effect Ikaris is Immune to, inflicts 10s Energy Vulnerability Passive reducing Energy Resistance by X (2★ 163.83-688.22 / 3★ 178.29-748.95 / 4★ 192.74-809.67 / 5★ 182.61-899 / 6★ 195.65-963.21) (max 10 stacks)."
+    "summary": "Energy Backblast (Always Active): Whenever Opponent tries to apply an effect Ikaris is Immune to, inflicts 10s Energy Vulnerability Passive reducing Energy Resistance by X (2★ 163.83-688.22 / 3★ 178.29-748.95 / 4★ 192.74-809.67 / 5★ 182.61-899 / 6★ 195.65-963.21) (max 10 stacks).",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Energy Vulnerability when immunities block the Opponent's effects."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Lords of Energy (Cyclops (New Xavier School), Black Bolt) — Ikaris: Gains 1 bonus base stack of Incinerate on Special 1 when paired with Cyclops or Black Bolt (stacks if with both). Cyclops (New Xavier School): +25% Fury when inflicting an Armor Break Debuff for 10 seconds. Max Stack of 4. Black Bolt: Gains an Energize Buff granting +100% Combat Power Rate for 4 seconds, when a Personal Stun Debuff is applied. Unique Synergy: Does not stack with duplicate synergies. | Hard-Headed (Unstoppable Colossus, Juggernaut) — Ikaris: Gains 10% bonus duration on Incinerate Debuffs when paired with Unstoppable Colossus or Juggernaut (stacks if with both). Unstoppable Colossus: When gaining Unstoppable Buff will also trigger a 50% Fury Buff for 15 seconds. Juggernaut: While Unstoppable, gain +100% Combat Power Rate on Heavy Attacks. Unique Synergy: Does not stack with duplicate synergies. | Fateful Friends (Iron Man, Doctor Strange) — Ikaris: When a personal Incinerate expires naturally or is purified, there is a 30% chance to re-inflict it. Iron Man: Special Attack hits inflict Incinerate Debuffs dealing 100% of Attack as Energy Damage over 3 seconds. Doctor Strange: The first time Doctor Strange is struck in each fight, he gains a 5% Safeguard Buff for 10 seconds. Unique Synergy: Does not stack with duplicate synergies. || Incoming: Odyssey (Cyclops (Blue Team)) — Cyclops (Blue Team): +10% Attack Rating for each Champion Cyclops defeats in a Quest. Max: 5. Other Synergy Champions: Damaging Debuffs gain 20% increased potency. Unique Synergy: Does not stack with duplicate synergies. | Great Guys (Gladiator) — Synergy Champions: While far from the Opponent, gain an indefinite Unstoppable Buff. This Buff will not trigger while being struck by the Opponent, and is removed if either Champion re-enters striking distance. Unique Synergy: Does not stack with duplicate synergies. | Blood and Gorr (Gorr) — Gorr: The recovery reduction from Poison effects on Gorr is 50% less effective. Solo Synergy. | Eternal Partner (Sersi) — Sersi: Transmutation Buffs grant +10% Energy Resistance and reduce the Opponent’s Energy Resistance by 3%. Transmutation Buffs that exceed the maximum do not count towards this ability. Ikaris: Energize Buffs grant +5% Energy Resistance and reduce the Opponent’s Energy Resistance by 1.5%. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Ikaris"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Ikaris",
+  "suicideRating": "Neutral",
+  "suicideNotes": "Reduced Poison damage only; no Bleed immunity and no healing.",
+  "rotations": {
+    "short": "Build Energize with Light hits and Incinerate with Heavies.",
+    "long": "Stack Incinerates with SP1, double them with SP2 and cash in with SP3."
+  },
+  "defenseTips": "Use Incinerate immunity, high Energy Resistance or Nullify.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-ikaris/"
 }

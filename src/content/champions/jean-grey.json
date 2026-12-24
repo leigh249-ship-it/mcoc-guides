@@ -6,7 +6,9 @@
     "#Defensive: Utility",
     "#Hero",
     "#Psychic Shielding",
-    "#X-Men", "#X-Force", "#Size: S"
+    "#X-Men",
+    "#X-Force",
+    "#Size: S"
   ],
   "immunities": [
     "Full Immunity to Reversed Controls (Omega Level Telepathy)"
@@ -17,9 +19,19 @@
     "Ego Storm: Adds flat +100% strength to Force Field (or reactivates it at full strength), then inflicts a personal Neuroshock Passive for every 20% of Force Field's remaining strength."
   ],
   "awakening": {
-    "summary": "Limitless Potential (Always Active): While Force Field is active, Parry inflicts a 1.5s Stun Passive (Skill Champions cannot reduce its Ability Accuracy); retains 1 Uncanny Passive after SP1; personal Neuroshock Passive duration increased by +2–8.03s (+2–6.02s on 2–4★)."
+    "summary": "Limitless Potential (Always Active): While Force Field is active, Parry inflicts a 1.5s Stun Passive (Skill Champions cannot reduce its Ability Accuracy); retains 1 Uncanny Passive after SP1; personal Neuroshock Passive duration increased by +2–8.03s (+2–6.02s on 2–4★).",
+    "needed": "Nice to Have",
+    "sigLevel": "Lets the Parry Mastery Stun through her Force Field and keeps an Uncanny Passive."
   },
   "notableSynergies": [],
   "synergyBonuses": "From the Ashes… (Phoenix, Dark Phoenix: Incinerate Damage does not reduce Jean's Force Field; all Champions +10% Special Damage); Star-Crossed (Cyclops (Blue Team): Jean +2 Psionic Charges when activating Special vs Dashing Opponent; Cyclops starts with 50% Uncanny Buff); Mentor (Professor X: Jean personal Delirium +20% flat potency; Professor X Falter can trigger vs Specials while charging Heavy, +10s CD); The Fire Within (Purgatory: Jean crossing Power Bar grants 10s +750 Bulwark Passive; Purgatory starts quest with Mutant Cross-Fight Class Soul); Sisters (Storm: Jean Heavy first hit pauses personal Daunted 5s; Storm Special/Striker during Heavy pauses Prowess 10s). || Incoming: Back from the Dead (Count Nefaria) — Synergy Champions: When starting a fight at 20% or 40% Health, gain a Regeneration Buff restoring 12.5% of missing Health over 6 seconds. Unique Synergy: Does not stack with duplicate synergies. | Romance - Level 3 (Cyclops (Blue Team)) — All Champions: +5% Combat Power Rate. | …We Rise (Dark Phoenix) — Dark Phoenix: Start each fight with +2 permanent Ember Charges which cannot be removed. All Champions: +8% Health. Unique Synergy: Does not stack with duplicate synergies. | Psychotherapy (Gentle) — Gentle: All Muscle Mass pauses last 1 second longer. Jean Grey: Daunted effects lasts 25% longer. Unique Synergy: Does not stack with duplicate synergies. | Identity Crises (Madelyne Pryor) — Madelyne Pryor, Jean Grey: Force Field starting integrity/strength increased by +10%. Unique Synergy: Does not stack with duplicate synergies. | …We Are Reborn (Phoenix) — Phoenix: Light Attack 3 inflicts a personal Instant Incinerate. All Champions: Gain 5% Regeneration effect potency. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Jean_Grey"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Jean_Grey",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity; her Force Field only absorbs damage.",
+  "rotations": {
+    "short": "Use SP2 to add Daunted and burst damage.",
+    "long": "Stack Neuroshocks with SP1 and SP3, then use SP2 with a Force Field up."
+  },
+  "defenseTips": "Use high Energy Resistance or damage over time against her Force Field.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-jean-grey/"
 }

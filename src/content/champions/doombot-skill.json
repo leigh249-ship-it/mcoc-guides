@@ -16,9 +16,18 @@
     "Special 2 (Martial Mastery): Advanced martial arts algorithms allow Doombot to strike with unparalleled finesse. Each hit inflicts a Bleed Debuff dealing 106.5 Direct Damage over 6 seconds."
   ],
   "awakening": {
-    "summary": "Deftness Protocol - Always Active: The Opponent passively suffers -5 - 50% Defensive Ability Accuracy. Whenever a Debuff on Doombot ends for any reason, it gains 5 Hits in its Combo Meter."
+    "summary": "Deftness Protocol - Always Active: The Opponent passively suffers -5 - 50% Defensive Ability Accuracy. Whenever a Debuff on Doombot ends for any reason, it gains 5 Hits in its Combo Meter.",
+    "needed": "Nice to Have",
+    "sigLevel": "Cuts Defensive Ability Accuracy and gains combo when its Debuffs end."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Skilled Sin (Doombot (Cosmic), Doombot (Mutant), Doombot (Mystic), Doombot (Science), Doombot (Tech)) — All Champions: +90 Critical Rating. | Legion of Doom (Doctor Doom) — All Doombots: Start each fight with an indefinite Heavy Proficiency Passive, increasing Attack Rating by +15% during Heavy Attacks. || Incoming: Cosmic Corruption (Doombot (Cosmic)) — All Champions: +4% Attack Rating. | Mutated Malice (Doombot (Mutant)) — All Champions: +5% Special Damage. | Mystic Malevolence (Doombot (Mystic)) — All Champions: +90 Energy Resistance. | Scientific Spite (Doombot (Science)) — All Champions: +90 Physical Resistance. | Technical Tyranny (Doombot (Tech)) — All Champions: +90 Armor Rating.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Doombot_(Skill)"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Doombot_(Skill)",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity and no healing.",
+  "rotations": {
+    "short": "Use SP1 or SP2 to Bleed.",
+    "long": "Stack Bleeds with repeated Specials."
+  },
+  "defenseTips": "Bleed immunity removes its damage; avoid relying on your Defensive Ability Accuracy."
 }

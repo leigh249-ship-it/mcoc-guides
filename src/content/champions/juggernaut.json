@@ -7,7 +7,8 @@
     "#Brotherhood of Mutants",
     "#Thunderbolts",
     "#Psychic Shielding",
-    "#Cul's Worthy", "#Size: XL"
+    "#Cul's Worthy",
+    "#Size: XL"
   ],
   "immunities": [
     "Immune to Reversed Controls"
@@ -18,9 +19,19 @@
     "Avatar of Cyttorak: Activates Crimson Gem of Cyttorak if disabled and prevents it from being removed for 20 seconds; at Maximum Momentum, inflicts a 4-second Stun Debuff."
   ],
   "awakening": {
-    "summary": "Gem Acclimation (Passive): Crimson Gem of Cyttorak's Weakness Passive is reduced to 30–5% and becomes a Debuff instead; all attacks have a 1.5–3% chance per Unstoppable Buff to Nullify a Buff from the Opponent."
+    "summary": "Gem Acclimation (Passive): Crimson Gem of Cyttorak's Weakness Passive is reduced to 30–5% and becomes a Debuff instead; all attacks have a 1.5–3% chance per Unstoppable Buff to Nullify a Buff from the Opponent.",
+    "needed": "Nice to Have",
+    "sigLevel": "Softens the Gem's Weakness and adds a Nullify chance."
   },
   "notableSynergies": [],
   "synergyBonuses": "Enemies (Colossus, Unstoppable Colossus; Hulk: +155 Crit Rating); Nemesis (Doctor Strange: +5% Attack Rating). || Incoming: Fear Itself (Attuma) — Synergy Champions: +20% Attack Rating when fighting at Class Advantage, and regain the Attack Rating penalty when fighting at Disadvantage. Unique Synergy: Does not stack with duplicate synergies. | Family - Level 3 (Cassandra Nova) — All Champions: +6% Health. | Feel Cyttorak's Embrace (Colossus) — Colossus: Armor Up Buffs also grant +1% Attack Rating. Juggernaut: Start the fight with 3 of his Unstoppable Buffs active. Unique Synergy: Does not stack with duplicate synergies. | Enemies - Level 3 (Colossus) — All Champions: +155 Critical Rating. | Enemies - Level 3 (Deadpool (X-Force)) — All Champions: +155 Critical Rating. | Legion Accursed (Diablo) — Diablo: Poison effects on the opponent reduce healing effects by 50% each instead of 30%. Juggernaut: While Unstoppable, Juggernaut doubles his Armor Rating. Unique Synergy: Does not stack with duplicate synergies. | Hard-Headed (Ikaris) — Ikaris: Gains 10% bonus duration on Incinerate Debuffs when paired with Unstoppable Colossus or Juggernaut (stacks if with both). Juggernaut: While Unstoppable, gain +100% Combat Power Rate on Heavy Attacks. Unique Synergy: Does not stack with duplicate synergies. | Pyramid X (Jabari Panther) — Synergy Champions: Gain a Precision Buff during Special Attacks for each Damage over Time Debuff and Stagger Passive on the Opponent, each increasing Critical Rating by +375. Unique Synergy: Does not stack with duplicate synergies. | Thunderbolts - Level 3 (Luke Cage) — All Champions: -15% Special Damage. | Enemies - Level 3 (Magik) — All Champions: +155 Critical Rating. | My Brotherhood (Magneto) — Magneto: Knocking the opponent down has a 100% chance to inflict a 12 seconds Heal Block Debuff. [Magnet] Inflict a Heal Block Passive instead. Solo Synergy. | Friends - Level 3 (Magneto (House of X)) — All Champions: +130 Armor Rating. | Enemies - Level 3 (Nightcrawler) — All Champions: +155 Critical Rating. | Enemies - Level 3 (Thor) — All Champions: +155 Critical Rating. | Rivals - Level 3 (Unstoppable Colossus) — All Champions: +115 Critical Damage Rating. | Avatars (White Tiger) — Synergy Champions: At the start of each fight, rapidly gain 50% of a Bar of Power. If a Relic is equipped, also gain 20% Spirit Gauge. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Juggernaut"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Juggernaut",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity and no healing.",
+  "rotations": {
+    "short": "Use SP1 for Energize.",
+    "long": "Build Momentum, then use SP2 or SP3 at maximum."
+  },
+  "defenseTips": "Remove the Gem of Cyttorak's benefits and avoid Buffs that he can Nullify.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-juggernaut/"
 }

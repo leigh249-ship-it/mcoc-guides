@@ -13,9 +13,18 @@
     "Special 2 (Shuriken Jutsu): A master of ninjitsu, let fly two deadly shuriken, striking with blinding speed and precision. The final two hits each inflict a permanent Bleed Debuff, dealing Direct Damage every 0.5 seconds."
   ],
   "awakening": {
-    "summary": "Final Push - When Attacked: When death looms close, training kicks in and grants a 35 - 99.17% chance to activate a final push, Passively Regenerating all health, then becoming inflicted with Degeneration, dealing 2442 damage over 11 seconds. Only triggers once per fight."
+    "summary": "Final Push - When Attacked: When death looms close, training kicks in and grants a 35 - 99.17% chance to activate a final push, Passively Regenerating all health, then becoming inflicted with Degeneration, dealing 2442 damage over 11 seconds. Only triggers once per fight.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds a once per fight full Regeneration followed by Degeneration."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Skill Henchemony (Deadpooloid) — All Champions: +90 Critical Rating. || Incoming: Cosmic Henchemony (Deadpooloid) — All Champions: +4% base Attack Rating. | Mutant Henchemony (Deadpooloid) — All Champions: +7% Special Attack Damage. | Mystic Henchemony (Deadpooloid) — All Champions: +90 Energy Resistance. | Science Henchemony (Deadpooloid) — All Champions: +90 Physical Resistance. | Tech Henchemony (Deadpooloid) — All Champions: +90 Armor.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Henchpool_(Skill)"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Henchpool_(Skill)",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Purifies most Bleed and Poison, and awakened regains all Health once per fight.",
+  "rotations": {
+    "short": "Use SP1 or SP2.",
+    "long": "Use SP2 for its Bleeds."
+  },
+  "defenseTips": "Save damage for after its once per fight recovery."
 }

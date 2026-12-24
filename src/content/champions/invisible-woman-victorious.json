@@ -20,7 +20,15 @@
   "bestRelic": "Morbius Relic",
   "synergyBonuses": "The Victorious Four – Sue (Human Torch (Victorious), Mister Fantastic (Victorious), Thing (Victorious)) — Invisible Woman (Victorious): with all three present, an Opponent crossing a bar of Power gets a 55% Wither Debuff for 10s, and with 2 or more also a 5% Power Dissolve Debuff. Unique Synergy. | Shielded Strikes – Johnny (Human Torch (Victorious)) — Human Torch (Victorious): Invisible Woman (Victorious)'s Victory Charges also make Human Torch's personal Furies 10% stronger (only the highest rarity Invisible Woman (Victorious) counts). Unique Synergy. | Shielded Strikes – Reed (Mister Fantastic (Victorious)) — Mister Fantastic (Victorious): Invisible Woman (Victorious)'s Victory Charges also make Mister Fantastic's personal Furies 10% stronger (only the highest rarity Invisible Woman (Victorious) counts). Unique Synergy. | Shielded Strikes – Ben (Thing (Victorious)) — Thing (Victorious): Invisible Woman (Victorious)'s Victory Charges also make Thing's personal Furies 10% stronger (only the highest rarity Invisible Woman (Victorious) counts). Unique Synergy. | Guardian of Latveria (Doctor Doom) — Invisible Woman (Victorious): when the Opponent Misses, they take 50% of Attack as a burst of Physical Damage. Unique Synergy. | See Right Through You (Invisible Woman) — All Champions: Heavy Attack hits gain +20% Attack Rating.",
   "awakening": {
-    "summary": "Together, Victorious: at the start of each fight, inflict a 40% Suppression Debuff per #Victorious Four Champion on the team (max 4), each lasting 4s and expiring one at a time. Gain +195.65 Energy and Physical Resistance for each Debuff on the Opponent, up to 10."
+    "summary": "Together, Victorious: at the start of each fight, inflict a 40% Suppression Debuff per #Victorious Four Champion on the team (max 4), each lasting 4s and expiring one at a time. Gain +195.65 Energy and Physical Resistance for each Debuff on the Opponent, up to 10.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Suppression per Victorious Four teammate and Resistances per Debuff on the Opponent."
   },
-  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-the-victorious-four/"
+  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-the-victorious-four/",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity and no healing.",
+  "rotations": {
+    "short": "Charge Heavies from Invisibility to stack Trauma.",
+    "long": "Build Trauma to 20, hold it paused with Well-Timed Blocks and finish with a Special for Furious Victory."
+  }
 }

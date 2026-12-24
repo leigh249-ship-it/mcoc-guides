@@ -23,10 +23,18 @@
     "Special 3 (Enchroaching Doom): a 24s Aura that raises his stack limits by 2 and can't be replaced, with Special 3 locked while it lasts. After 4s it Stuns for 2s."
   ],
   "awakening": {
-    "summary": "Ruler of Latveria: starts each fight with the Aura active for 5s. Staggering a Power Gain Buff gives its owner a Power Gain Passive worth 125% of its Power over 10s."
+    "summary": "Ruler of Latveria: starts each fight with the Aura active for 5s. Staggering a Power Gain Buff gives its owner a Power Gain Passive worth 125% of its Power over 10s.",
+    "needed": "Nice to Have",
+    "sigLevel": "Starts fights with the Aura and turns Staggered Power Gains into Power Gains for their owner."
   },
   "defenseTips": "His Aura is removed by a Critical Light or Medium hit. Its Auto-Block chance is fixed, so Ability Accuracy reduction won't stop it, but the Severe Stagger and Wither can be affected (Tranquilize works). Don't rely on Poison or Shock.",
   "bestRelic": "Spider-Man 2099 battlecast",
   "synergyBonuses": "I AM DOOM (Self) — Doctor Doom: +200 Physical and Energy Resistance for each Knocked Out team member. Requires 3★ or higher. Solo Synergy. | No One Rivals Doom (Doctor Doom, Iron Man (Infamous)) — Synergy Champions: non-Stun effects from Heavy Attacks last 50% longer. Requires 4★ or higher. Unique Synergy. | Accursed Quartet (Mister Fantastic, Invisible Woman, Human Torch, Thing) — Doctor Doom: +3% Attack Rating per #Fantastic Four Champion on the team. Mister Fantastic: Staggering a Buff inflicts a 20% Poison for 10s. Invisible Woman: +300 Physical Resistance while Invisible. Human Torch: against Mystic Champions, Temperature can't fall below 10 while the Opponent is Incinerated. Thing: Rock Stacks grant Critical Rating instead of Resistances. Requires 5★ or higher. Unique Synergy. | Beneath the Mask (Iron Man (Infinity War)) — Synergy Champions: +200 Armor Rating. Requires 3★ or higher. | Enemies (Professor X, Thor, Shuri, Loki, Winter Soldier) — All Champions: +155 Critical Rating.",
-  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-doctor-doom-doomsday/"
+  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-doctor-doom-doomsday/",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Poison immune, so Liquid Courage is free; no Bleed immunity.",
+  "rotations": {
+    "short": "Use SP1 to stack Withers and Power Gains, then SP2.",
+    "long": "Open with SP3 for the long Aura of Latveria, then SP1 and SP2 so lost Power hurts the Opponent."
+  }
 }

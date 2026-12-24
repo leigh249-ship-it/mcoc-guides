@@ -9,7 +9,9 @@
     "#Canadian",
     "#Alpha Flight"
   ],
-  "immunities": ["While an Armor Up is active: gains Bleed Resistance (Signature Ability)"],
+  "immunities": [
+    "While an Armor Up is active: gains Bleed Resistance (Signature Ability)"
+  ],
   "utility": [
     "Cannot land natural Critical Hits, instead inflicting an instant Shock dealing Energy Damage scaling with Critical Damage Rating; can trigger Parry against non-contact attacks; inflicts a Shock Debuff if all his Abilities stay below 100% for 3+ seconds.",
     "Starts with an indefinite +X Armor (2★ 1700 / 3★ 1850 / 4★ 2000 / 5★ 2100 / 6★ 2250 / 7★ 2750) Up Buff (returns after 14 seconds if removed); while he has Armor Up, Well-Timed Blocks against Special Attacks grant 100% Perfect Block Chance over 0.5 seconds and 10% of a bar of Power per Perfect Block.",
@@ -20,7 +22,9 @@
     "Special 3 (Striking Oil) grants 6 indefinite Force Field Charges on activation and inflicts a 20-second Shock Debuff dealing X Energy Damage (2★ 259.5 / 3★ 687 / 4★ 1722 / 5★ 3451.5 / 6★ 5890.5 / 7★ 14959.5)."
   ],
   "awakening": {
-    "summary": "Weapon Alpha passively grants Block Proficiency, Energy Resistance, Bleed Resistance and Critical Damage Resistance while Guardian has an Armor Up effect."
+    "summary": "Weapon Alpha passively grants Block Proficiency, Energy Resistance, Bleed Resistance and Critical Damage Resistance while Guardian has an Armor Up effect.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Bleed, Energy and Critical Damage Resistance while Armor Up is active."
   },
   "rotations": {
     "short": "Use Special 1 to quickly gain 3 Force Field Charges (and Taunt the opponent), optionally throw a Heavy Attack first for an extra Armor Up Buff so your defensive Armor Up remains active, then fire Special 2 for burst damage.",
@@ -29,5 +33,8 @@
   "defenseTips": "While Guardian has an Armor Up Buff, his Force Field Charges give up to a 75% chance to Auto-Block an entire Special Attack as a Well-Timed Block, and his Signature Ability adds high Bleed, Energy, and Critical Damage Resistance. The wiki lists Armor Break and Nullify (to remove his Armor Up for 14 seconds) plus True Strike and Unblockable Specials as his main weaknesses.",
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: True Northern Defense (Guardian) — All Champions except Guardian: +1250 Block Proficiency. Unique Synergy: Does not stack with duplicate synergies. | On Guard for Thee (Wolverine, Sabretooth, Squirrel Girl, Deadpool) — All Champions except Guardian: The first 3 blocks have a 100% chance to be Perfect Blocks. Unique Synergy: Does not stack with duplicate synergies. | Alpha Flight (Sasquatch) — Guardian: Well-Timed Blocks inflict a Shock Debuff, dealing 50% of Attack Rating as Energy Damage over 2 second(s). Solo Synergy. | Excavators (Mole Man) — Guardian: Each time Guardian has 0 Force Field Charges and gains a Charge, gain 1 additional Charge(s). Mole Man: When blocking a hit to gain Unstoppable, do not consume a Monster Mass. Unique Synergy: Does not stack with duplicate synergies. | Friends - Level 3 (Wolverine, Storm, Colossus, Nightcrawler) — All Champions: +130 Armor Rating. | Teammates - Level 3 (Spider-Man (Classic), Red Hulk) — All Champions: +5% Perfect Block Chance. || Incoming: Teammates - Level 3 (Beta Ray Bill) — All Champions: +5% Perfect Block Chance. | Redemption (Magneto (House of X)) — Guardian: Gain Force Field charges 3.5 seconds faster. Magneto (House of X): Defeating #Villain Champions grants 1 Persistent Charge. +10% Attack while fighting #Villains. Unique Synergy: Does not stack with duplicate synergies. | Shock Recursion (Nebula) — Nebula: Gaining an Amp Charge Pauses all Shock Debuffs on the opponent for 0.2 seconds. Solo Synergy. | True North (Northstar) — Northstar: While Speed Burst is ready to be activated, Northstar’s Combat Power Rate is increased by 15%. Guardian: A Perfect Block briefly pauses any Force Field charges. Unique Synergy: Does not stack with duplicate synergies. | Fortify Enhancement (War Machine) — War Machine: +25% Block Proficiency while Blocking Special Attacks. Guardian: +25% Armor Up Duration, Potency and Ability Accuracy. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Guardian"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Guardian",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Awakened, he resists Bleed while Armor Up holds, so Double Edge is manageable.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-guardian/"
 }

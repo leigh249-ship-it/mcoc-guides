@@ -17,9 +17,19 @@
     "Special 3 (Watch This!): 100% chance to inflict Armor Break Debuff removing 1 Armor Up Buff and reducing Armor Rating by X (5100 / 5550 / 6000 / 6300 / 6750 / 8250) for 16s. On expiry, 100% chance to consume 1 Bleed to reapply."
   ],
   "awakening": {
-    "summary": "Plot Armor - Passive: Prevents losing more than X% of current health per hit from Special Attacks (90 - 65.03% [2-4 Star] / 82.23 - 51.94% [5-7 Star]). Also reduces opponent's Defensive Ability Accuracy based on current combo count."
+    "summary": "Plot Armor - Passive: Prevents losing more than X% of current health per hit from Special Attacks (90 - 65.03% [2-4 Star] / 82.23 - 51.94% [5-7 Star]). Also reduces opponent's Defensive Ability Accuracy based on current combo count.",
+    "needed": "Nice to Have",
+    "sigLevel": "Caps Special Attack damage per hit and cuts Defensive Ability Accuracy with combo."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Friends - Level 3 (Howard the Duck) — All Champions: +130 Armor Rating. | Teammates - Level 3 (Spider-Man (Miles Morales)) — All Champions: +5% Perfect Block Chance. | Idol - Level 3 (Deadpool (X-Force), Deadpool) — All Champions: +4% Health & Attack Rating. | Enemies - Level 3 (Thor (Jane Foster)) — All Champions: +155 Critical Rating. || Incoming: Team Deadpool Awesome-Force (Goldpool) — Deadpool Champions: -20% Bleed Damage. | We Ain’t No Punchline (Howard the Duck) — Howard the Duck: Critical Hits Pause all personal Debuffs for 0.5 seconds. Other Synergy Champions: +20% Taunt, Incinerate & Bleed Debuff duration. Unique Synergy: Does not stack with duplicate synergies. | Get Out Of My Dimension! (Isophyne) — Isophyne: Activating Special 1 at 3 Bars of Power inflicts 3 Energy Vulnerabilities. Gwenpool: Whenever a personal effect is refreshed via Bleed consumption, gain an indefinite +15% Fury Passive. Max: 5. Unique Synergy: Does not stack with duplicate synergies. | Chair Larceny (M.O.D.O.K.) — M.O.D.O.K.: Flux is paused while at max for an additional 2 seconds. Gwenpool: +10% Bleed duration. Unique Synergy: Does not stack with duplicate synergies. | Get in the Pool (Masacre) — Masacre: Ignited’s Duration increases by 25%. Gwenpool: Incinerate Debuffs have their Durations increased by 25%. Unique Synergy: Does not stack with duplicate synergies. | Fourth Wall Crawler (Spider-Ham) — Spider-Ham: Porker Popper duration is increased by 20%. Gwenpool: Gain Vigilance while the Opponent is Bleeding, making attacks unable to Miss. Unique Synergy: Does not stack with duplicate synergies. | Go For Champions! (Viv Vision) — Synergy Champions: +5% Attack Rating for each unique Synergy Champion on the team. Viv Vision: Once per Quest, after expending her Pre-Fight, Viv can gain an additional use by winning a fight. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Gwenpool"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Gwenpool",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No immunity or healing; awakened, she only limits damage from Specials.",
+  "rotations": {
+    "short": "Land Bleeds, then use a Heavy to make a long one.",
+    "long": "Keep a long Bleed up and use SP1, SP2 and SP3 around it for their expiry effects."
+  },
+  "defenseTips": "Bleed immunity or Purify removes most of her kit.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-gwenpool/"
 }

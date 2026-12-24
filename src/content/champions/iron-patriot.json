@@ -18,9 +18,19 @@
     "Special 3 (Air Strike): 100% chance for 4.75s Stun."
   ],
   "awakening": {
-    "summary": "Arc Overload (Passive) - Below 15% Health, gains Regeneration (2517.66-6717.19 / 5609-14016.61 / 9570.8-23916.95), 50% Power Gain, and Armor Up (+525-2098.24 / 562.5-2248.11); afterward suit burns out, losing base Armor and Armor Up/Armor Break/Stun triggers."
+    "summary": "Arc Overload (Passive) - Below 15% Health, gains Regeneration (2517.66-6717.19 / 5609-14016.61 / 9570.8-23916.95), 50% Power Gain, and Armor Up (+525-2098.24 / 562.5-2248.11); afterward suit burns out, losing base Armor and Armor Up/Armor Break/Stun triggers.",
+    "needed": "Required",
+    "sigLevel": "Arc Overload is his only sustain and Power Gain."
   },
   "notableSynergies": [],
   "synergyBonuses": "Enemies (Spider-Man (Classic): +155 Crit Rating); Friends (Iron Man: +130 Armor Rating); Rivals (Captain America: +115 Crit Damage Rating). || Incoming: Enemies - Level 3 (Beast) — All Champions: +155 Critical Rating. | Dark Avengers - Level 3 (Bullseye) — All Champions: +5% Perfect Block Chance. | Split Personality (Green Goblin) — Green Goblin: Super Bomb Ability Accuracy +20%. Iron Patriot: Arc Overload Potency +20%. Unique Synergy: Does not stack with duplicate synergies. | The Iron Mantle (Iron Man (Infamous)) — All Champions: Increase the potency of the team’s Armor Up effects by 10% for each Synergy Champion present. Unique Synergy: Does not stack with duplicate synergies. | A.I. Upgrade (Iron Man (Infinity War)) — All Champions: Recover from Armor Break up to 10% faster. | Compound Madness (Kindred) — Kindred: When Nightmare Outbreak activates, gain an Unstoppable Buff for 7 seconds. Iron Patriot: 30% chance when gaining an Armor Up Buff to inflict a 10% Physical Vulnerability Debuff for 12 seconds. Max stacks: 3. Unique Synergy: Does not stack with duplicate synergies. | Thunderbolts - Level 3 (Luke Cage) — All Champions: -15% Special Damage. | Enemies - Level 3 (Moon Knight) — All Champions: +155 Critical Rating. | Enemies - Level 3 (Quake) — All Champions: +155 Critical Rating. | Osborn to be Wild (Red Goblin) — Red Goblin: While Frenzy is active, Fury and Energize Buffs have 15% increased Potency. Iron Patriot: Arc Overload grants a Fury Buff increasing Attack Rating by 300% for 30 seconds, no longer burns out Iron Patriot’s Suit, and can be reactivated after a 60 second cooldown. Unique Synergy: Does not stack with duplicate synergies. | Dark Illuminati (Red Skull) — All Villains: +20% Armor. Unique Synergy: Does not stack with duplicate synergies. | Sinister Substitutes (Sandman) — Synergy Champions: When fighting #Heroes, Combat Power Rate is increased by 10%. Unique Synergy: Does not stack with duplicate synergies. | Enemies - Level 2 (Spider-Man (Miles Morales)) — All Champions: +115 Critical Rating. | This Ain’t MAX, Pal!! (Spider-Punk) — Spider-Punk: Personal Rupture Debuffs expire 10% slower. This becomes 20% slower against #Symbiotes. Iron Patriot: Personal Armor Break Debuffs have their Ability Accuracy increased by a flat amount to a total of 100%. Unique Synergy: Does not stack with duplicate synergies. | Teammates - Level 3 (The Hood) — All Champions: +5% Perfect Block Chance.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Iron_Patriot"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Iron_Patriot",
+  "suicideRating": "Neutral",
+  "suicideNotes": "Arc Overload only heals once below 15% Health.",
+  "rotations": {
+    "short": "Use SP2 to Armor Break and Stun.",
+    "long": "Spend SP1 and SP2 early, then let Arc Overload heal at low Health."
+  },
+  "defenseTips": "Use Concussion, and outlast his suit after Arc Overload burns it out.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-iron-patriot/"
 }

@@ -23,9 +23,19 @@
     "Special 3 (Epic Experimentation): Once per fight; grants +X Attack (2★ 84.5 / 3★ 238 / 4★ 563 / 5★ 1160.5 / 6★ 1979.5 / 7★ 5027) and bonus effects per Alchemical Ingredient (Grain of Uru pauses Philosopher's Mix 10s; each Vial of Might guarantees 2 Poison Debuffs)."
   ],
   "awakening": {
-    "summary": "Toxic Experimentation (Always Active): While Poisoned, takes 15–30% (10–25% on 2–4★) reduced damage from all sources; while Opponent is Poisoned, gains +13.52 to 2513.53 (2★ to 7★, rising with Signature Level) Attack Rating."
+    "summary": "Toxic Experimentation (Always Active): While Poisoned, takes 15–30% (10–25% on 2–4★) reduced damage from all sources; while Opponent is Poisoned, gains +13.52 to 2513.53 (2★ to 7★, rising with Signature Level) Attack Rating.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds damage reduction while Poisoned and Attack while the Opponent is Poisoned."
   },
   "notableSynergies": [],
   "synergyBonuses": "Unending Ambition (Loki, Red Skull, Kingpin: Diablo personal Poisons become Passive & +10% potency; Loki +35% Curse duration; Red Skull +10% Shock potency; Kingpin +1 Rage when Opponent Nullifies); Madcap Experimentalists (Doctor Octopus, Green Goblin, M.O.D.O.K.: Diablo Specials 70% Stun 1.5s/level; Green Goblin +1.5% Attack/charge; Doc Ock +35% Heal Block duration; M.O.D.O.K. +20% Debuff duration); Twisted Arcanists (Symbiote Supreme, Dormammu, Mangog: Diablo pauses Philosopher's Mix during Specials; Symbiote Supreme +1% Attack/Stagger; Dormammu +40 Dark Energy after Imbued; Mangog +10% Attack while Enraged); Legion Accursed (Mephisto, Juggernaut, Kraven: Diablo Poisons reduce healing by 50%; Mephisto +50% Power Bar on Poison; Juggernaut 2x Armor while Unstoppable; Kraven Traps +40% Direct Damage); Rivals (Annihilus, Doctor Doom, Mole Man, Psycho-Man: +115 Crit Damage Rating); Nemesis (Thing, Human Torch, Invisible Woman, Mister Fantastic: +6% Attack Rating). || Incoming: Fantastic Rage (Doctor Doom) — Doctor Doom: Heavy Attacks are 100% Critical Hit while the Opponent is suffering from a Stagger effect. Solo Synergy. | Full Metal (Dragon Man) — Dragon Man: Dragon Man’s Special 3 generates an additional stack of Power Charge. Diablo: Philosopher's Mix gains +20% duration. Additionally, Vials of Might grant +10% Special Damage. Unique Synergy: Does not stack with duplicate synergies. | Nerve Toxin Arrows (Hawkeye) — Hawkeye: Arrow strikes Pause all Slow Debuffs on the opponent for 6 seconds per level of Special Attack. Other Synergy Champions: +7% Attack Rating. Unique Synergy: Does not stack with duplicate synergies. | Fantastic Fiends (Mole Man) — Mole Man: While Frenzied, Mole Man’s attacks lower Defensive Ability Accuracy by 50% fighting against the #Fantastic Four. Diablo: 20% chance to Purify a Debuff. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Diablo"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Diablo",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Immune to incoming Poison damage, so Liquid Courage is free, and he heals after Specials.",
+  "rotations": {
+    "short": "Launch a Special to brew your Ingredients, then Poison with Heavies.",
+    "long": "Stack Poisons to 20 and reapply them with SP2; use SP3 once for the Ingredient bonuses."
+  },
+  "defenseTips": "Poison immunity and high Energy Resistance shut down most of his damage.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-diablo/"
 }

@@ -28,11 +28,20 @@
     "Special 3 (It's Aliiiive!): Gains 15% missing Health as Adrenaline and Passively Stuns Opponent 3s; for 10s, Light and Medium Attacks inflict 1 SP2 Incinerate."
   ],
   "awakening": {
-    "summary": "Undead and Hating It - Always Active: Activating a Special grants 5 - 10s Undying Passive (if it prevents KO, gains 20s Rage Debuff); gains +89.47 - 687.5 Critical Rating per non-Damaging Debuff on self (max 10); gains +300 - 2250 Energy Penetration vs Incinerated Opponents (2x vs Science)."
+    "summary": "Undead and Hating It - Always Active: Activating a Special grants 5 - 10s Undying Passive (if it prevents KO, gains 20s Rage Debuff); gains +89.47 - 687.5 Critical Rating per non-Damaging Debuff on self (max 10); gains +300 - 2250 Energy Penetration vs Incinerated Opponents (2x vs Science).",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Undying on Specials and Critical Rating from non-damaging Debuffs."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Bloodgem Corruption (Elsa Bloodstone) — Elsa Bloodstone: During Elsa’s Heavy or Special Attacks while not Reloading Hellfire Rounds, double tapping Block swaps their effects between Incinerates and Coldsnaps. Franken-Castle: While not Unstoppable, Frank gains +115 Critical Damage Rating for each of his Berserk Passives. Unique Synergy: Does not stack with duplicate synergies. | Stapled Together Mess (Venompool) — Venompool: Venompool’s Illogical DNA abilities now work against all non-Mystic and non-Superior Champions. Franken-Castle: Gaining Frank’s Rage Debuff now also grants 2 hits to his Combo Meter. Unique Synergy: Does not stack with duplicate synergies. | What Real Monsters Are! (Morbius, Werewolf By Night) — #Legion of Monsters Champions: At the start of each fight, gain an indefinite 20% Fervor Passive. Unique Synergy: Does not stack with duplicate synergies. | Pull The Lever! (Mole Man) — Synergy Champions: 10% increased Shock and Incinerate Debuff duration. Unique Synergy: Does not stack with duplicate synergies. | Castles And Gallows (Family) - Level 3 (Punisher, Punisher 2099, Cosmic Ghost Rider) — All Champions: +6% Health. | Mongrels (Enemies) - Level 3 (Wolverine, Wolverine (X-23), Old Man Logan, Wolverine (Weapon X)) — All Champions: +155 Critical Rating. || Incoming: Horrible Cursed Night (Dracula) — Franken-Castle: +10% Attack Rating. Dracula: Gain the bonuses of other present Synergy Champions. Unique Synergy: Does not stack with duplicate synergies. | A Good Lie (Punisher) — Punisher: Heavy Attack inflicts a non-stacking Incinerate Debuff dealing 120% of Attack as Energy Damage over 15 seconds. Franken-Castle: Once per fight when Franken-Castle drops to 1% Health, he gains an Indestructible Passive and deals Guaranteed Critical Hits for 5 seconds. Unique Synergy: Does not stack with duplicate synergies.",
   "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Franken-Castle",
   "bestRelic": "Winter Soldier battlecast or a Bullseye statcast",
-  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-franken-castle/"
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-franken-castle/",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Poison immune, so Liquid Courage is free, and Willpower is built in.",
+  "rotations": {
+    "short": "Dodge back and run in for Unstoppable, then use SP2 to Incinerate.",
+    "long": "Build combo for Berserk, stack Incinerates with Heavies and SP2, then cash in SP1."
+  },
+  "defenseTips": "Counter Unstoppable, and finish him after his Undying ends."
 }

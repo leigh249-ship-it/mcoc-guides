@@ -18,7 +18,9 @@
     "Special 3 (Microsurgery Paralysis): Grants no Power to opponent. Steals 100% of opponent's Power and gains 5s Power Gain Buff for 40% of Power stolen."
   ],
   "awakening": {
-    "summary": "Deteriorating Mind - Always Active: When opponent Misses, inflicts 1s Degeneration Passive (12.46-62.3 [2-Star] / 35.07-175.35 [3-Star] / 87.71-438.55 [4-Star] / 421.21-1004.81 [5-Star] / 718.5-1714.02 [6-Star] / 1721.38-4106.45 [7-Star]). While opponent has Falter, reduces Auto-Block Ability Accuracy by 100% and grants X% Ability Power Rate (9-35% [2-4 Star] / 9.76-40% [5-7 Star])."
+    "summary": "Deteriorating Mind - Always Active: When opponent Misses, inflicts 1s Degeneration Passive (12.46-62.3 [2-Star] / 35.07-175.35 [3-Star] / 87.71-438.55 [4-Star] / 421.21-1004.81 [5-Star] / 718.5-1714.02 [6-Star] / 1721.38-4106.45 [7-Star]). While opponent has Falter, reduces Auto-Block Ability Accuracy by 100% and grants X% Ability Power Rate (9-35% [2-4 Star] / 9.76-40% [5-7 Star]).",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Degeneration when the Opponent Misses, and Auto-Block shutdown under Falter."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Lieutenants of The Black Order (Corvus Glaive, Proxima Midnight, Cull Obsidian) — All Members of Thanos Army: When the fight starts, gain a True Damage Buff allowing Attacks to bypass Armor and Resistances for 30 seconds. Unique Synergy: Does not stack with duplicate synergies. | Cull of The Maw (Cull Obsidian) — Ebony Maw: Charging a Heavy Attack for 0.5 seconds grants the Opponent an indefinite Fury Buff, increasing their Attack Rating by 0%. Cull Obsidian: When 1 or more Thanos' Favor Buffs expire, gain a Fury Buff granting 10% Attack for 10 seconds. Fury Buffs gained in this way will not stack. Unique Synergy: Does not stack with duplicate synergies. | Enemies - Level 3 (Iron Man (Infinity War), Doctor Strange, Hulk (Ragnarok), Spider-Man (Classic)) — All Champions: +155 Critical Rating. | Enemies - Level 3 (Thor (Ragnarok), Heimdall, Loki) — All Champions: +155 Critical Rating. || Incoming: The High Ground (Air-Walker) — Air-Walker: Heavy Charging increases Ability Power Rate by an additional 150%, reduced by 50% for each Persistent Power Cosmic Air-Walker has. Ebony Maw: Start the fight Focused and Persuade the Opponent 15% quicker. Unique Synergy: Does not stack with duplicate synergies. | Display of Strength (Cull Obsidian) — Cull Obsidian: New Mission - Show Your Might: Knockout a Champion while the Rout Buff is active. This mission can only be completed once each Quest. Solo Synergy. | Nemesis - Level 3 (Falcon) — All Champions: +9% Attack Rating. | Enemies - Level 3 (Hulkbuster) — All Champions: +155 Critical Rating. | Unphased (Invisible Woman) — Synergy Champions: When the Opponent Misses, generate 10% of a Bar of Power. Unique Synergy: Does not stack with duplicate synergies. | Miss Me? (Stryfe) — Stryfe: Once per fight after being struck by a Basic Attack the Opponent is inflicted with a Passive Falter for 3 seconds giving them a 100% chance to Miss. Ebony Maw: +15% Attack Rating while the Opponent is suffering from a Falter Debuff. Unique Synergy: Does not stack with duplicate synergies.",
@@ -29,5 +31,7 @@
   },
   "defenseTips": "Only his first Light and his Heavy make contact, so he is hard to Parry. Knock him down with a Heavy or Special 3 to break his Focus. Class advantage lets guaranteed Critical Hits connect.",
   "bestRelic": "Ghost Rider battlecast",
-  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-ebony-maw/"
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-ebony-maw/",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity and no healing."
 }

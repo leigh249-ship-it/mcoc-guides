@@ -22,10 +22,18 @@
     "Special 3 (Bomb Voyage): a 3s Stun, a non-stacking 23562 Incinerate Passive for 20s and +8 Maniacal Charges."
   ],
   "awakening": {
-    "summary": "Goblin Knight: starts each fight with 3 Maniacal Charges. Lunatic Laugh also makes his Steadfast and non-Damaging Debuffs expire 50% slower, and his Energy Vulnerability gains 15% flat potency."
+    "summary": "Goblin Knight: starts each fight with 3 Maniacal Charges. Lunatic Laugh also makes his Steadfast and non-Damaging Debuffs expire 50% slower, and his Energy Vulnerability gains 15% flat potency.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds starting Maniacal Charges and slower expiry of the Opponent's effects under Lunatic Laugh."
   },
   "defenseTips": "His repeated Light and Medium hits Incinerate you, so don't Block long chains carelessly. A held Heavy is his Lunatic Laugh, which makes those Incinerates burn much faster. Don't rely on Poison.",
   "bestRelic": "Sentinel Relic",
   "synergyBonuses": "My Own Twist (Green Goblin) — Hobgoblin: activating a Striker refreshes his Incinerates. Green Goblin: starts each fight with 50% Spirit and gains 20% when a Striker leaves. Requires 6★ or higher. Unique Synergy. | Laughter Amongst The Stars (Red Goblin) — Hobgoblin: starts each fight with half a bar of Power. Red Goblin: inflicts a Carnage Bomb Incinerate when a Miss, Auto-Block or Evade fails to trigger (3s cooldown). Requires 5★ or higher. Unique Synergy. | Working Overtime (Kingpin) — Hobgoblin: the final hit of Special 2 inflicts Root for 3s. Kingpin: with no Overpower active, his next Overpower Buff lasts 20% longer. | Spidey Enemies (Spider-Man (Classic)) — Hobgoblin and #Spider-Verse Heroes: +155 Critical Rating. | Rivals (Jack O'Lantern, Vulture, Doctor Octopus, Lizard, Silver Sable) — All Champions: +115 Critical Damage Rating.",
-  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-hobgoblin/"
+  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-hobgoblin/",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Poison immune, so Liquid Courage is free.",
+  "rotations": {
+    "short": "Charge a Heavy for Lunatic Laugh, then cancel into SP2.",
+    "long": "Build Charges to 16 or more for Unblockable Specials, Laugh, then SP2."
+  }
 }

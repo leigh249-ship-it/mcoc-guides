@@ -22,7 +22,9 @@
     "Special 3 (Domination of the Founders): Inflicts a 23s Corrosion (16448 Physical Damage at 6★), paused during Specials, max 6 stacks."
   ],
   "awakening": {
-    "summary": "The Ascendant Empress - Always Active: Synthect Passives can trigger when attacking at 30% potency (not from Nullify, Stagger or Fateseal). When Auto-Blocked, triggers the Synthect Trap under the opponent for 3s and each Synthect Passive."
+    "summary": "The Ascendant Empress - Always Active: Synthect Passives can trigger when attacking at 30% potency (not from Nullify, Stagger or Fateseal). When Auto-Blocked, triggers the Synthect Trap under the opponent for 3s and each Synthect Passive.",
+    "needed": "Nice to Have",
+    "sigLevel": "Lets Synthect Passives trigger on attack and adds a Trap on Auto-Block."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Combined Genius of the Founders (Isophyne, Lumatrix, Solvarch) — Imperiosa: Start each fight with 90% of Max Power. Solo Synergy. | Hive Minds Think Alike (Ant-Man (Future), Ant-Man, Knull, Shathra) — Imperiosa, Ant-Man (Future): At the start of each fight, inflict a 60% Infuriate Passive for 6 seconds. Ant-Man: When Ant-Man is Immune to one or more Damaging effects, he gains 1 Pym Particle. Knull: Armor Break Debuff duration increased by 50%. Shathra: Start each fight with 30 Astral Wasps on the Opponent. Unique Synergy: Does not stack with duplicate synergies. | Many-Armed Menaces (Doctor Octopus, Spiral) — Imperiosa: Gain personal Special Lock Immunity after Dodging a Basic Attack. Doctor Octopus: Increase personal burst damage potency by 15%. Spiral: Increase the Resistance gained from Fervor by 300%. Unique Synergy: Does not stack with duplicate synergies. | Cosmic Forces of The Contest (King Groot, King Groot (Deathless), Venompool, Venom the Duck, Galan) — Imperiosa: Synthect Pierce potency increased by 20%. King Groot, King Groot (Deathless): Pause Furies during Groot’s Specials. Venompool: Inflict a 50% Infuriate Passive while Venompool is outside striking distance and has 2 or more Bars of Power. Venom the Duck: +500 Armor Penetration while the Opponent has Toxic Armor. Galan: Special Attack 3 grants +100 Planetary Mass. Unique Synergy: Does not stack with duplicate synergies. || Incoming: The Founder’s Military Might (Isophyne) — Isophyne: At the start of each fight, Isophyne's Opponent is inflicted with their personal Degeneration Passive, lasting for half of its base duration. Solo Synergy. | The Virtue of Duty (Lumatrix) — Lumatrix: While Invisible, Lumatrix’s fourth Light Attack grants them their personal Unblockable Passive for 2 seconds. Solo Synergy. | Hunger for the Stars (Solvarch) — Solvarch: Build an additional 5 Core Charge for each full Bar of Power remaining when activating a Special Attack. Solo Synergy. | Enemies - Level 3 (Star-Lord (Stellar-Forged)) — All Champions: +155 Critical Rating.",
@@ -32,5 +34,7 @@
     "long": "Keep a Special 1 ready to refresh Corrosion while building to the next Special 3 so stacks pile up. Special 2 gives control and hits through Block while draining you toward the Power Gain."
   },
   "defenseTips": "Back off as they near full Power so the bar drains, but not so long that they drop below 2 bars and gain Fury. When defending, a Synthect Buff that fails or is removed comes back as a Passive.",
-  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-imperiosa/"
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-imperiosa/",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Bleed immune, so Double Edge is free, and they can use Willpower fully."
 }

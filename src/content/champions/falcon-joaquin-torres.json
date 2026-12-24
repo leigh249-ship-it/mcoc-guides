@@ -20,11 +20,20 @@
     "Special 3 (Take to the Skies): Gain 5 Velocity Charges. Inflict 2% Special Weakness Debuff for 20s (while active, Trauma Debuffs also grant Velocity Charges)."
   ],
   "awakening": {
-    "summary": "Enhanced Hybrid Physiology - Always Active: Increases Bulwark Passive potency by X% (10 - 40.02% [2-4 Star] / 10 - 50% [5-7 Star]). Deals X Physical Damage (18.21-72.84 [2-Star] to 1051.08-5254.63 [7-Star]) when Opponent's Unstoppable or Evade fails due to AAR (1s CD). Physical Vulnerability Debuff pauses during all Specials; inflicts 12s Slow Debuff after fight start."
+    "summary": "Enhanced Hybrid Physiology - Always Active: Increases Bulwark Passive potency by X% (10 - 40.02% [2-4 Star] / 10 - 50% [5-7 Star]). Deals X Physical Damage (18.21-72.84 [2-Star] to 1051.08-5254.63 [7-Star]) when Opponent's Unstoppable or Evade fails due to AAR (1s CD). Physical Vulnerability Debuff pauses during all Specials; inflicts 12s Slow Debuff after fight start.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Bulwark potency and damage when your Unstoppable or Evade fails."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: There goes my hero! (Captain America (Sam Wilson), Falcon) — Falcon (Joaquín Torres): For each Velocity Charge gained throughout the fight, gain +1% Attack Rating and +50 Block Proficiency. Max: 50 Velocity Charges. Captain America (Sam Wilson), Falcon: Reduce Recon Scan’s cooldown by 25%. Unique Synergy: Does not stack with duplicate synergies. | Who The Hell Are You? (Sauron, Morbius) — Falcon (Joaquín Torres): Dash Attacks pause personal Debilitate Debuffs for 4 seconds. Sauron: Personal bursts of Physical Damage gain 25% increased potency. Morbius: Psionic Glide’s Medium Attack inflicts 2 additional Bleed Debuffs. Unique Synergy: Does not stack with duplicate synergies. | Squawkman (Patriot) — Falcon (Joaquín Torres): When Falcon’s Signature Ability burst activates, gain 1 Velocity Charge. Cooldown: 3 seconds. Patriot: When a Miss effect is prevented, deal 20% of Attack as a burst of Physical Damage. Cooldown: 1 second. Unique Synergy: Does not stack with duplicate synergies. | Birdman (Vulture) — Falcon (Joaquín Torres), Vulture: Knocking down the Opponent deals 150% of Base Attack as a burst of Physical Damage. Unique Synergy: Does not stack with duplicate synergies. | Friends - Level 3 (Spider-Man (Miles Morales), Black Widow, Viv Vision) — All Champions: +130 Armor Rating. || Incoming: Heavy Lies the Mantle (Black Tarantula) — Black Tarantula, Falcon (Joaquín Torres): Personal Furies gain 25% increased duration. Unique Synergy: Does not stack with duplicate synergies. | Vampyrsk, the Vampire Kingdom (Dracula) — Dracula: At the start of each fight, rapidly gain 25% of a Bar of Power for each other unique Synergy Champion present. Synergy Champions: Interrupting any attack inflicts a Bleed Debuff dealing 20% of Attack as Direct Damage over 8 seconds. Unique Synergy: Does not stack with duplicate synergies.",
   "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Falcon_(Joaqu%C3%ADn_Torres)",
   "bestRelic": "Ant-Man battlecast (its Power Sting Striker ramps Velocity Charges)",
-  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-falcon-joaquin-torres/"
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-falcon-joaquin-torres/",
+  "suicideRating": "Friendly",
+  "suicideNotes": "He instantly heals part of the damage from enemy Specials.",
+  "rotations": {
+    "short": "Bait Specials in Defensive Instinct, then attack in Aggressive Instinct.",
+    "long": "Build 10 Velocity and fire a Special to combine both Instincts."
+  },
+  "defenseTips": "Physical Resistance blunts his damage, and Critical Hits from Specials do not trigger his healing."
 }

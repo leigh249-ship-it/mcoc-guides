@@ -22,9 +22,20 @@
     "Special 3 (Royal Flush): 85% chance to inflict up to two 5s Stun Debuffs."
   ],
   "awakening": {
-    "summary": "Ragin' Cajun (Always Active): Prowess Buffs also grant +X Critical Damage Rating (2★ 17.17-70.84 / 3★ 18.69-77.1 / 4★ 20.2-83.35 / 5★ 34.15-110.74 / 6★ 36.59-118.65 / 7★ 44.72-145.01) each; Flak Jacket absorbs an additional X Attack Damage (2★ 461 / 3★ 1371.8 / 4★ 3439.8 / 5★ 6896.8 / 6★ 11768 / 7★ 29890.4) before breaking."
+    "summary": "Ragin' Cajun (Always Active): Prowess Buffs also grant +X Critical Damage Rating (2★ 17.17-70.84 / 3★ 18.69-77.1 / 4★ 20.2-83.35 / 5★ 34.15-110.74 / 6★ 36.59-118.65 / 7★ 44.72-145.01) each; Flak Jacket absorbs an additional X Attack Damage (2★ 461 / 3★ 1371.8 / 4★ 3439.8 / 5★ 6896.8 / 6★ 11768 / 7★ 29890.4) before breaking.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Critical Damage to Prowess and toughens Flak Jacket."
   },
   "notableSynergies": [],
   "synergyBonuses": "Friends (Wolverine (X-23), Warlock: +130 Armor Rating); Romance (Rogue: +5% Combat Power Rate); Teammates (Nightcrawler, Beast, Magneto (House of X): +5% Perfect Block Chance); Enemies (Magneto, Apocalypse, Mister Sinister: +155 Crit Rating); Idol (Professor X: +4% Health & Attack Rating). Incoming: Apocalypse, Arcade, Beast, Cassandra Nova, Colossus, Howard the Duck, Jubilee, Onslaught, Rogue, Spiral, Wolverine (X-23).",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Gambit"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Gambit",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Flak Jacket blocks all Bleed damage while it holds, so Double Edge is cheap.",
+  "rotations": {
+    "short": "Hold Block for Kinetic Charges, charge a Heavy for Prowess, then use a Special.",
+    "long": "Stack Stuns with SP1 and SP3 to cut Regeneration and Power, and keep Prowess up for big Specials."
+  },
+  "defenseTips": "Stun immunity blocks most of his control; Nullify removes his Prowess.",
+  "bestRelic": "Gambit battlecast",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-gambit/"
 }

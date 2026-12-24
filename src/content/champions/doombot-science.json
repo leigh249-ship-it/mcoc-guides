@@ -18,9 +18,18 @@
     "Special 2 (Crush Your Enemies): All personal Debuffs are Paused during Doombot's Special Attack. The final hit inflicts a Stun Debuff for 4 seconds. Cooldown: 20 seconds. The raw strength of a Doombot upends the very earth."
   ],
   "awakening": {
-    "summary": "Petrifying Protocol - Special Attacks: Activating a Special Attack inflicts a 10 - 35% Petrify Debuff for 20 seconds. Max stacks: 3."
+    "summary": "Petrifying Protocol - Special Attacks: Activating a Special Attack inflicts a 10 - 35% Petrify Debuff for 20 seconds. Max stacks: 3.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Petrify when it uses Specials."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Scientific Spite (Doombot (Cosmic), Doombot (Mutant), Doombot (Mystic), Doombot (Skill), Doombot (Tech)) — All Champions: +90 Physical Resistance. | Legion of Doom (Doctor Doom) — All Doombots: Start each fight with an indefinite Heavy Proficiency Passive, increasing Attack Rating by +15% during Heavy Attacks. || Incoming: Cosmic Corruption (Doombot (Cosmic)) — All Champions: +4% Attack Rating. | Mutated Malice (Doombot (Mutant)) — All Champions: +5% Special Damage. | Mystic Malevolence (Doombot (Mystic)) — All Champions: +90 Energy Resistance. | Skilled Sin (Doombot (Skill)) — All Champions: +90 Critical Rating. | Technical Tyranny (Doombot (Tech)) — All Champions: +90 Armor Rating.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Doombot_(Science)"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Doombot_(Science)",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Poison immune, so Liquid Courage is free.",
+  "rotations": {
+    "short": "Use SP1 or SP2 to Stun.",
+    "long": "Time Specials for the Stun cooldown; Debuffs on it pause during them."
+  },
+  "defenseTips": "Poison, Nullify, Fate Seal and Stagger do nothing; use other tools."
 }

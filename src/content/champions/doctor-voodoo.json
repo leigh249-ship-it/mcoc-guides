@@ -23,9 +23,19 @@
     "Special 3 (Open the Gate): Doctor Voodoo calls to his patron Papa Legba, who throws open the gate to the Spirit Realm. 100% chance to inflict a Power Steal Debuff, stealing 45% Power over 20 seconds. When the Power Steal ends for any reason, Doctor Voodoo gains an equivalent Power Gain Buff."
   ],
   "awakening": {
-    "summary": "Brother Daniel - Passive: Brother Daniel will possess either Doctor Voodoo or his opponent moving between them based on Doctor Voodoo's combo meter when he uses a Special Attack. Combo Even: Doctor Voodoo is possessed gaining 100% increased Ability Accuracy and X% increased Buff Duration. [Duration % by tier (2★–7★): 2★–4★: 50 - 100.02% | 5★–7★: 66.5 - 125.02%] Odd Combo: Opponent is possessed gaining 50% decreased Ability Accuracy and X% increased Debuff Duration. [Duration % by tier (2★–7★): 2★–4★: 50 - 100.02% | 5★–7★: 66.5 - 125.02%]"
+    "summary": "Brother Daniel - Passive: Brother Daniel will possess either Doctor Voodoo or his opponent moving between them based on Doctor Voodoo's combo meter when he uses a Special Attack. Combo Even: Doctor Voodoo is possessed gaining 100% increased Ability Accuracy and X% increased Buff Duration. [Duration % by tier (2★–7★): 2★–4★: 50 - 100.02% | 5★–7★: 66.5 - 125.02%] Odd Combo: Opponent is possessed gaining 50% decreased Ability Accuracy and X% increased Debuff Duration. [Duration % by tier (2★–7★): 2★–4★: 50 - 100.02% | 5★–7★: 66.5 - 125.02%]",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Brother Daniel, who boosts whichever side your combo count picks."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Friends - Level 3 (Winter Soldier) — All Champions: +130 Armor Rating. | Enemies - Level 3 (Guillotine) — All Champions: +155 Critical Rating. | Rivals - Level 3 (Doctor Strange) — All Champions: +115 Critical Damage Rating. | Teammates - Level 3 (Rogue) — All Champions: +5% Perfect Block Chance. || Incoming: Enemies - Level 3 (Dormammu) — All Champions: +155 Critical Rating. | Temple of Vishanti (Jabari Panther) — Synergy Champions: +10% Ability Power Rate. Unique Synergy: Does not stack with duplicate synergies. | Shadows on the Road Ahead (Kushala) — Synergy Champions: Activating a Special Attack 3 grants a non-stacking 10% Amplify Passive for 15 seconds. Unique Synergy: Does not stack with duplicate synergies. | Too Many Sorcerers… (Mordo) — Mordo: While fighting Mystic Champions, Mordo is Immune to Nullify and Fate Seal. Synergy Champions: +6% Attack Rating. Unique Synergy: Does not stack with duplicate synergies. | Teammates - Level 3 (Quicksilver) — All Champions: +5% Perfect Block Chance. | Mystic Arts (Sorcerer Supreme) — Sorcerer Supreme: The Nullification Aura is paused during any Special Attack. Doctor Voodoo: Special Attack 2 can convert up to 3 of any Buff, instead of only converting Loas. Unique Synergy: Does not stack with duplicate synergies. | Chai Time (Spider-Man (Pavitr Prabhakar)) — Synergy Champions: At the start of each fight, rapidly gain 50% of a Bar of Power. Unique Synergy: Does not stack with duplicate synergies. | Enemies - Level 3 (The Hood) — All Champions: +155 Critical Rating. | Next In Line (Wong) — Wong: Spell durations are increased by 20%. Doctor Voodoo: Power Gain Buffs and Power Steal Debuffs gain 25% increased duration. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Doctor_Voodoo"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Doctor_Voodoo",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Starts every fight with a Regeneration.",
+  "rotations": {
+    "short": "Place Loa Buffs with Heavy hits, then use SP1.",
+    "long": "Keep Brother Daniel on the Opponent by managing combo parity when you use Specials, and drain with SP3."
+  },
+  "defenseTips": "Poison immunity does not stop his Nullify; avoid Buff-heavy champions.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-doctor-voodoo/"
 }

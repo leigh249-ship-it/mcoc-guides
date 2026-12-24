@@ -19,9 +19,18 @@
     "Special 2 (Arcane Overload): On the first hit, up to 3 Buffs on the Opponent have a 35% chance to be Nullified. For each Buff Nullified, inflict a Degeneration Passive dealing 40.26 Direct Damage over 10 seconds. Doombot unleashes a beam of pure, unbound, mystical force."
   ],
   "awakening": {
-    "summary": "Siphon Protocol - Special Attacks: The first hit of Doombot's Special Attacks Power Steals 10 - 25% of the Opponent's current Power."
+    "summary": "Siphon Protocol - Special Attacks: The first hit of Doombot's Special Attacks Power Steals 10 - 25% of the Opponent's current Power.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Power Steal on Specials."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Mystic Malevolence (Doombot (Cosmic), Doombot (Mutant), Doombot (Science), Doombot (Skill), Doombot (Tech)) — All Champions: +90 Energy Resistance. | Legion of Doom (Doctor Doom) — All Doombots: Start each fight with an indefinite Heavy Proficiency Passive, increasing Attack Rating by +15% during Heavy Attacks. || Incoming: Cosmic Corruption (Doombot (Cosmic)) — All Champions: +4% Attack Rating. | Mutated Malice (Doombot (Mutant)) — All Champions: +5% Special Damage. | Scientific Spite (Doombot (Science)) — All Champions: +90 Physical Resistance. | Skilled Sin (Doombot (Skill)) — All Champions: +90 Critical Rating. | Technical Tyranny (Doombot (Tech)) — All Champions: +90 Armor Rating.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Doombot_(Mystic)"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Doombot_(Mystic)",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity and no healing.",
+  "rotations": {
+    "short": "Bait a Buff, then use SP1 or SP2 to Nullify it.",
+    "long": "Time Specials for when the Opponent has up to 3 Buffs to turn them into Degenerations."
+  },
+  "defenseTips": "Use a champion that does not rely on Buffs, and do not expect Incinerate or Coldsnap to work."
 }

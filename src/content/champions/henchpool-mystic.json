@@ -14,9 +14,18 @@
     "Special 2 (Faltinian Triplicate): Orchestrate three Flames of the Faltines in a fiery symphony."
   ],
   "awakening": {
-    "summary": "Life Leech - Always Active: When a personal Buff activates, also Passively gain 70.5 - 281.72 Health."
+    "summary": "Life Leech - Always Active: When a personal Buff activates, also Passively gain 70.5 - 281.72 Health.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds healing on Buff activation."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Mystic Henchemony (Deadpooloid) — All Champions: +90 Energy Resistance. || Incoming: Cosmic Henchemony (Deadpooloid) — All Champions: +4% base Attack Rating. | Mutant Henchemony (Deadpooloid) — All Champions: +7% Special Attack Damage. | Science Henchemony (Deadpooloid) — All Champions: +90 Physical Resistance. | Skill Henchemony (Deadpooloid) — All Champions: +90 Critical Rating. | Tech Henchemony (Deadpooloid) — All Champions: +90 Armor.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Henchpool_(Mystic)"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Henchpool_(Mystic)",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Awakened, it gains Health whenever a Buff activates.",
+  "rotations": {
+    "short": "Use SP1 or SP2.",
+    "long": "Use Specials often; it generates Power on its own."
+  },
+  "defenseTips": "Avoid Buffs, since it answers them with its own."
 }

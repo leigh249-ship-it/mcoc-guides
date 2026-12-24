@@ -24,7 +24,9 @@
     "As a Defender: 20% incoming damage prevented per active Spell and returned on her next Special"
   ],
   "awakening": {
-    "summary": "Take Your Heart adds the Charm Champion Enchantment Spell, makes Enchantment Spells last longer, and Power Steals when a Buff fails to activate or the opponent is immune to a Damaging effect (reduced by 75% as an Attacker)."
+    "summary": "Take Your Heart adds the Charm Champion Enchantment Spell, makes Enchantment Spells last longer, and Power Steals when a Buff fails to activate or the opponent is immune to a Damaging effect (reduced by 75% as an Attacker).",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds a Charm spell, longer Enchantments and Power Steal when Buffs or effects fail."
   },
   "rotations": {
     "short": "Cast Spells with Special 1 (3 random Spells at the start of each fight, which costs 60% of her Power) and build up to Special 2 for bonus damage per Spell.",
@@ -32,5 +34,8 @@
   },
   "defenseTips": "Punishing her Special Attacks while many Spells are active breaks them all. As a Defender she needs two Special 1s before her Special 2.",
   "synergyBonuses": "Outgoing: Hate the Mighty Thunder God (Hela, Loki) — Enchantress: New Enchantment Spell: Flesh to Stone: → , ← , ←. Hela: Summoned Sword attacks grant an additional 5 Spirits of the Dead. Loki: The first hit of Loki’s Heavy Attack prevents him from using his Special Attacks 2 and 3 until the Heavy Attack finishes. Unique Synergy: Does not stack with duplicate synergies. | Crystalline Prison (Valkyrie) — Enchantress: New Transmutation Spell: Shield: ↓ , ↓ , ↓. Valkyrie: While her Combo is inverted, Valkyrie’s Block Proficiency is increased by +1200. Unique Synergy: Does not stack with duplicate synergies. | Sisters in Hood (Lady Deathstrike, Psylocke, Spiral) — Enchantress: New Evocation Spell: Poison Spray: ↓ , ↓ , ↑. Lady Deathstrike: Once per fight, while Ferocity is active, it does not unpause when Blocking an attack. Psylocke: When consuming 5 or more Psi-Charges, each has a 50% chance to be refunded. Spiral: Lose 5 fewer Fervors when Spiral's pause expires. Unique Synergy: Does not stack with duplicate synergies. | No Sharing The Stage (Dazzler) — Enchantress: New Enchantment Spell: Reduce Reflexes: ←,→,→. Dazzler: While Dazzler has a higher percentage of remaining Health than Enchantress, she gains an indefinite +20% Fury Passive. Unique Synergy: Does not stack with duplicate synergies. | Charmed, I’m Sure (Hulk, Onslaught, Vision) — Enchantress: Charm effects last an additional +10 seconds. Other Attacking and Defending Synergy Champions: +10% Attack Rating, but -20% Attack Rating when fighting Enchantress. Unique Synergy: Does not stack with duplicate synergies. | Romance - Level 3 (Thor, Heimdall) — All Champions: +5% Combat Power Rate. || Incoming: All New Sisterhood (Madelyne Pryor) — All Champions: +3% Attack Rating for each female Champion on the team.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Enchantress"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Enchantress",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity and no healing.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-enchantress/"
 }

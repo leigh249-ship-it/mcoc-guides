@@ -25,10 +25,18 @@
     "Special 3 (Hassenstadt Tour): refreshes and enhances an active Aura, or starts an enhanced one for 12s. While enhanced, Armor Break max stacks rise by 4 and Basic Attacks have a 50% chance to inflict a 3081.6 Corrosion for 10s."
   ],
   "awakening": {
-    "summary": "Indomitable Cosmic Power: his Armor Breaks are 33% stronger. As a Defender, using a Special gives a 10% chance per Buff on him (non-personal Buffs count twice) to gain Untouchable. Failing to Stun through reduced Ability Accuracy or Stun Immunity also grants Untouchable."
+    "summary": "Indomitable Cosmic Power: his Armor Breaks are 33% stronger. As a Defender, using a Special gives a 10% chance per Buff on him (non-personal Buffs count twice) to gain Untouchable. Failing to Stun through reduced Ability Accuracy or Stun Immunity also grants Untouchable.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds stronger Armor Breaks and, as a Defender, chances at Untouchable."
   },
   "defenseTips": "Always punish his Special Attacks, or he gains a Pentacle Buff and can Stun you with a Heavy. Push him to 2 bars so he uses Special 2 rather than raising his Aura (his Fractured Power Bar can spoil this). He has no defense against Hinder effects.",
   "synergyBonuses": "Control Freaks (Maestro, The Overseer, Red Skull, Kang) — Doctor Doom (Stellar-Forged), Maestro: a 20% Intensify Buff for 20s at the start of each fight. Red Skull, Kang: inflict a 24% Cowardice for 20s. The Overseer: inflicts a 15% Reckless for 20s. Requires 3★ or higher. Unique Synergy. | Eidol Domination (Imperiosa, Isophyne, Lumatrix, Solvarch) — Doctor Doom (Stellar-Forged): the first Special 2 of a fight costs 12.5% less Power per #Eidol on the team. Requires 4★ or higher. Unique Synergy. | Doomania (Doctor Doom (Doomsday), Iron Man (Infamous)) — Doctor Doom (Stellar-Forged): a personal Armor Break has a 33% chance to inflict a 10% Pulverize. Doctor Doom (Doomsday): Poisons last 25% longer. Iron Man (Infamous): his replacement of 2 or more Prowess gained at once also covers Prowess gained within 1.8s. Requires 5★ or higher. Unique Synergy. | Doomania: Stellar-Forged (Doctor Doom (Stellar-Forged)) — #Stellar-Forged Champions: +3% Attack Rating per #Stellar-Forged on the team. Requires 5★ or higher. Unique Synergy.",
   "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-doctor-doom-stellar-forged/",
-  "bestRelic": "A battlecast with extra Critical Rating"
+  "bestRelic": "A battlecast with extra Critical Rating",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Takes 90% less Poison potency, so Liquid Courage is nearly free.",
+  "rotations": {
+    "short": "Use SP1 for the Aura of Infinity, then SP2 (best at 3 bars).",
+    "long": "Use SP1 at 3 bars, then SP3 to enhance the Aura, landing Heavies while it lasts."
+  }
 }

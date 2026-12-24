@@ -22,11 +22,20 @@
     "Special 3 (Encore): Triggers High Tempo for 40s (max 150 Tempo, double Tempo gains; Mini Game extends to 50s semi-Perfect / 60s Perfect)."
   ],
   "awakening": {
-    "summary": "Sounds of Light and Fury (Always Active): During her hits, takes no Physical Damage and reflects 20–200% (20–150% on 2–4★) back as a burst of Energy Damage; performing a Dazzling Dash grants a Pursuit Passive for 2–10s (2–8s on 2–4★), paused until end of Dash."
+    "summary": "Sounds of Light and Fury (Always Active): During her hits, takes no Physical Damage and reflects 20–200% (20–150% on 2–4★) back as a burst of Energy Damage; performing a Dazzling Dash grants a Pursuit Passive for 2–10s (2–8s on 2–4★), paused until end of Dash.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds reflected Energy damage in place of Physical damage during her hits, and Pursuit after a Dash."
   },
   "notableSynergies": [],
   "synergyBonuses": "Your Favorite Mutant's Favorite Mutant (Kitty Pryde: Dazzler gains Incinerate Immunity; Kitty Pryde SP1 first hit inflicts 10s 30% Incinerate Vulnerability Passive); Forget Me Nots (Longshot: Dazzler +1 Tempo on Special Dodge; Longshot Basics vs Fate Sealed have 10% chance for 1s Ignition Buff); Disco Inferno (Human Torch, Masacre, Omega Sentinel, Phoenix, Sunspot: Dazzler Dazzling Dash inflicts 10s 20% Attack Incinerate; others Incinerate/Plasma +15% duration); Stayin' Alive (Black Widow (Claire Voyant), Hulk (Immortal), Kindred: Dazzler once per Quest gains 6s Immortality on KO; others dodge back after 4 consecutive Basics for 10.4s 10.4% Vitality Buff); Murder on the Dancefloor (Spiral: knocking down Opponent grants 10s +300 Jiggy With It Buff); Welcome To Die! (Colossus, Cyclops (Blue Team), Nightcrawler, Storm, Wolverine: +10% Special Damage, +20% if Magneto on team); Take a Chance On Me (Domino, Hyperion, Scarlet Witch (Classic): +155 Crit Rating). || Incoming: The Most Dangerous Game (Arcade) — Synergy Champions: During Special Attacks 1 and 2, gain 4% Attack Rating for each living Synergy Champion. Unique Synergy: Does not stack with duplicate synergies. | Sing a Bong (Doctor Bong) — Doctor Bong: Start with +1 Bong Buff, and Reverbs gain 25% increased potency. Dazzler: Dazzler’s Energy Vulnerability Passive becomes an Energy Vulnerabongity Passive. It’s the exact same Passive except it lasts twice as long. Unique Synergy: Does not stack with duplicate synergies. | No Sharing The Stage (Enchantress) — Enchantress: New Enchantment Spell: Reduce Reflexes: ←,→,→. Dazzler: While Dazzler has a higher percentage of remaining Health than Enchantress, she gains an indefinite +20% Fury Passive. Unique Synergy: Does not stack with duplicate synergies. | Ladies of Luminosity (Karolina Dean) — Synergy Champions: The Opponent suffers -225 Energy Resistance.",
   "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Dazzler",
   "bestRelic": "Storm (boosts Energy Damage and suits her Unblockable Special 2) or Mister Sinister",
-  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-dazzler/"
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-dazzler/",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity and no sustain.",
+  "rotations": {
+    "short": "Build Tempo with Light and Medium hits and use Dazzling Dash.",
+    "long": "Ride High Tempo from SP3, then spend it on SP2."
+  },
+  "defenseTips": "Damage caps and Cowardice gut her SP2."
 }

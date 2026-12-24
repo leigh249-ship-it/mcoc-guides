@@ -27,7 +27,9 @@
     "Special 1: Sand through Block. Special 2: Physical Vulnerability and a 2 second Stun in Sandstorm. Special 3: starts a 22 second Sandstorm for no Power"
   ],
   "awakening": {
-    "summary": "Turaab gives a chance to inflict Sand whenever either Champion's Combo reaches a multiple of 10 or her Bleed immunity triggers, and a Steadfast Passive against Skill Champions and during Sandstorm."
+    "summary": "Turaab gives a chance to inflict Sand whenever either Champion's Combo reaches a multiple of 10 or her Bleed immunity triggers, and a Steadfast Passive against Skill Champions and during Sandstorm.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Sand every 10 combo and Steadfast against Skill champions in Sandstorm."
   },
   "rotations": {
     "short": "Build Sand with Medium Attacks and Special 1, then trigger Sandstorm with a Heavy Attack to turn the Sand into Prowess.",
@@ -35,5 +37,8 @@
   },
   "defenseTips": "As a Defender her Sandstorm starts when you reach 4 Sand effects, with no cooldown. Incinerate and Plasma strip her Sand.",
   "synergyBonuses": "Outgoing: Connected Faith (Ms. Marvel (Kamala Khan)) — Dust: After spinning up a Sandstorm, Dust's next Special Attack is Passively Unblockable. Ms. Marvel (Kamala Khan): When Kamala's Poison Immunity is triggered, she gains a Fury Buff, increasing her Attack Rating by +15% for 5 seconds. Max stacks: 3. Unique Synergy: Does not stack with duplicate synergies. | The Shallow Twins (Jubilee) — Dust: When Dust's Opponent Purifies any Debuff, there is a 35% chance to inflict an additional Sand Passive. Jubilee: When Jubilee's Opponent Purifies a Debuff, pause the current Fireworks Surge for 2 seconds. Unique Synergy: Does not stack with duplicate synergies. | Roomates (Wolverine (X-23)) — Dust: Striking an Unstoppable Opponent while Sandstorm is active grants Dust a personal Prowess Passive. Wolverine (X-23): Start each fight with a Disguise Charge. When struck by an attack that would deal more than 5% of Wolverine's Max Health, consume the Charge to lower the damage to 0. This ability does not work against Special Attack 3. Unique Synergy: Does not stack with duplicate synergies. | Benders Of Earth (Sandman, Terrax, Magneto, Karnak, Magneto (House of X)) — Synergy Champions: +4% Attack Rating for each unique Synergy Champion on the team. | Friends - Level 3 (Ms. Marvel (Kamala Khan), Wolverine, Phoenix, Wolverine (X-23)) — All Champions: +130 Armor Rating. || Incoming: Champions (Ironheart) — Dust: Final hit of Special Attack 1 pauses all personal Debuffs and Furies for 3 seconds. Ironheart: Reduce the duration of Armor Up cooldowns by 2 seconds. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Dust"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Dust",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Bleed and Poison immune, so Double Edge and Liquid Courage are free.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-dust/"
 }

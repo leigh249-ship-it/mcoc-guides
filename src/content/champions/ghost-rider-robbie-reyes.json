@@ -25,10 +25,18 @@
     "Special 3 (Meet My Ride): inflicts Energy Vulnerability and a non-stacking 1647.6 Seared Debuff lasting 0.1s per Speed, paused during Specials. Seared adds a burst of Energy Damage to incoming hits."
   ],
   "awakening": {
-    "summary": "Speed Demon: starts each fight with 5 Ignition Buffs on the Opponent (double in Battlegrounds against #Villains), paused until he finishes a Special Attack. Adds a Shifting Gears threshold at 200 Speed."
+    "summary": "Speed Demon: starts each fight with 5 Ignition Buffs on the Opponent (double in Battlegrounds against #Villains), paused until he finishes a Special Attack. Adds a Shifting Gears threshold at 200 Speed.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds starting Ignition Buffs and a 200 Speed threshold."
   },
   "defenseTips": "Using a Special Attack gets your Buffs Staggered, and each Buff he removes feeds his Ignition. His Special 2 Soul Barb is the heaviest, so watch for it. Don't rely on Bleed or Incinerate.",
   "bestRelic": "Scarlet Witch Relic",
   "synergyBonuses": "The Devil's Bounty Hunters (Ghost Rider, Cosmic Ghost Rider, Kushala) — Ghost Rider (Robbie Reyes): dodging back refreshes the Speed loss timer. Ghost Rider, Cosmic Ghost Rider: Well-Timed Blocks pause personal Judgement effects other than Power Gain and Power Steal for 2s (4s cooldown). Kushala: gaining a bar of Power within 0.1s of striking the Opponent grants a 5% Vicious Passive for 15s. Requires 6★ or higher. Unique Synergy. | A Guilty Conscience (Quake) — Ghost Rider (Robbie Reyes): starts each fight by inflicting a 2s Stagger that targets non-Ignition Buffs. Synergy Champions: +10% Ability Accuracy. Requires 5★ or higher. Unique Synergy. | Speed Kills (Quicksilver, Northstar) — Ghost Rider (Robbie Reyes): Special 3 above 200 Speed inflicts a 150% Whiplash Debuff for 5s. Quicksilver: hits during Terminal Velocity inflict a 200% Whiplash for 5s if none is active. Northstar: every 2 Momentum gained inflicts a 200% Whiplash for 3s. Requires 4★ or higher. Unique Synergy. | All Fired Up! (Spider-Man (Miles Morales), Ms. Marvel (Kamala Khan), She-Hulk) — Ghost Rider (Robbie Reyes): starts each fight with a +15% Fury Buff for 10s, refreshed when Shifting Gears. Other Synergy Champions: the same for 20s, refreshed on Special activation. Requires 4★ or higher. Unique Synergy. | Rivals (Dracula, Knull, Mephisto) — All Champions: +115 Critical Damage Rating. Requires 3★ or higher.",
-  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-ghost-rider-robbie-reyes/"
+  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-ghost-rider-robbie-reyes/",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Bleed immune, so Double Edge is free.",
+  "rotations": {
+    "short": "Build Speed with Basic hits, then Seek Vengeance on a fourth hit.",
+    "long": "Shift Gears and stack Ignition Buffs, then cash them out with SP2."
+  }
 }

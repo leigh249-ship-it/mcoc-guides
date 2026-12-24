@@ -21,9 +21,19 @@
     "Special 3 (WE ARE GROOT!): 100% chance to inflict a Bleed Debuff dealing X Direct Damage (159.6 / 422.75 / 1058.3 / 2122.3 / 3620.45) over 3s."
   ],
   "awakening": {
-    "summary": "Gentle Giant - Passive: Begins fight with 2 Pacifism charges. Each Fury stack gained from throwing off gentle nature has X% chance (20-65.03% [2-4 Star] / 20-69.98% [5-6 Star]) to activate Resist Physical (+210.11 / 228.65 / 247.19 / 259.55 / 278.09 Physical Resistance each)."
+    "summary": "Gentle Giant - Passive: Begins fight with 2 Pacifism charges. Each Fury stack gained from throwing off gentle nature has X% chance (20-65.03% [2-4 Star] / 20-69.98% [5-6 Star]) to activate Resist Physical (+210.11 / 228.65 / 247.19 / 259.55 / 278.09 Physical Resistance each).",
+    "needed": "Nice to Have",
+    "sigLevel": "Starts with Pacifism charges and adds Physical Resistance."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: We Are Groot! (Star-Lord, Gamora, Drax, Rocket Raccoon) — #Guardian Champions: +7% Attack Rating. | Friends - Level 3 (Star-Lord) — All Champions: +130 Armor Rating. | Inseparable - Level 3 (Rocket Raccoon) — All Champions: +9% Special 3 Damage. | Teammates - Level 3 (Drax) — All Champions: +5% Perfect Block Chance. | Teammates - Level 3 (Gamora) — All Champions: +5% Perfect Block Chance. || Incoming: Goldie (Adam Warlock) — Synergy Champions: +115 Critical Rating. Unique Synergy: Does not stack with duplicate synergies. | Teammates - Level 3 (Agent Venom) — All Champions: +5% Perfect Block Chance. | Friends - Level 3 (Angela) — All Champions: +130 Armor Rating. | Galactic Breakout (Beta Ray Bill) — Beta Ray Bill: The final hit of a Special Attack Pulverizes 3 Armor Ups, each dealing 100% of Attack as Direct Damage. Groot: Fury and Cruelty Buffs gain 25% duration. Unique Synergy: Does not stack with duplicate synergies. | Grow Big or Go Home (Cassie Lang) — Synergy Champions: +6% Block Proficiency and Block Penetration for each Synergy Champion present. | Yes! We Shall Guard the Galaxy Together! (Drax) — #Guardian Champions: +7% Attack Rating. | The Deadliest Force in the Galaxy Just Got Deadlier (Gamora) — #Guardian Champions: +7% Attack Rating. | Teammates - Level 3 (Gamora) — All Champions: +5% Perfect Block Chance. | Nemesis - Level 3 (King Groot) — All Champions: +6% Attack Rating. | Deathless Nemesis (King Groot (Deathless)) — Synergy Champions: For each unique Synergy Champion on the team, all Champions gain +1% Attack Rating and +9 Critical Damage Rating. Unique Synergy: Does not stack with duplicate synergies. | Shared Knowledge - Astronomy (Mister Fantastic) — Cosmic and Skill Champions: Basic Hits pause one of each Buff on them for 0.2 second(s). Unique Synergy: Does not stack with duplicate synergies. | Nemesis - Level 3 (Nebula) — All Champions: +6% Attack Rating. | Me and These Idiots are Gonna Obliterate You! (Rocket Raccoon) — #Guardian Champions: +7% Attack Rating. | Friends - Level 3 (Rocket Raccoon) — All Champions: +130 Armor Rating. | We're the Flarking Guardians of the Galaxy! (Star-Lord) — #Guardian Champions: +7% Attack Rating. | Friends - Level 3 (Star-Lord) — All Champions: +130 Armor Rating. | Genetic Recode – Regenesis (Venom the Duck) — Venom the Duck: +15% Regen Symbiote Buff duration. Solo Synergy.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Groot"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Groot",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Bleed immune, so Double Edge is free; SP2 heals.",
+  "rotations": {
+    "short": "Bait a Special or Critical Hit for Pacifism, then use SP3 when he breaks loose.",
+    "long": "Take hits for Pacifism charges, then use SP3 while buffed and SP2 to heal."
+  },
+  "defenseTips": "Nullify his Buffs and do not feed him Criticals.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-groot/"
 }

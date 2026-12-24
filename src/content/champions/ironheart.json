@@ -26,11 +26,20 @@
     "Special 3 (Stasis Protocol): Power Drains up to 2 Bars of Power; per Bar drained, gains indefinite Armor Up Passive and inflicts indefinite Repulsor Debuff (max 5; -20% potency per existing indefinite Repulsor)."
   ],
   "awakening": {
-    "summary": "Protective Heart (Always Active): Once per fight below 15% Health, gains a 10s Regeneration Buff healing 15.22–35% (15.7–28% on 2–4★) Max Health with +15.22–35% (+15.7–28% on 2–4★) Critical Resistance; gains +25% Block Proficiency Bulwark Passive while any Armor Up is active; Repulsor Debuffs gain +5.59–22.19% (+5.59–16% on 2–4★) potency."
+    "summary": "Protective Heart (Always Active): Once per fight below 15% Health, gains a 10s Regeneration Buff healing 15.22–35% (15.7–28% on 2–4★) Max Health with +15.22–35% (+15.7–28% on 2–4★) Critical Resistance; gains +25% Block Proficiency Bulwark Passive while any Armor Up is active; Repulsor Debuffs gain +5.59–22.19% (+5.59–16% on 2–4★) potency.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds a once per fight Regeneration and Bulwark."
   },
   "notableSynergies": [],
   "synergyBonuses": "Wakanda Strong (Black Panther, Shuri: Black Panther SP1 first/last hits Guaranteed Crits; Shuri SP1 hits 30% Shock; Ironheart SP1 final hit 8s Unstoppable); Champions (Spider-Man (Miles Morales), Ms. Marvel (Kamala Khan), Dust, Viv Vision: Miles/Kamala/Dust SP1 final hit pauses Debuffs/Furies 3s; Ironheart/Viv Vision -2s Armor Up cooldown); Family (Iron Man, Iron Man (Infinity War): +6% Health); Enemies (Captain Marvel (Classic), Iron Man (Infamous), Ultron, Rhino, Doctor Octopus: +155 Crit Rating). || Incoming: Hooked on a Feeling (Prowler) — All Champions: +155 Critical Rating. | Spider-Band Members (Spider-Punk) — Synergy Champions: +4% Attack Rating for each unique Synergy Champion on the team. Unique Synergy: Does not stack with duplicate synergies.",
   "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Ironheart",
   "bestRelic": "Sentinel (Incinerate potency) or Green Goblin",
-  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-ironheart/"
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-ironheart/",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity; awakened, she heals once below 15% Health.",
+  "rotations": {
+    "short": "Stack Repulsors with Medium Attacks, then use SP2.",
+    "long": "Keep Armor Ups and 5 or more Debuffs for Target Lock, use SP3 to drain Power and cash in with SP2."
+  },
+  "defenseTips": "Armor Break or Shatter her Armor Ups, or use Unblockable and Unstoppable attacks."
 }

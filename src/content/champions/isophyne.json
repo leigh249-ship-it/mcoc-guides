@@ -21,7 +21,9 @@
     "Special 3 (A Gift from the Founders): Inflicts 35s Degeneration Passive (3185 to 69368 by tier; paused during Specials; +10% damage per Energy Vulnerability). While active, SP1 inflicts +1 Energy Vulnerability."
   ],
   "awakening": {
-    "summary": "The Living ISO-Sphere - Always Active: Inflicts indefinite 125% Marked Passive on Cosmic foes under 10% Health. When attacking, Specials grant a 2s Regeneration Passive (0.3-0.6% missing Health per Ego for 5-7★). Starts fights with a 10s Power Gain (33-99% of a Bar for 5-7★)."
+    "summary": "The Living ISO-Sphere - Always Active: Inflicts indefinite 125% Marked Passive on Cosmic foes under 10% Health. When attacking, Specials grant a 2s Regeneration Passive (0.3-0.6% missing Health per Ego for 5-7★). Starts fights with a 10s Power Gain (33-99% of a Bar for 5-7★).",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Regeneration from Ego and Marks Cosmic Opponents at low Health."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: The Founder’s Military Might (Lumatrix, Solvarch, Imperiosa) — Isophyne: At the start of each fight, Isophyne's Opponent is inflicted with their personal Degeneration Passive, lasting for half of its base duration. Solo Synergy. | Those That Are Truly Confident (Gladiator) — Isophyne: Isophyne starts with 4 Ego and their Max Ego is increased by +2. Gladiator: Heavy Attacks grant +1 additional Confidence Buff. Furthermore, while the Opponent is suffering from Intimidate, Dashing forward inflicts a Root Passive for the duration of the Dash. Cooldown: 8 seconds. Unique Synergy: Does not stack with duplicate synergies. | Get Out Of My Dimension! (Howard the Duck, Gwenpool, Spot, The Maker) — Isophyne: Activating Special 1 at 3 Bars of Power inflicts 3 Energy Vulnerabilities. Howard the Duck: Parry Mastery Stun duration gains +0.4 seconds. Gwenpool: Whenever a personal effect is refreshed via Bleed consumption, gain an indefinite +15% Fury Passive. Max: 5. Spot: Untouchable expires 50% slower during the Opponent’s Special Attacks. The Maker: Isophyne is included as one of the Maker's Planned Obsolescence synergy partners receiving full potency. Increase the potencies by 5% flat for both Champions. Unique Synergy: Does not stack with duplicate synergies. | Found Technology (Ægon) — #Eidols: Whenever a personal Immunity triggers, gain a +8% Fury Passive for 12 seconds. Max stacks: 3. Ægon: The final hit of Heavy Attack Purifies 2 Debuffs. Unique Synergy: Does not stack with duplicate synergies. | Mystical Forces of the Contest (Purgatory, Spider-Man (Supreme), Sorcerer Supreme, Symbiote Supreme) — All Champions: +5% Ability Power Rate. || Incoming: Combined Genius of the Founders (Imperiosa) — Imperiosa: Start each fight with 90% of Max Power. Solo Synergy. | The Virtue of Duty (Lumatrix) — Lumatrix: While Invisible, Lumatrix’s fourth Light Attack grants them their personal Unblockable Passive for 2 seconds. Solo Synergy. | Hunger for the Stars (Solvarch) — Solvarch: Build an additional 5 Core Charge for each full Bar of Power remaining when activating a Special Attack. Solo Synergy. | Teammates - Level 3 (Star-Lord (Stellar-Forged)) — All Champions: +5% Perfect Block Chance.",
@@ -31,5 +33,7 @@
     "long": "Loop Special 1 above 2 Power Bars for double Energy Vulnerabilities, then cash them in with Special 2. Against Energy damage reduction, use Special 3 for the damage instead."
   },
   "defenseTips": "Buff-reliant champions lose Buffs to Light attacks from either side. Nullify Immune champions shut off the free Power and with it most of the damage.",
-  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-isophyne/"
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-isophyne/",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Bleed immune, so Double Edge is free, and awakened they Regenerate on Specials."
 }

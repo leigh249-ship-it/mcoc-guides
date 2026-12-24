@@ -18,9 +18,18 @@
     "Special 2 (Solar Storm): All personal Buffs are Paused during Doombot's Special Attacks. Doombot's Special Attacks gain up to +260 Attack Rating based on how long the fight has gone on. The vast power of the cosmos, delivered via a Doombot uppercut."
   ],
   "awakening": {
-    "summary": "True Strike Protocol - Always Active: At the start of each fight and when reaching 3 Bars of Power, gain a True Strike Buff for 5 - 11 seconds."
+    "summary": "True Strike Protocol - Always Active: At the start of each fight and when reaching 3 Bars of Power, gain a True Strike Buff for 5 - 11 seconds.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds True Strike at the start and at 3 Bars."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Cosmic Corruption (Doombot (Mutant), Doombot (Mystic), Doombot (Science), Doombot (Skill), Doombot (Tech)) — All Champions: +4% Attack Rating. | Legion of Doom (Doctor Doom) — All Doombots: Start each fight with an indefinite Heavy Proficiency Passive, increasing Attack Rating by +15% during Heavy Attacks. || Incoming: Mutated Malice (Doombot (Mutant)) — All Champions: +5% Special Damage. | Mystic Malevolence (Doombot (Mystic)) — All Champions: +90 Energy Resistance. | Scientific Spite (Doombot (Science)) — All Champions: +90 Physical Resistance. | Skilled Sin (Doombot (Skill)) — All Champions: +90 Critical Rating. | Technical Tyranny (Doombot (Tech)) — All Champions: +90 Armor Rating.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Doombot_(Cosmic)"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Doombot_(Cosmic)",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity and no healing.",
+  "rotations": {
+    "short": "Parry and punish, then use SP1 or SP2.",
+    "long": "Save to 3 Bars for True Strike, and keep Buffs running since Specials pause them."
+  },
+  "defenseTips": "Fight without giving it Class Advantage; Shock, Power Drain and Power Burn do nothing."
 }

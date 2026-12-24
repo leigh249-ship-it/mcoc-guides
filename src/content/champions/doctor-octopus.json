@@ -16,9 +16,19 @@
     "Proof: Duplicates 1 currently active Breakthrough for 5 seconds (+10 seconds per currently active Breakthrough)."
   ],
   "awakening": {
-    "summary": "Academic Background (Passive): Starts each fight with all Research Categories at 60 and upgrades Breakthroughs — Physics: Power Drains 100% of power gained & steals 5.71–15% (5–10% on 2–4★) of Power Drained; Chemistry: deals Direct Damage equal to 100% of Health gained & Lifesteals 15.71–25% (15–30.01% on 2–4★) of damage dealt; Biology: standard Armor Up plus +X Armor Penetration (2★ 300-491.97 / 3★ 326.47-535.38 / 4★ 352.94-578.79 / 5★ 400-863.68 / 6★ 428.57-925.37) while active."
+    "summary": "Academic Background (Passive): Starts each fight with all Research Categories at 60 and upgrades Breakthroughs — Physics: Power Drains 100% of power gained & steals 5.71–15% (5–10% on 2–4★) of Power Drained; Chemistry: deals Direct Damage equal to 100% of Health gained & Lifesteals 15.71–25% (15–30.01% on 2–4★) of damage dealt; Biology: standard Armor Up plus +X Armor Penetration (2★ 300-491.97 / 3★ 326.47-535.38 / 4★ 352.94-578.79 / 5★ 400-863.68 / 6★ 428.57-925.37) while active.",
+    "needed": "Required",
+    "sigLevel": "Starts Research at 60 and changes every Breakthrough, including Health absorption."
   },
   "notableSynergies": [],
   "synergyBonuses": "Particle Physics (Electro: Doc Ock Research resets to 50 on Breakthrough expiry; Electro +50% Power from Crits); Biochemistry (Ant-Man: Doc Ock starts with 40 Chemistry Research; Ant-Man Glancing reflects 40% Physical Contact Damage); Engineering (Vulture: Doc Ock Research no longer falls off; Vulture +5 Chitauri Charge on Crit); Nemesis (Spider-Man (Stark Enhanced), Spider-Man (Classic): +6% Attack Rating). Incoming: Anti-Venom, Baron Zemo, Black Cat, Diablo, Doctor Doom, Elsa Bloodstone, Imperiosa, Ironheart, Jubilee, Kindred, Kraven, Lizard, M.O.D.O.K., Mister Fantastic, Mister Negative, Sandman, Scorpion, Shocker, Spider-Man (Classic), Spider-Man 2099, Spider-Slayer (J. Jonah Jameson), Venom, Vulture.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Doctor_Octopus"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Doctor_Octopus",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity; awakened, he can absorb some Health.",
+  "rotations": {
+    "short": "Parry and hold to build Research Categories.",
+    "long": "Fill Categories to 100 and use Experiment to trigger every Breakthrough, then Proof to duplicate one."
+  },
+  "defenseTips": "Block Proficiency is his weak point; pressure him before Chemistry Research builds it up.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-doctor-octopus/"
 }

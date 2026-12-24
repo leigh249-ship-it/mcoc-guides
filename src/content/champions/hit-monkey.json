@@ -13,9 +13,19 @@
     "Macaque Massacre: Gains a +X (2★ 1390.91 / 3★ 1513.64 / 4★ 1636.36 / 5★ 1718.18 / 6★ 1840.91 / 7★ 2250) Cruelty Buff for 27 seconds; while active, striking the Opponent pauses Assassin's Cunning and Primal Rage for 0.3 seconds."
   ],
   "awakening": {
-    "summary": "The Monkey, The Myth, The Legend (Passive): While Opponent is at/above 25% HP or #Mercenary, Assassin's Cunning and Primal Rage last 0.5–3.5s (0.5–3s on 2–4★) longer; while Opponent is below 25% HP or #Mercenary, passively reduces their Defensive Ability Accuracy by 10–40.06% (10–30.05% on 2–4★)."
+    "summary": "The Monkey, The Myth, The Legend (Passive): While Opponent is at/above 25% HP or #Mercenary, Assassin's Cunning and Primal Rage last 0.5–3.5s (0.5–3s on 2–4★) longer; while Opponent is below 25% HP or #Mercenary, passively reduces their Defensive Ability Accuracy by 10–40.06% (10–30.05% on 2–4★).",
+    "needed": "Nice to Have",
+    "sigLevel": "Longer Cunning and Rage, and less Defensive Ability Accuracy at low Health."
   },
   "notableSynergies": [],
   "synergyBonuses": "Not The Face! (Deadpool, Deadpool (X-Force): Hit-Monkey deals 50% instant Passive Bleed on Bleed immunity; Deadpools SP1 final hit 100% Bleed/Shbleed 120% over 6s); Spider-Monkey (Spider-Man (Classic): Hit-Monkey gains Lv1 Assassin Mastery vs #Mercenary or below 25% HP; Spider-Man 6+ Webbing inflicts Fragility); Furry Frenemies (Rocket Raccoon, Squirrel Girl, Beast: Hit-Monkey Crits 30% chance for -700 Armor Break 6s; Rocket +1 Scrap on Crits; Squirrel Girl/Beast 5s Combo Shield once); No Evil (Daredevil (Hell's Kitchen), Hawkeye, Black Bolt: Hit-Monkey Heavy last 3 hits Guaranteed Crits; Daredevil +100% Perfect Block vs non-contact Physical; Hawkeye +20% Arrow Attack vs Bleeding; Black Bolt +300 Crit Rating per Buff); Enemies (Black Widow (Deadly Origin), Elektra, Luke Cage, Taskmaster: +155 Crit Rating); Teammates (Old Man Logan, Masacre: +5% Perfect Block Chance). || Incoming: Mercenary Competition (Crossbones) — Mercenary & Villain Champions: +5% Attack Rating & +400 Critical Damage Rating. Crossbones: [Contempt] is expanded to include any Non-Villain Champion. Unique Synergy: Does not stack with duplicate synergies. | Deal With It (Jubilee) — Synergy Champions: +10% Max Health. Unique Synergy: Does not stack with duplicate synergies. | Teammates - Level 3 (Negasonic Teenage Warhead) — All Champions: +5% Perfect Block Chance. | Suit Up (Peni Parker) — Synergy Champions: +7% Health. Unique Synergy: Does not stack with duplicate synergies. | Cannon Event (Spider-Man (Pavitr Prabhakar)) — Synergy Champions: Start each fight with a Glass Cannons Anonymous Buff, granting +3000 Armor and +650 Critical Resistance for 2 seconds. This Buff is paused until struck. Unique Synergy: Does not stack with duplicate synergies. | Mercenary Competition (Yelena Belova) — Yelena Belova: Personal Impact and Disarm effects start paused for 6 seconds. #Mercenary & #Villain Champions: +5% Attack Rating and +400 Critical Damage Rating. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Hit-Monkey"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Hit-Monkey",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No immunity or healing.",
+  "rotations": {
+    "short": "Land three Critical Hits to Bleed.",
+    "long": "Keep Assassin's Cunning and Primal Rage up and use SP3 to pause them."
+  },
+  "defenseTips": "Bleed immunity and anti-Critical effects stop most of his damage.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-hit-monkey/"
 }

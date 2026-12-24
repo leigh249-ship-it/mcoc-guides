@@ -18,9 +18,18 @@
     "Special 2 (Uncanny Beam Cannon): On activation, Doombot gains a 20% Power Efficiency Passive for 4 seconds. Doombot blasts the Opponent with uncanny energies."
   ],
   "awakening": {
-    "summary": "Unblockable Protocol - Special Attacks: Doombot's Special Attacks have a 10 - 75% chance to be passively Unblockable."
+    "summary": "Unblockable Protocol - Special Attacks: Doombot's Special Attacks have a 10 - 75% chance to be passively Unblockable.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds a chance for Unblockable Specials."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Mutated Malice (Doombot (Cosmic), Doombot (Mystic), Doombot (Science), Doombot (Skill), Doombot (Tech)) — All Champions: +5% Special Damage. | Legion of Doom (Doctor Doom) — All Doombots: Start each fight with an indefinite Heavy Proficiency Passive, increasing Attack Rating by +15% during Heavy Attacks. || Incoming: Cosmic Corruption (Doombot (Cosmic)) — All Champions: +4% Attack Rating. | Mystic Malevolence (Doombot (Mystic)) — All Champions: +90 Energy Resistance. | Scientific Spite (Doombot (Science)) — All Champions: +90 Physical Resistance. | Skilled Sin (Doombot (Skill)) — All Champions: +90 Critical Rating. | Technical Tyranny (Doombot (Tech)) — All Champions: +90 Armor Rating.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Doombot_(Mutant)"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Doombot_(Mutant)",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Bleed immune, so Double Edge is free.",
+  "rotations": {
+    "short": "Use SP1 or SP2 for the Power Efficiency.",
+    "long": "Chain Specials while Power Efficiency is active."
+  },
+  "defenseTips": "Do not rely on Bleed or on cutting its Defensive Ability Accuracy."
 }

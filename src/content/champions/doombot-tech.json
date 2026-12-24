@@ -18,9 +18,18 @@
     "Special 2 (Iso-8 Capacitor Overload): Beam attacks Power Drain 50% of a Bar of Power. This can trigger through Block. The Potency of this Power Drain is reduced by 10% for each Buff on the opponent. Doombot unleashes an experimental 1.21 gigawatt beam."
   ],
   "awakening": {
-    "summary": "Decay Protocol - Always Active: At the start of each fight and when landing a Heavy Attack, inflict a Heal Block Debuff preventing any healing for 6 - 14 seconds. While the Opponent is Heal Blocked, Doombot gains a 15% Energize Passive."
+    "summary": "Decay Protocol - Always Active: At the start of each fight and when landing a Heavy Attack, inflict a Heal Block Debuff preventing any healing for 6 - 14 seconds. While the Opponent is Heal Blocked, Doombot gains a 15% Energize Passive.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Heal Block at the start and on Heavies, with Energize while it lasts."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Technical Tyranny (Doombot (Cosmic), Doombot (Mutant), Doombot (Mystic), Doombot (Science), Doombot (Skill)) — All Champions: +90 Armor Rating. | Legion of Doom (Doctor Doom) — All Doombots: Start each fight with an indefinite Heavy Proficiency Passive, increasing Attack Rating by +15% during Heavy Attacks. || Incoming: Cosmic Corruption (Doombot (Cosmic)) — All Champions: +4% Attack Rating. | Mutated Malice (Doombot (Mutant)) — All Champions: +5% Special Damage. | Mystic Malevolence (Doombot (Mystic)) — All Champions: +90 Energy Resistance. | Scientific Spite (Doombot (Science)) — All Champions: +90 Physical Resistance. | Skilled Sin (Doombot (Skill)) — All Champions: +90 Critical Rating.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Doombot_(Tech)"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Doombot_(Tech)",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Bleed and Poison immune, so Double Edge and Liquid Courage are free.",
+  "rotations": {
+    "short": "Use SP1 or SP2 to Power Drain.",
+    "long": "Open with the Heal Block and keep Power low with Special Power Drain."
+  },
+  "defenseTips": "Bleed and Poison do nothing, and do not count on healing while Heal Blocked."
 }

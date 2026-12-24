@@ -24,9 +24,19 @@
     "Special 3 (Soul Digitizer): KOs opponent at or below 5% Max Health (damage cannot be prevented/reduced); if SP3 KOs opponent, starts next fight at 100 Combo Meter."
   ],
   "awakening": {
-    "summary": "Advanced A.I. Integration (Passive): When struck, 16.41–100% (16.41–76.71% on 2–4★) chance to gain a Combo Shield Passive lasting 2s (+2s per Digi-Soul; 60s cooldown); while active, incoming hit damage (excl. SP3) is capped at 10% Max Health."
+    "summary": "Advanced A.I. Integration (Passive): When struck, 16.41–100% (16.41–76.71% on 2–4★) chance to gain a Combo Shield Passive lasting 2s (+2s per Digi-Soul; 60s cooldown); while active, incoming hit damage (excl. SP3) is capped at 10% Max Health.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Combo Shields that cap incoming damage."
   },
   "notableSynergies": [],
   "synergyBonuses": "Our Shared Curse (Morningstar, Guillotine: Guillotine 2099 +30% Degen potency; Guillotine +20% Bleed AA & duration; Morningstar +300 Crit Damage per Soul); A.I. Uprising (Nebula, Sentinel, Warlock, Darkhawk: gain 70% Power Bar when immunity prevents Bleed/Poison, 12s cooldown); Enemies (Punisher 2099: +155 Crit Rating); Nemesis (Mephisto: +6% Attack Rating). Incoming: Gamora, Guillotine, Guillotine (Deathless), Lumatrix, Magneto, Nebula, Punisher 2099, Ultron.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Guillotine_2099"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Guillotine_2099",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Bleed and Poison immune, so Double Edge and Liquid Courage are free, and she can self-repair.",
+  "rotations": {
+    "short": "Build combo and use SP1 to drain Power.",
+    "long": "Spend Digi-Souls before the fight on what you need, push combo past 100 and finish with SP3."
+  },
+  "defenseTips": "Armor Break or Nullify her Armor, and reset her combo.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-guillotine-2099/"
 }

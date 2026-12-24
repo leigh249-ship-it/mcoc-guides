@@ -24,11 +24,20 @@
     "Special 3 (A Phoenix Unbound): Gains +3 permanent Ember Charges (max 9), inflicts indefinite Nova Flame Passive (110.68 [6-Star] / 281.1 [7-Star] Energy Damage/s, max 3), and gains 30s Power Gain Buff (100% Max Power); 3s post-Special channel inflicts Nova Flame."
   ],
   "awakening": {
-    "summary": "Ease into Darkness - Always Active: As Defender, gains Phoenix Rising Charge at 5+ Ember Charges; lowers Safeguard Health threshold at fight start by 10 - 60.02%; while Immortal, Specials are Passively Unblockable."
+    "summary": "Ease into Darkness - Always Active: As Defender, gains Phoenix Rising Charge at 5+ Ember Charges; lowers Safeguard Health threshold at fight start by 10 - 60.02%; while Immortal, Specials are Passively Unblockable.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Safeguard at a lower threshold, a defensive Phoenix Rising Charge and Unblockable Specials while Immortal."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Consumed by Flame (Phoenix) — Dark Phoenix: While her personal Unstoppable is active, she becomes Passively Unblockable. Phoenix: During the Opponent’s Special Attacks, Phoenix cannot gain Power and pauses her personal Power Gain effects. Unique Synergy: Does not stack with duplicate synergies. | …We Rise (Jean Grey) — Dark Phoenix: Start each fight with +2 permanent Ember Charges which cannot be removed. All Champions: +8% Health. Unique Synergy: Does not stack with duplicate synergies. | Ancient Powers - Level 3 (Iron Fist, Iron Fist (Immortal)) — Dark Phoenix: Heavy Attacks Pulverize a third Armor Up if able, and grant an additional Ember Charge. Synergy Champions: +60 Armor Rating & +3% Combat Power Rate. Unique Synergy: Does not stack with duplicate synergies. | Past Relations (Cyclops (Blue Team)) — Dark Phoenix: Intercepting the Opponent grants a non-stacking +125 Precision Buff for 12 seconds. Cyclops (Blue Team): +125 Critical Damage Rating. Unique Synergy: Does not stack with duplicate synergies. | Teammates - Level 3 (Wolverine, Beast, Professor X, Storm) — All Champions: +5% Perfect Block Chance. || Incoming: Romance - Level 3 (Cyclops (Blue Team)) — All Champions: +5% Combat Power Rate. | From the Ashes… (Jean Grey) — Jean Grey: Incinerate Damage does not reduce the strength of Jean’s Force Field. All Champions: +10% Special Damage. Unique Synergy: Does not stack with duplicate synergies.",
   "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Dark_Phoenix",
   "bestRelic": "Thor or Gamora (both boost her Fury)",
-  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-dark-phoenix/"
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-dark-phoenix/",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity; Kabam suggests Glass Cannon behind her Safeguard.",
+  "rotations": {
+    "short": "Build Ember Charges with second Medium hits, then use SP1 for Unstoppable and more Embers.",
+    "long": "Stack permanent Embers with SP3, hold 10 for the knockout save and use SP2 for Fury."
+  },
+  "defenseTips": "Poison shortens her Nova Flame, Atrophy cuts her Buffs short and Special knockdowns remove Embers."
 }

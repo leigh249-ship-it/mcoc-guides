@@ -15,9 +15,18 @@
     "Special 2 (Shorten the Odds): With a stomp of their foot, and a slap of their hands, send two boulders slamming into their Opponent's head at high speed."
   ],
   "awakening": {
-    "summary": "Toxic Aura - Always Active: Toxic fumes in the air sicken the Opponent. Whenever they fill a Bar of Power, 50 - 75.02% chance to be inflicted with an indefinite Poison Debuff, dealing Direct Damage every 0.5 seconds."
+    "summary": "Toxic Aura - Always Active: Toxic fumes in the air sicken the Opponent. Whenever they fill a Bar of Power, 50 - 75.02% chance to be inflicted with an indefinite Poison Debuff, dealing Direct Damage every 0.5 seconds.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Poison when the Opponent fills a Bar."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Science Henchemony (Deadpooloid) — All Champions: +90 Physical Resistance. || Incoming: Cosmic Henchemony (Deadpooloid) — All Champions: +4% base Attack Rating. | Mutant Henchemony (Deadpooloid) — All Champions: +7% Special Attack Damage. | Mystic Henchemony (Deadpooloid) — All Champions: +90 Energy Resistance. | Skill Henchemony (Deadpooloid) — All Champions: +90 Critical Rating. | Tech Henchemony (Deadpooloid) — All Champions: +90 Armor.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Henchpool_(Science)"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Henchpool_(Science)",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Poison immune, so Liquid Courage is free.",
+  "rotations": {
+    "short": "Use SP1 or SP2.",
+    "long": "Let Physical Resistance Buffs build and use Specials."
+  },
+  "defenseTips": "Do not rely on Poison, and watch for Poison when you fill a Bar."
 }

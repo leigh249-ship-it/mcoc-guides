@@ -24,9 +24,18 @@
     "Special 3 (Godbomb): Gains +X Attack during SP3 per damaging Debuff on enemy (+100% per unique damaging Debuff, +100% vs #Gods, #Elders, and per Heresy stack; partial tiers: 311.4, 531.36, 1349.4 / 519, 885.6, 2249)."
   ],
   "awakening": {
-    "summary": "Godhunter (Always Active): Gaining Shadow Magic also grants an Undermine Buff for 10–16.01s (10–14.01s on 2–4★); personal damaging Debuff duration +1.5–4.01s flat (+1.5–3s on 2–4★), plus +0.5s flat vs #Gods, #Elders, and per Heresy stack; gains 1 Heresy on entering final quest node (max Heresy increased to 4)."
+    "summary": "Godhunter (Always Active): Gaining Shadow Magic also grants an Undermine Buff for 10–16.01s (10–14.01s on 2–4★); personal damaging Debuff duration +1.5–4.01s flat (+1.5–3s on 2–4★), plus +0.5s flat vs #Gods, #Elders, and per Heresy stack; gains 1 Heresy on entering final quest node (max Heresy increased to 4).",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Undermine with Shadow Magic and longer damaging Debuffs."
   },
   "notableSynergies": [],
   "synergyBonuses": "Deicide (Thor, Thor (Ragnarok), Thor (Jane Foster): Gorr Shadow Magic +2s); Blood and Gorr (Hercules, Sersi, Ikaris: Gorr Poison recovery reduction 50% less effective); Death to Valhalla (Mangog: Gorr indefinite True Damage Buff at 15+ damaging Debuffs; Mangog Heavy Energy burst charges 2x faster during Enrage); Consuming Darkness (Knull: Gorr Heavies grant 10s +20% Vicious Buff; Knull Necrosword hits vs Corrupted inflict 30% instant Bleed); Nemesis (Loki, Odin, Hela, Heimdall: +6% Attack Rating). || Incoming: The Bald and the Beautiful (Moondragon) — Synergy Champions: While attacking, gain a 950 Energy Resistance Passive. | Love & Thunder (Thor (Jane Foster)) — Synergy Champions: +5% Combat Power Rate, +130 Armor Rating, +5% Perfect Block Chance & +6% Attack Rating. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Gorr"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Gorr",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Heals when struck; Kabam's notes call out Liquid Courage and Double Edge with Recovery as workable.",
+  "rotations": {
+    "short": "Cycle Shadow Magic with fourth Lights and stack Debuffs with second Mediums.",
+    "long": "Keep many damaging Debuffs up, then Heavy once you have 20+ to fill Power and use SP3."
+  },
+  "defenseTips": "Do not rely on Heal Block, and remove or resist damaging Debuffs."
 }

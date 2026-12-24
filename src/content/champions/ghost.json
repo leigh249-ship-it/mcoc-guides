@@ -19,7 +19,9 @@
     "Special 3: Cruelty Buffs become permanent Cruelty Passives"
   ],
   "awakening": {
-    "summary": "Quantum Augmentation: she starts the fight Phasing for 2 seconds and generates Power each time an opponent Misses."
+    "summary": "Quantum Augmentation: she starts the fight Phasing for 2 seconds and generates Power each time an opponent Misses.",
+    "needed": "Nice to Have",
+    "sigLevel": "Starts fights Phasing and gains Power from Misses."
   },
   "rotations": {
     "short": "Dash back to Phase, then dash in with a Medium Attack to land a guaranteed Critical Hit and Phase again. The wiki suggests throwing Special 1 or 2 right after Phasing so every hit is a Critical Hit.",
@@ -28,5 +30,8 @@
   "defenseTips": "Phasing is a miss against most attacks, but Psychic attacks still land. Armor Break stops her Phasing, and opponents with multi-hit Specials give her Power each time they miss.",
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Formidable Foe (Ant-Man) — Ghost: +15% Attack for each Buff on Ghost. Ant-Man: Double the number of Pym Particles gained, and Fatigue Debuffs applied by Special 1. Unique Synergy: Does not stack with duplicate synergies. | Microscopic Observation (Wasp) — Ghost: Special Attacks are Passively Unblockable when triggered while Phasing. This cannot be prevented by Ability Accuracy modification. Unique Synergy: Does not stack with duplicate synergies. | The Untouchables (The Hood) — Ghost: Take no damage while Phasing. The Hood: Start the fight Invisible. Unique Synergy: Does not stack with duplicate synergies. || Incoming: Just A Phase (Kitty Pryde) — Kitty Pryde: Each Miss that occurs during Phase grants +2 additional Prowess, these can stack above the normal limit. Ghost: Entering Phase during the Opponent’s Special Attack grants a Fury Buff, increasing Attack Rating by 10% for 6 seconds. Unique Synergy: Does not stack with duplicate synergies. | Ghosts and Goblins (Madelyne Pryor) — All Champions: +3% Attack Rating for each #Villain on the team. | Ms. Creants (Titania) — Titania: +20% more Power from Heavy Attacks. Ghost: +300 Armor Rating. Unique Synergy: Does not stack with duplicate synergies. | Hard to Hit (Wasp) — Wasp: Counter Sting is never disabled when Wasp is below 20% Health. Wasp, Ghost: +25% Attack at the start of the fight if Wasp, Ant-Man and Ghost are together in a team. Unique Synergy: Does not stack with duplicate synergies. | Enemies - Level 3 (Wasp) — All Champions: +155 Critical Rating. | Teammates - Level 3 (Yelena Belova) — All Champions: +5% Perfect Block Chance.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Ghost"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Ghost",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Phasing turns Bleed and Poison into Fury, so Double Edge and Liquid Courage help her.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-ghost/"
 }

@@ -13,9 +13,18 @@
     "Special 2 (Shoulder Artillery): Burns up to 20% of the target's max Power and inflicts Direct Damage proportionate to the amount lost. Launch a Stark Industries heavy artillery shell from their trusted shoulder cannon."
   ],
   "awakening": {
-    "summary": "Hypersonic Aura - Always Active: Consistently resonating sound waves weaken the opponent's Armor. Every 10 seconds they are inflicted with an indefinite Armor Break Debuff, reducing Armor Rating by 70.83 - 386.42. Max stacks 8."
+    "summary": "Hypersonic Aura - Always Active: Consistently resonating sound waves weaken the opponent's Armor. Every 10 seconds they are inflicted with an indefinite Armor Break Debuff, reducing Armor Rating by 70.83 - 386.42. Max stacks 8.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds stacking Armor Break on the Opponent."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Tech Henchemony (Deadpooloid) — All Champions: +90 Armor. || Incoming: Cosmic Henchemony (Deadpooloid) — All Champions: +4% base Attack Rating. | Mutant Henchemony (Deadpooloid) — All Champions: +7% Special Attack Damage. | Mystic Henchemony (Deadpooloid) — All Champions: +90 Energy Resistance. | Science Henchemony (Deadpooloid) — All Champions: +90 Physical Resistance. | Skill Henchemony (Deadpooloid) — All Champions: +90 Critical Rating.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Henchpool_(Tech)"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Henchpool_(Tech)",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity and no healing.",
+  "rotations": {
+    "short": "Use SP1 or SP2 to Power Burn.",
+    "long": "Keep the Opponent's Power low with repeated Specials."
+  },
+  "defenseTips": "Armor Break its Armor Ups and spend Power early."
 }
