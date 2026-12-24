@@ -1,5 +1,5 @@
 export const gameInfoPages = [
-  { label: 'Relics', href: '/game-info/relics', note: 'Statcasts, Battlecasts and unbinding costs' },
+  { label: 'Relics', href: '/game-info/relics', note: 'Every Battlecast and Statcast, and best relic by champion' },
   { label: 'Rank-Up & Catalysts', href: '/game-info/rank-up', note: 'What every rank costs, 1-star to 7-star' },
   { label: 'Ascension', href: '/game-info/ascension', note: 'Levels, dust and token costs' },
   { label: 'Crystals', href: '/game-info/crystals', note: 'Drop rates, how to get each one and shard costs' },
