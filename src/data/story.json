@@ -74,7 +74,7 @@
            "effect": "The Defender's healing abilities can't be reversed, when this would occur they're instead only prevented from Healing."
           }
          ],
-         "coreMechanics": "Sabretooth's 3-hit Heavy and long-reach Specials are hazardous under No Retreat—block the first two hits of his SP1 or SP2, dex the final hit, and punish. Indomitable blocks heal reversal, so you must Heal Block, stop healing with Void, or out-damage his passive Regeneration.",
+         "coreMechanics": "Decimation gives him a Fury against Mutants, and Wavering Conditioning flips him between aggressive and defensive every 15 seconds. Below 25% Health, Optimist adds Fury, Armor Up and Health Steal. Indomitable means Debuffs can't reverse his healing, only stop it. Block the first two hits of his SP1 or SP2, dex the last, then punish.",
          "recommendedCounters": [
           {
            "champion": "Warlock",
@@ -82,7 +82,7 @@
           },
           {
            "champion": "Magik",
-           "why": "Corner power-lock removes the need to dash back repeatedly and trigger No Retreat."
+           "why": "Corner power lock stops his Specials."
           },
           {
            "champion": "Void",
@@ -90,11 +90,7 @@
           },
           {
            "champion": "Quake",
-           "why": "Auto-evade avoids dashing back and completely bypasses No Retreat."
-          },
-          {
-           "champion": "Hulk (Ragnarok)",
-           "why": "Face Me activates against No Retreat Passive Degeneration to regenerate lost health."
+           "why": "Auto-evade handles his 3-hit Heavy and long-reach Specials."
           },
           {
            "champion": "Doctor Voodoo",
@@ -117,18 +113,18 @@
            "why": "Ramping combo damage outpaces Sabretooth's Regeneration."
           }
          ],
-         "weakness": "Heal Block, corner power-lock, and auto-evade or Face Me counters that neutralize No Retreat."
+         "weakness": "Heal Block, corner power lock and burst damage from a non-Mutant."
         }
        ],
        "difficulty": {
         "score": 3,
         "label": "Hard",
-        "why": "Global No Retreat punishes double-dashing back with heavy Passive Degeneration, forcing careful blocking and single-dex timing against Sabretooth's 3-hit Heavy and long-reach Specials."
+        "why": "A gentle opener with no quest-wide node: the path defenders carry one or two nodes each, and the work is handling Sabretooth's 3-hit Heavy and long-reach Specials."
        },
-       "keyNotes": "Introduces Act 6's 5-Star/6-Star rarity gate and global No Retreat mechanic across every fight. Most defenders on the easy path are Tech champions, making power control and Villain attackers valuable. Sabretooth's Indomitable node prevents heal reversal, so Heal Block or high burst damage is needed to outpace his passive Regeneration.",
+       "keyNotes": "Introduces Act 6's 5-Star/6-Star rarity gate. There is no quest-wide node. Agent Venom and Punisher 2099 carry Overreach (Fury), so don't sit on two or more Fury Buffs against them. Red Skull's Tyranny stops Heroes gaining Power. Sabretooth starts with a Fury against Mutants (Decimation), steals Health below 25% (Optimist) and can't have his healing reversed (Indomitable), so Heal Block or burst him down.",
        "standard": {
         "teams": "Magik, Corvus Glaive, Void, Warlock, Quake, or Archangel",
-        "strategy": "Block multi-hit attacks instead of double-dashing back, bring a Villain for Red Skull's Tyranny node, and bring Heal Block or corner power-lock for Sabretooth."
+        "strategy": "Avoid holding Fury Buffs against Agent Venom and Punisher 2099, bring a Villain for Red Skull's Tyranny, and bring Heal Block or corner power lock for Sabretooth. Save burst for his last 25%."
        },
        "suicides": {
         "verdict": "Viable",
@@ -139,8 +135,8 @@
        },
        "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
-        "recommendedTeam": "Magik, Corvus Glaive, Warlock, Void, Quake, Hulk (Ragnarok), Archangel",
-        "globalNotes": "Special 3 activated, Champion Boost (+200% Attack and Health), Health (+400%), and No Retreat (dashing back starts a 1.2s timer; dashing back again while active inflicts Passive Degeneration dealing 200% Defender Attack over 6s). Choice Node available before the boss.",
+        "recommendedTeam": "Magik, Corvus Glaive, Warlock, Void, Quake, Archangel",
+        "globalNotes": "Defenders can use Special 3. There is no other quest-wide node. Choice Node available before the boss.",
         "paths": [
          {
           "name": "Easy Path (Tech / Tyranny Path)",
@@ -151,7 +147,10 @@
             "classes": "Skill",
             "primaryChamp": "Corvus Glaive",
             "backupChamp": "Warlock",
-            "notes": "Wait to confirm Parry sticks through Tenacity before attacking. Counter-attack after the first hit of his 2-hit Heavy rather than double-dashing back into No Retreat."
+            "notes": "Confirm your Parry sticks through Tenacity before attacking, and don't hold two or more Fury Buffs (Overreach).",
+            "pathNodes": [
+             "Overreach (Fury) - 1"
+            ]
            },
            {
             "fightNumber": 2,
@@ -170,18 +169,23 @@
             "classes": "Tech",
             "primaryChamp": "Corvus Glaive",
             "backupChamp": "Magik",
-            "notes": "Time your evade carefully on his Unblockable 2-hit Special 1 so you do not trigger No Retreat."
+            "notes": "The first hit of his Special 1 is Unblockable, so evade it cleanly. Keep striking him to strip his Aggression Armor Ups.",
+            "pathNodes": [
+             "Aggression (Armor Up)",
+             "Enhanced Special 1"
+            ]
            },
            {
             "fightNumber": 4,
             "defender": "Punisher 2099",
             "classes": "Tech",
             "pathNodes": [
-             "Maximum Overdrive"
+             "Maximum Overdrive",
+             "Overreach (Fury) - 2"
             ],
             "primaryChamp": "Magik",
             "backupChamp": "Corvus Glaive",
-            "notes": "Power-locking with Magik prevents his Special attacks and avoids heavy block damage under No Retreat."
+            "notes": "Power lock with Magik to stop his Specials, and keep your Furies under two so Overreach stays quiet."
            },
            {
             "fightNumber": 5,
@@ -199,11 +203,12 @@
             "defender": "Gambit",
             "classes": "Mutant",
             "pathNodes": [
+             "Pessimist",
              "Aggression (Regeneration)"
             ],
             "primaryChamp": "Void",
             "backupChamp": "Warlock",
-            "notes": "Use Void's Petrify to reverse Aggression: Regeneration, or nuke him down with a high-damage attacker."
+            "notes": "He steals Health while above 75% (Pessimist) and regenerates if you stop hitting him. Keep the pressure on, or use Void's Petrify."
            }
           ]
          }
@@ -291,24 +296,24 @@
        "difficulty": {
         "score": 4,
         "label": "Very Hard",
-        "why": "Ultron (Classic) is widely considered one of the two hardest bosses in 6.1 alongside Crossbones, combining Combo Party Cruelty buffs with Spite and E.M.P. Modification, preceded by a Biohazard/Arc Overload Sentinel miniboss."
+        "why": "Ultron (Classic) is the real check: the Cruelty Buffs from Combo Party feed his Spite and E.M.P. Modification. The paths are light."
        },
-       "keyNotes": "Global Special Delivery and Combo Party force steady Special usage without dropping your combo. Both common easy paths converge on a Sentinel miniboss with Biohazard, Arc Overload 2.0, and Bubble Shield. The Ultron (Classic) boss punishes Combo Party Cruelty buffs via Spite and E.M.P. Modification.",
+       "keyNotes": "Quest-wide Combo Party gives you a Cruelty Buff every 10 hits, and losing your combo turns each one into a burst of damage. Both easy paths end on a Sentinel miniboss with Bubble Shield and Prey on the Weak, so don't block more than you need to and limit Buffs that expire. The same Cruelty Buffs feed Ultron (Classic)'s Spite and E.M.P. Modification.",
        "standard": {
         "teams": "Medusa, Corvus Glaive, Hulk (Ragnarok), Quake, Void, or Nebula",
-        "strategy": "Take the Tech path with Medusa or Corvus Glaive, bring a dedicated Sentinel miniboss counter for Biohazard and Arc Overload 2.0, and use Medusa, Nebula, Hulk (Ragnarok), Quake, or Void for Ultron (Classic)."
+        "strategy": "Protect your combo from Combo Party, block sparingly on the Bubble Shield fights, and use Medusa, Nebula, Hulk (Ragnarok), Quake or Void for Ultron (Classic)."
        },
        "suicides": {
         "verdict": "Viable (Alt Team / Partial)",
         "teams": "Corvus Glaive, Nebula, Ghost",
-        "strategy": "Viable with Suicide-friendly counters like Corvus Glaive and Nebula to burst high health pools, though Special Delivery forces regular Special attacks that incur Recoil.",
-        "masteryTweaks": "Run Willpower and Despair; consider toggling Suicides off if relying on Medusa SP1/SP2 loops.",
-        "hazards": "Special Delivery forces frequent Special attacks (Recoil chip damage) and Biohazard on the Sentinel miniboss punishes non-immune attackers."
+        "strategy": "Suicide-friendly counters like Corvus Glaive and Nebula burst through the high Health pools.",
+        "masteryTweaks": "Run Willpower and Despair; consider turning Suicides off if relying on Medusa SP1/SP2 loops.",
+        "hazards": "Recoil chip damage if you spam Specials, and Combo Party's burst if you are hit and lose your combo."
        },
        "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
         "recommendedTeam": "Medusa, Corvus Glaive, Hulk (Ragnarok), Quake, Void, Nebula, Captain America (Infinity War)",
-        "globalNotes": "Special 3 activated, Champion Boost (+200% Attack and Health), Health (+400%), Special Delivery (15 Combo charges; basic hits subtract 1, Specials reset to 15; reaching 0 inflicts 100% Attack Passive Degeneration over 4s), and Combo Party (+500 Crit Damage Cruelty every 10 hits; losing combo deals 40% Attack per Cruelty removed). Choice Node available before the boss.",
+        "globalNotes": "Defenders can use Special 3. Combo Party: you gain +500 Cruelty for every 10 hits; if you are struck and your combo resets, each Cruelty Buff hits you for 40% of the Defender's Attack. Choice Node available before the boss.",
         "paths": [
          {
           "name": "Easy Path Option 1 (Power Drain / Tech Path)",
@@ -319,7 +324,8 @@
             "classes": "Science",
             "primaryChamp": "Corvus Glaive",
             "backupChamp": "Medusa",
-            "notes": "Throw Specials before Special Delivery reaches 0 charges and maintain your combo."
+            "notes": "Keep your combo intact so Combo Party doesn't burst you.",
+            "pathNodes": []
            },
            {
             "fightNumber": 2,
@@ -341,7 +347,7 @@
             ],
             "primaryChamp": "Medusa",
             "backupChamp": "Corvus Glaive",
-            "notes": "Armor Shatter shuts down his Evade and Regeneration; keep the fight brisk."
+            "notes": "Armor Shatter shuts down his Evade and Regeneration. He gains Cleanse whenever either of you gains a bar (Palette Cleanser)."
            },
            {
             "fightNumber": 4,
@@ -352,7 +358,7 @@
             ],
             "primaryChamp": "Medusa",
             "backupChamp": "Corvus Glaive",
-            "notes": "Shut down or out-damage Arc Overload 2.0 while resetting Special Delivery."
+            "notes": "Arc Overload gives her Armor Up and a 25% heal at the start and every 20 seconds. Shut it down or out-damage it."
            },
            {
             "fightNumber": 5,
@@ -370,25 +376,24 @@
             "defender": "Spider-Man (Stark Enhanced)",
             "classes": "Tech",
             "pathNodes": [
+             "Power Removal",
              "Arc Converter"
             ],
             "primaryChamp": "Corvus Glaive",
             "backupChamp": "Medusa",
-            "notes": "Corvus Glaive's True Damage or Medusa's Armor Shatter counters his Evade and Tech buffs."
+            "notes": "The first hit of his Specials removes all your Power, so dex them. Hitting him with a Special while his Stark Tech AI is up gives him a bar (Arc Converter). Corvus Glaive's True Damage or Medusa's Armor Shatter counters his Evade and Tech Buffs."
            },
            {
             "fightNumber": 7,
             "defender": "Sentinel",
             "classes": "Tech",
             "pathNodes": [
-             "Arc Overload - 1",
-             "Biohazard",
              "Bubble Shield - 1",
              "Prey on the Weak - 1"
             ],
             "primaryChamp": "Medusa",
             "backupChamp": "Corvus Glaive",
-            "notes": "Miniboss. Bring a Bleed-immune heavy hitter, Medusa for Armor Shatter, Ghost Rider or Dormammu to Fate Seal/Nullify active Arc Overload, Captain America (Infinity War) with Skill+Tech synergy, or Quake. Avoid hitting into his block to prevent Biohazard Poison."
+            "notes": "Miniboss. Bubble Shield builds up as you block, and Prey on the Weak gives him Power as your Buffs expire. Block sparingly and keep Buffs to a minimum."
            }
           ]
          },
@@ -401,7 +406,8 @@
             "classes": "Skill",
             "primaryChamp": "Corvus Glaive",
             "backupChamp": "Medusa",
-            "notes": "Manage Special Delivery charges and keep your combo intact."
+            "notes": "Keep your combo intact.",
+            "pathNodes": []
            },
            {
             "fightNumber": 2,
@@ -412,7 +418,7 @@
             ],
             "primaryChamp": "Corvus Glaive",
             "backupChamp": "Quake",
-            "notes": "Carefully evade Enhanced SP1 to avoid Power Sting while resetting Special Delivery."
+            "notes": "Dex his Unblockable Special 1 to avoid Power Sting."
            },
            {
             "fightNumber": 3,
@@ -420,7 +426,10 @@
             "classes": "Science",
             "primaryChamp": "Corvus Glaive",
             "backupChamp": "Medusa",
-            "notes": "Standard fight under Special Delivery and Combo Party."
+            "notes": "Below 25% Health, Optimist gives him Fury, Armor Up and Health Steal, so finish him quickly.",
+            "pathNodes": [
+             "Optimist"
+            ]
            },
            {
             "fightNumber": 4,
@@ -449,25 +458,24 @@
             "defender": "M.O.D.O.K.",
             "classes": "Science",
             "pathNodes": [
+             "Bubble Shield - 1",
              "Explosive Personality"
             ],
             "primaryChamp": "Corvus Glaive",
             "backupChamp": "Quake",
-            "notes": "Avoid triggering Explosive Personality into his Auto-Block."
+            "notes": "Each attack he blocks adds an Armor Up, and the fifth costs you 25% Health (Explosive Personality). Bubble Shield also punishes your own blocking."
            },
            {
             "fightNumber": 7,
             "defender": "Sentinel",
             "classes": "Tech",
             "pathNodes": [
-             "Arc Overload - 1",
-             "Biohazard",
              "Bubble Shield - 1",
              "Prey on the Weak - 1"
             ],
             "primaryChamp": "Medusa",
             "backupChamp": "Corvus Glaive",
-            "notes": "Same Sentinel miniboss as Option 1; requires Armor Shatter, Bleed immunity, Nullify/Fate Seal for Arc Overload, or Quake."
+            "notes": "Same Sentinel miniboss as Option 1: block sparingly and keep Buffs to a minimum."
            }
           ]
          }
@@ -547,24 +555,24 @@
        "difficulty": {
         "score": 2,
         "label": "Moderate",
-        "why": "Both easy paths have zero local nodes on defenders, Long Distance Relationship's Weakness debuffs trigger free Willpower healing, and Ghost is widely rated the easiest boss in 6.1."
+        "why": "Neither easy path has a single defender node, so this is a straight run to Ghost, widely rated the easiest boss in 6.1."
        },
-       "keyNotes": "One of the friendliest quests in Act 6.1 for completion. Global Long Distance Relationship applies Weakness debuffs while you stay close, which clear when dashing back and fuel continuous Willpower healing. Manage Thing's Rock Stacks at the end of both easy paths and avoid getting clipped by Ghost's Cruelty-boosted crits.",
+       "keyNotes": "No quest-wide node, and the defenders on both easy paths carry no nodes either. Manage Thing's Rock Stacks at the end of Option 1, and don't get clipped by Ghost's Cruelty-boosted crits.",
        "standard": {
         "teams": "Corvus Glaive, Angela, Blade, Ghost, or Hyperion",
-        "strategy": "Take either no-local-node easy path, use Willpower with Long Distance Relationship Weakness debuffs to stay topped off, handle Thing's Rock Stacks carefully, and burst down Ghost."
+        "strategy": "Take either easy path, handle Thing's Rock Stacks carefully on Option 1, and burst down Ghost."
        },
        "suicides": {
         "verdict": "Viable",
         "teams": "Corvus Glaive, Ghost, Angela",
-        "strategy": "Excellent quest for Suicides—Long Distance Relationship's Weakness debuffs trigger extra Willpower healing that easily offsets Liquid Courage Poison.",
-        "masteryTweaks": "Keep Willpower maxed alongside Suicides to turn Weakness debuffs into constant healing.",
+        "strategy": "The paths add no node damage, so the extra attack shortens fights with little added risk.",
+        "masteryTweaks": "Watch your Health from Liquid Courage on long fights.",
         "hazards": "Avoid taking blocked or unblocked hits from Ghost's True Strike and Godslayer crits."
        },
        "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
         "recommendedTeam": "Corvus Glaive, Angela, Blade, Ghost, Hyperion",
-        "globalNotes": "Special 3 activated, Champion Boost (+200% Attack and Health), Health (+400%), and Long Distance Relationship (while close to the defender, gain a Weakness debuff every 3s reducing Attack by 10%; dash back to drop Weakness stacks—also triggers Willpower healing). Choice Node available before the boss.",
+        "globalNotes": "Defenders can use Special 3. There is no other quest-wide node. Choice Node available before the boss.",
         "paths": [
          {
           "name": "Easy Path Option 1 (9 Fights, No Local Nodes)",
@@ -575,7 +583,8 @@
             "classes": "Mutant",
             "primaryChamp": "Corvus Glaive",
             "backupChamp": "Ghost",
-            "notes": "No local nodes; dash back periodically to drop Long Distance Relationship Weakness stacks."
+            "notes": "",
+            "pathNodes": []
            },
            {
             "fightNumber": 2,
@@ -583,7 +592,8 @@
             "classes": "Tech",
             "primaryChamp": "Corvus Glaive",
             "backupChamp": "Hyperion",
-            "notes": "No local nodes; bait SP1/SP2 cleanly."
+            "notes": "Bait SP1/SP2 cleanly.",
+            "pathNodes": []
            },
            {
             "fightNumber": 3,
@@ -591,7 +601,8 @@
             "classes": "Mutant",
             "primaryChamp": "Corvus Glaive",
             "backupChamp": "Hyperion",
-            "notes": "No local nodes; burst through his Regeneration."
+            "notes": "No local nodes; burst through his Regeneration.",
+            "pathNodes": []
            },
            {
             "fightNumber": 4,
@@ -599,7 +610,8 @@
             "classes": "Skill",
             "primaryChamp": "Ghost",
             "backupChamp": "Corvus Glaive",
-            "notes": "Bring a Bleed-immune attacker or play like Stun Immune due to Tenacity shrug-off."
+            "notes": "Bring a Bleed-immune attacker or play like Stun Immune due to Tenacity shrug-off.",
+            "pathNodes": []
            },
            {
             "fightNumber": 5,
@@ -607,7 +619,8 @@
             "classes": "Skill",
             "primaryChamp": "Ghost",
             "backupChamp": "Hyperion",
-            "notes": "Bait SP1 and confirm Parry sticks before dashing in."
+            "notes": "Bait SP1 and confirm Parry sticks before dashing in.",
+            "pathNodes": []
            },
            {
             "fightNumber": 6,
@@ -615,7 +628,8 @@
             "classes": "Skill",
             "primaryChamp": "Ghost",
             "backupChamp": "Corvus Glaive",
-            "notes": "Watch for Unstoppable after his shrug-off and bait SP1."
+            "notes": "Watch for Unstoppable after his shrug-off and bait SP1.",
+            "pathNodes": []
            },
            {
             "fightNumber": 7,
@@ -623,7 +637,8 @@
             "classes": "Mutant",
             "primaryChamp": "Corvus Glaive",
             "backupChamp": "Ghost",
-            "notes": "Bait SP1 and punish cleanly."
+            "notes": "Bait SP1 and punish cleanly.",
+            "pathNodes": []
            },
            {
             "fightNumber": 8,
@@ -631,7 +646,8 @@
             "classes": "Mystic",
             "primaryChamp": "Corvus Glaive",
             "backupChamp": "Hyperion",
-            "notes": "No local nodes; straightforward fight."
+            "notes": "Straightforward fight.",
+            "pathNodes": []
            },
            {
             "fightNumber": 9,
@@ -639,12 +655,13 @@
             "classes": "Science",
             "primaryChamp": "Ghost",
             "backupChamp": "Blade",
-            "notes": "Watch his 15 Rock Stacks so you do not trigger Unstoppable, and bait his Heavy or manage Protection before throwing Specials."
+            "notes": "Watch his 15 Rock Stacks so you do not trigger Unstoppable, and bait his Heavy or manage Protection before throwing Specials.",
+            "pathNodes": []
            }
           ]
          },
          {
-          "name": "Easy Path Option 2 (8 Fights, No Local Nodes)",
+          "name": "Easy Path Option 2 (7 Fights, No Local Nodes)",
           "fights": [
            {
             "fightNumber": 1,
@@ -652,7 +669,8 @@
             "classes": "Mutant",
             "primaryChamp": "Corvus Glaive",
             "backupChamp": "Ghost",
-            "notes": "No local nodes; manage Long Distance Relationship Weakness stacks."
+            "notes": "",
+            "pathNodes": []
            },
            {
             "fightNumber": 2,
@@ -660,7 +678,8 @@
             "classes": "Tech",
             "primaryChamp": "Corvus Glaive",
             "backupChamp": "Hyperion",
-            "notes": "No local nodes; bait SP1/SP2 cleanly."
+            "notes": "Bait SP1/SP2 cleanly.",
+            "pathNodes": []
            },
            {
             "fightNumber": 3,
@@ -668,7 +687,8 @@
             "classes": "Mutant",
             "primaryChamp": "Hyperion",
             "backupChamp": "Blade",
-            "notes": "No local nodes; avoid Metal attackers if Magnetism interferes."
+            "notes": "Avoid Metal attackers if Magnetism interferes.",
+            "pathNodes": []
            },
            {
             "fightNumber": 4,
@@ -676,7 +696,8 @@
             "classes": "Science",
             "primaryChamp": "Corvus Glaive",
             "backupChamp": "Hyperion",
-            "notes": "No local nodes; watch for Glancing."
+            "notes": "Watch for Glancing.",
+            "pathNodes": []
            },
            {
             "fightNumber": 5,
@@ -684,7 +705,8 @@
             "classes": "Mystic",
             "primaryChamp": "Hyperion",
             "backupChamp": "Blade",
-            "notes": "No local nodes; respect Unstoppable after Specials."
+            "notes": "Respect Unstoppable after Specials.",
+            "pathNodes": []
            },
            {
             "fightNumber": 6,
@@ -692,7 +714,8 @@
             "classes": "Mystic",
             "primaryChamp": "Hyperion",
             "backupChamp": "Corvus Glaive",
-            "notes": "Do not attack into his Parry Stun due to Astral Evade; bait Heavies and Specials."
+            "notes": "Do not attack into his Parry Stun due to Astral Evade; bait Heavies and Specials.",
+            "pathNodes": []
            },
            {
             "fightNumber": 7,
@@ -700,15 +723,8 @@
             "classes": "Mystic",
             "primaryChamp": "Ghost",
             "backupChamp": "Hyperion",
-            "notes": "No local nodes; watch for random debuffs on critical hits."
-           },
-           {
-            "fightNumber": 8,
-            "defender": "Thing",
-            "classes": "Science",
-            "primaryChamp": "Ghost",
-            "backupChamp": "Blade",
-            "notes": "Manage 15 Rock Stacks and Protection carefully."
+            "notes": "Watch for random Debuffs on critical hits.",
+            "pathNodes": []
            }
           ]
          }
@@ -755,7 +771,7 @@
            "effect": "Special 1 deals 30% more damage and the first melee hit or instant projectile hit, such as that from a beam or psychic blast, is Unblockable. Projectiles with flight time, such as an arrow or rock, are not Unblockable."
           }
          ],
-         "coreMechanics": "Very straightforward boss fight. Stay close to benefit from Close Encounters Regeneration, dex his SP1/SP2 cleanly so he does not steal buffs or place Curse, and transition away from Parry once Limber stacks.",
+         "coreMechanics": "Very straightforward. Stay close for Close Encounters healing, and dex SP1 (first hit Unblockable) and SP2 so he doesn't steal Buffs or place his Curse. Stop relying on Parry once Limber stacks. Dulled cuts your Critical Rating for every Buff on you and Debuff on him, and his Buffs last 40% longer.",
          "recommendedCounters": [
           {
            "champion": "Magik",
@@ -776,9 +792,9 @@
        "difficulty": {
         "score": 2,
         "label": "Moderate",
-        "why": "Both easy paths have only 5 fights with no local nodes, Close Encounters provides free 1% Max HP/sec Regeneration when staying close, and Loki is a straightforward boss."
+        "why": "Two short 5-fight paths with no defender nodes, Close Encounters heals you for staying in close, and Loki is straightforward."
        },
-       "keyNotes": "A short, forgiving quest with two 5-fight easy paths carrying zero local defender nodes. Global Close Encounters rewards staying in melee range with 1% Max HP/sec Regeneration while punishing retreating with 3% Max HP/sec Degeneration. Loki has Force of Will and Limber (10%), so stay close, dex his Specials, and avoid buff-heavy attackers.",
+       "keyNotes": "A short, forgiving quest with two 5-fight easy paths and no defender nodes on them. Quest-wide Close Encounters regenerates 2% of your Health a second while you are close and takes 2% a second while you are far. Against Loki, stay close, dex his Specials (the first hit of Special 1 is Unblockable) and don't stack Buffs or count on Debuffs, since Dulled cuts your Critical Rating for each.",
        "standard": {
         "teams": "Magik, Blade, Red Hulk, or any strong non-buff-reliant attacker",
         "strategy": "Pick either 5-fight easy path, stay close to every defender to harvest Close Encounters Regeneration, and power-lock or cleanly dex Loki's Specials."
@@ -786,14 +802,14 @@
        "suicides": {
         "verdict": "Viable",
         "teams": "Red Hulk, Ghost, Corvus Glaive",
-        "strategy": "Close Encounters' 1% Max HP/sec Regeneration pairs with Willpower to sustain through Liquid Courage Poison while you stay in melee range.",
+        "strategy": "Close Encounters' 2% per second Regeneration sustains you through Liquid Courage Poison while you stay close.",
         "masteryTweaks": "Run Willpower alongside Suicides; avoid heavy buff-reliant attackers against Loki.",
         "hazards": "Guillotine's SP2 on Option 1 can reverse Close Encounters Regeneration if you get hit."
        },
        "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
         "recommendedTeam": "Magik, Blade, Red Hulk, and non-buff-reliant heavy hitters",
-        "globalNotes": "Special 3 activated, Champion Boost (+200% Attack and Health), Health (+400%), and Close Encounters (while close to the defender, Regenerate 1% Max HP/sec; while far, suffer Degeneration for 3% Max HP/sec). Choice Node available before the boss.",
+        "globalNotes": "Defenders can use Special 3. Close Encounters: you regenerate 2% of your Health per second close to the Defender and take 2% per second when far. Choice Node available before the boss.",
         "paths": [
          {
           "name": "Easy Path Option 1 (Portal Directly Below Start — 5 Fights, No Local Nodes)",
@@ -804,7 +820,8 @@
             "classes": "Cosmic",
             "primaryChamp": "Magik",
             "backupChamp": "Blade",
-            "notes": "No local nodes; stay close for Close Encounters healing."
+            "notes": "Stay close for Close Encounters healing.",
+            "pathNodes": []
            },
            {
             "fightNumber": 2,
@@ -812,7 +829,8 @@
             "classes": "Mutant",
             "primaryChamp": "Blade",
             "backupChamp": "Red Hulk",
-            "notes": "No local nodes; stay in melee range and punish Specials."
+            "notes": "Stay in melee range and punish Specials.",
+            "pathNodes": []
            },
            {
             "fightNumber": 3,
@@ -820,7 +838,8 @@
             "classes": "Mutant",
             "primaryChamp": "Blade",
             "backupChamp": "Magik",
-            "notes": "No local nodes; stay close and out-damage his Regeneration."
+            "notes": "Stay close and out-damage his Regeneration.",
+            "pathNodes": []
            },
            {
             "fightNumber": 4,
@@ -828,7 +847,8 @@
             "classes": "Mystic",
             "primaryChamp": "Red Hulk",
             "backupChamp": "Blade",
-            "notes": "No local nodes; avoid SP2 Heal Reversal while Close Encounters Regeneration is active."
+            "notes": "Avoid SP2 Heal Reversal while Close Encounters Regeneration is active.",
+            "pathNodes": []
            },
            {
             "fightNumber": 5,
@@ -836,7 +856,8 @@
             "classes": "Mystic",
             "primaryChamp": "Blade",
             "backupChamp": "Red Hulk",
-            "notes": "No local nodes; bait SP1 to avoid Invisibility and stay close."
+            "notes": "Bait SP1 to avoid Invisibility and stay close.",
+            "pathNodes": []
            }
           ]
          },
@@ -849,7 +870,8 @@
             "classes": "Skill",
             "primaryChamp": "Blade",
             "backupChamp": "Magik",
-            "notes": "No local nodes; stay close and bait SP1."
+            "notes": "Stay close and bait SP1.",
+            "pathNodes": []
            },
            {
             "fightNumber": 2,
@@ -857,7 +879,8 @@
             "classes": "Skill",
             "primaryChamp": "Blade",
             "backupChamp": "Red Hulk",
-            "notes": "No local nodes; stay in close range."
+            "notes": "Stay in close range.",
+            "pathNodes": []
            },
            {
             "fightNumber": 3,
@@ -865,7 +888,8 @@
             "classes": "Tech",
             "primaryChamp": "Magik",
             "backupChamp": "Blade",
-            "notes": "No local nodes; manage his Breakthroughs while staying close."
+            "notes": "Manage his Breakthroughs while staying close.",
+            "pathNodes": []
            },
            {
             "fightNumber": 4,
@@ -873,7 +897,8 @@
             "classes": "Tech",
             "primaryChamp": "Blade",
             "backupChamp": "Red Hulk",
-            "notes": "No local nodes; vary combos to slow Analysis charges."
+            "notes": "Vary combos to slow Analysis charges.",
+            "pathNodes": []
            },
            {
             "fightNumber": 5,
@@ -881,7 +906,8 @@
             "classes": "Cosmic",
             "primaryChamp": "Magik",
             "backupChamp": "Blade",
-            "notes": "No local nodes; stay close and out-damage his Regeneration."
+            "notes": "Stay close and out-damage his Regeneration.",
+            "pathNodes": []
            }
           ]
          }
@@ -923,52 +949,32 @@
          "coreMechanics": "You cannot build Power normally: you only get a bar when Crossbones fills one, and lose the same amount when he fires. Time Trial Poisons you for 100% of your Health over 60 seconds and he regenerates 25% every 20 seconds, so bring Poison immunity or burst him fast with basic-attack damage.",
          "recommendedCounters": [
           {
-           "champion": "Ghost",
-           "why": "Phases Biohazard Bleeds into Fury buffs and finishes cleanly with SP1 spam or Hood synergy."
-          },
-          {
            "champion": "Omega Red",
-           "why": "Biohazard Bleeds activate Death Field for massive passive damage while resisting Bleed."
+           "why": "Immune to Poison, so Time Trial does nothing, and he shrugs off most Bleed damage."
           },
           {
            "champion": "Iceman",
-           "why": "Triple immunity ignores Biohazard completely; long fight (~350–470 hits), significantly faster with Suicides."
-          },
-          {
-           "champion": "Kushala",
-           "why": "Bleed-immune and Nullifies Vigor Regeneration."
-          },
-          {
-           "champion": "Ægon",
-           "why": "Purifies Bleeds when ramped and easily out-damages Vigor."
-          },
-          {
-           "champion": "King Groot",
-           "why": "Bleed-immune with strong sustain to grind through the fight."
+           "why": "Immune to Poison, so Time Trial does nothing; a long fight that goes much faster with Suicides."
           },
           {
            "champion": "Sentinel",
-           "why": "Double-immune Robot that ignores Biohazard Bleed and Poison."
+           "why": "Poison-immune Robot that ignores Time Trial."
           },
           {
            "champion": "Ultron",
-           "why": "Double-immune Robot that ignores Biohazard Bleed and Poison."
-          },
-          {
-           "champion": "Corvus Glaive",
-           "why": "Ignores Bleed damage while Glaive's Immunity charges are active and deals high burst damage."
-          },
-          {
-           "champion": "Quake",
-           "why": "Can solo via dex-style after removing the Force of Will linked node on the right-side path."
-          },
-          {
-           "champion": "Ghost Rider",
-           "why": "Bleed-immune and can Fate Seal Vigor Regeneration."
+           "why": "Poison-immune Robot that ignores Time Trial."
           },
           {
            "champion": "Emma Frost",
-           "why": "Bleed-immune while in Diamond Form."
+           "why": "Immune to Poison in Diamond Form."
+          },
+          {
+           "champion": "Warlock",
+           "why": "Poison-immune Robot that ignores Time Trial."
+          },
+          {
+           "champion": "Hyperion",
+           "why": "Immune to Poison, so Time Trial does nothing."
           }
          ],
          "weakness": "Poison-immune attackers with high basic-attack damage."
@@ -977,27 +983,27 @@
        "difficulty": {
         "score": 5,
         "label": "Brutal",
-        "why": "Crossbones is the notorious Cavalier roadblock of Act 6.1, combining Biohazard, Vigor Regeneration, and global Power Struggle into a strict roster check."
+        "why": "Crossbones is the notorious Cavalier roadblock of Act 6.1: quest-wide Power Struggle, plus a boss that Poisons you from the first second and keeps healing."
        },
-       "keyNotes": "Global Power Struggle stops normal power gain—you only gain a bar when the defender reaches a bar, and you lose equal bars when they throw a Special. The easy path removes the Bane 2 linked node from Crossbones, leaving Biohazard and Vigor (while a right-side path removes Force of Will to enable Quake). Bring a Bleed-immune or Bleed-resistant counter capable of out-damaging or Nullifying Vigor without hitting his block.",
+       "keyNotes": "Quest-wide Power Struggle stops normal Power gain: you get a bar only when the Defender fills one, and lose the same amount when they use a Special. Crossbones adds Time Trial (Poison), 100% of your Health over 60 seconds, plus Arc Overload healing and a chance to Stun you. Bring a Poison-immune counter for him.",
        "standard": {
-        "teams": "Ghost, Omega Red, Iceman, Kushala, Sentinel, Ultron, or Ghost Rider",
-        "strategy": "Take the Easy Path to remove Bane 2, bring a dedicated Bleed-immune counter for Crossbones, never strike his block (Poison), and plan around Power Struggle limiting Special 2 access."
+        "teams": "Omega Red, Iceman, Sentinel, Ultron, Warlock, Hyperion, or Emma Frost",
+        "strategy": "Swap in a Poison-immune counter for Crossbones at the Choice Node, keep hitting him with basic attacks, and don't count on having your Special 2 when you want it."
        },
        "suicides": {
         "verdict": "Viable",
-        "teams": "Ghost, Omega Red, Iceman, Corvus Glaive",
-        "strategy": "Highly effective for Crossbones—+60% Attack dramatically cuts down the hit count for Iceman and boosts Omega Red's Death Field and Ghost's crits to outpace Vigor.",
-        "masteryTweaks": "Run Willpower and Despair (Despair helps suppress Vigor when debuffs are active).",
-        "hazards": "Power Struggle limits Special timing; avoid spamming Specials with Recoil on non-sustainable champs."
+        "teams": "Omega Red, Iceman, Warlock",
+        "strategy": "The extra attack cuts down the hit count, which matters against Arc Overload's healing. Poison-immune counters take no Liquid Courage damage and ignore Time Trial.",
+        "masteryTweaks": "Run Willpower and Despair (Despair cuts Arc Overload healing while your Debuffs are on him).",
+        "hazards": "Power Struggle limits Special timing; avoid spamming Specials with Recoil on champions without sustain."
        },
        "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
-        "recommendedTeam": "Ghost, Omega Red, Iceman, Kushala, Ægon, King Groot, Sentinel, Ultron, Corvus Glaive, Quake, Ghost Rider, Emma Frost",
-        "globalNotes": "Special 3 activated, Champion Boost (+200% Attack and Health), Health (+400%), and Power Struggle (attacker cannot gain power normally; gain 1 bar when the defender reaches a bar, and lose equal bars when the defender throws a Special). Choice Node available before the boss.",
+        "recommendedTeam": "Ghost or Corvus Glaive for the path; Omega Red, Iceman, Sentinel, Ultron, Warlock, Hyperion or Emma Frost for Crossbones",
+        "globalNotes": "Defenders can use Special 3. Power Struggle: you can't gain Power normally; you get a bar when the Defender fills one, and lose the same amount when they use a Special. Choice Node available before the boss.",
         "paths": [
          {
-          "name": "Easy Path (Removes Bane 2 Link from Crossbones)",
+          "name": "Easy Path",
           "fights": [
            {
             "fightNumber": 1,
@@ -1022,7 +1028,7 @@
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Omega Red",
-            "notes": "Intercept cleanly due to Stun Immune and avoid feeding Masochism Regeneration."
+            "notes": "A Stun that runs out makes him Stun Immune for 5 seconds. Debuffs are Purified and heal him, and you can't heal here (Heal Prevention)."
            },
            {
             "fightNumber": 3,
@@ -1043,7 +1049,7 @@
             "classes": "Cosmic",
             "primaryChamp": "Ghost",
             "backupChamp": "Omega Red",
-            "notes": "No notable local nodes; bait SP1/SP2 cleanly.",
+            "notes": "Bait SP1/SP2 cleanly. Your Bleed Debuffs from him hit harder, and he takes less damage as his Health drops.",
             "pathNodes": [
              "Anamnesis",
              "Enhanced Bleed - 1",
@@ -1074,7 +1080,7 @@
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Omega Red",
-            "notes": "Play intercept-only due to Stun Immune."
+            "notes": "A Stun that runs out makes him Stun Immune for 5 seconds, and your Bleed Debuffs last twice as long."
            },
            {
             "fightNumber": 7,
@@ -1088,7 +1094,7 @@
             ],
             "primaryChamp": "Omega Red",
             "backupChamp": "Iceman",
-            "notes": "Avoid triggering unnecessary buffs (including Dexterity) to prevent Buffet 15% healing."
+            "notes": "Each Buff you trigger (Dexterity included) is Nullified and heals him 5% (7-second cooldown). He also carries Bane, so keep passing the Curse back."
            }
           ]
          }
@@ -1147,11 +1153,11 @@
            "effect": "Each time the Attacker throws the same Special in a row, the Defender gains a Fury Passive granting 50% Attack. If the Attacker lands a Heavy Attack remove 1 of these Fury’s."
           }
          ],
-         "coreMechanics": "Every class except Cosmic triggers a class-specific Sentinel penalty node. Bait and dex SP1 cleanly, survive the 30-second Fisticuffs 3 opening without relying on buffs/debuffs, and manage Plagued Mind power drain.",
+         "coreMechanics": "Every class except Cosmic triggers a class-specific Sentinel penalty node. Bait and dex SP1 cleanly. Fisticuffs blocks all Buffs and Debuffs for the first 10 seconds, and Plagued Mind drains your Power every 30 seconds.",
          "recommendedCounters": [
           {
            "champion": "Medusa",
-           "why": "Cosmic class avoids all five class penalty nodes, and Armor Shatter shuts Sentinel down after Fisticuffs 3 expires."
+           "why": "Cosmic class avoids all five class penalty nodes, and Armor Shatter shuts Sentinel down after the 10-second Fisticuffs opening."
           },
           {
            "champion": "Corvus Glaive",
@@ -1179,7 +1185,7 @@
           },
           {
            "champion": "Void",
-           "why": "Debuff control after Fisticuffs 3 expires."
+           "why": "Debuff control once the 10-second Fisticuffs opening ends."
           },
           {
            "champion": "Ghost",
@@ -1196,24 +1202,24 @@
        "difficulty": {
         "score": 3,
         "label": "Hard",
-        "why": "The easy path stacks Arc Overload 2.0 and Vigorous Assault across five consecutive fights (plus Havok early), while the Sentinel chapter boss penalizes every class except Cosmic—though Sentinel is manageable once you dex SP1 cleanly."
+        "why": "The easy path stacks Arc Overload and Vigorous Assault across five straight fights (plus Havok early), and the Sentinel chapter boss penalizes every class except Cosmic."
        },
-       "keyNotes": "The Cavalier completion finale. Global Hurt Locker punishes throwing the same Special twice in a row with a 5-second Delayed Blast timer (clear with a Heavy attack or take 50% Max HP direct damage). Bring a Havok counter and Heal Block/Nullify/Neurotoxin attackers for the Arc Overload 2.0 + Vigorous Assault stretch, plus a Cosmic or ramping attacker for the Sentinel boss.",
+       "keyNotes": "The Cavalier finale. Quest-wide Repetitive Hate gives the Defender a Fury each time you use the same Special twice in a row (land a Heavy to remove one). Bring a Havok counter and Heal Block, Nullify or Neurotoxin attackers for the Arc Overload + Vigorous Assault stretch, plus a Cosmic or ramping attacker for Sentinel.",
        "standard": {
         "teams": "Colossus or Warlock (for Havok and Arc Overload), Archangel, Morningstar, and Medusa/Corvus Glaive/Hyperion for Sentinel",
-        "strategy": "Alternate SP1 and SP2 (or land a Heavy) to avoid Hurt Locker, bring a Havok counter plus Heal Block/Neurotoxins for the five Vigorous Assault fights, and use a Cosmic or ramping attacker on Sentinel."
+        "strategy": "Vary your Specials (or land a Heavy) so Repetitive Hate doesn't stack, bring a Havok counter plus Heal Block or Neurotoxins for the five Vigorous Assault fights, and use a Cosmic or ramping attacker on Sentinel."
        },
        "suicides": {
         "verdict": "Viable",
         "teams": "Corvus Glaive, Warlock, Colossus, Ghost, Guillotine 2099",
         "strategy": "Run Willpower and Despair; Suicide-friendly attackers clear the Havok and Arc Overload stretch quickly and speed up Sentinel.",
-        "masteryTweaks": "Run Willpower and Despair; remember to alternate Specials under Hurt Locker.",
+        "masteryTweaks": "Run Willpower and Despair; vary your Specials for Repetitive Hate.",
         "hazards": "Plagued Mind on Sentinel drains Power, so avoid taking unnecessary Recoil from low-impact SP1s."
        },
        "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
         "recommendedTeam": "Medusa, Corvus Glaive, Hyperion, Warlock, Colossus, Archangel, Morningstar, Magik, Star-Lord, Quake",
-        "globalNotes": "Special 3 activated, Champion Boost (+200% Attack and Health), Health (+400%), and Hurt Locker (using the same Special twice in a row places a 5s Delayed Blast timer; remove with a Heavy attack or suffer 50% Max HP direct damage). Choice Node available before the boss.",
+        "globalNotes": "Defenders can use Special 3. Repetitive Hate: each time you use the same Special twice in a row, the Defender gains a +50% Attack Fury; a Heavy removes one. Choice Node available before the boss.",
         "paths": [
          {
           "name": "Easy Path (Arc Overload 2.0 / Vigorous Assault Path)",
@@ -1224,7 +1230,8 @@
             "classes": "Skill",
             "primaryChamp": "Corvus Glaive",
             "backupChamp": "Colossus",
-            "notes": "No local nodes; alternate Specials or throw a Heavy to clear Hurt Locker."
+            "notes": "Vary your Specials.",
+            "pathNodes": []
            },
            {
             "fightNumber": 2,
@@ -1232,7 +1239,8 @@
             "classes": "Mutant",
             "primaryChamp": "Colossus",
             "backupChamp": "Warlock",
-            "notes": "No local nodes, but requires an Armor Up or Power Drain counter (Colossus, Warlock, Vision, Havok, or Cyclops) to prevent Plasma Detonation."
+            "notes": "Needs an Armor Up or Power Drain counter (Colossus, Warlock, Vision, Havok or Cyclops) to prevent Plasma Detonation.",
+            "pathNodes": []
            },
            {
             "fightNumber": 3,
@@ -1240,7 +1248,8 @@
             "classes": "Cosmic",
             "primaryChamp": "Corvus Glaive",
             "backupChamp": "Warlock",
-            "notes": "No local nodes; bait SP1 only since SP2 is Unblockable with True Strike."
+            "notes": "Bait SP1 only, since SP2 is Unblockable with True Strike.",
+            "pathNodes": []
            },
            {
             "fightNumber": 4,
@@ -1397,12 +1406,12 @@
        "difficulty": {
         "score": 2,
         "label": "Moderate",
-        "why": "Global Lifecycle requires learning knockdown KO timing (capping shield downtime at 3.5s), but Symbiote Supreme is far more manageable than later 6.2 bosses."
+        "why": "Quest-wide Lifecycle makes you learn to knock down before the finishing hit, but Symbiote Supreme is far more manageable than later 6.2 bosses."
        },
-       "keyNotes": "Introduces global Lifecycle, which prevents knockouts and DoT damage while the shield is active—knock down defenders repeatedly with Heavies or Specials to cap shield downtime at 3.5 seconds before delivering the finishing hit. Watch out for Dismay on the Dormammu miniboss (losing combo deals Direct Damage) and avoid buff-heavy attackers on Symbiote Supreme.",
+       "keyNotes": "Quest-wide Lifecycle: defenders take no damage from damaging Debuffs and have a shield that prevents the knockout and heals them 10%. Knock them down to switch it off (longer each time, up to 5.6 seconds), then finish. Watch Dismay on the Dormammu miniboss, and use few Buffs against Symbiote Supreme.",
        "standard": {
         "teams": "Ghost Trinity, Domino + Red Hulk, Blade + Ghost Rider, Spider-Man (Stark Enhanced), Captain America (Infinity War), Hulk (Ragnarok), Hyperion, Namor, Archangel",
-        "strategy": "Cap Lifecycle downtime at 3.5s via early Heavies/Specials, protect your combo against Dormammu's Dismay, and avoid buff-heavy attackers against Symbiote Supreme."
+        "strategy": "Knock down before the finishing hit (Lifecycle), protect your combo from Dormammu's Dismay, and use Buff-light attackers on Symbiote Supreme."
        },
        "suicides": {
         "verdict": "Viable (Alt Team / Partial)",
@@ -1414,58 +1423,54 @@
        "classOrTagGates": "5-Star and 6-Star (or higher) Champions only (original Chapter 2 path class/rarity gates removed on June 8, 2022)",
        "pathGuide": {
         "recommendedTeam": "Stark Spider-Man, Captain America (Infinity War), Blade (w/ Ghost Rider), Ghost, Corvus Glaive, Magik, Warlock, Hulk (Ragnarok)",
-        "globalNotes": "Special 3 activated, Champion Boost (+250% Attack & Health), Health (+500%), and Lifecycle (defender is immune to damage from debuffs and has a shield preventing knockout; knocking down disables it for 0.50s, scaling by +0.50s per knockdown up to 3.50s; KO attempts while active heal 10% Max Health). Choice Node available before the boss.",
+        "globalNotes": "Defenders can use Special 3. Lifecycle: no damage from damaging Debuffs, and a Knockout Shield that heals the Defender 10% instead of letting them die. A knockdown switches it off for 0.8 seconds, longer each time, up to 5.6 seconds. Choice Node available before the boss.",
         "paths": [
          {
-          "name": "Easy Path (Upper Right, Portal A — Pessimist Path)",
+          "name": "Easy Path (Upper Right, Portal A)",
           "fights": [
            {
             "fightNumber": 1,
             "defender": "Ms. Marvel (Kamala Khan)",
             "classes": "Cosmic",
             "pathNodes": [
-             "Pessimist",
              "Focused Nullify (Regeneration) - 1"
             ],
             "primaryChamp": "Spider-Man (Stark Enhanced)",
             "backupChamp": "Captain America (Infinity War)",
-            "notes": "Use Heavies or Specials early to cap Lifecycle downtime at 3.5s (purple shield icon) before going for the KO."
+            "notes": "Your Regeneration Buffs are likely to be Nullified, giving her Power. Knock her down before the KO."
            },
            {
             "fightNumber": 2,
             "defender": "Ms. Marvel",
             "classes": "Cosmic",
             "pathNodes": [
-             "Pessimist",
              "Cornered - 1"
             ],
             "primaryChamp": "Mephisto",
             "backupChamp": "Sentinel",
-            "notes": "Avoid debuff-reliant damage since Lifecycle negates DoT damage and Cornered grants +300% Power Gain."
+            "notes": "Don't apply damaging Debuffs: Lifecycle cancels their damage and Cornered doubles her Power gain while one is on her."
            },
            {
             "fightNumber": 3,
             "defender": "Captain Marvel (Classic)",
             "classes": "Cosmic",
             "pathNodes": [
-             "Pessimist",
              "Bubble Shield - 1"
             ],
             "primaryChamp": "Spider-Man (Stark Enhanced)",
             "backupChamp": "Hulk (Ragnarok)",
-            "notes": "Knock down with a Heavy or stun-lock before delivering the KO hit."
+            "notes": "Block sparingly (Bubble Shield), and knock her down or Stun her before the KO."
            },
            {
             "fightNumber": 4,
             "defender": "Captain Marvel",
             "classes": "Cosmic",
             "pathNodes": [
-             "Pessimist",
              "Energy Sensitive"
             ],
             "primaryChamp": "Mephisto",
             "backupChamp": "Captain America (Infinity War)",
-            "notes": "Standard Cosmic lane fight; time the KO during Lifecycle shield downtime."
+            "notes": "She builds extra Energy Charges when she blocks, is struck or uses Special 1."
            },
            {
             "fightNumber": 5,
@@ -1477,7 +1482,7 @@
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Corvus Glaive",
-            "notes": "His Specials are Unblockable, so dodge them; finish during Lifecycle downtime."
+            "notes": "He steals Health while above 75% (Pessimist), and his Specials are Unblockable, so dex them."
            },
            {
             "fightNumber": 6,
@@ -1532,7 +1537,7 @@
            "effect": "Whenever the Attacker activates Dexterity for any hit from the Defender's Special Attacks, the Attacker gains a stacking 40% Fury Buff, Max 10 for 7 seconds, paused during the Defender's Special Attacks."
           }
          ],
-         "coreMechanics": "He takes 90% less damage unless you have a Fury active, and striking him can Poison you. Keep a Fury up through the whole fight. His random signature passives and Poison/Debuff transfer make Debuff-immune Robots the safest pick.",
+         "coreMechanics": "He takes 90% less damage unless you have a Fury active, and striking him can Poison you. Dexterity against his Specials gives you a Fury (Dex-Fury), but each Buff that expires feeds him Power (Prey on the Weak). His random signature passives and Poison/Debuff transfer make Debuff-immune Robots the safest pick.",
          "recommendedCounters": [
           {
            "champion": "Warlock",
@@ -1540,7 +1545,7 @@
           },
           {
            "champion": "Hulk (Ragnarok)",
-           "why": "With Heimdall + Angela/Hela Fury synergy, Face Me mitigates E.M.P. Modification passive Shock."
+           "why": "With a Heimdall + Angela/Hela synergy he gets the Fury that Caustic Temper requires."
           },
           {
            "champion": "Captain Marvel",
@@ -1548,7 +1553,7 @@
           },
           {
            "champion": "Quake",
-           "why": "Works with Heimdall + Angela synergy to bypass hits and Backblast."
+           "why": "With a Heimdall + Angela synergy for Fury, she never has to strike him and risk the Poison."
           },
           {
            "champion": "Hyperion",
@@ -1560,7 +1565,7 @@
           },
           {
            "champion": "Nebula",
-           "why": "Robot immunities plus Shock immunity (requires Fury synergy)."
+           "why": "Robot immunities against his Poison (needs a Fury synergy)."
           },
           {
            "champion": "Captain America (Infinity War)",
@@ -1573,24 +1578,24 @@
        "difficulty": {
         "score": 4,
         "label": "Very Hard",
-        "why": "Mister Sinister is one of Act 6.2's biggest roster checks, stacking Caustic Temper, E.M.P. Modification, and Backblast—plus his later champion buff converts transferred DoT debuffs into Degeneration against non-Robots."
+        "why": "Mister Sinister is one of Act 6.2's biggest roster checks: you do 90% less damage without a Fury, and striking him can Poison you."
        },
-       "keyNotes": "Global Backblast doubles your Critical Damage but inflicts an Incinerate debuff if a crit exceeds 5% of Defender max health or you land 4+ guaranteed crits, punishing champions like Corvus Glaive. Mister Sinister's Caustic Temper requires an active Fury buff for normal damage alongside Poison/Degeneration and E.M.P. Modification Shock management. Pairing Warlock with Ultron or Vision (or using Heimdall + Angela/Hela synergy) solves the boss cleanly.",
+       "keyNotes": "Quest-wide Critical Focus raises your Critical Rating by up to 25% with your current Power. Mister Sinister only takes full damage while you have a Fury (Caustic Temper), can Poison you when struck, and starts with 3 random signature passives. Using Dexterity against his Specials gives you a Fury (Dex-Fury).",
        "standard": {
         "teams": "Warlock (+ Ultron/Vision), Captain Marvel, Hulk (Ragnarok) (+ Heimdall/Angela), Ghost Trinity, Domino + Red Hulk",
-        "strategy": "Avoid guaranteed-crit attackers on the Backblast lane, bring a Havok counter, and use a Robot or Poison-immune Fury attacker (or synergy) for Mister Sinister."
+        "strategy": "Watch No Retreat on Black Widow, bring a Havok counter, and bring a Poison-immune attacker with a reliable Fury for Mister Sinister."
        },
        "suicides": {
         "verdict": "Not viable",
         "teams": "Warlock (w/ Ultron synergy), Ghost (paths only)",
-        "strategy": "Not viable for non-Robot boss attackers since Sinister's buff converts DoT debuffs into Degeneration alongside Poison and E.M.P. Shock; Robots like Warlock can tolerate them, and Ghost can phase Backblast Incinerates on the path.",
+        "strategy": "Not viable for non-Robot attackers on Sinister: he turns your damaging Debuffs into Degeneration on top of his Poison. Robots like Warlock can tolerate them.",
         "masteryTweaks": "Disable Suicides for Mister Sinister unless using a Robot counter like Warlock.",
-        "hazards": "Sinister transfers Degeneration to non-Robots and stacks E.M.P. Modification Shock with Recoil."
+        "hazards": "Sinister turns your damaging Debuffs into Degeneration, on top of Recoil and his Caustic Temper Poison."
        },
        "classOrTagGates": "5-Star and 6-Star (or higher) Champions only (original Chapter 2 path class/rarity gates removed on June 8, 2022)",
        "pathGuide": {
         "recommendedTeam": "Warlock (w/ Ultron or Vision synergy), Captain Marvel, Hulk (Ragnarok) (w/ Heimdall + Angela/Hela), Ghost Trinity, Hyperion, Medusa",
-        "globalNotes": "Special 3 activated, Champion Boost, Health, and Backblast (Attacker's Critical Damage is doubled, but if a critical hit exceeds 5% of Defender max health or the Attacker lands 4+ guaranteed crits, the Attacker suffers an Incinerate debuff dealing damage equal to their last crit over 5s). Choice Node available before the boss.",
+        "globalNotes": "Defenders can use Special 3. Critical Focus: your Critical Rating rises by up to 25% with your current Power. Choice Node available before the boss.",
         "paths": [
          {
           "name": "Easy Path (Kinetic Reactor / Explosive Personality Lane)",
@@ -1601,7 +1606,10 @@
             "classes": "Skill",
             "primaryChamp": "Ghost",
             "backupChamp": "Warlock",
-            "notes": "Avoid guaranteed-crit attackers that trigger Backblast Incinerate."
+            "notes": "No Retreat: don't dash back twice within 1.2 seconds or you take heavy Degeneration.",
+            "pathNodes": [
+             "No Retreat!"
+            ]
            },
            {
             "fightNumber": 2,
@@ -1609,7 +1617,8 @@
             "classes": "Science",
             "primaryChamp": "Ghost",
             "backupChamp": "Warlock",
-            "notes": "Standard Backblast management."
+            "notes": "",
+            "pathNodes": []
            },
            {
             "fightNumber": 3,
@@ -1617,7 +1626,8 @@
             "classes": "Science",
             "primaryChamp": "Ghost",
             "backupChamp": "Captain America (Infinity War)",
-            "notes": "Use MLL combos after Parry to manage Auto-Block."
+            "notes": "Use MLL combos after Parry to manage Auto-Block.",
+            "pathNodes": []
            },
            {
             "fightNumber": 4,
@@ -1625,7 +1635,8 @@
             "classes": "Science",
             "primaryChamp": "Ghost",
             "backupChamp": "Warlock",
-            "notes": "Avoid Mystic and Energy attacks."
+            "notes": "Avoid Mystic and Energy attacks.",
+            "pathNodes": []
            },
            {
             "fightNumber": 5,
@@ -1645,7 +1656,11 @@
             "classes": "Mutant",
             "primaryChamp": "Warlock",
             "backupChamp": "Hulk (Ragnarok)",
-            "notes": "Bring an Armor Up counter or Hulk (Ragnarok) to manage Plasma Detonation."
+            "notes": "Bring an Armor Up counter or Hulk (Ragnarok) for Plasma Detonation. Crumbling Armor breaks your Armor if you go 6 seconds without landing a hit.",
+            "pathNodes": [
+             "Crumbling Armor",
+             "Enhanced Power Gain - 1"
+            ]
            }
           ]
          }
@@ -1692,7 +1707,7 @@
            "effect": "Each time the Defender receives a Stun Debuff, they reduce the Duration of further Stun Debuffs by 10%."
           }
          ],
-         "coreMechanics": "Manage global Icarus with frequent Heavy attacks so Furies do not expire or exceed 8 stacks, while avoiding Omega Red's Death Spores and Life Steal (boosted 150% by Recovery). Robots or burst SP2 nukers like Corvus Glaive and Ghost end the fight quickly.",
+         "coreMechanics": "Land Heavies to keep your Rising Sun Furies under 10, and avoid Omega Red's Death Spores and Life Steal. His Regeneration is boosted 150%, his Debuffs last twice as long, and Special 1 and 2 start Unblockable. Robots or burst SP2 attackers like Corvus Glaive and Ghost end the fight quickly.",
          "recommendedCounters": [
           {
            "champion": "Ghost",
@@ -1704,11 +1719,11 @@
           },
           {
            "champion": "Archangel",
-           "why": "Natural Parry-Heavy playstyle clears Icarus Furies while shutting down Recovery."
+           "why": "Natural Parry-Heavy playstyle clears your Furies while shutting down his Recovery."
           },
           {
            "champion": "Hyperion",
-           "why": "Parry-Heavy loop clears Icarus cleanly and stacks massive damage."
+           "why": "A Parry-Heavy loop clears Furies cleanly and stacks massive damage."
           },
           {
            "champion": "Nick Fury",
@@ -1716,11 +1731,7 @@
           },
           {
            "champion": "Domino",
-           "why": "Heavy-spam with Red Hulk synergy clears Icarus constantly."
-          },
-          {
-           "champion": "Killmonger",
-           "why": "With Void synergy, heals from Icarus debuffs on the paths (less effective on Omega Red himself)."
+           "why": "Heavy-spam with the Red Hulk synergy clears Furies constantly."
           }
          ],
          "weakness": "Robots (immune to Death Spores), Parry-Heavy attackers (Archangel, Hyperion), and burst SP2 nukers (Ghost, Corvus Glaive)."
@@ -1729,24 +1740,24 @@
        "difficulty": {
         "score": 2,
         "label": "Moderate",
-        "why": "Omega Red's boss nodes are relatively tame compared to 6.2.2 and 6.2.5 once you use Parry-Heavy cycles to clear Icarus Furies."
+        "why": "Omega Red's boss nodes are tame compared to 6.2.2 and 6.2.5 once you keep clearing your Rising Sun Furies with Heavy Attacks."
        },
-       "keyNotes": "Global Icarus grants Fury buffs on hits, but exceeding 8 Furies or letting one expire inflicts heavy Degeneration—land a Heavy attack to clear Furies safely with no penalty. Avoid Mystic lanes (Doctor Strange, Symbiote Supreme) that Nullify your Icarus Furies into instant Degeneration. Killmonger with Void synergy cheeses Icarus paths by healing off the debuffs.",
+       "keyNotes": "Quest-wide Rising Sun gives you a Fury every time you strike the Defender. Past 10, each new one inflicts stacking Degeneration; landing a Heavy clears them safely. Omega Red's Special 1 and 2 start Unblockable and his Regeneration is far stronger.",
        "standard": {
-        "teams": "Ghost, Corvus Glaive, Archangel, Hyperion, Domino (w/ Red Hulk), or Killmonger (w/ Void synergy for paths)",
-        "strategy": "Throw Heavies frequently to clear Icarus Furies before 8 stacks, avoid Mystic Nullify lanes, and burst Omega Red with Ghost, Corvus Glaive, or a Robot."
+        "teams": "Ghost, Corvus Glaive, Archangel, Hyperion, or Domino (w/ Red Hulk)",
+        "strategy": "Land a Heavy before your Furies pass 10, and burst down Omega Red with Ghost, Corvus Glaive or a Robot."
        },
        "suicides": {
         "verdict": "Viable (Alt Team / Partial)",
         "teams": "Ghost, Corvus Glaive, Robots",
-        "strategy": "Robots, Ghost, and Corvus Glaive handle Omega Red's Death Spores and Icarus cleanly with Suicides; Killmonger + Void synergy also turns path debuffs into healing.",
+        "strategy": "Robots, Ghost and Corvus Glaive handle Omega Red's Death Spores cleanly with Suicides.",
         "masteryTweaks": "Keep Willpower active; avoid non-immune attackers on Omega Red since Bleed triggers Death Field.",
         "hazards": "Double Edge Bleed immediately activates Omega Red's Death Field on non-Bleed-immune champions."
        },
        "classOrTagGates": "5-Star and 6-Star (or higher) Champions only (original Chapter 2 path class/rarity gates removed on June 8, 2022)",
        "pathGuide": {
-        "recommendedTeam": "Ghost, Corvus Glaive, Archangel, Hyperion, Killmonger (w/ Void synergy), Nick Fury, Domino, Robots",
-        "globalNotes": "Special 3 activated, Champion Boost, Health, and Icarus (Attacker gains Fury buffs on hits; gaining more than 8 Fury buffs or letting one expire inflicts Degeneration dealing 100% Defender Attack over 4s; landing a Heavy Attack removes Fury buffs with no penalty). Choice Node available before the boss.",
+        "recommendedTeam": "Ghost, Corvus Glaive, Archangel, Hyperion, Nick Fury, Domino, Robots",
+        "globalNotes": "Defenders can use Special 3. Rising Sun: each strike gives you a 2.5% Attack Fury for 25 seconds; past 10, each new one inflicts stacking Degeneration. A Heavy Attack removes them. Choice Node available before the boss.",
         "paths": [
          {
           "name": "Easy Path (2023 MCOC Encyclopedia Easy Path — 8 Path Fights)",
@@ -1757,7 +1768,8 @@
             "classes": "Cosmic",
             "primaryChamp": "Ghost",
             "backupChamp": "Hyperion",
-            "notes": "Use Heavy attacks regularly to clear Icarus Furies."
+            "notes": "Land Heavies regularly to clear your Rising Sun Furies.",
+            "pathNodes": []
            },
            {
             "fightNumber": 2,
@@ -1765,7 +1777,8 @@
             "classes": "Cosmic",
             "primaryChamp": "Ghost",
             "backupChamp": "Archangel",
-            "notes": "Standard Icarus Parry-Heavy rhythm."
+            "notes": "Finish combos with a Heavy to keep your Furies low.",
+            "pathNodes": []
            },
            {
             "fightNumber": 3,
@@ -1773,7 +1786,8 @@
             "classes": "Cosmic",
             "primaryChamp": "Ghost",
             "backupChamp": "Archangel",
-            "notes": "Watch Auto-Block while resetting Icarus with Heavies."
+            "notes": "Watch Auto-Block while clearing Furies with Heavies.",
+            "pathNodes": []
            },
            {
             "fightNumber": 4,
@@ -1781,7 +1795,8 @@
             "classes": "Mutant",
             "primaryChamp": "Corvus Glaive",
             "backupChamp": "Ghost",
-            "notes": "Watch Inverted Controls on Specials and Diamond Form."
+            "notes": "Watch Inverted Controls on Specials and Diamond Form.",
+            "pathNodes": []
            },
            {
             "fightNumber": 5,
@@ -1789,7 +1804,8 @@
             "classes": "Skill",
             "primaryChamp": "Ghost",
             "backupChamp": "Hyperion",
-            "notes": "Standard Icarus management."
+            "notes": "",
+            "pathNodes": []
            },
            {
             "fightNumber": 6,
@@ -1797,7 +1813,8 @@
             "classes": "Skill",
             "primaryChamp": "Ghost",
             "backupChamp": "Archangel",
-            "notes": "Standard Icarus management."
+            "notes": "",
+            "pathNodes": []
            },
            {
             "fightNumber": 7,
@@ -1805,7 +1822,8 @@
             "classes": "Mystic",
             "primaryChamp": "Ghost",
             "backupChamp": "Corvus Glaive",
-            "notes": "Be careful of Odd-combo Nullify/Loa interactions with Icarus Furies."
+            "notes": "Watch his odd-combo Nullify and Loa interactions with your Furies.",
+            "pathNodes": []
            },
            {
             "fightNumber": 8,
@@ -1813,7 +1831,8 @@
             "classes": "Cosmic",
             "primaryChamp": "Ghost",
             "backupChamp": "Hyperion",
-            "notes": "Standard Icarus management."
+            "notes": "",
+            "pathNodes": []
            }
           ]
          }
@@ -1860,7 +1879,7 @@
            "effect": "At the start of the fight, the Defender gains a Kinetic Shield preventing and storing all damage, except from Special Attack 3, for 10 seconds. If the Defender strikes the Attacker or their Block while this Shield is active, all stored damage is dealt to the Attacker. When the shield expires, all stored damage is dealt to the Defender. The Shield has a 25 second cooldown."
           }
          ],
-         "coreMechanics": "Never get hit or even block/parry while Destructive Feedback's 10-second Kinetic Shield is active, or all stored damage reflects straight onto you. Play passively or intercept during the shield, bait Kingpin's easy SP1, and unload damage during the 15-second cooldown (or use SP3, which bypasses shield storage).",
+         "coreMechanics": "Don't let him hit you or your Block while the 10-second Kinetic Shield is up, or all the stored damage lands on you. Play passively or intercept, bait his SP1, then unload after the shield drops (Special 3 gets through it). A Stun that runs out makes him Stun Immune for 5 seconds, he gains Power from Debuffs he is immune to, and he is Unblockable below 25% Health.",
          "recommendedCounters": [
           {
            "champion": "Ghost",
@@ -1872,7 +1891,7 @@
           },
           {
            "champion": "Nick Fury",
-           "why": "Massive Bleed and burst output melt Kingpin during the 15s shield downtime."
+           "why": "Massive Bleed and burst output melt Kingpin between shields."
           }
          ],
          "weakness": "Disciplined interceptors who avoid blocking during the 10s Kinetic Shield and bait SP1 cleanly."
@@ -1881,24 +1900,24 @@
        "difficulty": {
         "score": 3,
         "label": "Hard",
-        "why": "Global Destructive Feedback severely punishes muscle-memory parries during the 10-second Kinetic Shield (reflecting stored damage back on block), and The Hood miniboss carries Bane."
+        "why": "The path is ordinary; the check is Kingpin, whose Kinetic Shield sends the stored damage back if he hits you while it is up."
        },
-       "keyNotes": "Global Destructive Feedback places a 10-second Kinetic Shield on defenders every 15 seconds—all damage attempted (except Special 3) is stored, and if the defender hits you or your block while active, all stored damage reflects straight back onto you. Play passively or intercept during the 10-second shield, then unload during the 15-second cooldown. Watch out for The Hood (Bane) right before Kingpin.",
+       "keyNotes": "Kingpin carries Destructive Feedback: a 10-second Kinetic Shield at the start, then on a 25-second cooldown, storing all damage except Special 3. If he strikes you or your Block while it is up, it all comes back at you. The path's main fight is The Hood (Bane, Optimist).",
        "standard": {
         "teams": "Ghost, Spider-Man (Stealth Suit), Nick Fury, and strong interceptors",
-        "strategy": "Never hit into block or parry during the 10s Destructive Feedback shield, transfer Bane cleanly on The Hood, and bait Kingpin's SP1."
+        "strategy": "Pass Bane back quickly on The Hood; against Kingpin, don't get hit or block while the Kinetic Shield is up, and bait his SP1."
        },
        "suicides": {
         "verdict": "Viable (Alt Team / Partial)",
         "teams": "Ghost, Corvus Glaive",
-        "strategy": "No global anti-DoT node, so Suicide-friendly interceptors like Ghost work well, though Recoil hurts long Destructive Feedback fights if throwing wasted Specials during shield windows.",
-        "masteryTweaks": "Time Specials strictly during the 15s shield cooldown (or use SP3).",
+        "strategy": "Suicide-friendly interceptors like Ghost work well, though Recoil hurts if you waste Specials into Kingpin's shield.",
+        "masteryTweaks": "Time Specials between Kingpin's shields (or use SP3).",
         "hazards": "Recoil chip damage on long Stun-Immune Kingpin fights."
        },
        "classOrTagGates": "5-Star and 6-Star (or higher) Champions only (original Chapter 2 path class/rarity gates removed on June 8, 2022)",
        "pathGuide": {
         "recommendedTeam": "Ghost, Spider-Man (Stealth Suit), Nick Fury, and high-damage interceptors",
-        "globalNotes": "Special 3 activated, Champion Boost, Health, and Destructive Feedback (start of fight and every 15s cooldown, Defender gains a 10s Kinetic Shield storing all attempted damage except SP3; if Defender strikes Attacker or their Block while active, all stored damage reflects onto the Attacker; when shield expires, stored damage deals to Defender). Choice Node available before the boss.",
+        "globalNotes": "Defenders can use Special 3. There is no other quest-wide node. Choice Node available before the boss.",
         "paths": [
          {
           "name": "Easy Path (Confirmed Final Stretch before Kingpin)",
@@ -1909,18 +1928,20 @@
             "classes": "Mystic",
             "primaryChamp": "Ghost",
             "backupChamp": "Nick Fury",
-            "notes": "Do not block or parry while Destructive Feedback Kinetic Shield is active; unload during the 15s downtime."
+            "notes": "",
+            "pathNodes": []
            },
            {
             "fightNumber": 2,
             "defender": "The Hood",
             "classes": "Mystic",
             "pathNodes": [
-             "Bane - 1"
+             "Bane - 1",
+             "Optimist"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Spider-Man (Stealth Suit)",
-            "notes": "Key miniboss fight (Bane deals 2.5% current Health Direct Damage/sec). Manage Invisibility and transfer Bane cleanly while respecting the 10s Kinetic Shield."
+            "notes": "Key fight. Bane drains whoever holds the Curse, so pass it back quickly. Below 25% Health, Optimist gives The Hood Fury, Armor Up and Health Steal."
            }
           ]
          }
@@ -1979,11 +2000,11 @@
            "effect": "The Attacker gains 1 Damage Reflection Charge for every 15 hits in their Combo Meter. When the Defender would be Knocked Out, a Charge is consumed to prevent it and deal damage to the Attacker equal to the Defender's Attack. Intercepting the Defender removes 2 Charges, and striking with the first hit of a Heavy Attack removes 1 Charge."
           }
          ],
-         "coreMechanics": "Keep your team alive: each KO costs you 12.5% Attack and Ability Accuracy. Hold no Buffs if you can (Spite gives him 18% Power per second while you have one). On a finishing blow he spends a Do Not Go Gentle charge to survive and reflect his Attack, so intercept or open with a Heavy to strip charges first.",
+         "coreMechanics": "Keep your team alive: each KO costs you 12.5% Attack and Ability Accuracy. Hold no Buffs if you can (Spite gives him 18% Power per second while you have one). You gain a Do Not Go Gentle charge every 15 hits; on a finishing blow one is spent to keep him alive and hit you with his Attack, so intercept or open with a Heavy to strip charges first.",
          "recommendedCounters": [
           {
            "champion": "Quake",
-           "why": "Bypasses Astral Evade, Spite, Special Delivery, and Hurt Locker completely."
+           "why": "Bypasses Astral Evade and Spite."
           },
           {
            "champion": "Spider-Gwen",
@@ -2020,24 +2041,24 @@
        "difficulty": {
         "score": 5,
         "label": "Brutal",
-        "why": "Combines global Do Not Go Gentle across every fight with a stacked Mordo boss carrying Strength in Numbers, Special Delivery, Hurt Locker, Spite, and Recovery."
+        "why": "Nearly every path defender has a bigger Special crit, and Mordo stacks Spite, Recovery, Strength in Numbers and a Do Not Go Gentle charge that saves him from the finishing hit."
        },
-       "keyNotes": "Global Do Not Go Gentle builds 1 charge every 5 hits and reflects lethal damage if you attempt a KO while holding charges—intercept to remove 2 charges or land a Heavy attack to remove 1 charge before finishing. Keep your full team alive for Mordo's Strength in Numbers - 1 node, alternate Specials for Hurt Locker, and bring a Slow or Quake counter for Astral Evade.",
+       "keyNotes": "No quest-wide node. Path defenders carry Godslayer and mostly boosted crits, so don't eat their Specials. Keep your whole team alive for Mordo's Strength in Numbers, hold no Buffs if you can (Spite), strip your Do Not Go Gentle charges before the finisher, and bring a Slow champion or Quake for Astral Evade.",
        "standard": {
         "teams": "Ghost Trinity, Domino + Red Hulk, Blade + Ghost Rider, Quake, Warlock, Captain America (Infinity War), Spider-Gwen, She-Hulk, Spider-Man (Stealth Suit)",
-        "strategy": "Keep all 5 teammates alive for Strength in Numbers, bring Power Drain for Gwenpool, clear Do Not Go Gentle charges via Heavies/intercepts before KOs, and counter Mordo with Quake or a Slow champion."
+        "strategy": "Keep all five teammates alive for Strength in Numbers, bring Power Drain for Gwenpool, and counter Mordo with Quake or a Slow champion, removing Do Not Go Gentle charges with intercepts or Heavies before the KO."
        },
        "suicides": {
-        "verdict": "Not viable",
-        "teams": "Quake (bypasses Recoil)",
-        "strategy": "Not viable on Mordo because Special Delivery + Hurt Locker impose a heavy Recoil tax and Spite punishes Willpower/Buffs; only Quake avoids Recoil cleanly.",
-        "masteryTweaks": "Disable Suicides before fighting Mordo unless soloing with Quake.",
-        "hazards": "Special Delivery forces frequent Specials (Recoil) while Spite feeds Mordo Power Gain."
+        "verdict": "Viable (Alt Team / Partial)",
+        "teams": "Quake (takes no Recoil)",
+        "strategy": "No node forces extra Special Attacks here. Run Suicides with champions that don't lean on Buffs against Mordo.",
+        "masteryTweaks": "Turn Suicides off if your Mordo counter relies on Special Attacks or Buffs.",
+        "hazards": "Mordo's Spite feeds on your Buffs; Recoil on Special-heavy champions."
        },
        "classOrTagGates": "5-Star and 6-Star (or higher) Champions only (original Chapter 2 path class/rarity gates removed on June 8, 2022)",
        "pathGuide": {
         "recommendedTeam": "Quake, Spider-Gwen, She-Hulk, Spider-Man (Stealth Suit), Void, Archangel, Wasp, Blade (+ Ghost Rider), Warlock",
-        "globalNotes": "Special 3 activated, Champion Boost, Health, and Do Not Go Gentle (Attacker gains 1 charge every 5 hits; attempting to KO the Defender while holding 1+ charges consumes a charge instead and deals Defender's attack damage to Attacker; intercepting removes 2 charges and landing a Heavy removes 1 charge safely). Choice Node available before the boss.",
+        "globalNotes": "Defenders can use Special 3. There is no other quest-wide node. Choice Node available before the boss.",
         "paths": [
          {
           "name": "Easy Path (Portal 9 -> Path C — 8 Path Fights)",
@@ -2054,7 +2075,7 @@
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Blade",
-            "notes": "Watch Hela's Indestructible and clear Do Not Go Gentle charges before KO."
+            "notes": "Watch her Indestructible. She starts with a bar of Power (Hell Lords) and is harder to Nullify."
            },
            {
             "fightNumber": 2,
@@ -2067,7 +2088,7 @@
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Blade",
-            "notes": "Clear charges via Heavy attacks or intercepts before KO."
+            "notes": "His Furies and your Bleed Debuffs are stronger here; dex his Specials."
            },
            {
             "fightNumber": 3,
@@ -2107,7 +2128,7 @@
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Blade",
-            "notes": "Drop Do Not Go Gentle charges before delivering the KO."
+            "notes": "She steals Health above 75% and below 25% Health (Pessimist, Optimist), so burst through both ends."
            },
            {
             "fightNumber": 6,
@@ -2121,7 +2142,7 @@
             ],
             "primaryChamp": "Spider-Man (Stealth Suit)",
             "backupChamp": "Ghost",
-            "notes": "Bring an Evade/Slow counter to neutralize Spry and Symbiote Evade."
+            "notes": "Bring an Evade counter: each Evade Fatigues your Critical Rating (Spry), and his hits can Stun you."
            },
            {
             "fightNumber": 7,
@@ -2135,7 +2156,7 @@
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Blade",
-            "notes": "Drop Do Not Go Gentle charges before KO."
+            "notes": "You can't heal here, and each strike wears down his huge Armor Rating (Breakthrough)."
            },
            {
             "fightNumber": 8,
@@ -2150,7 +2171,7 @@
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Warlock",
-            "notes": "Intercept (not Parry-Heavy) to remove Do Not Go Gentle charges against Stun Immunity."
+            "notes": "A Stun that runs out makes him Stun Immune for 5 seconds, so intercept. The first hit of his Special 2 is Unblockable."
            }
           ]
          }
@@ -2171,7 +2192,7 @@
          "championId": "the-champion-power-stone",
          "name": "The Champion (Power Stone)",
          "class": "Cosmic",
-         "questNotes": "1 center path with 8 split paths (9 to 21 opponents per path). All 4 original Class/Rarity gates and 4 Linked Nodes (Burden of Might, Aspect of Death, Dismay, Prove Yourself) were removed on June 8, 2022. Clearing the center path removes remaining Linked Nodes.",
+         "questNotes": "1 center path with 8 split paths (9 to 21 opponents per path).",
          "bossNodes": [
           {
            "name": "Power Stone",
@@ -2279,7 +2300,7 @@
         "label": "Brutal",
         "why": "Chapter 2 boss The Champion (Power Stone) demands strict buff/Unstoppable control across 4 phases and clean Dexterity timing on his SP1 headbutt 3 times in the final 10% phase—even after the June 8, 2022 rework."
        },
-       "keyNotes": "Heavily reworked on June 8, 2022: 4 linked boss nodes (Burden of Might, Aspect of Death, Dismay, Prove Yourself) were removed, phase health caps were added so he cannot regen back out of a phase, Phase 4 Indestructible Charges were reduced from 5 to 3, and a Choice Node was added before the boss. Clear the lane with your best path team (watch out for Magik and Void) and swap in a dedicated Mystic or Slow counter for The Champion.",
+       "keyNotes": "Reworked on June 8, 2022: 4 linked boss nodes were removed, phase health caps were added so he cannot regenerate back out of a phase, Phase 4 Indestructible Charges were cut from 5 to 3, and a Choice Node was added before the boss. Clear your lane (watch for Magik and Void) and swap in a Mystic or Slow counter for The Champion.",
        "standard": {
         "teams": "Doctor Doom, Symbiote Supreme, Rintrah, She-Hulk, Captain America (Infinity War), plus path clears like Nick Fury",
         "strategy": "Clear the lane with your best path team, swap in your top Champion boss counter at the Choice Node, control Unstoppable through Phases 1–3, and Dex the SP1 headbutt 3 times in Phase 4 before finishing with Specials."
@@ -2293,7 +2314,7 @@
        "classOrTagGates": "5-Star and 6-Star (or higher) Champions only (original 4x class/rarity gates removed on June 8, 2022)",
        "pathGuide": {
         "recommendedTeam": "Doctor Doom, Symbiote Supreme, Rintrah, The Hood, She-Hulk, Morningstar, Magik, Captain America (Infinity War), Nick Fury (for path Void)",
-        "globalNotes": "Special 3 activated, Champion Boost, Health, and 1 center path + 8 split paths (9–21 fights/path). Original 4 linked boss nodes (Burden of Might, Aspect of Death, Dismay, Prove Yourself) removed on June 8, 2022. Choice Node available before the boss.",
+        "globalNotes": "No quest-wide node. One center path and 8 split paths (9–21 fights per path). Choice Node available before the boss.",
         "paths": [
          {
           "name": "Notable Path Hazards (Before Choice Node)",
@@ -2304,7 +2325,10 @@
             "classes": "Mystic",
             "primaryChamp": "Blade",
             "backupChamp": "Doctor Doom",
-            "notes": "Notable tough path fight; manage Limbo damage cleanly."
+            "notes": "Notable tough path fight; manage Limbo damage cleanly.",
+            "pathNodes": [
+             "Energize - 1"
+            ]
            },
            {
             "fightNumber": 2,
@@ -2312,7 +2336,10 @@
             "classes": "Science",
             "primaryChamp": "Nick Fury",
             "backupChamp": "Ghost",
-            "notes": "Notable tough path fight; Nick Fury shrugs/bursts Void cleanly."
+            "notes": "Notable tough path fight; Nick Fury shrugs/bursts Void cleanly.",
+            "pathNodes": [
+             "Unblockable Finale"
+            ]
            }
           ]
          }
@@ -2355,7 +2382,7 @@
          "recommendedCounters": [
           {
            "champion": "Symbiote Supreme",
-           "why": "SP3 Bleed loop plus Nullify/Stagger shreds Medusa without triggering Buffet."
+           "why": "SP3 Bleed loop plus Nullify/Stagger shreds Medusa."
           },
           {
            "champion": "Black Widow (Claire Voyant)",
@@ -2363,11 +2390,11 @@
           },
           {
            "champion": "Nick Fury",
-           "why": "Massive Bleed output and Unblockable at 16+ charges ignore Auto-Block."
+           "why": "Massive Bleed output, and Unblockable at 15+ Tactical Charges."
           },
           {
            "champion": "Gwenpool",
-           "why": "Buff-free constant Bleed damage avoids feeding Buffet."
+           "why": "Constant Bleed damage without relying on Buffs."
           },
           {
            "champion": "Killmonger",
@@ -2387,7 +2414,7 @@
           },
           {
            "champion": "Warlock",
-           "why": "Heal Block suppresses Buffet while applying Heavy Bleeds."
+           "why": "Heal Block and heavy Bleeds."
           },
           {
            "champion": "Archangel",
@@ -2400,82 +2427,77 @@
        "difficulty": {
         "score": 4,
         "label": "Very Hard",
-        "why": "Easy Biohazard path if you bring double immunes, but the Black Bolt miniboss (Lifecycle/Limber/Lionheart) and Medusa boss (Do You Bleed? + Buffet) heavily punish rosters lacking strong non-buff Bleeders."
+        "why": "The path is manageable, but the Black Bolt miniboss (Lifecycle, Lionheart) and the Medusa boss, who needs an active Bleed, punish rosters without a strong Bleeder."
        },
-       "keyNotes": "No unique quest global node—difficulty centers on path linked nodes (Biohazard on the easy path), a tricky Black Bolt miniboss with Lifecycle and Lionheart, and the Medusa boss who only takes damage from Bleed (and blocked hits) while healing 5% every 7 seconds via Buffet. Swap in a premier Bleeder at the Choice Node and minimize Dexterity Precision buffs against Medusa.",
+       "keyNotes": "No quest-wide node. The path has one node on most fights, then a tricky Black Bolt miniboss with Lifecycle and Lionheart. Medusa takes 90% less damage unless she is Bleeding, and five blocked hits set off Explosive Personality. Swap in a strong Bleeder at the Choice Node.",
        "standard": {
         "teams": "Ghost Trinity + Omega Red / Warlock / Doctor Doom for path; Symbiote Supreme / Nick Fury / Gwenpool for Medusa",
-        "strategy": "Bring double-immune champions for the Biohazard path, avoid heal-reversal on Black Bolt's Lionheart, and swap in a premier Bleeder for Medusa."
+        "strategy": "Avoid heal-reversal Debuffs on Black Bolt (Lionheart), and swap in a strong Bleeder for Medusa."
        },
        "suicides": {
         "verdict": "Viable (Alt Team / Partial)",
         "teams": "Ghost, Omega Red, Warlock (path); Warlock or Black Widow (Claire Voyant) (boss)",
-        "strategy": "Double-immune champions thrive with Suicides on the Biohazard path, but Suicides are risky on Medusa for non-bleed-immune Bleeders due to long fights and Recoil.",
-        "masteryTweaks": "Consider turning off Dexterity or Suicides if using a slower non-immune Bleeder on Medusa.",
-        "hazards": "Recoil and Bleed drain on long Do You Bleed? boss attempts."
+        "strategy": "Immune champions thrive with Suicides on the path; on Medusa, Recoil adds up for Bleeders that aren't Bleed immune.",
+        "masteryTweaks": "Consider turning Suicides off if using a slower non-immune Bleeder on Medusa.",
+        "hazards": "Recoil and Bleed drain on long Medusa attempts."
        },
        "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
         "recommendedTeam": "Ghost (w/ Wasp), Omega Red, Warlock, Doctor Doom, Symbiote Supreme, Nick Fury, Killmonger, Gwenpool",
-        "globalNotes": "Special 3 activated, Champion Boost, and Health (+600%). Choice Node available before the boss.",
+        "globalNotes": "Defenders can use Special 3. There is no other quest-wide node. Choice Node available before the boss.",
         "paths": [
          {
-          "name": "Easy Path (Portal B -> Right: Biohazard Path)",
+          "name": "Easy Path (Portal B -> Right)",
           "fights": [
            {
             "fightNumber": 1,
             "defender": "Invisible Woman",
             "classes": "Science",
             "pathNodes": [
-             "Biohazard",
              "Forced Field"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Omega Red",
-            "notes": "Avoid hitting block (Biohazard Poison) and use Bleed-immune/resistant attackers while managing Force Field."
+            "notes": "She fights defensively while her Force Field is up and aggressively once it drops."
            },
            {
             "fightNumber": 2,
             "defender": "Ghost",
             "classes": "Tech",
             "pathNodes": [
-             "Biohazard",
              "Cornered - 1"
             ],
             "primaryChamp": "Warlock",
             "backupChamp": "Iceman",
-            "notes": "Double-immune counters Biohazard; avoid DoT debuffs feeding Cornered."
+            "notes": "Don't apply damaging Debuffs: Cornered doubles Ghost's Power gain while one is active."
            },
            {
             "fightNumber": 3,
             "defender": "Hulk",
             "classes": "Science",
             "pathNodes": [
-             "Biohazard",
              "Focused Nullify (Regeneration) - 1"
             ],
             "primaryChamp": "Warlock",
             "backupChamp": "Omega Red",
-            "notes": "Focused Nullify can strip your Regeneration; double immunes without Regen avoid it."
+            "notes": "Focused Nullify can strip your Regeneration and give him Power."
            },
            {
             "fightNumber": 4,
             "defender": "Green Goblin",
             "classes": "Tech",
             "pathNodes": [
-             "Biohazard",
              "Masochism Over Time - 1"
             ],
             "primaryChamp": "Warlock",
             "backupChamp": "Omega Red",
-            "notes": "Heal Block or out-damage Masochism 5% regen on debuffs."
+            "notes": "Debuffs are Purified and heal him (Masochism), so don't lean on them."
            },
            {
             "fightNumber": 5,
             "defender": "Yellowjacket",
             "classes": "Science",
             "pathNodes": [
-             "Biohazard",
              "Power Sting 3.0"
             ],
             "primaryChamp": "Ghost",
@@ -2487,7 +2509,6 @@
             "defender": "Doctor Octopus",
             "classes": "Tech",
             "pathNodes": [
-             "Biohazard",
              "Aggression (Armor Up)"
             ],
             "primaryChamp": "Ghost",
@@ -2499,12 +2520,11 @@
             "defender": "M.O.D.O.K.",
             "classes": "Science",
             "pathNodes": [
-             "Biohazard",
              "Singularity"
             ],
             "primaryChamp": "Omega Red",
             "backupChamp": "Ghost",
-            "notes": "Manage Auto-Block carefully alongside Biohazard."
+            "notes": "Manage Auto-Block; Singularity makes every 5th attack a guaranteed critical hit."
            },
            {
             "fightNumber": 8,
@@ -2516,7 +2536,7 @@
             ],
             "primaryChamp": "Warlock",
             "backupChamp": "Ghost",
-            "notes": "Double-immune handles Biohazard; wait out SP1 Reflection Gas."
+            "notes": "Biohazard can Bleed you when you strike and Poison you when he blocks. Wait out SP1 Reflection Gas."
            },
            {
             "fightNumber": 9,
@@ -2574,11 +2594,11 @@
            "effect": "The duration of Bleed Debuffs on the Attacker increases by +100%."
           }
          ],
-         "coreMechanics": "Debuff-immune Nick Fury. Use Empowered Immunity intentionally (e.g., via Parry or Incinerates) to push him past SP1 to his easier-to-dex SP2. Mutants minimize Tactical Adjustment charges if Bleed-immune (Colossus), and Willpower turns Shank's tiny Bleed into net healing for non-bleed-immunes.",
+         "coreMechanics": "Nick Fury has two lives (his Life Model Decoy). He is Incinerate immune and gains Power each time that immunity triggers, so use it to push him past SP1 to his easier-to-dex SP2. Your Bleed Debuffs last twice as long, and striking his Block can Bleed you (Shank).",
          "recommendedCounters": [
           {
            "champion": "Colossus",
-           "why": "Bleed-immune Mutant minimizes Tactical Adjustment charges while bringing massive raw damage."
+           "why": "Bleed-immune Mutant, so he builds fewer Tactical Charges, with massive raw damage."
           },
           {
            "champion": "Sunspot",
@@ -2613,33 +2633,33 @@
            "why": "High Fury damage and easy power."
           }
          ],
-         "weakness": "Bleed-immune Mutants (Colossus) and debuff-attempting attackers that push him cleanly to SP2 via Empowered Immunity."
+         "weakness": "Bleed-immune Mutants (Colossus) and Incinerate attackers that push him to SP2."
         }
        ],
        "difficulty": {
         "score": 3,
         "label": "Hard",
-        "why": "Very manageable Spry path if you bring an Evade counter like Venom, while Debuff-Immune Nick Fury is a long but mechanically fair boss once pushed to SP2."
+        "why": "A very manageable path with an Evade counter, and a long but fair two-life Nick Fury boss."
        },
-       "keyNotes": "Bring an Evade counter (Venom, Ghost, or Nick Fury) to breeze through the Spry + Gassed Spider-Verse path. Against the Debuff-Immune Nick Fury boss, use Empowered Immunity deliberately to push him past SP1 to his much easier SP2, and bring a Mutant (especially Colossus) to minimize Tactical Adjustment charges.",
+       "keyNotes": "Bring an Evade counter (Venom, Ghost or Nick Fury) for the Spry and Gassed Spider-Man (Symbiote) on the path. Nick Fury is Incinerate immune and gains Power from it (Empowered Immunity), so an Incinerate pushes him past SP1 to his easier SP2. Your Bleed Debuffs last twice as long against him, so a Bleed-immune Mutant (especially Colossus) is ideal.",
        "standard": {
         "teams": "Venom / Ghost / Nick Fury for Spry path; Colossus / Sunspot / Domino / Omega Red for Nick Fury",
-        "strategy": "Shut down Spider-Verse Evade on the Spry path with Venom, then push Debuff-Immune Nick Fury to SP2 via Empowered Immunity."
+        "strategy": "Shut down Spider-Man (Symbiote)'s Evade with Venom, then use Incinerates to push Nick Fury to SP2, ideally with a Bleed-immune champion."
        },
        "suicides": {
         "verdict": "Viable",
         "teams": "Colossus, Omega Red, Ghost",
-        "strategy": "Bleed-immune Mutants (Colossus, Omega Red) and Ghost shine with Suicides since Nick Fury is Debuff-immune and Shank's Bleed is tiny.",
+        "strategy": "Colossus, Omega Red and Ghost work well: Shank's Bleed is tiny and they cope with Nick Fury's own Bleeds.",
         "masteryTweaks": "Keep Willpower maxed; minimize low-impact SP1 spam to manage Recoil across both health bars.",
         "hazards": "Recoil chip damage during a two-life boss fight."
        },
        "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
         "recommendedTeam": "Venom, Ghost, Colossus, Omega Red, Sunspot, Domino, Namor",
-        "globalNotes": "Special 3 activated, Champion Boost, and Health (reduced from 700% to 600% in v28.1). Choice Node available before the boss.",
+        "globalNotes": "Defenders can use Special 3. There is no other quest-wide node. Choice Node available before the boss.",
         "paths": [
          {
-          "name": "Easy Path (Spry / Gassed / Debilitate Path)",
+          "name": "Easy Path",
           "fights": [
            {
             "fightNumber": 1,
@@ -2647,7 +2667,8 @@
             "classes": "Tech",
             "primaryChamp": "Ghost",
             "backupChamp": "Corvus Glaive",
-            "notes": "Straightforward warm-up fight."
+            "notes": "Straightforward warm-up fight.",
+            "pathNodes": []
            },
            {
             "fightNumber": 2,
@@ -2655,43 +2676,32 @@
             "classes": "Mutant",
             "primaryChamp": "Ghost",
             "backupChamp": "Colossus",
-            "notes": "Avoid Energy attacks feeding Bishop's Prowess."
+            "notes": "Avoid Energy attacks feeding Bishop's Prowess.",
+            "pathNodes": []
            },
            {
             "fightNumber": 3,
             "defender": "Spider-Man (Classic)",
             "classes": "Science",
-            "pathNodes": [
-             "Spry (Debuff)",
-             "Gassed",
-             "Debilitate"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Venom",
             "backupChamp": "Ghost",
-            "notes": "Evade counter stops Spry Fatigue from triggering Gassed power drain and damage."
+            "notes": "Watch his Evade."
            },
            {
             "fightNumber": 4,
             "defender": "Spider-Man (Stealth Suit)",
             "classes": "Skill",
-            "pathNodes": [
-             "Spry (Debuff)",
-             "Gassed",
-             "Debilitate"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Venom",
             "backupChamp": "Killmonger",
-            "notes": "Evade counter strongly recommended."
+            "notes": "Watch his Evade."
            },
            {
             "fightNumber": 5,
             "defender": "Ultron",
             "classes": "Tech",
-            "pathNodes": [
-             "Spry (Debuff)",
-             "Gassed",
-             "Debilitate"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Magneto",
             "backupChamp": "Venom",
             "notes": "Watch Ultron's periodic Evade triggering Spry."
@@ -2700,14 +2710,10 @@
             "fightNumber": 6,
             "defender": "Black Widow",
             "classes": "Skill",
-            "pathNodes": [
-             "Spry (Debuff)",
-             "Gassed",
-             "Debilitate"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Venom",
-            "notes": "Avoid getting evaded."
+            "notes": "Straightforward fight."
            },
            {
             "fightNumber": 7,
@@ -2720,7 +2726,7 @@
             ],
             "primaryChamp": "Venom",
             "backupChamp": "Nick Fury",
-            "notes": "Venom disables Spider-Verse Evade completely."
+            "notes": "Each Evade Fatigues your Critical Rating (Spry), and Gassed drains your Power while Fatigued. Venom shuts the Evade down."
            },
            {
             "fightNumber": 8,
@@ -2733,7 +2739,7 @@
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Hyperion",
-            "notes": "Miniboss; straightforward fight."
+            "notes": "Miniboss. Critical hits set off Spiked Armor, and Goldpool is Unblockable while regenerating."
            }
           ]
          }
@@ -2821,27 +2827,27 @@
        "difficulty": {
         "score": 2,
         "label": "Moderate",
-        "why": "Considered one of the easiest bosses in Act 6.3 if you own Colossus or Warlock, though punishing if you lack a Havok Armor Up counter."
+        "why": "One of the easiest bosses in Act 6.3 with Colossus or Warlock, though punishing without a Havok Armor Up counter."
        },
-       "keyNotes": "On the Unblockable Finale easy path, bring an Incinerate-immune counter for Human Torch. Against the Havok boss, Colossus is the premier counter because he is both Armor Break-immune (blocking Crumbling Armor) and stacks Armor Up to prevent Plasma Detonation. Push Havok to SP2 rather than SP1.",
+       "keyNotes": "Most easy-path defenders carry Enhanced Special 1 or 2, which makes that Special hit harder and its first hit Unblockable, so dex it. Goldpool is Unblockable below 25% Health. Against Havok, Colossus is the premier counter (Armor Break immune and stacks Armor Up). Push Havok to SP2 rather than SP1.",
        "standard": {
         "teams": "Ghost Trinity / Corvus Glaive / Magneto for path; Colossus or Warlock for Havok",
-        "strategy": "Bring an Incinerate-immune attacker for Human Torch on the Unblockable Finale path, and swap in Colossus or Warlock at the Choice Node for Havok."
+        "strategy": "Dex the Enhanced Specials on the path, bring an Incinerate-immune attacker for Human Torch, and swap in Colossus or Warlock at the Choice Node for Havok."
        },
        "suicides": {
         "verdict": "Viable (Alt Team / Partial)",
         "teams": "Colossus, Warlock, Ghost, Corvus Glaive",
-        "strategy": "Easy path is Suicide-friendly, and Colossus/Warlock handle Havok cleanly with Suicides active—just avoid DoT debuff attackers (Cornered) and holding high Power (Extinction Protocol).",
-        "masteryTweaks": "Avoid DoT attackers on Havok; keep attacking every 6s to prevent Crumbling Armor.",
-        "hazards": "Cornered (+300% Power Gain) on DoT debuffs and Recoil chip damage."
+        "strategy": "The path is Suicide-friendly, and Colossus or Warlock handle Havok with Suicides on. Just avoid damaging Debuffs (Cornered).",
+        "masteryTweaks": "Avoid damaging-Debuff attackers on Havok; land a hit at least every 6 seconds to stop Crumbling Armor.",
+        "hazards": "Cornered doubles Havok's Power gain while your damaging Debuffs are on him, plus Recoil chip damage."
        },
        "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
         "recommendedTeam": "Colossus, Warlock, Hulkbuster, Ghost, Corvus Glaive, Magneto, Venom",
-        "globalNotes": "Special 3 activated, Champion Boost, and Health (reduced from 700% to 600% in v28.1). Choice Node available before the boss.",
+        "globalNotes": "Defenders can use Special 3. There is no other quest-wide node. Choice Node available before the boss.",
         "paths": [
          {
-          "name": "Easy Path (Unblockable Finale Path)",
+          "name": "Easy Path (Enhanced Specials Path)",
           "fights": [
            {
             "fightNumber": 1,
@@ -2849,7 +2855,8 @@
             "classes": "Tech",
             "primaryChamp": "Ghost",
             "backupChamp": "Corvus Glaive",
-            "notes": "Shared junction warm-up fight."
+            "notes": "Shared junction warm-up fight.",
+            "pathNodes": []
            },
            {
             "fightNumber": 2,
@@ -2857,73 +2864,69 @@
             "classes": "Science",
             "primaryChamp": "Ghost",
             "backupChamp": "Colossus",
-            "notes": "Avoid letting her ramp Fury and Slow."
+            "notes": "Avoid letting her ramp Fury and Slow.",
+            "pathNodes": []
            },
            {
             "fightNumber": 3,
             "defender": "Joe Fixit",
             "classes": "Science",
             "pathNodes": [
-             "Unblockable Finale",
              "Enhanced Special 1"
             ],
             "primaryChamp": "Ghost",
-            "backupChamp": "Colossus"
+            "backupChamp": "Colossus",
+            "notes": "The first hit of his Special 1 is Unblockable."
            },
            {
             "fightNumber": 4,
             "defender": "Kang",
             "classes": "Tech",
             "pathNodes": [
-             "Unblockable Finale",
              "Enhanced Special 2"
             ],
             "primaryChamp": "Magneto",
             "backupChamp": "Ghost",
-            "notes": "Easy #Metal matchup for Magneto."
+            "notes": "The first hit of his Special 2 is Unblockable. Easy #Metal matchup for Magneto."
            },
            {
             "fightNumber": 5,
             "defender": "Ronin",
             "classes": "Skill",
             "pathNodes": [
-             "Unblockable Finale",
              "Enhanced Special 1"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Archangel",
-            "notes": "Watch Ronin's signature auto-evade."
+            "notes": "Watch Ronin's auto-evade; Special 1 starts Unblockable."
            },
            {
             "fightNumber": 6,
             "defender": "Cull Obsidian",
             "classes": "Cosmic",
             "pathNodes": [
-             "Unblockable Finale",
              "Enhanced Special 2"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Doctor Doom",
-            "notes": "Avoid getting clipped under 25% HP when Unblockable Finale activates."
+            "notes": "The first hit of his Special 2 is Unblockable."
            },
            {
             "fightNumber": 7,
             "defender": "Spider-Man (Stark Enhanced)",
             "classes": "Tech",
             "pathNodes": [
-             "Unblockable Finale",
              "Enhanced Special 1"
             ],
             "primaryChamp": "Venom",
             "backupChamp": "Ghost",
-            "notes": "Beware auto-evade."
+            "notes": "Beware auto-evade; Special 1 starts Unblockable."
            },
            {
             "fightNumber": 8,
             "defender": "Human Torch",
             "classes": "Science",
             "pathNodes": [
-             "Unblockable Finale",
              "Enhanced Special 2"
             ],
             "primaryChamp": "Ghost",
@@ -2935,12 +2938,12 @@
             "defender": "Goldpool",
             "classes": "Mutant",
             "pathNodes": [
-             "Unblockable Finale",
-             "Enhanced Special 1"
+             "Escalating Prowess (Buff) - 3",
+             "Unblockable Finale"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Colossus",
-            "notes": "Watch Unblockable Finale below 25% HP."
+            "notes": "Unblockable below 25% Health, and gains Prowess every 10 seconds, so don't drag the fight out."
            }
           ]
          }
@@ -2995,7 +2998,7 @@
           },
           {
            "champion": "Void",
-           "why": "Petrify blocks Arc Overload 2.0 healing and controls the final 15%."
+           "why": "Petrify blocks Arc Overload healing and controls the final 15%."
           },
           {
            "champion": "Ægon",
@@ -3028,9 +3031,9 @@
        "difficulty": {
         "score": 2,
         "label": "Moderate",
-        "why": "Iron Man (Infinity War) is the easiest boss in 6.3 for most rosters; the only notable path hurdles are Fight 1 Abomination (Toxic Splash) and Stun-Immune Rhino."
+        "why": "Iron Man (Infinity War) is the easiest boss in 6.3 for most rosters; the main path hurdles are Abomination (Toxic Splash) and Rhino."
        },
-       "keyNotes": "Bring a Poison-immune attacker for Fight 1 Abomination and an intercept counter for Stun-Immune Rhino. Iron Man (Infinity War) carries Indomitable (so Void blocks rather than reverses Arc Overload 2.0), Armor Break Immunity, and Plagued Mind—Magneto shreds him as a #Metal defender, and Human Torch's pre-fight Nova Flame melts through his Auto-Block.",
+       "keyNotes": "Bring a Poison-immune attacker for Abomination and intercept Rhino. Iron Man (Infinity War) is Indomitable (Void stops his Arc Overload healing but can't reverse it) and Armor Break immune. Magneto shreds him as a #Metal defender, and Human Torch's pre-fight Nova Flame melts through his Auto-Block.",
        "standard": {
         "teams": "Warlock / Ghost for Abomination, Magneto / Ægon for path, Magneto / Human Torch / Void for Iron Man (Infinity War)",
         "strategy": "Use a Poison-immune for Abomination, intercept Stun-Immune Rhino, and crush Iron Man (Infinity War) with Magneto or Human Torch."
@@ -3039,16 +3042,16 @@
         "verdict": "Viable",
         "teams": "Ghost, Corvus Glaive, Omega Red, Magneto",
         "strategy": "Ghost, Corvus, Omega Red, and Magneto thrive with Suicides on this quest.",
-        "masteryTweaks": "Time Specials around Plagued Mind's 30-second power drain.",
-        "hazards": "Plagued Mind can disrupt SP3 ramp timing if not tracked."
+        "masteryTweaks": "Time Specials around Plagued Mind's Power drain on Hulkbuster (every 20 seconds).",
+        "hazards": "Plagued Mind on Hulkbuster can disrupt your SP3 timing."
        },
        "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
         "recommendedTeam": "Magneto, Human Torch, Ghost, Warlock, Ægon, Void, Venom",
-        "globalNotes": "Special 3 activated, Champion Boost, and Health (+600%). Choice Node available before the boss.",
+        "globalNotes": "Defenders can use Special 3. There is no other quest-wide node. Choice Node available before the boss.",
         "paths": [
          {
-          "name": "Easy Path (Enhanced Abilities Mixed Local Nodes)",
+          "name": "Easy Path (Enhanced Abilities)",
           "fights": [
            {
             "fightNumber": 1,
@@ -3082,11 +3085,12 @@
             "classes": "Science",
             "pathNodes": [
              "Enhanced Fury",
-             "Immunity (Bleed)"
+             "Immunity (Bleed)",
+             "Fool Me Once (Stun) - 1"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Hyperion",
-            "notes": "Toughest path fight due to Stun-Immune Rhino."
+            "notes": "Toughest path fight: a Stun that runs out makes him Stun Immune for 5 seconds, so intercept."
            },
            {
             "fightNumber": 4,
@@ -3137,15 +3141,15 @@
             ],
             "primaryChamp": "Magneto",
             "backupChamp": "Ghost",
-            "notes": "Power drains periodically from Plagued Mind."
+            "notes": "Plagued Mind drains your Power every 20 seconds."
            },
            {
             "fightNumber": 8,
             "defender": "Punisher",
             "classes": "Skill",
             "pathNodes": [
-             "Enhanced Bleed - 1",
-             "Enhanced Fury"
+             "Enhanced Fury",
+             "Gifted (Criticals)"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Colossus",
@@ -3253,9 +3257,9 @@
        "difficulty": {
         "score": 3,
         "label": "Hard",
-        "why": "Straightforward easy path outside Iceman and Emma Frost, paired with a tedious Mysterio boss that punishes Tunnel Vision slips with Falter and Toxic Behavior Poison."
+        "why": "A mostly clean path, paired with a tedious Mysterio boss that punishes Tunnel Vision slips and Poisons you with Toxic Behavior."
        },
-       "keyNotes": "Bring a Coldsnap-immune attacker (Warlock, Colossus, or Ghost) for Iceman on the Aggression: Armor + Heavy-Handed + Unblockable path. Against Mysterio, alternate inputs (Parry -> Light -> Heavy, or whiff 1 hit to clear Falter) to beat Tunnel Vision, wait out SP1 Reflection Gas, and bring Magneto or a Poison-immune heavy hitter.",
+       "keyNotes": "Only the Angela miniboss carries path nodes (Aggression: Armor Up, Heavy-Handed, Unblockable Specials). Iceman still calls for a Coldsnap-immune attacker. Against Mysterio, alternate inputs to beat Tunnel Vision, wait out SP1 Reflection Gas, and bring Magneto or a Poison-immune heavy hitter.",
        "standard": {
         "teams": "Warlock / Ghost for Iceman, Magneto / Corvus for path, Magneto / Domino (+ Red Hulk) / Poison-immune heavy hitter for Mysterio",
         "strategy": "Bring Coldsnap immunity for Iceman, alternate inputs against Mysterio's Tunnel Vision, wait out SP1 Reflection Gas, and use Magneto or a Poison-immune attacker."
@@ -3270,33 +3274,25 @@
        "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
         "recommendedTeam": "Magneto, Warlock, Ghost, Colossus, Domino (+ Red Hulk), Captain America (Infinity War) (+ Skill), Omega Red",
-        "globalNotes": "Special 3 activated, Champion Boost, and Health (+600%). Choice Node available before the boss.",
+        "globalNotes": "Defenders can use Special 3. There is no other quest-wide node. Choice Node available before the boss.",
         "paths": [
          {
-          "name": "Easy Path (Aggression: Armor + Heavy-Handed + Unblockable Path)",
+          "name": "Easy Path",
           "fights": [
            {
             "fightNumber": 1,
             "defender": "Red Skull",
             "classes": "Tech",
-            "pathNodes": [
-             "Aggression (Armor Up)",
-             "Heavy-Handed",
-             "Unblockable Specials"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Magneto",
             "backupChamp": "Ghost",
-            "notes": "Easy #Metal fight; avoid hitting his block."
+            "notes": "Easy #Metal fight."
            },
            {
             "fightNumber": 2,
             "defender": "Iceman",
             "classes": "Mutant",
-            "pathNodes": [
-             "Aggression (Armor Up)",
-             "Heavy-Handed",
-             "Unblockable Specials"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Warlock",
             "backupChamp": "Colossus",
             "notes": "Bring Coldsnap-immune or Ghost."
@@ -3305,37 +3301,25 @@
             "fightNumber": 3,
             "defender": "Howard the Duck",
             "classes": "Tech",
-            "pathNodes": [
-             "Aggression (Armor Up)",
-             "Heavy-Handed",
-             "Unblockable Specials"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Magneto",
             "backupChamp": "Ghost",
-            "notes": "Keep striking to clear Armor stacks."
+            "notes": ""
            },
            {
             "fightNumber": 4,
             "defender": "Emma Frost",
             "classes": "Mutant",
-            "pathNodes": [
-             "Aggression (Armor Up)",
-             "Heavy-Handed",
-             "Unblockable Specials"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Corvus Glaive",
-            "notes": "Beware Unblockable Specials with Inverted Controls."
+            "notes": "Watch for Inverted Controls on her Specials."
            },
            {
             "fightNumber": 5,
             "defender": "Heimdall",
             "classes": "Cosmic",
-            "pathNodes": [
-             "Aggression (Armor Up)",
-             "Heavy-Handed",
-             "Unblockable Specials"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Corvus Glaive",
             "notes": "Bait SP1/SP2 carefully."
@@ -3344,11 +3328,7 @@
             "fightNumber": 6,
             "defender": "Civil Warrior",
             "classes": "Tech",
-            "pathNodes": [
-             "Aggression (Armor Up)",
-             "Heavy-Handed",
-             "Unblockable Specials"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Magneto",
             "backupChamp": "Ghost",
             "notes": "Easy #Metal fight."
@@ -3357,11 +3337,7 @@
             "fightNumber": 7,
             "defender": "Venom the Duck",
             "classes": "Cosmic",
-            "pathNodes": [
-             "Aggression (Armor Up)",
-             "Heavy-Handed",
-             "Unblockable Specials"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Symbiote Supreme",
             "notes": "Straightforward fight."
@@ -3377,7 +3353,7 @@
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Colossus",
-            "notes": "Straightforward fight."
+            "notes": "Miniboss. Keep striking to clear her Armor Ups, and dex her Unblockable Specials."
            }
           ]
          }
@@ -3420,11 +3396,11 @@
            "effect": "The Defender is more likely to activate their Special Attacks in order from 1 to 3 in a loop."
           }
          ],
-         "coreMechanics": "Only Critical Hits matter: everything else does 90% less. Stop attacking while the 10-second Kinetic Shield is up, or one hit from him returns all the stored damage. Keep striking him to stop his Fury stacking, and expect his Specials in 1, 2, 3 order, so plan for the SP3.",
+         "coreMechanics": "Only critical hits matter: everything else does 90% less. Stop attacking while the 10-second Kinetic Shield is up, or one hit from him returns all the stored damage. Keep striking him to stop his Fury stacking, and expect his Specials in 1, 2, 3 order, so plan for the SP3. Electric Fluctuations cuts 3.5 seconds off your Buffs and most of a Robot's Ability Accuracy.",
          "recommendedCounters": [
           {
            "champion": "Ghost",
-           "why": "With Hood synergy, safest overall counter—guaranteed crits during downtime and phases the forced SP3."
+           "why": "With Hood synergy, the safest overall counter: guaranteed crits between shields and phases his SP3."
           },
           {
            "champion": "Ægon",
@@ -3432,11 +3408,11 @@
           },
           {
            "champion": "Corvus Glaive",
-           "why": "Guaranteed crits maximize the 15s damage window."
+           "why": "Guaranteed crits make the most of the window between shields."
           },
           {
            "champion": "Killmonger",
-           "why": "Indestructible charges from SP2 survive the forced SP3."
+           "why": "Indestructible charges from SP2 survive his SP3."
           },
           {
            "champion": "Gwenpool",
@@ -3448,7 +3424,7 @@
           },
           {
            "champion": "Doctor Doom",
-           "why": "Power control delays or manages the forced SP3."
+           "why": "Power control delays or manages the SP3."
           }
          ],
          "weakness": "Guaranteed-Critical attackers that can survive SP3 (Ghost with Hood synergy, Killmonger, Gwenpool)."
@@ -3457,50 +3433,42 @@
        "difficulty": {
         "score": 5,
         "label": "Brutal",
-        "why": "Easiest path in 6.3 paired with a brutal Chapter Boss combining Crit Me With Your Best Shot, Destructive Feedback, and forced Surging Vengeance SP3s."
+        "why": "The easiest path in 6.3 paired with a brutal chapter boss: only critical hits matter, and his Kinetic Shield sends the stored damage back."
        },
-       "keyNotes": "The Aggression: Fury + Counterstrike + Unblockable path is quick (just bring a non-Metal counter for Magneto (House of X)). Captain America (Infinity War) takes 0 damage from non-crits, making Destructive Feedback's stored burst deal 0 damage to him while still reflecting lethal damage if you strike or block during the 10-second Kinetic Shield. Bring Ghost + Hood synergy (phases forced SP3) or an SP3-survival/guaranteed-crit counter.",
+       "keyNotes": "The path is quick, with nodes only on the Ægon miniboss. Captain America (Infinity War) takes 90% less damage from anything that isn't a critical hit and tends to throw Specials in order up to SP3. Don't let him hit you or your Block while his 10-second Kinetic Shield is up. Bring Ghost + Hood synergy (phases SP3) or an SP3-survival or guaranteed-crit counter.",
        "standard": {
         "teams": "Ghost Trinity (+ Hood synergy!) + 1 non-Metal counter for Magneto (House of X)",
-        "strategy": "Clear the quick Fury/Counterstrike path, avoid Mystic Nullifiers on Cap IW, never hit/block during the 10s Destructive Feedback shield, and phase or tank the forced SP3."
+        "strategy": "Clear the quick path, never get hit while Cap's Kinetic Shield is up, and phase or survive his SP3."
        },
        "suicides": {
         "verdict": "Viable (Alt Team / Partial)",
         "teams": "Ghost (+ Hood synergy), Corvus Glaive",
         "strategy": "Ghost (with Hood) and Corvus Glaive thrive with Suicides; not recommended for Gwenpool, Killmonger, Stark Spider-Man, or Doctor Doom due to Recoil and SP3 chip damage.",
         "masteryTweaks": "Only keep Suicides active if using Ghost (+ Hood) or Corvus Glaive.",
-        "hazards": "Recoil chip damage compounds with forced SP3 survival."
+        "hazards": "Recoil chip damage compounds with surviving his SP3."
        },
        "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
         "recommendedTeam": "Ghost (+ Hood synergy!), Ægon, Corvus Glaive, Killmonger, Gwenpool, Spider-Man (Stark Enhanced), Doctor Doom",
-        "globalNotes": "Special 3 activated, Champion Boost, and Health (+600%). Choice Node available before the boss.",
+        "globalNotes": "Defenders can use Special 3. There is no other quest-wide node. Choice Node available before the boss.",
         "paths": [
          {
-          "name": "Easy Path (Aggression: Fury + Counterstrike + Unblockable Path)",
+          "name": "Easy Path",
           "fights": [
            {
             "fightNumber": 1,
             "defender": "Colossus",
             "classes": "Mutant",
-            "pathNodes": [
-             "Aggression (Fury)",
-             "Counterstrike - 1",
-             "Unblockable Specials"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Corvus Glaive",
-            "notes": "Avoid excessive Dexterity triggers feeding Counterstrike."
+            "notes": ""
            },
            {
             "fightNumber": 2,
             "defender": "Rhino",
             "classes": "Science",
-            "pathNodes": [
-             "Aggression (Fury)",
-             "Counterstrike - 1",
-             "Unblockable Specials"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Colossus",
             "notes": "Do not hit into Unstoppable or block."
@@ -3509,11 +3477,7 @@
             "fightNumber": 3,
             "defender": "Vulture",
             "classes": "Tech",
-            "pathNodes": [
-             "Aggression (Fury)",
-             "Counterstrike - 1",
-             "Unblockable Specials"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Corvus Glaive",
             "notes": "Straightforward fight."
@@ -3522,11 +3486,7 @@
             "fightNumber": 4,
             "defender": "Ms. Marvel",
             "classes": "Cosmic",
-            "pathNodes": [
-             "Aggression (Fury)",
-             "Counterstrike - 1",
-             "Unblockable Specials"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Colossus",
             "notes": "Straightforward fight."
@@ -3535,11 +3495,7 @@
             "fightNumber": 5,
             "defender": "Magneto (House of X)",
             "classes": "Mutant",
-            "pathNodes": [
-             "Aggression (Fury)",
-             "Counterstrike - 1",
-             "Unblockable Specials"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Spider-Man (Stark Enhanced)",
             "backupChamp": "Captain America (Infinity War)",
             "notes": "Bring a non-Metal counter."
@@ -3548,11 +3504,7 @@
             "fightNumber": 6,
             "defender": "She-Hulk",
             "classes": "Science",
-            "pathNodes": [
-             "Aggression (Fury)",
-             "Counterstrike - 1",
-             "Unblockable Specials"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Colossus",
             "notes": "Straightforward fight."
@@ -3561,11 +3513,7 @@
             "fightNumber": 7,
             "defender": "Beast",
             "classes": "Mutant",
-            "pathNodes": [
-             "Aggression (Fury)",
-             "Counterstrike - 1",
-             "Unblockable Specials"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Corvus Glaive",
             "notes": "Straightforward fight."
@@ -3581,7 +3529,7 @@
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Colossus",
-            "notes": "Bait Specials carefully."
+            "notes": "Miniboss. Each Dexterity evade gives you a Counterstrike charge; at 10 they are lost and Ægon turns Unblockable for 15 seconds. Keep striking to clear Aggression Furies, and dex the Unblockable Specials."
            }
           ]
          }
@@ -3645,7 +3593,7 @@
           },
           {
            "champion": "Warlock",
-           "why": "Robot immunities shrug off Coldsnap and Biohazard."
+           "why": "Robot immunities shrug off Coldsnap."
           },
           {
            "champion": "Human Torch",
@@ -3682,131 +3630,105 @@
        "difficulty": {
         "score": 3,
         "label": "Hard",
-        "why": "Manageable intro to 6.4; main friction is Biohazard + Tunnel Vision lane discipline and Iceman's 4% Protection cap + Matador power lock."
+        "why": "A manageable intro to 6.4: the path is mostly node-free, and the work is the Green Goblin miniboss and Iceman's damage cap and Power lock."
        },
-       "keyNotes": "Path A stacks Biohazard, Tunnel Vision, and Nano-Plague, making Bleed/Poison-immune attackers who vary inputs ideal. Iceman caps single-hit damage at 4% max health via Protection Shielding - 2 (shutting down for 8 seconds after triggering) and restricts power gain to Matador, while Enhanced Energy Attack boosts Coldsnap/Frostbite pressure.",
+       "keyNotes": "Only the Green Goblin miniboss carries path nodes: Tyranny, Biohazard, Nano-Plague, Tunnel Vision and Enhanced Special 1. Iceman caps each hit at 4% of their Health (Protection Shielding, off for 8 seconds after it triggers), lets you gain Power only when Iceman fires a Special (Matador) and boosts their Energy damage.",
        "standard": {
         "teams": "Ghost, Colossus, Warlock, Human Torch, Corvus Glaive, or Sabretooth",
-        "strategy": "Clear Path A with double-immune attackers while varying inputs for Tunnel Vision, then bring a Coldsnap-immune burst counter for Iceman."
+        "strategy": "Vary your inputs against Green Goblin's Tunnel Vision, then bring a Coldsnap-immune burst counter for Iceman."
        },
        "suicides": {
         "verdict": "Viable (Alt Team / Partial)",
         "teams": "Ghost, Colossus, Warlock, Corvus Glaive",
-        "strategy": "Immunity-heavy champions thrive with Suicides on Path A Biohazard, though Matador and Heal Block Debuff on Iceman make Recoil chip damage harder to recover.",
+        "strategy": "Immunity-heavy champions thrive with Suicides, though Matador and Heal Block on Iceman make Recoil chip damage harder to recover.",
         "masteryTweaks": "Avoid heavy SP1/SP2 spammers on Iceman.",
         "hazards": "Heal Block Debuff + Recoil on Iceman."
        },
        "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
         "recommendedTeam": "Ghost, Colossus, Warlock, Human Torch, Emma Frost, Sabretooth, Corvus Glaive, Iceman",
-        "globalNotes": "Special 3 activated plus Attack/Health boosts; no unique per-quest global node. Choice Node available before the boss.",
+        "globalNotes": "Defenders can use Special 3. There is no other quest-wide node. Choice Node available before the boss.",
         "paths": [
          {
-          "name": "Easy Path (Path A — Biohazard, Tunnel Vision, Nano-Plague)",
+          "name": "Easy Path (Path A)",
           "fights": [
            {
             "fightNumber": 1,
             "defender": "Thor",
             "classes": "Cosmic",
-            "pathNodes": [
-             "Biohazard",
-             "Tunnel Vision",
-             "Nano-Plague"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Colossus",
-            "notes": "Avoid hitting into block (Biohazard Poison) and vary actions under Tunnel Vision."
+            "notes": ""
            },
            {
             "fightNumber": 2,
             "defender": "Spider-Man (Stealth Suit)",
             "classes": "Skill",
-            "pathNodes": [
-             "Biohazard",
-             "Tunnel Vision",
-             "Nano-Plague"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Iceman",
             "backupChamp": "Colossus",
-            "notes": "Bring Bleed/Poison-immune or Evade counter."
+            "notes": "Bring an Evade counter."
            },
            {
             "fightNumber": 3,
             "defender": "Rocket Raccoon",
             "classes": "Tech",
-            "pathNodes": [
-             "Biohazard",
-             "Tunnel Vision",
-             "Nano-Plague"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Warlock",
-            "notes": "Bleed/Poison-immune handles Biohazard cleanly."
+            "notes": ""
            },
            {
             "fightNumber": 4,
             "defender": "Vulture",
             "classes": "Tech",
-            "pathNodes": [
-             "Biohazard",
-             "Tunnel Vision",
-             "Nano-Plague"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Colossus",
-            "notes": "Keep combo inputs varied for Tunnel Vision."
+            "notes": ""
            },
            {
             "fightNumber": 5,
             "defender": "Juggernaut",
             "classes": "Mystic",
-            "pathNodes": [
-             "Biohazard",
-             "Tunnel Vision",
-             "Nano-Plague"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Colossus",
-            "notes": "Avoid consecutive identical actions."
+            "notes": ""
            },
            {
             "fightNumber": 6,
             "defender": "Hulk",
             "classes": "Science",
-            "pathNodes": [
-             "Biohazard",
-             "Tunnel Vision",
-             "Nano-Plague"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Warlock",
-            "notes": "Standard Biohazard + Tunnel Vision play."
+            "notes": ""
            },
            {
             "fightNumber": 7,
             "defender": "Mysterio",
             "classes": "Tech",
-            "pathNodes": [
-             "Biohazard",
-             "Tunnel Vision",
-             "Nano-Plague"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Colossus",
-            "notes": "Watch Mysterio's Helmet and SP1 Reflection Gas alongside Biohazard."
+            "notes": "Watch Mysterio's Helmet and SP1 Reflection Gas."
            },
            {
             "fightNumber": 8,
             "defender": "Green Goblin",
             "classes": "Tech",
             "pathNodes": [
+             "Tyranny",
+             "Enhanced Special 1",
              "Biohazard",
-             "Tunnel Vision",
-             "Nano-Plague"
+             "Nano-Plague",
+             "Tunnel Vision"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Warlock",
-            "notes": "Miniboss; local buffs stack on path linked nodes."
+            "notes": "Miniboss. Biohazard can Bleed and Poison you, Tunnel Vision punishes repeating an action, and Tyranny stops Heroes gaining Power."
            }
           ]
          }
@@ -3853,7 +3775,7 @@
          "recommendedCounters": [
           {
            "champion": "Doctor Doom",
-           "why": "Power control prevents Thor from throwing Unblockable Aspect of Death Specials."
+           "why": "Power control stops Thor throwing Unblockable Specials."
           },
           {
            "champion": "Magik",
@@ -3869,7 +3791,7 @@
           },
           {
            "champion": "Namor",
-           "why": "Strong sustained burst once above 15 combo."
+           "why": "Strong sustained burst once above 10 combo."
           },
           {
            "champion": "Doctor Voodoo",
@@ -3890,37 +3812,33 @@
        "difficulty": {
         "score": 3,
         "label": "Hard",
-        "why": "Path A is smooth with Ghost/Quake (Domino's AAR is the main hazard), but Thor (Ragnarok)'s Aspect of Death + Unblockable Specials + Auto-Block punish any mistimed dex."
+        "why": "The path is smooth apart from the Rogue miniboss, but Thor (Ragnarok) takes no damage until your combo reaches 10 and throws cheap Unblockable Specials."
        },
-       "keyNotes": "Path A features Long Distance Relationship, Godslayer, and Aggression: Precision—dash back periodically to drop Weakness stacks (which also trigger Willpower healing) and watch Fight 1 Domino's AAR against Ghost. Thor (Ragnarok) is Indestructible below 15 combo (Combo Shield helps maintain it), has Unblockable Specials, and activates a lethal 4-second Aspect of Death window after every Special.",
+       "keyNotes": "Only the Rogue miniboss carries path nodes. Thor (Ragnarok) takes no damage while your combo is below 10, his Specials are Unblockable and cost half Power, and you are Special Locked for a second each time you gain a bar. His combo doesn't reset when you hit him.",
        "standard": {
         "teams": "Ghost, Quake, Havok (for Domino), plus Doctor Doom / Magik / Ægon for Thor (Ragnarok)",
-        "strategy": "Clear Path A while using Long Distance Relationship for Willpower healing, then power-lock Thor (Ragnarok) with Doctor Doom or Magik."
+        "strategy": "Clear the path, back off now and then on Rogue to shed Weakness, then power lock Thor (Ragnarok) with Doctor Doom or Magik."
        },
        "suicides": {
         "verdict": "Viable (Alt Team / Partial)",
         "teams": "Ghost (+ Wasp + Hood), Magik",
-        "strategy": "Ghost thrives on Path A with Willpower healing from Long Distance Relationship, though Doctor Doom dislikes Recoil on the boss.",
-        "masteryTweaks": "Keep Willpower maxed for Path A.",
-        "hazards": "Domino AAR can blank Ghost's Phase, and Aspect of Death is lethal regardless of health."
+        "strategy": "Ghost thrives on the path, though Doctor Doom dislikes Recoil on the boss.",
+        "masteryTweaks": "Keep Willpower maxed for Rogue's Weakness Debuffs.",
+        "hazards": "Domino's Ability Accuracy Reduction can blank Ghost's Phase."
        },
        "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
         "recommendedTeam": "Doctor Doom, Magik, Ægon, Ghost, Quake, Spider-Man (Stark Enhanced), Hyperion",
-        "globalNotes": "Special 3 activated plus Attack/Health boosts; no unique per-quest global node. Choice Node available before the boss.",
+        "globalNotes": "Defenders can use Special 3. There is no other quest-wide node. Choice Node available before the boss.",
         "paths": [
          {
-          "name": "Easy Path (Path A — Long Distance Relationship, Godslayer, Aggression: Precision)",
+          "name": "Easy Path (Path A)",
           "fights": [
            {
             "fightNumber": 1,
             "defender": "Domino",
             "classes": "Mutant",
-            "pathNodes": [
-             "Long Distance Relationship (Weakness)",
-             "Godslayer",
-             "Aggression (Precision)"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Havok",
             "backupChamp": "Ghost",
             "notes": "Domino's Ability Accuracy Reduction can blank Ghost's Phase—bring a non-phase backup."
@@ -3929,50 +3847,34 @@
             "fightNumber": 2,
             "defender": "Angela",
             "classes": "Cosmic",
-            "pathNodes": [
-             "Long Distance Relationship (Weakness)",
-             "Godslayer",
-             "Aggression (Precision)"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Quake",
-            "notes": "Reset Long Distance Relationship Weakness stacks by dashing back."
+            "notes": ""
            },
            {
             "fightNumber": 3,
             "defender": "Black Panther",
             "classes": "Skill",
-            "pathNodes": [
-             "Long Distance Relationship (Weakness)",
-             "Godslayer",
-             "Aggression (Precision)"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Quake",
-            "notes": "Avoid stacking Weakness debuffs."
+            "notes": ""
            },
            {
             "fightNumber": 4,
             "defender": "Blade",
             "classes": "Skill",
-            "pathNodes": [
-             "Long Distance Relationship (Weakness)",
-             "Godslayer",
-             "Aggression (Precision)"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Quake",
-            "notes": "Willpower turns Long Distance Relationship Weakness debuffs into steady healing."
+            "notes": ""
            },
            {
             "fightNumber": 5,
             "defender": "Crossbones",
             "classes": "Skill",
-            "pathNodes": [
-             "Long Distance Relationship (Weakness)",
-             "Godslayer",
-             "Aggression (Precision)"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Quake",
             "notes": "Watch Crossbones' AAR against debuff or phase champs."
@@ -3981,24 +3883,16 @@
             "fightNumber": 6,
             "defender": "Gambit",
             "classes": "Mutant",
-            "pathNodes": [
-             "Long Distance Relationship (Weakness)",
-             "Godslayer",
-             "Aggression (Precision)"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Quake",
-            "notes": "Reset distance periodically."
+            "notes": ""
            },
            {
             "fightNumber": 7,
             "defender": "Drax",
             "classes": "Cosmic",
-            "pathNodes": [
-             "Long Distance Relationship (Weakness)",
-             "Godslayer",
-             "Aggression (Precision)"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Quake",
             "notes": "Straightforward fight."
@@ -4008,13 +3902,15 @@
             "defender": "Rogue",
             "classes": "Mutant",
             "pathNodes": [
+             "Enhanced Special 1",
+             "Enhanced Recovery - 4",
              "Long Distance Relationship (Weakness)",
-             "Godslayer",
-             "Aggression (Precision)"
+             "Aggression (Precision)",
+             "Godslayer"
             ],
             "primaryChamp": "Hyperion",
             "backupChamp": "Nick Fury",
-            "notes": "Miniboss; local buffs stack on path nodes."
+            "notes": "Miniboss. Back off now and then to shed Weakness stacks. Rogue's Regeneration is tripled and Special 1 starts Unblockable."
            }
           ]
          }
@@ -4057,19 +3953,15 @@
            "effect": "Whenever the Defender's healing abilities would be reduced or reversed by a Debuff, they aren't reversed, gain +300% Potency, and the Defender deals 200% of their Attack as Direct Damage to the Attacker over 5 seconds."
           }
          ],
-         "coreMechanics": "He opens in Unblockable Null Mode with half-cost Specials and +50% Attack and Health. Do not repeat the same Special back to back (it feeds him Fury; a Heavy removes one), and do not use heal reversal: Lionheart turns it into a 300% stronger heal plus damage to you.",
+         "coreMechanics": "His Specials cost half Power. Do not repeat the same Special back to back (it feeds him Fury; a Heavy removes one), and do not use heal reversal: Lionheart turns it into a 300% stronger heal plus damage to you. Knocking him down puts him in Shield Mode, where blocking your hit Shocks you. He is immune to Bleed, Poison and Ability Accuracy reduction, and has +50% Attack and Health.",
          "recommendedCounters": [
           {
            "champion": "Human Torch",
-           "why": "Melts Darkhawk in Null Mode with Incinerate/Nova Flame (can solo even with full Suicides)."
+           "why": "Melts Darkhawk with Incinerate and Nova Flame (can solo even with full Suicides)."
           },
           {
            "champion": "Captain Marvel",
            "why": "25-charge Binary Ignition nukes Darkhawk rapidly."
-          },
-          {
-           "champion": "Quake",
-           "why": "Bypasses Null Mode Unblockables and Hurt Locker."
           },
           {
            "champion": "Spider-Man (Stark Enhanced)",
@@ -4094,65 +3986,66 @@
        "difficulty": {
         "score": 4,
         "label": "Very Hard",
-        "why": "Easy path outside the Annihilus (No Retreat) miniboss, but Darkhawk starts in Unblockable Null Mode with half-cost Specials, Hurt Locker, and Lionheart."
+        "why": "An easy path outside the Annihilus (No Retreat) miniboss, then Darkhawk with half-cost Specials, Repetitive Hate and Lionheart."
        },
-       "keyNotes": "The Aggression: Cruelty easy path is very direct—just bring a Mystic Nullifier (Symbiote Supreme) for the Annihilus No Retreat miniboss. Darkhawk starts in Null Mode with Unblockable Light and Medium attacks, casts Specials at 50% Power cost, and punishes repeated Specials via Hurt Locker; Human Torch, Captain Marvel, or Doctor Doom melt him quickly.",
+       "keyNotes": "The path nodes are light until Annihilus, who adds No Retreat, Aggression: Cruelty and Stymied Defenses (no Evade), so a Mystic Nullifier such as Symbiote Supreme helps. Darkhawk's Specials cost half Power, repeating one of yours gives him a Fury (Repetitive Hate), and Lionheart punishes heal reversal. He is Bleed and Poison immune.",
        "standard": {
         "teams": "Ghost / Corvus for path, Symbiote Supreme for Annihilus, Human Torch / Captain Marvel / Doctor Doom for Darkhawk",
-        "strategy": "Bring a Nullifier for Annihilus (No Retreat), alternate Specials against Darkhawk's Hurt Locker, and melt Darkhawk with Human Torch or Captain Marvel."
+        "strategy": "Watch your dash backs on Annihilus, alternate Specials against Darkhawk's Repetitive Hate, and melt Darkhawk with Human Torch or Captain Marvel."
        },
        "suicides": {
         "verdict": "Viable",
         "teams": "Human Torch, Captain Marvel, Ghost, Corvus Glaive",
         "strategy": "Clean lane for Ghost/Corvus/Captain Marvel, and Human Torch can solo Darkhawk even with full Suicide masteries.",
-        "masteryTweaks": "Alternate SP1/SP2 (or skip SPs with Human Torch) to avoid Hurt Locker and Recoil."
+        "masteryTweaks": "Alternate SP1/SP2 (or skip Specials with Human Torch) to limit Repetitive Hate and Recoil."
        },
        "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
         "recommendedTeam": "Human Torch, Captain Marvel, Doctor Doom, Symbiote Supreme (for Annihilus), Ghost, Corvus Glaive, Medusa",
-        "globalNotes": "Special 3 activated plus Attack/Health boosts; no unique per-quest global node. Choice Node available before the boss.",
+        "globalNotes": "Defenders can use Special 3. There is no other quest-wide node. Choice Node available before the boss.",
         "paths": [
          {
-          "name": "Easy Path (Aggression: Cruelty Path)",
+          "name": "Easy Path",
           "fights": [
            {
             "fightNumber": 1,
             "defender": "Blade",
             "classes": "Skill",
             "pathNodes": [
-             "Aggression (Cruelty)"
+             "Enhanced Bleed - 1"
             ],
             "primaryChamp": "Ghost",
-            "backupChamp": "Corvus Glaive"
+            "backupChamp": "Corvus Glaive",
+            "notes": "Your Bleed Debuffs from Blade hit harder."
            },
            {
             "fightNumber": 2,
             "defender": "Void",
             "classes": "Science",
             "pathNodes": [
-             "Aggression (Cruelty)"
+             "Gripped by Fear"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Corvus Glaive",
-            "notes": "Clear Void debuffs every 10 combo hits or phase."
+            "notes": "Clear Void's Debuffs every 10 combo hits or phase. Charging Heavy Attacks gives him Fury (Gripped by Fear)."
            },
            {
             "fightNumber": 3,
             "defender": "Venompool",
             "classes": "Cosmic",
             "pathNodes": [
-             "Aggression (Cruelty)"
+             "Bloodletting"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Symbiote Supreme",
-            "notes": "Standard path fight."
+            "notes": "Your Bleed Debuffs last twice as long."
            },
            {
             "fightNumber": 4,
             "defender": "Black Widow",
             "classes": "Skill",
             "pathNodes": [
-             "Aggression (Cruelty)"
+             "Enhanced Precision"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Corvus Glaive",
@@ -4163,29 +4056,30 @@
             "defender": "King Groot",
             "classes": "Cosmic",
             "pathNodes": [
-             "Aggression (Cruelty)"
+             "Enhanced Fury",
+             "Enhanced Special 1"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Corvus Glaive",
-            "notes": "Burst through Regeneration."
+            "notes": "Burst through Regeneration. The first hit of his Special 1 is Unblockable."
            },
            {
             "fightNumber": 6,
             "defender": "Elektra",
             "classes": "Skill",
             "pathNodes": [
-             "Aggression (Cruelty)"
+             "No Loose Ends"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Corvus Glaive",
-            "notes": "Straightforward fight."
+            "notes": "Her signature ability hits harder once you are at half Health."
            },
            {
             "fightNumber": 7,
             "defender": "Drax",
             "classes": "Cosmic",
             "pathNodes": [
-             "Aggression (Cruelty)"
+             "Enhanced Bleed - 1"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Corvus Glaive",
@@ -4196,23 +4090,26 @@
             "defender": "Thor",
             "classes": "Cosmic",
             "pathNodes": [
-             "Aggression (Cruelty)"
+             "Enhanced Fury",
+             "Combo Party - 2"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Symbiote Supreme",
-            "notes": "Straightforward fight."
+            "notes": "Combo Party gives you Cruelty as your combo builds; get hit and lose the combo and those Buffs damage you."
            },
            {
             "fightNumber": 9,
             "defender": "Annihilus",
             "classes": "Cosmic",
             "pathNodes": [
-             "Aggression (Cruelty)",
-             "No Retreat!"
+             "No Retreat!",
+             "Feeling Blessed (Precision)",
+             "Stymied Defenses",
+             "Aggression (Cruelty)"
             ],
             "primaryChamp": "Symbiote Supreme",
             "backupChamp": "Doctor Doom",
-            "notes": "Miniboss with No Retreat; Nullify/Stagger his Cosmic Control Rod and avoid double-dashing back."
+            "notes": "Miniboss. No Retreat, so don't dash back twice within 1.2 seconds. Stymied Defenses stops Evade; Nullify or Stagger the Cosmic Control Rod."
            }
           ]
          }
@@ -4251,7 +4148,7 @@
            "effect": "When Captain Marvel is knocked down she gains 3 Energy Charges."
           }
          ],
-         "coreMechanics": "Stay close: you regenerate 1% Health per second near her and take 3% per second when far away. Her Energy Charges persist between attempts and every knockdown gives her 3 more, so avoid knocking her down and Nullify or Stagger Binary.",
+         "coreMechanics": "Stay close: you regenerate 1% Health per second near her and take 3% per second when far away. Her Energy Charges persist between attempts and every knockdown gives her 3 more, so avoid knocking her down and Nullify or Stagger Binary. She is Unstoppable during her Heavy Attacks.",
          "recommendedCounters": [
           {
            "champion": "Symbiote Supreme",
@@ -4280,47 +4177,42 @@
        "difficulty": {
         "score": 3,
         "label": "Hard",
-        "why": "Path A stacks Hot and Bothered, and Energy Adoption: Fire (with Domino AAR near the end), though Mystic counters like Symbiote Supreme and Doctor Doom trivialize Captain Marvel."
+        "why": "The path is clean up to the Wasp miniboss, and Mystic counters like Symbiote Supreme and Doctor Doom make Captain Marvel easy."
        },
-       "keyNotes": "Path A requires Incinerate-immune or Phasing attackers to handle Energy Adoption: Fire + Hot and Bothered (bring a non-phase counter for Fight 8 Domino). Against Captain Marvel, stay close (Close Encounters), keep attacking (Crumbling Armor), and bring a Mystic Nullifier—note that her Energy Charges persist across revives.",
+       "keyNotes": "Only the Wasp miniboss carries path nodes: Energy Adoption: Fire (use an Incinerate-immune or Phasing attacker), Rage (single hits are capped at 2.5%) and Rising Sun. Against Captain Marvel, stay close (Close Encounters), don't hit into her Heavy, avoid knocking her down, and bring a Mystic Nullifier. Her Energy Charges persist across revives.",
        "standard": {
-        "teams": "Ghost + Incinerate-immune (Colossus) for Path A, plus Symbiote Supreme / Doctor Doom for Captain Marvel",
-        "strategy": "Use Incinerate-immune/Ghost attackers on Path A (swapping to non-phase for Domino), stay close to Captain Marvel, and Nullify her Binary Ignition with Symbiote Supreme or Doctor Doom."
+        "teams": "Ghost + Incinerate-immune (Colossus) for the path, plus Symbiote Supreme / Doctor Doom for Captain Marvel",
+        "strategy": "Use an Incinerate-immune or Ghost attacker on Wasp, stay close to Captain Marvel, and Nullify her Binary Ignition with Symbiote Supreme or Doctor Doom."
        },
        "suicides": {
         "verdict": "Viable (Alt Team / Partial)",
         "teams": "Ghost, Colossus (path)",
-        "strategy": "Incinerate-immune/Ghost teams run Path A smoothly, though top boss counters (Doctor Doom, Symbiote Supreme) prefer non-Recoil setups.",
+        "strategy": "Incinerate-immune and Ghost teams run the path smoothly, though the top boss counters prefer setups without Recoil.",
         "masteryTweaks": "Consider turning off Recoil if relying on Doctor Doom/Symbiote Supreme loops.",
         "hazards": "Persistent Energy Charges carry over between attempts on Captain Marvel, and Domino cancels Ghost's Phase."
        },
        "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
         "recommendedTeam": "Symbiote Supreme, Doctor Doom, Black Widow (Claire Voyant), Ghost, Quake, Magik, Incinerate-immunes",
-        "globalNotes": "Special 3 activated plus Attack/Health boosts; no unique per-quest global node. Choice Node available before the boss.",
+        "globalNotes": "Defenders can use Special 3. There is no other quest-wide node. Choice Node available before the boss.",
         "paths": [
          {
-          "name": "Easy Path (Path A — Hot and Bothered, Energy Adoption: Fire)",
+          "name": "Easy Path (Path A)",
           "fights": [
            {
             "fightNumber": 1,
             "defender": "Sabretooth",
             "classes": "Mutant",
-            "pathNodes": [
-             "Hot and Bothered - 1",
-             "Energy Adoption: Fire - 1"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
-            "backupChamp": "Colossus"
+            "backupChamp": "Colossus",
+            "notes": ""
            },
            {
             "fightNumber": 2,
             "defender": "Hela",
             "classes": "Cosmic",
-            "pathNodes": [
-             "Hot and Bothered - 1",
-             "Energy Adoption: Fire - 1"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Symbiote Supreme",
             "notes": "Watch Hela's Indestructible and Fury."
@@ -4329,10 +4221,7 @@
             "fightNumber": 3,
             "defender": "Hulk (Ragnarok)",
             "classes": "Science",
-            "pathNodes": [
-             "Hot and Bothered - 1",
-             "Energy Adoption: Fire - 1"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Colossus",
             "notes": "Straightforward path fight."
@@ -4341,10 +4230,7 @@
             "fightNumber": 4,
             "defender": "Spider-Man (Stealth Suit)",
             "classes": "Skill",
-            "pathNodes": [
-             "Hot and Bothered - 1",
-             "Energy Adoption: Fire - 1"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Colossus",
             "notes": "Watch Evade and Web-Foam."
@@ -4353,10 +4239,7 @@
             "fightNumber": 5,
             "defender": "Spider-Man (Miles Morales)",
             "classes": "Science",
-            "pathNodes": [
-             "Hot and Bothered - 1",
-             "Energy Adoption: Fire - 1"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Colossus",
             "notes": "Watch Evade charges."
@@ -4365,10 +4248,7 @@
             "fightNumber": 6,
             "defender": "Phoenix",
             "classes": "Cosmic",
-            "pathNodes": [
-             "Hot and Bothered - 1",
-             "Energy Adoption: Fire - 1"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Symbiote Supreme",
             "notes": "Control Phoenix charges and SP3."
@@ -4377,37 +4257,34 @@
             "fightNumber": 7,
             "defender": "Masacre",
             "classes": "Skill",
-            "pathNodes": [
-             "Hot and Bothered - 1",
-             "Energy Adoption: Fire - 1"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Colossus",
-            "notes": "Incinerate pressure stacks with Energy Adoption: Fire."
+            "notes": ""
            },
            {
             "fightNumber": 8,
             "defender": "Domino",
             "classes": "Mutant",
-            "pathNodes": [
-             "Hot and Bothered - 1",
-             "Energy Adoption: Fire - 1"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Colossus",
             "backupChamp": "Doctor Doom",
-            "notes": "Hazard: Domino's AAR cancels Ghost's Phase—use an Incinerate-immune non-phase counter."
+            "notes": "Domino's Ability Accuracy Reduction cancels Ghost's Phase."
            },
            {
             "fightNumber": 9,
             "defender": "Wasp",
             "classes": "Science",
             "pathNodes": [
+             "Energy Adoption: Fire - 1",
              "Hot and Bothered - 1",
-             "Energy Adoption: Fire - 1"
+             "Rising Sun (2)",
+             "Rage 2.5",
+             "Defender Bias (Aggressive)"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Colossus",
-            "notes": "Miniboss; local buffs stack on path nodes."
+            "notes": "Miniboss. Use an Incinerate-immune or Phasing attacker. Single hits are capped at 2.5% and each capped hit gives a Fury (five make Wasp Unblockable). Land a Heavy to clear your Rising Sun Furies."
            }
           ]
          }
@@ -4483,108 +4360,87 @@
        "difficulty": {
         "score": 4,
         "label": "Very Hard",
-        "why": "Easy path is fast with raw burst DPS (never bring Archangel due to Lionheart), while the Adaptoid boss punishes missed Unblockable Special dexes and unchecked Vigor healing."
+        "why": "A fast path on raw damage, then an Adaptoid boss that punishes missed Unblockable Special dexes and unchecked Vigor healing."
        },
-       "keyNotes": "Path A carries Lionheart and Arc Overload—do NOT bring Archangel or heal-reversal debuffers, because Lionheart converts heal reversal into +300% healing and massive Direct Damage. The Adaptoid (Super Adaptoid Hydra) boss uses Iron Man (OG) Specials under Unblockable Specials, Matador, Force of Will, and Vigor (50% Base HP heal every 15s)—shut down Vigor and bait/dex Specials cleanly.",
+       "keyNotes": "Only the Guillotine 2099 miniboss carries path nodes: Lionheart, Arc Overload and Energetic Exercise, so don't use heal reversal against it. The Adaptoid (Super Adaptoid Hydra) boss uses Iron Man (OG) Specials under Unblockable Specials, Matador, Force of Will and Vigor (50% base Health every 15 seconds). Shut down Vigor and dex cleanly.",
        "standard": {
         "teams": "Ghost for Path A; Spider-Man (Stealth Suit), Captain America (Infinity War), She-Hulk, Symbiote Supreme, or Doctor Doom for Adaptoid",
-        "strategy": "Out-DPS Path A without heal-reversal debuffs (Lionheart), then neutralize Vigor and dex Iron Man (OG) Specials cleanly on the Adaptoid boss."
+        "strategy": "Avoid heal-reversal Debuffs on Guillotine 2099 (Lionheart), then neutralize Vigor and dex Iron Man (OG) Specials cleanly on the Adaptoid."
        },
        "suicides": {
         "verdict": "Viable (Alt Team / Partial)",
         "teams": "Ghost (Path A)",
-        "strategy": "Ghost thrives on Path A Arc Overload with Suicide-boosted SP2s, while top boss counters (Captain America (Infinity War), Doctor Doom, Stealth Suit) prefer non-Recoil setups under Matador.",
+        "strategy": "Ghost thrives on the path with Suicide-boosted SP2s, while the top boss counters (Captain America (Infinity War), Doctor Doom, Stealth Suit) prefer setups without Recoil under Matador.",
         "masteryTweaks": "Consider turning off Recoil for the Adaptoid boss.",
-        "hazards": "Lionheart punishes heal-reversal debuffs; unchecked Vigor resets the boss fight."
+        "hazards": "Lionheart punishes heal-reversal Debuffs on Guillotine 2099; unchecked Vigor resets the boss fight."
        },
        "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
         "recommendedTeam": "Ghost, Spider-Man (Stealth Suit), Captain America (Infinity War), She-Hulk, Symbiote Supreme, Doctor Doom",
-        "globalNotes": "Special 3 activated plus Attack/Health boosts; no unique per-quest global node. Choice Node available before the boss.",
+        "globalNotes": "Defenders can use Special 3. There is no other quest-wide node. Choice Node available before the boss.",
         "paths": [
          {
-          "name": "Easy Path (Path A — Lionheart, Arc Overload)",
+          "name": "Easy Path (Path A)",
           "fights": [
            {
             "fightNumber": 1,
             "defender": "Wolverine (X-23)",
             "classes": "Mutant",
-            "pathNodes": [
-             "Lionheart",
-             "Arc Overload - 1"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Doctor Doom",
-            "notes": "Do NOT bring Archangel—heal-reversal triggers Lionheart Direct Damage."
+            "notes": ""
            },
            {
             "fightNumber": 2,
             "defender": "Darkhawk",
             "classes": "Tech",
-            "pathNodes": [
-             "Lionheart",
-             "Arc Overload - 1"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Doctor Doom",
-            "notes": "Out-DPS Arc Overload cleanly."
+            "notes": ""
            },
            {
             "fightNumber": 3,
             "defender": "Goldpool",
             "classes": "Mutant",
-            "pathNodes": [
-             "Lionheart",
-             "Arc Overload - 1"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Doctor Doom",
-            "notes": "Avoid Archangel/heal reversal due to Lionheart."
+            "notes": ""
            },
            {
             "fightNumber": 4,
             "defender": "Angela",
             "classes": "Cosmic",
-            "pathNodes": [
-             "Lionheart",
-             "Arc Overload - 1"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Symbiote Supreme",
-            "notes": "Standard DPS race."
+            "notes": ""
            },
            {
             "fightNumber": 5,
             "defender": "Hulk (Ragnarok)",
             "classes": "Science",
-            "pathNodes": [
-             "Lionheart",
-             "Arc Overload - 1"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Doctor Doom",
-            "notes": "Out-DPS Arc Overload."
+            "notes": ""
            },
            {
             "fightNumber": 6,
             "defender": "Deadpool",
             "classes": "Mutant",
-            "pathNodes": [
-             "Lionheart",
-             "Arc Overload - 1"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Doctor Doom",
-            "notes": "Out-DPS Arc Overload."
+            "notes": ""
            },
            {
             "fightNumber": 7,
             "defender": "Green Goblin",
             "classes": "Tech",
-            "pathNodes": [
-             "Lionheart",
-             "Arc Overload - 1"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Doctor Doom",
             "notes": "Straightforward burst fight."
@@ -4593,13 +4449,10 @@
             "fightNumber": 8,
             "defender": "Sabretooth",
             "classes": "Mutant",
-            "pathNodes": [
-             "Lionheart",
-             "Arc Overload - 1"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ghost",
             "backupChamp": "Doctor Doom",
-            "notes": "Out-DPS Arc Overload."
+            "notes": ""
            },
            {
             "fightNumber": 9,
@@ -4607,11 +4460,12 @@
             "classes": "Tech",
             "pathNodes": [
              "Lionheart",
-             "Arc Overload - 1"
+             "Arc Overload - 1",
+             "Energetic Exercise - 1"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Doctor Doom",
-            "notes": "Miniboss; local buffs stack on path nodes."
+            "notes": "Miniboss. No heal reversal (Lionheart). Arc Overload brings Armor Up and healing, and each Buff speeds up Power gain, so burst Guillotine 2099 down."
            }
           ]
          }
@@ -4786,7 +4640,7 @@
         "label": "Brutal",
         "why": "The Grandmaster (1,344,000 PI) was left alone in the June 2022 Act 6 update and retuned in v53.0—still a pure 4-phase mechanics skill check requiring SP1 mini-game execution, rotating challenges, Reverse Controls mastery, and an SP3 finish."
        },
-       "keyNotes": "The Act 6 finale unlocking Thronebreaker (with one 6-Star Rank 3). Path A is a Cosmic lane (Tenacity - 3, Buff Duration, Fury) that is ideal for ramping Ægon to 300+ combo before reaching the Choice Node after Sentinel. The Grandmaster takes damage only from direct attacks (DoT/passives deal 0) and revolves around earning Tokens of Competence (+380% Base Attack and +200 Critical Rating while he is Wounded; up to 5 persist across KO/revives) while avoiding 10 Tokens of Blunder (instant unblockable SP3 KO).",
+       "keyNotes": "The Act 6 finale unlocking Thronebreaker (with one 6-Star Rank 3). Path A is a Cosmic lane that is ideal for ramping Ægon to 300+ combo before the Choice Node after Sentinel, with nodes only on the Angela miniboss. The Grandmaster takes damage only from direct attacks (DoT/passives deal 0) and revolves around earning Tokens of Competence (+380% Base Attack and +200 Critical Rating while he is Wounded; up to 5 persist across KO/revives) while avoiding 10 Tokens of Blunder (instant unblockable SP3 KO).",
        "standard": {
         "teams": "Ægon + Doctor Doom for Cosmic Path A, plus Juggernaut / Professor X / Mister Sinister / Hercules for The Grandmaster",
         "strategy": "Ramp Ægon on Path A (or bring Doctor Doom for Cosmic buff control), swap in Juggernaut or a Reverse Controls-immune counter at the Choice Node, master the SP1 mini-game, and finish Phase 4 with SP3."
@@ -4800,20 +4654,16 @@
        "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
         "recommendedTeam": "Juggernaut, Ægon, Doctor Doom, Professor X, Mister Sinister, Hercules, Cosmic Ghost Rider, Warlock, Wiccan, Moondragon",
-        "globalNotes": "Special 3 activated, Champion Boost (+150% Attack/Health), and Health (+300% Health). Choice Node available between Sentinel and The Grandmaster.",
+        "globalNotes": "No quest-wide node. Choice Node available between Sentinel and The Grandmaster.",
         "paths": [
          {
-          "name": "Easy Path (Path A — Cosmic Lane: Tenacity - 3, Buff Duration, Fury)",
+          "name": "Easy Path (Path A — Cosmic Lane)",
           "fights": [
            {
             "fightNumber": 1,
             "defender": "Phoenix",
             "classes": "Cosmic",
-            "pathNodes": [
-             "Tenacity - 3",
-             "Enhanced Buff Duration - 3",
-             "Fury"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ægon",
             "backupChamp": "Doctor Doom",
             "notes": "Ideal lane to ramp Ægon to 300+ combo before The Grandmaster."
@@ -4822,11 +4672,7 @@
             "fightNumber": 2,
             "defender": "Heimdall",
             "classes": "Cosmic",
-            "pathNodes": [
-             "Tenacity - 3",
-             "Enhanced Buff Duration - 3",
-             "Fury"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ægon",
             "backupChamp": "Doctor Doom",
             "notes": "Watch Cheat Death and Unstoppable."
@@ -4835,11 +4681,7 @@
             "fightNumber": 3,
             "defender": "Groot",
             "classes": "Cosmic",
-            "pathNodes": [
-             "Tenacity - 3",
-             "Enhanced Buff Duration - 3",
-             "Fury"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ægon",
             "backupChamp": "Doctor Doom",
             "notes": "Easy combo-builder for Ægon."
@@ -4848,11 +4690,7 @@
             "fightNumber": 4,
             "defender": "Annihilus",
             "classes": "Cosmic",
-            "pathNodes": [
-             "Tenacity - 3",
-             "Enhanced Buff Duration - 3",
-             "Fury"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Doctor Doom",
             "backupChamp": "Ægon",
             "notes": "Nullify Cosmic Control Rod if possible."
@@ -4861,11 +4699,7 @@
             "fightNumber": 5,
             "defender": "Hela",
             "classes": "Cosmic",
-            "pathNodes": [
-             "Tenacity - 3",
-             "Enhanced Buff Duration - 3",
-             "Fury"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ægon",
             "backupChamp": "Doctor Doom",
             "notes": "Watch Indestructible."
@@ -4874,11 +4708,7 @@
             "fightNumber": 6,
             "defender": "Vision (Aarkus)",
             "classes": "Cosmic",
-            "pathNodes": [
-             "Tenacity - 3",
-             "Enhanced Buff Duration - 3",
-             "Fury"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Doctor Doom",
             "backupChamp": "Ægon",
             "notes": "Avoid Coldsnap and Armor Shattered."
@@ -4887,11 +4717,7 @@
             "fightNumber": 7,
             "defender": "Carnage",
             "classes": "Cosmic",
-            "pathNodes": [
-             "Tenacity - 3",
-             "Enhanced Buff Duration - 3",
-             "Fury"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Ægon",
             "backupChamp": "Doctor Doom",
             "notes": "Straightforward fight."
@@ -4900,11 +4726,7 @@
             "fightNumber": 8,
             "defender": "Captain Marvel",
             "classes": "Cosmic",
-            "pathNodes": [
-             "Tenacity - 3",
-             "Enhanced Buff Duration - 3",
-             "Fury"
-            ],
+            "pathNodes": [],
             "primaryChamp": "Doctor Doom",
             "backupChamp": "Ægon",
             "notes": "Straightforward fight; Nullify Binary Ignition."
@@ -4914,13 +4736,15 @@
             "defender": "Angela",
             "classes": "Cosmic",
             "pathNodes": [
-             "Tenacity - 3",
              "Enhanced Buff Duration - 3",
-             "Fury"
+             "Tenacity - 3",
+             "Fury",
+             "Aggression (Fury)",
+             "Vigor"
             ],
             "primaryChamp": "Doctor Doom",
             "backupChamp": "Ægon",
-            "notes": "Miniboss; local buffs stack on path nodes."
+            "notes": "Miniboss. Tenacity shrugs off most Debuffs, Angela's Buffs last longer and Vigor heals, so keep hitting."
            },
            {
             "fightNumber": 10,
@@ -4928,7 +4752,8 @@
             "classes": "Tech",
             "primaryChamp": "Ægon",
             "backupChamp": "Doctor Doom",
-            "notes": "Low-PI (8,805) pre-boss fight right before the Choice Node."
+            "notes": "Low-PI (8,805) pre-boss fight right before the Choice Node.",
+            "pathNodes": []
            }
           ]
          }
