@@ -2308,9 +2308,13 @@
  },
  "paragon-gauntlet": {
   "title": "Paragon Gauntlet",
-  "subtitle": "Monthly boss rush",
-  "blurb": "How it works, rewards, past boss line-ups and walkthrough videos. The line-up changes every month.",
+  "subtitle": "Retired monthly boss rush",
+  "blurb": "No longer in the game. How it worked, its rewards, past boss line-ups and walkthrough videos.",
   "facts": [
+   [
+    "Status",
+    "Retired"
+   ],
    [
     "Unlock",
     "Paragon story milestone"
@@ -2328,18 +2332,18 @@
     "55,000"
    ],
    [
-    "Since",
-    "September 2023"
-   ],
-   [
     "Fights",
     "6 monthly event bosses plus 2 choice nodes"
+   ],
+   [
+    "First run",
+    "September 2023"
    ]
   ],
   "notes": [
-   "You fight every boss from the current monthly event quest one after another, plus two choice nodes.",
-   "Since version 50.1 you no longer need to explore the Thronebreaker event quest first.",
-   "The bosses change each month, so match your three champions to the current bosses in game."
+   "The Paragon Gauntlet is no longer in the game. Everything below describes how it worked.",
+   "You fought every boss from that month’s event quest one after another, plus two choice nodes.",
+   "From version 50.1 you no longer had to explore the Thronebreaker event quest first."
   ],
   "quests": [],
   "bosses": [],
@@ -2444,11 +2448,15 @@
  },
  "valiant-gauntlet": {
   "title": "Valiant Gauntlet",
-  "subtitle": "Monthly challenge",
-  "blurb": "What it is, who can enter and past walkthroughs. The line-up changes every month.",
+  "subtitle": "Retired monthly challenge",
+  "blurb": "No longer in the game. What it was, who could enter and past walkthroughs.",
   "facts": [
    [
-    "Open to",
+    "Status",
+    "Retired"
+   ],
+   [
+    "Was open to",
     "Valiant players"
    ],
    [
@@ -2457,9 +2465,10 @@
    ]
   ],
   "notes": [
-   "A tougher version of the current month’s quest, alongside the Paragon Gauntlet.",
-   "You do not need to explore the Thronebreaker event quest first.",
-   "The fights change each month. The videos below show earlier months, so use them for the style of fight, not this month’s line-up."
+   "The Valiant Gauntlet is no longer in the game. Everything below describes how it worked.",
+   "It was a tougher version of the current month’s quest, run alongside the Paragon Gauntlet.",
+   "You did not need to explore the Thronebreaker event quest first.",
+   "The fights changed each month, so the videos show the style of fight from the months they were recorded."
   ],
   "quests": [],
   "bosses": [],
