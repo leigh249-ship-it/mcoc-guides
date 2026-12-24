@@ -13,6 +13,11 @@
     "Also Immune to Buffs (generates 1 Pym Particle instead)"
   ],
   "utility": [
+    "How to play: bank Pym Particles, stack Debuffs, then set off Power Sting when the Opponent uses a Special Attack.",
+    "Always Active: immune to Poison and Shock. He cannot gain Buffs and gets a Pym Particle instead (max 9).",
+    "Intercepting, or hitting after a Heavy, spends a Particle to refresh his Fatigue, Poison and Power Sting Debuffs.",
+    "Power Sting: with 3 Particles, a Heavy or being knocked down by a Special inflicts it for 9s. It deals 176 to 10266 (2★ to 7★) Direct Damage if the Opponent uses a Special, plus 26.4 to 1539.9 (2★ to 7★) Physical Damage per Debuff on them.",
+    "He cannot Miss while carrying his own Unsteady Debuffs.",
     "Special 1 (Pym Punch): On activation gain 3 Pym Particles; if at 9 Pym Particles, Unblockable. Each hit inflicts Fatigue lowering Crit Rating by X (89.47 / 97.37 / 105.26 / 110.53 / 118.42 / 144.74) for 15s (max 12). Also triggers 100% Unsteady Debuff for 15s (15s cooldown).",
     "Special 2 (Ant Swarm): Each Pym Particle grants +X Attack Rating (44 / 118 / 295.5 / 592.25 / 1010.5 / 2566.5); consumes all Pym Particles at end. Second hit consumes all Fatigues, inflicting Poison per Fatigue dealing X damage (132 / 354 / 886.5 / 1776.75 / 3031.5 / 7699.5) over 15s and -30% health recovery (max 12).",
     "Special 3 (Ant-Sized Knockout): Inflicts Petrify Debuff reducing Power Gain and Regeneration potency by 10% for 20s (+10% potency per Debuff active on opponent)."

@@ -11,6 +11,11 @@
     "Full Poison and Bleed immunity"
   ],
   "utility": [
+    "How to play: deny Power. Gather Dark Energy as their Power drops, and place a Soul Bond with a Heavy to detonate it.",
+    "Always Active: immune to Poison and Bleed.",
+    "Dark Energy (max 100): gained when the Opponent loses Power, and 50 per Nullified Buff. At 100 the next imbued attack is empowered.",
+    "Heavy Attacks: place a Soul Bond that charges with your Dark Energy and detonates for up to 7.14 to 161.97 (2★ to 6★) Direct Damage per charge.",
+    "Medium combo ender: the Opponent gains no Power and loses up to 7.5%; empowered, it Power Burns instead.",
     "Special 1 (Soul Fire): 100% chance to Nullify 1 Buff (Imbued: Nullify all Buffs).",
     "Special 2 (Dimensional Blasts): 100% chance for 9s Power Lock (Imbued: Drains 20% of target's max Power per hit).",
     "Special 3 (Lord of the Dark Dimension): Gains 20s Dimensional Link Buff generating Dark Energy (Imbued: Empowered Dimensional Link Regenerates 25% of Soul Bond detonation damage)."

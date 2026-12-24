@@ -11,6 +11,11 @@
     "Rotating conditional immunities via active Curse (1 active at a time, switched on 4th Light Attack): Curse of Blood (Bleed immune, default), Curse of Plague (Poison immune), Curse of Hellfire (Incinerate immune)"
   ],
   "utility": [
+    "How to play: switch curses with a fourth Light to match the Opponent's damage type, and spend charges to remove Buffs.",
+    "Always Active: her Basic Attacks deal Energy Damage.",
+    "Clairvoyance: starts with 3 charges (max 20); any immunity on either side gives 1 and 4% Power. A Light or Medium exchange spends one to Nullify a Buff.",
+    "Curses (cycle on a fourth Light): Blood gives Bleed immunity, Plague Poison immunity, Hellfire Incinerate immunity.",
+    "Curse Debuffs: a Medium combo ender inflicts 1, a Heavy or Special 1 up to 3, lasting 8s and dealing 8.68 to 500.6 (2★ to 7★) damage. Poison also cuts healing by 30%; Incinerate halves Block Proficiency.",
     "Special 1 (Curse of Damnation): Inflicts up to 3 Debuffs (8s) based on active Curse: Curse of Blood (Bleed), Curse of Plague (Poison, -30% health recovery), Curse of Hellfire (Incinerate, removes Perfect Block Chance and -50% Block Proficiency).",
     "Special 2 (Wrath of the Widow): Guaranteed 10s Buff Immunity (50% vs Science); per-hit Curse effect: Curse of Blood (heal 35% of damage dealt), Curse of Plague (steal 5% current Power), Curse of Hellfire (burst Energy Damage; partial tiers: 2310.4, 3941.6, 10012).",
     "Special 3 (Soul Reaver): Consumes all Clairvoyance charges for +X Attack per charge (43.4 / 115 / 288.2 / 577.6 / 985.4 / 2503) and grants Death Touch (1.2s per charge, doubling Curse potency and bypassing AAR)."

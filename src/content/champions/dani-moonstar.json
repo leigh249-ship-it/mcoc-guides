@@ -8,8 +8,14 @@
     "#X-Force",
     "#Size: M"
   ],
-  "immunities": ["Only with The Illusionists synergy: dodging with the Dexterity Mastery grants a 20% Physical Resistance Passive for 10 seconds"],
+  "immunities": [
+    "Only with The Illusionists synergy: dodging with the Dexterity Mastery grants a 20% Physical Resistance Passive for 10 seconds"
+  ],
   "utility": [
+    "How to play: make the Opponent Miss to collect Neural Arrows, then spend them on a Special Attack for Neuroshock and stronger Prowess.",
+    "Illusion: gained each time a combo passes a multiple of 10; Blocking a Basic Attack spends it to Falter the attacker for 2.5s. Knockdown removes it.",
+    "Neural Arrows (max 5): from enemy Misses. Each adds a Neuroshock (121.6 to 7428.48 (2★ to 7★) Energy Damage over 8s) to a Special. Skill Champions cannot heal through it.",
+    "Prowess (max 5): from Faltering the Opponent and hitting while they are Faltered; Specials turn them Passive, much stronger with more Arrows.",
     "Special 1 (Psyche): First hit inflicts 24s Slow Passive. Just before final hit, gains Unblockable Passive (1s per Neural Arrow). Final hit inflicts non-stacking X Energy Vulnerability Passive for 30s (1700 / 1850 / 2000 / 2100 / 2250 / 2750).",
     "Special 2 (Mirage): Each hit grants 5s 10% Impact Passive (triggers through Block). Activating with 5+ Neural Arrows inflicts 25s 70% Overload Passive.",
     "Special 3 (Dark Angel): Costs 6% less Power, plus 6% less per Neural Arrow. Afterward, gains 6 Prowess Buffs and raises personal Prowess Buff limit to 10 until end of next Special Attack."

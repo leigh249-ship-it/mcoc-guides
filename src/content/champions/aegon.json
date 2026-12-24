@@ -8,6 +8,12 @@
   ],
   "immunities": [],
   "utility": [
+    "How to play: build and keep a high Combo Meter. He starts with no Critical Rating and unlocks more abilities the longer the combo runs, so avoid being hit and charge a Heavy to protect yourself.",
+    "Combo Meter: each hit adds 25.89 to 34.26 (2★ to 6★) Critical Rating; Critical Rating from other sources becomes Critical Damage Rating instead. From 10 hits each hit also adds 10.26 to 13.58 (2★ to 6★) Critical Damage Rating.",
+    "Combo unlocks (5 to 150): 5 Crits may Purify a Debuff (40%); 20 an Evade gives a 5s Combo Shield and 45% Unstoppable; 30 Crits through Block; 50 charging a Heavy gives 1s Unstoppable; 75 Crits cut Block Proficiency by 85%; 100 Crits always Purify; 150 Crits grant True Accuracy.",
+    "Combo unlocks (200 to 1000): 200 Crits ignore Physical Resistance; 300 Crits grant 1s Furies of 40 to 923.8 (2★ to 6★) Attack (max 3); 500 Crits remove Defensive Ability Accuracy for the next hit; 750 Crits grant Unstoppable and Combo Shield; 1000 Crits make the next hit Unblockable.",
+    "Charging a Heavy: Combo Shield for 6s, so no hit other than a Special can take more than 5% of max Health (15s cooldown, cut 3s by landing a Heavy).",
+    "When attacked: a 6s Fury of 100 to 2309.5 (2★ to 6★) Attack, plus one more per 50 combo hits (up to 6).",
     "Special 1 (ISO Discharge): Ægon releases the energy in his phantom limb as a blast of cosmic energy. Dev Notes: This Special Attack has no additional effects, but the blast of energy is able to hit the Opponent multiple times, which is useful for building up Ægon’s Combo Meter.",
     "Special 2 (Spear of the Forsaken): Ægon knocks back his Opponent, invokes his phantom limb holding a spear, then attacks with a series of slashes and strikes. 100% chance to inflict Bleed over 6 seconds, dealing X direct damage for each hit of the Combo Meter, up to 60 hits. [Direct Damage by tier (2★–6★): 2★: 20 | 3★: 53.4 | 4★: 135.1 | 5★: 270.7 | 6★: 461.9]",
     "Special 3 (Beyond Limits): Ægon charges up his Iso-belt beyond his own limits, and releases the energy in a violent blast, tearing up the ground and sending his Opponent flying. 100% chance to Stun the Opponent for 1 second(s). The duration of the Stun increases by 0.1 second(s) for each hit of the Combo Meter, up to 7 second(s) total."

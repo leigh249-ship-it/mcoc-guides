@@ -10,6 +10,11 @@
     "Always Active immunity to Incinerate and Poison"
   ],
   "utility": [
+    "How to play: keep the Klyntar Debuff up and pick the Genetic Memory Debuffs that counter the matchup. He is strong against Mystic Unblockable and against healing.",
+    "Always Active: immune to Incinerate and Poison. During enemy Specials gains 40% Defensive Combat Rate per Debuff on the Opponent.",
+    "Klyntar Debuff: applied at the start (returns after 15s), cuts Physical Resistance by 425 to 687.5 (2★ to 7★). It removes Evade accuracy from #Spider-Verse Heroes and weakens Mystic Unblockable.",
+    "Genetic Memory: every 10 hits by either side adds the selected Debuff (max 4): Spectre (less Regeneration), Disorient (less Defensive Ability Accuracy and Block Proficiency) or Decelerate (less Evade and Unstoppable accuracy). Second Medium changes the selection.",
+    "Heavy Attacks: inflict a 10s Stagger (max 2).",
     "Special 1 (Constituent Hammer): Gains 15s Accelerated Mutation Passive (extra Genetic Memory Debuff) and refreshes Evolved Mutation (if already active, hits deal burst Physical Damage); 1st hit inflicts 20s 40% Petrify Debuff.",
     "Special 2 (Constituent Spear): On activation, gains 25s +X (2★ 126.75 / 3★ 333.75 / 4★ 827.25 / 5★ 1658.25 / 6★ 2829.75 / 7★ 7186.5) Fury Passive per Genetic Memory Debuff on opponent, then consumes all but the 2 most recent Genetic Memory Debuffs.",
     "Special 3 (Purge): Inflicts 15s Rupture Debuff; gains non-stacking 25s Evolved Mutation Passive (+4 max Genetic Memory Debuffs, +25% Fury potency and duration)."

@@ -11,8 +11,14 @@
     "#Size: L",
     "#Carina's Challengers"
   ],
-  "immunities": ["Only with the Hydra Recruiters synergy (Punisher 2099, Red Skull): Contempt grants immunity to Nullify and Stagger"],
+  "immunities": [
+    "Only with the Hydra Recruiters synergy (Punisher 2099, Red Skull): Contempt grants immunity to Nullify and Stagger"
+  ],
   "utility": [
+    "How to play: stack Fury Buffs and keep them running with Overrun. Best against #Hero Champions.",
+    "Always Active: cannot Critically Hit and gains a Fury instead (80.55 to 4943.7 (2★ to 7★) Attack Rating for 9s). Each Fury cuts enemy Defensive Ability Accuracy by 20% (25% vs #Hero).",
+    "Overrun (dash back and hold Block 1.2s): 12s, refreshes and adds Furies, ignores Physical Resistance and raises Combat Power Rate; 8s cooldown.",
+    "Heavy Attack: spends a Fury to pause the rest for 5s, free on an Intercept or punish.",
     "Special 1 (Rout): Strike with overwhelming power. 100% chance to gain a Fury Buff. [Contempt] Gain 2 additional Fury Buff(s).",
     "Special 2 (Incendiary Assault): With a special mix of incendiary rounds, let them burn. This attack Incinerates the enemy, dealing X Energy Damage over 8 seconds. This effect also removes Perfect Block Chance and reduces Block Proficiency by 50% while it's active. [Energy Damage by tier (2★–7★): 2★: 179 | 3★: 505 | 4★: 1193 | 5★: 2536 | 6★: 4326 | 7★: 10986] [Contempt] Inflict an additional Incinerate Debuff.",
     "Special 3 (Eye for an Eye): It's time to make them pay for what they've done. 100% chance to gain a +X Precision Buff for 40 seconds. [Critical Rating by tier (2★–7★): 2★: 566.67 | 3★: 616.67 | 4★: 666.67 | 5★: 700 | 6★: 750 | 7★: 916.67] [Contempt] Precision Buff becomes Passive and lasts 70 seconds."

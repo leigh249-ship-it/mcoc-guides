@@ -13,6 +13,11 @@
     "Each active Armor Up Buff reduces opponent's Bleed and Poison Ability Accuracy by 25%"
   ],
   "utility": [
+    "How to play: a long-fight Champion: collect Armor Ups, then convert them into Fury Buffs.",
+    "Always Active: immune to Nullify and Stagger. Each Armor Up cuts enemy Bleed and Poison Ability Accuracy by 25%.",
+    "Armor Up (188.89 to 305.56 (2★ to 6★), 11s): every 5th Basic Attack by either side grants one.",
+    "Dash back and hold Block 1.2s: converts all Armor Ups into 12s Furies of 20.76 to 1196.76 (2★ to 6★) Attack Rating (max 50).",
+    "Heavy Attacks: always Heal Block for 10s.",
     "Special 1 (Arc Blast): On launch pauses all Armor Up Buffs for 20s; on hit pauses all Heal Block Debuffs for 6s. Gains up to 4 Armor Up Buffs (100% chance each).",
     "Special 2 (Repulsor Rush): Pauses Armor Up Buffs (20s) and Heal Block Debuffs (6s). 100% chance to Power Burn 2 Bars of Power, dealing Direct Damage proportional to Power lost.",
     "Special 3 (Overload): Pauses Armor Up Buffs (20s) and Heal Block Debuffs (6s). Opponent is Passively Power Locked during attack. 100% chance to Power Drain 1 Bar of Power; if reduced to 0 Power, inflicts 14s Power Lock Debuff."

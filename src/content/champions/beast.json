@@ -8,8 +8,16 @@
     "#Illuminati",
     "#Size: L"
   ],
-  "immunities": ["Passive: resistant to Bleed effects, reducing their potency and duration by 65%","Base Physical Resistance: 255 to 337","Base Energy Resistance: -157 to -209 (a weakness)"],
+  "immunities": [
+    "Passive: resistant to Bleed effects, reducing their potency and duration by 65%",
+    "Base Physical Resistance: 255 to 337",
+    "Base Energy Resistance: -157 to -209 (a weakness)"
+  ],
   "utility": [
+    "How to play: choose your form by how much Health you bring in: above half for damage, below half for survival.",
+    "Always Active: incoming Bleeds are 65% weaker and shorter.",
+    "Freestyle (over 50% Health): Critical Hits have a 60% chance to Bleed for 121.8 to 2775.5 (2★ to 6★) over 4s.",
+    "Acrobatic (under 50% Health): 85% chance to cut Physical Critical Damage taken by 85%, and the Opponent gains 55% less Power when struck.",
     "Special 1 (Freestyle Combat): Employs Freestyle combat form (Critical hits have 60% chance to inflict X Bleed over 4s). 55% chance to Stun for 1.5 seconds.",
     "Special 2 (Acrobatic Kicks): Employs Acrobatic combat form (85% chance to reduce incoming Physical Critical Damage by 85%, opponent gains 55% less Power when hit). 80% chance to Stun for 2.5 seconds.",
     "Special 3 (Animalistic Instincts): Increases Attack by X (5.22 / 13.89 / 34.77 / 69.72 / 118.95) per hit in the combo meter, up to a maximum of 150% total Attack increase."

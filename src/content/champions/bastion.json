@@ -13,6 +13,12 @@
     "Bastion’s evolved Sentinel body provides him 100% Resistance against Bleed and Poison effects, and his Regeneration Rate cannot be reduced by Poison"
   ],
   "utility": [
+    "How to play: build Techno-Mechanical Virus Charges to 30 and keep his Heavy Attack Disintegration running. Strongest against Mutants.",
+    "Always Active: fully resists Bleed and Poison damage, and gains a Self-Repair heal when hit with Bleed, Poison or Crush. The Sentinel relic boosts his Disintegration.",
+    "Armor Up: 1020 to 1650 (2★ to 7★) Armor Rating that returns 14s after being lost; with it he can Parry non-contact attacks and repairs most damage after his Block is broken.",
+    "Virus Charges: from Light and Medium hits and Well-Timed Blocks (blocked while the Opponent has more than 3 Buffs). Each weakens their Energy effects; failures make them vulnerable to Disintegration.",
+    "Infection at 30 Charges: 35% less Attack Rating and Power Reroute until Charges drop below 15.",
+    "Heavy Attacks: first hit can't be Evaded; second inflicts a Disintegration worth 183.33 to 10593.37 (2★ to 7★) Direct Damage over 16s.",
     "Special 1 (The Future is Now): After an initial haymaker, Bastion fires an onslaught of deadly lasers to completely disintegrate his opponents to dust. Each beam hit inflicts an Instant 10% Disintegration, dealing X Direct Damage. As a Defender, this damage is halved and scales with Base Attack only. [Direct Damage by tier (2★–7★): 2★: 122.85 | 3★: 326.3 | 4★: 817.05 | 5★: 1638 | 6★: 2795 | 7★: 7098.65] If Infection is active: For each personal Disintegration effect on the Opponent, inflict another Instant Disintegration.",
     "Special 2 (Tendril Takedown): Bastion pushes his opponent away, only to strike with tendrils from a distance. On activation, Bastion’s inner turmoil grants him a +X Fury Passive for 28 seconds, paused during the Opponent’s Special Attacks. Max stacks: 2. [Attack Rating by tier (2★–7★): 2★: 68.04 | 3★: 180.72 | 4★: 452.52 | 5★: 907.2 | 6★: 1548 | 7★: 3931.56] If Infection is active: Gain an additional Fury Passive.",
     "Special 3 (Built Family): Bastion summons three Sentinels to annihilate his opponents before finishing them with a devastating blast. Inflict a 20% Disintegration Debuff, dealing X Direct Damage over 40 seconds. [Direct Damage by tier (2★–7★): 2★: 850.5 | 3★: 2259 | 4★: 5656.5 | 5★: 11340 | 6★: 19350 | 7★: 49144.5]"

@@ -7,8 +7,17 @@
     "#Size: M",
     "#Carina's Challengers"
   ],
-  "immunities": ["Incoming Poison effects suffer -100% potency (immune to Poison damage)","+X Energy Resistance (525 to 687.5 by tier)","Grain of Uru (Philosopher's Mix, on a Special Attack): immune to Stun effects and Armor Break Debuffs"],
+  "immunities": [
+    "Incoming Poison effects suffer -100% potency (immune to Poison damage)",
+    "+X Energy Resistance (525 to 687.5 by tier)",
+    "Grain of Uru (Philosopher's Mix, on a Special Attack): immune to Stun effects and Armor Break Debuffs"
+  ],
   "utility": [
+    "How to play: pick Alchemical Ingredients before the fight for what you need, then launch a Special to brew them. Leaving slots empty adds Attack and Poison.",
+    "Always Active: 425 to 687.5 (2★ to 7★) Energy Resistance, immune to incoming Poison, Basic Attacks deal Energy Damage.",
+    "Ingredients (up to 3): Distilled Will heals from Energy Damage, Essence of Null Nullifies every 2s, Grain of Uru stops Stun and Armor Break. Each unused type gives 2 Vials of Might (10.14 to 603.24 (2★ to 7★) Attack and +10% Poison).",
+    "Philosopher's Mix: after a Special, lasts 8s per Special level and heals 8.49 to 550.46 (2★ to 7★) per second.",
+    "Poison (max 20): 114.92 to 6836.72 (2★ to 7★) Direct Damage over 14s, from Heavy hits and often the second Medium.",
     "Special 1 (Double-Edged Elixir): Drinks from flask after attack; drinking 1.5s grants 4s Regeneration Passive; if interrupted, gains Vial of Might and pauses all Poisons on opponent for 10s.",
     "Special 2 (Whelming Surge): Unblockable; first hit reapplies all personal Poisons; deals burst Energy Damage (+20% per Buff and Poison opponent gained this fight, max +500%).",
     "Special 3 (Epic Experimentation): Once per fight; grants +X Attack (2★ 84.5 / 3★ 238 / 4★ 563 / 5★ 1160.5 / 6★ 1979.5 / 7★ 5027) and bonus effects per Alchemical Ingredient (Grain of Uru pauses Philosopher's Mix 10s; each Vial of Might guarantees 2 Poison Debuffs)."

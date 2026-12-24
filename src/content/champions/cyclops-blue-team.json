@@ -11,6 +11,10 @@
     "Calm Under Pressure: Defensive Ability Accuracy cannot be reduced"
   ],
   "utility": [
+    "How to play: stand your ground, intercept, and build Precision before firing Specials.",
+    "Always Active: his Defensive Ability Accuracy can't be reduced. As an Attacker he stands still rather than walking forward.",
+    "True Focus: at the start against non-Tech Champions for 10s, refreshed by gaining Precision or using a Special.",
+    "Precision (max 20): 89.47 to 144.74 (2★ to 7★) Critical Rating for 10s, from a third Basic hit and from Intercepts (more on a Special Intercept).",
     "Special 1 (Optic Blast): At 10+ Precisions, Specials are Passively Unblockable and first hit grants +20% Prowess Passive for 2s per Precision (max 100). On activation, gains 20% Power Efficiency Passive for 2s (max 2 stacks).",
     "Special 2 (Beam Barrage): Passively Unblockable at 10+ Precisions; grants +20% Prowess Passives per Precision. On activation, gains non-stacking 30% Power Efficiency Passive for 2s and 5 personal Precision Passives.",
     "Special 3 (Gigawatt Blast): Attacker can only activate with 20+ personal Precisions once per fight, costing 100% less Power. On activation, gains 5% Power Efficiency Passive for 2s (plus Prowess Passives per Precision)."

@@ -13,6 +13,11 @@
     "Incoming Bleed and Poison suffer 50% reduced potency"
   ],
   "utility": [
+    "How to play: charge Heavies to gain Intensify and hold your Buffs, then stack Shocks and speed them up with a Medium-started combo or Special 1.",
+    "Always Active: immune to Shock and Power Drain (a blocked Drain gives him a Bar of Power), and Bleed and Poison are half as strong. The Thor relic boosts his Buffs by 25%.",
+    "Charging a Heavy: Unstoppable, Buffs and enemy Shocks pause, and Intensify stacks to 5. Above 2 Bars the Opponent is Intimidated (17.4 to 1007.1 (2★ to 7★)) or, at full stacks, Infuriated. Releasing gives Grit for 15s.",
+    "First Medium: Pulverizes an Armor Up for 174 to 10071 (2★ to 7★) Direct Damage.",
+    "Shocks: Basic Attacks have a 10% chance for 34.8 to 2014.2 (2★ to 7★) Energy Damage over 25s (max 12). Each Shock that ends bursts for 104.4 to 6042.6 (2★ to 7★).",
     "Special 1 (Stormbreaker's Fury): On activation, gains 15s Fury Buff (+X Attack (2★ 104.4 / 3★ 277.8 / 4★ 695.4 / 5★ 1394.4 / 6★ 2379 / 7★ 6042.6), max 3); personal burst damage potency +200% during SP1; while Buff pause is active, ending a Shock during SP1 inflicts a personal Shock Passive.",
     "Special 2 (Call Lighting): First hit grants non-stacking 15s 15% Energize Buff; lightning hits inflict personal Shock Passives (+10% chance through Block per Intensify Buff); activating during Heavy charge pauses personal Buffs for 4 Basic Hits per Intensify (max 20).",
     "Special 3 (Beta Ray Bill's Wrath): Gains 20s 100% Resonance Buff (paused during Special Attack)."

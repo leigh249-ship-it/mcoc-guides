@@ -7,8 +7,19 @@
     "#Villain",
     "#Size: S"
   ],
-  "immunities": ["Power-Up Pre-Fight (1 Prize Ticket): Incinerate Immunity when not fighting a Cosmic Champion","Cheat Code Pre-Fight (2 Prize Tickets): Poison Immunity when not fighting a Cosmic Champion","Game Wizard Pre-Fight (3 Prize Tickets): Shock Immunity when not fighting a Cosmic Champion","All three Prizes are always active as a Defender"],
+  "immunities": [
+    "Power-Up Pre-Fight (1 Prize Ticket): Incinerate Immunity when not fighting a Cosmic Champion",
+    "Cheat Code Pre-Fight (2 Prize Tickets): Poison Immunity when not fighting a Cosmic Champion",
+    "Game Wizard Pre-Fight (3 Prize Tickets): Shock Immunity when not fighting a Cosmic Champion",
+    "All three Prizes are always active as a Defender"
+  ],
   "utility": [
+    "How to play: collect Arcade Tokens by Poisoning, use the traps to control space, and spend Prize Tickets before the fight for the immunity you need.",
+    "Prize Tickets (max 5): he starts a quest with 3 and earns more by winning. Pre-fight prizes: Power-Up (1 ticket, stronger effects and Parry Stun, Incinerate Immunity), Cheat Code (2, blocks True Strike and True Sense, Poison Immunity), Game Wizard (3, Debuff durations can't be cut, Shock Immunity). The immunities don't apply against Cosmic Champions.",
+    "Arcade Tokens (max 10): each gives 10% more Armor Rating and damaging Debuff potency; knockdown loses 5. At 10 (3 on defense) he Auto-Blocks and answers with a Shock of 187.2 to 10794 (2★ to 7★) Energy Damage.",
+    "Poisonous Cloud: left after the second Heavy hit; standing in it Poisons for 109.2 to 6296.5 (2★ to 7★) Direct Damage.",
+    "Booby Trap: sits in the Defender's corner; charging a Heavy while they stand on it Stuns them for 3s.",
+    "The Collar Tech Mastery instead gives him 4.68 to 269.85 (2★ to 7★) Attack Rating per rank.",
     "Special 1 (Uh Oh): Deploys Poisonous Cloud after 2nd hit; Electricity hits inflict 10s Shock Debuffs.",
     "Special 2 (Most Extreme Challenge!): Flamethrower hits inflict 20s Incinerate Debuffs; as Defender gains 3 Arcade Tokens on final hit (hit, Block, or Dodge).",
     "Special 3 (Let's See What You've Won!): Randomly inflicts an indefinite Bleed, Rupture, or Shock Debuff."

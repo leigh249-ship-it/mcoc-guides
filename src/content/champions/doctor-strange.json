@@ -11,8 +11,16 @@
     "#Defenders",
     "#Midnight Sons"
   ],
-  "immunities": ["High Energy Resistance (425 to 688 by tier)","Negative Physical Resistance (-425 to -687 by tier, a weakness)"],
+  "immunities": [
+    "High Energy Resistance (425 to 688 by tier)",
+    "Negative Physical Resistance (-425 to -687 by tier, a weakness)"
+  ],
   "utility": [
+    "How to play: let Buffs be Nullified to grow his bursts, and hold charged Heavies to cycle to the Blessing you want.",
+    "Always Active: no Combat Power Rate but gains 3.5% Power per second; Buffs lost by the Opponent give him 12% Power as an Attacker. Recovers most Blocked damage, adds 47 to 2695 (2★ to 7★) Energy Damage bursts, and has a 60% chance to Nullify new Buffs.",
+    "Arcane Fonts (max 100): 3% stronger bursts each, from Nullified Buffs, or spend a Bar by double tapping Block during a Heavy.",
+    "Vishanti Blessings (20s each): Oshtur boosts Regeneration and adds Wither on big hits; Agamotto gives 32.9 to 1886.5 (2★ to 7★) Attack Rating and extra bursts; Hoggoth raises Ability Accuracy and gives the Opponent a Placebo Buff.",
+    "Heavy Attack: charging after a hit Stuns briefly, pauses effects on the Opponent and speeds up the Blessing cycle.",
     "Special 1 (Elemental Wizardry): First hit inflicts Coldsnap Debuff (84.6 - 4851 Energy Damage over 2.5s); next 3 hits inflict Incinerate Debuffs (28.2 - 1617 Energy Damage each over 0.5s). Agamotto's Insight Attack bonus is doubled during SP1.",
     "Special 2 (Eldritch Incantation): First 3 hits grant Opponent a 10s Placebo Buff; after final hit, 3 Buffs each have 50% chance to be Nullified. Hoggoth's Wisdom grants +1 Arcane Font per Nullify during SP2.",
     "Special 3 (Rush Hour): Refreshes current Vishanti Blessing and inflicts 15s Fate Seal Passive; while active, prevented enemy Buffs grant Doctor Strange an Arcane Font."

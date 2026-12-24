@@ -13,6 +13,11 @@
     "Base Energy Resistance (425 to 688 by tier)"
   ],
   "utility": [
+    "How to play: bank Energy Charges by blocking and taking Energy Damage, then enter Binary Ignition.",
+    "Always Active: immune to Poison.",
+    "Super Strength: Light and Medium hits have a 15% chance to Armor Break (373.17 to 603.66 (2★ to 7★)); intercepting a dash always does. Hitting a charging Heavy with her own removes Armor Ups and Stuns.",
+    "Energy Charges (max 25, persist between fights): from blocking Physical attacks and Energy Damage; each gives 2% max Power at the start.",
+    "Binary Ignition (10+ Charges, hold Block after dashing back or be knocked down; automatic at 25): Purifies Debuffs, grants Fury of 51.9 to 3171.6 (2★ to 7★) Attack per 5 Charges, 60% Armor Break chance and extra Energy Damage against Armor Broken foes while Charges drain.",
     "Special 1 (\"Photon\" Blast): Generates 3 Energy Charges; Energy Beams deal True Damage. In Binary Ignition, Beam Attacks are Unblockable and spend 2 Energy Charges instead.",
     "Special 2 (Skrull Slayer): 100% chance to Stun for 2s (3.5s in Binary Ignition). Energy Beams deal True Damage; in Binary Ignition, Beam Attacks are Unblockable and spend 4 Energy Charges.",
     "Special 3 (Space-faring Binary Star): Generates 10 Energy Charges (none in Binary Ignition) and grants a 10s Power Gain Buff generating 40% of max Power."

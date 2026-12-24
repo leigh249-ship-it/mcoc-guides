@@ -10,6 +10,11 @@
   ],
   "immunities": [],
   "utility": [
+    "How to play: go for quick burst: apply Daunted, then charge up and slap for stacks of Bleed.",
+    "Taunt (max 3): 25% less enemy Attack for 16s, from failed enemy effects and Heavy Attacks.",
+    "Attacks: Bleed for 78.8 to 4518.8 (2★ to 7★) Direct Damage over 4s (4s cooldown). Removing it turns it into a stronger Passive; against Daunted Opponents it bursts instantly for 128.05 to 7343.05 (2★ to 7★).",
+    "Fourth Light: disables his Special 3 for 0.5s.",
+    "Slap Charges (max 10): from walking forward and Light hits 1 and 3. A Heavy at max inflicts 10 Bleeds.",
     "Special 1 (Spinnin' Groin Punch): Duodenum Poke Bleed has no cooldown during SP1. At 10 Slap Charges, final hit triggers Super Slap, inflicting 20 additional Duodenum Bleeds (25 against Skill Champions).",
     "Special 2 (Spinny Sword Attack): Each Blocked hit inflicts a Taunt Debuff. If all hits land, 100% chance to inflict 2s Stun Passive. First hit inflicts 50% Daunted Passive for 15s (paused during Specials).",
     "Special 3 (Hold Up): Inflicts a Taunt Debuff. Gains a 60% Vicious Buff for 25 seconds; while active, all Taunt Debuffs on opponent are paused."

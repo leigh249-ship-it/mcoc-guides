@@ -12,6 +12,10 @@
     "Passive (Advanced Robotics): Full immunity to Poison and Bleed effects"
   ],
   "utility": [
+    "How to play: being knocked down is an advantage: it puts him in Shield Mode.",
+    "Always Active: immune to Poison and Bleed. His wing attacks (Medium, Heavy, Special 2) fully penetrate Armor and Resistance.",
+    "Shield Mode: on knockdown, 10s of 1133.33 to 1500 (2★ to 6★) Armor and no enemy Critical Damage; Blocking contact attacks Shocks for 19.7 to 444.8 (2★ to 6★) Energy Damage.",
+    "Switching modes Regenerates 222.5 to 5072.6 (2★ to 6★) Health over 2s.",
     "Special 1 (Amulet Blast): Mode-dependent: Shield Mode Stuns for 3.5 seconds; Stealth Mode causes opponents to generate no Power from this attack; Null Mode inflicts Shock dealing X Energy Damage (197 / 520 / 1227 / 2607 / 4448) over 4 seconds.",
     "Special 2 (Stealth Mode): Enters Stealth Mode for 20 seconds (unaffected by Ability Accuracy reduction), passively reducing opponent's Defensive Power Gain by 70% and giving incoming Light and Medium attacks a 30% chance to Miss.",
     "Special 3 (Null Mode): Inflicts 30s Heal Block. Enters Null Mode for 30 seconds (+197 / +520 / +1227 / +2607 / +4448 Attack Rating and 25% Block Penetration); Basic Attacks have 100% chance to inflict instant Shock dealing X Energy Damage (19.7 / 52 / 122.7 / 260.7 / 444.8)."

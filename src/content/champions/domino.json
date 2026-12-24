@@ -9,8 +9,17 @@
     "#X-Force",
     "#Size: S"
   ],
-  "immunities": ["While Lucky is active: Stun Debuffs expire 35% faster","Probability Field (Passive): each Bleed on Domino has a 50% chance to be Purified after 1 second, and each one Purified gives Domino 10% of her maximum Power"],
+  "immunities": [
+    "While Lucky is active: Stun Debuffs expire 35% faster",
+    "Probability Field (Passive): each Bleed on Domino has a 50% chance to be Purified after 1 second, and each one Purified gives Domino 10% of her maximum Power"
+  ],
   "utility": [
+    "How to play: she plays on luck: fill Power Bars to roll Lucky for her and Unlucky for them. Strong where Bleeds matter.",
+    "Probability Field: takes 188.89 to 305.56 (2★ to 7★) Critical Rating from the Opponent, cuts their Ability Accuracy by 15%, and her Bleeds can Crit while theirs are often Purified for her Power.",
+    "Random rolls: up to 75.6 to 4360.8 (2★ to 7★) Attack Rating, 1133.33 to 1833.33 (2★ to 7★) Critical Damage and 1133.33 to 1833.33 (2★ to 7★) Block Proficiency; a max roll can give a Stunning Perfect Critical or a Perfect Block.",
+    "Filling a Bar: 30% plus combo chance for Lucky (better rolls, 231.82 to 375 (2★ to 7★) Critical Rating, Evade) and for Unlucky on the Opponent (less accuracy, no Evade, weaker Bleeds).",
+    "Skill Champions are always Unlucky; Tech Champions never are.",
+    "Heavy Attack on a Stunned Opponent: 189 to 10902 (2★ to 7★) extra Attack Rating.",
     "Special 1 (Stroke of Luck): Domino fires a bullet that strikes a grenade at exactly the right angle to maximize damage. Each hit has 25% chance to inflict Bleed, dealing X Direct Damage over 7 seconds. [Direct Damage by tier (2★–7★): 2★: 207.9 | 3★: 551.1 | 4★: 1380.5 | 5★: 2767.6 | 6★: 4721.2 | 7★: 11992.2] If Domino is Lucky, this attack refreshes all Stun and Bleed effects on the opponent. If the opponent is Unlucky, this attack has +X Attack Rating for each second that passed since the last time Domino hit with a Special Attack this fight. [Attack Rating by tier (2★–7★): 2★: 37.8 | 3★: 100.2 | 4★: 251 | 5★: 503.2 | 6★: 858.4 | 7★: 2180.4]",
     "Special 2 (Auspicious Onslaught): Domino fires four shots in style while upside down and airborne. Each hit has a 25% chance to inflict Bleed, dealing X Direct Damage over 7 seconds. This Bleed does not benefit from the Lucky bonus below. [Direct Damage by tier (2★–7★): 2★: 453.6 | 3★: 1202.4 | 4★: 3012 | 5★: 6038.4 | 6★: 10300.8 | 7★: 26164.8] If Domino is Lucky, this attack has +X Attack Rating if Domino suffered from Bleed at least once this fight. [Attack Rating by tier (2★–7★): 2★: 189 | 3★: 501 | 4★: 1255 | 5★: 2516 | 6★: 4292 | 7★: 10902] If the opponent is Unlucky, they’re inflicted with a Taunt passive by this flashy attack, reducing their Attack by 20% until they are no longer Unlucky.",
     "Special 3 (Soldier of Fortune): After two shots, Domino kicks her pistol at the opponent then unleashes a larger weapon. 74% chance to inflict Bleed, dealing X Direct Damage over 7 seconds. [Direct Damage by tier (2★–7★): 2★: 453.6 | 3★: 1202.4 | 4★: 3012 | 5★: 6038.4 | 6★: 10300.8 | 7★: 26164.8] If Domino is Lucky, this attack has +X Attack Rating for every Critical Hit that occured this fight by either Domino or her opponent (Max: 100 Critical Hits). [Attack Rating by tier (2★–7★): 2★: 5.67 | 3★: 15.03 | 4★: 37.65 | 5★: 75.48 | 6★: 128.76 | 7★: 327.06] If the opponent is Unlucky, this attack inflicts Armor Break, removing one Armor Up and reducing Armor by X for 4 seconds. [Armor Rating by tier (2★–7★): 2★: 479.49 | 3★: 521.79 | 4★: 564.1 | 5★: 592.31 | 6★: 634.62 | 7★: 775.64]"

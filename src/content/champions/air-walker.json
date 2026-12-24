@@ -8,8 +8,16 @@
     "#Metal",
     "#Size: L"
   ],
-  "immunities": ["Dark Tide against Tech opponents: their Power Drain, Power Lock and Power Burn effects have 70% less duration and potency"],
+  "immunities": [
+    "Dark Tide against Tech opponents: their Power Drain, Power Lock and Power Burn effects have 70% less duration and potency"
+  ],
   "utility": [
+    "How to play: win fights to bank Power Cosmic Buffs (3 are needed for Special 3), and stack Dark Tide Debuffs, which become a lasting Passive at 10. Charge Heavies to build Power.",
+    "Always Active: Offensive Combat Power Rate is 40% lower.",
+    "Power Cosmic (persists between fights, max 3): each gives 3.5% of a Bar of Power per second, 728.57 to 964.29 (2★ to 6★) Armor Rating and 19.8 to 450.45 (2★ to 6★) Attack Rating. He starts a quest with one and gains one per win.",
+    "Power Drain, Lock or Burn on him inflicts 3 Dark Tide Debuffs (max 10). Each cuts Block Proficiency by 70.83 to 93.75 (2★ to 6★) during his Specials, and with Armor Break deals 2% of base Attack every 0.5s.",
+    "10 Dark Tides become a Passive for this fight and the next 2, with an extra penalty by class: Tech weaker Power Drain, Lock and Burn; Mutant less Ability Accuracy on Specials; Skill 479.49 to 634.62 (2★ to 6★) less Critical Rating; Science weaker non-damaging Debuffs; Cosmic half Buff potency.",
+    "Charging a Heavy: much faster Power gain (lost again if you only hold it). Filling a Bar grants Unblockable; launching a Special from the charge gives a Fury of 132 to 3003 (2★ to 6★) Attack Rating.",
     "Special 1 (Cosmic Flame): Last hit has 50% chance for 2s Stun (+50% flat if Unblockable); all Specials apply 11s Armor Break (-1700 to 2250 Armor, max 8) and if unblocked apply 1 Dark Tide + 1 per Buff on Air-Walker.",
     "Special 2 (Bow of Gabriel): If opponent has a Dark Tide Passive, deals an additional 40% of damage dealt as burst Energy Damage (plus shared Special effects).",
     "Special 3 (The Herald's Call): Usable at 3 Power Cosmic Buffs or while Defending; replaces Power Cosmic with 20s Power of Galactus Buff (+198 to 4504.5 Attack, +373.05 to 8504.4 Regen, 10.5% Power/sec, Passive Unstoppable, 100% chance per hit for 5% burst Direct Damage per Dark Tide), then sets Power to 0."

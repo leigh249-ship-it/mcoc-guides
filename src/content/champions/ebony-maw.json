@@ -8,6 +8,11 @@
   ],
   "immunities": [],
   "utility": [
+    "How to play: stay out of reach of knockdowns long enough to Persuade the Opponent, and complete his three missions each fight.",
+    "Always Active: only his first Light and Heavy make contact; Guaranteed Critical Hits miss him unless the Opponent has Class Advantage.",
+    "Missions: Nullify, Power Steal and causing a Miss each inflict Degeneration (569.6 to 32851.2 (2★ to 7★) Direct Damage over 4s); doing all three earns a lasting charge for the quest.",
+    "Persuasive Voice: after 7s he Focuses, cutting enemy Ability Power Rate by 60% and stacking Persuasion; every 20 causes a Miss, and 100 inflicts Black Tongue (less Power gain, 71.2 to 4106.4 (2★ to 7★) more Attack for him).",
+    "Heavy Attacks: steal Power Gain Buffs and 10% Power.",
     "Special 1 (Unseen blades): On activation and each hit, Nullifies 1 Fury, Cruelty, or Precision Buff (all Buffs if Black Tongue active); if no Buffs Nullified, grants opponent 10s 0-potency Fury Buff.",
     "Special 2 (Environmental Manipulation): Each hit inflicts 4s Passive Degeneration (229.62 / 646.29 / 1616.37 / 3240.48 / 5527.65 / 13243.14); +2 extra Degenerations per hit if opponent has Falter. Final hit refreshes active Falter Debuffs.",
     "Special 3 (Microsurgery Paralysis): Grants no Power to opponent. Steals 100% of opponent's Power and gains 5s Power Gain Buff for 40% of Power stolen."

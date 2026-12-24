@@ -13,6 +13,10 @@
     "+X Energy Resistance"
   ],
   "utility": [
+    "How to play: use Heavy Attacks to open Parallel Dimensions that suit the matchup, and fight Opponents who carry plenty of Buffs.",
+    "Heavy Attacks: each hit cycles the dormant Dimension; it activates for 30s when the Heavy ends. Utopian cuts Fury, Armor Up, Precision, Pierce and Cruelty potency by 70%; Dark reflects 40% of damage taken (capped at 328.65 to 19025.1 (2★ to 7★)); Negative Zone cuts Ability Power Rate by 60%. A Wither removes the latest one.",
+    "Dimensional Energy (max 6): for each open Dimension and each Opponent Buff, gain 73.2 to 4223.6 (2★ to 7★) Attack Rating and 373.17 to 603.66 (2★ to 7★) Energy Resistance.",
+    "Charging a Heavy mid-combo (after any non combo-ending hit) Stuns for 0.75s.",
     "Special 1 (Power Stomp): Each unique Parallel Dimension creates a Passive Power Gain generating 40% of a Power bar over 1.5s.",
     "Special 2 (Star Burst): Final 3 hits open Big Bang Dimension dealing 50% hit damage as burst Energy Damage; bonus by last Dimension: Utopian Parallel (extra X damage), Dark Dimension (Regenerate 12% hit damage), Negative Zone (Unblockable).",
     "Special 3 (Dimensional Dash): Activates 1 of each Parallel Dimension."

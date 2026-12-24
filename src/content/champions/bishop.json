@@ -7,8 +7,18 @@
     "#X-Men",
     "#Size: L"
   ],
-  "immunities": ["Energy Transference: +X Energy Resistance (2★ 3300, 3★ 3591.18, 4★ 3882.35, 5★ 4076.47, 6★ 4367.65, 7★ 5338.24)","Foresight (Signature Ability): Stun Immunity while Blocking if he started the fight with 1 Bar of Power, and enemies lose X% Ability Accuracy (2★ 10.28-80% / 3★ 10.28-80% / 4★ 10.28-80% / 5★ 10.12-80% / 6★ 10.12-80% / 7★ 10.12-80%)","Each Prowess converted while Blocking has a 100% chance to Purify a Bleed Debuff"],
+  "immunities": [
+    "Energy Transference: +X Energy Resistance (2★ 3300, 3★ 3591.18, 4★ 3882.35, 5★ 4076.47, 6★ 4367.65, 7★ 5338.24)",
+    "Foresight (Signature Ability): Stun Immunity while Blocking if he started the fight with 1 Bar of Power, and enemies lose X% Ability Accuracy (2★ 10.28-80% / 3★ 10.28-80% / 4★ 10.28-80% / 5★ 10.12-80% / 6★ 10.12-80% / 7★ 10.12-80%)",
+    "Each Prowess converted while Blocking has a 100% chance to Purify a Bleed Debuff"
+  ],
   "utility": [
+    "How to play: carry Power from fight to fight, take Energy hits to build Prowess, and hold Block to turn Prowess into healing.",
+    "Power: enters each quest fight with the Power he ended the last with. Specials 1 and 2 are free to launch and drain the Bars afterwards.",
+    "Prowess: each personal Prowess adds 10% Special damage. Gained from Blocking, being Struck and Energy Damage, with more against Skill and less against Tech. 3300 to 5338.24 (2★ to 7★) Energy Resistance.",
+    "Holding Block: turns Prowess into Regeneration (13.97 to 809.06 (2★ to 7★) Health each, max 5) and may Purify Bleed.",
+    "When the Opponent Purifies a Debuff they take 143.09 to 8245.81 (2★ to 7★) Energy Damage; Skill Champions who Purify a Stun are Stunned.",
+    "Overload: above 30 Prowess, or while Bleeding, Shocked or Incinerated, he burns Prowess; each one spent while suffering those deals 35.8 to 2063 (2★ to 7★) Energy Damage.",
     "Special 1 (Steady Release): A twin gun assault where Bishop unloads frequent energy bursts. After each Special Attack Bishop consumes all his Personal Prowess Passives. If Bishop is Overloading go passively Unblockable for the Duration of the Special Attack. After this Special Attack finishes, gain a Steady Release Passive for 10 seconds. While active every 0.75 second(s) while near the opponent, inflict an Incinerate Debuff on them, dealing X Energy Damage over 3 seconds. [Energy Damage by tier (2★–7★): 2★: 58.18 | 3★: 154.05 | 4★: 385.78 | 5★: 773.5 | 6★: 1319.83 | 7★: 3352.38] Each Prowess consumed by this attack increases the Duration of Steady Release by 2.5%.",
     "Special 2 (Burst Release): Bishop’s stored energy is amplified and then released in a single burst. After each Special Attack Bishop consumes all his Personal Prowess Passives. If Bishop is Overloading go passively Unblockable for the Duration of the Special Attack. The last hit has a 100% chance to inflict an Incinerate Debuff lasting 10 seconds, and dealing 70% of the total damage dealt by this Special.",
     "Special 3 (Diffusion Wave): As Bishop approaches his limit, he unleashes all stored energy at once in every direction. After each Special Attack Bishop consumes all his Personal Prowess Passives. If Bishop is Overloading go passively Unblockable for the Duration of the Special Attack. 100% chance to inflict a non-stacking Energy Vulnerability reducing Energy Resistance by X for 20 seconds. [Energy Resistance by tier (2★–7★): 2★: 1031.36 | 3★: 1122.37 | 4★: 1213.37 | 5★: 1274.04 | 6★: 1365.04 | 7★: 1668.36] Against enemies at full Health, this Energy Vulnerability becomes indefinite."

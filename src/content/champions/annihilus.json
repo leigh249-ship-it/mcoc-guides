@@ -11,6 +11,11 @@
     "While Cosmic Control Rod Buff is active: Immune to Incinerate, Frostbite, Coldsnap, Power Drain, Power Steal, Power Burn, Power Lock, and Enervate"
   ],
   "utility": [
+    "How to play: land a hit to start the Stifle loop. Protect the Cosmic Control Rod, which Nullify, Fate Seal or Stagger can knock away for 10s.",
+    "Always Active: immune to Incinerate, Frostbite, Coldsnap, Power Drain, Steal, Burn and Lock, and Enervate. While Taunted gains True Accuracy, Unblockable and Unstoppable.",
+    "Cosmic Control Rod: attacks have a 60% chance to be Obliterating Strikes, which Armor Break for 188.89 to 250 (2★ to 6★) over 5s and ignore Ability Accuracy reduction.",
+    "Stifle (max 12): applied with each Armor Break, 9% less Offensive Combat Power Rate for 4s. A first Medium turns one into a Fury of 50.4 to 1120.2 (2★ to 6★) Attack Rating; a dash back turns one into Unstoppable.",
+    "Losing the Rod grants 3 Furies of 67.2 to 1493.6 (2★ to 6★) Attack Rating for 10s.",
     "Special 1 (Control Infestation): Each hit refreshes all Stifle Debuffs on opponent; final hit pauses all active Stifle Debuffs for 6s; each paused Stifle increases Annihilus's Offensive Combat Power Rate by 9%.",
     "Special 2 (Cosmic Obliteration): On activation, consumes every Stifle on opponent, generating 1 Fury Buff per Stifle (+X Attack Rating for 18s; tiers: 50.4, 132, 327.6, 656.7, 1120.2).",
     "Special 3 (The Living Death That Walks): Inflicts 10 Stifle Debuffs (-9% Offensive Combat Power Rate each for 4s); until opponent has 0 Stifles, Stifle duration is increased by 125%."

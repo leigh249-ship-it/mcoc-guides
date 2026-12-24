@@ -13,6 +13,12 @@
     "Ability and Combat Power Rates cannot be reduced by more than 50%"
   ],
   "utility": [
+    "How to play: build Ember Charges. At 10 she earns a Phoenix Rising Charge that saves her from a knockout.",
+    "Always Active: immune to Incinerate, Nova Flame and Power Drain; Power Rates can't drop more than 50%; lost Buffs return as Passives.",
+    "Ember Charges (max 15): from second Medium hits and Safeguard blocks, 20% stronger Nova Flame each; a knockdown by a Special removes one.",
+    "Safeguard: 5% damage cap that returns every 10s; at 5+ Embers it also weakens damaging effects by 75%.",
+    "Phoenix Rising: on a knockout she becomes Immortal for 12s and inflicts a 4427 to 11244 (6★ to 7★) Nova Flame that lasts 20s.",
+    "Heavy Attacks: Pulverize 2 Armor Ups for 1106.75 to 2811 (6★ to 7★) Direct Damage each, gaining an Ember.",
     "Special 1 (Concussive Blast): Gains 5s Unstoppable Buff (-5% duration per non-permanent Ember Charge as Attacker) and +3 Ember Charges; at 5+ Charges gains 5s Power Gain Buff (15% Max Power, max 2, +10% flat potency as Attacker); 3s post-Special channel inflicts Nova Flame.",
     "Special 2 (Gusts of Flame): Inflicts Root Passive until after final hit and gains non-stacking 35s Fury Buff (+1328.1 [6-Star] / +3373.2 [7-Star] Attack, +30% flat potency per Ember Charge); 3s post-Special channel inflicts Nova Flame.",
     "Special 3 (A Phoenix Unbound): Gains +3 permanent Ember Charges (max 9), inflicts indefinite Nova Flame Passive (110.68 [6-Star] / 281.1 [7-Star] Energy Damage/s, max 3), and gains 30s Power Gain Buff (100% Max Power); 3s post-Special channel inflicts Nova Flame."
