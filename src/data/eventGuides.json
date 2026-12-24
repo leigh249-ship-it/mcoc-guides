@@ -48,7 +48,26 @@
      "A profile picture"
     ],
     "chests": "6 × tier 5",
-    "name": "Profound Sadness"
+    "name": "Profound Sadness",
+    "globalNodes": [
+     {
+      "name": "Ankh of the Necropolis I",
+      "text": "Your damage per hit is capped at 1.5% of the defender’s max Health."
+     },
+     {
+      "name": "Ankh of the Necropolis II",
+      "text": "The defender’s Special 3 is enabled and has 800% more Attack Rating."
+     },
+     {
+      "name": "Ankh of the Necropolis III",
+      "text": "Your Immortality and Indestructible Buffs have their duration cut by 1,000%, and Willpower is 50% weaker."
+     },
+     {
+      "name": "Ankh of the Necropolis IV",
+      "text": "The defender starts with Vengeance charges equal to your champion’s Challenge Rating and loses 1 a second (paused during Specials and Strikers); each Striker adds 6. Ability Accuracy reduction cannot take them below 50% unless you have class advantage. At half charges or less: +200% Attack, their Ability Accuracy cannot be reduced without class advantage, and you are Rooted during their Specials. At 0: Stun Immune, immune to Power manipulation, Unblockable, and gaining 15% of a bar a second while you are out of striking distance."
+     }
+    ],
+    "globalNote": "These four are removed right before the Nameless Grandmaster."
    }
   ],
   "bosses": [
@@ -92,7 +111,78 @@
       "title": "Nameless Grandmaster fight guide and breakdown",
       "by": "MetalSonicDude"
      }
-    ]
+    ],
+    "breakdown": [
+     {
+      "heading": "Rules that never change",
+      "points": [
+       "Superior class: class advantage over every champion that is not Superior.",
+       "He only takes damage from attacks, and one hit can take at most 1% of his max Health.",
+       "Immune to Power manipulation. His Ability Accuracy and Power Rate cannot be reduced, and you cannot Evade, Auto-Block or make him miss. Being hit because one of those was prevented costs a Token of Impotency.",
+       "Your champion cannot activate Indestructible, Immortality, Death Immunity, Regeneration or Life Model Decoys.",
+       "His Heavy Attack cannot be interrupted and is an instant knockout."
+      ]
+     },
+     {
+      "heading": "Tokens",
+      "points": [
+       "Tokens of Adequacy are what you spend: while he is Wounded (stunned) you gain +12,000 Attack and +200 Critical Rating for each one. Strikers always benefit, and activating one pauses Wounded until 4 seconds after it leaves.",
+       "Three Tokens of Impotency at any point give him his Special 3.",
+       "Tokens of Guile count as half an Adequacy and are never removed, even between fights.",
+       "When Wounded ends, all Adequacy is removed and the phase starts again. A new phase resets both Power meters and removes Adequacy and Impotency, after 6 seconds in which he is Indestructible and defensive."
+      ]
+     },
+     {
+      "heading": "Phase 1 (100% to 60%)",
+      "points": [
+       "Neither side gains Power. Each Combo Ender gives 1 Adequacy.",
+       "He announces bans on Parry, Dexterity, Light Attack or Knockdown; doing a banned action costs 1 Impotency. He cannot ban while his Special 1 is ready or while Wounded. Once all four are banned they reset and he prepares Special 1.",
+       "He is Wounded for 8 seconds after each Special 1.",
+       "Red Light: everything freezes. Do nothing at all to earn a Token of Guile; any action costs an Impotency."
+      ]
+     },
+     {
+      "heading": "Phase 2 (59% to 30%)",
+      "points": [
+       "From here on he ignores your Stun, Special Lock and Root.",
+       "You can hold at most 1 bar of Power. He gains 10% of a bar per hit you land, 20% while above 1 bar.",
+       "Challenges, 10 seconds each, in random order with no repeats until all five have appeared: whiff an attack, land a Critical, intercept, gain a Buff, inflict a damage effect. Success gives Adequacy, failure Impotency.",
+       "\"Grandmaster Says\": if he does not say it, completing the challenge costs an Impotency. Let the timer run out instead for a Token of Guile.",
+       "After one full cycle of challenges he is Wounded for 7 seconds."
+      ]
+     },
+     {
+      "heading": "Phase 3 (29% to 2%)",
+      "points": [
+       "Your controls are reversed for the whole phase. An immunity that stops this costs you 2% of current Health every second instead.",
+       "A challenge every 8.5 seconds, lasting 8: strike into Block, back dashes, a knockdown, standing still, Well-Timed Blocks. Each needs repeating as shown on screen. \"Grandmaster Says\" still applies.",
+       "Every fifth challenge he is Wounded for 6 seconds.",
+       "Tug of War: he gains up to 75% more Power near his corner and up to 75% less near yours. Keep him in your corner."
+      ]
+     },
+     {
+      "heading": "Phase 4 (1% to 0%)",
+      "points": [
+       "He gains Immortality, Indestructible, Death Immunity and 100% Protection, heals to full, then drains back to 1% over 30 seconds. This persists between fights.",
+       "Intercept removes Protection, Special 1 removes Death Immunity, Special 2 removes Indestructible, Special 3 removes Immortality.",
+       "Every action other than Block flips your controls between reversed and normal.",
+       "You gain a Token of Guile each time you start the phase, worth 2% Combat Power Rate each."
+      ]
+     },
+     {
+      "heading": "His Special Attacks",
+      "points": [
+       "All of them strip non-personal Passives and Debuffs from him.",
+       "Special 1: an Unblockable blast (if it stuns you, every following action fails), then three icons to obey from left to right: block, dodge or get hit by the projectile. Each success is Adequacy, each failure Impotency.",
+       "Special 2: every hit removes 10% of your current Health, even through Block.",
+       "Special 3: a guaranteed knockout."
+      ]
+     }
+    ],
+    "source": {
+     "label": "MCOC Wiki: Nameless Grandmaster",
+     "url": "https://marvel-contestofchampions.fandom.com/wiki/Nameless_Grandmaster"
+    }
    }
   ],
   "videos": [
@@ -130,6 +220,10 @@
    {
     "label": "MCOC Wiki: The Necropolis",
     "url": "https://marvel-contestofchampions.fandom.com/wiki/The_Necropolis"
+   },
+   {
+    "label": "MCOC Wiki: Nameless Grandmaster",
+    "url": "https://marvel-contestofchampions.fandom.com/wiki/Nameless_Grandmaster"
    }
   ]
  },
@@ -140,15 +234,25 @@
   "facts": [
    [
     "Released",
-    "August 7, 2024"
+    "August 7, 2024 (Act 7 chapter); August 2025 (Act 8 chapter)"
    ],
    [
     "Format",
     "Boss rush of Story Quest bosses"
+   ],
+   [
+    "Team",
+    "1 champion, swapped after every fight; no champion can be reused"
+   ],
+   [
+    "Unlock",
+    "Level 40 and Thronebreaker (Act 7 chapter)"
    ]
   ],
   "notes": [
-   "The same bosses have write-ups in the Story section. Nodes can differ here, so check the map below."
+   "Chapter 1 is the Act 7 bosses, chapter 2 the Act 8 bosses.",
+   "Elimination choice nodes follow every opponent, so plan one champion per fight. There are no global buffs.",
+   "Kabam lists 10× Level 3 Revives, 2× 7-Star Rebirth Crystals, a 7-Star 3-to-4 Rank Up Gem, a Titan Nexus Crystal and a Glykhan emote for the Act 8 chapter."
   ],
   "quests": [
    {
@@ -162,7 +266,10 @@
      "Gold"
     ],
     "name": "Chapter 1: Normal",
-    "rating": 13000
+    "rating": 13000,
+    "pathRewards": [
+     "3× Level 2 Revive (once, paid when the quest is completed)"
+    ]
    },
    {
     "map": "me_crucible_ch01_q02",
@@ -177,7 +284,10 @@
      "Rank Up Gem"
     ],
     "name": "Chapter 1: Legendary",
-    "rating": 16000
+    "rating": 16000,
+    "pathRewards": [
+     "5× Level 3 Revive (once, paid when the quest is completed)"
+    ]
    },
    {
     "map": "me_crucible_ch02_q01",
@@ -230,7 +340,45 @@
       "title": "Legendary Gwenmaster solo",
       "by": "Maestro Master"
      }
-    ]
+    ],
+    "breakdown": [
+     {
+      "heading": "Always active",
+      "points": [
+       "No hit can take more than 5% of her max Health, damaging effects do nothing, and Debuffs on her last half as long.",
+       "Immune to Special Lock, Power Lock, Drain, Steal and Burn, and to Ability Accuracy changes. Your Ability Power Rate is cut by 75%. Her Basics and Special 1 cannot Miss."
+      ]
+     },
+     {
+      "heading": "Countdown to Destruction",
+      "points": [
+       "A 30 second timer from the start and after each Special 2. Interrupting her (dashing in, or recovering from a Heavy, Special or Combo Ender) pauses it for 3 seconds.",
+       "Break the current Plot Armor before it ends: her Special 2 then hits her for 50% of max Health and the next armor comes up. Let it expire and you take 6% and face the same one.",
+       "Time left when the armor breaks gives her Prowess (one per 5 seconds) that increases the damage. Armor order is fixed and progress persists between attempts."
+      ]
+     },
+     {
+      "heading": "The six Plot Armors, in order",
+      "points": [
+       "Emma Frost: immune to Crits and Debuffs while a power level below you. Let her reach 4 Prowess, then use Dexterity during her Special 1 (it reverses your controls).",
+       "Killmonger: 60 Counterpunch charges. Strike her or her Block to run them out (a knockdown removes 3). Her Special 1 reflects Special Attack contact damage.",
+       "Invisible Woman: a force field takes 90% of damage (286,538.9 Normal, 296,855 Legendary). Intercepts and Specials give you a 300% Fury. Deplete it.",
+       "Doctor Doom: she steals 5% Power a second. Knock her down with a Heavy, a Special 1, a Special 2 and a Special 3.",
+       "Vision (Aarkus): she gains Power near you and Armor Breaks you at range through immunities. Knock her down while she has 10 or more Armor Breaks.",
+       "Iron Man: 6 Armor Ups plus one every 14 seconds (paused while Armor Broken). Remove them by breaking her Block or landing the fourth Light; answer her Special 1 Auto-Block by interrupting a Heavy with a Heavy."
+      ]
+     },
+     {
+      "heading": "Her Special 3",
+      "points": [
+       "Instant knockout."
+      ]
+     }
+    ],
+    "source": {
+     "label": "MCOC Wiki: Gwenmaster",
+     "url": "https://marvel-contestofchampions.fandom.com/wiki/Gwenmaster"
+    }
    },
    {
     "name": "Kang",
@@ -252,7 +400,45 @@
       "title": "Legendary path 2 final boss solo",
       "by": "Joel MCOC Gaming"
      }
-    ]
+    ],
+    "breakdown": [
+     {
+      "heading": "Act 7.3 Kang: Power Loop",
+      "points": [
+       "A 10 second countdown with a random target of 0 to 3 bars. Hold exactly that many when it ends to gain a Power Charge, or take Direct Damage.",
+       "Knocking him down with the Special that matches the chosen number removes the loop at once and grants the charge. Numbers do not repeat until all four have come up.",
+       "The timer pauses during that Special, during his Specials, and for 3.5 seconds after your Heavy lands. Power Charges carry between fights.",
+       "At 3, 4 or 6 charges (phases 1, 2 and 3) he suffers Time Collapse: stunned for 10 seconds, no Power gain and no damage reduction."
+      ]
+     },
+     {
+      "heading": "Phases",
+      "points": [
+       "Phase 2 (90% to 51%): you gain Power passively, faster with each Special you use, Specials cost half, and your Ability Accuracy drops 60% during your Specials.",
+       "Phase 3 (50% to 2%): you lose Power passively, faster with each Special. Repeating the same combo ender twice drains half a bar.",
+       "Phase 4 (2% and below): only Special 3 can damage him. He gains Power fast, is Unblockable and has Specials 1 and 2 locked. Get your Power from staying close, then Special 3."
+      ]
+     },
+     {
+      "heading": "Always active",
+      "points": [
+       "Immune to Miss and to Power Lock, Steal, Drain and Burn; immune to Special Lock at 3 bars. Stuns get 0.1 seconds shorter each time.",
+       "His suit cuts damage by 90%, falling to 75%, 55% and 30% as he holds 1, 2 and 3 bars."
+      ]
+     },
+     {
+      "heading": "His Special Attacks",
+      "points": [
+       "Special 1: hits stun for 2.4 seconds, blocked hits drain half a bar, and avoided hits give you half a bar.",
+       "Special 2: a hit or a block inflicts Power Lock and Special Lock for 8 seconds, and he takes the Power you would have gained.",
+       "Special 3: instant knockout."
+      ]
+     }
+    ],
+    "source": {
+     "label": "MCOC Wiki: Kang the Conqueror (Act 7.3)",
+     "url": "https://marvel-contestofchampions.fandom.com/wiki/Kang_the_Conqueror_(Act_7.3)"
+    }
    },
    {
     "name": "Iron Man (Cerastes)",
@@ -274,7 +460,53 @@
       "title": "Chapter walkthrough and boss fight",
       "by": "PRIMUS GAMING X"
      }
-    ]
+    ],
+    "breakdown": [
+     {
+      "heading": "Always active",
+      "points": [
+       "Immune to Slow, Neutralize, Power Drain, Power Lock and Ability Accuracy changes. Removes your Indestructible and Immortality.",
+       "Your Spirit gain is raised by 400%, so Strikers come up often."
+      ]
+     },
+     {
+      "heading": "Breaking the armor",
+      "points": [
+       "Three armor sets (Leg, Shield, Spirit), 300 stacks each and 30% damage reduction each. A damaged set locks until you damage a different one.",
+       "Leg: knock him down. Shield: hit his Block. Spirit: land the last hit of a Striker. Each removes 100 stacks, more with unique Buffs on you.",
+       "A set at 0 is broken for 12 seconds (up to 18 with Armor Break or damaging Debuffs): +125% damage taken. Break all three and he is stunned for 16 seconds.",
+       "Armor repairs 35% faster against Mutants and 70% faster under Infuriate."
+      ]
+     },
+     {
+      "heading": "Overcharges (12 seconds)",
+      "points": [
+       "Leg: Unstoppable and Stun Immune to the last hit of your Specials and Heavy.",
+       "Shield: hitting his Block knocks you down and inflicts Plasma.",
+       "Spirit: Unblockable, Unstoppable and True Sense; an intercept pauses it for 2.5 seconds."
+      ]
+     },
+     {
+      "heading": "Phases",
+      "points": [
+       "Between phases he cannot be damaged until you intercept him with a Light or Medium.",
+       "Phase 1 (100% to 91%): a set that repairs to 300 Overcharges.",
+       "Phase 2 (90% to 51%): all sets start at 225; attacking a locked set repairs 100.",
+       "Phase 3 (50% to 6%): random stacks; attacking a locked set Overcharges it. Your stuns no longer work.",
+       "Phase 4 (5% to 1%): all Overcharged and no damage from you; he drains himself. At 1%, hit his Block with a Light Attack."
+      ]
+     },
+     {
+      "heading": "His Special Attacks",
+      "points": [
+       "Special 1 and 2 inflict Plasma, half through Block and none on a Well-Timed Block, and give him a short Auto-Block. Special 3 is a knockout."
+      ]
+     }
+    ],
+    "source": {
+     "label": "MCOC Wiki: Iron Man (Cerastes)",
+     "url": "https://marvel-contestofchampions.fandom.com/wiki/Iron_Man_(Cerastes)"
+    }
    },
    {
     "name": "Glykhan",
@@ -296,7 +528,37 @@
       "title": "Legendary fights 49–64 and Glykhan",
       "by": "Seatin Man of Legends"
      }
-    ]
+    ],
+    "breakdown": [
+     {
+      "heading": "How to damage him",
+      "points": [
+       "Only hits chained from a combo that punished his Heavy or Special Attack do damage. A stun during a Special or a Striker opening can extend the chain.",
+       "Three phases: each knockout shatters and restores his armor. No hit effects against final bosses work, and your Attack and Critical Damage are locked to base.",
+       "His Specials inflict Wound of Defiance (3.5% max Health over 2 seconds) on every hit, through Block. Gaining Indestructible or Immortality gives him Special 3 at once."
+      ]
+     },
+     {
+      "heading": "Divine Punishments (stack to 3, carry between fights, each activation gives you 40% Prowess)",
+      "points": [
+       "Stupor: inflict a Stun. Banality: hit his Block with your first Light. Frustration: intercept him twice in a row. Tedium: damage him with a Striker’s first hit. Obliqueness: damage him with a Special’s first hit.",
+       "In phases 1 and 2, reaching 12 total stacks clears them and gives you 3 Prowess.",
+       "Triggering one already at max arms a Counter-Attack on your next Basic Attack that nothing avoids; hit him with a Striker or Special first to remove it."
+      ]
+     },
+     {
+      "heading": "Phases",
+      "points": [
+       "Phase 1: his Specials get cheaper with your stacks; his Power Rate is 25% lower.",
+       "Phase 2: at 2 bars he throws Special 1 or 2 at random, gaining Unstoppable (1) or Unblockable (2) for 16 seconds, 4 less per hit that misses you and your Block.",
+       "Phase 3: you start with every Punishment maxed and triggering removes them. Once per fight a lethal blow gives him 16 seconds of Indestructible in which any hit of his is a knockout."
+      ]
+     }
+    ],
+    "source": {
+     "label": "MCOC Wiki: Glykhan",
+     "url": "https://marvel-contestofchampions.fandom.com/wiki/Glykhan"
+    }
    },
    {
     "name": "Hulk (Bahamet)",
@@ -312,7 +574,37 @@
       "slug": "shang-chi"
      }
     ],
-    "videos": []
+    "videos": [],
+    "breakdown": [
+     {
+      "heading": "Always active",
+      "points": [
+       "Immune to Poison, Intimidate, Enervate, Power Lock and Special Lock; resists Power Steal, Drain and Burn by 60%. Willpower is 75% weaker.",
+       "Corrupted Armor cuts damage by 85%, stops True Strike, True Accuracy and True Sense, and lets him block Unblockables. Repeating the same Special gets Auto-Blocked."
+      ]
+     },
+     {
+      "heading": "Getting the armor off",
+      "points": [
+       "Throw a Special into his Radiation Blast to gain a Removal Charge (and a bar of Power).",
+       "Phase 1 (100% to 81%): knock him down while holding the charge.",
+       "Phase 2 (80% to 41%): release a Heavy into the blast to reflect it. A Well-Timed Block reflects it too and keeps the armor off 25% longer.",
+       "Phase 3 (40% to 11%): a quarter of blasts become red Fire Blasts that cannot be reflected and Incinerate through Block.",
+       "Phase 4 (10% and below): no charge needed, but the armor cannot be removed; each reflected blast strips 20% of his damage reduction.",
+       "With the armor off (18 seconds): +500% damage taken, no Specials from him, +50% Combat Power Rate for you."
+      ]
+     },
+     {
+      "heading": "His Special Attacks",
+      "points": [
+       "Special 1: Disorient and Incinerate. Special 2: 80% Wither and 33% Suppression for 10 seconds. Special 3: knockout."
+      ]
+     }
+    ],
+    "source": {
+     "label": "MCOC Wiki: Hulk (Bahamet)",
+     "url": "https://marvel-contestofchampions.fandom.com/wiki/Hulk_(Bahamet)"
+    }
    },
    {
     "name": "Black Widow (Scytalis)",
@@ -328,7 +620,86 @@
       "title": "Quick guide",
       "by": "Jason Voorhees"
      }
-    ]
+    ],
+    "breakdown": [
+     {
+      "heading": "Always active",
+      "points": [
+       "Corrupted Armor cuts damage by 85% and ignores True Strike and True Damage. Ability Accuracy cannot be changed.",
+       "Her Evade counter-attacks with two blasts; hitting her with a Special while she evades gives you 38% of a bar."
+      ]
+     },
+     {
+      "heading": "Using her traps",
+      "points": [
+       "After a Special she places a trap at her feet. Stepping on it Roots you and makes her Unblockable for 4.5 seconds.",
+       "Make her trigger it: she is stunned for 7 seconds, loses the armor for 15 and you keep a 10% Prowess between fights. With the armor off she takes +600% damage.",
+       "Activating a Special while on a trap breaks you free and also grants the Prowess."
+      ]
+     },
+     {
+      "heading": "Phases",
+      "points": [
+       "Phase 1 (100% to 81%): evades Medium Combo Enders from here on.",
+       "Phase 2 (80% to 41%): being struck no longer makes her trigger traps; knock her into them.",
+       "Phase 3 (40% to 6%): traps arm after 5.5 seconds.",
+       "Phase 4 (5% and below): evades Heavy Attacks even while stunned and traps no longer remove the armor. Knock her into traps for Prowess, then each Special hit removes 10% damage reduction."
+      ]
+     },
+     {
+      "heading": "Her Special Attacks",
+      "points": [
+       "Special 1: Sabotage (Defensive Ability Accuracy down, damage when your defensive abilities fail). Special 2: large Precision and Cruelty. Special 3: knockout."
+      ]
+     }
+    ],
+    "source": {
+     "label": "MCOC Wiki: Black Widow (Scytalis)",
+     "url": "https://marvel-contestofchampions.fandom.com/wiki/Black_Widow_(Scytalis)"
+    }
+   },
+   {
+    "name": "Superior Kang",
+    "counters": [],
+    "videos": [],
+    "breakdown": [
+     {
+      "heading": "Always active",
+      "points": [
+       "Four phases; each time he would be knocked out he rewinds to full Health, resets his Power and your Slipstream Charges and clears his effects.",
+       "No hit can take more than 3% of his max Health, and his armour cuts all damage by 75%. Block cannot be broken. Willpower and Despair are disabled.",
+       "Immune to Power Lock, Special Lock and Ability Accuracy changes; resists Power Steal, Drain and Burn by 60%."
+      ]
+     },
+     {
+      "heading": "Counter-attacks and Wounded",
+      "points": [
+       "He counters if you hit him while he is stunned, dashing, charging a Heavy or recovering from a Special. Well-Timed Block or dodge the beam to gain a Slipstream Charge.",
+       "At 10 charges, the next counter instead leaves him Wounded for 20 seconds: stunned, no armour, and you get +25% Combat Power Rate.",
+       "Use the same opening strike repeatedly and he blocks it, stunning you and feeding his Archive."
+      ]
+     },
+     {
+      "heading": "The Archive",
+      "points": [
+       "He records the targeted Buffs you gain and Debuffs you inflict, and keeps them for the rest of the quest, starting with Energize, Indestructible, Stun Immunity, Weakness, Ineptitude, Disorient and Suppression.",
+       "Every 15 seconds he gains an archived Buff and you take an archived Debuff. The fifth timer in a phase becomes a 15 second countdown to his Special 3."
+      ]
+     },
+     {
+      "heading": "What hurts him while Wounded",
+      "points": [
+       "Phase 1: +30% damage for each unique Buff on you (max 8). His Special 2 is locked.",
+       "Phase 2: +30% for each unique Debuff on him (max 8). His counters change the speed of the fight.",
+       "Phase 3: +20% for each Buff on you (max 12). He becomes immune to Nullify, Stagger and Fate Seal and blocks your last two opening strikes.",
+       "Phase 4: +20% for each damaging Debuff on him (max 12). Your Purify and Cleanse fail, the Special 3 timer is 80 seconds, and the finish needs 5 Basic Attacks."
+      ]
+     }
+    ],
+    "source": {
+     "label": "MCOC Wiki: Superior Kang",
+     "url": "https://marvel-contestofchampions.fandom.com/wiki/Superior_Kang"
+    }
    }
   ],
   "videos": [
@@ -346,6 +717,42 @@
    {
     "label": "MCOC Wiki: Special Event list",
     "url": "https://marvel-contestofchampions.fandom.com/wiki/Special_Event"
+   },
+   {
+    "label": "Kabam: The Crucible",
+    "url": "https://playcontestofchampions.com/news/the-crucible/"
+   },
+   {
+    "label": "Kabam: Rebirth event",
+    "url": "https://playcontestofchampions.com/news/rebirth-event/"
+   },
+   {
+    "label": "MCOC Wiki: Gwenmaster",
+    "url": "https://marvel-contestofchampions.fandom.com/wiki/Gwenmaster"
+   },
+   {
+    "label": "MCOC Wiki: Superior Kang",
+    "url": "https://marvel-contestofchampions.fandom.com/wiki/Superior_Kang"
+   },
+   {
+    "label": "MCOC Wiki: Kang the Conqueror (Act 7.3)",
+    "url": "https://marvel-contestofchampions.fandom.com/wiki/Kang_the_Conqueror_(Act_7.3)"
+   },
+   {
+    "label": "MCOC Wiki: Iron Man (Cerastes)",
+    "url": "https://marvel-contestofchampions.fandom.com/wiki/Iron_Man_(Cerastes)"
+   },
+   {
+    "label": "MCOC Wiki: Glykhan",
+    "url": "https://marvel-contestofchampions.fandom.com/wiki/Glykhan"
+   },
+   {
+    "label": "MCOC Wiki: Hulk (Bahamet)",
+    "url": "https://marvel-contestofchampions.fandom.com/wiki/Hulk_(Bahamet)"
+   },
+   {
+    "label": "MCOC Wiki: Black Widow (Scytalis)",
+    "url": "https://marvel-contestofchampions.fandom.com/wiki/Black_Widow_(Scytalis)"
    }
   ]
  },
@@ -373,7 +780,8 @@
   ],
   "notes": [
    "Twenty fights in four sections, then Nameless Thanos. After a section you can teleport to the next one or straight to the boss.",
-   "A treasure path with extra chests sits before the boss. It needs all four sections completed and Grandmaster’s Vault Keys (completing Act 6 gives 3)."
+   "The treasure path with the chests sits before the boss. It needs all four sections completed and Grandmaster’s Vault Keys (completing Act 6 gives 3).",
+   "Carina’s Challenges: beat Nick Fury and Thanos with Iron Man, Thor, Black Widow, Hawkeye and Ant-Man on the team, or with Baron Zemo alone (that one also gives the “House of Zemo” title). Each pays 5,000 7-Star shards and a 6-Star champion selector."
   ],
   "quests": [
    {
@@ -389,7 +797,59 @@
     "exploration": [],
     "chests": "4 × tier 4",
     "name": "The Gauntlet",
-    "rating": 75000
+    "rating": 75000,
+    "globalNodes": [
+     {
+      "name": "Third Special",
+      "text": "Defenders can use Special 3."
+     },
+     {
+      "name": "Champion Boost",
+      "text": "+300% Attack and Health."
+     },
+     {
+      "name": "Health",
+      "text": "+1,000% Health."
+     }
+    ],
+    "chestRewards": [
+     [
+      "Chest 1",
+      [
+       "6-Star Generic Rank Up Gem (1 to 2)",
+       "8× Tier 2 Alpha Catalyst",
+       "10,000× 6-Star Hero Crystal Shards",
+       "500,000× Gold"
+      ]
+     ],
+     [
+      "Chest 2",
+      [
+       "25% Tier 5 Class Catalyst Fragment Selector",
+       "3× Tier 5 Basic Catalyst",
+       "15,000× 6-Star Hero Crystal Shards",
+       "750,000× Gold"
+      ]
+     ],
+     [
+      "Chest 3",
+      [
+       "20,250× Tier 3 Alpha Catalyst Fragments",
+       "25% Tier 5 Class Catalyst Fragment Selector",
+       "6-Star Nexus Hero Crystal",
+       "1,000,000× Gold"
+      ]
+     ],
+     [
+      "Chest 4",
+      [
+       "34,200× Tier 6 Basic Catalyst Fragments",
+       "Tier 5 Class Catalyst Selector",
+       "50× 6-Star Generic Signature Stones",
+       "2,000,000× Gold"
+      ]
+     ]
+    ]
    },
    {
     "map": "me_grandmastergauntlet_2",
@@ -455,7 +915,38 @@
       "title": "Boss fight",
       "by": "Nick136"
      }
-    ]
+    ],
+    "breakdown": [
+     {
+      "heading": "Infinity Class and Gauntlet",
+      "points": [
+       "Every champion has class disadvantage; Avengers flip to class advantage after 10 seconds.",
+       "He gains no Power from the fight itself: once a Stone is active he generates 1 bar every 10 seconds, every Special costs 1 bar, and he only throws one at his current maximum.",
+       "Immune to Power manipulation and Ability Accuracy reduction. Stun Immune below 40%.",
+       "His Signature Ability (Infinity Power) makes the Special effects last 70% longer."
+      ]
+     },
+     {
+      "heading": "Stones",
+      "points": [
+       "Below 95%: Evolution Stone, maximum 1 bar.",
+       "Below 65%: Nightmare Stone, first bar filled, maximum 2 bars.",
+       "Below 30%: Death Stone, two bars filled, maximum 3 bars."
+      ]
+     },
+     {
+      "heading": "Special Attacks",
+      "points": [
+       "Special 1: 5 seconds of Evolution Armor that returns 200% of contact damage as Bleed, plus periodic Auto-Block that heals him 10% per blocked hit. Stay off him until it ends.",
+       "Special 2: Unblockable, with some illusory projectiles. Degeneration takes 80% of your current Health over 5 seconds and returns it when it ends; while it is on you he evades and stuns.",
+       "Special 3: Deathtouch for 5 seconds (any hit kills). Avengers lose at most 10% to the Special itself. Intercept his dash to cap the next hit at 25% of your Health."
+      ]
+     }
+    ],
+    "source": {
+     "label": "MCOC Wiki: Nameless Thanos",
+     "url": "https://marvel-contestofchampions.fandom.com/wiki/Nameless_Thanos"
+    }
    }
   ],
   "videos": [],
@@ -481,16 +972,24 @@
    ],
    [
     "Restriction",
-    "Deathless champions only"
+    "Deathless champions only; gates on each path need a specific one"
+   ],
+   [
+    "Unlock",
+    "Level 40 and Conqueror (at launch)"
+   ],
+   [
+    "Energy",
+    "1 per tile; 8 to 9 to complete, 34 to explore"
    ],
    [
     "Boss",
-    "Thanos (Deathless)"
+    "Thanos (Deathless), and only full exploration awards him"
    ]
   ],
   "notes": [
-   "Normal left path: Venom is the only trigger for the path’s trap nodes.",
-   "Normal middle-left path: Warlock is the only trigger for the path’s trap nodes."
+   "Left path (Guillotine (Deathless)): Venom is the only trigger for the trap nodes, Occult Equilibrium and Siphoning Strength (both hit Mystic attackers).",
+   "Middle-left path (King Groot (Deathless)): Warlock is the only trigger for the trap node, Crack in the Armor (Cosmic attackers)."
   ],
   "quests": [
    {
@@ -498,23 +997,40 @@
     "fights": 13,
     "energy": 1,
     "rewards": [
-     "Rank Up Gem",
+     "6-Star Rank Up Gem (4 to 5)",
      "A profile picture",
-     "A title"
+     "“Deathless Summoner” title"
     ],
     "exploration": [
      "6-Star Thanos (Deathless)"
     ],
     "name": "Normal",
     "rating": 48000,
-    "restrictions": "6-Star and 7-Star Deathless champions"
+    "restrictions": "6-Star and 7-Star Deathless champions",
+    "globalNodes": [
+     {
+      "name": "Third Special",
+      "text": "Defenders can use Special 3."
+     },
+     {
+      "name": "Health",
+      "text": "+300% Health."
+     },
+     {
+      "name": "Attack",
+      "text": "+100% Attack."
+     }
+    ],
+    "pathRewards": [
+     "50× 6-Star Deathless Signature Stones on each of the 4 paths"
+    ]
    },
    {
     "map": "me_mausoleum_ch01_q02",
     "fights": 13,
     "energy": 1,
     "rewards": [
-     "Rank Up Gem",
+     "7-Star Generic Rank Up Gem (1 to 2)",
      "A profile picture",
      "A title"
     ],
@@ -523,7 +1039,24 @@
     ],
     "name": "Hard",
     "rating": 60000,
-    "restrictions": "7-Star Deathless champions"
+    "restrictions": "7-Star Deathless champions",
+    "globalNodes": [
+     {
+      "name": "Third Special",
+      "text": "Defenders can use Special 3."
+     },
+     {
+      "name": "Health",
+      "text": "+300% Health."
+     },
+     {
+      "name": "Attack",
+      "text": "+100% Attack."
+     }
+    ],
+    "pathRewards": [
+     "10× 7-Star Deathless Signature Stones on each of the 4 paths"
+    ]
    }
   ],
   "bosses": [
@@ -542,7 +1075,32 @@
       "by": "Marvel King Saitama"
      }
     ],
-    "slug": "thanos-deathless"
+    "slug": "thanos-deathless",
+    "breakdown": [
+     {
+      "heading": "His own kit",
+      "points": [
+       "Immune to Coldsnap, Frostbite and Poison, with 2 seconds of 40% Protection the first time each 25% of Health is lost.",
+       "Necrotic Energy (max 60) rises as he hits, and by 2 when you hit him or his Block; it fuels an Energize worth up to 75% more Power Rate on defence.",
+       "Every 10 Energy gives a Counterpunch charge (max 2, 12 seconds on defence); extra charges make him Unstoppable and inflict Panic on him. At 2 charges, back off and let one expire.",
+       "Finishing a Heavy with 30 Energy inflicts Armor Break and Armor Shattered.",
+       "Special 1 builds Fury and Regeneration; Special 2 inflicts Corrosion and ignores 80% of Block Proficiency and Armor."
+      ]
+     },
+     {
+      "heading": "Nodes on him here",
+      "points": [
+       "Make A Stand: 90% Protection that drops for 15 seconds after a knockdown, so knock him down first.",
+       "Unblockable for 2 seconds in every 10. Punish his Specials for a Grit. He alternates Special 1 and 2 bias and favours Heavy and Dash attacks.",
+       "Underdog: class disadvantage gives you Superiority and 40% more Attack.",
+       "Class traps punish Mystic power effects (Siphoning Strength), Tech Heal Block (Infectious Wrath), Science Power Rate reduction (Erudite Ruse) and reward Cosmic damaging effects with Armor Break (Crack in the Armor)."
+      ]
+     }
+    ],
+    "source": {
+     "label": "MCOC Wiki: Thanos (Deathless)",
+     "url": "https://marvel-contestofchampions.fandom.com/wiki/Thanos_(Deathless)"
+    }
    }
   ],
   "videos": [
@@ -575,6 +1133,14 @@
    {
     "label": "MCOC Wiki: Deathless Mausoleum",
     "url": "https://marvel-contestofchampions.fandom.com/wiki/Deathless_Mausoleum"
+   },
+   {
+    "label": "Kabam: Deathless Mausoleum",
+    "url": "https://playcontestofchampions.com/news/deathless-mausoleum/"
+   },
+   {
+    "label": "MCOC Wiki: Thanos (Deathless)",
+    "url": "https://marvel-contestofchampions.fandom.com/wiki/Thanos_(Deathless)"
    }
   ]
  },
@@ -607,26 +1173,58 @@
     "fights": 26,
     "energy": 3,
     "rewards": [
+     "“Destroyer of Titans” title",
      "7-Star Titan Crystal",
-     "Rank Up Gem",
+     "7-Star Rank Up Gem (2 to 3)",
      "Tier 7 Basic Catalyst",
-     "3× Tier 4 Alpha Catalyst",
+     "Tier 4 Alpha Catalyst",
      "52× Refined XP Token",
-     "10,000,000× Gold",
-     "A title"
+     "10,000,000× Gold"
     ],
     "exploration": [
-     "7-Star Rank 4 Gem Crystal",
+     "7-Star Rank Up Gem Crystal (3 to 4)",
      "7-Star Titan Nexus Crystal",
      "7-Star Epoch Nexus Hero Crystal",
-     "Awakening Gem",
+     "7-Star Generic Awakening Gem",
      "110× Refined XP Token",
      "20,000,000× Gold",
      "A profile picture"
     ],
     "chests": "6 × tier 5",
     "name": "God of War",
-    "rating": 999999
+    "rating": 999999,
+    "globalNodes": [
+     {
+      "name": "Third Special",
+      "text": "Linked from Ares to every other fight: defenders can use Special 3."
+     },
+     {
+      "name": "Champion Boost",
+      "text": "+200% Attack and Health."
+     },
+     {
+      "name": "Health",
+      "text": "+1,000% and a further +300% Health."
+     }
+    ],
+    "pathNodes": [
+     [
+      "Path 1 (Science or Tech)",
+      "Hurt Locker: using the same Special twice in a row starts a 5 second Delayed Blast; land a Heavy to remove it or lose 50% Health."
+     ],
+     [
+      "Path 2 (Science or Tech) and path 3 (Cosmic or Skill)",
+      "Death by Debuffs: your damage does nothing. Each time you inflict a non-Stun Debuff the defender loses 2% max Health (1 second cooldown)."
+     ],
+     [
+      "Path 4 (Cosmic or Skill) and path 5 (Mutant or Mystic)",
+      "Fancy Footwork: every 15 seconds you lose all Power unless you are in a Special or dodging back."
+     ],
+     [
+      "Path 6 (Mutant or Mystic)",
+      "Against the Ropes: while the defender is against the wall, contact hits cost you 25% of their base Attack as Direct Damage."
+     ]
+    ]
    },
    {
     "map": "me_pain2024_fin_ques2",
@@ -677,7 +1275,49 @@
       "title": "Full boss breakdown",
       "by": "Seatin Man of Legends"
      }
-    ]
+    ],
+    "breakdown": [
+     {
+      "heading": "Rules that never change",
+      "points": [
+       "Superior class. His Attack, Armor, resistances and Ability Accuracy cannot be reduced; immune to Stun, Special Lock, Slow, Halt and Power manipulation. Damaging effects do nothing.",
+       "Your Attack, Critical Damage, Special multipliers and Perfect Block are locked to their starting values; no Grit, Indestructible, Death Immunity or Immortality. Effects against final bosses do not work.",
+       "Any Regeneration you gain gives him 400% of it as permanent Attack.",
+       "Champions he knocks out (other than with Special 3) leave you a 100% Vigor that carries between fights. Against Hercules he gains a bar every 3 seconds."
+      ]
+     },
+     {
+      "heading": "Special 1 and 2: answer each weapon",
+      "points": [
+       "You cannot back away. Sword = Well-Timed Block, axe = dodge, spear = Light Attack, minigun = swipe up or down. A correct answer avoids the hit and gives a 75% Vigor; a wrong one always lands.",
+       "Special 1 (eyes flash once, orange axe): dodge, parry, parry, Light, dodge.",
+       "Special 2 (eyes flash repeatedly, blue sword): parry, parry, Light, dodge, dodge, swipe.",
+       "They play 20% slower in time, speeding up 7.5% each phase."
+      ]
+     },
+     {
+      "heading": "Heavy and Special 3",
+      "points": [
+       "Minigun Heavy cannot be Evaded, Missed or interrupted but can be punished; the second hit covers the arena with 60% Suppression and Wither for 60 seconds.",
+       "Special 3 is a guaranteed knockout."
+      ]
+     },
+     {
+      "heading": "Phases (effects stack)",
+      "points": [
+       "A new phase turns each Vigor into a 5 second Intimidate on him; when it ends he is Unblockable, Unstoppable and Indestructible for 5 seconds.",
+       "1 (100% to 91%): your Health percentage cannot exceed his, or you Degenerate until it matches.",
+       "2 (90% to 61%): Special 1 or 2 at random from 2 bars; he gains 5% of a bar per attack and presses harder near your corner.",
+       "3 (60% to 31%): punishing his Specials needs the chosen Act (Medium into Light, Medium into Heavy charge, Medium into Special, or back dodge into Medium). Anything else gets countered.",
+       "4 (30% to 2%): a 20 second Haste every 20 seconds; hitting him during a Heavy resets the timer.",
+       "5 (1%): 99 Immortality and unblockable attacks. Each Special hit that fails to land removes 3, each intercept 2."
+      ]
+     }
+    ],
+    "source": {
+     "label": "MCOC Wiki: Ares",
+     "url": "https://marvel-contestofchampions.fandom.com/wiki/Ares"
+    }
    }
   ],
   "videos": [
@@ -700,6 +1340,14 @@
    {
     "label": "MCOC Wiki: The Epoch of Pain",
     "url": "https://marvel-contestofchampions.fandom.com/wiki/The_Epoch_of_Pain"
+   },
+   {
+    "label": "MCOC Wiki: Ares",
+    "url": "https://marvel-contestofchampions.fandom.com/wiki/Ares"
+   },
+   {
+    "label": "Kabam: V49.0 release notes",
+    "url": "https://playcontestofchampions.com/news/v49-0-release-notes/"
    }
   ]
  },
@@ -731,18 +1379,18 @@
     "fights": 17,
     "energy": 0,
     "rewards": [
-     "Selectable reward",
-     "Selectable reward",
+     "6-Star Nexus Crystal Selector",
+     "Tier 5 Class Catalyst Selector",
      "20× 6-Star Signature Stone Crystal",
      "Tier 6 Basic Catalyst",
      "Tier 3 Alpha Catalyst",
-     "Gold"
+     "1× Gold"
     ],
     "exploration": [
-     "2× Selectable reward",
-     "Rank Up Gem",
-     "30× Signature Stone",
-     "Gold"
+     "2× 6-Star Nexus Crystal Selector",
+     "6-Star Generic Rank Up Gem (3 to 4)",
+     "30× 6-Star Generic Signature Stones",
+     "1× Gold"
     ],
     "name": "Acceptance",
     "rating": 99999
@@ -752,8 +1400,8 @@
     "fights": 17,
     "energy": 0,
     "rewards": [
-     "Gold",
-     "A profile picture"
+     "A profile picture",
+     "1× Gold"
     ],
     "exploration": [],
     "name": "Grief Incarnate",
@@ -791,7 +1439,38 @@
       "title": "How to defeat him",
       "by": "MCOC NOOB"
      }
-    ]
+    ],
+    "breakdown": [
+     {
+      "heading": "Infinity Class and Gauntlet",
+      "points": [
+       "Every champion has class disadvantage; Avengers flip to class advantage after 10 seconds.",
+       "He only gains Power from his Stones: 1 bar every 10 seconds, every Special costs 1 bar, and he throws one only at his current maximum.",
+       "Immune to Power manipulation and Ability Accuracy reduction. Stun Immune below 40%.",
+       "His Signature Ability (Master of a Dead Universe) raises Special effect potency by 131.2%."
+      ]
+     },
+     {
+      "heading": "Phases",
+      "points": [
+       "Below 95%: Primeval Cocoon, maximum 1 bar.",
+       "Below 65%: Ruthless Pandemonium, first bar filled, maximum 2 bars.",
+       "Below 30%: Warmonger’s Imperative, two bars filled, maximum 3 bars."
+      ]
+     },
+     {
+      "heading": "Special Attacks",
+      "points": [
+       "Special 1: a cocoon that reflects damage and stuns and Perfect Blocks everything; hitting his Block feeds you Power. A Heavy or Special breaks it.",
+       "Special 2: caps your damage at 0.5% of his max Health and inverts your controls. A Light Combo Ender restores them. While inverted his attacks cannot Miss and have True Strike, and your Attack rises 50%.",
+       "Special 3: 5 seconds Unstoppable and Indestructible, your Critical Damage drops to 0 and Armor Breaks stack on you (faster when close). Intercept his dash to turn them onto him and end Indestructible. Avengers lose at most 15% to this Special."
+      ]
+     }
+    ],
+    "source": {
+     "label": "MCOC Wiki: Nameless Thanos",
+     "url": "https://marvel-contestofchampions.fandom.com/wiki/Nameless_Thanos"
+    }
    }
   ],
   "videos": [
@@ -809,6 +1488,14 @@
    {
     "label": "MCOC Wiki: Eternity of Pain - Acceptance",
     "url": "https://marvel-contestofchampions.fandom.com/wiki/Eternity_of_Pain_-_Acceptance"
+   },
+   {
+    "label": "MCOC Wiki: Nameless Thanos",
+    "url": "https://marvel-contestofchampions.fandom.com/wiki/Nameless_Thanos"
+   },
+   {
+    "label": "Kabam: V37.2 release notes",
+    "url": "https://playcontestofchampions.com/news/v37-2-release-notes-2/"
    }
   ]
  },
@@ -824,6 +1511,14 @@
    [
     "Quests",
     "6"
+   ],
+   [
+    "Unlock",
+    "Paragon; one path open to all, full exploration needs a 7-Star team"
+   ],
+   [
+    "Format",
+    "6 maps with 3 paths each"
    ]
   ],
   "notes": [],
@@ -936,7 +1631,27 @@
       "by": "HX MCOC"
      }
     ],
-    "slug": "guillotine-2099"
+    "slug": "guillotine-2099",
+    "breakdown": [
+     {
+      "heading": "Nodes",
+      "points": [
+       "Her Combo Meter never resets when you hit her (Unwavering Combo) and climbs by 1 every second; an intercept pauses it for 10 seconds (Combo Up).",
+       "Stun Immune while dashing in and on the first hit of a combo (Obstinate Charge); a Well-Timed Block puts that on cooldown for 8 seconds.",
+       "Pulling Rank: your 7-Star attacker gains +800 to +2,800 Attack by rank."
+      ]
+     },
+     {
+      "heading": "Her kit",
+      "points": [
+       "Immune to Bleed and Poison, and repairs once below 15% Health. Her damage climbs with the combo up to 100, then her sword adds Energy bursts, so intercept to hold the meter."
+      ]
+     }
+    ],
+    "source": {
+     "label": "MCOC Wiki: Guillotine 2099",
+     "url": "https://marvel-contestofchampions.fandom.com/wiki/Guillotine_2099"
+    }
    },
    {
     "name": "Gorr",
@@ -954,7 +1669,27 @@
       "by": "HX MCOC"
      }
     ],
-    "slug": "gorr"
+    "slug": "gorr",
+    "breakdown": [
+     {
+      "heading": "Nodes",
+      "points": [
+       "Stun Immune for 4 seconds, plus 2 per unique Buff, when Gorr starts a Special (Steady Perseverance).",
+       "Against Mystic attackers: 6 seconds of immunity to Nullify, Fate Seal and Stagger every 10 (Divine Barrier).",
+       "Pulling Rank: your 7-Star attacker gains +800 to +2,800 Attack by rank."
+      ]
+     },
+     {
+      "heading": "His kit",
+      "points": [
+       "Immune to Heal Block and replaces Willpower with damage-over-time boosts. He cycles Bleed, Poison and Shock Buffs, turns them into Degeneration against immunity, and regenerates when struck."
+      ]
+     }
+    ],
+    "source": {
+     "label": "MCOC Wiki: Gorr",
+     "url": "https://marvel-contestofchampions.fandom.com/wiki/Gorr"
+    }
    },
    {
     "name": "Wong",
@@ -966,7 +1701,28 @@
       "by": "HX MCOC"
      }
     ],
-    "slug": "wong"
+    "slug": "wong",
+    "breakdown": [
+     {
+      "heading": "Nodes",
+      "points": [
+       "Uses Heavy Attacks 15% more often.",
+       "Repeating a Basic Attack type gives you a Placebo Buff (Combat Déjà vu), so alternate Light and Medium.",
+       "Down and Out: after a Heavy knockdown, fire a Special within 8 seconds or lose 50% Health.",
+       "Pulling Rank: your 7-Star attacker gains +800 to +2,800 Attack by rank."
+      ]
+     },
+     {
+      "heading": "His kit",
+      "points": [
+       "Spells give him Physical Resistance, Energy healing or Energy bursts with Unstoppable. At 100 Eldritch Energy your next Light or Medium on him bursts you, and his Heavy charge gives a large Power gain."
+      ]
+     }
+    ],
+    "source": {
+     "label": "MCOC Wiki: Wong",
+     "url": "https://marvel-contestofchampions.fandom.com/wiki/Wong"
+    }
    },
    {
     "name": "Titania",
@@ -978,7 +1734,28 @@
       "by": "HX MCOC"
      }
     ],
-    "slug": "titania"
+    "slug": "titania",
+    "breakdown": [
+     {
+      "heading": "Nodes",
+      "points": [
+       "Her Debuffs last twice as long (Debilitate).",
+       "Every Debuff on you gives her 10% of max Power over 8 seconds (Power Through Sickness).",
+       "Her Furies stay paused and only run for 5 seconds after you Dodge or Evade (Float Like a Butterfly).",
+       "Pulling Rank: your 7-Star attacker gains +800 to +2,800 Attack by rank."
+      ]
+     },
+     {
+      "heading": "Her kit",
+      "points": [
+       "Immune to Buffs. Her Haymakers is Unblockable, Unstoppable and Indestructible for 4 seconds and hurts per Debuff on you, so Debuff Immune or Purifying champions blunt her."
+      ]
+     }
+    ],
+    "source": {
+     "label": "MCOC Wiki: Titania",
+     "url": "https://marvel-contestofchampions.fandom.com/wiki/Titania"
+    }
    },
    {
     "name": "Elsa Bloodstone",
@@ -990,7 +1767,28 @@
       "by": "Original GANDHI"
      }
     ],
-    "slug": "elsa-bloodstone"
+    "slug": "elsa-bloodstone",
+    "breakdown": [
+     {
+      "heading": "Nodes",
+      "points": [
+       "Gains an Evade charge when knocked down, unless you hit her while stunned (Evasive Maneuvers).",
+       "Gains a 10% Fury every 6 seconds; your Special resets the timer and it pauses while you are under 1 bar (Guilty Appearance).",
+       "Her Enhanced Munitions apply two Debuffs (Double Tap).",
+       "Pulling Rank: your 7-Star attacker gains +800 to +2,800 Attack by rank."
+      ]
+     },
+     {
+      "heading": "Her kit",
+      "points": [
+       "While she is Bleeding, non-Mutant attackers Degenerate and are Heal Blocked."
+      ]
+     }
+    ],
+    "source": {
+     "label": "MCOC Wiki: Elsa Bloodstone",
+     "url": "https://marvel-contestofchampions.fandom.com/wiki/Elsa_Bloodstone"
+    }
    },
    {
     "name": "Storm (Pyramid X)",
@@ -1008,7 +1806,28 @@
       "by": "HX MCOC"
      }
     ],
-    "slug": "storm-pyramid-x"
+    "slug": "storm-pyramid-x",
+    "breakdown": [
+     {
+      "heading": "Nodes",
+      "points": [
+       "Immune to Shock, and biased to Special 1.",
+       "Matador: you only gain Power when she activates a Special (1 fixed bar), so block or hold position until she does.",
+       "Dodging her Special hits gives you 20% Prowess but costs 30% Block Proficiency each (Offensive Specialty).",
+       "Pulling Rank: your 7-Star attacker gains +800 to +2,800 Attack by rank."
+      ]
+     },
+     {
+      "heading": "Her kit",
+      "points": [
+       "Ice Tempest makes 60% of Basic Attacks Glance and blocks Coldsnap and Frostbite; Lightning Tempest removes Shock. Knocking her down swaps them."
+      ]
+     }
+    ],
+    "source": {
+     "label": "MCOC Wiki: Storm (Pyramid X)",
+     "url": "https://marvel-contestofchampions.fandom.com/wiki/Storm_(Pyramid_X)"
+    }
    }
   ],
   "videos": [
@@ -1026,6 +1845,10 @@
    {
     "label": "MCOC Wiki: Special Event list",
     "url": "https://marvel-contestofchampions.fandom.com/wiki/Special_Event"
+   },
+   {
+    "label": "Kabam: V39.0 release notes",
+    "url": "https://playcontestofchampions.com/news/v39-0-release-notes/"
    }
   ]
  },
@@ -1059,7 +1882,7 @@
      "5,000× 7-Star Hero Crystal Shards",
      "5,000× 7-Star Titan Crystal Shards",
      "Tier 4 Alpha Catalyst",
-     "3× Selectable reward"
+     "3× Tier 6 Class Catalyst Selector"
     ],
     "exploration": [],
     "name": "What Goes Around",
@@ -1079,6 +1902,24 @@
      "Spiral: Control: Denial",
      "Dust: Size: S + Metal",
      "Thanos (Deathless): X-Force"
+    ],
+    "globalNodes": [
+     {
+      "name": "Third Special",
+      "text": "Defenders can use Special 3."
+     },
+     {
+      "name": "Always Forward",
+      "text": "The defender cannot heal above the Health they started the fight with."
+     },
+     {
+      "name": "Champion Boost",
+      "text": "+250% Attack and Health."
+     },
+     {
+      "name": "Health",
+      "text": "+2,000% Health."
+     }
     ]
    },
    {
@@ -1091,7 +1932,7 @@
      "2,500× 7-Star Awakening Gem Crystal Shards",
      "Tier 7 Basic Catalyst",
      "3× Tier 4 Alpha Catalyst",
-     "3× Selectable reward"
+     "3× Tier 6 Class Catalyst Selector"
     ],
     "exploration": [],
     "name": "Comes Around",
@@ -1111,6 +1952,24 @@
      "Spiral: Mercenary",
      "Dust: X-Men",
      "Thanos (Deathless): Guardians of the Galaxy"
+    ],
+    "globalNodes": [
+     {
+      "name": "Third Special",
+      "text": "Defenders can use Special 3."
+     },
+     {
+      "name": "Always Forward",
+      "text": "The defender cannot heal above the Health they started the fight with."
+     },
+     {
+      "name": "Champion Boost",
+      "text": "+250% Attack and Health."
+     },
+     {
+      "name": "Health",
+      "text": "+2,000% Health."
+     }
     ]
    },
    {
@@ -1118,11 +1977,12 @@
     "fights": 13,
     "energy": 3,
     "rewards": [
-     "Selectable reward",
      "7-Star Epoch Nexus Hero Crystal",
+     "Wheel of Fate Champion Selector",
      "7,500× 7-Star Awakening Gem Crystal Shards",
      "2× Tier 7 Basic Catalyst",
-     "6× Tier 4 Alpha Catalyst"
+     "6× Tier 4 Alpha Catalyst",
+     "A profile picture"
     ],
     "exploration": [],
     "name": "It Is Inevitable",
@@ -1142,6 +2002,24 @@
      "Spiral: Wakandan",
      "Dust: Size: L + Offensive: DOT",
      "Thanos (Deathless): Dimensional Beings"
+    ],
+    "globalNodes": [
+     {
+      "name": "Third Special",
+      "text": "Defenders can use Special 3."
+     },
+     {
+      "name": "Always Forward",
+      "text": "The defender cannot heal above the Health they started the fight with."
+     },
+     {
+      "name": "Champion Boost",
+      "text": "+250% Attack and Health."
+     },
+     {
+      "name": "Health",
+      "text": "+2,000% Health."
+     }
     ]
    }
   ],
@@ -1173,7 +2051,36 @@
      }
     ],
     "videos": [],
-    "slug": "thanos-deathless"
+    "slug": "thanos-deathless",
+    "breakdown": [
+     {
+      "heading": "Nodes",
+      "points": [
+       "His Special Attacks are Unblockable, so dex all of them.",
+       "Landing the same Basic Attack type twice in a row gives you a 30% Weakness for 12 seconds.",
+       "Your controls are reversed for 8 seconds at the start, then again 8 seconds after each time it ends.",
+       "Always Forward: he cannot heal above his starting Health."
+      ]
+     },
+     {
+      "heading": "His kit",
+      "points": [
+       "Immune to Coldsnap, Frostbite and Poison, with brief Protection at each 25% of Health lost.",
+       "He builds Necrotic Energy from your hits, which gives him Power Rate and Counterpunch charges; extra charges make him Unstoppable.",
+       "A finished Heavy can Armor Shatter you."
+      ]
+     },
+     {
+      "heading": "Tag needed",
+      "points": [
+       "Quest 1: X-Force. Quest 2: Guardians of the Galaxy. Quest 3: Dimensional Beings."
+      ]
+     }
+    ],
+    "source": {
+     "label": "MCOC Wiki: Thanos (Deathless)",
+     "url": "https://marvel-contestofchampions.fandom.com/wiki/Thanos_(Deathless)"
+    }
    }
   ],
   "videos": [
@@ -1211,6 +2118,10 @@
    {
     "label": "MCOC Wiki: Wheel of Fate",
     "url": "https://marvel-contestofchampions.fandom.com/wiki/Wheel_of_Fate"
+   },
+   {
+    "label": "MCOC Wiki: Thanos (Deathless)",
+    "url": "https://marvel-contestofchampions.fandom.com/wiki/Thanos_(Deathless)"
    }
   ]
  },
@@ -1251,7 +2162,25 @@
     "exploration": [],
     "name": "A Brutal Legacy",
     "rating": 9999999,
-    "restrictions": "6-Star and 7-Star champions only"
+    "restrictions": "6-Star and 7-Star champions only",
+    "globalNodes": [
+     {
+      "name": "Legends Of The Realm",
+      "text": "Each first hit you land on an attack gives the defender a Special 3 Lock charge (max 100). At 3 bars the charges are spent to lock their Special 3 for up to 40 seconds. 30 second cooldown."
+     },
+     {
+      "name": "Third Special",
+      "text": "Defenders can use Special 3."
+     },
+     {
+      "name": "Health",
+      "text": "+3,000% and +600% Health."
+     },
+     {
+      "name": "Attack",
+      "text": "+75% Attack."
+     }
+    ]
    }
   ],
   "bosses": [
@@ -1300,7 +2229,40 @@
       "by": "RichTheMan"
      }
     ],
-    "slug": "winter-soldier"
+    "slug": "winter-soldier",
+    "breakdown": [
+     {
+      "heading": "Hostility and Wounded",
+      "points": [
+       "You gain 1 Hostility each time the first hit of a Basic Attack lands on him, and 4 per level when you activate a Special.",
+       "At 150 he is Wounded for 25 seconds: +2,500% damage taken and no Power gain.",
+       "When Wounded ends, and at the start of fights from phase 2, he gains 7 Prowess of 7.5%. Each intercept moves one to you and regenerates 7.5% Health (10 second cooldown).",
+       "Your Regeneration Rate cannot be raised; he cannot Miss or use Special 1, and blocks your healing during his Special 2."
+      ]
+     },
+     {
+      "heading": "Peace or Violence (after his Special 2)",
+      "points": [
+       "Dodge back: removes one Energize and heals 85% of the block damage from that Special.",
+       "Dash forward: +25 Hostility, but he gains a 15% Energize (max 3).",
+       "At 3 Energizes his Special 2 takes 5% of max Health per hit through everything and consumes them."
+      ]
+     },
+     {
+      "heading": "Phases: each adds a Reversal trigger, and every Reversal gives him an Energize",
+      "points": [
+       "Phase 1: ending a combo with a Light.",
+       "Phase 2 (75%): ending a combo with a Medium.",
+       "Phase 3 (40%): a Basic Attack on him while stunned.",
+       "Phase 4 (1%): hitting his Block. Choose Peace 3 times to clear the carried-over Indestructible, then finish with Special 2.",
+       "Each transition: 5 seconds of Intimidate and Indestructible, and Wounded, Energizes, Power and Hostility reset."
+      ]
+     }
+    ],
+    "source": {
+     "label": "MCOC Vault (node text)",
+     "url": "https://www.mcocvault.com/quests/me_aug2026_rev_4_Lv1"
+    }
    }
   ],
   "videos": [
@@ -1333,13 +2295,17 @@
    {
     "label": "MCOC Wiki: Revenge of Legends",
     "url": "https://marvel-contestofchampions.fandom.com/wiki/Revenge_of_Legends"
+   },
+   {
+    "label": "Kabam: Revenge of Legends event",
+    "url": "https://playcontestofchampions.com/news/revenge-of-legends/"
    }
   ]
  },
  "paragon-gauntlet": {
   "title": "Paragon Gauntlet",
   "subtitle": "Monthly boss rush",
-  "blurb": "How it works, rewards and walkthrough videos. The boss line-up changes every month.",
+  "blurb": "How it works, rewards, past boss line-ups and walkthrough videos. The line-up changes every month.",
   "facts": [
    [
     "Unlock",
@@ -1360,6 +2326,10 @@
    [
     "Since",
     "September 2023"
+   ],
+   [
+    "Fights",
+    "6 monthly event bosses plus 2 choice nodes"
    ]
   ],
   "notes": [
@@ -1396,6 +2366,75 @@
    {
     "label": "MCOC Wiki: Paragon Gauntlet",
     "url": "https://marvel-contestofchampions.fandom.com/wiki/Paragon_Gauntlet"
+   },
+   {
+    "label": "Kabam: V41.1 release notes",
+    "url": "https://playcontestofchampions.com/news/v41-1-release-notes/"
+   },
+   {
+    "label": "Kabam: V50.1 release notes",
+    "url": "https://playcontestofchampions.com/news/v50-1-release-notes/"
+   }
+  ],
+  "pastLineups": [
+   {
+    "period": "September 2023",
+    "bosses": [
+     "Venompool",
+     "Mole Man",
+     "Red Hulk",
+     "Baron Zemo",
+     "Iron Man",
+     "Gladiator"
+    ],
+    "title": "Annihilator"
+   },
+   {
+    "period": "October 2023",
+    "bosses": [
+     "Kraven",
+     "Thing",
+     "Man-Thing",
+     "Beast",
+     "Werewolf by Night",
+     "Morbius"
+    ],
+    "title": "The Living Night"
+   },
+   {
+    "period": "November 2023",
+    "bosses": [
+     "Hulk",
+     "Sasquatch",
+     "Abomination (Immortal)",
+     "Knull",
+     "Kushala",
+     "Chee’ilth"
+    ],
+    "title": "Spirit of Vengeance"
+   },
+   {
+    "period": "December 2023",
+    "bosses": [
+     "Platinumpool",
+     "Nimrod",
+     "Medusa",
+     "Omega Sentinel",
+     "Quicksilver",
+     "Onslaught"
+    ],
+    "title": "Mental Magnetism"
+   },
+   {
+    "period": "January 2024",
+    "bosses": [
+     "Luke Cage",
+     "The Hood",
+     "Daredevil (Hell’s Kitchen)",
+     "Mister Negative",
+     "White Tiger",
+     "Bullseye"
+    ]
    }
   ]
  },
