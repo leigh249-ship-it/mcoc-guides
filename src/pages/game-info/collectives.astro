@@ -1,0 +1,141 @@
+---
+import GameInfoPage from '../../components/GameInfoPage.astro';
+import { sharedRanks, crystals, cosmeticRanks, collectives, captainPoints } from '../../data/collectives';
+
+const news = 'https://playcontestofchampions.com/news/';
+const stream = 'https://www.youtube.com/watch?v=EDHzxW1oOkI';
+
+const roman = ['I', 'II', 'III', 'IV', 'V'];
+const sharedRows = Object.entries(sharedRanks).map(([rank, bonus]) => ({ rank: Number(rank), bonus }));
+
+const rewardRows = Array.from({ length: 25 }, (_, i) => i + 1)
+  .filter((r) => crystals[r] || cosmeticRanks.includes(r))
+  .map((r) => ({
+    rank: r,
+    crystal: crystals[r] ? `${crystals[r]} × Empowered Grace` : '1 × Greater Empowered',
+    extra: cosmeticRanks.includes(r)
+      ? `Class emote and title ${roman[cosmeticRanks.indexOf(r)]}${r === 25 ? ', profile picture' : ''}`
+      : '',
+  }));
+const crystalsTo = (rank: number) =>
+  Object.entries(crystals).reduce((n, [r, c]) => (Number(r) <= rank ? n + c : n), 0);
+const fmt = (n: number) => n.toLocaleString('en-US');
+---
+
+<GameInfoPage
+  title="Collectives"
+  description="MCOC Collectives explained: how to earn points, every Class Collective rank bonus from 1 to 25, rewards and Bonus Damage."
+  intro="A permanent boost for your whole roster. Every champion you own adds points to its class, and each class rank makes all your champions of that class stronger."
+  sources={[
+    { label: 'Kabam: Collectives', href: `${news}collectives/` },
+    { label: 'Kabam: Collectives livestream', href: stream },
+    { label: 'Kabam: V56.1 release notes', href: `${news}v56-1-release-notes/` },
+    { label: 'Kabam: September 4th livestream summary', href: `${news}september-4th-livestream-summary/` },
+    { label: 'Kabam: October 2nd livestream summary', href: `${news}october-2nd-livestream-summary/` },
+    { label: 'Kabam: V60.0 release notes', href: `${news}v60-0-release-notes/` },
+  ]}
+>
+  <nav class="flex flex-wrap gap-2 text-sm" aria-label="On this page" data-pagefind-ignore>
+    {[['How it works', 'how'], ['Points', 'points'], ['Shared bonuses', 'shared'], ...collectives.map((c) => [c.name, c.name.toLowerCase()]), ['Rewards', 'rewards'], ['Bonus Damage', 'bonus-damage']].map(([label, id]) => (
+      <a href={`#${id}`} class="rounded-md bg-zinc-900 border border-zinc-800 px-2.5 py-1 text-zinc-300 hover:border-blue-500/50">{label}</a>
+    ))}
+  </nav>
+
+  <section>
+    <h2 id="how" class="gi-h2">How it works</h2>
+    <ul class="gi-list gi-card">
+      <li>Open to <strong>Thronebreaker</strong> and above. It launched on 6 May 2026.</li>
+      <li>There are <strong>six Class Collectives</strong>, each with its own rank. There isn't one for Superior champions.</li>
+      <li>Your <strong>highest-rarity copy</strong> of each champion is its <strong>captain</strong>, and only captains earn points.</li>
+      <li>The bonuses go to <strong>every champion of that class</strong>, lower-rarity copies included. They don't need to be on your team, unlike synergies.</li>
+      <li>Work you had already done counts. When you have enough points, <strong>tap Rank Up</strong> to claim the next rank.</li>
+      <li>Find it to the right of Champions and Relics. The pre-fight screen shows the bonuses your champion has.</li>
+      <li>You don't have to play differently. The bonuses reward things each class already does.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 id="points" class="gi-h2">How to earn points</h2>
+    <p class="gi-p mb-3">Points for one captain. The figures are totals, so a Rank 4 7-star is worth 1,170 in all.</p>
+    <div class="gi-scroll">
+      <table class="gi-table">
+        <thead><tr><th>Captain's rank</th><th>7★</th><th>6★</th></tr></thead>
+        <tbody>
+          {captainPoints.map((p) => (
+            <tr><td class="font-medium">{p.rank === 1 ? 'Rank 1 (just owning it)' : `Rank ${p.rank}`}</td><td>{fmt(p.seven)}</td><td>{p.six ? fmt(p.six) : 'Not given'}</td></tr>
+          ))}
+          <tr><td class="font-medium">First Ascension level</td><td>+500</td><td>None</td></tr>
+          <tr><td class="font-medium">Each Signature level</td><td>+1 (up to 200)</td><td>None</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul class="gi-list gi-card mt-3">
+      <li><strong>A champion you don't own is the best gain.</strong> A new 7-star is worth 1,000 points at Rank 1, more than double the 470 you get taking one from Rank 1 to Rank 5.</li>
+      <li><strong>Then ascend.</strong> A 7-star's first Ascension adds 500, more than all of its ranks. Later levels add points too, but Kabam hasn't said how many. See <a href="/game-info/ascension/" class="text-blue-400 hover:text-blue-300">Ascension</a>.</li>
+      <li><strong>6-stars still count.</strong> A Rank 4 6-star gives 830, so replacing it with the same champion as a Rank 1 7-star adds only 170.</li>
+      <li>Don't spend Signature Stones on a 6-star for this. Signature and Ascension points are for 7-stars only.</li>
+      <li>Champion level (the ISO-8 kind) gives nothing.</li>
+      <li>Kabam hasn't published the points for 5-stars and below, or how many each rank needs. The Collectives screen in the game shows both.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 id="shared" class="gi-h2">Bonuses every class gets</h2>
+    <p class="gi-p mb-3">These ranks are the same in all six Collectives. By Rank 25 they add up to <strong>24% base Health</strong> and <strong>18% base Attack</strong>.</p>
+    <div class="gi-scroll">
+      <table class="gi-table">
+        <thead><tr><th>Rank</th><th>Bonus</th></tr></thead>
+        <tbody>{sharedRows.map((r) => <tr><td class="font-medium">{r.rank}</td><td>{r.bonus}</td></tr>)}</tbody>
+      </table>
+    </div>
+    <p class="gi-p mt-3">Kabam said five more levels would come with Ascension 3 and 4. It hasn't posted what they give, so this page covers the 25 launch ranks.</p>
+  </section>
+
+  <section class="space-y-6">
+    <div>
+      <h2 class="gi-h2">Bonuses by class</h2>
+      <p class="gi-p">The ranks that differ, on top of the shared ones above. "Potency" means base potency, which other boosts then build on. Someone 100% resistant to an effect stays 100% resistant.</p>
+    </div>
+    {collectives.map((c) => (
+      <div>
+        <h3 id={c.name.toLowerCase()} class={`font-semibold mb-2 scroll-mt-24 ${c.colour}`}>{c.name} Collective</h3>
+        <div class="gi-scroll">
+          <table class="gi-table">
+            <thead><tr><th class="w-16">Rank</th><th>Bonus</th></tr></thead>
+            <tbody>{Object.entries(c.ranks).map(([rank, bonus]) => <tr><td class="font-medium">{rank}</td><td>{bonus}</td></tr>)}</tbody>
+          </table>
+        </div>
+      </div>
+    ))}
+    <p class="text-xs text-zinc-500">* Kabam's list says "+100%" Critical Rating for Skill Rank 3 and "Poison Degeneration" for Mystic Rank 15. Both look like typos, so check them in the game.</p>
+  </section>
+
+  <section>
+    <h2 id="rewards" class="gi-h2">Rank rewards</h2>
+    <p class="gi-p mb-3">Per class. Reaching Rank 10 gives {crystalsTo(10)} Empowered Grace Crystals, Rank 15 gives {crystalsTo(15)} and Rank 20 gives {crystalsTo(20)}. Ranks not listed give only their bonus.</p>
+    <div class="gi-scroll">
+      <table class="gi-table">
+        <thead><tr><th>Rank</th><th>Crystals</th><th>Also</th></tr></thead>
+        <tbody>{rewardRows.map((r) => <tr><td class="font-medium">{r.rank}</td><td>{r.crystal}</td><td>{r.extra}</td></tr>)}</tbody>
+      </table>
+    </div>
+    <ul class="gi-list gi-card mt-3">
+      <li>Mutant Rank 18 is listed with 6 crystals instead of 4.</li>
+      <li>Titles: {collectives.map((c, i) => <>{i > 0 && ', '}<strong>{c.title}</strong> ({c.name})</>)}.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 id="bonus-damage" class="gi-h2">Bonus Damage</h2>
+    <ul class="gi-list gi-card">
+      <li>The big <strong>purple numbers</strong> in a fight, from Ranks 15 and 25.</li>
+      <li>Using the listed ability fills a hidden pool. It pays out on your next hit (Rank 15) or the last hit of your next Special (Rank 25). Skill's Rank 15 adds it to the Critical Hit itself.</li>
+      <li>Triggering it again and again in quick succession adds less each time. The amount recovers the longer you wait.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="gi-h2">Temporal Collectives</h2>
+    <p class="gi-p gi-card">Temporary Collectives that come and go with events. The first was the <strong>Recruit Collective</strong> in October 2026, for 2-star Henchpools, Symbioids, Doombots, Anti-Venomoids and Sentinelbots, alongside the Recruit Ruckus event (21 October to 4 November).</p>
+  </section>
+</GameInfoPage>
