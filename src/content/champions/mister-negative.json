@@ -13,6 +13,11 @@
     "Each Light Energy grants Energy Resistance via Signature Ability (31.87-182.62 / 34.15-195.66 / 41.74-239.14)"
   ],
   "utility": [
+    "How to play: build Light Energy, then Evade or take a knockdown to turn it into Dark Energy and Delirium.",
+    "Always Active: immune to Nullify, Stagger and Fate Seal; resists Degeneration when the Opponent is Debuffed. Evades counter-attack for 155.55 to 8975.15 (2★ to 7★) damage.",
+    "Light Energy (max 20): from Well-Timed Blocks and from dropping Buffs with a dash back.",
+    "Dark Energy (max 20): converted from Light; each gain inflicts Delirium (less enemy Power and reversed Dash and Dodge).",
+    "Heavy Attack: a 27.45 to 1583.85 (2★ to 7★) Fury; charging it with Light Energy Evades Basic Attacks.",
     "Special 1 (Art of Lightforce): Gains 30s Bulwark Passive (+X Block Proficiency per Light Energy; tiers: 566.67-916.67), converts all Light Energy to Dark Energy (inflicting 60% Delirium Debuff for 0.8s per Light Energy converted); final hit inflicts 20s Exhaustion (225 / 241.07 / 375).",
     "Special 2 (Art of Darkforce): 1st hit inflicts 20s 80% Petrify; 2nd hit inflicts another Petrify at 10+ Dark Energy; 3rd hit inflicts 10s Degeneration (3289.95 / 5613.3 / 14254.65); final hit consumes all Dark Energy for +1 Degeneration each.",
     "Special 3 (Vortex Of The Negative): Inflicts 20s 60% Delirium Debuff and consumes all Light Energy, regenerating X Health per Light Energy (tiers: 28.48 / 75.67 / 2071.45 / 3534.3 / 8975.15)."

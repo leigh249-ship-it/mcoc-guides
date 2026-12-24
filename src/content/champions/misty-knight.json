@@ -10,8 +10,15 @@
     "#Size: S",
     "#Stark Tech"
   ],
-  "immunities": ["Against Science Champions: instantly Purifies all Debuffs once her investigation completes (Signature Ability)","Each Anti-Metal Charge gives a 3% chance to instantly Purify incoming Debuffs"],
+  "immunities": [
+    "Against Science Champions: instantly Purifies all Debuffs once her investigation completes (Signature Ability)",
+    "Each Anti-Metal Charge gives a 3% chance to instantly Purify incoming Debuffs"
+  ],
   "utility": [
+    "How to play: keep Anti-Metal and Cryogenic Charges equal to trigger Equilibrium Buffs.",
+    "Charges (max 12 each): Anti-Metal from Well-Timed Blocks and Light enders, adding Purify chance; Cryogenic from dodges and Medium enders, adding Evade.",
+    "Equilibrium: balanced at 3+ gives 52.58 to 85.05 (2★ to 7★) Critical Rating per Charge, 6+ Unblockable, 9+ guaranteed Criticals.",
+    "Heavy Attack: tops up whichever Charge is lower.",
     "Special 1 (Metal Arm of the Law): Consumes all Anti-Metal Charges, increasing Attack Rating by X per Charge (40.2 / 106.8 / 267.8 / 537 / 916.2 / 2327). If 6+ consumed, Unblockable. If 9+ consumed, first hit inflicts 16s Armor Break (-X Armor Rating: 728.57 / 792.86 / 857.14 / 900 / 964.29 / 1178.57).",
     "Special 2 (Freeze!): Consumes all Cryogenic Charges to inflict 14s Coldsnap Debuff (X Energy Damage: 402 / 1068 / 2678 / 5370 / 9162 / 23270). While active, basic attacks inflict indefinite Frostbite Passive (Crits inflict +1); when Coldsnap expires naturally, Frostbites shatter for X Energy Damage each (54.27 / 144.18 / 361.53 / 724.95 / 1236.87 / 3141.45). If 6+ Charges consumed, Stuns for 2s on shatter.",
     "Special 3 (Maximum Bionic Overcharge): Instantly maxes out both Charges, gaining all Equilibrium effects. Gains Energize Buff (+35% Combat Power Rate for 14s)."

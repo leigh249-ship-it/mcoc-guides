@@ -9,6 +9,10 @@
   ],
   "immunities": [],
   "utility": [
+    "How to play: watch the Control Box mode and strike during the action it rewards.",
+    "Modes (cycle on fourth Light): Hate (more aggressive; Concussion during Heavies; Power for hitting their Heavies), Fear (more Specials; Concussion during them; Power on recovery), Doubt (more defensive; Concussion while Blocking; Power for hitting Block).",
+    "Concussions are stronger against Mutants and weaker against Buffed Opponents.",
+    "Enemy Specials: 1133.33 to 1500 (2★ to 6★) less Critical Rating against him.",
     "Special 1 (Waves of Emotion): Hate: Inflicts Shock Debuff dealing X Energy Damage (174 / 463 / 1159 / 2324 / 3965) over 6s (max 6, +1 per Fury Buff). Fear: Inflicts Cowardice Debuff (-40% Special Damage for 12s). Doubt: Passively Unblockable and inflicts Power Drain Debuff (30% current Power over 8s).",
     "Special 2 (Traumatic Experience): Hate: Gains Fury Buff (+X Attack: 174 / 463 / 1159 / 2324 / 3965) for 20s (max 2, refreshes on new Fury or mode cycle). Fear: Inflicts Heal Block Passive for 20s. Doubt: Passively Unblockable and inflicts Special Lock Debuff for 12s.",
     "Special 3 (Emotional Breakdown): Inflicts 3s Stun Debuff and 3s Power Lock Passive. During opponent's next Special Attack, inflicts Passive Concussion (-100% Ability Accuracy) and Passive Weakness (-50% Attack Rating)."

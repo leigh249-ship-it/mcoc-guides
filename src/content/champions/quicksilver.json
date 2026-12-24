@@ -8,8 +8,15 @@
     "#Avengers",
     "#10 Year Challenge"
   ],
-  "immunities": ["Only with the Spiritual Uncle synergy (Wiccan): +8.3% Degeneration Resistance per 100 Momentum Charges"],
+  "immunities": [
+    "Only with the Spiritual Uncle synergy (Wiccan): +8.3% Degeneration Resistance per 100 Momentum Charges"
+  ],
   "utility": [
+    "How to play: dash and Dodge to build Momentum, which unlocks his utility, and let Whiplash stacks explode.",
+    "Evade: while Dashing or Stunned (15s cooldown); untouchable while Dodging back, inflicting Wither.",
+    "Whiplash: 35% per Basic Attack, 97.5 to 5646.5 (2★ to 7★) damage after 12s; bursts early at 50 stacks or a Medium, Light, Medium combo.",
+    "Momentum: shorter Evade cooldown; 300 stops Misses and Slows; 600 and 900 add more.",
+    "Heavy Attack: double Momentum for 20s.",
     "Special 1 (Hypersonic Trampling): On activation, gains 150 Momentum Charges. Last hit refreshes all Wither and Whiplash stacks. Terminal Velocity: Attack Rating increased by X (146.25 / 389.25 / 975 / 1954.5 / 3334.5 / 8469.75) and attacks become Unblockable except against Well-Timed Blocks.",
     "Special 2 (Beat Down): First hit inflicts 15s Trauma Debuff (hits and Whiplashes deal +70% of recently dealt damage as burst Physical Damage). Terminal Velocity: Terminal Velocity and Whiplash are paused during Special, and last hit doubles Whiplashes on Opponent.",
     "Special 3 (I am Speed): Gains 900 Momentum Charges (every 120 above max pauses Terminal Velocity 1s, max 15s). Terminal Velocity: Inflicts 6s Stun Debuff; Whiplash Ability Accuracy +40% flat and max stacks before burst double until Terminal Velocity expires."

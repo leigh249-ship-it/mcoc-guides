@@ -11,6 +11,10 @@
     "Holding Block >0.5s prevents Block from being broken by Unblockable Special Attacks"
   ],
   "utility": [
+    "How to play: let the Opponent hold Buffs and charge your Heavy to stack Furies.",
+    "Always Active: immune to passive Ability Accuracy cuts; 34.6 to 1994.6 (2★ to 7★) Attack while the Opponent is Buffed; gains a Bar of Power every few seconds if not struck.",
+    "Stunned and attacked: Purifies, Evades and counters with Degeneration (138.4 to 7978.4 (2★ to 7★)).",
+    "Charging a Heavy: stacking Furies of 34.6 to 1994.6 (2★ to 7★) Attack (max 15), plus Power when low.",
     "Special 1 (Energy Blast): 30% chance for 3s Stun Debuff. 100% chance for Degeneration Debuff (138.4 - 7978.4 Direct Damage over 2.5s; triggers through Block if opponent has >=1 Buff).",
     "Special 2 (Astral Strike): 100% chance to inflict X potency Soul Barb Debuff (20.76 - 1196.76 Energy Damage) for 14s and reduce Regeneration Rate of Soul Barbed opponents by 80%.",
     "Special 3 (Mirror Dimension): 100% chance to gain 3 Fury Buffs (+86.5 - 4986.5 Attack Rating each for 17s); up to 50% chance based on lost Health to gain a Regeneration Buff (352.5 - 20412.3 Health over 6s) in place of a Fury."

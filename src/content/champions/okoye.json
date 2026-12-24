@@ -9,6 +9,11 @@
   ],
   "immunities": [],
   "utility": [
+    "How to play: build combo quickly with Light Attacks and keep Dexterity Precisions flowing.",
+    "Always Active: 2 extra Dexterity ranks, 15 Precisions at the start, Combo Shield, and Deep Wounds that covers Shock.",
+    "Critical Damage lengthens her Debuffs instead. Criticals Bleed and Shock for 22.2 to 1278.84 (2★ to 7★) damage over 3s; dodging Ensnares.",
+    "50 combo: a 60% Vicious for 20s, then the combo resets.",
+    "Heavy at 30+ combo: re-inflicts her Bleeds and Shocks.",
     "Special 1 (The Strength to Endure): First hit is Guaranteed Critical; Crits pause all Buffs on Okoye and non-Stun Debuffs on Opponent for 1.5s. On activation, gain non-stacking 60% Endurance Buff for 14s (while active, each time a Debuff on Okoye expires, gain +2 Combo Meter and 2 Dexterity Precision Buffs).",
     "Special 2 (The Wisdom to Strike): First hit is Guaranteed Critical; Crits pause Buffs and non-Stun Debuffs for 1.5s. Critical Hits inflict an additional Bleed and Shock Debuff; Non-Critical Hits inflict 1 Bleed and Shock Debuff.",
     "Special 3 (The Courage to Protect): First hit is Guaranteed Critical; Crits pause Buffs and non-Stun Debuffs for 1.5s. For every 10% Max Health Opponent is missing, gains +X Attack Rating (37 / 98 / 245.4 / 491.8 / 839.2 / 2131.4) and Opponent Passively suffers -10% Ability Accuracy."

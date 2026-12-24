@@ -10,6 +10,11 @@
     "Passive: Immune to Incinerate effects and +X Physical Resistance (566.67 / 616.67 / 666.67 / 700 / 750 / 916.67)"
   ],
   "utility": [
+    "How to play: put different Debuffs on the Opponent to raise his Critical Damage, and refresh them with knockdowns.",
+    "Always Active: immune to Incinerate with 566.67 to 916.67 (2★ to 7★) Physical Resistance.",
+    "Per unique Debuff: 89.47 to 144.74 (2★ to 7★) Critical Damage Rating.",
+    "Skateboard hits (Medium, Heavy, Specials 1 and 2) have True Accuracy. Well-Timed Blocks and dodges give Power below 1 Bar.",
+    "Knockdowns: refresh Gadget Debuffs and Purify one of his.",
     "Special 1 (Vengeance on a Skateboard): Inflicts Shock dealing X Energy Damage (69.2 to 3989.2) for 15s; after Light Attack inflicts 15s Disorient (-50% DAA & Block Proficiency); after Medium Attack inflicts 15s Incinerate dealing X Energy Damage (69.2 to 3989.2).",
     "Special 2 (Pavement to Pain): On activation, gains +X Precision Buff (566.67 / 616.67 / 666.67 / 700 / 750 / 916.67) for 18s (+X per Unique Debuff on opponent).",
     "Special 3 (Skateboard Warrior): Inflicts 45s Passive Debilitate (+75% Debuff duration) and refreshes all active Gadget Debuffs with extended duration."

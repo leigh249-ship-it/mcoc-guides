@@ -13,6 +13,10 @@
     "Regeneration Rate cannot be reduced"
   ],
   "utility": [
+    "How to play: a durable regenerator: charge Heavies to pause your Debuffs and boost their potency.",
+    "Always Active: immune to Taunt, Reversed Controls and Bleed damage; can Block Unblockable Specials; Well-Timed Blocks grant Bulwark (188.89 to 305.56 (2★ to 7★)).",
+    "Regeneration: rises with combo (to 50 hits), can't be reduced, and recovers 70% of enemy Critical damage.",
+    "Charging a Heavy: 1s gives Vicious; 2s triggers Genetic Manipulation, Bleeding himself to transfer.",
     "Special 1 (Genetic Disruption): Transfers all Damaging Debuffs on Sinister to non-#Robot opponents as 6s Degeneration Debuffs (even if Blocked/avoided); self-inflicts non-stacking 0-potency Bleed for 20s.",
     "Special 2 (Genetic Negation): 100% chance for 6s Concussion (-100% Ability Accuracy, even if Blocked/avoided) and 2.5s Stun.",
     "Special 3 (Genetic Extraction): 100% chance for 12s Concussion (-100% Ability Accuracy) and 3s Power Steal Debuff (20% Max Power)."

@@ -14,6 +14,12 @@
     "Gains stacking +X Physical Resistance Passives (127.96 to 206.99, max 20) on 1st or 3rd Light Attack"
   ],
   "utility": [
+    "How to play: hit with Light Attacks to stack Physical Resistance and Criticals to stack Bleeds. Mediums work against an enemy Punisher.",
+    "Always Active: 40% Bleed Resistance, immune to Wither, Endurance as Health drops, Lights Crit through Block.",
+    "Critical Hits: 51.48 to 2968.35 (2★ to 7★) Bleed for 8s; 8 at once add Bleed Vulnerability.",
+    "Physical Resistance (max 20): 127.96 to 206.99 (2★ to 7★) each, from Light hits.",
+    "Indestructible: 4s at Health thresholds.",
+    "Special Attacks: Impact Passives (89.47 to 144.74 (2★ to 7★)) based on Physical Resistance, stronger vs #Villain.",
     "Special 1 (Street Justice): First hit inflicts 20s 50% Injury Passive; if Unstoppable, pauses it, gun shots are Guaranteed Crits, and final shot grants 10s Precision Passive (+728.57 to 1178.57 Crit Rating) & +300% Bleed tick rate.",
     "Special 2 (Punishment): Below 1 Bar Power, hits into Block grant 15% Power; Purifies Petrify on activation; final hit into Block grants 1.75s Unstoppable Passive and opponent blocks more (gun shots Guaranteed Crits with Impact/Indestructible).",
     "Special 3 (Payback): Gains +1133.33 to 1833.33 Attack Rating per personal Endurance and +2833.33 to 4583.33 Attack Rating if Indestructible."

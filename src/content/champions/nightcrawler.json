@@ -7,8 +7,15 @@
     "#X-Men",
     "#Size: M"
   ],
-  "immunities": ["While Dodging back, cannot be struck by attacks"],
+  "immunities": [
+    "While Dodging back, cannot be struck by attacks"
+  ],
   "utility": [
+    "How to play: swap between Neyaphem for Evasion and Swashbuckling for damage, and Dodge attacks to build Prowess.",
+    "Swap modes: end a combo with a Light, or dodge back and hold Block for 2s.",
+    "Dodging back: cannot be struck, and each dodge gives Prowess (max 10).",
+    "Critical Hits: instant Bleed of 104.4 to 6042.6 (2★ to 7★) Direct Damage (less against Armor).",
+    "Neyaphem: 22% Evade. Swashbuckling: second Mediums grant 300 to 485.29 (2★ to 7★) Precision (max 5).",
     "Special 1 (Displacement Strikes): Neyaphem Mode: On activation, gain non-stacking Evasion Passive (+33% Evade chance for 10s). Swashbuckling Mode: Gain 10s 100% Prowess Passive.",
     "Special 2 (Unglaublich Acrobatics): Neyaphem Mode: Reduce Opponent Block Proficiency by -X (1335.71 / 1453.57 / 1571.43 / 1650 / 1767.86 / 2160.71) during attack. Swashbuckling Mode: Inflict 15s Bleed Vulnerability (+50% incoming Bleed potency).",
     "Special 3 (Bamf! Bamf! Bamf!): Inflict non-stacking Incinerate Passive dealing X Energy Damage (8.7 / 23.15 / 57.95 / 116.2 / 198.25 / 503.55) over 30s; while active, personal Bleed effects turn into Incinerates with same potency."

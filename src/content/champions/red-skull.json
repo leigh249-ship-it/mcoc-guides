@@ -15,6 +15,11 @@
     "Gains +X Critical Resistance and +X Energy Resistance per Armor Up Buff (89.47 to 144.74 by tier)"
   ],
   "utility": [
+    "How to play: collect Armor Ups for offense and defense, and Block Basic Attacks to drain Power.",
+    "Always Active: immune to Nullify, Fate Seal and Stagger.",
+    "Armor Up (max 10): starts with 5 (188.89 to 305.56 (2★ to 7★) Armor) and gains one per filled Bar from either side; each adds 8.65 to 498.65 (2★ to 7★) Attack and resistances.",
+    "Blocking a Basic: spends one to drain 10% Power and deal 17.3 to 997.3 (2★ to 7★) Direct Damage per Armor Up.",
+    "Heavy Attacks: Heal Block for 12s.",
     "Special 1 (Transmit Force): On activation, gains Auto-Block Passive (100% chance to Auto-Block Basic Attacks for 3s, paused until Special ends, consumed when triggered, won't trigger while Unstoppable). First hit pauses all Shock Debuffs for 6s. Each hit deals a burst of X Energy Damage (103.8 / 274.8 / 688.8 / 1380.6 / 2356.2 / 5983.8), plus an additional burst if Opponent has Shock.",
     "Special 2 (Harness Power): On activation, gains an Unstoppable Buff for 2s + 0.5s per Armor Up Buff (paused until Special ends, consumed when struck). Each hit inflicts a Shock Debuff dealing X Energy Damage (31.14 / 82.44 / 206.64 / 414.18 / 706.86 / 1795.14) over 6s + 1s per Armor Up Buff.",
     "Special 3 (Kneel Before Me!): Drains 100% of Opponent's Power. For every 10% of Max Power Drained, gains 1 Armor Up Buff."

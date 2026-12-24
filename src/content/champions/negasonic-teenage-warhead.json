@@ -9,6 +9,11 @@
   ],
   "immunities": [],
   "utility": [
+    "How to play: charge a Heavy to Evade almost any contact attack, and stack her Passive Incinerates with Mediums.",
+    "Always Active: all attacks are non-contact Energy Damage.",
+    "Passives: Incinerate (60.55 to 3490.55 (2★ to 7★) over 14s, max 40), Incinerate Vulnerability from Heavies, and a Stun.",
+    "Precognition: an Evade counter that Stuns; 25s cooldown, longer under knockdowns and Power effects, and starts on cooldown against Tech.",
+    "Against Skill: their Bleed, Evade and True effects are shut down.",
     "Special 1 (Blazing Rushdown Blitz): First hit refreshes all personal Incinerates (even if Blocked); each subsequent hit inflicts 1 Incinerate.",
     "Special 2 (Incineration. Deflagration. Conflagration.): Rapidly tapping Block after first hit builds up to 16 dormant Incinerates inflicted on final hit (4 or fewer taps inflicts 4-12 randomly).",
     "Special 3 (Fiery Thunderous Warhead): Inflicts 1 Stun, Incinerate Vulnerability (24s), and 3 Incinerates, all at +50% duration."

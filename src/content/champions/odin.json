@@ -13,6 +13,11 @@
     "Pre-Fight/Cross-Fight Stormbreaker grants an indefinite Shock Resist Buff (+50% to +90% Shock Resistance by tier)"
   ],
   "utility": [
+    "How to play: keep your Buffs up by staying close, knock the Opponent down for Odinforce, and use the Vault to Buff the rest of your team.",
+    "Fight start: Fury (194.4 to 11204.4 (2★ to 7★) Attack) and Armor Up (2217.95 to 3587.87 (2★ to 7★) Armor), plus Odinsleep Aptitude on his first fight or after a teammate wins.",
+    "Odinforce: a charge per knockdown; at 2 the next Odinforce attack is stronger.",
+    "Buffs are paused while he is in striking distance. Heavy Attacks grant Energize.",
+    "Vault (cross-fight): Thrudstok (Aptitude), Draupnir (damage cap) or Stormbreaker (Shock Resist) for the next teammate.",
     "Special 1 (Spear of Legends): Gains 10s True Strike Buff on activation; Odinforce grants 10s Bulwark Buff (+X Block Proficiency; partial tiers: 566.67, 616.67, 750, 916.67).",
     "Special 2 (Lightning Strike): Pauses all Buffs on Odin until SP2 ends; final hit deals burst Direct Damage per unique Buff on Odin (2.75% enemy Max Health each, capped by Base Attack).",
     "Special 3 (Judgment): Gains a copy of all personal Buffs gained during the fight; Odinforce grants 15s Extend Buff (+25% Buff duration, max 1 stack)."

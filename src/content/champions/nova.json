@@ -7,8 +7,14 @@
     "#Size: M",
     "#Metal"
   ],
-  "immunities": ["Opponents have -70% Attack Rating when Nova is struck with True Strike, Unblockable or guaranteed critical hits"],
+  "immunities": [
+    "Opponents have -70% Attack Rating when Nova is struck with True Strike, Unblockable or guaranteed critical hits"
+  ],
   "utility": [
+    "How to play: dash in often to build Nova Charges and unlock Nova Force steps at every 25.",
+    "Always Active: slower Power from hits, but gains it by dashing; Mediums are non-contact Energy; starts with a 121.1 to 6981.1 (2★ to 7★) Fury.",
+    "Auto-Block: when struck while dashing with a Fury (costs 25 Charges).",
+    "Charges (max 100): extra Energy on Mediums, Stun-breaking Auto-Block at 50, a 55.36 to 3191.36 (2★ to 7★) Fury at 75, Unblockable at 100; against Tech, spending them Armor Breaks (425 to 687.5 (2★ to 7★)).",
     "Special 1 (Centurion Tackle): Pauses all Fury Buffs for 3.5s. Consumes 25 Nova Charges for 7s Energize Buff (+30% Combat Power Rate); at 75+ Nova Charges gains 7s True Strike Buff.",
     "Special 2 (Gravimetric Cannon): Gains 9s Nova Surge Buff (+100% Nova Charge generation). Consumes up to 50 Nova Charges to deal up to 50% of damage done as burst Energy Damage per hit (+100% potency while personal Unblockable Buff active).",
     "Special 3 (Gravimetric Hold): Consumes all Nova Charges and deals 0.5% of damage done as burst Energy Damage per Charge consumed. Re-activates permanent Fury Buff if on cooldown."

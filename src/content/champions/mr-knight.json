@@ -10,6 +10,11 @@
   ],
   "immunities": [],
   "utility": [
+    "How to play: punish the Opponent's Heavies and Specials to stack Injury, and use the Moon Phases for Criticals.",
+    "Always Active: enemy Attack is capped while he Blocks or Dodges; failed Dexterity gives Unstoppable.",
+    "Moon Phases (12s each): Full gives guaranteed Criticals on Lights and Specials; other phases add 425 to 687.5 (2★ to 7★) Critical Rating; changes grant Light Proficiency (125.96 to 7271.51 (2★ to 7★)).",
+    "Well-Timed Blocks: Tranquilize, weakening non-damaging Debuffs.",
+    "Injury (max 10): from hitting openings; thresholds add Panic, Tranquilize and Reckless.",
     "Special 1 (Full Moon Rising): Mr. Knight attacks with a flurry of strikes from his truncheons, then snaps them into a staff to deliver a final crushing blow. The final hit grants 2 personal Light Proficiency Passives. If the Moon Phase changed during this attack, the final hit inflicts a Sleep Passive for 3 seconds.",
     "Special 2 (Wax On, Wane Off): Mr. Knight throws his Opponent off guard with a series of punches and kicks, then sends them reeling with a pair of Crescent Darts. On activation, the next time Full Moon activates or if it is already active, pause it and all personal Light Proficiency Passives for 12 seconds. As a Defender, on activation inflict 2 personal Tranquilize Passives.",
     "Special 3 (It’s High Moon): Rolling up his sleeves and getting down to business, Mr. Knight brutally attacks with his fist and truncheons. After the Opponent is knocked out cold, Mr. Knight makes sure he's presentable again. Gain a non-stacking Regeneration Buff, restoring 1% of Max Health over 9 seconds. Potency is increased by 150% while below 50% Health. This is refreshed when the Moon Phase changes or a personal Injury is inflicted. Refresh all personal Tranquilize and Light Proficiency effects."
