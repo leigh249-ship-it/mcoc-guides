@@ -310,5 +310,265 @@
   "stun-immunity": {
     "name": "Stun Immunity",
     "summary": "The defender is immune to the effects of Stun."
+  },
+  "adaptive-buff": {
+    "name": "Adaptive (Buff)",
+    "summary": "Hits on the defender give a stacking 4% Physical or Energy Resistance Buff; the type swaps every 8 seconds."
+  },
+  "anamnesis": {
+    "name": "Anamnesis",
+    "summary": "Genetic Memory can hold up to 20 effects."
+  },
+  "bloodletting": {
+    "name": "Bloodletting",
+    "summary": "Bleeds on you last twice as long."
+  },
+  "caltrops": {
+    "name": "Caltrops",
+    "summary": "Dashing back Bleeds you for 50% of the defender's Attack over 6 seconds."
+  },
+  "checkmate": {
+    "name": "Checkmate",
+    "summary": "At a combo of 15 or more, hits ignore Armor and Evade."
+  },
+  "combo-shield-attacker": {
+    "name": "Combo Shield (Attacker)",
+    "summary": "You start with a Combo Shield."
+  },
+  "cosmic-wrath": {
+    "name": "Cosmic Wrath",
+    "summary": "Cosmic champions get a 125% Fury for the whole fight."
+  },
+  "debilitate": {
+    "name": "Debilitate",
+    "summary": "Debuffs the defender inflicts last twice as long."
+  },
+  "defender-bias-special-1": {
+    "name": "Defender Bias (Special 1)",
+    "summary": "Defender favors Special 1."
+  },
+  "disarray": {
+    "name": "Disarray",
+    "summary": "Every Special Attack from either side gives both fighters a random effect."
+  },
+  "double-or-nothing": {
+    "name": "Double or Nothing",
+    "summary": "Adds a second Gambler's Fate roll."
+  },
+  "duodenum-prod": {
+    "name": "Duodenum Prod",
+    "summary": "Howard the Duck's poke: raises the yield of enemy body fluids (flavor node)."
+  },
+  "enhanced-special-2": {
+    "name": "Enhanced Special 2",
+    "summary": "Special 2 hits 20% harder and its first melee or instant hit is Unblockable."
+  },
+  "feeling-blessed-armor-up": {
+    "name": "Feeling Blessed (Armor Up)",
+    "summary": "Defender holds a permanent Armor Up (20% or 45% by tier) that returns 5 seconds after removal."
+  },
+  "feeling-blessed-cruelty": {
+    "name": "Feeling Blessed (Cruelty)",
+    "summary": "Defender holds a 100% Cruelty that returns 5 seconds after removal."
+  },
+  "feeling-blessed-precision": {
+    "name": "Feeling Blessed (Precision)",
+    "summary": "Defender holds a 28% Precision that returns 5 seconds after removal."
+  },
+  "feeling-blessed-regeneration": {
+    "name": "Feeling Blessed (Regeneration)",
+    "summary": "Defender holds a Regeneration (1% health per 0.5 seconds) that returns 5 seconds after removal."
+  },
+  "fury": {
+    "name": "Fury",
+    "summary": "Hits on the defender can trigger a Fury (10%, 8 seconds)."
+  },
+  "gamblers-fate": {
+    "name": "Gambler's Fate",
+    "summary": "Both fighters start with a random effect."
+  },
+  "genetic-memory": {
+    "name": "Genetic Memory",
+    "summary": "A permanent effect is gained from a genetic memory every 10 seconds, up to 5."
+  },
+  "gifted-criticals": {
+    "name": "Gifted (Criticals)",
+    "summary": "Defender has 40% more Critical Rating and Critical Damage."
+  },
+  "gifted-energy-resistance": {
+    "name": "Gifted (Energy Resistance)",
+    "summary": "Defender has extra Energy Resistance (40% or 90% by tier)."
+  },
+  "gifted-physical-resistance": {
+    "name": "Gifted (Physical Resistance)",
+    "summary": "Defender has 40% more Physical Resistance."
+  },
+  "godslayer": {
+    "name": "Godslayer",
+    "summary": "Defender Specials deal 50% more Critical damage."
+  },
+  "heavy-handed": {
+    "name": "Heavy-Handed",
+    "summary": "Defender Special 1 and 2 gain damage from its Armor Rating."
+  },
+  "heavy-hitter": {
+    "name": "Heavy-Hitter",
+    "summary": "Defender is Unstoppable during Heavy Attacks, even through Ability Accuracy reduction."
+  },
+  "inevitability": {
+    "name": "Inevitability",
+    "summary": "Defender has 40% less Combat Power Rate, but its Specials Stun you for 2 seconds."
+  },
+  "lunatic": {
+    "name": "Lunatic",
+    "summary": "During a Full Moon, Moon Knight gets every lunar phase bonus at once."
+  },
+  "martial-mastery": {
+    "name": "Martial Mastery",
+    "summary": "Every 6th hit Stuns."
+  },
+  "mesmerize": {
+    "name": "Mesmerize",
+    "summary": "7% chance to Evade your hit and Stun you for 1 second."
+  },
+  "mutant-wrath": {
+    "name": "Mutant Wrath",
+    "summary": "Mutant champions get a 125% Fury for the whole fight."
+  },
+  "mystic-wrath": {
+    "name": "Mystic Wrath",
+    "summary": "Mystic champions get a 125% Fury for the whole fight."
+  },
+  "no-loose-ends": {
+    "name": "No Loose Ends",
+    "summary": "Elektra's signature ability is stronger once you are at half health."
+  },
+  "outlast": {
+    "name": "Outlast",
+    "summary": "Defender takes up to 20% less damage as it loses health."
+  },
+  "parry": {
+    "name": "Parry",
+    "summary": "Defender parries cut 25% more damage and Stun you if you made contact with a basic hit."
+  },
+  "perfect-replication": {
+    "name": "Perfect Replication",
+    "summary": "Specials copy up to 20 effects at full duration."
+  },
+  "power-lock-1-debuff": {
+    "name": "Power Lock 1 (Debuff)",
+    "summary": "You are Power Locked after gaining one bar."
+  },
+  "power-lock-2-debuff": {
+    "name": "Power Lock 2 (Debuff)",
+    "summary": "You are Power Locked after gaining two bars."
+  },
+  "power-seal": {
+    "name": "Power Seal",
+    "summary": "Magik's Soul Sword seals your Power almost permanently."
+  },
+  "power-sting": {
+    "name": "Power Sting",
+    "summary": "Yellowjacket's upgraded Power Sting never expires."
+  },
+  "ragnarok": {
+    "name": "Ragnarok",
+    "summary": "Stunning the defender gives it 30% Fury; getting Stunned Armor Breaks you by 30%."
+  },
+  "reborn": {
+    "name": "Reborn!",
+    "summary": "Luke Cage turns Indestructible every 5 combo hits."
+  },
+  "resonance-cascade": {
+    "name": "Resonance Cascade",
+    "summary": "Defender Critical hits permanently raise its Critical Rating by 1%."
+  },
+  "rolling-thunder": {
+    "name": "Rolling Thunder",
+    "summary": "Defender Special damage rises 10% every 10 seconds."
+  },
+  "science-wrath": {
+    "name": "Science Wrath",
+    "summary": "Science champions get a 125% Fury for the whole fight."
+  },
+  "second-line": {
+    "name": "Second Line",
+    "summary": "War Machine starts with huge Fury and Armor Up stacks; landing hits strips Fury and being hit strips Armor Up."
+  },
+  "shatter": {
+    "name": "Shatter",
+    "summary": "Each effect Nullified from you (Armor Break on Armor Up counts) deals damage equal to 20% of defender Attack."
+  },
+  "six-powers-combined": {
+    "name": "Six Powers Combined",
+    "summary": "ISO-8 powers up Maestro's abilities."
+  },
+  "skill-wrath": {
+    "name": "Skill Wrath",
+    "summary": "Skill champions get a 125% Fury for the whole fight."
+  },
+  "starburst": {
+    "name": "Starburst",
+    "summary": "Degeneration that grows with the defender's missing health."
+  },
+  "strike-back": {
+    "name": "Strike Back",
+    "summary": "The defender gains a bar of Power when hit by your Special."
+  },
+  "stun": {
+    "name": "Stun",
+    "summary": "Defender hits can Stun (10%, 1.5 seconds)."
+  },
+  "stupefy": {
+    "name": "Stupefy",
+    "summary": "Stuns on you last twice as long."
+  },
+  "stymied-defenses": {
+    "name": "Stymied Defenses",
+    "summary": "You cannot Evade or Auto-Block, and defender hits ignore Armor and Resistances."
+  },
+  "tech-wrath": {
+    "name": "Tech Wrath",
+    "summary": "Tech champions get a 125% Fury for the whole fight."
+  },
+  "the-last-stick": {
+    "name": "The Last Stick",
+    "summary": "Groot snaps after taking exactly 100 hits."
+  },
+  "thorns-direct-damage": {
+    "name": "Thorns (Direct Damage)",
+    "summary": "Contact hits on the defender usually (80%) return 15% of its Attack to you."
+  },
+  "time-trial-bleed": {
+    "name": "Time Trial (Bleed)",
+    "summary": "A Bleed from the start takes all your health over 60 seconds."
+  },
+  "time-trial-direct-damage": {
+    "name": "Time Trial (Direct Damage)",
+    "summary": "Direct Damage from the start takes all your health over 180 seconds."
+  },
+  "time-trial-poison": {
+    "name": "Time Trial (Poison)",
+    "summary": "A Poison from the start takes all your health over 60 seconds."
+  },
+  "transducer": {
+    "name": "Transducer",
+    "summary": "You gain 60% more Power from attacking but leak 1.1% Power per second."
+  },
+  "unwavering-combo": {
+    "name": "Unwavering Combo",
+    "summary": "Hitting the defender does not reset its combo meter."
+  },
+  "villainy": {
+    "name": "Villainy",
+    "summary": "Villains periodically gain 250% Cruelty for 7 seconds."
+  },
+  "warning": {
+    "name": "WARNING",
+    "summary": "The defender has its Special 3."
+  },
+  "wavering-spectre": {
+    "name": "Wavering Spectre",
+    "summary": "You get a 200% Spectre Debuff for 10 seconds, on and off every 10 seconds."
   }
 }
