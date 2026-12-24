@@ -318,9 +318,6 @@
             "fightNumber": 1,
             "defender": "Captain America",
             "classes": "Science",
-            "pathNodes": [
-             "ISO Corruption"
-            ],
             "primaryChamp": "Corvus Glaive",
             "backupChamp": "Medusa",
             "notes": "Throw Specials before Special Delivery reaches 0 charges and maintain your combo."
@@ -403,9 +400,6 @@
             "fightNumber": 1,
             "defender": "Black Widow",
             "classes": "Skill",
-            "pathNodes": [
-             "ISO Corruption"
-            ],
             "primaryChamp": "Corvus Glaive",
             "backupChamp": "Medusa",
             "notes": "Manage Special Delivery charges and keep your combo intact."
