@@ -1,4 +1,15 @@
-// Special rank-up costs, datamined figures from MCOC Vault (https://mcocvault.com).
+// Rank-up Gold and special costs, datamined figures from MCOC Vault (https://mcocvault.com).
+
+// Gold for each rank-up, by stars: R1→R2, R2→R3 and so on. The same for every class.
+export const rankUpGold: Record<number, number[]> = {
+  1: [2817],
+  2: [4641, 9282],
+  3: [11500, 23001, 34501],
+  4: [27425, 54850, 82275, 109701],
+  5: [135684, 271370, 407056, 542742],
+  6: [529173, 705565, 811399, 933109],
+  7: [1054819, 1213041, 1394998, 1604247, 1844885],
+};
 
 // [stars, from rank, class catalysts]. Ranks not listed need Skill class catalysts only.
 // Basic, Alpha and Gold are the same as for other champions.

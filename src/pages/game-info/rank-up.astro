@@ -1,6 +1,6 @@
 ---
 import GameInfoPage from '../../components/GameInfoPage.astro';
-import { karnakCosts, superiorGroups, carinaCygnus } from '../../data/rankUpSpecials';
+import { rankUpGold, karnakCosts, superiorGroups, carinaCygnus } from '../../data/rankUpSpecials';
 
 const wiki = 'https://marvel-contestofchampions.fandom.com/wiki/';
 
@@ -34,7 +34,7 @@ const parse = (cost: string) =>
   sources={[
     { label: 'Wiki: Upgrading', href: `${wiki}Upgrading` },
     { label: 'Wiki: Catalyst', href: `${wiki}Catalyst` },
-    { label: 'MCOC Vault (datamined special costs)', href: 'https://mcocvault.com/progression' },
+    { label: 'MCOC Vault (datamined Gold and special costs)', href: 'https://mcocvault.com/progression' },
   ]}
 >
   <nav class="flex flex-wrap gap-2 text-sm" aria-label="Jump to section">
@@ -45,7 +45,7 @@ const parse = (cost: string) =>
 
   <section>
     <h2 class="gi-h2">Where MCOC Vault differs</h2>
-    <p class="text-sm text-zinc-400 mb-3">The tables below follow the wiki. MCOC Vault's datamined costs differ at three steps:</p>
+    <p class="text-sm text-zinc-400 mb-3">Catalysts in the tables below follow the wiki, and Gold is MCOC Vault's datamined figure. Vault's catalyst costs differ at three steps:</p>
     <ul class="gi-list gi-card">
       <li><strong>2★ R2 → R3</strong>: 1× T1 Class (wiki: 2×).</li>
       <li><strong>3★ R1 → R2</strong>: 2× T1 Class (wiki: 1×).</li>
@@ -58,7 +58,7 @@ const parse = (cost: string) =>
       <h2 class="gi-h2">{star}-Star</h2>
       <div class="gi-scroll">
         <table class="gi-table">
-          <thead><tr><th>Rank</th><th>Level cap</th><th>Catalysts to the next rank</th></tr></thead>
+          <thead><tr><th>Rank</th><th>Level cap</th><th>Catalysts to the next rank</th><th>Gold</th></tr></thead>
           <tbody>
             {ranks.map(([level, cost], i) => (
               <tr>
@@ -73,6 +73,7 @@ const parse = (cost: string) =>
                     <span class="text-zinc-500">Highest rank</span>
                   )}
                 </td>
+                <td class="whitespace-nowrap">{cost && rankUpGold[star][i].toLocaleString('en-US')}</td>
               </tr>
             ))}
           </tbody>
