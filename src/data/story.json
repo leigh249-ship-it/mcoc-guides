@@ -6542,7 +6542,9 @@
          "countersSource": {
           "label": "MCOC Guide, Act 7.2 boss counters (2021)",
           "url": "https://www.mcoc-guide.com/act-7-2-all-bosses-counters/"
-         }
+         },
+         "coreMechanics": "Land Basics to bank Fervor and stay close: at 0 charges you Degenerate, and each Special spends up to 10 charges for Fury. Spite gives him 18% Power per second while you hold a Buff, and at 2 bars he stacks Prowess. His Specials are Unblockable, so dex them all. Keep #Metal champions out.",
+         "weakness": "Buff-free attackers, or power control against Spite."
         },
         {
          "name": "Mole Man",
@@ -6588,7 +6590,9 @@
          "countersSource": {
           "label": "MCOC Guide, Act 7.2 boss counters (2021)",
           "url": "https://www.mcoc-guide.com/act-7-2-all-bosses-counters/"
-         }
+         },
+         "coreMechanics": "Every 12 seconds someone goes Unstoppable: him if you are close, you if you are far, so back off before the timer. Knockdowns give him Cruelty that crits through Block for 10 seconds. Intercept and keep a Bleed up for the damage. He Purifies Debuffs within a second and ignores Shock and Incinerate.",
+         "weakness": "Bleed, and Stagger to strip Unstoppable."
         },
         {
          "name": "M.O.D.O.K.",
@@ -6634,7 +6638,9 @@
            "name": "Immunity (Shock)",
            "effect": "The Defender is Immune to Shock effects."
           }
-         ]
+         ],
+         "coreMechanics": "Every hit you make him block adds Overrun (+10% Attack and Power rate); interrupt a Heavy to strip the stacks and go Unblockable. Blocking him Disorients you unless the block is Well-Timed, and you can dash back and hold block to remove a stack. Non-damaging Debuffs cut your healing. He is Shock immune.",
+         "weakness": "Attackers that hit his Block rarely."
         }
        ],
        "keyNotes": "Easy path node rules — Energy Adoption: Ice 2: 50% chance to apply Coldsnap when the defender is struck or you block. Off while the defender is Armor Broken; the defender resists Coldsnap and regenerates 1% health per second while it lasts. Energy Adoption: Fire 2: 50% chance to apply Incinerate on contact. Off while the defender is Bleeding; the defender resists Incinerate and regenerates 1% health per second while it lasts. Blood in the Water 2: While you have any Debuff the defender gains +150% Attack. Stun Vulnerability: Your attacks get +200% Attack against a Stunned defender. Juggling Act: You start immune to Coldsnap; charging a Heavy swaps the immunity to Incinerate, and it swaps back after your Special.",
@@ -6793,7 +6799,9 @@
          "countersSource": {
           "label": "MCOC Guide, Act 7.2 boss counters (2021)",
           "url": "https://www.mcoc-guide.com/act-7-2-all-bosses-counters/"
-         }
+         },
+         "coreMechanics": "He takes 90% less damage except during your Specials when you have a Prowess. Hit him while his back is to the wall to build your Prowess, then fire a Special. At 2 bars he stacks his own Prowess, his Specials are Unblockable, and he is Bleed immune.",
+         "weakness": "Heavy Special damage with its own Prowess, not #Metal."
         },
         {
          "name": "Guardian",
@@ -6839,7 +6847,9 @@
            "name": "Stymied Defenses",
            "effect": "The Attacker cannot Evade or Auto-Block. Additionally, the Defender's attacks ignore Armor and Resistances."
           }
-         ]
+         ],
+         "coreMechanics": "Your Basic attacks do no damage: all damage comes from Specials, at +400% Attack. He builds Armor Up every 2 seconds you leave him alone, you cannot Evade or Auto-Block, and his attacks ignore Armor and Resistances. His Armor Up also powers Auto-Block against Specials, so Armor Break or Nullify first.",
+         "weakness": "Armor Break or Nullify plus big Specials."
         },
         {
          "name": "Tigra",
@@ -6887,7 +6897,9 @@
          "countersSource": {
           "label": "MCOC Guide, Act 7.2 boss counters (2021)",
           "url": "https://www.mcoc-guide.com/act-7-2-all-bosses-counters/"
-         }
+         },
+         "coreMechanics": "Staying close stacks Stagger on you, so step out to shed it. Your Buffs expiring or being Nullified give her 5% Power each. Her Specials eat your Combo and turn it into Prowess for her, but knocking her down while it is active damages her. Heavies hit 500% harder for both sides and she is Unstoppable while charging hers.",
+         "weakness": "Heavy-attack damage that does not depend on Buffs."
         }
        ],
        "keyNotes": "Easy path node rules — Power Shield: Your basic attacks deal no damage but still build power; Specials deal 400% more. Life Transfer: You lose 2% max health per second but Lifesteal 125% of damage dealt (changed by class relationships). Spectre of Ailment 1: Your Regeneration drops 33% for each non-damaging Debuff on you.",
@@ -7030,7 +7042,9 @@
          "countersSource": {
           "label": "MCOC Guide, Act 7.2 boss counters (2021)",
           "url": "https://www.mcoc-guide.com/act-7-2-all-bosses-counters/"
-         }
+         },
+         "coreMechanics": "Damaging Debuffs do nothing and a Knockout Shield heals him 10% unless you knock him down just before the last hit. Each knockdown also gives him Cruelty that crits through your Block for 10 seconds. Heavies hit 500% harder both ways and he is Unstoppable while charging. Shock immune.",
+         "weakness": "Direct hit damage; Stagger-proof or Heal Block attackers."
         },
         {
          "name": "Venom the Duck",
@@ -7072,7 +7086,9 @@
            "name": "Defender Bias (Aggressive)",
            "effect": "The Defender is more likely to use Heavy Attacks and Dash Attacks."
           }
-         ]
+         ],
+         "coreMechanics": "Only Critical hits damage him. Each one you land also makes his next attack Unblockable until you Intercept him, which strips the charges and gives you Precision. Repeating the same combo ender guarantees a crit, so use that rhythm on purpose.",
+         "weakness": "High Critical Rate or guaranteed crits."
         },
         {
          "name": "Punisher 2099",
@@ -7122,7 +7138,9 @@
          "countersSource": {
           "label": "MCOC Guide, Act 7.2 boss counters (2021)",
           "url": "https://www.mcoc-guide.com/act-7-2-all-bosses-counters/"
-         }
+         },
+         "coreMechanics": "You gain no Power normally: you get a bar when he fills one and lose it when he fires. Basic hits build Surge Charges that refund his Special costs, but a Special hitting him consumes them as damage. Lean on Basic damage and cash charges out with your Special.",
+         "weakness": "Basic-attack damage that does not need your own Power."
         }
        ],
        "keyNotes": "Easy path node rules — Rust and Ruin: Striking the defender can apply a 10-second Armor Break to you (40% chance); five of them become permanent. Repulsive: Each Debuff on you makes you ignore 30% of your damage (max 90%); with Superiority the damage is reflected to the defender at 200% instead. Thorns: Contact attacks take 15% of the defender's Attack back as Physical damage. Enhanced Abilities: Abilities trigger 50% more often. Superiority: Even Footing: Matching the defender's class gives you Superiority.",
@@ -7284,7 +7302,9 @@
          "countersSource": {
           "label": "MCOC Guide, Act 7.2 boss counters (2021)",
           "url": "https://www.mcoc-guide.com/act-7-2-all-bosses-counters/"
-         }
+         },
+         "coreMechanics": "Meltdown starts on you: firing a Special passes it to him with 5 fewer seconds, so keep it on his side or eat 200% of his Attack. Do not repeat the same Special without landing a Heavy. His Specials drain your Power on the first hit and Special 1 hits harder and is Unblockable. Blocked attacks feed him 10% Power, and Poison barely hurts him.",
+         "weakness": "Big damage windows that do not use Poison."
         },
         {
          "name": "Nova",
@@ -7332,7 +7352,9 @@
          "countersSource": {
           "label": "MCOC Guide, Act 7.2 boss counters (2021)",
           "url": "https://www.mcoc-guide.com/act-7-2-all-bosses-counters/"
-         }
+         },
+         "coreMechanics": "Each Special adds Burnout (+10% Special damage, faster if you dex it) until he Power Locks at 10. He gains 20% Power every 15 seconds, but Heal Block or Power Lock turns any Power or Health gain into Degeneration on him.",
+         "weakness": "Heal Block or Power Lock."
         },
         {
          "name": "Man-Thing",
@@ -7375,7 +7397,9 @@
            "name": "Unblockable Specials",
            "effect": "The Defender's Special Attacks are Passively Unblockable. This ability is not affected by Ability Accuracy."
           }
-         ]
+         ],
+         "coreMechanics": "Your Basics do nothing and Specials get +400% Attack. He resists 99% Energy and energy hits heal him, so use Physical damage. Power Gain Buffs drain half your Power. Flare gives you +300% Attack but burns your Health over 60 seconds, so finish fast. His Specials are Unblockable.",
+         "weakness": "Physical-damage Special attackers with class advantage."
         }
        ],
        "keyNotes": "Easy path node rules — Slumber: The defender starts Stunned and Power Locked for 15 seconds. Flare: You deal 300% more damage but Degenerate over 60 seconds. Particle Protector: 85% chance for the defender to Glance your hits, ignoring Ability Accuracy reduction. Size Matters: Which of your hits cannot be Glanced depends on your size: Extra Large, all; Large, Specials, Intercepts and Heavies; Medium, Intercepts and Heavies; Small, Heavies only.",
@@ -7536,7 +7560,9 @@
          "countersSource": {
           "label": "MCOC Guide, Act 7.2 boss counters (2021)",
           "url": "https://www.mcoc-guide.com/act-7-2-all-bosses-counters/"
-         }
+         },
+         "coreMechanics": "He Purifies every Debuff and banks a Snack Charge. Every 30 seconds: under 10 charges he regenerates 25%, at 10 or more he Degenerates 10%. Feed him 10 or more Debuffs per window. Vary your combo enders to keep your Juke bonus, and expect his 5 card effects from the start.",
+         "weakness": "Fast, constant Debuff application."
         },
         {
          "name": "Void",
@@ -7572,7 +7598,9 @@
          "countersSource": {
           "label": "MCOC Guide, Act 7.2 boss counters (2021)",
           "url": "https://www.mcoc-guide.com/act-7-2-all-bosses-counters/"
-         }
+         },
+         "coreMechanics": "He cannot lose more than 1% Health per hit or blocked hit, so damage has to come from Debuffs and other sources. Knocking him down clears his Debuffs: it damages him only if more than 6 go, otherwise you take the hit, so avoid Heavies below that. Intimidating Presence keeps Debuffing you, and Ability Accuracy cannot be reduced.",
+         "weakness": "6 or more Bleeds or other damage over time, without knockdowns."
         },
         {
          "name": "Dragon Man",
@@ -7610,7 +7638,9 @@
            "name": "Extend",
            "effect": "The Defender's Buffs and Debuffs inflicted last 150% longer."
           }
-         ]
+         ],
+         "coreMechanics": "A permanent Stun shield means a Stun attempt stuns you instead. Poison or Incinerate on him drops it for 8 seconds and gives you +40% Attack. Debuffs he is immune to (Bleed, Poison) give him 33% of a bar, so use Incinerate. His Buffs and Debuffs last 150% longer.",
+         "weakness": "Incinerate."
         }
        ],
        "keyNotes": "Easy path node rules — Rage: Damage per hit is capped at 2.5% of the defender's health. Hitting the cap gives a permanent 50% Fury; five make the defender Unblockable. Powershield: Basic attacks deal no damage; Specials deal 400% more. Hurt Locker: Using the same Special twice in a row plants a 5-second Delayed Blast. Land a Heavy to remove it. Poison Vulnerability: Poisoned defenders take 200% more damage. Tip: Nullifiers and power-gain champions with big Specials do well here, as do Poison attackers.",
@@ -7974,7 +8004,9 @@
            "url": "https://www.youtube.com/watch?v=pLq-Duczhjc"
           }
          ],
-         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+         "coreMechanics": "Armor Up makes him Unblockable with +65% Attack, his Armor Ups last far longer, and he sheds one to negate a Critical hit. His Ability Accuracy is tripled and Nullify is nearly useless (-95%). You drain Power constantly, and Paradox builds toward a burst of damage. Bleed and Poison do nothing.",
+         "weakness": "Armor Break and non-crit damage."
         },
         {
          "name": "Red Goblin",
@@ -8009,7 +8041,9 @@
            "name": "Time to Strike",
            "effect": "Whenever the Defender would gain Power or Health while under the effects of a Heal Block or Power Lock, they are instead inflicted with a non-stacking Passive Degen dealing 100% of the Attackers Attack over 3 seconds."
           }
-         ]
+         ],
+         "coreMechanics": "Every Debuff you have applied to him builds permanent Fury over time, and removing that Fury gives him Power, so keep Debuffs to a minimum. Specials add Burnout until he Power Locks at 10. Heal Block or Power Lock turns his Power and Health gains into Degeneration. Incinerate and Power Burn immune.",
+         "weakness": "Debuff-light damage, or Heal Block with power control."
         },
         {
          "name": "Taskmaster",
@@ -8054,7 +8088,9 @@
            "url": "https://www.youtube.com/watch?v=pLq-Duczhjc"
           }
          ],
-         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+         "coreMechanics": "All his hits are crits that go through Block until you Dodge or Intercept him, which switches that off for 10 seconds. You cannot Evade or Auto-Block and his attacks ignore Armor. Only your crits damage him, his Specials are Unblockable, and every Debuff you place weakens the next.",
+         "weakness": "Crit-reliant attackers that intercept often."
         }
        ],
        "keyNotes": "Easy path node rules — Special Delivery: You start with 15 charges, losing one per basic hit and resetting on a Special. Run out and you take heavy Degeneration. Matador: You gain power only when the defender fires a Special (one bar each time). Special 1 Bias: The defender favours Special 1. Power Shield: Your basic attacks deal no damage but still build power; Specials deal 400% more. Hurt Locker: Using the same Special twice in a row plants a 5-second Delayed Blast. Land a Heavy to remove it, or lose 50% health. Tip: For the boss, any power-control champion works.",
@@ -8211,7 +8247,9 @@
            "url": "https://www.youtube.com/watch?v=e5Rrky-n0j0"
           }
          ],
-         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+         "coreMechanics": "3 or more Debuffs on you make him Unblockable until they are all gone, and Purifying one does the same for 7 seconds. His Specials Heal Block and Armor Break you for 15 seconds. After a knockdown, do not let him touch you or your Block for 4 seconds or he gains big Power. Power drain is 90% weaker. Bleed and Incinerate immune.",
+         "weakness": "Fate Seal, and attackers that stay Debuff free."
         },
         {
          "name": "Hulk (Immortal)",
@@ -8259,7 +8297,9 @@
            "name": "Defender Bias (Aggressive)",
            "effect": "The Defender is more likely to use Heavy Attacks and Dash Attacks."
           }
-         ]
+         ],
+         "coreMechanics": "60% Protection lasts until you land a Heavy, which also gives you Cruelty for 12 seconds; when it returns it Purifies him. 99% Energy Resistance and energy hits heal him. Every 5 hits gives you a reflection charge he spends to survive a knockout, so Intercept or open with Heavy to strip them. Poison immune.",
+         "weakness": "Physical damage with easy Heavy openings."
         },
         {
          "name": "Old Man Logan",
@@ -8296,7 +8336,9 @@
            "url": "https://www.youtube.com/watch?v=GVW6xqIDo5g"
           }
          ],
-         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+         "coreMechanics": "5 Lazarus charges heal him 20% each instead of a KO; every 20 Combo hits removes one, and losing your Combo gives one back. Every 10 hits also Falters you. Do not Nullify him (60% bar each), do not Heal reverse, and each block you make shrinks your Block Proficiency.",
+         "weakness": "Long, unbroken Combos without Nullify."
         }
        ],
        "keyNotes": "Easy path node rules — Buffed Up: The defender takes no damage unless you have at least 3 Buffs (they can be the same type). Prey on the Feeble 2: When your Buffs are nullified, expire or fail, the defender gains +70% Special damage until its next Special. Shake and Bake: Every 10 seconds you gain a Concussion (-20% Ability Accuracy, max 5). Knocking the defender down clears them. Impatience: A Cosmic attacker's failed Buff always becomes a 7-second Fury (+80% Attack).",
@@ -8443,7 +8485,9 @@
            "url": "https://www.youtube.com/watch?v=rsQyD2mYrrw"
           }
          ],
-         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+         "coreMechanics": "He builds Fury every 2 seconds you leave him alone, so keep hitting. Never repeat the same Basic attack or he Evades it. Non-damaging Debuffs, parry Stun included, make him Unblockable for 8 seconds. You cannot Evade or Auto-Block and his attacks ignore Armor. Heavies hit 500% harder both ways.",
+         "weakness": "Attackers that do not rely on Stun or evade."
         },
         {
          "name": "Spider-Ham",
@@ -8488,7 +8532,9 @@
            "url": "https://www.youtube.com/watch?v=-kmm6ijGT-k"
           }
          ],
-         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+         "coreMechanics": "Every bar you fill inflicts a Power Sting on you. 3 or more Debuffs on you give him Fury until all are gone, and Purifying gives him Fury too. He Auto-Blocks and Evades more and gains Power from it. His Bleed and Poison immunity swaps every 10 seconds.",
+         "weakness": "Attackers that stay Debuff free and fire Specials early."
         },
         {
          "name": "Spider-Man (Stealth Suit)",
@@ -8531,7 +8577,9 @@
            "name": "True Focus",
            "effect": "Defender’s attacks ignore Evade and Miss."
           }
-         ]
+         ],
+         "coreMechanics": "His attacks ignore your Evade and Miss. A knockdown gives him an Evade charge and Cruelty that crits through Block for 10 seconds, so avoid Heavy enders unless you can follow up. He Purifies most Debuffs within 0.35 seconds. Intercept for +200% Attack.",
+         "weakness": "Intercepts and damage that does not need Debuffs."
         }
        ],
        "keyNotes": "Easy path node rules — Acclimation: Every 5 combo hits a Mutant attacker Purifies Bleed, Incinerate and Coldsnap, gaining 10% of a power bar per Debuff. Triple Threat: Basic hits on the defender can give you Bleed, Incinerate or Coldsnap (50% chance); potency falls as your combo climbs. Use It or Lose It 2: After filling a power bar you have 8 seconds to use a Special or lose 20% power. Power Shield: Your basic attacks deal no damage but still build power; Specials deal 400% more. Enhanced Power Drain: Power Burn, Drain and Steal are 50% stronger.",
@@ -8689,7 +8737,9 @@
            "name": "Ability Power Rate Alteration Immune",
            "effect": "The Defender is immune to effects that alter Ability Power Rate, including Petrify."
           }
-         ]
+         ],
+         "coreMechanics": "60% Protection lasts until you knock him down; when it returns it Purifies him. Above 1, 2 and 3 bars he gains Fury, Precision and Cruelty, and Petrify and similar Power Rate effects do nothing. After each Special he is Stun immune for 8 seconds or more. Keep his Power low by baiting Specials.",
+         "weakness": "Heavy or knockdown attackers that are not Buff reliant."
         },
         {
          "name": "Doctor Strange",
@@ -8730,7 +8780,9 @@
            "url": "https://www.youtube.com/watch?v=8UGGjhNeHOE"
           }
          ],
-         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+         "coreMechanics": "Each Armor Up makes him reflect 20% of your damage, and he gains another after every Special. His Special 1 and 2 hit harder with that Armor. Your controls reverse during his Specials. Your Buffs expiring or being Nullified give him 5% Power. Energy damage is weak into him; Physical is strong.",
+         "weakness": "Armor Break with Physical damage."
         },
         {
          "name": "Sorcerer Supreme",
@@ -8775,7 +8827,9 @@
            "url": "https://www.youtube.com/watch?v=jgnTpLCwu14"
           }
          ],
-         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+         "coreMechanics": "3 or more Debuffs on you make Sorcerer Supreme Unblockable until they are gone, and staying close stacks Stagger on you. Holding any Buff feeds 18% Power per second. Specials are Unblockable and your lost Buffs give 5% Power. Physical damage hits much harder than Energy.",
+         "weakness": "Buff-free Physical attackers."
         }
        ],
        "keyNotes": "Easy path node rules — Redoubled Determination 3: Each Debuff gives the defender +65% Attack and +20% Combat Power Rate; Bleed, Poison and Armor Break count twice. Right Back at It 2: Knocking the defender down with a Heavy or Special gives it 6 seconds of Debuff Immunity. Live Wire: Both fighters' strikes have a 20% chance to Shock. Shock Vulnerability: Your attacks get +200% Attack against a Shocked defender. Thunderstruck: Shock deals 25% more, and other damage to the defender is cut by 90%. Tip: For the boss, bring a champion with no Buffs, or one immune to Stagger and Nullify.",
@@ -8924,7 +8978,9 @@
            "url": "https://www.youtube.com/watch?v=xsMvj9srPsE"
           }
          ],
-         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+         "coreMechanics": "Unstoppable makes her Stun immune and she gains it every 10 seconds; each Prowess you hold shortens it. Having Fury and Precision at once merges them into a Prowess, which helps. A knockdown gives her an Evade charge, and she Purifies most Debuffs almost at once.",
+         "weakness": "Prowess-building attackers that do not rely on Stun or Debuffs."
         },
         {
          "name": "Warlock",
@@ -8969,7 +9025,9 @@
            "url": "https://www.youtube.com/watch?v=3nMcUb0lfl8"
           }
          ],
-         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+         "coreMechanics": "60% Protection lasts until a Heavy lands. Holding more than a third of your Power doubles his Power rate, and above 75% he drains you to zero. A second Special within 15 seconds costs half your Health. Only Special 2 gets bonus damage, and every block shrinks your Block Proficiency. Bleed, Poison and Coldsnap immune.",
+         "weakness": "Single big Special 2s spaced more than 15 seconds apart."
         },
         {
          "name": "Cable",
@@ -9015,7 +9073,9 @@
            "name": "Defender Bias (Aggressive)",
            "effect": "The Defender is more likely to use Heavy Attacks and Dash Attacks."
           }
-         ]
+         ],
+         "coreMechanics": "Regeneration Buffs make him Unblockable with +65% Attack, so Heal Block him. Basic hits charge refunds on his Special costs, but your Special consumes them as damage to him. He gains 20% Power every 15 seconds and has tripled Ability Accuracy.",
+         "weakness": "Heal Block and power control."
         }
        ],
        "keyNotes": "Easy path node rules — Technical Suppression: A Tech attacker's Special applies 8 seconds of Heal Block, or gives a Fury for that Special if already Heal Blocked. Grudge: While the defender is Heal Blocked or Power Locked you gain +100% Combat Power Rate; when either ends it is Debuff Immune for 5 seconds. Picture of Health: The defender is immune to Regeneration Rate changes. Aggression: Regeneration: The defender stacks Regeneration every 2 seconds; hitting it removes a stack.",
@@ -9403,7 +9463,9 @@
            "name": "Blood in the Water - 1",
            "effect": "While the Attacker is suffering from a Debuff, the Defender gains a Passive Fury granting +100% Attack Rating lasting until all Debuffs on the Attacker expire."
           }
-         ]
+         ],
+         "coreMechanics": "Keep a Shock on her: without one she takes 90% less damage, and with it your Attack is +200%. Any Debuff on you gives her +100% Fury until it expires. Tech champions cannot have Ability Accuracy changed, and Tech power control applies Shock here. Bleed and Poison immune.",
+         "weakness": "Shock dealers, or Tech attackers that drain Power."
         },
         {
          "name": "Darkhawk",
@@ -9452,7 +9514,9 @@
            "url": "https://www.youtube.com/watch?v=PAamsNnXJwA"
           }
          ],
-         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+         "coreMechanics": "He takes 90% less damage except during your Specials while you have a Prowess; holding Fury and then gaining Precision converts both into one. Every Well-Timed Block gives you Fury, which sets that up. Armor Break, Bleed and Poison immune.",
+         "weakness": "Prowess from a kit, or reliable Fury and Precision."
         },
         {
          "name": "Ultron",
@@ -9497,7 +9561,9 @@
            "url": "https://www.youtube.com/watch?v=pc2d_DGSzwY"
           }
          ],
-         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+         "coreMechanics": "90% Protection until knocked down, then a 15-second window: save your damage for it. He cycles Fury, Armor Up and Power Gain, activating one on each knockdown; 3 of a kind clears them all and damages him hard. Nullify gives him a full bar. He Auto-Blocks and Evades more. Bleed and Poison immune.",
+         "weakness": "Knockdown-and-burst attackers without Nullify."
         }
        ],
        "keyNotes": "Easy path node rules — Burnout: Each defender Special adds +10% Special damage; at 10 charges they are spent and it is Power Locked for 10 seconds. Using Dexterity against its Specials adds an extra charge. Time to Strike: If the defender would gain power or health while Heal Blocked or Power Locked, it takes Degeneration instead. Kinetic Transference 3: Your blocked hits give the defender 10% power, doubled if they dealt no damage. Tip: Damage-over-time, Power Control, Heal Block and Nullify champions are the ones to bring.",
@@ -9642,7 +9708,9 @@
            "url": "https://www.youtube.com/watch?v=uh2vYAdux-I"
           }
          ],
-         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+         "coreMechanics": "After each Special he gains a huge Fury (+1000%) once the attack ends: each Debuff on him at activation cuts 4 seconds off it, and when it expires he takes 200% of your Attack. Stack Debuffs before he fires. He is immune to Bleed and to Power control, and healing cannot be reversed.",
+         "weakness": "Several non-Bleed Debuffs, and patience through the Fury."
         },
         {
          "name": "Crossbones",
@@ -9685,7 +9753,9 @@
            "name": "From My Cold Dead Hands",
            "effect": "Each Buff Nullified, Staggered, or Fatesealed off the Defender inflicts burst of 200% Direct Damage to the Attacker. Armor Break Debuffs Nullify Armor Up Buffs."
           }
-         ]
+         ],
+         "coreMechanics": "Every 15 seconds he swaps: in Charge-Up, hitting his Block Shocks you; in Overcharge, everything he does is Unblockable. Nullifying or Staggering his Buffs bursts you, hits on him stack Armor Break on you, and both sides apply Shock at random. Intercept for +200% Attack.",
+         "weakness": "Shock immunity and intercept players who skip Nullify."
         },
         {
          "name": "Yellowjacket",
@@ -9722,7 +9792,9 @@
            "url": "https://www.youtube.com/watch?v=kDF4clecdgo"
           }
          ],
-         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+         "coreMechanics": "Each hit on him cuts the next hit's damage by 5% until you land a Heavy, so weave Heavies in. Every 20 seconds you are Stunned for 3 unless you are mid-Special. Losing your Combo while you hold Cruelty bursts you. He builds Power twice as fast.",
+         "weakness": "Frequent Heavy attackers that time Specials to the stun timer."
         }
        ],
        "keyNotes": "Easy path node rules — Arcane Zeal: A Mystic attacker filling a power bar gains +80% Special damage for 15 seconds; Nullifying a defender Buff makes these permanent (max 5). Turtling: If you land nothing for 6 seconds the defender gains Armor Up (max 3). Power Shield 2.0: The defender takes 90% less damage except from Specials, which gain +200% Attack per power bar spent. Static Defence 3: Hitting a defender with Armor Up has a 15% chance to Shock you. Armor Break Immunity: The defender cannot be Armor Broken. Tip: With the Magneto (White) and Odin pre-fight, the guide says any champion can take the boss.",
@@ -9879,7 +9951,9 @@
            "url": "https://www.youtube.com/watch?v=POqB4kyjWBw"
           }
          ],
-         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+         "coreMechanics": "Every 30 seconds all Buffs are Nullified; whoever lost more gets Fury and Unblockable for 10 seconds, so hold few Buffs. Leave him alone and he stacks Armor Up, so keep hitting. At 2 bars he stacks Prowess, and he gains Power every 15 seconds. Bleed and Power Drain immune.",
+         "weakness": "Low-Buff attackers with steady pressure."
         },
         {
          "name": "Mangog",
@@ -9928,7 +10002,9 @@
            "name": "Steady Perseverance - 1",
            "effect": "When the Defender activates a Special Attack, they gain a Stun Immunity Buff for 4 second(s) plus 2 second(s) for each of the Defender’s unique Buffs. This Buff is paused during the Defender’s Special Attacks."
           }
-         ]
+         ],
+         "coreMechanics": "He goes Unstoppable every 12 seconds if you are close (or you do if you are far), with longer, stronger Unstoppable Buffs. Specials make him Stun immune for a few seconds, staying close stacks Stagger on you, and your own Unstoppable lasts twice as long with Fury. Bleed and Armor Break immune.",
+         "weakness": "Slow to stop Unstoppable."
         },
         {
          "name": "Purgatory",
@@ -9961,7 +10037,9 @@
            "url": "https://www.youtube.com/watch?v=GmEfpIEqkDI"
           }
          ],
-         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+         "coreMechanics": "She takes 90% less damage except during her Specials, then takes 350% of what you dealt in that window as a burst. Bait Specials and hit hard inside them. Each Combo hit feeds her Power; your Special 3 resets your Combo. Shock and Incinerate immune.",
+         "weakness": "Damage that lands during her Specials."
         }
        ],
        "keyNotes": "Easy path node rules — Cosmic Fracture: A Cosmic attacker's Light hits can Armor Break (50%, or 100% on a Critical). Ionized Armor 2: After each Special the defender gains a lasting +10% Armor Up. Divine Barrier 3: Against Mystic attackers the defender is periodically immune to Nullify, Fateseal and Stagger for 10 seconds. Tactical Recycling: Knockdown turns the defender's Armor Breaks into Armor Up; at 6 it spends them to hit you with Direct damage. Powerful: The defender ignores all Power manipulation.",
@@ -10122,7 +10200,9 @@
            "name": "Bubble Shield - 3",
            "effect": "Each time the Attacker Blocks an attack, they are inflicted with an indefinite Bubble Shield Passive, reducing their Block Proficiency by 6%. Every 10 stacks makes the Defender's next attack Passively Unblockable."
           }
-         ]
+         ],
+         "coreMechanics": "Every 15 seconds Mojo swaps between aggressive Fury and defensive Armor Up. Each Well-Timed Block gives you Fury, but every block shrinks your Block Proficiency. Your Degeneration shrinks as your Power bars empty, and a knockdown moves it onto Mojo for heavy damage. Paradox is building.",
+         "weakness": "Attackers that hit hard after parrying."
         },
         {
          "name": "Annihilus",
@@ -10159,7 +10239,9 @@
            "url": "https://www.youtube.com/watch?v=noIUHu3c870"
           }
          ],
-         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+         "coreMechanics": "Your dashing drives the Odometer: up to 100 it reduces damage, above 100 Annihilus turns Unblockable while you gain Fury, and a knockdown from a Special resets it. Parries give you big Fury. Every 5 Combo hits grants a Steadfast to block an Unblockable. Unstoppable Buffs last longer and make Annihilus more aggressive.",
+         "weakness": "Parry-and-punish attackers."
         },
         {
          "name": "Super-Skrull",
@@ -10200,7 +10282,9 @@
            "url": "https://www.youtube.com/watch?v=v3yA1wSNdkI"
           }
          ],
-         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+         "coreMechanics": "Stunning Super-Skrull removes the Stun and grants an Evade charge; dexing a Basic attack strips the charges and Stuns for longer. Your Attack is +200% during that Stun. Each bar adds Fury, then Precision, then Cruelty, and Specials bring Stun immunity. Shock and Incinerate immune.",
+         "weakness": "Skilled dexers."
         }
        ],
        "keyNotes": "Node rules on Route 2 in the full map — Recharge: Blocking builds power for both sides (15% a second for the defender, 10% for you) and normal combat power gain is off. Power Shield: Your basic attacks deal no damage but still build power; Specials deal 400% more. Spite: While you have Buffs the defender gains 18% power a second. Special 2 Bias: The defender is more likely to use Special 2. Enhanced Parry: A successful Parry gives you half a bar of power over 5 seconds.",
@@ -10265,7 +10349,9 @@
            "url": "https://www.youtube.com/watch?v=JC9DxYazQXY"
           }
          ],
-         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+         "coreMechanics": "One Basic type (Light, Medium or Heavy) gets +100% Attack and the other two do nothing; it changes on every Special. Striking or blocking can Incinerate you unless there is a Bleed on the champion, which also heals Mister Negative off Incinerate. Specials Heal Block and Armor Break you. Immune to Nullify and Stagger.",
+         "weakness": "Bleed with flexible Basic attacks, or Incinerate immunity."
         },
         {
          "name": "Killmonger",
@@ -10333,7 +10419,9 @@
            "name": "Redoubled Determination - 3",
            "effect": "For each Debuff, Defender gains +65% Attack and +20% Combat Power Rate. Bleed, Poison and Armor Break Debuffs count twice for this effect."
           }
-         ]
+         ],
+         "coreMechanics": "Your Basics do nothing and Specials get +400% Attack. He gains up to +200% Attack with your Power bar, and each of his Specials speeds his Power up. Parry to Armor Break him. Knockdowns let him crit through Block, and each Debuff raises his Attack and Power rate.",
+         "weakness": "Big Specials with few Debuffs; Bleed immunity stops his Special 3."
         },
         {
          "name": "Namor",
@@ -10370,7 +10458,9 @@
            "url": "https://www.youtube.com/watch?v=JSFBlJ-eOzk"
           }
          ],
-         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+         "coreMechanics": "Every 20 seconds you Degenerate unless you are mid Special 1 or 2, which gives you Fury instead; watch that his Specials do not overlap the timer. Leaving striking range gives him Power, and striking or blocking can Bleed or Poison you. He is very aggressive.",
+         "weakness": "Robots, and power drain to strip his Outrage."
         }
        ],
        "keyNotes": "Easy path node rules — Superiority: Even Footing: Matching the defender's class gives you Superiority. Entry Fee: Each Debuff on the defender can be Purified; each of your Buffs cuts that chance by 30%. Head Rush: Every 12th Debuff the defender Purifies Stuns (every 6th with Superiority). Stun Vulnerability: Your attacks get +200% Attack against a Stunned defender. From My Cold Dead Hands: Removing a defender Buff deals a burst of Direct damage to you. Tip: Cosmic and Tech champions are the suggested classes; Odin pairs well with the Heimdall synergy.",
