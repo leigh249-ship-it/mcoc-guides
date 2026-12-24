@@ -19,7 +19,9 @@
     "Special 3: Poison, Bleed and a 5 second Stun, all at 100%"
   ],
   "awakening": {
-    "summary": "Increased Toxicity: each Neurotoxin Passive reduces the opponent's Ability Accuracy and prevents them gaining Health."
+    "summary": "Increased Toxicity: each Neurotoxin Passive reduces the opponent's Ability Accuracy and prevents them gaining Health.",
+    "needed": "Nice to Have",
+    "sigLevel": "Each Neurotoxin also cuts Ability Accuracy and blocks Health gain; raise it for control."
   },
   "rotations": {
     "short": "Land Heavy Attacks and Critical Hits to create Bleeds, and use Special 3 to apply Poison and Bleed together with a 5 second Stun.",
@@ -28,5 +30,8 @@
   "defenseTips": "Poison and Bleed Immune champions disrupt the Neurotoxin loop. His Poison and Bleed are Debuffs, so champions that Purify them blunt him.",
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Mutant Agenda - Level 3 (Phoenix, Beast) — Mutant Champions: Special Attack hits gain +12% Attack Rating. | Mutant Agenda - Level 3 (Iceman, Colossus) — Mutant Champions: Special Attack hits gain +12% Attack Rating. | Romance - Level 3 (Psylocke) — All Champions: +5% Combat Power Rate. | Teammates - Level 3 (Ghost Rider, Black Widow) — All Champions: +5% Perfect Block Chance. || Incoming: Bringer of Death IV (Apocalypse) — Archangel: Each hit of a Heavy Attack into a Stunned Opponent has a 10% chance to pause all Neurotoxins for 3 second(s). If this champion is a Horseman of Apocalypse: Neurotoxin stun duration is increased by 30%. Unique Synergy: Does not stack with duplicate synergies. | Teammates - Level 3 (Deadpool (X-Force)) — All Champions: +5% Perfect Block Chance. | Horrible Cursed Night (Dracula) — Archangel: +200 Critical Rating. Dracula: Gain the bonuses of other present Synergy Champions. Unique Synergy: Does not stack with duplicate synergies. | Pyramid X (Jabari Panther) — Synergy Champions: Gain a Precision Buff during Special Attacks for each Damage over Time Debuff and Stagger Passive on the Opponent, each increasing Critical Rating by +375. Unique Synergy: Does not stack with duplicate synergies. | My Hellfire Club (Magneto) — Magneto: Personal Armor Break and Bleed Debuffs gain +20% Duration. Solo Synergy. | Gateway (Professor X) — All Mutants and X-Men except Professor X: Gain 6% of a bar of Power every 10 second(s) for each Cerebro Charge. Max 24%. Archangel: +30% Bleed Potency. Unique Synergy: Does not stack with duplicate synergies. | Romance - Level 3 (Psylocke) — All Champions: +5% Combat Power Rate. | Bluetiful People (Sorcerer Supreme) — All Champions: +400 Block Penetration.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Archangel"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Archangel",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity and no sustain of his own to pay for Double Edge or Liquid Courage.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-archangel/"
 }

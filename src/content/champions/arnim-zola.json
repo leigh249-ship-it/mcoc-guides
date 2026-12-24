@@ -20,9 +20,20 @@
     "Special 3 (I've Got a Shiny New Body): Gains 20s Self-Repair Passive healing 100% missing Health (lost if Stunned); duration triples per prior use in Quest up to 3x (20s -> 60s -> 180s -> 540s; Armor Break duration also triples)."
   ],
   "awakening": {
-    "summary": "Grasp of Hydra (Always Active): Gains #Psychic Shielding tag during fights; striking a Sleeping Opponent grants Unblockable Passive for 3–12s (3–10s on 2–4★); when Zola's Specials remove his Disintegration Debuffs, each deals a final burst of X Direct Damage (2★ 8.55-13.68 / 3★ 22.7-36.32 / 4★ 56.85-90.96 / 5★ 113.95-227.9 / 6★ 194.4-388.8 / 7★ 493.75-987.5)."
+    "summary": "Grasp of Hydra (Always Active): Gains #Psychic Shielding tag during fights; striking a Sleeping Opponent grants Unblockable Passive for 3–12s (3–10s on 2–4★); when Zola's Specials remove his Disintegration Debuffs, each deals a final burst of X Direct Damage (2★ 8.55-13.68 / 3★ 22.7-36.32 / 4★ 56.85-90.96 / 5★ 113.95-227.9 / 6★ 194.4-388.8 / 7★ 493.75-987.5).",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Psychic Shielding, Unblockable hits into Sleep and a final burst when Specials remove Disintegrations."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Two More Shall Take Its Place (Red Skull, Punisher 2099, Crossbones, Taskmaster, Captain America) — #Hydra Champions: Start each fight with an indefinite +10% Lying In Hate Passive. Captain America: While in a fight, Captain America counts as #Hydra and a #Villain instead of a #Hero. Unique Synergy: Does not stack with duplicate synergies. | Zema & Zolo (Baron Zemo) — Arnim Zola: When an Opponent is Immune to a Stun effect, gain 10 ESP Charges. Baron Zemo: If Zemo runs out of Cleanses during an Opponent’s Special Attack, his Root is inflicted once the Special Attack ends. Unique Synergy: Does not stack with duplicate synergies. | Super Specimen (Captain America (Infinity War)) — Arnim Zola: Start each fight with an indefinite +500 Armor Up Buff. Captain America (Infinity War): Signature Ability Debuffs have a 100% chance to be inflicted an additional time, reduced by -25% flat for each instance of this Debuff already present. Unique Synergy: Does not stack with duplicate synergies. | Glued to the Tube (Mojo) — Arnim Zola: The first time in each fight Zola is struck by a Heavy Attack, he gains a Brace Buff until the end of the attack. Mojo: For every million Followers, Passively Regenerate 10% of damage taken from Blocked hits. Max: 50%. Unique Synergy: Does not stack with duplicate synergies. | Geneticists (Mister Sinister) — Arnim Zola: Personal Disintegration Debuffs deal 20% more damage. Mister Sinister: Personal Degeneration Debuffs deal 20% less damage but gain 50% increased duration. Unique Synergy: Does not stack with duplicate synergies. || Incoming: Hydra Rebel (Spider-Woman (Jessica Drew)) — Spider-Woman (Jessica Drew): Against Mystic Champions, gaining a Buff inflicts a 50% Concussion Passive for 0.5 seconds which cannot affect Nodes. While in a fight, count as #Hydra and a #Villain instead of a #Hero. Arnim Zola: The final hit of Special Attack 1 inflicts a Root Debuff for 3 seconds. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Arnim_Zola"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Arnim_Zola",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Bleed and Poison immune, so Double Edge and Liquid Courage are free.",
+  "rotations": {
+    "short": "Chain Heavy Attacks to build Disintegration; SP2 adds more.",
+    "long": "Pin the Opponent at the wall and keep chaining Heavies, then use a Special to consume the Disintegrations. SP3 fully repairs him if you avoid being Stunned."
+  },
+  "defenseTips": "Use a champion who can Parry non-contact attacks, or Heavy him to play around Sleep. No single hit source short of an SP3 takes more than 10% of his Max Health.",
+  "bestRelic": "Green Goblin (mainly for the Striker, to pin the Opponent at the wall)",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-arnim-zola/"
 }

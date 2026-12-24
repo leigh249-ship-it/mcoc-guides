@@ -23,9 +23,20 @@
     "Special 3 (Beta Ray Bill's Wrath): Gains 20s 100% Resonance Buff (paused during Special Attack)."
   ],
   "awakening": {
-    "summary": "Champion of Korbin (Passive): Personal burst damage potency increased by 9.2–40% (5–170% on 2–4★); Call of Thunder Unstoppable cooldown reduced by 2.08–10s (1–8.5s on 2–4★); while personal Unstoppable Buff is active, damage taken (excl. SP3) is reduced by 20.81–100% (10–85% on 2–4★)."
+    "summary": "Champion of Korbin (Passive): Personal burst damage potency increased by 9.2–40% (5–170% on 2–4★); Call of Thunder Unstoppable cooldown reduced by 2.08–10s (1–8.5s on 2–4★); while personal Unstoppable Buff is active, damage taken (excl. SP3) is reduced by 20.81–100% (10–85% on 2–4★).",
+    "needed": "Nice to Have",
+    "sigLevel": "Boosts burst damage, shortens the Unstoppable cooldown and cuts damage taken while Unstoppable."
   },
   "notableSynergies": [],
   "synergyBonuses": "Cage Fighters (Hulk (Ragnarok): when Rooted, passively gain up to nearest Power Bar over 1.5s); Thors (Thor (Ragnarok), Thor (Jane Foster): Bill SP1 final hit 33% 3s Stun; Thor Ragnarok starts with 10s Thunder God's Wrath; Jane Foster Basics 10% Shock 4s); Galactic Breakout (Moondragon, Groot, Captain Marvel: Bill Special final hit Pulverizes 3 Armor Ups for 100% Direct Damage each; Moondragon 2x Mind Blasts punishing Specials; Groot +25% Fury/Cruelty duration; Captain Marvel 15% Basic chance for Energy Charge); Anthropomorphism (Rintrah, Spider-Ham, Howard the Duck: first Special costs 33% less Power); Teammates (Guardian, Sasquatch: +5% Perfect Block Chance). || Incoming: Why the Bong Face? (Doctor Bong) — Doctor Bong: Start with +1 Bong Buff, and Reverbs gain 25% increased potency. Beta Ray Bill: Bill’s Unstoppable Buff becomes an Unstoppabong Buff. It’s the exact same Buff except if Beta Ray Bill is struck while it’s active he gains a personal Fury Buff. Unique Synergy: Does not stack with duplicate synergies. | Flarking Annihilators (Gladiator) — Synergy Champions: When gaining a Bar of Power, gain a non-stacking 5% Fury Buff for 10 seconds. Each Synergy Champion increases this potency by +5% flat. Unique Synergy: Does not stack with duplicate synergies. | The Villain's Weakness (Vox) — Attacking and Defending Vox: While fighting against Synergy Champions, receive +10% damage from hits involving hammers. Other Synergy Champions: Attacks involving hammers have +10% Attack Rating. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Beta_Ray_Bill"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Beta_Ray_Bill",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Bleed and Poison are half as strong on him, which eases Double Edge and Liquid Courage.",
+  "rotations": {
+    "short": "Charge a Heavy to gain Intensify and hold your Buffs, then start a combo with a Medium to speed up Shocks.",
+    "long": "Stack Shocks to 12, then use SP1 to burst them and SP2 to add more."
+  },
+  "defenseTips": "Shock immunity removes his main damage. Nullify or control his Buffs, without which he hits far weaker.",
+  "bestRelic": "Thor (+25% personal Buff potency)",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-beta-ray-bill/"
 }

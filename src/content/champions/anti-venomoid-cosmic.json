@@ -15,9 +15,18 @@
     "Special 2 (Energy Pulse): On activation, refresh 1 personal Armor Break Debuffs on the Opponent per Bar of Power spent. The final hit inflicts a 164 Corrosion Debuff for each Bar of Power spent, lasting 10 seconds. Strike the Opponent with a destructive pulse of energy."
   ],
   "awakening": {
-    "summary": "Anti-Symbiosis - Always Active: Increase the potency of the personal Armor Breaks Debuff by 5 - 33%."
+    "summary": "Anti-Symbiosis - Always Active: Increase the potency of the personal Armor Breaks Debuff by 5 - 33%.",
+    "needed": "Nice to Have",
+    "sigLevel": "boosts personal Armor Break potency by 5 to 33%"
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Cosmic Anti-Symbiote (Anti-Venomoid (Mutant), Anti-Venomoid (Mystic), Anti-Venomoid (Science), Anti-Venomoid (Skill), Anti-Venomoid (Tech)) — Synergy Champions: The Opponent's Armor Up potency is reduced by 5%. | Spawns (Anti-Venom) — All Anti-Venomoids: Start each fight with 1 Bar of Power. || Incoming: Mutant Anti-Symbiote (Anti-Venomoid (Mutant)) — Synergy Champions: Reduce the Opponent's Attack Rating during Light Attacks by 5%. | Mystic Anti-Symbiote (Anti-Venomoid (Mystic)) — Synergy Champions: The Opponent's Buff Ability Accuracy is reduced by 5%. | Science Anti-Symbiote (Anti-Venomoid (Science)) — Synergy Champions: The Opponent's Ability Accuracy during Special Attacks is reduced by 5%. | Skill Anti-Symbiote (Anti-Venomoid (Skill)) — Synergy Champions: The Opponent's non-Damaging Debuff Ability Accuracy is reduced by 5%. | Tech Anti-Symbiote (Anti-Venomoid (Tech)) — Synergy Champions: The Opponent's Prowess potency is reduced by 5%.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Anti-Venomoid_(Cosmic)"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Anti-Venomoid_(Cosmic)",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Poison immune, so Liquid Courage is free.",
+  "rotations": {
+    "short": "Stack Armor Breaks, then fire a Special to refresh one per bar spent.",
+    "long": "Keep Armor Breaks alive through Special refreshes; spending more bars refreshes more."
+  },
+  "defenseTips": "Armor Break immunity removes most of its damage setup."
 }

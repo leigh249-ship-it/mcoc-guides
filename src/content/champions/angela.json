@@ -8,7 +8,9 @@
     "#God",
     "#Size: S"
   ],
-  "immunities": ["Nullify resistance: each Buff on Angela lowers the opponent's Nullify Ability Accuracy"],
+  "immunities": [
+    "Nullify resistance: each Buff on Angela lowers the opponent's Nullify Ability Accuracy"
+  ],
   "utility": [
     "Can Parry Non-Contact attacks; gains an indefinite Resilience Charge for each 10% Max Health lost, converting 1 into a 10-second Regeneration Buff (X Health (2★ 106.1 / 3★ 278.9 / 4★ 691.75 / 5★ 1387 / 6★ 2366.7 / 7★ 6011.4)) when below Max Health without an active Regeneration Buff.",
     "Indefinite Huntress Buff changes with current Power: Armor Up below 1 Bar, Fury between 1 and 2 Bars, Precision between 2 and 3 Bars, and 60% Aptitude at 3 Bars; Critical Hits duplicate the active Huntress Buff for 15 seconds (max 1 duplicate per type), and Heavy Attacks gain +X Critical Rating (2★ 1700 / 3★ 1850 / 4★ 2000 / 5★ 2100 / 6★ 2250 / 7★ 2750).",
@@ -18,7 +20,9 @@
     "Special 3 (Martial Mastery) grants a 60% Aptitude Buff for 5 seconds (30 seconds if she already has an Aptitude Buff) and increases Attack Rating by +X (2★ 91 / 3★ 240.5 / 4★ 599.5 / 5★ 1196 / 6★ 2040.5 / 7★ 5182) for each Buff active on her during the attack."
   ],
   "awakening": {
-    "summary": "Battle Focus passively reduces the opponent's Nullify and Auto-Block Ability Accuracy (by tier) per Buff on Angela, and reduces Damaging Debuff Duration per Buff on Angela."
+    "summary": "Battle Focus passively reduces the opponent's Nullify and Auto-Block Ability Accuracy (by tier) per Buff on Angela, and reduces Damaging Debuff Duration per Buff on Angela.",
+    "needed": "Nice to Have",
+    "sigLevel": "each Buff on her cuts your Nullify and Auto-Block accuracy and Debuff duration by 10 to 35%"
   },
   "rotations": {
     "short": "Cross above 1 Bar of Power for the indefinite Fury Huntress Buff, land a Critical Hit to duplicate it, and launch Special 1 while a Fury Buff is already active to get the extended 20-second Fury and stack Armor Breaks.",
@@ -27,5 +31,7 @@
   "defenseTips": "Angela can Parry Non-Contact attacks, converts lost Health into Resilience Regeneration Buffs, and when awakened reduces Nullify, Auto-Block Ability Accuracy, and Damaging Debuff Duration per Buff. Per the wiki Weaknesses section, Fate Seal (e.g., The Hood) and Stagger (e.g., Juggernaut) bypass her Nullify-only Signature protection, and Buff-punishers like Ronan counter her heavy Buff stacking.",
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Friends - Level 3 (Rocket Raccoon, Star-Lord) — All Champions: +130 Armor Rating. | Friends - Level 3 (Gamora, Groot) — All Champions: +130 Armor Rating. | Family - Level 3 (Thor) — All Champions: +6% Health. | Family - Level 3 (Loki) — All Champions: +6% Health. || Incoming: Warriors of the Stars (Ægon) — Ægon, Angela: +25% Potency to Fury effects. Unique Synergy: Does not stack with duplicate synergies. | The Flight Of The Valkyries (Dani Moonstar) — Synergy Champions: Gain an indefinite 50% Pierce Buff while the Opponent is at or below 20% Health. Unique Synergy: Does not stack with duplicate synergies. | Every Time a Bong Rings, an Angel Gets Its Wings (Doctor Bong) — Doctor Bong: Start with +1 Bong Buff, and Reverbs gain 25% increased potency. Angela: Angela’s Armor Break Debuffs become Armor Bong Debuffs. They’re the exact same Debuffs except they’re paused by Angela’s Special Attacks until the Opponent is struck by a Basic Attack. Unique Synergy: Does not stack with duplicate synergies. | Huntresses of the Contest (Gamora) — Gamora: +20% Attack Rating if at least 30 seconds have passed during the fight. Angela: +15% Fury and Precision Buff Potency. All Synergy Champions: +5% Attack Rating. Unique Synergy: Does not stack with duplicate synergies. | Lost Daughters of Asgard (Heimdall) — All Champions except Heimdall: Once per fight Heimdall will intercede on your behalf, dash back and hold Block for 1.5 seconds to gain an infinite Duration Fury Buff increasing Attack by 15% of Base Attack. Unique Synergy: Does not stack with duplicate synergies. | Queen of Hel (Hela) — All Champions: Champions have a 100% chance to instantly regain 20% of their HP just before they're knocked out. Each living teammate reduces this chance by 20%. | Powerful Princesses (Karolina Dean) — Karolina Dean: Karolina’s Special 3 cannot be activated unless charging a Heavy Attack. Angela: Special Attacks inflict at least 4 Armor Breaks regardless of Buff quantity and personal Armor Breaks last 30% longer. Unique Synergy: Does not stack with duplicate synergies. | Romance - Level 3 (M.O.D.O.K.) — All Champions: +5% Combat Power Rate. | Enemies - Level 3 (Mangog) — All Champions: +155 Critical Rating. | Shared Knowledge - Astronomy (Mister Fantastic) — Cosmic and Skill Champions: Basic Hits pause one of each Buff on them for 0.2 second(s). Unique Synergy: Does not stack with duplicate synergies. | Warrior Queens (Morningstar) — Morningstar: Buffs last 20% longer. Angela: Buffs last 20% longer. Unique Synergy: Does not stack with duplicate synergies. | Pride - Level 3 (Northstar) — All Champions: +90 Armor Rating, Block Proficiency, Energy Resistance and Physical Resistance. | Odinsons & Odinsdottirs (Odin) — Angela: +5% Buff Potency for each fight the team has won. Unique Synergy: Does not stack with duplicate synergies. | Strike Force (Spider-Woman (Jessica Drew)) — Spider-Woman (Jessica Drew): Increase the potency of Fury effects by 20%. Angela: On the final hit of a Heavy Attack, gain a non-stacking 25% Aptitude Buff for 10 seconds. Unique Synergy: Does not stack with duplicate synergies. | Teammates - Level 3 (Wiccan) — All Champions: +5% Perfect Block Chance.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Angela"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Angela",
+  "suicideRating": "Neutral",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-angela/"
 }

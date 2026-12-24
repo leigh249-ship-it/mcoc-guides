@@ -21,9 +21,20 @@
     "Special 3 (Dark Angel): Costs 6% less Power, plus 6% less per Neural Arrow. Afterward, gains 6 Prowess Buffs and raises personal Prowess Buff limit to 10 until end of next Special Attack."
   ],
   "awakening": {
-    "summary": "Barbed Arrows - Passive: If a Neuroshock or Stun Debuff is removed early, X% chance (20-100% [2-4 Star] / 23.33-100% [5-7 Star]) to inflict 8s Neuroshock Passive dealing X Energy Damage (121.6 / 321.92 / 855.68 / 1714.56 / 2924.8 / 7428.48), ignoring Ability Accuracy Reduction. At <=10% Opponent Health, inflicts indefinite Marked Passive (-100% Immortality, Indestructible, and Regeneration Ability Accuracy)."
+    "summary": "Barbed Arrows - Passive: If a Neuroshock or Stun Debuff is removed early, X% chance (20-100% [2-4 Star] / 23.33-100% [5-7 Star]) to inflict 8s Neuroshock Passive dealing X Energy Damage (121.6 / 321.92 / 855.68 / 1714.56 / 2924.8 / 7428.48), ignoring Ability Accuracy Reduction. At <=10% Opponent Health, inflicts indefinite Marked Passive (-100% Immortality, Indestructible, and Regeneration Ability Accuracy).",
+    "needed": "Nice to Have",
+    "sigLevel": "Spreads Neuroshocks when they are removed early and Marks Opponents at low Health."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Like A Book (Phoenix, Professor X, Emma Frost, Psylocke) — Synergy Champions: Well-Timed Blocks grant a non-stacking 20% Energy Resistance Passive for 10 seconds. Unique Synergy: Does not stack with duplicate synergies. | The Illusionists (Mysterio, Wiccan, Viv Vision, Spider-Man (Supreme)) — Synergy Champions: Dodging an attack with the Dexterity Mastery grants a non-stacking 20% Physical Resistance Passive for 10 seconds. Unique Synergy: Does not stack with duplicate synergies. | Arch-Rivals (Hawkeye, Kate Bishop) — Synergy Champions: Projectile hits gain 25% Critical Damage Rating. Unique Synergy: Does not stack with duplicate synergies. | The Flight Of The Valkyries (Valkyrie, Angela, Hela) — Synergy Champions: Gain an indefinite 50% Pierce Buff while the Opponent is at or below 20% Health. Unique Synergy: Does not stack with duplicate synergies. | Teammates - Level 3 (Magik, Warlock, Sunspot) — All Champions: +5% Perfect Block Chance. || Incoming: Family - Level 3 (Chee'ilth) — All Champions: +6% Health. | First (Kushala) — Dani Moonstar: The first time each fight Dani would be struck, she gains a Combo Shield Passive for 5 seconds. Kushala: Blessings of Power reduce the Opponent’s Ability Power Rate by an additional -10% each. Unique Synergy: Does not stack with duplicate synergies. | In The Name Of The Moon (Moondragon) — Moondragon: When Psionic Transcendence ends, gain 5 Psionic Charges. Dani Moonstar: Deal 20% of Base Attack as a burst of Energy Damage each time the Opponent Misses. Unique Synergy: Does not stack with duplicate synergies. | Reshaped in the Stars (Star-Lord (Stellar-Forged)) — Synergy Champions: Once per fight, activating a Special Attack grants a Combo Shield Passive for 20 seconds. This will not activate while another Combo Shield is active. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Dani_Moonstar"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Dani_Moonstar",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No immunity or healing.",
+  "rotations": {
+    "short": "Dodge to farm Neural Arrows, then throw a Special.",
+    "long": "Bank up to 5 Arrows from Misses, Falter attackers with Illusion and finish with SP3 for more Prowess."
+  },
+  "defenseTips": "Control or lock her Power, or remove her Prowess, and avoid Missing.",
+  "bestRelic": "Storm (uses her Special 1 Unblockable and her Prowess)",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-dani-moonstar/"
 }

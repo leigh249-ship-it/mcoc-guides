@@ -25,9 +25,19 @@
     "Special 3 (Stay Down): Sometimes villains just don't listen. When that happens, Adam puts them at the bottom of a crater. Some assembly required. Gain a non-stacking Regeneration Passive, healing 6% of Max Health over 8 seconds. While in Stable Release, this Passive pauses for 0.5 seconds when the Opponent is struck. Inflict an indefinite 25% Overload Passive. Max stacks: 3."
   ],
   "awakening": {
-    "summary": "The Most Powerful Man in America - Always Active: Before taking non-hit Direct Damage from Champions, gain an Indestructible Passive for X seconds. Cooldown: 35 seconds. Cooldown is removed when Blue Marvel is Rooted. [Duration (sec) by tier (2★–7★): 2★: 2 - 5.87 | 3★: 2 - 5.87 | 4★: 2 - 5.87 | 5★: 1.5 - 8.04 | 6★: 1.5 - 8.04 | 7★: 1.5 - 8.04] Start each fight with a number of personal Cruelty Passives equal to X% of Persistent Antimatter, rounded down. [Persistent Antimatter % by tier (2★–7★): 2★: 10 - 18.07% | 3★: 10 - 18.07% | 4★: 10 - 18.07% | 5★: 10 - 25.02% | 6★: 10 - 25.02% | 7★: 10 - 25.02%] Adam’s Signature Ability also further enhances his cross-fight ramp, allowing him to retain more and more of his progress from previous fights."
+    "summary": "The Most Powerful Man in America - Always Active: Before taking non-hit Direct Damage from Champions, gain an Indestructible Passive for X seconds. Cooldown: 35 seconds. Cooldown is removed when Blue Marvel is Rooted. [Duration (sec) by tier (2★–7★): 2★: 2 - 5.87 | 3★: 2 - 5.87 | 4★: 2 - 5.87 | 5★: 1.5 - 8.04 | 6★: 1.5 - 8.04 | 7★: 1.5 - 8.04] Start each fight with a number of personal Cruelty Passives equal to X% of Persistent Antimatter, rounded down. [Persistent Antimatter % by tier (2★–7★): 2★: 10 - 18.07% | 3★: 10 - 18.07% | 4★: 10 - 18.07% | 5★: 10 - 25.02% | 6★: 10 - 25.02% | 7★: 10 - 25.02%] Adam’s Signature Ability also further enhances his cross-fight ramp, allowing him to retain more and more of his progress from previous fights.",
+    "needed": "Nice to Have",
+    "sigLevel": "Gives starting Cruelty and an Indestructible before non-hit Direct Damage from champions."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Alone Together (Photon) — Synergy Champions: During the Opponent’s Special Attacks, personal Overload and Regeneration effects expire and tick 50% more slowly, respectively. Unique Synergy: Does not stack with duplicate synergies. | For Those Who Come After (Luke Cage) — Blue Marvel: +1000 Block Proficiency. If Awakened, Blue Marvel’s Indestructible Passive can also trigger against a Special Attack 3. When it does, the cooldown is doubled. Luke Cage: While the Opponent is Sundered, Luke gains +1000 Physical Penetration. Unique Synergy: Does not stack with duplicate synergies. | Heralds of Life (Galan, Black Panther, Captain Marvel (Classic), America Chavez) — Galan: The Harvest lasts 50% longer, and the potency of Galan’s Regeneration Buff is increased by 50%. Other Synergy Champions: Once per fight when falling below 50% Health, gain a Regeneration Passive, healing 20% of missing Health over 10 seconds. Unique Synergy: Does not stack with duplicate synergies. | Stay in Your Zone (Annihilus, Human Torch, Shathra, Vision (Aarkus)) — Synergy Champions: When activating a Well-Timed Special, gain a +10% Fury Passive for the duration of the attack. Unique Synergy: Does not stack with duplicate synergies. | Romance - Level 3 (Photon) — All Champions: +5% Combat Power Rate.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Blue_Marvel"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Blue_Marvel",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Bleed immune, so Double Edge is free.",
+  "rotations": {
+    "short": "Inflict Overload with Heavy Attacks and tap Block on the last hit to refresh it.",
+    "long": "Ramp Antimatter to 60 with Debuffs and SP1 to reach Stable Release; SP3 helps in long fights, and some ramp carries over."
+  },
+  "defenseTips": "Keep your Power low and avoid non-Stun Debuffs on him to slow his Charges; do not rely on Bleed or Power Steal.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-blue-marvel/"
 }

@@ -19,10 +19,18 @@
     "Special 3 (Battlerealm Seraph): gain 10 Power Gain Buffs and regain Safeguard if inactive, plus stackable True Damage, Zeal and Instinct Buffs, 10% Energize, Rejuvenate and Aptitude Buffs, and +675 Armor Up and Precision Buffs, all for 12s."
   ],
   "awakening": {
-    "summary": "Contest of Champions: +300 Critical Rating for each of these tags on the Opponent: #Avengers, #Hydra, #Spider-Verse Heroes, #Sinister Six, #Symbiote, #X-Men, #Brotherhood of Mutants, #Fantastic Four, #Guardians of the Galaxy, #Defenders, #Robot. Persistent ISO-8 Shards beyond the cap inflict indefinite 10% Suppression Passives (max 8)."
+    "summary": "Contest of Champions: +300 Critical Rating for each of these tags on the Opponent: #Avengers, #Hydra, #Spider-Verse Heroes, #Sinister Six, #Symbiote, #X-Men, #Brotherhood of Mutants, #Fantastic Four, #Guardians of the Galaxy, #Defenders, #Robot. Persistent ISO-8 Shards beyond the cap inflict indefinite 10% Suppression Passives (max 8).",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Critical Rating against a long list of team #Tags on the Opponent."
   },
   "defenseTips": "She has a Fractured Power Bar and regenerates at every 20% of Health lost, which adds roughly 40% to her effective Health. Whiffs build her Power Gains, so don't let her swing at empty air for long, and expect Corrosion from her Special 2.",
   "bestRelic": "Heimdall or Superior Iron Man Relic",
   "synergyBonuses": "Stardust (Ægon) — Carina: enters the first fight of each Quest with 2 Persistent ISO-8 Shards. Ægon: Special 1 hits benefit from Passive True Accuracy, and each hit after the first inflicts a 25% Shock Debuff for 3s. Unique Synergy. | Spangles (Civil Warrior) — Carina: enters the first fight of each Quest with 1 Shard. Civil Warrior: personal Fury Buffs last 50% longer. Unique Synergy. | Sauvage (Guillotine) — Carina: enters the first fight of each Quest with 1 Shard. Guillotine: gain a 5% Vicious Passive for each Buff on the Opponent (max 5). Unique Synergy. | Rebirth (Sentinel, Mister Sinister, The Champion, Iron Man (Infinity War), Captain America (Infinity War)) — Synergy Champions: +5% Attack Rating for each unique Class on the team. Unique Synergy. | The Union (Gwenpool, Kang the Conqueror) — Carina: once per fight, if she has no Safeguard, Special 1 or 2 restores it. Gwenpool: 30s into the fight, the next Special Attack grants a +50% Fury Buff for 10s. Kang: Heavy Attacks grant a +10% Fury Passive for 10s (max 5), expiring in reverse during his Specials. Unique Synergy. | The Radiance (Black Widow, Hulk, Iron Man, Punisher) — All Champions: +100 Critical Rating, +75 Physical Resistance, +100 Armor Rating and +75 Critical Damage Rating. | Revelation (Wolverine (X-23), Thor (Jane Foster), Doctor Doom) — All Champions: +3% Health, +75 Energy Resistance and +3% Attack Rating.",
-  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-carina-tivan/"
+  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-carina-tivan/",
+  "suicideRating": "Friendly",
+  "suicideNotes": "She Regenerates each time she loses 20% of her Health.",
+  "rotations": {
+    "short": "Build Power Gains with SP1 and the first Light hit of a combo.",
+    "long": "Push Power Gains past the cap for Unblockables, then throw a Special with 10 or more for Myriad."
+  }
 }

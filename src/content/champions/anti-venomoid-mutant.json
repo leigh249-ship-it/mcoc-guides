@@ -15,9 +15,18 @@
     "Special 2 (Mutant Power): On activation, gain a non-stacking Reinforce Passive for 10 seconds per Bar of Power spent. On activation, refresh 3 personal Daunted Debuffs and 6 personal Daunted Passives on the Opponent per Bar of Power spent. The final hit deals a burst of 88 Energy Damage, plus an additional one per Bar of Power spent. Each burst then inflicts a Neuroshock Passive for 100% of the burst damage dealt over 8 seconds. Strike the Opponent with a wave of kinetic energy."
   ],
   "awakening": {
-    "summary": "Anti-Symbiosis - Always Active: Increase the potency of personal Neuroshocks by 5 - 33%."
+    "summary": "Anti-Symbiosis - Always Active: Increase the potency of personal Neuroshocks by 5 - 33%.",
+    "needed": "Nice to Have",
+    "sigLevel": "boosts personal Neuroshock potency by 5 to 33%"
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Mutant Anti-Symbiote (Anti-Venomoid (Cosmic), Anti-Venomoid (Mystic), Anti-Venomoid (Science), Anti-Venomoid (Skill), Anti-Venomoid (Tech)) — Synergy Champions: Reduce the Opponent's Attack Rating during Light Attacks by 5%. | Spawns (Anti-Venom) — All Anti-Venomoids: Start each fight with 1 Bar of Power. || Incoming: Cosmic Anti-Symbiote (Anti-Venomoid (Cosmic)) — Synergy Champions: The Opponent's Armor Up potency is reduced by 5%. | Mystic Anti-Symbiote (Anti-Venomoid (Mystic)) — Synergy Champions: The Opponent's Buff Ability Accuracy is reduced by 5%. | Science Anti-Symbiote (Anti-Venomoid (Science)) — Synergy Champions: The Opponent's Ability Accuracy during Special Attacks is reduced by 5%. | Skill Anti-Symbiote (Anti-Venomoid (Skill)) — Synergy Champions: The Opponent's non-Damaging Debuff Ability Accuracy is reduced by 5%. | Tech Anti-Symbiote (Anti-Venomoid (Tech)) — Synergy Champions: The Opponent's Prowess potency is reduced by 5%.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Anti-Venomoid_(Mutant)"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Anti-Venomoid_(Mutant)",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Poison immune, so Liquid Courage is free.",
+  "rotations": {
+    "short": "Fire a Special to refresh Neuroshocks and gain Reinforce.",
+    "long": "Spend more bars for longer Reinforce while keeping Neuroshocks refreshed."
+  },
+  "defenseTips": "Purify and immunity to its Debuffs cut it down."
 }

@@ -24,5 +24,7 @@
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Teammates - Level 3 (Isophyne, Adam Warlock, Hulkling, Wiccan) — All Champions: +5% Perfect Block Chance. | Enemies - Level 3 (Thanos, Thanos (Deathless), Solvarch, Imperiosa) — All Champions: +155 Critical Rating. | Reshaped in the Stars (Patriot, Dani Moonstar, Star-Lord) — Synergy Champions: Once per fight, activating a Special Attack grants a Combo Shield Passive for 20 seconds. This will not activate while another Combo Shield is active. Unique Synergy: Does not stack with duplicate synergies. | Tempered in Battle (Okoye, Daredevil (Hell's Kitchen), Cull Obsidian) — Synergy Champions: While a Combo Shield is active, gain +8% Attack Rating. Unique Synergy: Does not stack with duplicate synergies. | Forged in Galaxies (Blade (Stellar-Forged)) — Star-Lord (Stellar-Forged): Crossing a Combo Meter threshold of 100 refreshes all Combo Shield Passives. Synergy Champions: +7% Health and Attack Rating. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Star-Lord_(Stellar-Forged)"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Star-Lord_(Stellar-Forged)",
+  "bestRelic": "Precise Skill statcast, or Winter Soldier battlecast",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-star-lord-stellar-forged/"
 }

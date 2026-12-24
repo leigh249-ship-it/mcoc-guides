@@ -24,9 +24,19 @@
     "Special 3 (Pym Suit Overdrive): Inflicts 10s Crush Debuff. Once per fight, becomes furious and grows in size for rest of fight, gaining indefinite Fury Passive (+X Attack Rating: 69.2 / 183.2 / 459.2 / 920.4 / 1570.8 / 3989.2), +X Physical Resistance (1133.33 / 1233.33 / 1333.33 / 1400 / 1500 / 1833.33), and +20% personal Power Sting duration."
   ],
   "awakening": {
-    "summary": "Pym Suit Upgrade - Always Active: Grants Immunity to Power Steal. Power Stings stack limit increased by X (2-6 [2-4 Star] / 2-10 [5-7 Star], rounded down). Gains X% chance to Evade attacks (3.04-6.04% [2-4 Star] / 3.02-9.02% [5-7 Star]). On Evade, inflicts a 14s Power Sting Debuff dealing X Direct Damage if Opponent launches a Special (69.2 / 183.2 / 459.2 / 920.4 / 1570.8 / 3989.2)."
+    "summary": "Pym Suit Upgrade - Always Active: Grants Immunity to Power Steal. Power Stings stack limit increased by X (2-6 [2-4 Star] / 2-10 [5-7 Star], rounded down). Gains X% chance to Evade attacks (3.04-6.04% [2-4 Star] / 3.02-9.02% [5-7 Star]). On Evade, inflicts a 14s Power Sting Debuff dealing X Direct Damage if Opponent launches a Special (69.2 / 183.2 / 459.2 / 920.4 / 1570.8 / 3989.2).",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Power Steal Immunity, Evade and a higher Power Sting cap."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: He’s so Ugly, I love him! (Toad) — Cassie Lang: Whenever the Opponent activates a Special Attack while suffering from a personal Power Sting, they are inflicted with 1 additional Power Sting. Toad: Striking the Opponent’s Block with Tongue Attacks inflicts 2 Paralytic Poisons instead of 1. Unique Synergy: Does not stack with duplicate synergies. | One Bug Happy Family (Ant-Man, Wasp) — Cassie Lang: Triggering Miss grants Cassie 1 additional dormant Power Sting. Ant-Man: While the Opponent is suffering from Antman’s personal Unsteady Debuff, the durations of all personal Debuffs are increased by 20%. Wasp: Striking the Opponent with a Guaranteed Critical Hit grants Wasp an additional 3 Combo. Unique Synergy: Does not stack with duplicate synergies. | How’s the Weather down there? (Sentinel) — All Champions: +5% Attack Rating for each #Size: XL Champion on the team. | Sick Kicks (America Chavez, Quicksilver, Viv Vision) — Synergy Champions: All attacks involving shoes have their Attack Rating increased by 5%. | Grow Big or Go Home (Hulk (Immortal), Mephisto, Apocalypse, Ms. Marvel (Kamala Khan), Groot) — Synergy Champions: +6% Block Proficiency and Block Penetration for each Synergy Champion present. | Teammates - Level 3 (Hulkling, Wiccan, Kang the Conqueror) — All Champions: +5% Perfect Block Chance. || Incoming: Young Avengers (Kate Bishop) — #Young Avengers: +5% Combat Power Rate and +500 Block Proficiency. Unique Synergy: Does not stack with duplicate synergies. | Founder (Patriot) — Synergy Champions: Knocking down the Opponent grants a non-stacking +100 Cruelty Buff for 6 seconds. Unique Synergy: Does not stack with duplicate synergies. | My Suit is Better (Superior Iron Man) — Superior Iron Man: Tony’s suit advances further, allowing him to ensure the second Superior Buff gained via Medium Attacks will be a Superior Regeneration with 10% increased potency. Solo Synergy.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Cassie_Lang"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Cassie_Lang",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Poison immune, so Liquid Courage is free.",
+  "rotations": {
+    "short": "Charge a Heavy to shrink and load Power Stings, then use SP2.",
+    "long": "Spend Pym Particles on a Poison to hold Power Stings on, and activate SP2 while Taunt is up for Guaranteed Critical Hits."
+  },
+  "defenseTips": "Buff-reliant plans fail against her Buff Immunity. Force her to keep charging until her Pym Fuel runs out and she Stuns herself.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-cassie-lang/"
 }

@@ -24,9 +24,19 @@
     "Special 3 (Go Medieval): Cannot be activated if Psionic Mode is active. Enters Psionic Mode and increases its duration by +8s. Gains non-stacking 60% Power Efficiency Passive until Psionic Mode expires, and gains 6 additional indefinite +15% Prowess Passives."
   ],
   "awakening": {
-    "summary": "Pure Soul - Always Active: Increases personal Exhaustion duration by X% per Psionic Charge (5 - 9% [2-4 Star] / 5 - 10.1% [5-7 Star]; Psionic Mode counts as 10 Psionic Charges). Each personal Neuroshock reduces Opponent's Energy Resistance by X% (18 - 30.56% [2-4 Star] / 18 - 35.01% [5-7 Star], max 100%)."
+    "summary": "Pure Soul - Always Active: Increases personal Exhaustion duration by X% per Psionic Charge (5 - 9% [2-4 Star] / 5 - 10.1% [5-7 Star]; Psionic Mode counts as 10 Psionic Charges). Each personal Neuroshock reduces Opponent's Energy Resistance by X% (18 - 30.56% [2-4 Star] / 18 - 35.01% [5-7 Star], max 100%).",
+    "needed": "Nice to Have",
+    "sigLevel": "Extends Exhaustion and lets each Neuroshock strip the Opponent's Energy Resistance."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Past and Present Self (Psylocke) — Synergy Champions: Striking an Opponent with a Critical Hit inflicts a non-stacking Degeneration Debuff dealing 50% Attack Rating as Direct Damage over 6 seconds. Unique Synergy: Does not stack with duplicate synergies. | It’s Good to Be Lucky (Domino, Longshot, Black Cat) — Synergy Champions: Striking an Opponent with a Critical Hit has a 21% chance to grant a non-stacking Precision Buff, increasing Critical Rating by 14% for 7 seconds. Unique Synergy: Does not stack with duplicate synergies. | Understanding Evil (Thing, Colossus) — All Non-Villain Champions: +10% Attack Rating, 5% Physical Resistance, 5% Energy Resistance vs. Villains. Unique Synergy: Does not stack with duplicate synergies. | Sword & Board (Night Thrasher) — Captain Britain: Extend the duration of Psionic Mode by 2 seconds. Night Thrasher: Increase the potency of all Damage Over Time effects by 10%. Unique Synergy: Does not stack with duplicate synergies. || Incoming: Avengers Arena (Arcade) — All Champions: +115 Critical Damage Rating. | Pride - Level 3 (Nico Minoru) — All Champions: +90 Armor Rating, Block Proficiency, Energy Resistance and Physical Resistance. | Sentenced to Death (Omega Sentinel) — Omega Sentinel: Whenever the Opponent is inflicted with a Cowardice Debuff, Invalidate 1 Prowess effect from them. Captain Britain: Landing a Critical Hit on the last hit of Special Attack 1 grants an Unblockable Buff during the next Special Attack. Unique Synergy: Does not stack with duplicate synergies. | No Sword Left Behind (Rintrah) — Rintrah: Personal Neutralize duration increased by +1 second(s). Captain Britain: Every time a Debuff is purified, deal a burst of 25% Attack Rating as Energy Damage to Opponent. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Captain_Britain"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Captain_Britain",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity; her Safeguard is not sustain.",
+  "rotations": {
+    "short": "Stack Neuroshocks off Shock or Bleed and build Psionic Charges.",
+    "long": "Reach 10 Charges, or use SP3, to enter Psionic Mode for faster Neuroshocks and Prowess from Specials."
+  },
+  "defenseTips": "Cowardice and Special Power Drain strip her Psionic Charges and weaken Neuroshock.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-captain-britain/"
 }

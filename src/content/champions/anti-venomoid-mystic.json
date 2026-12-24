@@ -15,9 +15,18 @@
     "Special 2 (Flying Kick): On activation, for each Bar of Power spent, inflict a 25% Neutralize Passive for 15 seconds, paused during either Champion's Special Attacks. The final hit inflicts 3 random Debuffs per Bar of Power spent. 86.5 Poison for 10 seconds. 86.5 Coldsnap for 10 seconds. 86.5 Incinerate for 10 seconds. 86.5 Shock for 10 seconds. Anti-Venomoid flies towards the opponent and delivers a powerful kick."
   ],
   "awakening": {
-    "summary": "Anti-Symbiosis - Always Active: Increase the potency of personal Damaging Debuffs by 5 - 33%."
+    "summary": "Anti-Symbiosis - Always Active: Increase the potency of personal Damaging Debuffs by 5 - 33%.",
+    "needed": "Nice to Have",
+    "sigLevel": "boosts personal damaging Debuff potency by 5 to 33%"
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Mystic Anti-Symbiote (Anti-Venomoid (Cosmic), Anti-Venomoid (Mutant), Anti-Venomoid (Science), Anti-Venomoid (Skill), Anti-Venomoid (Tech)) — Synergy Champions: The Opponent's Buff Ability Accuracy is reduced by 5%. | Spawns (Anti-Venom) — All Anti-Venomoids: Start each fight with 1 Bar of Power. || Incoming: Cosmic Anti-Symbiote (Anti-Venomoid (Cosmic)) — Synergy Champions: The Opponent's Armor Up potency is reduced by 5%. | Mutant Anti-Symbiote (Anti-Venomoid (Mutant)) — Synergy Champions: Reduce the Opponent's Attack Rating during Light Attacks by 5%. | Science Anti-Symbiote (Anti-Venomoid (Science)) — Synergy Champions: The Opponent's Ability Accuracy during Special Attacks is reduced by 5%. | Skill Anti-Symbiote (Anti-Venomoid (Skill)) — Synergy Champions: The Opponent's non-Damaging Debuff Ability Accuracy is reduced by 5%. | Tech Anti-Symbiote (Anti-Venomoid (Tech)) — Synergy Champions: The Opponent's Prowess potency is reduced by 5%.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Anti-Venomoid_(Mystic)"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Anti-Venomoid_(Mystic)",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Poison immune, so Liquid Courage is free.",
+  "rotations": {
+    "short": "Spend bars on a Special to inflict Neutralize before the opponent's Buffs matter.",
+    "long": "Save bars into Buff-reliant opponents: each bar spent adds a Neutralize."
+  },
+  "defenseTips": "Champions that do not rely on Buffs take little from its Neutralize."
 }

@@ -9,7 +9,9 @@
     "#Control: Denial",
     "#Size: M"
   ],
-  "immunities": ["Incoming Bleed and Incinerate last shorter (Signature Ability)"],
+  "immunities": [
+    "Incoming Bleed and Incinerate last shorter (Signature Ability)"
+  ],
   "utility": [
     "10% chance for incoming attacks to Glance",
     "Power Detonation: drains 40% of the opponent's current Power on expiry, then inflicts a Passive that makes hits inflict Disintegration",
@@ -21,7 +23,9 @@
     "Special 3 (Nano-ant Swarm): 10 Nano-Armor Up Buffs and a 15% Disintegration for 60 seconds"
   ],
   "awakening": {
-    "summary": "Swarm Accelerator shortens incoming Bleed and Incinerate, gives a Self-Repair Buff when one expires on him, and caps any single hit (other than a Special 3) at 10% of his Max Health while healing him over 12 seconds."
+    "summary": "Swarm Accelerator shortens incoming Bleed and Incinerate, gives a Self-Repair Buff when one expires on him, and caps any single hit (other than a Special 3) at 10% of his Max Health while healing him over 12 seconds.",
+    "needed": "Nice to Have",
+    "sigLevel": "shortens incoming Bleed and Incinerate by 10.8 to 90% and heals when they expire"
   },
   "rotations": {
     "short": "Intercept and punish Heavy Attacks to stack Nano-Armor Ups. Special 1 stacks Disintegration while draining the opponent's Power, and Special 3 gives 10 Nano-Armor Ups straight away.",
@@ -30,5 +34,8 @@
   "defenseTips": "Pierce effects stop his Glancing abilities. Intercepting him cannot Glance and removes a Nano-Armor Up.",
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Bugspeak (Ant-Man, Wasp, Yellowjacket) — Ant-Man (Future): While the Opponent is suffering from a personal Power Detonation effect, Ant-Man (Future) cannot Miss his Opponent. Ant-Man: +25% Unsteady Debuff duration. Wasp: +25% Shock Debuff potency. Yellowjacket: Each time the Opponent is inflicted with a Power Sting Debuff, inflict a Physical Vulnerability Debuff, lowering Physical Resistance by 10% for 10 seconds. Unique Synergy: Does not stack with duplicate synergies. | Deadliest Menace of Yesterday (Odin, Ultron) — Ant-Man (Future): Incoming Shock effects suffer -60% duration. Odin: When inflicted with a Shock effect, gain an indefinite Shock Resist Buff, increasing Shock Resistance by 50%. Ultron (Prime): +30% Bleed and Degeneration Debuff duration. Unique Synergy: Does not stack with duplicate synergies. | Call of the Past (Cable, Bishop) — Ant-Man (Future): When the Opponent gains a Prowess effect, gain a Nano-Armor Up Buff. Cable: Future Incinerate effect durations are reduced by 10% (up to 50%) when an Incinerate effect is inflicted on Cable. Bishop: +20% Incinerate Debuff potency. Unique Synergy: Does not stack with duplicate synergies. || Incoming: Hive Minds Think Alike (Imperiosa) — Imperiosa, Ant-Man (Future): At the start of each fight, inflict a 60% Infuriate Passive for 6 seconds. Unique Synergy: Does not stack with duplicate synergies. | Tech Advancement (Sentinel) — Sentinel: While fighting Tech Champions, the Opponent’s effects that Steal, Burn, or Drain Sentinel’s Power suffer 30% reduced potency. Solo Synergy. | My Suit is Better (Superior Iron Man) — Superior Iron Man: Tony’s suit advances further, allowing him to ensure the second Superior Buff gained via Medium Attacks will be a Superior Regeneration with 10% increased potency. Solo Synergy.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Ant-Man_(Future)"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Ant-Man_(Future)",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Sig lets him burn through Bleeds, including Double Edge, faster (Kabam).",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-ant-man-future/"
 }

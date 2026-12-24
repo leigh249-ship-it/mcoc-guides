@@ -8,7 +8,11 @@
     "#Offensive: Burst",
     "#Size: M"
   ],
-  "immunities": ["Power Steal","Bleed","90% Shock and Incinerate Resistance"],
+  "immunities": [
+    "Power Steal",
+    "Bleed",
+    "90% Shock and Incinerate Resistance"
+  ],
   "utility": [
     "Opponents gain Stored Energy from filling a Bar of Power and from Health or Power gains; every 10 becomes an Energy Build Up Debuff",
     "Well-Timed Blocks turn into a 100% Evade (11 second cooldown, ignored against Special Attacks) with a Counter Attack that inflicts 2 Energy Build Ups",
@@ -19,7 +23,9 @@
     "Special 1 (Count's Consumption): devours Energy Build Ups for 16 charges, 2% missing Health and 9% of a Bar each. Special 2 (Ionic Obliteration): a Fury per 10 charges and Incinerate (Plasma against Mystics). Special 3 (Hundredfold Power): 50 charges, then Overcharge (paused for 10 seconds)"
   ],
   "awakening": {
-    "summary": "Ionic Recharge: during Ionic Overcharge he regenerates a share of the Health denied to the opponent, and if the opponent gains a lot of Health or Power in 0.5 seconds he instantly gains 50 Ionic Charges and activates Ionic Overcharge."
+    "summary": "Ionic Recharge: during Ionic Overcharge he regenerates a share of the Health denied to the opponent, and if the opponent gains a lot of Health or Power in 0.5 seconds he instantly gains 50 Ionic Charges and activates Ionic Overcharge.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds healing from denied Regeneration during Ionic Overcharge."
   },
   "rotations": {
     "short": "Well-Time Block to Evade and counter, which adds Energy Build Ups and Ionic Charges. Punish Specials after Evading for Energy Vulnerability, then follow his Counter-Attack with a Special for extra burst.",
@@ -27,5 +33,8 @@
   },
   "defenseTips": "Bleeding him removes 20 Ionic Charges, unless the opponent is a Mystic. He cannot be Power Stolen from and resists Shock and Incinerate.",
   "synergyBonuses": "Outgoing: Two Sides of a Coin (Iron Man) — Count Nefaria: Whenever an Energy Build Up is inflicted, also inflict a 15% Decelerate Debuff lasting 18 seconds. Iron Man: Whenever a Prowess is Invalidated, gain an Armor Up Buff. Unique Synergy: Does not stack with duplicate synergies. | Colleagues in Crime (Baron Zemo, The Hood) — Count Nefaria: At the start of each fight, activate Ionic Overcharge for 50% of its normal duration. No Ionic Charges are lost the first time Ionic Overcharge expires. Baron Zemo: Light Hits pause Zemo’s Root for 0.2 seconds. The Hood: Once per fight when the Hood has 0 Bullets, he loads 12 Bullets. Unique Synergy: Does not stack with duplicate synergies. | Back from the Dead (Elektra, Negasonic Teenage Warhead, Black Widow (Claire Voyant), Jean Grey) — Synergy Champions: When starting a fight at 20% or 40% Health, gain a Regeneration Buff restoring 12.5% of missing Health over 6 seconds. Unique Synergy: Does not stack with duplicate synergies. | Peak Fashion (Doctor Strange, Iron Fist, Mister Sinister, Gladiator) — Synergy Champions: Block Proficiency increased by +400. Unique Synergy: Does not stack with duplicate synergies. | Enemies - Level 3 (Professor X, Thor, Captain America) — All champions: +155 Critical Rating. || Incoming: Noble Lords (Dracula) — Synergy Champions: +7.5% Combat Power Rate. Unique Synergy: Does not stack with duplicate synergies. | Rivals - Level 3 (Mr. Knight) — All Champions: +115 Critical Damage Rating.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Count_Nefaria"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Count_Nefaria",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Bleed immune, so Double Edge is free.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-count-nefaria/"
 }

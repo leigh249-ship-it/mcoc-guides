@@ -13,9 +13,19 @@
     "Pummeling Eradication — Re-triggers all Thanos' Favor Buffs and grants +18.5 to +1129.7 Attack per Persistent Charge across tiers."
   ],
   "awakening": {
-    "summary": "Enforced Oblivion (Passive) — When Rout expires it enters a 30–15s (lower tiers) / 29–10s (higher tiers) cooldown and grants a Fury Buff (+148–295.99 up to +11409.97–18640.04 Attack across tiers) for 4s (+0.5s per hit landed during Rout)."
+    "summary": "Enforced Oblivion (Passive) — When Rout expires it enters a 30–15s (lower tiers) / 29–10s (higher tiers) cooldown and grants a Fury Buff (+148–295.99 up to +11409.97–18640.04 Attack across tiers) for 4s (+0.5s per hit landed during Rout).",
+    "needed": "Nice to Have",
+    "sigLevel": "Lets Rout come back on a cooldown and leaves a Fury behind when it expires."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Invasive Force (Corvus Glaive, Proxima Midnight: Disarm their Tech mission); Display of Strength (Ebony Maw, Thanos: Show Your Might mission); Heroes Never Learn (Hulkbuster, Hulk, Hulk (Ragnarok): +50% 4s Fury on SP activation, +150% duration vs #Heroes); Enemies Lv3 (Iron Man (Infinity War), Thor (Ragnarok), Captain America (Infinity War), Heimdall: +155 Crit Rating); Enemies Lv3 (Doctor Strange, Falcon, War Machine, Black Panther (Civil War): +155 Crit Rating). Incoming: Ebony Maw (Lieutenants of The Black Order; Cull of The Maw), Falcon (Nemesis Lv3), Hulkbuster (Enemies Lv3), M'Baku (Wakanda's Enemy), Okoye (Wakanda's Enemy), Star-Lord (Stellar-Forged) (Tempered in Battle), The Serpent (Hammer Time).",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Cull_Obsidian"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Cull_Obsidian",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity and no healing.",
+  "rotations": {
+    "short": "Keep Buffs running and open with SP1 for Combo Shields.",
+    "long": "Use SP3 to re-trigger Thanos' Favor, and reactivate Rout when its cooldown ends."
+  },
+  "defenseTips": "Strip his Buffs quickly; both Favor and Rout depend on them.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-cull-obsidian/"
 }

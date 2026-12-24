@@ -20,9 +20,20 @@
     "Special 3 (Daywalker’s Haymaker): Blade hurls his glaives in an arc and strikes his opponent down with his sword, just before his glaives return to land the final blow. Inflict 5 Degeneration Debuffs, each dealing X Direct Damage over 60 seconds. Max stacks: 10. [Direct Damage by tier (6★–7★): 6★: 7640 | 7★: 18302.4]"
   ],
   "awakening": {
-    "summary": "Enhanced Vampiric Immortality - Holding Block for 0.5 Seconds: While below 70% Health, Blade’s healing factor allows him to Passively Regenerate X Health at a cost of 39.61 - 23.96 % of a Bar of Power per second. [Health by tier (6★–7★): 6★: 2767.2 | 7★: 6275.6] While Regenerating from this ability, Passively Regenerate 40.09 - 69.96 % of the damage taken from Blocked hits."
+    "summary": "Enhanced Vampiric Immortality - Holding Block for 0.5 Seconds: While below 70% Health, Blade’s healing factor allows him to Passively Regenerate X Health at a cost of 39.61 - 23.96 % of a Bar of Power per second. [Health by tier (6★–7★): 6★: 2767.2 | 7★: 6275.6] While Regenerating from this ability, Passively Regenerate 40.09 - 69.96 % of the damage taken from Blocked hits.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Regeneration while Blocking below 70% Health."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Forged in the Supernatural (Star-Lord (Stellar-Forged)) — Blade (Stellar-Forged): Danger Sense bonuses gain 20% potency. Synergy Champions: +3% Health and Attack Rating. Unique Synergy: Does not stack with duplicate synergies. | Super S.H.I.E.L.D. Agents (Spider-Man (Stealth Suit), Captain America (Sam Wilson)) — Blade (Stellar-Forged): While Blade’s Atrophy is active, Regeneration Buffs suffer a -15% lowered duration. Spider-Man (Stealth Suit): Increase the duration of personal Slow and Fragility Debuffs by 40%. Captain America (Sam Wilson): While Locked-On, gain +600 Critical Damage Rating. Unique Synergy: Does not stack with duplicate synergies. | Enemies - Level 3 (Dracula, Solvarch, Imperiosa) — All Champions: +155 Critical Rating. | Teammates - Level 3 (Ghost Rider, Doctor Strange, Morbius, Black Panther) — All Champions: +5% Perfect Block Chance. || Incoming: Forged in Galaxies (Star-Lord (Stellar-Forged)) — Star-Lord (Stellar-Forged): Crossing a Combo Meter threshold of 100 refreshes all Combo Shield Passives. Synergy Champions: +7% Health and Attack Rating. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Blade_(Stellar-Forged)"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Blade_(Stellar-Forged)",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Awakened, he Regenerates while Blocking below 70% Health, which offsets suicide damage.",
+  "rotations": {
+    "short": "Stack Degeneration with Well-Timed Blocks, then use SP1 at 3 Degenerations for Danger Sense.",
+    "long": "Save to 3 Bars and launch a Special to Stun, keeping up to 5 Degenerations running."
+  },
+  "defenseTips": "He is strongest into Cosmic and #God champions, so use another class. Limit Buffs that can expire or be Nullified.",
+  "bestRelic": "Ghost Rider battlecast",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-blade-stellar-forged/"
 }

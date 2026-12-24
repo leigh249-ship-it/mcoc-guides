@@ -22,7 +22,9 @@
     "Special 1 (Time to Deal): True Accuracy and 2 extra Bleeds. Special 2 (Old Friends): Impact and Bleed Vulnerability, then a 1.5 second Stun. Special 3 (Foul Ball): 45 second Disorient"
   ],
   "awakening": {
-    "summary": "Heightened Concentration: activating a Special briefly reduces the damage the opponent deals, and he has a chance to Purify half of his Debuffs (up to 10) whenever either Champion is Stunned or struck by a Heavy Attack. He also ignores nearly all damage from effects like Power Sting."
+    "summary": "Heightened Concentration: activating a Special briefly reduces the damage the opponent deals, and he has a chance to Purify half of his Debuffs (up to 10) whenever either Champion is Stunned or struck by a Heavy Attack. He also ignores nearly all damage from effects like Power Sting.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds damage reduction on Specials and a chance to Purify half of all Debuffs."
   },
   "rotations": {
     "short": "Every hit is a Critical Hit, so land Bleeds for Cruelty and throw Special 2 for Bleed Vulnerability and a Stun.",
@@ -31,5 +33,9 @@
   "defenseTips": "Bleed Immune opponents deny his Cruelty. As a defender, his Special 3 always triggers a Perfect Release bonus.",
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Dark Avengers - Level 3 (Venom, Sentry, Iron Patriot) — All Champions: +5% Perfect Block Chance. | Eye For An Eye (Hawkeye, Kate Bishop) — Synergy Champions: Dialed In Passives increase the duration of their associated Effects by an additional 3%. Unique Synergy: Does not stack with duplicate synergies. | Black And White And Red All Over (Daredevil (Classic), Daredevil (Hell's Kitchen), Elektra) — Daredevil (Classic), Daredevil (Hell's Kitchen): If Elektra is knocked out, start each fight with an indefinite non-stacking 20% Fury Buff. Elektra: If Bullseye is knocked out, start each fight with an indefinite non-stacking 20% Precision Buff. Bullseye: If Daredevil or Daredevil (Hell's Kitchen) are knocked out, start each fight with an indefinite non-stacking 10% Cruelty Buff. Unique Synergy: Does not stack with duplicate synergies. | Did We Just Become Best Friends (Deadpool, Deadpool (X-Force)) — Deadpool, Deadpool (X-Force): Start the fight with an indefinite Meat Armor Buff granting 20% Armor Rating and 10% Block Proficiency. This Buff is removed if Deadpool is struck by a Projectile, or inflicted with Bleed. Bullseye: Block Penetration increases by 5% for each personal Cruelty Passive. Unique Synergy: Does not stack with duplicate synergies. | Pitcher Perfect (Cyclops (New Xavier School), Cyclops (Blue Team)) — Cyclops (Blue Team), Cyclops (New Xavier School): Intercepting the Opponent with a Beam Attack grants a non-stacking 50% Fury Buff for 3 seconds. Bullseye: If an attack doesn't Critically Hit a non-Mutant Opponent, gain a non-stacking 50% Fury Buff for 3 seconds. This Buff will not re-trigger while already active, and is not affected by Ability Accuracy Reduction. Unique Synergy: Does not stack with duplicate synergies. || Incoming: Perfectly Placed Shots (Yelena Belova) — Synergy Champions: Bleed effects that are inflicted during a non-contact attack gain 25% potency, excludes Special Attack 3. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Bullseye"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Bullseye",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Awakened, Stuns and Heavy hits can Purify Debuffs, so Double Edge and Liquid Courage mostly wash off.",
+  "bestRelic": "Black Panther (Cruelty Buffs stack with his guaranteed Criticals)",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-bullseye/"
 }

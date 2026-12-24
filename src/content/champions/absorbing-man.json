@@ -10,7 +10,11 @@
     "#Offensive: Burst",
     "#Size: L"
   ],
-  "immunities": ["Armor Break","Armor Shattered","20% Critical Resistance"],
+  "immunities": [
+    "Armor Break",
+    "Armor Shattered",
+    "20% Critical Resistance"
+  ],
   "utility": [
     "Reduces the duration of the opponent's Indestructible, Immortality, Unstoppable and Unblockable Buffs by 90%",
     "Omni-Morph Forms: his Special Attacks transform him; he starts in Black Uru Form by default, changeable in the Pre-Fight Menu",
@@ -23,7 +27,9 @@
     "Special 3 (Forbidden Fruit): an indefinite Cruelty Passive (a second if a Refined Form is active, max 5), then activates the latest Form Refined and pauses it for 15 seconds with bonus Critical Rating"
   ],
   "awakening": {
-    "summary": "Breaker of Wills makes his Omni-Morph Forms last longer and gives a Regeneration Passive over 12 seconds when he consumes Morph Charges. As a Defender it also triggers whenever he enters or refreshes any Form. Regeneration pauses for 3 seconds when he is struck with True Damage."
+    "summary": "Breaker of Wills makes his Omni-Morph Forms last longer and gives a Regeneration Passive over 12 seconds when he consumes Morph Charges. As a Defender it also triggers whenever he enters or refreshes any Form. Regeneration pauses for 3 seconds when he is struck with True Damage.",
+    "needed": "Nice to Have",
+    "sigLevel": "lengthens Omni-Morph Forms by 10 to 40% and adds Regeneration when he spends Morph Charges"
   },
   "rotations": {
     "short": "Throw Special 1 or 2 to enter a Form and use its immunities for the matchup (Bleed and Shock, or Incinerate, Coldsnap and Frostbite). Interrupt Basic Attacks with Light Attacks to pause the Form and build Vulnerability.",
@@ -32,5 +38,7 @@
   "defenseTips": "Land a Heavy Attack right after the last hit of his Special Attack to switch off his current Form. When defending against him, bait Special 1 and 2 in alternation, because each Form has its own cooldown. His Specials are Unblockable once Refined.",
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Rogue's Romance (Titania) — Absorbing Man: Medium and Heavy Attacks gain 600 Critical Damage Rating. Titania: Gain Immunity to Bleed effects. Unique Synergy: Does not stack with duplicate synergies. | The Worthy (Thor, Thor (Jane Foster)) — Absorbing Man: The second Medium Attack inflicts an Armor Break Debuff, reducing Armor by 500 for 9 seconds. Max Stacks: 5. Thor: Thor’s Heavy Attack inflicts an Armor Break Debuff, reducing Armor by 1800 for 4.5 seconds. Max Stacks: 2. Thor (Jane Foster): When facing Cosmic Champions, The Mighty Thor's Special Attack 2 inflicts Degeneration Debuffs instead of Shocks. Unique Synergy: Does not stack with duplicate synergies. | Sins of the Father (Daredevil (Hell's Kitchen)) — Absorbing Man: While at or below 15 Combo Meter, gain 1000 Block Proficiency, and while above, gain 1000 Critical Rating. Daredevil (Hell's Kitchen): Personal Buffs last for an additional 7 seconds. Unique Synergy: Does not stack with duplicate synergies. | Hands-On Approach (Rogue) — Absorbing Man: Reduce the duration of non-damaging Debuffs other than Stuns by 50%. Rogue: The timer for Rogue’s Replicated Buffs is paused during the Opponent’s Special Attacks. Unique Synergy: Does not stack with duplicate synergies. | The Green Door (Abomination (Immortal), Hulk (Immortal)) — Absorbing Man: Gain Immunity to all Poison effects, and Omni-Morph Forms last 3 seconds longer. Abomination (Immortal): +250 Energy Resistance for each Poison effect on himself. Hulk (Immortal): Personal Immortality effects gains +20% Ability Accuracy. Unique Synergy: Does not stack with duplicate synergies. | Enemies - Level 2 (Black Bolt, Thor, Hulk, Ant-Man, Wasp) — All Champions: +115 Critical Rating. || Incoming: Fear Itself (Attuma) — Synergy Champions: +20% Attack Rating when fighting at Class Advantage, and regain the Attack Rating penalty when fighting at Disadvantage. Unique Synergy: Does not stack with duplicate synergies. | Puño Cerrado (Black Tarantula) — Black Tarantula: Purify Ability Accuracy is increased by 200% while Stunned by non-Mutant Champions. Absorbing Man: Punishing a Special Attack with a Light Attack pauses Omni-Morph Forms for 3 seconds. Unique Synergy: Does not stack with duplicate synergies. | What You Don’t Know, You’ll Fear (Chee'ilth) — Chee'ilth: When Blocking a Heavy Attack, become Passively Unstoppable for 3 seconds. Cooldown: 45 seconds. Gamma: Cooldown becomes 5 seconds. Synergy Champions: +8% Attack Rating. Unique Synergy: Does not stack with duplicate synergies. | The Main Event (The Serpent) — #Cul's Worthy: Instant Damaging effects gain 15% potency. The Serpent: Personal Fury effects are 8% more potent for each #Cul’s Worthy Champion on the team. Unique Synergy: Does not stack with duplicate synergies. | Mercenary Competition (Yelena Belova) — Yelena Belova: Personal Impact and Disarm effects start paused for 6 seconds. #Mercenary & #Villain Champions: +5% Attack Rating and +400 Critical Damage Rating. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Absorbing_Man"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Absorbing_Man",
+  "suicideRating": "Neutral",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-absorbing-man/"
 }

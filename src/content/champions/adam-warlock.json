@@ -11,7 +11,12 @@
     "#Defensive: Utility",
     "#Size: M"
   ],
-  "immunities": ["While a Sovereignty Buff is active: immune to Nullify, Stagger and Fate Seal from Champions (quest nodes still apply)","While a Sovereignty Buff is active: Stuns from the opponent's Parry Mastery suffer -100% Ability Accuracy","When entering the Stasis Pod: immune to Shock, Incinerate, Coldsnap and Frostbite for 60 seconds","Stasis Pod: while inside, damaging Debuffs (except Soul Barb) and Heal Block suffer -100% Ability Accuracy"],
+  "immunities": [
+    "While a Sovereignty Buff is active: immune to Nullify, Stagger and Fate Seal from Champions (quest nodes still apply)",
+    "While a Sovereignty Buff is active: Stuns from the opponent's Parry Mastery suffer -100% Ability Accuracy",
+    "When entering the Stasis Pod: immune to Shock, Incinerate, Coldsnap and Frostbite for 60 seconds",
+    "Stasis Pod: while inside, damaging Debuffs (except Soul Barb) and Heal Block suffer -100% Ability Accuracy"
+  ],
   "utility": [
     "Gains 2.5% of a Bar of Power each second, but his Combat Power Rate is -25%",
     "Against non-Mystics his Ability Power Rate cannot be reduced; when his Power is Drained or Burned he gains a 50% Energize for 12 seconds",
@@ -23,7 +28,9 @@
     "Special 1: Stun if he has a Precision Buff. Special 2: enters the Stasis Pod after the attack. Special 3: a 60 second Fury"
   ],
   "awakening": {
-    "summary": "Cosmic Rebirth gives a Regeneration Buff when he enters the Stasis Pod (not while Soul Barbed), and the opponent has a chance to be Stunned for 2 seconds if they strike into the Pod."
+    "summary": "Cosmic Rebirth gives a Regeneration Buff when he enters the Stasis Pod (not while Soul Barbed), and the opponent has a chance to be Stunned for 2 seconds if they strike into the Pod.",
+    "needed": "Nice to Have",
+    "sigLevel": "the Stasis Pod heals 2 to 10% of missing Health and can Stun attackers"
   },
   "rotations": {
     "short": "Open the Sovereignty Counter with Light Attack 2 into Block or a Special. Breaking Block with its first hit adds 10 instead of 1. At 20 hits he gains Precision, which turns Special 1 into a Stun.",
@@ -31,5 +38,8 @@
   },
   "defenseTips": "As a Defender he gains a Sovereignty Buff after 20 strikes or Blocks by either Champion, enters the Stasis Pod at 25% Health, and cannot be Nullified, Staggered or Fate Sealed by Champions. Quest node effects like Buffet can still remove his Buffs.",
   "synergyBonuses": "Outgoing: Goldie (Star-Lord, Gamora, Rocket Raccoon, Groot, Drax) — Synergy Champions: +115 Critical Rating. Unique Synergy: Does not stack with duplicate synergies. | Lab Rats (Mister Negative, Green Goblin, Anti-Venom) — Adam Warlock, Mister Negative: +10% Fury Buff potency. Green Goblin, Anti-Venom: +10% Attack Rating during Special Attack 2. Unique Synergy: Does not stack with duplicate synergies. | Infinity Avatars (Thanos, Vision, Vision (Age of Ultron)) — Adam Warlock, Thanos: Hits that deal True Damage deal an additional 8% of Base Attack Rating. Vision, Vision (Age of Ultron): Inflicting a Power Burn deals 35% of Base Attack Rating as a burst of Direct Damage. Unique Synergy: Does not stack with duplicate synergies. | Galactic Disruption (Silver Surfer) — Synergy Champions: When the champion gains 4+ Buffs, gain an Aptitude Buff, increasing the potency of Precision, Fury and Armor Up Buffs by 25% for 15 seconds. Cooldown: 15 seconds. Unique Synergy: Does not stack with duplicate synergies. || Incoming: Orphaned (High Evolutionary) — High Evolutionary: The Personal Inverse Controls is replaced by a 25% Special Concussion Passive. Adam Warlock: Special Attack 1 Stun cannot have its duration reduced. Unique Synergy: Does not stack with duplicate synergies. | This One Puts the “Guard” in Guardian! (Mantis) — #Guardian Champions and Synergy Champions: Gain 350 Block Proficiency for each Synergy Champion present. | Weapon & Warfare Wisdom (Okoye) — Okoye: Once per fight when Okoye’s Block is broken by an Unblockable attack, inflict a Weakness Debuff reducing Attack Rating by 85% for 10 (15) seconds. Synergy Champions: 15% increased Debuff duration. Unique Synergy: Does not stack with duplicate synergies. | Teammates - Level 3 (Star-Lord (Stellar-Forged)) — All Champions: +5% Perfect Block Chance.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Adam_Warlock"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Adam_Warlock",
+  "suicideRating": "Neutral",
+  "suicideNotes": "Recoil masteries work as long as you do not throw many Specials (Kabam).",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-adam-warlock/"
 }

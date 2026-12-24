@@ -24,10 +24,18 @@
     "Special 3 (Armageddon Minus Zero): gain the Berserk Passive with 75% longer duration."
   ],
   "awakening": {
-    "summary": "The Mighty Rasputin: being Immune to an effect gives a 49.97% chance to gain Osmium Prowess (0.2s cooldown). When Berserk ends, each Prowess has a 20.04% chance to be kept (up to 15). While he has Osmium Prowess, Physical Thorns damage is reduced by 60%, plus 2% per Prowess."
+    "summary": "The Mighty Rasputin: being Immune to an effect gives a 49.97% chance to gain Osmium Prowess (0.2s cooldown). When Berserk ends, each Prowess has a 20.04% chance to be kept (up to 15). While he has Osmium Prowess, Physical Thorns damage is reduced by 60%, plus 2% per Prowess.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Prowess from immunities, keeps some of it after Berserk and reduces Thorns damage."
   },
   "defenseTips": "Long strings of hits from either side give him Prowess, and with 10 or more he can Steel Burst into you when you hit him with a Light or Medium and become Unstoppable. Special 2 makes him Berserk. Don't rely on Bleed, Incinerate, Coldsnap, Frostbite or Disorient.",
   "bestRelic": "Expert Mutant Relic of Ferocity (Magneto statcast)",
   "synergyBonuses": "Big Shiny Mountain (Magik) — Colossus: starts the fight with 5 extra Osmium Prowess. Magik: when Limbo ends, Instantly Regenerate 40% of the Incinerate and Coldsnap damage taken, and Regeneration Rate can't drop below 90% while healing from Limbo. Requires 6★ or higher. Unique Synergy. | A Terrible Cost (Kitty Pryde, Gambit) — Colossus: +25% Berserk duration. Kitty Pryde: once per Phase, a missed final hit of an Opponent's Special pauses Phase for 0.5s. Gambit: +3 maximum Kinetic Charges. Requires 5★ or higher. Unique Synergy. | Freedom Fighters (Magneto, Sabretooth, Sauron) — Colossus: starting a fight at 60% Health or more, he loses 10% of Max Health and regenerates 15% over 30s. Magneto, Sauron, Sabretooth: count as #Hero instead of #Mercenary or #Villain. All Champions: #Heroes gain 7% more Fury Passive and Prowess potency. Requires 4★ or higher. Unique Synergy. | Boiling Point (Mangog, Sasquatch) — Synergy Champions: +10% Attack Rating and +300 Armor Rating while Berserk, Enraged or during Wrath of Tanaraq. Requires 3★ or higher. Unique Synergy. | Teammates (Rogue, Iceman, Nightcrawler, Jubilee) — All Champions: +5% Perfect Block Chance. | Enemies (Apocalypse, Mister Sinister, Cyclops (Blue Team), Wolverine) — All Champions: +155 Critical Rating.",
-  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-colossus-age-of-apocalypse/"
+  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-colossus-age-of-apocalypse/",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Bleed immune, so Double Edge is free.",
+  "rotations": {
+    "short": "SP2 to go Berserk, then chain Unstoppable SP1s.",
+    "long": "Build Osmium Prowess with chained hits and Strikers, double tapping Block for Steel Burst, and repeat SP2 whenever Berserk ends."
+  }
 }

@@ -19,9 +19,18 @@
     "Special 3 (Beyond Limits): Ægon charges up his Iso-belt beyond his own limits, and releases the energy in a violent blast, tearing up the ground and sending his Opponent flying. 100% chance to Stun the Opponent for 1 second(s). The duration of the Stun increases by 0.1 second(s) for each hit of the Combo Meter, up to 7 second(s) total."
   ],
   "awakening": {
-    "summary": "Relentless Assault - End of Fight: At the end of the fight, Ægon adds X% (2★ 10-65% / 3★ 10-65% / 4★ 10-65% / 5★ 10-75% / 6★ 10-75%) of his final Combo Meter into his Persistent Combo, up to 999 hits total. Ægon’s abilities that count the Combo Meter add his Persistent Combo on top of it. [Combo Meter % by tier (2★–6★): 2★–4★: 10 - 65% | 5★–6★: 10 - 75%]"
+    "summary": "Relentless Assault - End of Fight: At the end of the fight, Ægon adds X% (2★ 10-65% / 3★ 10-65% / 4★ 10-65% / 5★ 10-75% / 6★ 10-75%) of his final Combo Meter into his Persistent Combo, up to 999 hits total. Ægon’s abilities that count the Combo Meter add his Persistent Combo on top of it. [Combo Meter % by tier (2★–6★): 2★–4★: 10 - 65% | 5★–6★: 10 - 75%]",
+    "needed": "Nice to Have",
+    "sigLevel": "carries 10 to 75% of each fight's combo into the next (up to 999 hits)"
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Friends - Level 3 (Sentry) — Ægon: Well-Timed Blocks guarantee Ægon’s next hit will be a Critical Hit. Sentry: +100 Critical Rating and Critical Damage Rating for each Reality Warp. Unique Synergy: Does not stack with duplicate synergies. | David and Goliath (The Champion) — Ægon: +20% Attack Rating while fighting larger Champions. The Champion: +20% Attack Rating while fighting smaller Champions. Unique Synergy: Does not stack with duplicate synergies. | Combo Breakers (Proxima Midnight, Star-Lord) — Ægon, Proxima Midnight, Star-Lord: Activates Combo Shield for 5 seconds when this Champion would lose their Combo Meter. This ability activates only 1 time per fight. Unique Synergy: Does not stack with duplicate synergies. | Warriors of the Stars (Angela, Proxima Midnight, Captain Marvel (Classic)) — Ægon, Angela, Proxima Midnight, Captain Marvel (Classic): +25% Potency to Fury effects. Unique Synergy: Does not stack with duplicate synergies. || Incoming: Contest Origins (Guillotine) — Synergy Champions: +4% Health, Attacking Rating and Combat Power Rate. Unique Synergy: Does not stack with duplicate synergies. | Found Technology (Isophyne) — #Eidols: Whenever a personal Immunity triggers, gain a +8% Fury Passive for 12 seconds. Max stacks: 3. Ægon: The final hit of Heavy Attack Purifies 2 Debuffs. Unique Synergy: Does not stack with duplicate synergies. | Mash-Up Monday - Level 3 (Lumatrix) — All Champions: +60 Critical Damage Rating and +60 Critical Rating. | David and Goliath (The Champion) — Ægon: +20% Attack Rating while fighting larger Champions. The Champion: +20% Attack Rating while fighting smaller Champions. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/%C3%86gon"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/%C3%86gon",
+  "suicideRating": "Neutral",
+  "rotations": {
+    "short": "Build the Combo Meter without being hit; charge a Heavy for Combo Shield when pressure is on.",
+    "long": "Keep the combo alive to unlock Purify, Unstoppable and Fury thresholds; dash back from Unblockables instead of blocking."
+  },
+  "defenseTips": "Reset his Combo Meter: most of his kit goes with it. Unblockable hits and Glancing are what trouble him.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-aegon/"
 }

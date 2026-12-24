@@ -20,9 +20,19 @@
     "Special 3 (Rocket Punch): Charging to maximum power levels, Captain Marvel releases concussive energy bursts from her hands."
   ],
   "awakening": {
-    "summary": "Energy Absorption - Passive: Attack is increased by up to X based on stored Power. In addition, blocking partially absorbs energy-based attacks, fueling Captain Marvel's Power Meter. [Attack Rating by tier (2★–6★): 2★: 38 - 153.25 | 3★: 108.6 - 437.96 | 4★: 272 - 1096.92 | 5★: 668.72 - 2315.95 | 6★: 1209.52 - 4188.88]"
+    "summary": "Energy Absorption - Passive: Attack is increased by up to X based on stored Power. In addition, blocking partially absorbs energy-based attacks, fueling Captain Marvel's Power Meter. [Attack Rating by tier (2★–6★): 2★: 38 - 153.25 | 3★: 108.6 - 437.96 | 4★: 272 - 1096.92 | 5★: 668.72 - 2315.95 | 6★: 1209.52 - 4188.88]",
+    "needed": "Nice to Have",
+    "sigLevel": "Raises Attack with stored Power and lets her gain Power by blocking Energy attacks."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Friends - Level 3 (Captain America) — All Champions: +130 Armor Rating. | Friends - Level 3 (Gamora) — All Champions: +130 Armor Rating. | Friends - Level 3 (Iron Man) — All Champions: +130 Armor Rating. | Romance - Level 3 (Wolverine) — All Champions: +5% Combat Power Rate. || Incoming: Warriors of the Stars (Ægon) — Ægon, Captain Marvel (Classic): +25% Potency to Fury effects. Unique Synergy: Does not stack with duplicate synergies. | Friends - Level 3 (Black Widow) — All Champions: +130 Armor Rating. | Heralds of Life (Blue Marvel) — Other Synergy Champions: Once per fight when falling below 50% Health, gain a Regeneration Passive, healing 20% of missing Health over 10 seconds. Unique Synergy: Does not stack with duplicate synergies. | Cosmic Power (Captain America (Infinity War)) — Cosmic Champions: Increase their Buff Duration by +25%. Unique Synergy: Does not stack with duplicate synergies. | Marvelous (Captain Marvel) — Captain Marvel: Blocking energy-based attacks grants 2% of Max Power. Captain Marvel (Classic): While Fury is active, Beam Attacks are Unblockable. Unique Synergy: Does not stack with duplicate synergies. | Alpha Flight Space Station (Hulk (Immortal)) — Hulk (Immortal): At the start of each fight inflict a Petrify Debuff of 40% Potency for 8 second(s). Captain Marvel (Classic): +25% Fury Potency. Unique Synergy: Does not stack with duplicate synergies. | Enemies - Level 3 (Ironheart) — All Champions: +155 Critical Rating. | Teammates - Level 3 (Karnak) — All Champions: +5% Perfect Block Chance. | Idol - Level 3 (Ms. Marvel (Kamala Khan)) — All Champions: +4% Health & Attack Rating. | Contingency Plan (Nick Fury) — All Champions: If Nick is alive, all Fury Buffs have 20% increased duration, including his own. Unique Synergy: Does not stack with duplicate synergies. | Friends - Level 3 (Scarlet Witch (Classic)) — All Champions: +130 Armor Rating. | Romance - Level 3 (Spider-Man (Classic)) — All Champions: +5% Combat Power Rate. | Punk's Panache (Titania) — Synergy Champions: Special Attacks do not generate Power for the Opponent if Titania is alive, and gain +10% Attack Rating if Captain Marvel is alive, +750 Critical Rating if Storm is alive, and +400 Critical Damage Rating if Yondu is alive. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Captain_Marvel_(Classic)"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Captain_Marvel_(Classic)",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Poison immune, so Liquid Courage is free; hold her Specials to avoid Recoil.",
+  "rotations": {
+    "short": "Keep attacking to trigger Fury Buffs.",
+    "long": "Bank Power for the Attack bonus instead of spending it early."
+  },
+  "defenseTips": "Nullify her Fury Buffs and use Critical Resistance.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-captain-marvel-classic/"
 }
