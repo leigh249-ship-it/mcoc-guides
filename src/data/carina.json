@@ -3513,8 +3513,8 @@
       "releaseDateLabel": "Feb 2024",
       "progressionReq": "Paragon+",
       "questPath": "Eternity of Pain – Acceptance (Grief Incarnate)",
-      "rosterRestriction": "Tigra and Jabari Panther only",
-      "keyNotes": "Full EoP Acceptance completion + Nameless Thanos",
+      "rosterRestriction": "Tigra and Jabari Panther only, any rarity (two copies of one champion are allowed)",
+      "keyNotes": "All 16 Eternity of Pain fights back to back, then Nameless Thanos, on the Grief Incarnate difficulty",
       "rewardsSummary": "7-Star Rank-Up Resources (T6CC / T4A Fragments)",
       "difficulty": {
         "score": 5,
@@ -3522,161 +3522,178 @@
         "rating": "5/5 - Everest"
       },
       "standard": {
-        "teams": "Tigra (primary carry w/ Nullify synergy for Warlock) + Jabari Panther (Cleanse for Biohazard Crossbones)",
-        "strategy": "Full Eternity of Pain – Acceptance (Grief Incarnate) completion + Nameless Thanos; use Tigra's neutralizes, miss-punishes, and heavy-charging for almost every fight (her Jabari synergy grants Nullify for Warlock), and swap to Jabari Panther for Biohazard Crossbones."
+        "teams": "Tigra (6-Star, sig 200) + Tigra (5-Star, sig 200) + Jabari Panther",
+        "strategy": "Tigra takes 12 of the fights: punish with Heavy Attacks to keep both Senses up and stack Ruptures, then cash them in with a Special. Jabari Panther takes M.O.D.O.K., Scorpion, Crossbones and Dormammu, where her Cleanse or her resistance to chip mistakes matters more than damage. Duel Havok, Blade, Bishop and Dragon Man with a low-rank Tigra first. One full run lost 40 fighters before the boss, mostly on M.O.D.O.K. (12), Overseer (6) and Dormammu (5), so stock revives before you start."
       },
       "suicides": {
         "verdict": "Not Recommended (Turn OFF)",
         "verdictKey": "not_recommended",
-        "teams": "Tigra + Jabari Panther (Suicides NOT recommended)",
-        "alternateTeamGuide": "Jabari Panther (Cleanse purifies Suicides) + Tigra (Suicides-unfriendly)",
-        "strategy": "Strongly turn Suicides OFF. Tigra relies on relentless SP1/SP2 cycling with zero Bleed/Poison immunity, making Recoil + Liquid Courage brutal across 9 Everest fights; Jabari Panther's Cleanse handles initial debuffs, so if forced to run Suicides, use Jabari for path sustain and accept heavy revive usage on Tigra.",
-        "masteryTweaks": "Turn Suicides OFF. Tigra is the main carry and must throw nonstop SP1/SP2s to maintain Neutralize/Ruptures—Recoil + Liquid Courage shreds her immediately.",
-        "hazards": "Tigra's nonstop SP1/SP2 rotation + zero immunities."
+        "teams": "Tigra + Tigra + Jabari Panther, Recoil masteries off",
+        "alternateTeamGuide": null,
+        "strategy": "Turn the Recoil masteries off and run a normal offensive setup. Both champions live on throwing Special after Special, so Recoil drains a lot of health across 17 fights, and Tigra has no Bleed or Poison immunity and no healing.",
+        "masteryTweaks": "Inequity is strongly worth it: Tigra stacks a lot of Debuffs. Turn Willpower off for Warlock only, then put it back. Take Limber 5/5 for The Overseer. Use boosts if you can spare them; Mystic power boosts are optional and do nothing for the Rupture damage.",
+        "hazards": null
       },
       "pathGuide": {
-        "pathName": "Eternity of Pain – Grief Incarnate (All 16 Combined Fights + Nameless Thanos)",
-        "recommendedTeam": "Tigra (Primary Carry — Sig 200) + Jabari Panther (Cleanse Specialist; can bring 6-Star + 5-Star copies)",
-        "globalNotes": "Grief Incarnate combines BOTH EoP Acceptance paths into one 17-fight Everest gauntlet. Turn Suicides OFF! Disable Willpower specifically for Warlock (Fight 3).",
+        "pathName": "Eternity of Pain: Acceptance, Grief Incarnate (16 fights, then Nameless Thanos)",
+        "mapId": "me_painquest_accpt_quest2",
+        "recommendedTeam": "Tigra (6-Star, sig 200) + Tigra (5-Star, sig 200) + Jabari Panther (6-Star rank 4 is enough)",
+        "globalNotes": "Tigra's sig level matters more than her rank: sig 200 keeps her Senses up longer. Rank 4 or 5 with boosts can do it. Jabari Panther's awakening is a small bonus; around sig 50 is plenty. The death count on each fight is from Wolframite's run.",
         "pathFights": [
           {
             "fightNumber": 1,
             "defender": "Hercules",
-            "approxHp": "Section 1",
+            "approxHp": "0 deaths in one run",
             "primaryChamp": "Tigra",
-            "backupChamp": "Jabari Panther",
-            "notes": "Build SP3 for permanent Ruptures; chain two SP1s into SP2 burst. Restart early if bad RNG."
+            "backupChamp": null,
+            "notes": "Force of Will stops your Neutralize, so you can't block his Unblockable and Indestructible Buffs. Those Buffs only count down while you are close, so don't run away to wait them out. Spam SP1 to keep the Senses up and use SP2 only when it lines up. His Heavy and both Specials are melee and easy to punish. Keep knocking him down to clear the Shake and Bake Concussions. Intercept before a Special to trigger Foresight (a Heavy counts if he is dashing in). Practise here until you solo it."
           },
           {
             "fightNumber": 2,
             "defender": "Havok",
-            "approxHp": "Section 1",
+            "approxHp": "0 deaths in one run",
             "primaryChamp": "Tigra",
-            "backupChamp": "Jabari Panther",
-            "notes": "Bait Havok's Heavy and punish with SP2 bursts before Plasma stacks kill you."
+            "backupChamp": null,
+            "notes": "Duel him first. Release your Heavy punish when he is about midway through his second jump: too early or too late gets you clipped. Don't let him throw SP1. Parries give you Armor Up, which covers you against a Plasma detonation, but dexing can trigger Buff Synthesis and eat that Armor Up. Stack as many Ruptures as you can, then SP2. If you are confident, punish his beam by holding Heavy and releasing as early as possible so it misses; otherwise dex SP2 and punish with a Medium."
           },
           {
             "fightNumber": 3,
             "defender": "Warlock",
-            "approxHp": "Section 1",
+            "approxHp": "3 deaths in one run",
             "primaryChamp": "Tigra",
-            "backupChamp": "Jabari Panther",
-            "notes": "Disable Willpower mastery! Don't throw heavies (triggers Degen); wait out Infection, intercept, and nuke with SP2 (Jabari synergy gives Tigra Nullify!)."
+            "backupChamp": null,
+            "notes": "Turn Willpower off for this fight. Only Critical Hits hurt him and Basic Attacks do nothing, so everything is done with Specials. The Jabari Panther synergy lets Tigra's Unblockable hits Nullify a Buff, which strips his armor. Intercept first for Critical Interruption's guaranteed Crits, then throw a Special from far away so it goes Unblockable. Try to do this outside Infection, which lowers your Ability Accuracy. Repeating SP1 is more reliable than building to SP2."
           },
           {
             "fightNumber": 4,
             "defender": "Nick Fury",
-            "approxHp": "Section 1",
+            "approxHp": "1 death in one run",
             "primaryChamp": "Tigra",
-            "backupChamp": "Jabari Panther",
-            "notes": "Turn Willpower back on; duck/punish SP2 when Fury has <5 charges (spacing: two lights after first dex)."
+            "backupChamp": null,
+            "notes": "Put Willpower back on. Don't block: Defective Defense stacks Disorients and his blocked damage climbs. Push him to SP2 and bait it over and over until he Power Locks himself. A small Bleed on you (from hitting his Block) makes his Specials cheaper, so he chains SP2s and locks faster. Neutralize keeps his Fury down. Above about five Tactical Charges your Miss tricks stop working, so just bait Heavies and punish."
           },
           {
             "fightNumber": 5,
             "defender": "M.O.D.O.K.",
-            "approxHp": "Section 1",
-            "primaryChamp": "Jabari Panther / Tigra",
-            "backupChamp": "Tigra",
-            "notes": "Hardest fight on the path! Jabari Panther's Cleanse makes the unblockable pattern more predictable; Tigra ducks SP2 and dexes SP1."
+            "approxHp": "12 deaths in one run",
+            "primaryChamp": "Jabari Panther",
+            "backupChamp": null,
+            "notes": "The hardest fight. Parry or re-parry, land only three hits (or one Medium) during the Stun, then wait for Tranquility to reset both Power bars. Don't use Heavy: a Heavy knockdown starts Down and Out. Don't hit his Block, which feeds On the Brink. Stay close so Powerful From Afar never ticks. Throw SP1 while he is stunned. Expect block damage and be patient."
           },
           {
             "fightNumber": 6,
             "defender": "Blade",
-            "approxHp": "Section 1",
+            "approxHp": "1 death in one run",
             "primaryChamp": "Tigra",
-            "backupChamp": "Jabari Panther",
-            "notes": "Bait SP1 and punish cleanly (1–2 lights spacing); never get touched by Bleeds."
+            "backupChamp": null,
+            "notes": "Duel him first. His Specials are Unblockable. Bait SP1 only: one Light to step in, duck under the stars and punish (easier in the corner). While Destructive Feedback's shield is up, don't let him touch you or your Block; if it runs out untouched, the stored damage lands on him. Power Lapse can give him Specials back to back."
           },
           {
             "fightNumber": 7,
             "defender": "Terrax",
-            "approxHp": "Section 1",
+            "approxHp": "1 death in one run",
             "primaryChamp": "Tigra",
-            "backupChamp": "Jabari Panther",
-            "notes": "Hold Heavy and release as Terrax dashes in during aggressive mode; avoid cornering yourself in Rock Field."
+            "backupChamp": null,
+            "notes": "A very good fight for Tigra. Punish his Heavy and Specials and land big SP2s; Ruptures on him also cut the damage you take back from Made of Rubber. Impending Extortion: once he drops below one bar, he has to refill it within 14 seconds or you take a burst, so don't starve him. Special Delivery: throw a Special before your 15 hit charges run out."
           },
           {
             "fightNumber": 8,
             "defender": "Dragon Man",
-            "approxHp": "Section 1",
+            "approxHp": "0 deaths in one run",
             "primaryChamp": "Tigra",
-            "backupChamp": "Jabari Panther",
-            "notes": "Block Dragon Man's SP1 to strip his Power Gain; dex -> 1 light -> Heavy punish."
+            "backupChamp": null,
+            "notes": "Never Parry. The node puts an Armor Break on him, and an Armor Broken Dragon Man burns you with Degeneration. Neutralize handles most of his Unstoppable, but watch for the ones that slip through. Escalating Assault makes single hits Unblockable, so block his Specials except that hit, then punish."
           },
           {
             "fightNumber": 9,
             "defender": "Peni Parker",
-            "approxHp": "Section 2",
+            "approxHp": "2 deaths in one run",
             "primaryChamp": "Tigra",
-            "backupChamp": "Jabari Panther",
-            "notes": "High-RNG fight—heal up before entering, punish Heavies and SP2s cleanly."
+            "backupChamp": null,
+            "notes": "Stay close: Close Encounters heals you up close and hurts you far away. Land a Special at least every 10 seconds to reset Null Gain's Power and Special Lock. SP1 is the workhorse. With fewer than four Spider-Sense charges you can risk Heavy punishes to build Ruptures; with more, don't. Don't chain Heavies in the corner or she will Auto-Block. Bait SP2 and simply block it."
           },
           {
             "fightNumber": 10,
             "defender": "Ikaris",
-            "approxHp": "Section 2",
+            "approxHp": "3 deaths in one run",
             "primaryChamp": "Tigra",
-            "backupChamp": "Jabari Panther",
-            "notes": "Do NOT parry; bait Heavies/specials and cancel Heavy directly into specials to bypass Unstoppable."
+            "backupChamp": null,
+            "notes": "Knock him down to switch off Make A Stand. Don't Parry, and don't Intercept while he is dashing: Mighty Charge makes him Debuff Immune, which gives him Fury and then Unstoppable. The loop is: bait Heavy and punish with your Heavy, bait SP1 and punish with your Heavy. Big SP2s follow easily."
           },
           {
             "fightNumber": 11,
             "defender": "Scorpion",
-            "approxHp": "Section 2",
+            "approxHp": "1 death in one run",
             "primaryChamp": "Jabari Panther",
-            "backupChamp": "Tigra",
-            "notes": "SP1 spam with Jabari Panther; punish SP2 only and use Unstoppable safely."
+            "backupChamp": null,
+            "notes": "Live at one bar of Power and spend it at once: Beat The Buzzer takes half your health if you sit on a bar, and Languor hits you if you reach zero. Slow Learner punishes Specials less than 15 seconds apart with Petrify, which her Cleanse helps with. Knock him down to switch off Make A Stand. Get Bleeds on him during The Hunt and finish with a Heavy."
           },
           {
             "fightNumber": 12,
             "defender": "Kraven",
-            "approxHp": "Section 2",
+            "approxHp": "2 deaths in one run",
             "primaryChamp": "Tigra",
-            "backupChamp": "Jabari Panther",
-            "notes": "Drop Neutralize, bait Heavy, neutralize Unblockable, and loop SP1 into SP2; last hit of SP2 cannot be ducked."
+            "backupChamp": null,
+            "notes": "He starts Unblockable, so don't open with a Parry. Knock him down with a Special and get Neutralize on him so his Unstoppable never appears. Your only Power comes from his Specials (Matador). Punish SP2 by dashing back and in again. If he throws SP1, dash in, let one Medium land and throw your SP1 at once to clear the trap before it roots you. Don't block, and don't stay far away (Outside In)."
           },
           {
             "fightNumber": 13,
-            "defender": "Overseer",
-            "approxHp": "Section 2",
-            "primaryChamp": "Jabari Panther",
-            "backupChamp": "Tigra",
-            "notes": "Jabari's Cleanse handles Parry and Encroaching Stun cleanly; dash in before last hit of SP1 to save space."
+            "defender": "The Overseer",
+            "approxHp": "6 deaths in one run",
+            "primaryChamp": "Tigra",
+            "backupChamp": "Jabari Panther",
+            "notes": "Use Tigra if she is your higher rank: his Heavy and Specials are easy to punish with yours. He is immune to Nullify and Stagger but not Neutralize, which keeps his Feats of Power Buffs off. Encroaching Stun hits every 20 seconds unless you are mid-Special, so time an SP1 or SP2 for it; don't count on SP3. Limber shortens the Stun. Some damage from his Retaliation is unavoidable."
           },
           {
             "fightNumber": 14,
             "defender": "Crossbones",
-            "approxHp": "Section 2",
+            "approxHp": "3 deaths in one run",
             "primaryChamp": "Jabari Panther",
-            "backupChamp": "Tigra",
-            "notes": "Clean Biohazard/Bane matchup for Jabari Panther; use Relic if needed to help transfer Bane."
+            "backupChamp": null,
+            "notes": "Jabari Panther only: Biohazard would kill Tigra, and her Cleanse removes it. He takes no damage with fewer than three Buffs (Inflated Ego), so let him build them. Don't let him hit your Block; Vital Strikes heals him heavily. Manage Bane by baiting SP1 and Heavy early, never leaving the curse on yourself to the last second."
           },
           {
             "fightNumber": 15,
             "defender": "Bishop",
-            "approxHp": "Section 2",
+            "approxHp": "0 deaths in one run",
             "primaryChamp": "Tigra",
-            "backupChamp": "Jabari Panther",
-            "notes": "Dex and Heavy-punish; punish SP2 (dex -> medium -> duck) and alternate SP1/SP2."
+            "backupChamp": null,
+            "notes": "Duel him first, then it is a Tigra nuke. Bait SP2 only; if he throws SP1, back off and wait out the Incinerate even if your Senses drop. Punish his Heavy after the first hit, before the gun fires. For SP2, dash in with a Medium after the first move and release Heavy as the beam arrives. Alternate your SP1 and SP2 (Hurt Locker), keep throwing Specials for Meltdown and stay in contact (Shock Tether)."
           },
           {
             "fightNumber": 16,
             "defender": "Dormammu",
-            "approxHp": "Section 2",
+            "approxHp": "5 deaths in one run",
             "primaryChamp": "Jabari Panther",
-            "backupChamp": "Tigra",
-            "notes": "Spam SP1 to build 3+ buffs, let Degen trigger, then Heavy/Special to transfer it back to Dormammu; bait SP2."
+            "backupChamp": null,
+            "notes": "Jabari Panther only; Neutralize gets in the way of the Buffs you need. He takes no damage until you have three Placebo Buffs. Knock him down while Degeneration is on you: No Surrender! moves it to him for big damage. Push him to SP2 and bait it (Parry the first projectile or dash back at the end), which gives him fewer chances to use Footloose's Evade and Unstoppable. Wait those out, and expect a revive or two."
           },
           {
             "fightNumber": 17,
-            "defender": "Nameless Thanos (Boss)",
-            "approxHp": "Boss",
+            "defender": "Nameless Thanos",
             "primaryChamp": "Tigra",
-            "backupChamp": "Jabari Panther",
-            "notes": "Phase 1: hold Heavy to punish SP1; Phase 2: Reverse Controls heavy-chain below SP2; Phase 3 (40% Stun Immune): stack Armor Breaks, intercept to transfer, and immediately SP3."
+            "backupChamp": null,
+            "notes": "Phase 1: he only throws SP1, a cocoon that reflects damage; keep Power so a Special can break it. Phase 2: SP2 inverts your controls and raises your Attack, so stay inverted (a Light combo ender would restore them) and watch for fake projectiles; one big SP2 nearly skips the phase. Phase 3: intercept his SP3 dash, then use that window to land SP3; outside it he is Indestructible. If you hold Block and bait Heavies he often holds his Specials."
           }
         ]
-      }
+      },
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=JQB5piA8Iyw",
+          "title": "Fight-by-fight guide to this challenge",
+          "by": "Campo MC"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=FA4LpcMK2gQ",
+          "title": "Full run with death counts",
+          "by": "Wolframite"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=foWfunnfN2o&t=5667s",
+          "title": "Fintech's stream run, the source of most of Wolframite's strategy",
+          "by": "Fintech"
+        }
+      ]
     },
     {
       "id": "ccp-1-feb-2024-6-fintech-s-challenge-one-man-show",

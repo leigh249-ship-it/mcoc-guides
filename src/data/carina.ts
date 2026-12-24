@@ -13,13 +13,14 @@ export interface CarinaChallenge {
     strategy: string; masteryTweaks?: string | null; hazards?: string | null;
   };
   pathGuide?: PathGuide;
+  videos?: { url: string; title: string; by: string }[];
 }
 export interface PathFight {
   fightNumber: number; defender: string; approxHp?: string | null;
   primaryChamp?: string | null; backupChamp?: string | null; notes?: string | null;
 }
 export interface PathGuide {
-  pathName: string; recommendedTeam?: string | null; globalNotes?: string | null; pathFights: PathFight[];
+  pathName: string; mapId?: string; recommendedTeam?: string | null; globalNotes?: string | null; pathFights: PathFight[];
 }
 export interface CarinaVolume {
   id: string; name: string; releaseDateLabel: string; progressionMin: string;
@@ -44,4 +45,5 @@ export const verdictStyle: Record<string, string> = {
   optimal: 'text-emerald-300 border-emerald-500/40 bg-emerald-500/10',
   viable: 'text-amber-300 border-amber-500/40 bg-amber-500/10',
   notRecommended: 'text-red-300 border-red-500/40 bg-red-500/10',
+  not_recommended: 'text-red-300 border-red-500/40 bg-red-500/10',
 };
