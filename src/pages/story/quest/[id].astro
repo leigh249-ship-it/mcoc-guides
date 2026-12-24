@@ -126,7 +126,7 @@ const pathNodes = [...new Set(quest.pathGuide?.paths.flatMap((p) => p.fights.fla
       <h2 class="text-xl font-semibold">{quest.bosses.length > 1 ? 'Boss choices' : 'Boss'}</h2>
       {quest.choiceNodeBeforeBoss && <p class="text-sm text-zinc-400">A Choice Node sits before the boss, so you can swap in a full-health counter from your roster.</p>}
       <div class="space-y-4">{quest.bosses.map((b) => <BossDetail boss={b} champSlug={slugFor(b)} />)}</div>
-      {quest.bosses.some((b) => b.coreMechanics) && <p class="text-xs text-zinc-500">Boss mechanics draw on <a class="underline text-blue-400" href="https://marvel-contestofchampions.fandom.com/" target="_blank" rel="noopener">the MCOC wiki</a> and <a class="underline text-blue-400" href="https://www.mcocvault.com/" target="_blank" rel="noopener">MCOC Vault</a> node data.</p>}
+      {quest.bosses.some((b) => b.coreMechanics) && <p class="text-xs text-zinc-500">Boss mechanics draw on <a class="underline text-blue-400" href="https://marvel-contestofchampions.fandom.com/" target="_blank" rel="noopener">the MCOC wiki</a> and <a class="underline text-blue-400" href="https://www.mcocvault.com/" target="_blank" rel="noopener">MCOC Vault</a>'s quest data.</p>}
     </section>
 
     {quest.routes && (
