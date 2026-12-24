@@ -23,6 +23,8 @@
     "Special 3 (The Way of the Hunter): Grants Cruelty Buff (+188.89 to +305.56 Crit Damage) until knocked down. If Rooted, opponent gains no Power during SP3 and Cruelty potency doubles; otherwise springs any placed Trap."
   ],
   "awakening": {
+    "needed": "Nice to Have",
+    "sigLevel": "Makes his Bleeds Critical and his dashes break Blocks while the Opponent is Rooted.",
     "summary": "Entrapment - Passive: While opponent is Rooted, Dash Attacks grant Trample Passive (Unblockable except vs Well-Timed Blocks) and all Bleeds become Critical Bleeds, multiplying potency by 100-170.03% (2-4★) / 102.45-200% (5-7★) of Critical Damage."
   },
   "notableSynergies": [],
@@ -36,5 +38,6 @@
   },
   "defenseTips": "Stay off his Trap, which Roots you and slows your Power gain. Use Bleed immunity, and do not lean on non-damaging Debuffs: each one shortens the next.",
   "bestRelic": "Black Widow or Valkyrie battlecast",
-  "relicSourceUrl": "https://www.mcocguideblog.com/2025/02/mcoc-relic-guide.html"
+  "relicSourceUrl": "https://www.mcocguideblog.com/2025/02/mcoc-relic-guide.html",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-kraven/"
 }

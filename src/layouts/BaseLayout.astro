@@ -259,6 +259,8 @@ const shareImage = new URL('/og-image.png', Astro.site).href;
               element: '#pagefind-search',
               showSubResults: true,
               showImages: false,
+              // Ægon is spelled with Æ on the site, so let "Aegon" find him too.
+              processTerm: (term) => term.replace(/\bae(?=gon?\b)/gi, 'Æ'),
             });
           } catch {
             searchContainer.innerHTML =

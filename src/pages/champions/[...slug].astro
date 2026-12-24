@@ -42,9 +42,14 @@ const HOW = 'How to play: ';
 const howLine = champ.utility.find((u) => u.startsWith(HOW))?.slice(HOW.length);
 const howToUse = howLine && howLine[0].toUpperCase() + howLine.slice(1);
 const utility = champ.utility.filter((u) => !u.startsWith(HOW));
+
+// Unique text for search results and shared links; the tip goes in only if it fits.
+const baseDescription = `${champ.name} (${champ.class}) MCOC guide: how to use and fight, awakening, abilities and immunities.`;
+const withTip = champ.rotations ? `${baseDescription} ${champ.rotations.short}` : baseDescription;
+const description = withTip.length <= 200 ? withTip : baseDescription;
 ---
 
-<BaseLayout title={champ.name} maxWidth="max-w-4xl">
+<BaseLayout title={champ.name} description={description} maxWidth="max-w-4xl">
   <div class="space-y-8">
     <header class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 border-b border-zinc-800 pb-6">
       <div>

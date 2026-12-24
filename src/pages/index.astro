@@ -5,6 +5,7 @@ import { STORY_ACTS } from '../data/storyMenu';
 import { storyCount, getAct } from '../data/story';
 const storyTotal = STORY_ACTS.reduce((n, a) => n + storyCount(a.act), 0);
 import { SPECIAL_QUESTS } from '../data/specialQuests';
+import { dataGuides } from '../data/specialGuides';
 import { carinaVolumes, carinaChallenges } from '../data/carina';
 
 const [storyQuests, epilogueQuests, everestGuides, champions] =
@@ -36,9 +37,8 @@ const sortedEpilogue = [...epilogueQuests].sort(
     a.data.part - b.data.part || (a.data.quest ?? 0) - (b.data.quest ?? 0)
 );
 
-const sortedEverest = [...everestGuides].sort((a, b) =>
-  a.data.title.localeCompare(b.data.title)
-);
+// Most Special Quest guides are data files; same total as /special-quests.
+const specialGuideCount = everestGuides.length + dataGuides.length;
 ---
 
 <BaseLayout title="Home" maxWidth="max-w-6xl">
@@ -71,7 +71,7 @@ const sortedEverest = [...everestGuides].sort((a, b) =>
             <span class="font-semibold text-zinc-100 group-hover:text-emerald-300">Story</span>
             <span class="text-xs text-zinc-400">{storyQuests.length + sortedEpilogue.length + storyTotal}</span>
           </div>
-          <p class="text-xs text-zinc-500 mt-1">Acts 6–9 & Epilogue paths, boss phases.</p>
+          <p class="text-xs text-zinc-500 mt-1">Every Act and the Epilogue: paths and boss fights.</p>
         </a>
 
         <a href="#carina" class="group rounded-xl bg-zinc-950/80 border border-zinc-800 p-4 hover:border-amber-500/60 transition">
@@ -87,7 +87,7 @@ const sortedEverest = [...everestGuides].sort((a, b) =>
           <span class="text-xs uppercase tracking-wider text-purple-400 font-semibold">Endgame</span>
           <div class="mt-1 flex items-baseline justify-between gap-2">
             <span class="font-semibold text-zinc-100 group-hover:text-purple-300">Special Quests</span>
-            <span class="text-xs text-zinc-400">{sortedEverest.length}</span>
+            <span class="text-xs text-zinc-400">{specialGuideCount}</span>
           </div>
           <p class="text-xs text-zinc-500 mt-1">Necropolis, Epoch, Crucible & more.</p>
         </a>
@@ -127,7 +127,7 @@ const sortedEverest = [...everestGuides].sort((a, b) =>
     <section id="special-quests" class="space-y-5 scroll-mt-24">
       <div class="flex items-center justify-between border-b border-zinc-800 pb-3">
         <h2 class="text-2xl font-bold">Special Quests</h2>
-        <a href="/special-quests" class="text-xs text-zinc-400 hover:text-zinc-200">{sortedEverest.length} published</a>
+        <a href="/special-quests" class="text-xs text-zinc-400 hover:text-zinc-200">{specialGuideCount} published</a>
       </div>
       <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
         {SPECIAL_QUESTS.map((q) => (

@@ -58,7 +58,7 @@ const classColors: Record<string, string> = {
 };
 ---
 
-<BaseLayout title="Champion Directory" maxWidth="max-w-6xl">
+<BaseLayout title="Champion Directory" description={`All ${allChampions.length} MCOC champions. Filter by class, immunities, utility and tags, then open a page for rotations, awakening, synergies and counters.`} maxWidth="max-w-6xl">
   <div class="space-y-8">
     <header class="border-b border-zinc-800 pb-6 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
       <div>
@@ -132,7 +132,9 @@ const classColors: Record<string, string> = {
     <section id="champ-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
       {allChampions.map((entry) => {
         const c = entry.data;
-        const searchBlob = `${c.name} ${c.tags.join(' ')}`.toLowerCase();
+        // Also match names typed without special letters (Aegon, Joaquin).
+        const plainName = c.name.replace(/Æ/g, 'Ae').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+        const searchBlob = [...new Set([c.name, plainName, ...c.tags])].join(' ').toLowerCase();
         const imm = immunityInfo(c.immunities);
         const immBlob = [...imm.full, ...imm.partial].map((n) => n.toLowerCase()).join('|');
         const immDisplay = [...imm.full, ...imm.partial.map((n) => n + '*'), ...imm.other.filter((o) => o.length <= 45)].join(', ');
