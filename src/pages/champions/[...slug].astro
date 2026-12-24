@@ -52,7 +52,7 @@ const recommendedGroups = (Object.keys(categoryColors) as RecommendedCategory[])
           ))}
         </div>
       </div>
-      <MasteryToggle />
+      {champ.rotations?.suicides && <MasteryToggle />}
     </header>
 
     {(champ.suicideRating || champ.awakening.needed || champ.bestRelic || champ.suicideNotes) && (

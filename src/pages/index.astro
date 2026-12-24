@@ -6,7 +6,6 @@ import { storyCount, getAct } from '../data/story';
 const storyTotal = STORY_ACTS.reduce((n, a) => n + storyCount(a.act), 0);
 import { SPECIAL_QUESTS } from '../data/specialQuests';
 import { carinaVolumes, carinaChallenges } from '../data/carina';
-import MasteryToggle from '../components/MasteryToggle.astro';
 
 const [storyQuests, epilogueQuests, everestGuides, champions] =
   await Promise.all([
@@ -51,11 +50,8 @@ const sortedEverest = [...everestGuides].sort((a, b) =>
             MCOC Completion Guides & Champion Hub
           </h1>
           <p class="text-zinc-400 text-sm sm:text-base">
-            Fast, text-first path breakdowns, boss phase guides, and champion rotations—with built-in Standard and Suicide (Recoil) mastery toggles.
+            Fast, text-first path breakdowns, boss phase guides, and champion rotations, with Suicides (Recoil) advice for the quests.
           </p>
-        </div>
-        <div class="shrink-0">
-          <MasteryToggle />
         </div>
       </div>
 
@@ -66,7 +62,7 @@ const sortedEverest = [...everestGuides].sort((a, b) =>
             <span class="font-semibold text-zinc-100 group-hover:text-blue-300">Champions</span>
             <span class="text-xs text-zinc-400">{champions.length}</span>
           </div>
-          <p class="text-xs text-zinc-500 mt-1">Filter by class, utility & Suicides.</p>
+          <p class="text-xs text-zinc-500 mt-1">Filter by class, immunities & utility.</p>
         </a>
 
         <a href="#story" class="group rounded-xl bg-zinc-950/80 border border-zinc-800 p-4 hover:border-emerald-500/60 transition">

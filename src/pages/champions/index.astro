@@ -33,7 +33,20 @@ function immunityInfo(list: string[]) {
   for (const f of full) partial.delete(f);
   return { full: [...full], partial: [...partial], other };
 }
-const UTILITY_FILTERS = ['Slow', 'Heal Block', 'Heal Reversal', 'Nullify', 'Armor Break', 'True Strike', 'Power Control', 'Miss', 'Evade', 'Ability Accuracy'];
+const UTILITY_PATTERNS: Record<string, RegExp> = {
+  Slow: /\bslow(s|ed|ing)?\b/i,
+  'Heal Block': /\bheal block(s|ed|ing)?\b/i,
+  Nullify: /\bnullif(y|ies|ying)\b/i,
+  'Armor Break': /\barmor break(s|ing)?\b/i,
+  'True Strike': /\btrue strikes?\b/i,
+  'Power Control': /\bpower (lock|drain|steal|burn)(s|ed|ing)?\b/i,
+  Miss: /\bmiss(es|ed)?\b/i,
+  Evade: /\bevad(e|es|ed|ing)\b/i,
+  'Ability Accuracy': /\bability accuracy\b/i,
+};
+const UTILITY_FILTERS = Object.keys(UTILITY_PATTERNS);
+
+const showSuicideFilter = allChampions.filter((c) => c.data.suicideRating).length * 2 >= allChampions.length;
 
 const classColors: Record<string, string> = {
   Mutant: 'bg-amber-500/20 text-amber-300 border-amber-500/30',
@@ -51,7 +64,7 @@ const classColors: Record<string, string> = {
       <div>
         <h1 class="text-3xl font-bold">Champion Directory</h1>
         <p class="text-sm text-zinc-400 mt-1">
-          Filter by class, immunities, utility, tags, or Suicide mastery compatibility.
+          Filter by class, immunities, utility or tags{showSuicideFilter && ', or Suicide mastery compatibility'}.
         </p>
       </div>
       <div class="text-sm text-zinc-400">
@@ -105,10 +118,12 @@ const classColors: Record<string, string> = {
         </div>
 
         <div class="flex items-center gap-4">
+          {showSuicideFilter && (
           <label class="inline-flex items-center gap-2 text-sm text-zinc-300 cursor-pointer select-none">
             <input id="filter-suicides" type="checkbox" class="rounded bg-zinc-950 border-zinc-700 text-emerald-500 focus:ring-0" />
             <span>Suicide-Friendly Only</span>
           </label>
+          )}
           <button id="reset-filters" type="button" class="text-xs text-zinc-400 hover:text-zinc-200 underline">Reset</button>
         </div>
       </div>
@@ -121,7 +136,8 @@ const classColors: Record<string, string> = {
         const imm = immunityInfo(c.immunities);
         const immBlob = [...imm.full, ...imm.partial].map((n) => n.toLowerCase()).join('|');
         const immDisplay = [...imm.full, ...imm.partial.map((n) => n + '*'), ...imm.other.filter((o) => o.length <= 45)].join(', ');
-        const utilBlob = c.utility.join(' | ').toLowerCase();
+        const utilText = c.utility.join(' | ').replace(/\bimmun(e|ity) to [^.;|]*/gi, '');
+        const utilBlob = UTILITY_FILTERS.filter((u) => UTILITY_PATTERNS[u].test(utilText)).join('|').toLowerCase();
         return (
           <a
             href={`/champions/${entry.id}`}
@@ -148,7 +164,7 @@ const classColors: Record<string, string> = {
             {c.utility.length > 0 && (
               <div class="flex flex-wrap gap-1">
                 {c.utility.slice(0, 3).map((u) => (
-                  <span class="text-[11px] px-2 py-0.5 rounded bg-zinc-950 border border-zinc-800 text-zinc-300">{u}</span>
+                  <span class="text-[11px] px-2 py-0.5 rounded bg-zinc-950 border border-zinc-800 text-zinc-300"><span class="line-clamp-2">{u}</span></span>
                 ))}
               </div>
             )}
@@ -198,14 +214,14 @@ const classColors: Record<string, string> = {
       const query = searchInput.value.trim().toLowerCase();
       const imms = Array.from(immunityBoxes).filter((b) => b.checked).map((b) => b.value);
       const utils = Array.from(utilityBoxes).filter((b) => b.checked).map((b) => b.value);
-      const suicidesOnly = suicideCheckbox.checked;
+      const suicidesOnly = !!suicideCheckbox?.checked;
       let visible = 0;
       cards.forEach((card) => {
         const show =
           (!query || card.dataset.search.includes(query)) &&
           (!activeClass || card.dataset.class === activeClass) &&
           imms.every((i) => card.dataset.immunities.split('|').includes(i)) &&
-          utils.every((u) => card.dataset.utility.includes(u)) &&
+          utils.every((u) => card.dataset.utility.split('|').includes(u)) &&
           (!suicidesOnly || card.dataset.suicide === 'Friendly');
         card.classList.toggle('hidden', !show);
         if (show) visible++;
@@ -230,14 +246,14 @@ const classColors: Record<string, string> = {
     searchInput.addEventListener('input', applyFilters);
     immunityBoxes.forEach((b) => b.addEventListener('change', () => { updateImmunityLabel(); applyFilters(); }));
     utilityBoxes.forEach((b) => b.addEventListener('change', () => { updateUtilityLabel(); applyFilters(); }));
-    suicideCheckbox.addEventListener('change', applyFilters);
+    suicideCheckbox?.addEventListener('change', applyFilters);
     resetBtn.addEventListener('click', () => {
       searchInput.value = '';
       immunityBoxes.forEach((b) => { b.checked = false; });
       updateImmunityLabel();
       utilityBoxes.forEach((b) => { b.checked = false; });
       updateUtilityLabel();
-      suicideCheckbox.checked = false;
+      if (suicideCheckbox) suicideCheckbox.checked = false;
       classButtons[0].click();
     });
   </script>
