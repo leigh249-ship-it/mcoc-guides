@@ -12,14 +12,17 @@
     "Critical Hits have a 55% chance to Armor Break (5 seconds)",
     "8% chance on all attacks to boost Critical Rating for 6 seconds",
     "Heavy Attacks Nullify 1 Cruelty, Fury and Precision Buff",
-    "Concentration (Signature Ability): 21% chance to reduce Armor Rating for 14 seconds; the effect is lost if incoming attacks break his concentration"
+    "Concentration (Signature Ability): 21% chance to reduce Armor Rating for 14 seconds; the effect is lost if incoming attacks break his concentration",
+    "Special 1 (Good Fortune Thunder Kick): a single heavy kick taught by Lei-Kung the Thunderer. No effect of its own: it relies on his Critical Armor Breaks and Signature Ability",
+    "Special 2 (Shattering Golden Star Blow): a technique learned from the Immortal Weapons. No effect of its own",
+    "Special 3 (Shou-Lao the Undying): a Chi-charged flurry of punches. No effect of its own"
   ],
   "awakening": {
-    "summary": "Concentration reduces enemy Armor Rating, and the wiki's dev notes say it helps most when the opponent has a lot of Armor Buffs."
+    "summary": "Concentration: a 21% chance to lower enemy Armor Rating for 14 seconds (118.42 to 615.53 at 6★, by Signature Level), lost if incoming attacks break it. Worth most against opponents with many Armor Ups."
   },
   "rotations": {
     "short": "Chain combos to raise his Critical chance, and use the Critical Armor Breaks to strip Armor from champions that depend on it, such as Killmonger or Mysterio.",
-    "long": "Avoid taking hits while Concentration is active. Use Heavy Attacks to remove Cruelty, Fury and Precision Buffs. The wiki lists no mechanical effects for his Special Attacks."
+    "long": "Avoid taking hits while Concentration is active, and use Heavy Attacks to strip Cruelty, Fury and Precision Buffs. His Specials add nothing of their own."
   },
   "defenseTips": "Incoming attacks break Concentration, so aggressive opponents cancel his Signature Ability effect.",
   "notableSynergies": [

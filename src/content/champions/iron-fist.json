@@ -13,16 +13,19 @@
     "Critical Hits have a 55% chance to Armor Break (5 seconds)",
     "8% chance on all attacks to boost Critical Rating for 6 seconds",
     "Heavy Attacks Nullify 1 Cruelty, Fury and Precision Buff",
-    "Focus (Signature Ability): 21% chance on all attacks to reduce Armor Rating, stacking with each activation"
+    "Focus (Signature Ability): 21% chance on all attacks to reduce Armor Rating, stacking with each activation",
+    "Special 1 (Good Fortune Thunder Kick): a single heavy kick taught by Lei-Kung the Thunderer. No effect of its own: it relies on his Critical Armor Breaks and Signature Ability",
+    "Special 2 (Shattering Golden Star Blow): a technique learned from the Immortal Weapons. No effect of its own",
+    "Special 3 (Shou-Lao the Undying): a Chi-charged flurry of punches. No effect of its own"
   ],
   "awakening": {
     "needed": "Nice to Have",
     "sigLevel": "Low Signature Ability level still reaches nearly top damage",
-    "summary": "The wiki's dev notes say he needs his Signature Ability to Armor Break frequently, but that even a low Signature level nearly reaches his top damage."
+    "summary": "Focus: every attack has a 21% chance to lower the opponent’s Armor Rating, stacking with each activation (93.75 to 486.41 per activation at 6★, by Signature Level). He wants it to Armor Break often, but even a low Signature Level gets him close to his top damage."
   },
   "rotations": {
     "short": "Land Critical Hits to Armor Break the opponent, and keep attacking so Focus stacks cumulative Armor Rating reductions.",
-    "long": "Use Heavy Attacks to remove Cruelty, Fury and Precision Buffs, which the wiki notes works well against Cosmic Champions. The wiki lists no mechanical effects for his Special Attacks."
+    "long": "Use Heavy Attacks to strip Cruelty, Fury and Precision Buffs, which works well into Cosmic champions. His Specials add nothing of their own, so fire whichever fits and keep hitting."
   },
   "defenseTips": "His damage depends on Armor Break, so opponents without Armor, or who are immune to Armor Break, blunt him.",
   "notableSynergies": [

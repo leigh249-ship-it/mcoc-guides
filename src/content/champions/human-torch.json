@@ -19,14 +19,17 @@
     "Temperature (raised by charging Heavy Attacks): at 10 his attacks cannot Miss, and it lengthens his Incinerates",
     "Flame On! Pre-Fight Ability: all his Incinerates become Nova Flames for the fight",
     "Nova Form: Nova Flames reduce Block Proficiency by 100% and inflict Power Sting",
-    "His basic attacks deal Energy Damage"
+    "His basic attacks deal Energy Damage",
+    "Special 1 (Hot Head): fireballs, then a long-range flame blast. The first hit adds 5 Temperature and freezes it for 6.5 seconds; a Blocked last hit gives him a Smoulder",
+    "Special 2 (Hotshot): flying flame punches. 3 second Stun, and each of the last two hits Incinerates for 52.5 to 3035.7 (2★ to 7★) over 5 seconds (a Blocked one Smoulders him instead)",
+    "Special 3 (Supernova): a Nova Flame dealing 175 to 10119 (2★ to 7★) over 5 seconds; he enters Nova Form for 7 seconds and gains 2 Smoulders"
   ],
   "awakening": {
-    "summary": "The wiki lists his Signature Ability as a way to regain the Persistent Charge used by Flame On!."
+    "summary": "Rekindle: if he starts a fight with no Persistent Charge and Flame On! is not active, he has a 10.05 to 20% chance to regain one, rising by 12.06 to 40.01% after every failure (by Signature Level)."
   },
   "rotations": {
     "short": "Stun the opponent with Parry, then charge a Heavy Attack to raise Temperature. At 20 Temperature, put on a lot of long Incinerates.",
-    "long": "Keep the opponent at 7 Incinerates at 20 Temperature to enter Nova Form, where Nova Flames and Power Sting punish Special Attacks. The wiki does not list his Special Attack effects in the part I read."
+    "long": "Keep the opponent at 7 Incinerates at 20 Temperature to enter Nova Form, where Nova Flames and Power Sting punish their Special Attacks. Special 3 gets you into Nova Form immediately."
   },
   "defenseTips": "He is strong against Mystics, especially Mephisto, because their attacks raise his Temperature. Incinerate Immune champions like Red Hulk are a problem, since he can only bypass them with Nova Flames from Special 3 or his Pre-Fight ability.",
   "notableSynergies": [],
