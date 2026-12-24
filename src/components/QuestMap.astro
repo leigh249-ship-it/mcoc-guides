@@ -27,17 +27,17 @@ const source = sourceUrl ?? `https://www.mcocvault.com/quests/${a === 'e' ? 'epi
       </ol>
     </details>}
     <details class="text-sm">
-      <summary class="cursor-pointer font-semibold text-zinc-200">Defenders and their nodes ({map.fights.length})</summary>
+      <summary class="cursor-pointer font-semibold text-zinc-200">{used.length ? 'Defenders and their nodes' : 'Defenders'} ({map.fights.length})</summary>
       <ul class="mt-2 space-y-1 text-zinc-300">
-        {map.fights.map((f) => <li><strong class="text-zinc-100">{f.d}{f.boss ? ' (boss)' : ''}:</strong> {f.n.length ? f.n.join(', ') : 'global nodes only'}</li>)}
+        {map.fights.map((f) => <li><strong class="text-zinc-100">{f.d}{f.boss ? ' (boss)' : ''}{used.length ? ':' : ''}</strong> {f.n.length ? f.n.join(', ') : map.global.length ? 'global nodes only' : used.length ? 'no nodes' : ''}</li>)}
       </ul>
     </details>
-    <details class="text-sm">
+    {used.length > 0 && <details class="text-sm">
       <summary class="cursor-pointer font-semibold text-zinc-200">What each node does ({used.length})</summary>
       <dl class="mt-2 space-y-2">
         {used.map((name) => <div><dt class="text-zinc-100 font-semibold">{name}</dt><dd class="text-zinc-400">{nodes[name]}</dd></div>)}
       </dl>
-    </details>
+    </details>}
     <p class="text-xs text-zinc-500">Map, defender and node data from <a class="underline text-blue-400" href={source} target="_blank" rel="noopener">MCOC Vault</a>. Game content may have changed since it was collected.</p>
   </section>
 )}

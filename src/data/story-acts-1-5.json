@@ -693,6 +693,1031 @@
      ]
     }
    ]
+  },
+  {
+   "title": "Escalation",
+   "releaseDate": "December 10, 2014 (redesigned November 10, 2021)",
+   "energyPerTile": 1,
+   "progressionUnlock": "Completing the Act awards the Contender title.",
+   "summary": "One chapter. No quest or boss nodes anywhere in the Act, and defenders are 2★ and 3★.",
+   "rewards": {
+    "completion": [
+     "1x 3-Star Nexus Hero Crystal",
+     "100 Units",
+     "1x Tier 3 Basic Catalyst",
+     "1x Tier 2 Class Catalyst Crystal",
+     "3x Tier 2 Basic Catalyst",
+     "10x Tier 5 Basic ISO-8",
+     "20,000 Gold"
+    ],
+    "exploration": [
+     "2x 3-Star Nexus Hero Crystal",
+     "3x Tier 3 Basic Catalyst",
+     "2x Tier 2 Class Catalyst Crystal",
+     "1x 3-Star Awakening Gem",
+     "50x 3-Star Signature Stones",
+     "150 Units",
+     "60,000 Gold"
+    ]
+   },
+   "act": 2,
+   "chapters": [
+    {
+     "id": "2-1",
+     "chapter": 1,
+     "title": "Surrender to the Contest",
+     "quests": [
+      {
+       "id": "2-1-1",
+       "act": 2,
+       "chapter": 1,
+       "questNumber": 1,
+       "title": "New Recruits",
+       "energyPerTile": 1,
+       "questType": "single-boss",
+       "difficulty": {
+        "score": 1,
+        "label": "Very easy"
+       },
+       "keyNotes": "Two paths that meet at Deadpool. Recommended team rating 825.",
+       "rewards": {
+        "completion": [
+         "5 Tier 5 Basic ISO-8",
+         "10 Tier 4 Basic ISO-8",
+         "15 Tier 3 Basic ISO-8",
+         "33 Tier 2 Basic ISO-8",
+         "Level 1 Revive",
+         "10 Units",
+         "Tier 1 Basic Catalyst",
+         "Tier 2 Class Catalyst Crystal",
+         "2 Tier 3 Basic Catalyst",
+         "40,000 Gold"
+        ],
+        "exploration": [
+         "5 Tier 5 Basic ISO-8",
+         "10 Tier 4 Basic ISO-8",
+         "15 Tier 3 Basic ISO-8",
+         "33 Tier 2 Basic ISO-8",
+         "50 Units",
+         "Level 1 Revive",
+         "Tier 1 Class Catalyst Crystal",
+         "Tier 3 Class Catalyst Crystal",
+         "2 Premium Hero Crystal",
+         "40,000 Gold"
+        ]
+       },
+       "standard": {
+        "teams": "Any 4★ champion",
+        "strategy": "Take either path. Do not let Deadpool drag the fight out."
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "strategy": "Short fights and no nodes, so recoil and poison never add up."
+       },
+       "pathGuide": {
+        "paths": [
+         {
+          "name": "Upper branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Angela",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Howard the Duck",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Sentry",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Iron Man",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Nebula",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Green Goblin",
+            "classes": "Tech"
+           }
+          ]
+         },
+         {
+          "name": "Lower branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Superior Iron Man",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Wolverine",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Doctor Voodoo",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Red Hulk",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Blade",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Venom the Duck",
+            "classes": "Cosmic"
+           }
+          ]
+         }
+        ]
+       },
+       "bosses": [
+        {
+         "name": "Deadpool",
+         "class": "Mutant",
+         "chapterBoss": false,
+         "questNotes": "3★, rank 1, level 6.",
+         "coreMechanics": "Regenerates steadily (awakened) and Bleeds with Special 1 and 2.",
+         "weakness": "Burst damage.",
+         "recommendedCounters": [
+          {
+           "champion": "Warlock",
+           "why": "Bleed immune."
+          },
+          {
+           "champion": "Hercules",
+           "why": "High damage ends the regeneration race early."
+          }
+         ]
+        }
+       ],
+       "source": {
+        "label": "MCOC wiki",
+        "url": "https://marvel-contestofchampions.fandom.com/wiki/New_Recruits",
+        "note": "Line-up checked against the"
+       }
+      },
+      {
+       "id": "2-1-2",
+       "act": 2,
+       "chapter": 1,
+       "questNumber": 2,
+       "title": "The Mad Titan",
+       "energyPerTile": 1,
+       "questType": "single-boss",
+       "difficulty": {
+        "score": 1,
+        "label": "Very easy"
+       },
+       "keyNotes": "Two paths that meet at Black Panther. Recommended team rating 900.",
+       "rewards": {
+        "completion": [
+         "5 Tier 5 Basic ISO-8",
+         "10 Tier 4 Basic ISO-8",
+         "15 Tier 3 Basic ISO-8",
+         "33 Tier 2 Basic ISO-8",
+         "Level 1 Revive",
+         "10 Units",
+         "Tier 1 Basic Catalyst",
+         "Tier 2 Class Catalyst Crystal",
+         "2 Tier 3 Basic Catalyst",
+         "40,000 Gold"
+        ],
+        "exploration": [
+         "5 Tier 5 Basic ISO-8",
+         "10 Tier 4 Basic ISO-8",
+         "15 Tier 3 Basic ISO-8",
+         "33 Tier 2 Basic ISO-8",
+         "50 Units",
+         "Level 1 Revive",
+         "Tier 1 Class Catalyst Crystal",
+         "Tier 3 Class Catalyst Crystal",
+         "2 Premium Hero Crystal",
+         "40,000 Gold"
+        ]
+       },
+       "standard": {
+        "teams": "Any 4★ champion",
+        "strategy": "Take either path. Block less and hit more on Black Panther to avoid his Bleeds."
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "strategy": "Short fights and no nodes, so recoil and poison never add up."
+       },
+       "pathGuide": {
+        "paths": [
+         {
+          "name": "Upper branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Rocket Raccoon",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Gwenpool",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Deadpool (X-Force)",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Elektra",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Ghost Rider",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Beast (Legacy)",
+            "classes": "Mutant"
+           }
+          ]
+         },
+         {
+          "name": "Lower branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Captain America (WWII)",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Drax",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Punisher (Legacy)",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Venom the Duck",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Guillotine",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Falcon",
+            "classes": "Skill"
+           }
+          ]
+         }
+        ]
+       },
+       "bosses": [
+        {
+         "name": "Black Panther",
+         "class": "Skill",
+         "chapterBoss": false,
+         "questNotes": "3★, rank 1, level 7.",
+         "coreMechanics": "Bleeds on every critical hit and lowers your defensive Ability Accuracy as Bleeds stack.",
+         "weakness": "Bleed immunity removes most of his damage.",
+         "recommendedCounters": [
+          {
+           "champion": "Warlock",
+           "why": "Bleed immune."
+          },
+          {
+           "champion": "Colossus",
+           "why": "Bleed immune."
+          }
+         ]
+        }
+       ],
+       "source": {
+        "label": "MCOC wiki",
+        "url": "https://marvel-contestofchampions.fandom.com/wiki/The_Mad_Titan",
+        "note": "Line-up checked against the"
+       }
+      },
+      {
+       "id": "2-1-3",
+       "act": 2,
+       "chapter": 1,
+       "questNumber": 3,
+       "title": "Evolution",
+       "energyPerTile": 1,
+       "questType": "single-boss",
+       "difficulty": {
+        "score": 1,
+        "label": "Very easy"
+       },
+       "keyNotes": "Two paths that meet at Abomination. Recommended team rating 1,125.",
+       "rewards": {
+        "completion": [
+         "5 Tier 5 Basic ISO-8",
+         "10 Tier 4 Basic ISO-8",
+         "15 Tier 3 Basic ISO-8",
+         "33 Tier 2 Basic ISO-8",
+         "Level 1 Revive",
+         "10 Units",
+         "Tier 1 Basic Catalyst",
+         "Tier 2 Class Catalyst Crystal",
+         "2 Tier 3 Basic Catalyst",
+         "40,000 Gold"
+        ],
+        "exploration": [
+         "5 Tier 5 Basic ISO-8",
+         "10 Tier 4 Basic ISO-8",
+         "15 Tier 3 Basic ISO-8",
+         "33 Tier 2 Basic ISO-8",
+         "50 Units",
+         "Level 1 Revive",
+         "Tier 1 Class Catalyst Crystal",
+         "Tier 3 Class Catalyst Crystal",
+         "2 Premium Hero Crystal",
+         "40,000 Gold"
+        ]
+       },
+       "standard": {
+        "teams": "Any 4★ champion",
+        "strategy": "Take either path. Watch for Poison on contact with Abomination."
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "strategy": "Short fights and no nodes, so recoil and poison never add up."
+       },
+       "pathGuide": {
+        "paths": [
+         {
+          "name": "Upper branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Doctor Voodoo",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Civil Warrior",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Green Goblin",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Ultron (Classic)",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Apocalypse",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Karnak",
+            "classes": "Skill"
+           }
+          ]
+         },
+         {
+          "name": "Lower branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Scarlet Witch (Classic)",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Hulk",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Ms. Marvel (Kamala Khan)",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Ant-Man",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Archangel",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Captain Marvel (Classic)",
+            "classes": "Cosmic"
+           }
+          ]
+         }
+        ]
+       },
+       "bosses": [
+        {
+         "name": "Abomination",
+         "class": "Science",
+         "chapterBoss": false,
+         "questNotes": "3★, rank 2, level 10.",
+         "coreMechanics": "Contact can Poison you, cutting Health recovery. Bleeding him makes him Poison you.",
+         "weakness": "Poison immunity. Skip Bleed attackers.",
+         "recommendedCounters": [
+          {
+           "champion": "Warlock",
+           "why": "Poison immune."
+          },
+          {
+           "champion": "Hyperion",
+           "why": "Poison immune."
+          }
+         ]
+        }
+       ],
+       "source": {
+        "label": "MCOC wiki",
+        "url": "https://marvel-contestofchampions.fandom.com/wiki/Evolution_(Story_Quest)",
+        "note": "Line-up checked against the"
+       }
+      },
+      {
+       "id": "2-1-4",
+       "act": 2,
+       "chapter": 1,
+       "questNumber": 4,
+       "title": "Adaptation",
+       "energyPerTile": 1,
+       "questType": "single-boss",
+       "difficulty": {
+        "score": 1,
+        "label": "Very easy"
+       },
+       "keyNotes": "Three paths that meet at Phoenix. Recommended team rating 1,350.",
+       "rewards": {
+        "completion": [
+         "3 Tier 5 Basic ISO-8",
+         "5 Tier 4 Basic ISO-8",
+         "5 Tier 3 Basic ISO-8",
+         "15 Tier 2 Basic ISO-8",
+         "Level 1 Revive",
+         "10 Units",
+         "Tier 1 Basic Catalyst",
+         "Tier 2 Class Catalyst Crystal",
+         "2 Tier 3 Basic Catalyst",
+         "20,000 Gold"
+        ],
+        "exploration": [
+         "3 Tier 5 Basic ISO-8",
+         "5 Tier 4 Basic ISO-8",
+         "5 Tier 3 Basic ISO-8",
+         "15 Tier 2 Basic ISO-8",
+         "50 Units",
+         "Level 1 Revive",
+         "Tier 1 Class Catalyst Crystal",
+         "Tier 1 Alpha Catalyst",
+         "2 Premium Hero Crystal",
+         "20,000 Gold"
+        ]
+       },
+       "standard": {
+        "teams": "Any 4★ champion",
+        "strategy": "Take any path. Use physical damage on Phoenix, not Incinerate or power control."
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "strategy": "Short fights and no nodes, so recoil and poison never add up."
+       },
+       "pathGuide": {
+        "paths": [
+         {
+          "name": "Upper-right branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Super-Skrull",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Apocalypse",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Winter Soldier",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Falcon",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Colossus",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Dragon Man",
+            "classes": "Mystic"
+           }
+          ]
+         },
+         {
+          "name": "Left branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Jubilee",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Silver Centurion",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Green Goblin",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Cosmic Ghost Rider",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Masacre",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Red Goblin",
+            "classes": "Cosmic"
+           }
+          ]
+         },
+         {
+          "name": "Lower-right branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Night Thrasher",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Agent Venom",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Red Hulk",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Vulture",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Gwenpool",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Sunspot",
+            "classes": "Mutant"
+           }
+          ]
+         }
+        ]
+       },
+       "bosses": [
+        {
+         "name": "Phoenix (Legacy)",
+         "class": "Cosmic",
+         "chapterBoss": false,
+         "questNotes": "3★, rank 2, level 10.",
+         "coreMechanics": "Immune to Incinerate, Power Drain, Power Burn, Power Lock, Special Lock and Heal Block.",
+         "weakness": "Straight physical damage.",
+         "recommendedCounters": [
+          {
+           "champion": "Hercules",
+           "why": "Cosmic damage with no need for debuffs."
+          },
+          {
+           "champion": "Nick Fury",
+           "why": "Bleeds are not on her immunity list."
+          }
+         ]
+        }
+       ],
+       "source": {
+        "label": "MCOC wiki",
+        "url": "https://marvel-contestofchampions.fandom.com/wiki/Adaptation",
+        "note": "Line-up checked against the"
+       }
+      },
+      {
+       "id": "2-1-5",
+       "act": 2,
+       "chapter": 1,
+       "questNumber": 5,
+       "title": "Unstoppable",
+       "energyPerTile": 1,
+       "questType": "single-boss",
+       "difficulty": {
+        "score": 1,
+        "label": "Very easy"
+       },
+       "keyNotes": "Three paths that meet at Electro. Recommended team rating 1,575.",
+       "rewards": {
+        "completion": [
+         "3 Tier 5 Basic ISO-8",
+         "5 Tier 4 Basic ISO-8",
+         "5 Tier 3 Basic ISO-8",
+         "15 Tier 2 Basic ISO-8",
+         "Level 1 Revive",
+         "10 Units",
+         "Tier 1 Basic Catalyst",
+         "Tier 2 Class Catalyst Crystal",
+         "2 Tier 3 Basic Catalyst",
+         "20,000 Gold"
+        ],
+        "exploration": [
+         "3 Tier 5 Basic ISO-8",
+         "5 Tier 4 Basic ISO-8",
+         "5 Tier 3 Basic ISO-8",
+         "15 Tier 2 Basic ISO-8",
+         "50 Units",
+         "Level 1 Revive",
+         "Tier 1 Class Catalyst Crystal",
+         "Tier 1 Alpha Catalyst",
+         "2 Premium Hero Crystal",
+         "20,000 Gold"
+        ]
+       },
+       "standard": {
+        "teams": "Any 4★ champion",
+        "strategy": "Take any path. Finish Electro fast, or hit him without contact."
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "strategy": "Short fights and no nodes, so recoil and poison never add up."
+       },
+       "pathGuide": {
+        "paths": [
+         {
+          "name": "Upper branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Thor (Ragnarok) (Legacy)",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Storm",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Storm (Pyramid X)",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Star-Lord",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Odin",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Silver Centurion",
+            "classes": "Tech"
+           }
+          ]
+         },
+         {
+          "name": "Middle branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Thor",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Spider-Man (Stark Enhanced)",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Guardian",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Jubilee",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Super-Skrull",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Nebula",
+            "classes": "Tech"
+           }
+          ]
+         },
+         {
+          "name": "Lower branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Night Thrasher",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Rocket Raccoon",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Hulkbuster",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Thor (Jane Foster)",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Stryfe",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Black Widow (Deadly Origin)",
+            "classes": "Skill"
+           }
+          ]
+         }
+        ]
+       },
+       "bosses": [
+        {
+         "name": "Electro",
+         "class": "Science",
+         "chapterBoss": false,
+         "questNotes": "3★, rank 2, level 19.",
+         "coreMechanics": "Contact attacks take Energy damage back, and he takes no Shock damage.",
+         "weakness": "Burst him before the return damage matters.",
+         "recommendedCounters": [
+          {
+           "champion": "Hercules",
+           "why": "Ends it quickly."
+          },
+          {
+           "champion": "Magik",
+           "why": "Power control keeps him quiet."
+          }
+         ]
+        }
+       ],
+       "source": {
+        "label": "MCOC wiki",
+        "url": "https://marvel-contestofchampions.fandom.com/wiki/Unstoppable_(Quest)",
+        "note": "Line-up checked against the"
+       }
+      },
+      {
+       "id": "2-1-6",
+       "act": 2,
+       "chapter": 1,
+       "questNumber": 6,
+       "title": "Conquered",
+       "energyPerTile": 1,
+       "questType": "chapter-boss",
+       "difficulty": {
+        "score": 1,
+        "label": "Very easy"
+       },
+       "keyNotes": "Three paths that meet at Kang, the Act boss. Recommended team rating 1,800.",
+       "rewards": {
+        "completion": [
+         "3 Tier 5 Basic ISO-8",
+         "5 Tier 4 Basic ISO-8",
+         "5 Tier 3 Basic ISO-8",
+         "15 Tier 2 Basic ISO-8",
+         "Level 1 Revive",
+         "10 Units",
+         "Tier 1 Basic Catalyst",
+         "Tier 2 Class Catalyst Crystal",
+         "2 Tier 3 Basic Catalyst",
+         "20,000 Gold"
+        ],
+        "exploration": [
+         "3 Tier 5 Basic ISO-8",
+         "5 Tier 4 Basic ISO-8",
+         "5 Tier 3 Basic ISO-8",
+         "15 Tier 2 Basic ISO-8",
+         "50 Units",
+         "Level 1 Revive",
+         "Tier 1 Class Catalyst Crystal",
+         "Tier 1 Alpha Catalyst",
+         "2 Premium Hero Crystal",
+         "20,000 Gold"
+        ]
+       },
+       "standard": {
+        "teams": "Any 4★ champion",
+        "strategy": "Take any path. Do not hold Power into Kang's Special 2."
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "strategy": "Short fights and no nodes, so recoil and poison never add up."
+       },
+       "pathGuide": {
+        "globalNotes": "This map uses portals.",
+        "paths": [
+         {
+          "name": "Lower branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "The Hood",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Gwenpool",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Hulk",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Iron Patriot",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Spider-Gwen",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Heimdall",
+            "classes": "Cosmic"
+           }
+          ]
+         },
+         {
+          "name": "Upper branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Daredevil (Classic)",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Ronan",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Spider-Man (Stark Enhanced)",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Scarlet Witch (Classic)",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Black Bolt",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Loki",
+            "classes": "Mystic"
+           }
+          ]
+         },
+         {
+          "name": "Middle branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Gambit",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Ronin",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Ultron (Classic)",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Psylocke",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Namor",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Luke Cage",
+            "classes": "Science"
+           }
+          ]
+         }
+        ]
+       },
+       "bosses": [
+        {
+         "name": "Kang the Conqueror",
+         "class": "Tech",
+         "chapterBoss": true,
+         "questNotes": "3★, rank 4, level 10.",
+         "coreMechanics": "Special 1 and 2 Stun, Special 2 drains your Power and Special 3 Heal Blocks. Stored Power gives him Armor.",
+         "weakness": "Keep his Power low.",
+         "recommendedCounters": [
+          {
+           "champion": "Hercules",
+           "why": "Cosmic has class advantage over Tech."
+          },
+          {
+           "champion": "Corvus Glaive",
+           "why": "Cosmic has class advantage over Tech."
+          }
+         ]
+        }
+       ],
+       "source": {
+        "label": "MCOC wiki",
+        "url": "https://marvel-contestofchampions.fandom.com/wiki/Conquered",
+        "note": "Line-up checked against the"
+       }
+      }
+     ]
+    }
+   ]
   }
  ]
 }
