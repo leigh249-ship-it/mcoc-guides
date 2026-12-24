@@ -7,6 +7,7 @@ export const STORY_ACTS = [
   { act: 8, label: 'Act 8', note: '' },
   { act: 7, label: 'Act 7', note: '' },
   { act: 6, label: 'Act 6', note: '' },
+  { act: 1, label: 'Act 1', note: '' },
 ];
 
 export const storyMenu = [

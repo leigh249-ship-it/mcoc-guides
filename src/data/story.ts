@@ -1,7 +1,8 @@
-// Story quest data for Acts 7-9 and the Epilogue, imported from the act JSON exports
-// (src/data/story.json). Placeholder values ("UNKNOWN", "not captured") are stripped at import,
+// Story quest data: Acts 6-9 and the Epilogue from the act JSON exports (src/data/story.json),
+// Acts 1-5 from src/data/story-acts-1-5.json. Placeholder values ("UNKNOWN", "not captured") are stripped at import,
 // so everything in here is real data. To update, re-run the import with newer exports.
 import data from './story.json';
+import earlyData from './story-acts-1-5.json';
 
 export interface Boss {
   name: string; chapterBoss: boolean; championId?: string; class?: string; tags?: string[];
@@ -47,7 +48,7 @@ export interface StoryAct {
   chapters: StoryChapter[];
 }
 
-export const storyActs = (data as unknown as { acts: StoryAct[] }).acts;
+export const storyActs = [earlyData, data].flatMap((d) => (d as unknown as { acts: StoryAct[] }).acts);
 export const getAct = (n: number) => storyActs.find((a) => a.act === n);
 export const allStoryQuests = () =>
   storyActs.flatMap((a) => a.chapters.flatMap((c) => c.quests.map((q) => ({ act: a, chapter: c, quest: q }))));

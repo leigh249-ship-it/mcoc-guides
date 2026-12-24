@@ -16,6 +16,7 @@ export async function getStaticPaths() {
 }
 import QuestMap from '../../../components/QuestMap.astro';
 import questMaps from '../../../data/questMaps.json';
+import earlyMaps from '../../../data/story-acts-1-5-maps.json';
 import { offRoute } from '../../../data/mapMatch';
 import nodeGlossary from '../../../data/nodeGlossary.json';
 const { act, actTitle, chapter, quest, prev, next } = Astro.props;
@@ -26,9 +27,12 @@ const slugFor = (b: { championId?: string; name: string }) =>
   [b.championId, bossAliases[b.name], b.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')].find((s) => s && champs.has(s)) ?? null;
 const label = questLabel(act, quest);
 const typeLabel = questTypeLabel(quest);
-const map = (questMaps.quests as unknown as Record<string, Parameters<typeof offRoute>[1]>)[quest.id];
+// Acts 1-5 keep their maps in their own file. MCOC Vault files Acts 1-3 under "p" (Prologue) ids.
+const mapDb = act <= 5 ? earlyMaps : questMaps;
+const mapUrl = act <= 5 ? `https://www.mcocvault.com/quests/${act <= 3 ? 'p' : 'a'}0${act}_ch0${chapter.chapter}_q0${quest.questNumber}` : undefined;
+const map = (mapDb.quests as unknown as Record<string, Parameters<typeof offRoute>[1]>)[quest.id];
 // What each path node does: the exact map text where the map has it, otherwise our own glossary.
-const nodeText: Record<string, string> = { ...nodeGlossary, ...(questMaps.nodes as Record<string, string>) };
+const nodeText: Record<string, string> = { ...nodeGlossary, ...(mapDb.nodes as Record<string, string>) };
 const pathNodes = [...new Set(quest.pathGuide?.paths.flatMap((p) => p.fights.flatMap((f) => f.pathNodes ?? [])) ?? [])]
   .filter((n) => nodeText[n]).sort();
 ---
@@ -130,7 +134,7 @@ const pathNodes = [...new Set(quest.pathGuide?.paths.flatMap((p) => p.fights.fla
       </section>
     )}
 
-    <QuestMap id={quest.id} guideDefenders={quest.pathGuide?.paths.flatMap((p) => p.fights.map((f) => f.defender)) ?? []} />
+    <QuestMap id={quest.id} db={mapDb} sourceUrl={mapUrl} guideDefenders={quest.pathGuide?.paths.flatMap((p) => p.fights.map((f) => f.defender)) ?? []} />
 
     {quest.source && (
       <p class="text-xs text-zinc-500">{quest.source.note ?? 'Node, defender and champion suggestions are based on'} <a class="underline text-blue-400" href={quest.source.url} target="_blank" rel="noopener">{quest.source.label}</a>, reworded. Game content may have changed since it was written.</p>

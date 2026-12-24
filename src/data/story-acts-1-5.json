@@ -1,0 +1,698 @@
+{
+ "acts": [
+  {
+   "title": "The Contest",
+   "releaseDate": "December 10, 2014 (redesigned November 10, 2021)",
+   "energyPerTile": 1,
+   "progressionUnlock": "Completing the Act awards the Challenger title.",
+   "summary": "One chapter. No quest or boss nodes anywhere in the Act, and defenders are 1★ and 2★.",
+   "rewards": {
+    "completion": [
+     "4x Tier 4 Basic ISO-8",
+     "2x 2-Star Avengers Crystal",
+     "50 Units",
+     "3x Tier 1 Basic Catalyst",
+     "1x Premium Hero Crystal",
+     "15,000 Gold"
+    ],
+    "exploration": [
+     "1x 3-Star Captain America",
+     "20x Tier 5 Basic ISO-8",
+     "100 Units",
+     "1x Tier 1 Class Catalyst Crystal",
+     "5x Tier 1 Basic Catalyst",
+     "45,000 Gold"
+    ]
+   },
+   "act": 1,
+   "chapters": [
+    {
+     "id": "1-1",
+     "chapter": 1,
+     "title": "Challenge the Conqueror",
+     "quests": [
+      {
+       "id": "1-1-1",
+       "act": 1,
+       "chapter": 1,
+       "questNumber": 1,
+       "title": "Surrender",
+       "energyPerTile": 1,
+       "questType": "single-boss",
+       "difficulty": {
+        "score": 1,
+        "label": "Very easy"
+       },
+       "keyNotes": "One path, three fights. Recommended team rating 150.",
+       "rewards": {
+        "completion": [
+         "2★ Captain America",
+         "10 Tier 4 Basic ISO-8",
+         "15 Tier 3 Basic ISO-8",
+         "33 Tier 2 Basic ISO-8",
+         "5 Units",
+         "Level 1 Revive",
+         "50 XP",
+         "25,000 Gold"
+        ]
+       },
+       "standard": {
+        "teams": "Any 3★ or higher champion",
+        "strategy": "Combo and Special Attack your way through. Nothing needs a counter."
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "strategy": "Fights are over long before recoil or Liquid Courage poison matters."
+       },
+       "pathGuide": {
+        "paths": [
+         {
+          "name": "Path 1",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Iron Man",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Doctor Strange",
+            "classes": "Mystic"
+           }
+          ]
+         }
+        ]
+       },
+       "bosses": [
+        {
+         "name": "Doctor Octopus",
+         "class": "Tech",
+         "chapterBoss": false,
+         "questNotes": "1★, rank 1, level 1.",
+         "coreMechanics": "Builds Research Categories that trigger Breakthroughs from his Specials.",
+         "weakness": "No immunities and no nodes.",
+         "recommendedCounters": [
+          {
+           "champion": "Any champion",
+           "why": "Plain combos finish him."
+          }
+         ]
+        }
+       ],
+       "source": {
+        "label": "MCOC wiki",
+        "url": "https://marvel-contestofchampions.fandom.com/wiki/Surrender",
+        "note": "Line-up checked against the"
+       }
+      },
+      {
+       "id": "1-1-2",
+       "act": 1,
+       "chapter": 1,
+       "questNumber": 2,
+       "title": "The Prize",
+       "energyPerTile": 1,
+       "questType": "single-boss",
+       "difficulty": {
+        "score": 1,
+        "label": "Very easy"
+       },
+       "keyNotes": "One path, four fights. Recommended team rating 200.",
+       "rewards": {
+        "completion": [
+         "10 Units",
+         "10 Tier 1 Basic Catalyst",
+         "Level 1 Revive",
+         "10 Tier 4 Basic ISO-8",
+         "15 Tier 3 Basic ISO-8",
+         "33 Tier 2 Basic ISO-8",
+         "25,000 Gold",
+         "225 XP"
+        ]
+       },
+       "standard": {
+        "teams": "Any 3★ or higher champion",
+        "strategy": "Nothing needs a counter. Skip Poison and Shock damage on Ant-Man."
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "strategy": "Fights are over long before recoil or Liquid Courage poison matters."
+       },
+       "pathGuide": {
+        "paths": [
+         {
+          "name": "Path 1",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Scarlet Witch (Classic)",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Spider-Man (Stark Enhanced)",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Captain America",
+            "classes": "Science"
+           }
+          ]
+         }
+        ]
+       },
+       "bosses": [
+        {
+         "name": "Ant-Man",
+         "class": "Science",
+         "chapterBoss": false,
+         "questNotes": "1★, rank 1, level 2.",
+         "coreMechanics": "Immune to Poison and Shock. Cannot gain Buffs; collects Pym Particles instead.",
+         "weakness": "Bleed, Incinerate or raw damage.",
+         "recommendedCounters": [
+          {
+           "champion": "Any champion",
+           "why": "Just avoid relying on Poison or Shock."
+          }
+         ]
+        }
+       ],
+       "source": {
+        "label": "MCOC wiki",
+        "url": "https://marvel-contestofchampions.fandom.com/wiki/The_Prize",
+        "note": "Line-up checked against the"
+       }
+      },
+      {
+       "id": "1-1-3",
+       "act": 1,
+       "chapter": 1,
+       "questNumber": 3,
+       "title": "Pursuit",
+       "energyPerTile": 1,
+       "questType": "single-boss",
+       "difficulty": {
+        "score": 1,
+        "label": "Very easy"
+       },
+       "keyNotes": "One path, five fights. Recommended team rating 375.",
+       "rewards": {
+        "completion": [
+         "2★ Vision (Age of Ultron)",
+         "100 Units",
+         "Level 1 Revive",
+         "15 Tier 4 Basic ISO-8",
+         "12 Tier 3 Basic ISO-8",
+         "34 Tier 2 Basic ISO-8",
+         "Tier 1 Skill Catalyst",
+         "Tier 1 Science Catalyst",
+         "Tier 1 Tech Catalyst",
+         "Tier 1 Cosmic Catalyst",
+         "Tier 1 Mutant Catalyst",
+         "Tier 1 Mystic Catalyst",
+         "6 Tier 2 Basic Catalyst",
+         "30,000 Gold",
+         "100 XP"
+        ]
+       },
+       "standard": {
+        "teams": "Any 3★ or higher champion",
+        "strategy": "Nothing needs a counter. Stick to melee hits into Angela."
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "strategy": "Fights are over long before recoil or Liquid Courage poison matters."
+       },
+       "pathGuide": {
+        "paths": [
+         {
+          "name": "Path 1",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Rocket Raccoon",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Iron Man",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Rhino",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Colossus",
+            "classes": "Mutant"
+           }
+          ]
+         }
+        ]
+       },
+       "bosses": [
+        {
+         "name": "Angela",
+         "class": "Cosmic",
+         "chapterBoss": false,
+         "questNotes": "1★, rank 1, level 3.",
+         "coreMechanics": "Can Parry non-contact attacks and turns lost health into Regeneration.",
+         "weakness": "Contact attacks and burst damage.",
+         "recommendedCounters": [
+          {
+           "champion": "Any melee champion",
+           "why": "Keeps her from parrying and ends the fight fast."
+          }
+         ]
+        }
+       ],
+       "source": {
+        "label": "MCOC wiki",
+        "url": "https://marvel-contestofchampions.fandom.com/wiki/Pursuit_(Story_Quest)",
+        "note": "Line-up checked against the"
+       }
+      },
+      {
+       "id": "1-1-4",
+       "act": 1,
+       "chapter": 1,
+       "questNumber": 4,
+       "title": "Sneak Attack",
+       "energyPerTile": 1,
+       "questType": "single-boss",
+       "difficulty": {
+        "score": 1,
+        "label": "Very easy"
+       },
+       "keyNotes": "Two short paths that meet at Iron Fist. Recommended team rating 450.",
+       "rewards": {
+        "completion": [
+         "2★ Gamora",
+         "18 Tier 4 Basic ISO-8",
+         "14 Tier 3 Basic ISO-8",
+         "34 Tier 2 Basic ISO-8",
+         "Level 1 Revive",
+         "10 Units",
+         "4 Tier 1 Basic Catalyst",
+         "Tier 2 Skill Catalyst",
+         "Tier 2 Science Catalyst",
+         "Tier 2 Tech Catalyst",
+         "Tier 2 Cosmic Catalyst",
+         "Tier 2 Mutant Catalyst",
+         "Tier 2 Mystic Catalyst",
+         "Tier 1 Skill Catalyst",
+         "Tier 1 Science Catalyst",
+         "Tier 1 Tech Catalyst",
+         "Tier 1 Cosmic Catalyst",
+         "Tier 1 Mutant Catalyst",
+         "Tier 1 Mystic Catalyst",
+         "3-Star Nexus Hero Crystal",
+         "35,000 Gold",
+         "100 XP"
+        ],
+        "exploration": [
+         "3★ Gamora",
+         "50 Units",
+         "18 Tier 4 Basic ISO-8",
+         "Level 1 Revive",
+         "4 Tier 1 Basic Catalyst",
+         "14 Tier 3 Basic ISO-8",
+         "34 Tier 2 Basic ISO-8",
+         "Tier 2 Class Catalyst Crystal",
+         "3 Premium Hero Crystal",
+         "35,000 Gold"
+        ]
+       },
+       "standard": {
+        "teams": "Any 3★ or higher champion",
+        "strategy": "Take either path. No counters needed."
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "strategy": "Fights are over long before recoil or Liquid Courage poison matters."
+       },
+       "pathGuide": {
+        "globalNotes": "Ambush defenders: Rocket Raccoon.",
+        "paths": [
+         {
+          "name": "Lower branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Cyclops (New Xavier School)",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Spider-Man (Classic)",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Rocket Raccoon",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Elektra",
+            "classes": "Skill"
+           }
+          ]
+         },
+         {
+          "name": "Upper branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Gamora",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Red Hulk",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Daredevil (Classic)",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Star-Lord",
+            "classes": "Tech"
+           }
+          ]
+         }
+        ]
+       },
+       "bosses": [
+        {
+         "name": "Iron Fist",
+         "class": "Mystic",
+         "chapterBoss": false,
+         "questNotes": "2★, rank 2, level 3.",
+         "coreMechanics": "Critical hits can Armor Break; Heavy Attacks Nullify his target's Cruelty, Fury and Precision.",
+         "recommendedCounters": [
+          {
+           "champion": "Any champion",
+           "why": "Block, then combo."
+          }
+         ]
+        }
+       ],
+       "source": {
+        "label": "MCOC wiki",
+        "url": "https://marvel-contestofchampions.fandom.com/wiki/Sneak_Attack",
+        "note": "Line-up checked against the"
+       }
+      },
+      {
+       "id": "1-1-5",
+       "act": 1,
+       "chapter": 1,
+       "questNumber": 5,
+       "title": "Pathways",
+       "energyPerTile": 1,
+       "questType": "single-boss",
+       "difficulty": {
+        "score": 1,
+        "label": "Very easy"
+       },
+       "keyNotes": "Two paths that meet at Loki. Recommended team rating 600.",
+       "rewards": {
+        "completion": [
+         "2★ Hawkeye",
+         "22 Tier 4 Basic ISO-8",
+         "14 Tier 3 Basic ISO-8",
+         "33 Tier 2 Basic ISO-8",
+         "Level 1 Revive",
+         "10 Units",
+         "3 Tier 2 Basic Catalyst",
+         "Tier 2 Class Catalyst Crystal",
+         "40,000 Gold"
+        ],
+        "exploration": [
+         "3★ Hawkeye",
+         "50 Units",
+         "22 Tier 4 Basic ISO-8",
+         "14 Tier 3 Basic ISO-8",
+         "33 Tier 2 Basic ISO-8",
+         "Level 1 Revive",
+         "Tier 1 Basic Catalyst",
+         "3 Premium Hero Crystal",
+         "3 Tier 2 Basic Catalyst",
+         "Tier 2 Class Catalyst Crystal",
+         "40,000 Gold"
+        ]
+       },
+       "standard": {
+        "teams": "Any 3★ or higher champion",
+        "strategy": "Take either path. Kill Loki before he builds 3 bars."
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "strategy": "Fights are over long before recoil or Liquid Courage poison matters."
+       },
+       "pathGuide": {
+        "paths": [
+         {
+          "name": "Upper branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Sorcerer Supreme",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Psylocke",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Iron Patriot",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Vision",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Doctor Voodoo",
+            "classes": "Mystic"
+           }
+          ]
+         },
+         {
+          "name": "Lower branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Deadpool (X-Force)",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Night Thrasher",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Blade",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Carnage",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Cyclops (Blue Team)",
+            "classes": "Mutant"
+           }
+          ]
+         }
+        ]
+       },
+       "bosses": [
+        {
+         "name": "Loki",
+         "class": "Mystic",
+         "chapterBoss": false,
+         "questNotes": "2★, rank 2, level 14.",
+         "coreMechanics": "Special 3 Curses you; while cursed his basic hits can Stun. Special 1 steals your Buffs.",
+         "weakness": "Ends quickly if you never give him 3 bars.",
+         "recommendedCounters": [
+          {
+           "champion": "Any champion",
+           "why": "Pressure him and bait Specials early."
+          }
+         ]
+        }
+       ],
+       "source": {
+        "label": "MCOC wiki",
+        "url": "https://marvel-contestofchampions.fandom.com/wiki/Pathways",
+        "note": "Line-up checked against the"
+       }
+      },
+      {
+       "id": "1-1-6",
+       "act": 1,
+       "chapter": 1,
+       "questNumber": 6,
+       "title": "Malice",
+       "energyPerTile": 1,
+       "questType": "chapter-boss",
+       "difficulty": {
+        "score": 1,
+        "label": "Very easy"
+       },
+       "keyNotes": "Two paths that meet at Red Skull, the Act boss. Recommended team rating 750.",
+       "rewards": {
+        "completion": [
+         "2★ Colossus",
+         "30 Tier 4 Basic ISO-8",
+         "14 Tier 3 Basic ISO-8",
+         "30 Tier 2 Basic ISO-8",
+         "Level 1 Revive",
+         "10 Units",
+         "Tier 3 Basic Catalyst",
+         "Tier 2 Class Catalyst Crystal",
+         "50,000 Gold"
+        ],
+        "exploration": [
+         "50 Units",
+         "30 Tier 4 Basic ISO-8",
+         "14 Tier 3 Basic ISO-8",
+         "30 Tier 2 Basic ISO-8",
+         "3★ Colossus",
+         "Level 1 Revive",
+         "Tier 1 Basic Catalyst",
+         "3 Premium Hero Crystal",
+         "Tier 3 Basic Catalyst",
+         "Tier 1 Alpha Catalyst",
+         "50,000 Gold"
+        ]
+       },
+       "standard": {
+        "teams": "Any 3★ or higher champion",
+        "strategy": "Take either path. Hit hard on Red Skull and keep your Power coming from hits, not long fights."
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "strategy": "Fights are over long before recoil or Liquid Courage poison matters."
+       },
+       "pathGuide": {
+        "paths": [
+         {
+          "name": "Upper Branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Ghost Rider",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Mephisto",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Nebula",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Guardian",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Civil Warrior",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Spider-Man (Stark Enhanced)",
+            "classes": "Tech"
+           }
+          ]
+         },
+         {
+          "name": "Lower Branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Doctor Octopus",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Winter Soldier",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Hawkeye",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Red Goblin",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Scarlet Witch (Classic)",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Howard the Duck",
+            "classes": "Tech"
+           }
+          ]
+         }
+        ]
+       },
+       "bosses": [
+        {
+         "name": "Red Skull",
+         "class": "Tech",
+         "chapterBoss": true,
+         "questNotes": "2★, rank 3, level 21.",
+         "coreMechanics": "Gains Armor Ups as either side fills bars of Power, and drains Power when your basic hits are blocked.",
+         "weakness": "Armor Break, and hitting while he is not blocking.",
+         "recommendedCounters": [
+          {
+           "champion": "Iron Fist",
+           "why": "Armor Breaks on critical hits."
+          },
+          {
+           "champion": "Any champion",
+           "why": "At 2★ his Armor Ups hardly matter."
+          }
+         ]
+        }
+       ],
+       "source": {
+        "label": "MCOC wiki",
+        "url": "https://marvel-contestofchampions.fandom.com/wiki/Malice_(Story_Quest)",
+        "note": "Line-up checked against the"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

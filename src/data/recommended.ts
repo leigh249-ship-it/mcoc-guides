@@ -74,7 +74,7 @@ const usable = (verdict?: string) => !/^not\b/i.test(verdict ?? '');
 type Row = Record<string, any>;
 
 function sources(): Source[] {
-  const story: Source[] = allStoryQuests().map(({ act, quest: q }) => ({
+  const story: Source[] = allStoryQuests().filter((e) => e.act.act >= 6).map(({ act, quest: q }) => ({
     title: `${questLabel(act.act, q)} · ${q.title}`,
     url: `/story/quest/${q.id}`,
     category: 'Story',
