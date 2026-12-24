@@ -5,7 +5,6 @@
    "title": "Rebirth",
    "releaseDate": "2019-03-13",
    "energyPerTile": 2,
-   "rarityRestriction": "5-Star Champions or higher only.",
    "progressionUnlocks": [
     "Completing Act 6 Chapter 1 unlocks Cavalier.",
     "Completing Act 6 (plus owning 1x 6-Star Rank 3 Champion) unlocks Thronebreaker."
@@ -121,7 +120,7 @@
         "label": "Hard",
         "why": "A gentle opener with no quest-wide node: the path defenders carry one or two nodes each, and the work is handling Sabretooth's 3-hit Heavy and long-reach Specials."
        },
-       "keyNotes": "Introduces Act 6's 5-Star/6-Star rarity gate. There is no quest-wide node. Agent Venom and Punisher 2099 carry Overreach (Fury), so don't sit on two or more Fury Buffs against them. Red Skull's Tyranny stops Heroes gaining Power. Sabretooth starts with a Fury against Mutants (Decimation), steals Health below 25% (Optimist) and can't have his healing reversed (Indomitable), so Heal Block or burst him down.",
+       "keyNotes": "There is no quest-wide node. Agent Venom and Punisher 2099 carry Overreach (Fury), so don't sit on two or more Fury Buffs against them. Red Skull's Tyranny stops Heroes gaining Power. Sabretooth starts with a Fury against Mutants (Decimation), steals Health below 25% (Optimist) and can't have his healing reversed (Indomitable), so Heal Block or burst him down.",
        "standard": {
         "teams": "Magik, Corvus Glaive, Void, Warlock, Quake, or Archangel",
         "strategy": "Avoid holding Fury Buffs against Agent Venom and Punisher 2099, bring a Villain for Red Skull's Tyranny, and bring Heal Block or corner power lock for Sabretooth. Save burst for his last 25%."
@@ -133,7 +132,6 @@
         "masteryTweaks": "Run Willpower and Despair alongside Double Edge and Liquid Courage.",
         "hazards": "Recoil punishes Special-spamming attackers; stick to Suicide-friendly champions."
        },
-       "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
         "recommendedTeam": "Magik, Corvus Glaive, Warlock, Void, Quake, Archangel",
         "globalNotes": "Defenders can use Special 3. There is no other quest-wide node. Choice Node available before the boss.",
@@ -310,7 +308,6 @@
         "masteryTweaks": "Run Willpower and Despair; consider turning Suicides off if relying on Medusa SP1/SP2 loops.",
         "hazards": "Recoil chip damage if you spam Specials, and Combo Party's burst if you are hit and lose your combo."
        },
-       "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
         "recommendedTeam": "Medusa, Corvus Glaive, Hulk (Ragnarok), Quake, Void, Nebula, Captain America (Infinity War)",
         "globalNotes": "Defenders can use Special 3. Combo Party: you gain +500 Cruelty for every 10 hits; if you are struck and your combo resets, each Cruelty Buff hits you for 40% of the Defender's Attack. Choice Node available before the boss.",
@@ -569,7 +566,6 @@
         "masteryTweaks": "Watch your Health from Liquid Courage on long fights.",
         "hazards": "Avoid taking blocked or unblocked hits from Ghost's True Strike and Godslayer crits."
        },
-       "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
         "recommendedTeam": "Corvus Glaive, Angela, Blade, Ghost, Hyperion",
         "globalNotes": "Defenders can use Special 3. There is no other quest-wide node. Choice Node available before the boss.",
@@ -806,7 +802,6 @@
         "masteryTweaks": "Run Willpower alongside Suicides; avoid heavy buff-reliant attackers against Loki.",
         "hazards": "Guillotine's SP2 on Option 1 can reverse Close Encounters Regeneration if you get hit."
        },
-       "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
         "recommendedTeam": "Magik, Blade, Red Hulk, and non-buff-reliant heavy hitters",
         "globalNotes": "Defenders can use Special 3. Close Encounters: you regenerate 2% of your Health per second close to the Defender and take 2% per second when far. Choice Node available before the boss.",
@@ -997,7 +992,6 @@
         "masteryTweaks": "Run Willpower and Despair (Despair cuts Arc Overload healing while your Debuffs are on him).",
         "hazards": "Power Struggle limits Special timing; avoid spamming Specials with Recoil on champions without sustain."
        },
-       "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
         "recommendedTeam": "Ghost or Corvus Glaive for the path; Omega Red, Iceman, Sentinel, Ultron, Warlock, Hyperion or Emma Frost for Crossbones",
         "globalNotes": "Defenders can use Special 3. Power Struggle: you can't gain Power normally; you get a bar when the Defender fills one, and lose the same amount when they use a Special. Choice Node available before the boss.",
@@ -1216,7 +1210,6 @@
         "masteryTweaks": "Run Willpower and Despair; vary your Specials for Repetitive Hate.",
         "hazards": "Plagued Mind on Sentinel drains Power, so avoid taking unnecessary Recoil from low-impact SP1s."
        },
-       "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
         "recommendedTeam": "Medusa, Corvus Glaive, Hyperion, Warlock, Colossus, Archangel, Morningstar, Magik, Star-Lord, Quake",
         "globalNotes": "Defenders can use Special 3. Repetitive Hate: each time you use the same Special twice in a row, the Defender gains a +50% Attack Fury; a Heavy removes one. Choice Node available before the boss.",
@@ -1420,7 +1413,6 @@
         "masteryTweaks": "Minimize unnecessary Special attacks to limit Recoil chip damage.",
         "hazards": "Focused Nullify (Regeneration) can Nullify Willpower healing on Symbiote Supreme and grant him Power."
        },
-       "classOrTagGates": "5-Star and 6-Star (or higher) Champions only (original Chapter 2 path class/rarity gates removed on June 8, 2022)",
        "pathGuide": {
         "recommendedTeam": "Stark Spider-Man, Captain America (Infinity War), Blade (w/ Ghost Rider), Ghost, Corvus Glaive, Magik, Warlock, Hulk (Ragnarok)",
         "globalNotes": "Defenders can use Special 3. Lifecycle: no damage from damaging Debuffs, and a Knockout Shield that heals the Defender 10% instead of letting them die. A knockdown switches it off for 0.8 seconds, longer each time, up to 5.6 seconds. Choice Node available before the boss.",
@@ -1592,7 +1584,6 @@
         "masteryTweaks": "Disable Suicides for Mister Sinister unless using a Robot counter like Warlock.",
         "hazards": "Sinister turns your damaging Debuffs into Degeneration, on top of Recoil and his Caustic Temper Poison."
        },
-       "classOrTagGates": "5-Star and 6-Star (or higher) Champions only (original Chapter 2 path class/rarity gates removed on June 8, 2022)",
        "pathGuide": {
         "recommendedTeam": "Warlock (w/ Ultron or Vision synergy), Captain Marvel, Hulk (Ragnarok) (w/ Heimdall + Angela/Hela), Ghost Trinity, Hyperion, Medusa",
         "globalNotes": "Defenders can use Special 3. Critical Focus: your Critical Rating rises by up to 25% with your current Power. Choice Node available before the boss.",
@@ -1754,7 +1745,6 @@
         "masteryTweaks": "Keep Willpower active; avoid non-immune attackers on Omega Red since Bleed triggers Death Field.",
         "hazards": "Double Edge Bleed immediately activates Omega Red's Death Field on non-Bleed-immune champions."
        },
-       "classOrTagGates": "5-Star and 6-Star (or higher) Champions only (original Chapter 2 path class/rarity gates removed on June 8, 2022)",
        "pathGuide": {
         "recommendedTeam": "Ghost, Corvus Glaive, Archangel, Hyperion, Nick Fury, Domino, Robots",
         "globalNotes": "Defenders can use Special 3. Rising Sun: each strike gives you a 2.5% Attack Fury for 25 seconds; past 10, each new one inflicts stacking Degeneration. A Heavy Attack removes them. Choice Node available before the boss.",
@@ -1914,7 +1904,6 @@
         "masteryTweaks": "Time Specials between Kingpin's shields (or use SP3).",
         "hazards": "Recoil chip damage on long Stun-Immune Kingpin fights."
        },
-       "classOrTagGates": "5-Star and 6-Star (or higher) Champions only (original Chapter 2 path class/rarity gates removed on June 8, 2022)",
        "pathGuide": {
         "recommendedTeam": "Ghost, Spider-Man (Stealth Suit), Nick Fury, and high-damage interceptors",
         "globalNotes": "Defenders can use Special 3. There is no other quest-wide node. Choice Node available before the boss.",
@@ -2055,7 +2044,6 @@
         "masteryTweaks": "Turn Suicides off if your Mordo counter relies on Special Attacks or Buffs.",
         "hazards": "Mordo's Spite feeds on your Buffs; Recoil on Special-heavy champions."
        },
-       "classOrTagGates": "5-Star and 6-Star (or higher) Champions only (original Chapter 2 path class/rarity gates removed on June 8, 2022)",
        "pathGuide": {
         "recommendedTeam": "Quake, Spider-Gwen, She-Hulk, Spider-Man (Stealth Suit), Void, Archangel, Wasp, Blade (+ Ghost Rider), Warlock",
         "globalNotes": "Defenders can use Special 3. There is no other quest-wide node. Choice Node available before the boss.",
@@ -2311,7 +2299,6 @@
         "masteryTweaks": "Turn off Double Edge, Liquid Courage, and Recoil; max Mystic Dispersion if using Mystic counters.",
         "hazards": "Phase 3 Purify, and lethal Recoil during Phase 4 Special-only finish."
        },
-       "classOrTagGates": "5-Star and 6-Star (or higher) Champions only (original 4x class/rarity gates removed on June 8, 2022)",
        "pathGuide": {
         "recommendedTeam": "Doctor Doom, Symbiote Supreme, Rintrah, The Hood, She-Hulk, Morningstar, Magik, Captain America (Infinity War), Nick Fury (for path Void)",
         "globalNotes": "No quest-wide node. One center path and 8 split paths (9–21 fights per path). Choice Node available before the boss.",
@@ -2441,7 +2428,6 @@
         "masteryTweaks": "Consider turning Suicides off if using a slower non-immune Bleeder on Medusa.",
         "hazards": "Recoil and Bleed drain on long Medusa attempts."
        },
-       "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
         "recommendedTeam": "Ghost (w/ Wasp), Omega Red, Warlock, Doctor Doom, Symbiote Supreme, Nick Fury, Killmonger, Gwenpool",
         "globalNotes": "Defenders can use Special 3. There is no other quest-wide node. Choice Node available before the boss.",
@@ -2653,7 +2639,6 @@
         "masteryTweaks": "Keep Willpower maxed; minimize low-impact SP1 spam to manage Recoil across both health bars.",
         "hazards": "Recoil chip damage during a two-life boss fight."
        },
-       "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
         "recommendedTeam": "Venom, Ghost, Colossus, Omega Red, Sunspot, Domino, Namor",
         "globalNotes": "Defenders can use Special 3. There is no other quest-wide node. Choice Node available before the boss.",
@@ -2841,7 +2826,6 @@
         "masteryTweaks": "Avoid damaging-Debuff attackers on Havok; land a hit at least every 6 seconds to stop Crumbling Armor.",
         "hazards": "Cornered doubles Havok's Power gain while your damaging Debuffs are on him, plus Recoil chip damage."
        },
-       "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
         "recommendedTeam": "Colossus, Warlock, Hulkbuster, Ghost, Corvus Glaive, Magneto, Venom",
         "globalNotes": "Defenders can use Special 3. There is no other quest-wide node. Choice Node available before the boss.",
@@ -3045,7 +3029,6 @@
         "masteryTweaks": "Time Specials around Plagued Mind's Power drain on Hulkbuster (every 20 seconds).",
         "hazards": "Plagued Mind on Hulkbuster can disrupt your SP3 timing."
        },
-       "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
         "recommendedTeam": "Magneto, Human Torch, Ghost, Warlock, Ægon, Void, Venom",
         "globalNotes": "Defenders can use Special 3. There is no other quest-wide node. Choice Node available before the boss.",
@@ -3271,7 +3254,6 @@
         "masteryTweaks": "Use Poison-immune attackers on Mysterio so Liquid Courage does not stack with Toxic Behavior.",
         "hazards": "Non-Poison-immune champions risk stacking Liquid Courage with Toxic Behavior Poison."
        },
-       "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
         "recommendedTeam": "Magneto, Warlock, Ghost, Colossus, Domino (+ Red Hulk), Captain America (Infinity War) (+ Skill), Omega Red",
         "globalNotes": "Defenders can use Special 3. There is no other quest-wide node. Choice Node available before the boss.",
@@ -3447,7 +3429,6 @@
         "masteryTweaks": "Only keep Suicides active if using Ghost (+ Hood) or Corvus Glaive.",
         "hazards": "Recoil chip damage compounds with surviving his SP3."
        },
-       "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
         "recommendedTeam": "Ghost (+ Hood synergy!), Ægon, Corvus Glaive, Killmonger, Gwenpool, Spider-Man (Stark Enhanced), Doctor Doom",
         "globalNotes": "Defenders can use Special 3. There is no other quest-wide node. Choice Node available before the boss.",
@@ -3644,7 +3625,6 @@
         "masteryTweaks": "Avoid heavy SP1/SP2 spammers on Iceman.",
         "hazards": "Heal Block Debuff + Recoil on Iceman."
        },
-       "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
         "recommendedTeam": "Ghost, Colossus, Warlock, Human Torch, Emma Frost, Sabretooth, Corvus Glaive, Iceman",
         "globalNotes": "Defenders can use Special 3. There is no other quest-wide node. Choice Node available before the boss.",
@@ -3826,7 +3806,6 @@
         "masteryTweaks": "Keep Willpower maxed for Rogue's Weakness Debuffs.",
         "hazards": "Domino's Ability Accuracy Reduction can blank Ghost's Phase."
        },
-       "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
         "recommendedTeam": "Doctor Doom, Magik, Ægon, Ghost, Quake, Spider-Man (Stark Enhanced), Hyperion",
         "globalNotes": "Defenders can use Special 3. There is no other quest-wide node. Choice Node available before the boss.",
@@ -3999,7 +3978,6 @@
         "strategy": "Clean lane for Ghost/Corvus/Captain Marvel, and Human Torch can solo Darkhawk even with full Suicide masteries.",
         "masteryTweaks": "Alternate SP1/SP2 (or skip Specials with Human Torch) to limit Repetitive Hate and Recoil."
        },
-       "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
         "recommendedTeam": "Human Torch, Captain Marvel, Doctor Doom, Symbiote Supreme (for Annihilus), Ghost, Corvus Glaive, Medusa",
         "globalNotes": "Defenders can use Special 3. There is no other quest-wide node. Choice Node available before the boss.",
@@ -4191,7 +4169,6 @@
         "masteryTweaks": "Consider turning off Recoil if relying on Doctor Doom/Symbiote Supreme loops.",
         "hazards": "Persistent Energy Charges carry over between attempts on Captain Marvel, and Domino cancels Ghost's Phase."
        },
-       "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
         "recommendedTeam": "Symbiote Supreme, Doctor Doom, Black Widow (Claire Voyant), Ghost, Quake, Magik, Incinerate-immunes",
         "globalNotes": "Defenders can use Special 3. There is no other quest-wide node. Choice Node available before the boss.",
@@ -4374,7 +4351,6 @@
         "masteryTweaks": "Consider turning off Recoil for the Adaptoid boss.",
         "hazards": "Lionheart punishes heal-reversal Debuffs on Guillotine 2099; unchecked Vigor resets the boss fight."
        },
-       "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
         "recommendedTeam": "Ghost, Spider-Man (Stealth Suit), Captain America (Infinity War), She-Hulk, Symbiote Supreme, Doctor Doom",
         "globalNotes": "Defenders can use Special 3. There is no other quest-wide node. Choice Node available before the boss.",
@@ -4651,7 +4627,6 @@
         "masteryTweaks": "Disable Double Edge, Liquid Courage, and Recoil before fighting The Grandmaster.",
         "hazards": "10 Blunders = instant Unblockable SP3 KO; Grandmaster Heavy strips 2 Competence; Psychic Shielding does not grant full Reverse Controls immunity."
        },
-       "classOrTagGates": "5-Star and 6-Star (or higher) Champions only",
        "pathGuide": {
         "recommendedTeam": "Juggernaut, Ægon, Doctor Doom, Professor X, Mister Sinister, Hercules, Cosmic Ghost Rider, Warlock, Wiccan, Moondragon",
         "globalNotes": "No quest-wide node. Choice Node available between Sentinel and The Grandmaster.",
