@@ -597,7 +597,7 @@
             "classes": "Mutant",
             "primaryChamp": "Corvus Glaive",
             "backupChamp": "Hyperion",
-            "notes": "No local nodes; burst through his Regeneration.",
+            "notes": "Burst through his Regeneration.",
             "pathNodes": []
            },
            {
@@ -2689,7 +2689,7 @@
             "pathNodes": [],
             "primaryChamp": "Magneto",
             "backupChamp": "Venom",
-            "notes": "Watch Ultron's periodic Evade triggering Spry."
+            "notes": "Watch Ultron's periodic Evade."
            },
            {
             "fightNumber": 6,
