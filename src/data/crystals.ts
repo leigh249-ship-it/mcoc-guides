@@ -86,8 +86,9 @@ Thronebreaker Battlecast | 250 Units (Thronebreaker+) | 72.5% 3★, 25% 4★, 2.
 4-Star (two versions) | | Rank 3 to 4, or rank 4 to 5
 5-Star (three versions) | | Rank 2 to 3, 3 to 4, or 4 to 5
 6-Star (four versions) | | Rank 1 to 2, 2 to 3, 3 to 4, or 4 to 5
-7-Star | | Rank 3 to 4
+7-Star (two versions) | | Rank 2 to 3, or 3 to 4
 7-Star Nexus | | Rank 2 to 3
+7-Star Rank 4 and Rank 5 (and Nexus) | | Class gems listed on Kabam's drop-rate page
 `),
   },
   {

@@ -19,9 +19,11 @@ const namesFor = (names: Record<string, string[] | undefined>, c: string) => nam
 const statcasts = [
   { name: 'Bullseye', boosts: 'Critical Rating' },
   { name: 'Captain America (Infinity War)', boosts: 'Block Proficiency (primary), with a Critical Rating secondary variant' },
-  { name: 'Doctor Doom', boosts: 'Cuts through Energy Resistance' },
+  { name: 'Doctor Doom', boosts: 'Energy Penetration (primary)' },
+  { name: 'Heimdall', boosts: 'Block Proficiency (primary), with Critical Damage Rating and Physical Penetration secondary variants' },
   { name: 'Hulkling', boosts: 'Armor Penetration (Cosmic)' },
   { name: 'Human Torch', boosts: 'Energy Resistance (primary), with an Energy Penetration secondary variant' },
+  { name: 'Karnak', boosts: 'Offensive; Kabam suggests it for Thor (Ragnarok)' },
   { name: 'Kushala', boosts: 'Energy Resistance' },
   { name: 'Magneto', boosts: 'Special Damage and Critical Damage Rating, on the Expert Mutant Relic of Ferocity variant' },
   { name: 'Morbius', boosts: 'Physical Penetration (primary), with an Energy Penetration secondary variant' },
@@ -38,6 +40,9 @@ const statcasts = [
     { label: 'Kabam: What are Relics?', href: `${news}what-are-relics/` },
     { label: 'Kabam: Statcast Relics dev diary', href: `${news}dev-diary-statcast-relics/` },
     { label: 'Kabam: champion spotlights', href: news },
+    { label: 'Kabam: V41.0 release notes', href: `${news}v41-0-release-notes/` },
+    { label: 'Kabam: V53.1 release notes', href: `${news}v53-1-release-notes/` },
+    { label: 'Kabam: questing and alliance updates', href: `${news}dev-diary-questing-alliance-updates/` },
     { label: 'Kabam: V57.1 release notes', href: `${news}v57-1-release-notes/` },
     { label: 'Wiki: Ghost Rider', href: `${wiki}Ghost_Rider` },
   ]}
@@ -50,7 +55,7 @@ const statcasts = [
       <li>Fill the Striker gauge by landing hits, then tap it. The Striker performs a combo you can chain into your own combo or Special.</li>
       <li>A duplicate awakens the relic, unlocking and raising its <strong>Innate ability</strong>. A higher signature level also means more Prestige.</li>
       <li><strong>Alloys</strong> and Gold rank a relic up. <strong>Embers</strong> level its slots, with no Gold cost; same-class Embers give bonus experience. A higher rank raises the slot level cap.</li>
-      <li>Your top 5 relics count towards account Prestige whoever they are bound to, for about 10–15% of the total.</li>
+      <li>Relics count towards Prestige whoever they are bound to. Since October 2025, Alliance Quest and Alliance Raids use <strong>Top 30 Prestige</strong>: your best 30 champions plus your best 30 relics. Battlegrounds matchmaking uses Top 30 Prestige too.</li>
     </ul>
   </section>
 
@@ -84,7 +89,7 @@ const statcasts = [
       <li>Each has a Striker, an Innate ability, <strong>Ability slots</strong> and <strong>Attribute slots</strong>. You inscribe a rune in each slot and can swap between a slot's runes freely.</li>
       <li>Higher rarities have more or better slots.</li>
       <li>They only work while attacking.</li>
-      <li>At launch they worked in Arenas, Battlegrounds, Incursions, monthly Event Quests, Side Quests, Realm of Legends and Labyrinth of Legends, and not in Alliance Quest, Alliance War, Back Issues, Abyss of Legends or Story Quests.</li>
+      <li>At launch they worked in Arenas, Battlegrounds, Incursions, monthly Event Quests, Side Quests, Realm of Legends and Labyrinth of Legends, and not in Alliance Quest, Alliance War, Back Issues, Abyss of Legends or Story Quests. Alliance War was added in version 41.0 (August 2023).</li>
       <li>Kabam has no plans for new Battlecasts.</li>
     </ul>
     <div class="gi-scroll mt-4">
@@ -102,7 +107,7 @@ const statcasts = [
         </tbody>
       </table>
     </div>
-    <p class="gi-p mt-3">The wiki also has a page for an Ant-Man Battlecast.</p>
+    <p class="gi-p mt-3">Also out: an <strong>Ant-Man</strong> (Science) Battlecast, whose Striker adds a Power Sting Debuff. Separately, the <strong>Cosmic Egg</strong> relic arrived with version 53.1 (October 2025) and has been offered in the Mysterium store.</p>
   </section>
 
   <section>

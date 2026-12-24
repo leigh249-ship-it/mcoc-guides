@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import GameInfoPage from '../../components/GameInfoPage.astro';
 import { termGroups } from '../../data/glossaryTerms';
 import { effectGroups } from '../../data/glossaryEffects';
+import { describe } from '../../data/glossaryDescriptions';
 
 const wiki = 'https://marvel-contestofchampions.fandom.com/wiki/';
 const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
@@ -54,7 +55,8 @@ const groups = [
         {g.effects.map((e) => (
           <div data-entry class="gi-card">
             <dt class="font-semibold text-zinc-100">{e.name}</dt>
-            <dd class="gi-p mt-1">
+            {describe(e.name) && <dd class="gi-p mt-1">{describe(e.name)}</dd>}
+            <dd class="mt-2 text-xs text-zinc-400">
               {e.champions.map((name, i) => {
                 const href = pageFor.get(norm(name));
                 return (
