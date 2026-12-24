@@ -63,6 +63,17 @@ export const arena: ModeGuide = {
         'Because health resets, you can field hard hitters that would struggle to survive a long quest path.',
       ],
     },
+    {
+      heading: 'Skill champions for Arena',
+      text: ['Five picks from a Sportskeeda writer, published in September 2024. They are one person’s opinion, in no particular order, cover the Skill class only and leave out anyone released since.'],
+      champions: [
+        { name: 'Shang-Chi', note: 'His Cleansing Strike purges Debuffs, and his Wushu Strikes end in guaranteed Critical Hits.' },
+        { name: 'Kingpin', note: 'Debuffs make him hit harder instead of holding him back.' },
+        { name: 'Nick Fury', note: 'Heavy Bleeds. When Awakened, his Life Model Decoy brings him back after a knockout.' },
+        { name: 'Kate Bishop', note: 'Trick arrows and safe distance. Rewards a player who times her Perfect Releases.' },
+        { name: 'Valkyrie', note: 'Burst damage, and she can shake off effects that would pin her down.' },
+      ],
+    },
   ],
   sources: [
     { label: 'MCOC wiki: Arena', url: 'https://marvel-contestofchampions.fandom.com/wiki/Arena' },
@@ -74,5 +85,6 @@ export const arena: ModeGuide = {
     { label: 'Kabam: V39.0 release notes', url: 'https://playcontestofchampions.com/news/v39-0-release-notes/' },
     { label: 'Kabam: V34.0 release notes', url: 'https://playcontestofchampions.com/news/v34-0-release-notes/' },
     { label: 'Kabam: Latverian Vaults summary', url: 'https://playcontestofchampions.com/news/latverian-vaults-summary/' },
+    { label: 'Sportskeeda: 5 best Skill Champions to dominate Arena (2024)', url: 'https://www.sportskeeda.com/esports/best-skill-champions-dominate-arena-marvel-contest-champions' },
   ],
 };
