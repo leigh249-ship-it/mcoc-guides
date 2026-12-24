@@ -376,6 +376,7 @@ Work With Me|U|Brave New World calendar
 Born This Way|R|First milestone, Pride Is For Everyone
 Disarming Fear|E|Final milestone, Pride Is For Everyone
 Bronx Brawler|R|Won the daily championship at NYCC
+Bronx Brawler|R|Won the daily championship at NYCC 2019
 Button Pusher|C|Pushed the Death Button, Guardians of the Galaxy event (2017)
 Honorary Guardian of the Galaxy|U|Did not push the Death Button (2017)
 Rocket's Little Helper|R|Rocket's Workshop (2017)
