@@ -1718,6 +1718,2736 @@
      ]
     }
    ]
+  },
+  {
+   "title": "End Game",
+   "releaseDate": "December 10, 2014 (redesigned November 10, 2021)",
+   "energyPerTile": 2,
+   "progressionUnlock": "Completing the Act awards the Proven title.",
+   "summary": "Two chapters, no quest or boss nodes. Defenders are 3★ and 4★.",
+   "rewards": {
+    "completion": [
+     "1x 4-Star Hero Crystal",
+     "1x 3-Star Hero Crystal",
+     "5x Premium Hero Crystal",
+     "2x Tier 1 Alpha Catalyst",
+     "7x Tier 4 Basic ISO-8",
+     "20x Tier 3 Basic ISO-8",
+     "1x 4-Star Rank Up Gem (2 to 3)",
+     "150 Units",
+     "30,000 Gold"
+    ],
+    "exploration": [
+     "2x 4-Star Nexus Hero Crystal",
+     "2x Tier 4 Basic Catalyst",
+     "1x Tier 3 Class Catalyst Crystal",
+     "3x Tier 3 Basic Catalyst",
+     "2x Tier 1 Alpha Catalyst",
+     "5x Tier 5 Basic ISO-8",
+     "15x Tier 4 Basic ISO-8",
+     "1x 4-Star Rank Up Gem (3 to 4)",
+     "250 Units",
+     "90,000 Gold"
+    ]
+   },
+   "act": 3,
+   "chapters": [
+    {
+     "id": "3-1",
+     "chapter": 1,
+     "title": "Shadows Revealed",
+     "rewards": {
+      "completion": [
+       "1x 3-Star Hero Crystal",
+       "7x Tier 4 Basic ISO-8",
+       "10x Tier 3 Basic ISO-8",
+       "75 Units",
+       "15,000 Gold"
+      ],
+      "exploration": [
+       "500x 4-Star Crystal Shards",
+       "7x Tier 4 Basic ISO-8",
+       "10x Tier 3 Basic ISO-8",
+       "125 Units",
+       "45,000 Gold"
+      ]
+     },
+     "quests": [
+      {
+       "id": "3-1-1",
+       "act": 3,
+       "chapter": 1,
+       "questNumber": 1,
+       "title": "A New Foe",
+       "energyPerTile": 2,
+       "questType": "single-boss",
+       "difficulty": {
+        "score": 1,
+        "label": "Very easy"
+       },
+       "keyNotes": "Three paths that meet at Spider-Man (Stealth Suit). Recommended team rating 2,025.",
+       "rewards": {
+        "completion": [
+         "10 Units",
+         "3 Tier 5 Basic ISO-8",
+         "5 Tier 4 Basic ISO-8",
+         "5 Tier 3 Basic ISO-8",
+         "15 Tier 2 Basic ISO-8",
+         "Level 2 Health Potion",
+         "Tier 1 Class Catalyst Crystal",
+         "2 Tier 3 Basic Catalyst",
+         "Tier 2 Class Catalyst Crystal",
+         "30,000 Gold"
+        ],
+        "exploration": [
+         "50 Units",
+         "3 Tier 5 Basic ISO-8",
+         "5 Tier 4 Basic ISO-8",
+         "5 Tier 3 Basic ISO-8",
+         "15 Tier 2 Basic ISO-8",
+         "Level 2 Revive",
+         "Tier 2 Class Catalyst Crystal",
+         "Tier 3 Class Catalyst Crystal",
+         "2 Premium Hero Crystal",
+         "30,000 Gold"
+        ]
+       },
+       "standard": {
+        "teams": "Any strong 4★ or higher champions",
+        "strategy": "Take any path. Open on him by intercepting or after a Block, as he evades some basic hits."
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "strategy": "No nodes, so only your own recoil and poison to manage."
+       },
+       "pathGuide": {
+        "globalNotes": "This map uses portals.",
+        "paths": [
+         {
+          "name": "Left branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Cosmic Ghost Rider",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Yellowjacket",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Cyclops (Blue Team) (Legacy)",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Yondu",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Iron Fist (Immortal)",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Ronin",
+            "classes": "Skill"
+           }
+          ]
+         },
+         {
+          "name": "Upper-right branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Moon Knight",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Iron Fist",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Venom",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Spider-Gwen",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Rocket Raccoon",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Cyclops (New Xavier School)",
+            "classes": "Mutant"
+           }
+          ]
+         },
+         {
+          "name": "Lower-right branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Ghost",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Wolverine (X-23) (Legacy)",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Black Panther",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Gamora",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Angela",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Spider-Man (Classic)",
+            "classes": "Science"
+           }
+          ]
+         }
+        ]
+       },
+       "bosses": [
+        {
+         "name": "Spider-Man (Stealth Suit)",
+         "class": "Skill",
+         "chapterBoss": false,
+         "questNotes": "4★, rank 1, level 8.",
+         "coreMechanics": "Spider-Sense evades a basic attack every 7 seconds when he is not blocking.",
+         "recommendedCounters": [
+          {
+           "champion": "Hercules",
+           "why": "Damage does not depend on catching him with debuffs."
+          },
+          {
+           "champion": "Any champion",
+           "why": "Intercept or counter after blocking."
+          }
+         ]
+        }
+       ],
+       "source": {
+        "label": "MCOC wiki",
+        "url": "https://marvel-contestofchampions.fandom.com/wiki/A_New_Foe",
+        "note": "Line-up checked against the"
+       }
+      },
+      {
+       "id": "3-1-2",
+       "act": 3,
+       "chapter": 1,
+       "questNumber": 2,
+       "title": "Introduction",
+       "energyPerTile": 2,
+       "questType": "single-boss",
+       "difficulty": {
+        "score": 1,
+        "label": "Very easy"
+       },
+       "keyNotes": "Three paths that meet at Cull Obsidian. Recommended team rating 2,250.",
+       "rewards": {
+        "completion": [
+         "10 Units",
+         "3 Tier 5 Basic ISO-8",
+         "5 Tier 4 Basic ISO-8",
+         "5 Tier 3 Basic ISO-8",
+         "15 Tier 2 Basic ISO-8",
+         "Level 2 Health Potion",
+         "Tier 1 Class Catalyst Crystal",
+         "2 Tier 3 Basic Catalyst",
+         "Tier 2 Class Catalyst Crystal",
+         "30,000 Gold"
+        ],
+        "exploration": [
+         "50 Units",
+         "3 Tier 5 Basic ISO-8",
+         "5 Tier 4 Basic ISO-8",
+         "5 Tier 3 Basic ISO-8",
+         "15 Tier 2 Basic ISO-8",
+         "Level 2 Revive",
+         "Tier 2 Class Catalyst Crystal",
+         "Tier 3 Class Catalyst Crystal",
+         "2 Premium Hero Crystal",
+         "30,000 Gold"
+        ]
+       },
+       "standard": {
+        "teams": "Any strong 4★ or higher champions",
+        "strategy": "Take any path. Nothing needs a counter."
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "strategy": "No nodes, so only your own recoil and poison to manage."
+       },
+       "pathGuide": {
+        "globalNotes": "This map uses portals.",
+        "paths": [
+         {
+          "name": "Left branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Electro",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Groot",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Night Thrasher",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Sentry",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Hit-Monkey",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Scarlet Witch (Classic)",
+            "classes": "Mystic"
+           }
+          ]
+         },
+         {
+          "name": "Right branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Wolverine (X-23) (Legacy)",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Black Bolt",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Magneto (House of X)",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Elsa Bloodstone",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Psylocke",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Black Widow",
+            "classes": "Skill"
+           }
+          ]
+         },
+         {
+          "name": "Middle branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Captain America (Infinity War)",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Falcon",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "The Hood",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Carnage",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Black Widow (Deadly Origin)",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Old Man Logan",
+            "classes": "Mutant"
+           }
+          ]
+         }
+        ]
+       },
+       "bosses": [
+        {
+         "name": "Cull Obsidian",
+         "class": "Cosmic",
+         "chapterBoss": false,
+         "questNotes": "4★, rank 1, level 10.",
+         "coreMechanics": "His Specials stack Combo Shields and Stun.",
+         "weakness": "No immunities.",
+         "recommendedCounters": [
+          {
+           "champion": "Any champion",
+           "why": "Plain class advantage is enough."
+          }
+         ]
+        }
+       ],
+       "source": {
+        "label": "MCOC wiki",
+        "url": "https://marvel-contestofchampions.fandom.com/wiki/Introduction",
+        "note": "Line-up checked against the"
+       }
+      },
+      {
+       "id": "3-1-3",
+       "act": 3,
+       "chapter": 1,
+       "questNumber": 3,
+       "title": "Power Source",
+       "energyPerTile": 2,
+       "questType": "single-boss",
+       "difficulty": {
+        "score": 1,
+        "label": "Very easy"
+       },
+       "keyNotes": "Three paths that meet at She-Hulk. Recommended team rating 2,475.",
+       "rewards": {
+        "completion": [
+         "10 Units",
+         "3 Tier 5 Basic ISO-8",
+         "5 Tier 4 Basic ISO-8",
+         "5 Tier 3 Basic ISO-8",
+         "15 Tier 2 Basic ISO-8",
+         "Level 2 Health Potion",
+         "Tier 1 Class Catalyst Crystal",
+         "2 Tier 3 Basic Catalyst",
+         "Tier 2 Class Catalyst Crystal",
+         "30,000 Gold"
+        ],
+        "exploration": [
+         "50 Units",
+         "3 Tier 5 Basic ISO-8",
+         "5 Tier 4 Basic ISO-8",
+         "5 Tier 3 Basic ISO-8",
+         "15 Tier 2 Basic ISO-8",
+         "Level 2 Revive",
+         "Tier 2 Class Catalyst Crystal",
+         "Tier 3 Class Catalyst Crystal",
+         "2 Premium Hero Crystal",
+         "30,000 Gold"
+        ]
+       },
+       "standard": {
+        "teams": "Any strong 4★ or higher champions",
+        "strategy": "Take any path. Limit She-Hulk's Special Attacks."
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "strategy": "No nodes, so only your own recoil and poison to manage."
+       },
+       "pathGuide": {
+        "globalNotes": "This map uses portals.",
+        "paths": [
+         {
+          "name": "Right branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Joe Fixit",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Luke Cage",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Doctor Strange",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Spider-Gwen",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Howard the Duck",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Green Goblin",
+            "classes": "Tech"
+           }
+          ]
+         },
+         {
+          "name": "Left branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Jubilee",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Mister Fantastic",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Storm (Pyramid X)",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Spider-Man (Stealth Suit)",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Dragon Man",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Purgatory",
+            "classes": "Mystic"
+           }
+          ]
+         },
+         {
+          "name": "Middle branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Doctor Voodoo",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Shang-Chi",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Silver Centurion",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Apocalypse",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Red Guardian",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Guardian",
+            "classes": "Tech"
+           }
+          ]
+         }
+        ]
+       },
+       "bosses": [
+        {
+         "name": "She-Hulk",
+         "class": "Science",
+         "chapterBoss": false,
+         "questNotes": "4★, rank 2, level 3.",
+         "coreMechanics": "Poison immune. Stacks Fury, and her Specials Petrify, Exhaust and Weaken.",
+         "weakness": "Burst damage before the Furies stack.",
+         "recommendedCounters": [
+          {
+           "champion": "Hercules",
+           "why": "High burst."
+          },
+          {
+           "champion": "Magik",
+           "why": "Power control stops the Specials."
+          }
+         ]
+        }
+       ],
+       "source": {
+        "label": "MCOC wiki",
+        "url": "https://marvel-contestofchampions.fandom.com/wiki/Power_Source",
+        "note": "Line-up checked against the"
+       }
+      },
+      {
+       "id": "3-1-4",
+       "act": 3,
+       "chapter": 1,
+       "questNumber": 4,
+       "title": "Transcended",
+       "energyPerTile": 2,
+       "questType": "single-boss",
+       "difficulty": {
+        "score": 1,
+        "label": "Very easy"
+       },
+       "keyNotes": "Three paths that meet at Proxima Midnight. Recommended team rating 3,000.",
+       "rewards": {
+        "completion": [
+         "10 Units",
+         "3 Tier 5 Basic ISO-8",
+         "5 Tier 4 Basic ISO-8",
+         "5 Tier 3 Basic ISO-8",
+         "15 Tier 2 Basic ISO-8",
+         "Level 2 Health Potion",
+         "Tier 1 Class Catalyst Crystal",
+         "2 Tier 3 Basic Catalyst",
+         "Tier 2 Class Catalyst Crystal",
+         "30,000 Gold"
+        ],
+        "exploration": [
+         "50 Units",
+         "3 Tier 5 Basic ISO-8",
+         "10 Tier 4 Basic ISO-8",
+         "12 Tier 3 Basic ISO-8",
+         "14 Tier 2 Basic ISO-8",
+         "Level 2 Revive",
+         "Tier 2 Class Catalyst Crystal",
+         "Tier 4 Basic Catalyst",
+         "2 Premium Hero Crystal",
+         "40,000 Gold"
+        ]
+       },
+       "standard": {
+        "teams": "Any strong 4★ or higher champions",
+        "strategy": "Take any path. Finish Proxima before the combo count gets high."
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "strategy": "No nodes, so only your own recoil and poison to manage."
+       },
+       "pathGuide": {
+        "globalNotes": "This map uses portals.",
+        "paths": [
+         {
+          "name": "Upper-left branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Archangel",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Red Hulk",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Night Thrasher",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Super-Skrull",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Venompool",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Punisher 2099",
+            "classes": "Tech"
+           }
+          ]
+         },
+         {
+          "name": "Upper-right branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Ultron (Classic)",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Hit-Monkey",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Purgatory",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Gambit",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "She-Hulk",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Cosmic Ghost Rider",
+            "classes": "Cosmic"
+           }
+          ]
+         },
+         {
+          "name": "Lower-left branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Sunspot",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Star-Lord",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Captain America (Infinity War)",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Scarlet Witch (Classic)",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Elsa Bloodstone",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Bishop",
+            "classes": "Mutant"
+           }
+          ]
+         },
+         {
+          "name": "Lower-right branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Ghost Rider",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Hulk",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Moon Knight",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Vision",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Doctor Strange (Legacy)",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Thor",
+            "classes": "Cosmic"
+           }
+          ]
+         }
+        ]
+       },
+       "bosses": [
+        {
+         "name": "Proxima Midnight",
+         "class": "Cosmic",
+         "chapterBoss": false,
+         "questNotes": "4★, rank 2, level 12.",
+         "coreMechanics": "At 100 combo hits she gains permanent Fury. Special 1 Heal Blocks and hits harder if you are regenerating.",
+         "weakness": "A short fight.",
+         "recommendedCounters": [
+          {
+           "champion": "Hercules",
+           "why": "High burst."
+          },
+          {
+           "champion": "Magik",
+           "why": "Power control."
+          }
+         ]
+        }
+       ],
+       "source": {
+        "label": "MCOC wiki",
+        "url": "https://marvel-contestofchampions.fandom.com/wiki/Transcended",
+        "note": "Line-up checked against the"
+       }
+      },
+      {
+       "id": "3-1-5",
+       "act": 3,
+       "chapter": 1,
+       "questNumber": 5,
+       "title": "Manipulator",
+       "energyPerTile": 2,
+       "questType": "single-boss",
+       "difficulty": {
+        "score": 1,
+        "label": "Very easy"
+       },
+       "keyNotes": "Three paths that meet at Juggernaut. Recommended team rating 4,400.",
+       "rewards": {
+        "completion": [
+         "10 Units",
+         "3 Tier 5 Basic ISO-8",
+         "5 Tier 4 Basic ISO-8",
+         "5 Tier 3 Basic ISO-8",
+         "15 Tier 2 Basic ISO-8",
+         "Level 2 Health Potion",
+         "Tier 1 Class Catalyst Crystal",
+         "2 Tier 3 Basic Catalyst",
+         "Tier 2 Class Catalyst Crystal",
+         "30,000 Gold"
+        ],
+        "exploration": [
+         "50 Units",
+         "3 Tier 5 Basic ISO-8",
+         "10 Tier 4 Basic ISO-8",
+         "12 Tier 3 Basic ISO-8",
+         "14 Tier 2 Basic ISO-8",
+         "Level 2 Revive",
+         "Tier 2 Class Catalyst Crystal",
+         "Tier 4 Basic Catalyst",
+         "2 Premium Hero Crystal",
+         "40,000 Gold"
+        ]
+       },
+       "standard": {
+        "teams": "Any strong 4★ or higher champions",
+        "strategy": "Take any path. Wait out Juggernaut's Unstoppable, then punish."
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "strategy": "No nodes, so only your own recoil and poison to manage."
+       },
+       "pathGuide": {
+        "globalNotes": "This map uses portals.",
+        "paths": [
+         {
+          "name": "Right branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Venom the Duck",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Mister Fantastic",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Sorcerer Supreme",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Vulture",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Cosmic Ghost Rider",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Dragon Man",
+            "classes": "Mystic"
+           }
+          ]
+         },
+         {
+          "name": "Upper branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Unstoppable Colossus",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Angela",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Scarlet Witch (Classic)",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Odin",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Superior Iron Man",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Doctor Octopus",
+            "classes": "Tech"
+           }
+          ]
+         },
+         {
+          "name": "Left branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "War Machine",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Rhino (Legacy)",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Silver Surfer",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Super-Skrull",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "The Hood",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Hulkbuster",
+            "classes": "Tech"
+           }
+          ]
+         },
+         {
+          "name": "Lower branch",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Jabari Panther",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Heimdall",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Thor (Jane Foster)",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Colossus",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Guardian",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Doctor Strange (Legacy)",
+            "classes": "Mystic"
+           }
+          ]
+         }
+        ]
+       },
+       "bosses": [
+        {
+         "name": "Juggernaut",
+         "class": "Mystic",
+         "chapterBoss": false,
+         "questNotes": "4★, rank 3, level 13.",
+         "coreMechanics": "Turns Unstoppable and builds momentum; his Specials add Energize and Fury.",
+         "weakness": "Back off while he is Unstoppable.",
+         "recommendedCounters": [
+          {
+           "champion": "Magik",
+           "why": "Power control."
+          },
+          {
+           "champion": "Doctor Doom",
+           "why": "Nullifies the Fury."
+          }
+         ]
+        }
+       ],
+       "source": {
+        "label": "MCOC wiki",
+        "url": "https://marvel-contestofchampions.fandom.com/wiki/Manipulator",
+        "note": "Line-up checked against the"
+       }
+      },
+      {
+       "id": "3-1-6",
+       "act": 3,
+       "chapter": 1,
+       "questNumber": 6,
+       "title": "The Automaton",
+       "energyPerTile": 2,
+       "questType": "chapter-boss",
+       "difficulty": {
+        "score": 1,
+        "label": "Very easy"
+       },
+       "keyNotes": "Three paths that meet at Ultron (Classic), the chapter boss. Recommended team rating 4,800.",
+       "rewards": {
+        "completion": [
+         "10 Units",
+         "3 Tier 5 Basic ISO-8",
+         "5 Tier 4 Basic ISO-8",
+         "5 Tier 3 Basic ISO-8",
+         "15 Tier 2 Basic ISO-8",
+         "Level 2 Health Potion",
+         "Tier 1 Class Catalyst Crystal",
+         "2 Tier 3 Basic Catalyst",
+         "Tier 2 Class Catalyst Crystal",
+         "30,000 Gold"
+        ],
+        "exploration": [
+         "50 Units",
+         "3 Tier 5 Basic ISO-8",
+         "10 Tier 4 Basic ISO-8",
+         "12 Tier 3 Basic ISO-8",
+         "14 Tier 2 Basic ISO-8",
+         "Level 2 Revive",
+         "Tier 2 Class Catalyst Crystal",
+         "Tier 4 Basic Catalyst",
+         "2 Premium Hero Crystal",
+         "40,000 Gold"
+        ]
+       },
+       "standard": {
+        "teams": "Any strong 4★ or higher champions",
+        "strategy": "Take any path. Bring physical or energy damage for Ultron, not Bleed or Poison."
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "strategy": "No nodes, so only your own recoil and poison to manage."
+       },
+       "pathGuide": {
+        "globalNotes": "This map uses portals.",
+        "paths": [
+         {
+          "name": "Path 1",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Quake",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Civil Warrior",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Daredevil (Classic)",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Guillotine",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Spider-Man (Symbiote)",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Heimdall",
+            "classes": "Cosmic"
+           }
+          ]
+         },
+         {
+          "name": "Path 2",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Ronin",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Tigra",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Mister Fantastic",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Spider-Man (Stark Enhanced)",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Hulkbuster",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Rhino (Legacy)",
+            "classes": "Science"
+           }
+          ]
+         },
+         {
+          "name": "Path 3",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Howard the Duck",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Black Widow",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Spider-Man (Stealth Suit)",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Iron Man",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Spider-Gwen",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Unstoppable Colossus",
+            "classes": "Mystic"
+           }
+          ]
+         },
+         {
+          "name": "Path 4",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Spider-Man (Miles Morales)",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Silver Surfer",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Howard the Duck",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Juggernaut",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Moon Knight",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Iron Patriot",
+            "classes": "Tech"
+           }
+          ]
+         }
+        ]
+       },
+       "bosses": [
+        {
+         "name": "Ultron (Classic)",
+         "class": "Tech",
+         "chapterBoss": true,
+         "questNotes": "4★, rank 2, level 20.",
+         "coreMechanics": "Immune to Poison and Bleed. Gains Armor as he loses health, Evades on a timer and builds Fury.",
+         "weakness": "Armor Break, or simply enough damage.",
+         "recommendedCounters": [
+          {
+           "champion": "Hercules",
+           "why": "Cosmic has class advantage over Tech."
+          },
+          {
+           "champion": "Medusa",
+           "why": "Armor Break, and Cosmic class advantage."
+          }
+         ]
+        }
+       ],
+       "source": {
+        "label": "MCOC wiki",
+        "url": "https://marvel-contestofchampions.fandom.com/wiki/The_Automaton",
+        "note": "Line-up checked against the"
+       }
+      }
+     ]
+    },
+    {
+     "id": "3-2",
+     "chapter": 2,
+     "title": "Mysterious Origins",
+     "rewards": {
+      "completion": [
+       "1x 3-Star Hero Crystal",
+       "7x Tier 4 Basic ISO-8",
+       "10x Tier 3 Basic ISO-8",
+       "75 Units",
+       "15,000 Gold"
+      ],
+      "exploration": [
+       "500x 4-Star Crystal Shards",
+       "7x Tier 4 Basic ISO-8",
+       "10x Tier 3 Basic ISO-8",
+       "125 Units",
+       "45,000 Gold"
+      ]
+     },
+     "quests": [
+      {
+       "id": "3-2-1",
+       "act": 3,
+       "chapter": 2,
+       "questNumber": 1,
+       "title": "The Doctor",
+       "energyPerTile": 2,
+       "questType": "single-boss",
+       "difficulty": {
+        "score": 1,
+        "label": "Very easy"
+       },
+       "keyNotes": "Six portal-linked routes to Old Man Logan. Recommended team rating 5,200.",
+       "rewards": {
+        "completion": [
+         "10 Units",
+         "3 Tier 5 Basic ISO-8",
+         "5 Tier 4 Basic ISO-8",
+         "5 Tier 3 Basic ISO-8",
+         "15 Tier 2 Basic ISO-8",
+         "Level 2 Health Potion",
+         "Tier 2 Class Catalyst Crystal",
+         "2 Tier 3 Basic Catalyst",
+         "Tier 2 Class Catalyst Crystal",
+         "30,000 Gold"
+        ],
+        "exploration": [
+         "50 Units",
+         "3 Tier 5 Basic ISO-8",
+         "10 Tier 4 Basic ISO-8",
+         "12 Tier 3 Basic ISO-8",
+         "14 Tier 2 Basic ISO-8",
+         "Level 2 Revive",
+         "Tier 3 Class Catalyst Crystal",
+         "Tier 4 Basic Catalyst",
+         "Tier 1 Alpha Catalyst",
+         "40,000 Gold"
+        ]
+       },
+       "standard": {
+        "teams": "Any strong 4★ or higher champions",
+        "strategy": "Pick the route your roster likes. Burst Logan down."
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "strategy": "No nodes, so only your own recoil and poison to manage."
+       },
+       "pathGuide": {
+        "globalNotes": "This map uses portals.",
+        "paths": [
+         {
+          "name": "Path 1",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Venom",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Shang-Chi",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Rocket Raccoon",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "War Machine",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Hulk (Immortal)",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Diablo",
+            "classes": "Mystic"
+           }
+          ]
+         },
+         {
+          "name": "Path 2",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Spider-Ham",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Super-Skrull",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Yondu",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Professor X",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Nick Fury",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Purgatory",
+            "classes": "Mystic"
+           }
+          ]
+         },
+         {
+          "name": "Path 3",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Namor",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Punisher (Legacy)",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Tigra",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Sentry",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Carnage",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Bishop",
+            "classes": "Mutant"
+           }
+          ]
+         },
+         {
+          "name": "Path 4",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Loki",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Rhino (Legacy)",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Groot",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Gwenpool",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Cable (Legacy)",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Star-Lord",
+            "classes": "Tech"
+           }
+          ]
+         }
+        ]
+       },
+       "bosses": [
+        {
+         "name": "Old Man Logan",
+         "class": "Mutant",
+         "chapterBoss": false,
+         "questNotes": "4★, rank 3, level 12.",
+         "coreMechanics": "Regenerates every 20 seconds, when Bleeds barely hurt him. Ability Accuracy cannot be changed.",
+         "weakness": "Burst between regenerations.",
+         "recommendedCounters": [
+          {
+           "champion": "Warlock",
+           "why": "Tech has class advantage over Mutant."
+          },
+          {
+           "champion": "Nimrod",
+           "why": "Tech has class advantage over Mutant."
+          }
+         ]
+        }
+       ],
+       "source": {
+        "label": "MCOC wiki",
+        "url": "https://marvel-contestofchampions.fandom.com/wiki/The_Doctor",
+        "note": "Line-up checked against the"
+       }
+      },
+      {
+       "id": "3-2-2",
+       "act": 3,
+       "chapter": 2,
+       "questNumber": 2,
+       "title": "The Captain",
+       "energyPerTile": 2,
+       "questType": "single-boss",
+       "difficulty": {
+        "score": 1,
+        "label": "Very easy"
+       },
+       "keyNotes": "Six routes to Corvus Glaive. Recommended team rating 5,600.",
+       "rewards": {
+        "completion": [
+         "10 Units",
+         "3 Tier 5 Basic ISO-8",
+         "5 Tier 4 Basic ISO-8",
+         "5 Tier 3 Basic ISO-8",
+         "15 Tier 2 Basic ISO-8",
+         "Level 2 Health Potion",
+         "Tier 2 Class Catalyst Crystal",
+         "2 Tier 3 Basic Catalyst",
+         "Tier 2 Class Catalyst Crystal",
+         "30,000 Gold"
+        ],
+        "exploration": [
+         "50 Units",
+         "3 Tier 5 Basic ISO-8",
+         "10 Tier 4 Basic ISO-8",
+         "12 Tier 3 Basic ISO-8",
+         "14 Tier 2 Basic ISO-8",
+         "Level 2 Revive",
+         "Tier 3 Class Catalyst Crystal",
+         "Tier 4 Basic Catalyst",
+         "Tier 1 Alpha Catalyst",
+         "40,000 Gold"
+        ]
+       },
+       "standard": {
+        "teams": "Any strong 4★ or higher champions",
+        "strategy": "Knock Corvus down with a Heavy to switch off his immunity briefly."
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "strategy": "No nodes, so only your own recoil and poison to manage."
+       },
+       "pathGuide": {
+        "globalNotes": "This map uses portals.",
+        "paths": [
+         {
+          "name": "Path 1",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Electro",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Thor (Jane Foster)",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Super-Skrull",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Storm",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Silver Centurion",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Thor (Ragnarok) (Legacy)",
+            "classes": "Skill"
+           }
+          ]
+         },
+         {
+          "name": "Path 2",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Red Goblin",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Night Thrasher",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Purgatory",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Red Hulk",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Sunspot",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Guardian",
+            "classes": "Tech"
+           }
+          ]
+         },
+         {
+          "name": "Path 3",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Colossus",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Vision (Age of Ultron)",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Luke Cage",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "King Groot",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Nebula",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Dormammu",
+            "classes": "Mystic"
+           }
+          ]
+         },
+         {
+          "name": "Path 4",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Abomination",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Karnak",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Diablo",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Ronan",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Ultron (Classic)",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Cable (Legacy)",
+            "classes": "Mutant"
+           }
+          ]
+         }
+        ]
+       },
+       "bosses": [
+        {
+         "name": "Corvus Glaive",
+         "class": "Cosmic",
+         "chapterBoss": false,
+         "questNotes": "4★, rank 3, level 18.",
+         "coreMechanics": "Glaive charges deal True Damage through Block. While his immunity is up he ignores Bleed, Shock and Coldsnap and cannot die until the charges are spent.",
+         "weakness": "A Heavy knockdown switches the immunity off for 3 seconds.",
+         "recommendedCounters": [
+          {
+           "champion": "Hyperion",
+           "why": "Raw damage without relying on Bleed."
+          },
+          {
+           "champion": "Hercules",
+           "why": "Raw damage."
+          }
+         ]
+        }
+       ],
+       "source": {
+        "label": "MCOC wiki",
+        "url": "https://marvel-contestofchampions.fandom.com/wiki/The_Captain",
+        "note": "Line-up checked against the"
+       }
+      },
+      {
+       "id": "3-2-3",
+       "act": 3,
+       "chapter": 2,
+       "questNumber": 3,
+       "title": "The Rocket",
+       "energyPerTile": 2,
+       "questType": "single-boss",
+       "difficulty": {
+        "score": 1,
+        "label": "Very easy"
+       },
+       "keyNotes": "Six routes to Elsa Bloodstone. Recommended team rating 6,000.",
+       "rewards": {
+        "completion": [
+         "10 Units",
+         "3 Tier 5 Basic ISO-8",
+         "5 Tier 4 Basic ISO-8",
+         "5 Tier 3 Basic ISO-8",
+         "15 Tier 2 Basic ISO-8",
+         "Level 2 Health Potion",
+         "Tier 2 Class Catalyst Crystal",
+         "2 Tier 3 Basic Catalyst",
+         "Tier 2 Class Catalyst Crystal",
+         "30,000 Gold"
+        ],
+        "exploration": [
+         "50 Units",
+         "3 Tier 5 Basic ISO-8",
+         "10 Tier 4 Basic ISO-8",
+         "12 Tier 3 Basic ISO-8",
+         "14 Tier 2 Basic ISO-8",
+         "Level 2 Revive",
+         "Tier 3 Class Catalyst Crystal",
+         "Tier 4 Basic Catalyst",
+         "Tier 1 Alpha Catalyst",
+         "40,000 Gold"
+        ]
+       },
+       "standard": {
+        "teams": "Any strong 4★ or higher champions",
+        "strategy": "Keep your Science champions off Elsa."
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "strategy": "No nodes, so only your own recoil and poison to manage."
+       },
+       "pathGuide": {
+        "globalNotes": "This map uses portals.",
+        "paths": [
+         {
+          "name": "Path 1",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Apocalypse",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Spider-Man (Stark Enhanced)",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Captain Marvel",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Agent Venom",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Dragon Man",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Iceman",
+            "classes": "Mutant"
+           }
+          ]
+         },
+         {
+          "name": "Path 2",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Venom the Duck",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Vulture",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "The Hood",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Gwenpool",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Omega Red",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Silver Surfer",
+            "classes": "Cosmic"
+           }
+          ]
+         },
+         {
+          "name": "Path 3",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Mister Negative",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Cable (Legacy)",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Green Goblin",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Cull Obsidian",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Black Widow (Deadly Origin)",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Guillotine",
+            "classes": "Mystic"
+           }
+          ]
+         },
+         {
+          "name": "Path 4",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Dormammu",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Sorcerer Supreme",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Ultron (Classic)",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Bishop",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Phoenix (Legacy)",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Masacre",
+            "classes": "Skill"
+           }
+          ]
+         }
+        ]
+       },
+       "bosses": [
+        {
+         "name": "Elsa Bloodstone",
+         "class": "Skill",
+         "chapterBoss": false,
+         "questNotes": "4★, rank 3, level 23.",
+         "coreMechanics": "Hits Science champions harder and builds Precision and Cruelty.",
+         "weakness": "No immunities.",
+         "recommendedCounters": [
+          {
+           "champion": "Any champion",
+           "why": "Anything but Science."
+          }
+         ]
+        }
+       ],
+       "source": {
+        "label": "MCOC wiki",
+        "url": "https://marvel-contestofchampions.fandom.com/wiki/The_Rocket",
+        "note": "Line-up checked against the"
+       }
+      },
+      {
+       "id": "3-2-4",
+       "act": 3,
+       "chapter": 2,
+       "questNumber": 4,
+       "title": "The Creator",
+       "energyPerTile": 2,
+       "questType": "single-boss",
+       "difficulty": {
+        "score": 1,
+        "label": "Very easy"
+       },
+       "keyNotes": "Six routes to Ebony Maw. Recommended team rating 6,400.",
+       "rewards": {
+        "completion": [
+         "10 Units",
+         "3 Tier 5 Basic ISO-8",
+         "5 Tier 4 Basic ISO-8",
+         "5 Tier 3 Basic ISO-8",
+         "15 Tier 2 Basic ISO-8",
+         "Level 2 Health Potion",
+         "Tier 2 Class Catalyst Crystal",
+         "2 Tier 3 Basic Catalyst",
+         "Tier 2 Class Catalyst Crystal",
+         "30,000 Gold"
+        ],
+        "exploration": [
+         "50 Units",
+         "5 Tier 5 Basic ISO-8",
+         "11 Tier 4 Basic ISO-8",
+         "10 Tier 3 Basic ISO-8",
+         "4 Tier 2 Basic ISO-8",
+         "Level 2 Revive",
+         "Tier 3 Class Catalyst Crystal",
+         "Tier 4 Basic Catalyst",
+         "Tier 1 Alpha Catalyst",
+         "2 Premium Hero Crystal",
+         "45,000 Gold"
+        ]
+       },
+       "standard": {
+        "teams": "Any strong 4★ or higher champions",
+        "strategy": "Maw is hard to Parry. Knock him down with a Heavy and keep hitting."
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "strategy": "No nodes, so only your own recoil and poison to manage."
+       },
+       "pathGuide": {
+        "globalNotes": "This map uses portals.",
+        "paths": [
+         {
+          "name": "Path 1",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Quake",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Nebula",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "The Hood",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Vulture",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Rogue",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Ghost Rider",
+            "classes": "Mystic"
+           }
+          ]
+         },
+         {
+          "name": "Path 2",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Dormammu",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Omega Red",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Silver Centurion",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Purgatory",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Ghost",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Punisher 2099",
+            "classes": "Tech"
+           }
+          ]
+         },
+         {
+          "name": "Path 3",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Diablo",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Silver Surfer",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Magik",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Howard the Duck",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Captain America (Infinity War)",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Green Goblin",
+            "classes": "Tech"
+           }
+          ]
+         },
+         {
+          "name": "Path 4",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Invisible Woman",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Sorcerer Supreme",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Vision (Age of Ultron)",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Star-Lord",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Doctor Voodoo",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Super-Skrull",
+            "classes": "Cosmic"
+           }
+          ]
+         },
+         {
+          "name": "Path 5",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Professor X",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Doctor Octopus",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Venom",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Ant-Man",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Symbiote Supreme",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Stryfe",
+            "classes": "Mutant"
+           }
+          ]
+         }
+        ]
+       },
+       "bosses": [
+        {
+         "name": "Ebony Maw",
+         "class": "Mystic",
+         "chapterBoss": false,
+         "questNotes": "4★, rank 3, level 25.",
+         "coreMechanics": "Only his first Light and Heavy make contact. Misses trigger Degeneration on you.",
+         "weakness": "Knockdowns break his Focus.",
+         "recommendedCounters": [
+          {
+           "champion": "Ghost",
+           "why": "Times hits around his long-range attacks."
+          },
+          {
+           "champion": "Hercules",
+           "why": "Stuns keep him still."
+          }
+         ]
+        }
+       ],
+       "source": {
+        "label": "MCOC wiki",
+        "url": "https://marvel-contestofchampions.fandom.com/wiki/The_Creator",
+        "note": "Line-up checked against the"
+       }
+      },
+      {
+       "id": "3-2-5",
+       "act": 3,
+       "chapter": 2,
+       "questNumber": 5,
+       "title": "The Original",
+       "energyPerTile": 2,
+       "questType": "single-boss",
+       "difficulty": {
+        "score": 1,
+        "label": "Very easy"
+       },
+       "keyNotes": "Six routes to Luke Cage. Recommended team rating 7,000.",
+       "rewards": {
+        "completion": [
+         "10 Units",
+         "3 Tier 5 Basic ISO-8",
+         "5 Tier 4 Basic ISO-8",
+         "5 Tier 3 Basic ISO-8",
+         "15 Tier 2 Basic ISO-8",
+         "Level 2 Health Potion",
+         "Tier 2 Class Catalyst Crystal",
+         "2 Tier 3 Basic Catalyst",
+         "Tier 2 Class Catalyst Crystal",
+         "30,000 Gold"
+        ],
+        "exploration": [
+         "50 Units",
+         "5 Tier 5 Basic ISO-8",
+         "11 Tier 4 Basic ISO-8",
+         "10 Tier 3 Basic ISO-8",
+         "4 Tier 2 Basic ISO-8",
+         "Level 2 Revive",
+         "Tier 3 Class Catalyst Crystal",
+         "Tier 4 Basic Catalyst",
+         "Tier 1 Alpha Catalyst",
+         "2 Premium Hero Crystal",
+         "45,000 Gold"
+        ]
+       },
+       "standard": {
+        "teams": "Any strong 4★ or higher champions",
+        "strategy": "Skip Bleed attackers on Luke Cage."
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "strategy": "No nodes, so only your own recoil and poison to manage."
+       },
+       "pathGuide": {
+        "globalNotes": "This map uses portals.",
+        "paths": [
+         {
+          "name": "Path 1",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Vision (Age of Ultron)",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Sentry",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Punisher (Legacy)",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Corvus Glaive",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Rocket Raccoon",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Colossus",
+            "classes": "Mutant"
+           }
+          ]
+         },
+         {
+          "name": "Path 2",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Apocalypse",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Dragon Man",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "King Groot",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Rhino (Legacy)",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Vision",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Night Thrasher",
+            "classes": "Skill"
+           }
+          ]
+         },
+         {
+          "name": "Path 3",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Mister Fantastic",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Daredevil (Classic)",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Hela",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Venom",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Silver Centurion",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Ghost Rider",
+            "classes": "Mystic"
+           }
+          ]
+         },
+         {
+          "name": "Path 4",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Captain Marvel",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Nebula",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Unstoppable Colossus",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Dormammu",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Iceman",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Captain America (Infinity War)",
+            "classes": "Science"
+           }
+          ]
+         },
+         {
+          "name": "Path 5",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Carnage",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Red Hulk",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Ultron (Classic)",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Karnak",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Phoenix (Legacy)",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Gambit",
+            "classes": "Mutant"
+           }
+          ]
+         }
+        ]
+       },
+       "bosses": [
+        {
+         "name": "Luke Cage",
+         "class": "Science",
+         "chapterBoss": false,
+         "questNotes": "4★, rank 4, level 22.",
+         "coreMechanics": "Bleed immune, takes less from ranged physical hits and can turn briefly Indestructible.",
+         "weakness": "Pause during Indestructible.",
+         "recommendedCounters": [
+          {
+           "champion": "Hercules",
+           "why": "Contact damage, no Bleed needed."
+          },
+          {
+           "champion": "Magik",
+           "why": "Power control."
+          }
+         ]
+        }
+       ],
+       "source": {
+        "label": "MCOC wiki",
+        "url": "https://marvel-contestofchampions.fandom.com/wiki/The_Original",
+        "note": "Line-up checked against the"
+       }
+      },
+      {
+       "id": "3-2-6",
+       "act": 3,
+       "chapter": 2,
+       "questNumber": 6,
+       "title": "Thanos Enters",
+       "energyPerTile": 2,
+       "questType": "chapter-boss",
+       "difficulty": {
+        "score": 2,
+        "label": "Easy"
+       },
+       "keyNotes": "Six routes to Thanos, the Act boss. Recommended team rating 8,000.",
+       "rewards": {
+        "completion": [
+         "10 Units",
+         "3 Tier 5 Basic ISO-8",
+         "5 Tier 4 Basic ISO-8",
+         "5 Tier 3 Basic ISO-8",
+         "15 Tier 2 Basic ISO-8",
+         "Level 2 Health Potion",
+         "Tier 2 Class Catalyst Crystal",
+         "2 Tier 3 Basic Catalyst",
+         "Tier 2 Class Catalyst Crystal",
+         "30,000 Gold"
+        ],
+        "exploration": [
+         "50 Units",
+         "5 Tier 5 Basic ISO-8",
+         "11 Tier 4 Basic ISO-8",
+         "10 Tier 3 Basic ISO-8",
+         "4 Tier 2 Basic ISO-8",
+         "Level 2 Revive",
+         "Tier 3 Class Catalyst Crystal",
+         "Tier 4 Basic Catalyst",
+         "Tier 1 Alpha Catalyst",
+         "2 Premium Hero Crystal",
+         "45,000 Gold"
+        ]
+       },
+       "standard": {
+        "teams": "Strong 4★ or 5★ champions",
+        "strategy": "Thanos hits much harder than anything before him here. Block his Specials and punish."
+       },
+       "suicides": {
+        "verdict": "Viable",
+        "strategy": "No nodes, so only your own recoil and poison to manage."
+       },
+       "pathGuide": {
+        "globalNotes": "This map uses portals.",
+        "paths": [
+         {
+          "name": "Path 1",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Scarlet Witch (Classic)",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Juggernaut",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Purgatory",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Ghost Rider",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Sorcerer Supreme",
+            "classes": "Mystic"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Doctor Strange (Legacy)",
+            "classes": "Mystic"
+           }
+          ]
+         },
+         {
+          "name": "Path 2",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Mister Negative",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Red Hulk",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Abomination",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Hulk (Immortal)",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "The Overseer",
+            "classes": "Science"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Red Guardian",
+            "classes": "Science"
+           }
+          ]
+         },
+         {
+          "name": "Path 3",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Star-Lord",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Doctor Octopus",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Yondu",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Punisher 2099",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Howard the Duck",
+            "classes": "Tech"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Civil Warrior",
+            "classes": "Tech"
+           }
+          ]
+         },
+         {
+          "name": "Path 4",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Hit-Monkey",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Agent Venom",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Jabari Panther",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Winter Soldier",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Taskmaster",
+            "classes": "Skill"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Elsa Bloodstone",
+            "classes": "Skill"
+           }
+          ]
+         },
+         {
+          "name": "Path 5",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Air-Walker",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Thor",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Red Goblin",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Captain Marvel",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Ronan",
+            "classes": "Cosmic"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Black Bolt",
+            "classes": "Cosmic"
+           }
+          ]
+         },
+         {
+          "name": "Path 6",
+          "fights": [
+           {
+            "fightNumber": 1,
+            "defender": "Magneto",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 2,
+            "defender": "Beast (Legacy)",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 3,
+            "defender": "Archangel",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 4,
+            "defender": "Namor",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 5,
+            "defender": "Colossus",
+            "classes": "Mutant"
+           },
+           {
+            "fightNumber": 6,
+            "defender": "Storm (Pyramid X)",
+            "classes": "Mutant"
+           }
+          ]
+         }
+        ]
+       },
+       "bosses": [
+        {
+         "name": "Thanos",
+         "class": "Cosmic",
+         "chapterBoss": true,
+         "questNotes": "4★, rank 5, level 42.",
+         "coreMechanics": "Lowers your Base Attack (awakened), gathers Armor and Fury, and Special 1 and 2 deal True Damage with Heal Block.",
+         "weakness": "He has no immunities.",
+         "recommendedCounters": [
+          {
+           "champion": "Magik",
+           "why": "Power lock stops the Specials."
+          },
+          {
+           "champion": "Hercules",
+           "why": "Ends the fight before Fury stacks."
+          },
+          {
+           "champion": "Doctor Doom",
+           "why": "Nullifies Fury and Armor."
+          }
+         ]
+        }
+       ],
+       "source": {
+        "label": "MCOC wiki",
+        "url": "https://marvel-contestofchampions.fandom.com/wiki/Thanos_Enters",
+        "note": "Line-up checked against the"
+       }
+      }
+     ]
+    }
+   ]
   }
  ]
 }
