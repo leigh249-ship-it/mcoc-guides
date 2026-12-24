@@ -200,7 +200,7 @@
             "defender": "Gambit",
             "classes": "Mutant",
             "pathNodes": [
-             "Aggression: Regeneration"
+             "Aggression (Regeneration)"
             ],
             "primaryChamp": "Void",
             "backupChamp": "Warlock",
@@ -348,7 +348,7 @@
             "defender": "Nebula",
             "classes": "Tech",
             "pathNodes": [
-             "Arc Overload 2.0"
+             "Arc Overload - 1"
             ],
             "primaryChamp": "Medusa",
             "backupChamp": "Corvus Glaive",
@@ -381,10 +381,10 @@
             "defender": "Sentinel",
             "classes": "Tech",
             "pathNodes": [
-             "Arc Overload 2.0",
+             "Arc Overload - 1",
              "Biohazard",
-             "Bubble Shield",
-             "Prey on the Weak"
+             "Bubble Shield - 1",
+             "Prey on the Weak - 1"
             ],
             "primaryChamp": "Medusa",
             "backupChamp": "Corvus Glaive",
@@ -411,7 +411,7 @@
             "defender": "Yellowjacket",
             "classes": "Science",
             "pathNodes": [
-             "Enhanced SP1"
+             "Enhanced Special 1"
             ],
             "primaryChamp": "Corvus Glaive",
             "backupChamp": "Quake",
@@ -430,7 +430,7 @@
             "defender": "Wasp",
             "classes": "Science",
             "pathNodes": [
-             "Unblockable"
+             "Unblockable Specials"
             ],
             "primaryChamp": "Corvus Glaive",
             "backupChamp": "Quake",
@@ -463,10 +463,10 @@
             "defender": "Sentinel",
             "classes": "Tech",
             "pathNodes": [
-             "Arc Overload 2.0",
+             "Arc Overload - 1",
              "Biohazard",
-             "Bubble Shield",
-             "Prey on the Weak"
+             "Bubble Shield - 1",
+             "Prey on the Weak - 1"
             ],
             "primaryChamp": "Medusa",
             "backupChamp": "Corvus Glaive",
@@ -1014,9 +1014,9 @@
             "defender": "Falcon",
             "classes": "Skill",
             "pathNodes": [
-             "Stun Immune",
+             "Immunity (Stun)",
              "Heal Block",
-             "Masochism (5%)"
+             "Masochism Over Time - 1"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Omega Red",
@@ -1027,7 +1027,7 @@
             "defender": "Sabretooth",
             "classes": "Mutant",
             "pathNodes": [
-             "Bleed Immune"
+             "Immunity (Bleed)"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Corvus Glaive",
@@ -1046,7 +1046,7 @@
             "defender": "She-Hulk",
             "classes": "Science",
             "pathNodes": [
-             "Bleed Immune",
+             "Immunity (Bleed)",
              "Vigor"
             ],
             "primaryChamp": "Ghost",
@@ -1058,7 +1058,7 @@
             "defender": "Old Man Logan",
             "classes": "Mutant",
             "pathNodes": [
-             "Stun Immune"
+             "Immunity (Stun)"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Omega Red",
@@ -1069,7 +1069,7 @@
             "defender": "Winter Soldier",
             "classes": "Skill",
             "pathNodes": [
-             "Buffet (15%)"
+             "Buffet Over Time - 2"
             ],
             "primaryChamp": "Omega Red",
             "backupChamp": "Iceman",
@@ -1228,9 +1228,9 @@
             "defender": "Wolverine (X-23)",
             "classes": "Mutant",
             "pathNodes": [
-             "Arc Overload 2.0",
+             "Arc Overload - 1",
              "Vigorous Assault",
-             "Recovery"
+             "Enhanced Recovery - 1"
             ],
             "primaryChamp": "Archangel",
             "backupChamp": "Warlock",
@@ -1241,9 +1241,9 @@
             "defender": "Wolverine",
             "classes": "Mutant",
             "pathNodes": [
-             "Arc Overload 2.0",
+             "Arc Overload - 1",
              "Vigorous Assault",
-             "Limber"
+             "Limber - 1"
             ],
             "primaryChamp": "Warlock",
             "backupChamp": "Archangel",
@@ -1254,9 +1254,9 @@
             "defender": "Groot",
             "classes": "Cosmic",
             "pathNodes": [
-             "Arc Overload 2.0",
+             "Arc Overload - 1",
              "Vigorous Assault",
-             "Mystic Ward"
+             "Mystic Ward - 2"
             ],
             "primaryChamp": "Morningstar",
             "backupChamp": "Magik",
@@ -1267,9 +1267,9 @@
             "defender": "Superior Iron Man",
             "classes": "Cosmic",
             "pathNodes": [
-             "Arc Overload 2.0",
+             "Arc Overload - 1",
              "Vigorous Assault",
-             "Bane"
+             "Bane - 2"
             ],
             "primaryChamp": "Archangel",
             "backupChamp": "Morningstar",
@@ -1280,7 +1280,7 @@
             "defender": "Angela",
             "classes": "Cosmic",
             "pathNodes": [
-             "Arc Overload 2.0",
+             "Arc Overload - 1",
              "Vigorous Assault",
              "Indomitable"
             ],
@@ -1414,7 +1414,7 @@
             "classes": "Cosmic",
             "pathNodes": [
              "Pessimist",
-             "Cornered"
+             "Cornered - 1"
             ],
             "primaryChamp": "Mephisto",
             "backupChamp": "Sentinel",
@@ -1426,7 +1426,7 @@
             "classes": "Cosmic",
             "pathNodes": [
              "Pessimist",
-             "Bubble Shield"
+             "Bubble Shield - 1"
             ],
             "primaryChamp": "Spider-Man (Stark Enhanced)",
             "backupChamp": "Hulk (Ragnarok)",
@@ -1462,7 +1462,7 @@
             "classes": "Mystic",
             "pathNodes": [
              "Burden of Might",
-             "Dismay",
+             "Dismay - 1",
              "Soft Guard - 3",
              "+25% Attack"
             ],
@@ -1874,7 +1874,7 @@
             "defender": "The Hood",
             "classes": "Mystic",
             "pathNodes": [
-             "Bane"
+             "Bane - 1"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Spider-Man (Stealth Suit)",
@@ -2027,7 +2027,7 @@
             "defender": "Moon Knight",
             "classes": "Skill",
             "pathNodes": [
-             "Enhanced Bleed",
+             "Enhanced Bleed - 1",
              "Enhanced Fury",
              "Godslayer",
              "Enhanced Crits"
@@ -2083,8 +2083,8 @@
             "defender": "Spider-Man (Symbiote)",
             "classes": "Cosmic",
             "pathNodes": [
-             "Spry",
-             "Stun (10%)",
+             "Spry (Debuff)",
+             "Stun",
              "Godslayer",
              "Enhanced Crits"
             ],
@@ -2111,7 +2111,7 @@
             "defender": "Colossus",
             "classes": "Mutant",
             "pathNodes": [
-             "Stun Immunity",
+             "Immunity (Stun)",
              "Power Gain (100%)",
              "Godslayer",
              "Enhanced Crits"
@@ -2426,7 +2426,7 @@
             "pathNodes": [
              "Biohazard",
              "Clapback",
-             "Cornered"
+             "Cornered - 1"
             ],
             "primaryChamp": "Warlock",
             "backupChamp": "Iceman",
@@ -2478,7 +2478,7 @@
             "pathNodes": [
              "Biohazard",
              "Clapback",
-             "Aggression: Armor"
+             "Aggression (Armor Up)"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Warlock",
@@ -2515,9 +2515,9 @@
             "defender": "Black Bolt",
             "classes": "Cosmic",
             "pathNodes": [
-             "Lifecycle",
-             "Limber (20%)",
-             "Aggression: Regeneration",
+             "Lifecycle - 2",
+             "Limber - 1",
+             "Aggression (Regeneration)",
              "Fury",
              "Lionheart"
             ],
@@ -2654,7 +2654,7 @@
             "defender": "Spider-Man (Classic)",
             "classes": "Science",
             "pathNodes": [
-             "Spry",
+             "Spry (Debuff)",
              "Gassed",
              "Debilitate"
             ],
@@ -2667,7 +2667,7 @@
             "defender": "Spider-Man (Stealth Suit)",
             "classes": "Skill",
             "pathNodes": [
-             "Spry",
+             "Spry (Debuff)",
              "Gassed",
              "Debilitate"
             ],
@@ -2680,7 +2680,7 @@
             "defender": "Ultron",
             "classes": "Tech",
             "pathNodes": [
-             "Spry",
+             "Spry (Debuff)",
              "Gassed",
              "Debilitate"
             ],
@@ -2693,7 +2693,7 @@
             "defender": "Black Widow",
             "classes": "Skill",
             "pathNodes": [
-             "Spry",
+             "Spry (Debuff)",
              "Gassed",
              "Debilitate"
             ],
@@ -2706,7 +2706,7 @@
             "defender": "Spider-Man (Symbiote)",
             "classes": "Cosmic",
             "pathNodes": [
-             "Spry",
+             "Spry (Debuff)",
              "Gassed",
              "Debilitate"
             ],
@@ -2862,7 +2862,7 @@
             "pathNodes": [
              "Stupefy",
              "Unblockable Finale",
-             "Enhanced SP1"
+             "Enhanced Special 1"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Colossus",
@@ -2875,7 +2875,7 @@
             "pathNodes": [
              "Stupefy",
              "Unblockable Finale",
-             "Enhanced SP2"
+             "Enhanced Special 2"
             ],
             "primaryChamp": "Magneto",
             "backupChamp": "Ghost",
@@ -2888,7 +2888,7 @@
             "pathNodes": [
              "Stupefy",
              "Unblockable Finale",
-             "Enhanced SP1"
+             "Enhanced Special 1"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Archangel",
@@ -2901,7 +2901,7 @@
             "pathNodes": [
              "Stupefy",
              "Unblockable Finale",
-             "Enhanced SP2"
+             "Enhanced Special 2"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Doctor Doom",
@@ -2914,7 +2914,7 @@
             "pathNodes": [
              "Stupefy",
              "Unblockable Finale",
-             "Enhanced SP1"
+             "Enhanced Special 1"
             ],
             "primaryChamp": "Venom",
             "backupChamp": "Ghost",
@@ -2927,7 +2927,7 @@
             "pathNodes": [
              "Stupefy",
              "Unblockable Finale",
-             "Enhanced SP2"
+             "Enhanced Special 2"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Colossus",
@@ -2940,7 +2940,7 @@
             "pathNodes": [
              "Stupefy",
              "Unblockable Finale",
-             "Enhanced SP1"
+             "Enhanced Special 1"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Colossus",
@@ -3078,7 +3078,7 @@
             "pathNodes": [
              "Enhanced Armor Break",
              "Stupefy",
-             "Recovery"
+             "Enhanced Recovery - 3"
             ],
             "primaryChamp": "Magneto",
             "backupChamp": "Ghost",
@@ -3090,8 +3090,8 @@
             "classes": "Science",
             "pathNodes": [
              "Enhanced Fury",
-             "Bleed Immune",
-             "Stun Immune"
+             "Immunity (Bleed)",
+             "Immunity (Stun)"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Hyperion",
@@ -3102,8 +3102,8 @@
             "defender": "Falcon",
             "classes": "Skill",
             "pathNodes": [
-             "Enhanced Bleed",
-             "Aggression: Precision",
+             "Enhanced Bleed - 1",
+             "Aggression (Precision)",
              "Debilitate"
             ],
             "primaryChamp": "Ghost",
@@ -3117,7 +3117,7 @@
             "pathNodes": [
              "Enhanced Armor Break",
              "Enhanced Armor Up",
-             "Mystic Ward"
+             "Mystic Ward - 3"
             ],
             "primaryChamp": "Magneto",
             "backupChamp": "Ghost",
@@ -3128,7 +3128,7 @@
             "defender": "Groot",
             "classes": "Cosmic",
             "pathNodes": [
-             "Recovery",
+             "Enhanced Recovery - 3",
              "Enhanced Armor Break",
              "Bloodletting"
             ],
@@ -3143,7 +3143,7 @@
             "pathNodes": [
              "Enhanced Armor Break",
              "Enhanced Armor Up",
-             "Plagued Mind"
+             "Plagued Mind - 3"
             ],
             "primaryChamp": "Magneto",
             "backupChamp": "Ghost",
@@ -3154,7 +3154,7 @@
             "defender": "Punisher",
             "classes": "Skill",
             "pathNodes": [
-             "Enhanced Bleed",
+             "Enhanced Bleed - 1",
              "Enhanced Fury",
              "Enhanced Crits"
             ],
@@ -3169,7 +3169,7 @@
             "pathNodes": [
              "Enhanced Armor Break",
              "Critical",
-             "Bleed Immune"
+             "Immunity (Bleed)"
             ],
             "primaryChamp": "Venom",
             "backupChamp": "Ghost",
@@ -3296,9 +3296,9 @@
             "defender": "Red Skull",
             "classes": "Tech",
             "pathNodes": [
-             "Aggression: Armor",
+             "Aggression (Armor Up)",
              "Heavy-Handed",
-             "Unblockable"
+             "Unblockable Specials"
             ],
             "primaryChamp": "Magneto",
             "backupChamp": "Ghost",
@@ -3309,9 +3309,9 @@
             "defender": "Iceman",
             "classes": "Mutant",
             "pathNodes": [
-             "Aggression: Armor",
+             "Aggression (Armor Up)",
              "Heavy-Handed",
-             "Unblockable"
+             "Unblockable Specials"
             ],
             "primaryChamp": "Warlock",
             "backupChamp": "Colossus",
@@ -3322,9 +3322,9 @@
             "defender": "Howard the Duck",
             "classes": "Tech",
             "pathNodes": [
-             "Aggression: Armor",
+             "Aggression (Armor Up)",
              "Heavy-Handed",
-             "Unblockable"
+             "Unblockable Specials"
             ],
             "primaryChamp": "Magneto",
             "backupChamp": "Ghost",
@@ -3335,9 +3335,9 @@
             "defender": "Emma Frost",
             "classes": "Mutant",
             "pathNodes": [
-             "Aggression: Armor",
+             "Aggression (Armor Up)",
              "Heavy-Handed",
-             "Unblockable"
+             "Unblockable Specials"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Corvus Glaive",
@@ -3348,9 +3348,9 @@
             "defender": "Heimdall",
             "classes": "Cosmic",
             "pathNodes": [
-             "Aggression: Armor",
+             "Aggression (Armor Up)",
              "Heavy-Handed",
-             "Unblockable"
+             "Unblockable Specials"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Corvus Glaive",
@@ -3361,9 +3361,9 @@
             "defender": "Civil Warrior",
             "classes": "Tech",
             "pathNodes": [
-             "Aggression: Armor",
+             "Aggression (Armor Up)",
              "Heavy-Handed",
-             "Unblockable"
+             "Unblockable Specials"
             ],
             "primaryChamp": "Magneto",
             "backupChamp": "Ghost",
@@ -3374,9 +3374,9 @@
             "defender": "Venom the Duck",
             "classes": "Cosmic",
             "pathNodes": [
-             "Aggression: Armor",
+             "Aggression (Armor Up)",
              "Heavy-Handed",
-             "Unblockable"
+             "Unblockable Specials"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Symbiote Supreme",
@@ -3387,9 +3387,9 @@
             "defender": "Angela",
             "classes": "Cosmic",
             "pathNodes": [
-             "Aggression: Armor",
+             "Aggression (Armor Up)",
              "Heavy-Handed",
-             "Unblockable"
+             "Unblockable Specials"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Colossus",
@@ -3500,9 +3500,9 @@
             "defender": "Colossus",
             "classes": "Mutant",
             "pathNodes": [
-             "Aggression: Fury",
-             "Counterstrike",
-             "Unblockable"
+             "Aggression (Fury)",
+             "Counterstrike - 1",
+             "Unblockable Specials"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Corvus Glaive",
@@ -3513,9 +3513,9 @@
             "defender": "Rhino",
             "classes": "Science",
             "pathNodes": [
-             "Aggression: Fury",
-             "Counterstrike",
-             "Unblockable"
+             "Aggression (Fury)",
+             "Counterstrike - 1",
+             "Unblockable Specials"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Colossus",
@@ -3526,9 +3526,9 @@
             "defender": "Vulture",
             "classes": "Tech",
             "pathNodes": [
-             "Aggression: Fury",
-             "Counterstrike",
-             "Unblockable"
+             "Aggression (Fury)",
+             "Counterstrike - 1",
+             "Unblockable Specials"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Corvus Glaive",
@@ -3539,9 +3539,9 @@
             "defender": "Ms. Marvel",
             "classes": "Cosmic",
             "pathNodes": [
-             "Aggression: Fury",
-             "Counterstrike",
-             "Unblockable"
+             "Aggression (Fury)",
+             "Counterstrike - 1",
+             "Unblockable Specials"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Colossus",
@@ -3552,9 +3552,9 @@
             "defender": "Magneto (House of X)",
             "classes": "Mutant",
             "pathNodes": [
-             "Aggression: Fury",
-             "Counterstrike",
-             "Unblockable"
+             "Aggression (Fury)",
+             "Counterstrike - 1",
+             "Unblockable Specials"
             ],
             "primaryChamp": "Spider-Man (Stark Enhanced)",
             "backupChamp": "Captain America (Infinity War)",
@@ -3565,9 +3565,9 @@
             "defender": "She-Hulk",
             "classes": "Science",
             "pathNodes": [
-             "Aggression: Fury",
-             "Counterstrike",
-             "Unblockable"
+             "Aggression (Fury)",
+             "Counterstrike - 1",
+             "Unblockable Specials"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Colossus",
@@ -3578,9 +3578,9 @@
             "defender": "Beast",
             "classes": "Mutant",
             "pathNodes": [
-             "Aggression: Fury",
-             "Counterstrike",
-             "Unblockable"
+             "Aggression (Fury)",
+             "Counterstrike - 1",
+             "Unblockable Specials"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Corvus Glaive",
@@ -3591,9 +3591,9 @@
             "defender": "Ægon",
             "classes": "Skill",
             "pathNodes": [
-             "Aggression: Fury",
-             "Counterstrike",
-             "Unblockable"
+             "Aggression (Fury)",
+             "Counterstrike - 1",
+             "Unblockable Specials"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Colossus",
@@ -3929,9 +3929,9 @@
             "defender": "Domino",
             "classes": "Mutant",
             "pathNodes": [
-             "Long Distance Relationship",
+             "Long Distance Relationship (Weakness)",
              "Godslayer",
-             "Aggression: Precision"
+             "Aggression (Precision)"
             ],
             "primaryChamp": "Havok",
             "backupChamp": "Ghost",
@@ -3942,9 +3942,9 @@
             "defender": "Angela",
             "classes": "Cosmic",
             "pathNodes": [
-             "Long Distance Relationship",
+             "Long Distance Relationship (Weakness)",
              "Godslayer",
-             "Aggression: Precision"
+             "Aggression (Precision)"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Quake",
@@ -3955,9 +3955,9 @@
             "defender": "Black Panther",
             "classes": "Skill",
             "pathNodes": [
-             "Long Distance Relationship",
+             "Long Distance Relationship (Weakness)",
              "Godslayer",
-             "Aggression: Precision"
+             "Aggression (Precision)"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Quake",
@@ -3968,9 +3968,9 @@
             "defender": "Blade",
             "classes": "Skill",
             "pathNodes": [
-             "Long Distance Relationship",
+             "Long Distance Relationship (Weakness)",
              "Godslayer",
-             "Aggression: Precision"
+             "Aggression (Precision)"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Quake",
@@ -3981,9 +3981,9 @@
             "defender": "Crossbones",
             "classes": "Skill",
             "pathNodes": [
-             "Long Distance Relationship",
+             "Long Distance Relationship (Weakness)",
              "Godslayer",
-             "Aggression: Precision"
+             "Aggression (Precision)"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Quake",
@@ -3994,9 +3994,9 @@
             "defender": "Gambit",
             "classes": "Mutant",
             "pathNodes": [
-             "Long Distance Relationship",
+             "Long Distance Relationship (Weakness)",
              "Godslayer",
-             "Aggression: Precision"
+             "Aggression (Precision)"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Quake",
@@ -4007,9 +4007,9 @@
             "defender": "Drax",
             "classes": "Cosmic",
             "pathNodes": [
-             "Long Distance Relationship",
+             "Long Distance Relationship (Weakness)",
              "Godslayer",
-             "Aggression: Precision"
+             "Aggression (Precision)"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Quake",
@@ -4020,9 +4020,9 @@
             "defender": "Rogue",
             "classes": "Mutant",
             "pathNodes": [
-             "Long Distance Relationship",
+             "Long Distance Relationship (Weakness)",
              "Godslayer",
-             "Aggression: Precision"
+             "Aggression (Precision)"
             ],
             "primaryChamp": "Hyperion",
             "backupChamp": "Nick Fury",
@@ -4134,7 +4134,7 @@
             "classes": "Skill",
             "pathNodes": [
              "True Strike",
-             "Aggression: Cruelty"
+             "Aggression (Cruelty)"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Corvus Glaive",
@@ -4146,7 +4146,7 @@
             "classes": "Science",
             "pathNodes": [
              "True Strike",
-             "Aggression: Cruelty"
+             "Aggression (Cruelty)"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Corvus Glaive",
@@ -4158,7 +4158,7 @@
             "classes": "Cosmic",
             "pathNodes": [
              "True Strike",
-             "Aggression: Cruelty"
+             "Aggression (Cruelty)"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Symbiote Supreme",
@@ -4170,7 +4170,7 @@
             "classes": "Skill",
             "pathNodes": [
              "True Strike",
-             "Aggression: Cruelty"
+             "Aggression (Cruelty)"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Corvus Glaive",
@@ -4182,7 +4182,7 @@
             "classes": "Cosmic",
             "pathNodes": [
              "True Strike",
-             "Aggression: Cruelty"
+             "Aggression (Cruelty)"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Corvus Glaive",
@@ -4194,7 +4194,7 @@
             "classes": "Skill",
             "pathNodes": [
              "True Strike",
-             "Aggression: Cruelty"
+             "Aggression (Cruelty)"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Corvus Glaive",
@@ -4206,7 +4206,7 @@
             "classes": "Cosmic",
             "pathNodes": [
              "True Strike",
-             "Aggression: Cruelty"
+             "Aggression (Cruelty)"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Corvus Glaive",
@@ -4218,7 +4218,7 @@
             "classes": "Cosmic",
             "pathNodes": [
              "True Strike",
-             "Aggression: Cruelty"
+             "Aggression (Cruelty)"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Symbiote Supreme",
@@ -4230,8 +4230,8 @@
             "classes": "Cosmic",
             "pathNodes": [
              "True Strike",
-             "Aggression: Cruelty",
-             "No Retreat"
+             "Aggression (Cruelty)",
+             "No Retreat!"
             ],
             "primaryChamp": "Symbiote Supreme",
             "backupChamp": "Doctor Doom",
@@ -4339,8 +4339,8 @@
             "classes": "Mutant",
             "pathNodes": [
              "Icarus",
-             "Hot and Bothered",
-             "Energy Adoption: Fire"
+             "Hot and Bothered - 1",
+             "Energy Adoption: Fire - 1"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Colossus",
@@ -4352,8 +4352,8 @@
             "classes": "Cosmic",
             "pathNodes": [
              "Icarus",
-             "Hot and Bothered",
-             "Energy Adoption: Fire"
+             "Hot and Bothered - 1",
+             "Energy Adoption: Fire - 1"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Symbiote Supreme",
@@ -4365,8 +4365,8 @@
             "classes": "Science",
             "pathNodes": [
              "Icarus",
-             "Hot and Bothered",
-             "Energy Adoption: Fire"
+             "Hot and Bothered - 1",
+             "Energy Adoption: Fire - 1"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Colossus",
@@ -4378,8 +4378,8 @@
             "classes": "Skill",
             "pathNodes": [
              "Icarus",
-             "Hot and Bothered",
-             "Energy Adoption: Fire"
+             "Hot and Bothered - 1",
+             "Energy Adoption: Fire - 1"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Colossus",
@@ -4391,8 +4391,8 @@
             "classes": "Science",
             "pathNodes": [
              "Icarus",
-             "Hot and Bothered",
-             "Energy Adoption: Fire"
+             "Hot and Bothered - 1",
+             "Energy Adoption: Fire - 1"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Colossus",
@@ -4404,8 +4404,8 @@
             "classes": "Cosmic",
             "pathNodes": [
              "Icarus",
-             "Hot and Bothered",
-             "Energy Adoption: Fire"
+             "Hot and Bothered - 1",
+             "Energy Adoption: Fire - 1"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Symbiote Supreme",
@@ -4417,8 +4417,8 @@
             "classes": "Skill",
             "pathNodes": [
              "Icarus",
-             "Hot and Bothered",
-             "Energy Adoption: Fire"
+             "Hot and Bothered - 1",
+             "Energy Adoption: Fire - 1"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Colossus",
@@ -4430,8 +4430,8 @@
             "classes": "Mutant",
             "pathNodes": [
              "Icarus",
-             "Hot and Bothered",
-             "Energy Adoption: Fire"
+             "Hot and Bothered - 1",
+             "Energy Adoption: Fire - 1"
             ],
             "primaryChamp": "Colossus",
             "backupChamp": "Doctor Doom",
@@ -4443,8 +4443,8 @@
             "classes": "Science",
             "pathNodes": [
              "Icarus",
-             "Hot and Bothered",
-             "Energy Adoption: Fire"
+             "Hot and Bothered - 1",
+             "Energy Adoption: Fire - 1"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Colossus",
@@ -4556,7 +4556,7 @@
             "classes": "Mutant",
             "pathNodes": [
              "Lionheart",
-             "Arc Overload",
+             "Arc Overload - 1",
              "Mirror Image"
             ],
             "primaryChamp": "Ghost",
@@ -4569,7 +4569,7 @@
             "classes": "Tech",
             "pathNodes": [
              "Lionheart",
-             "Arc Overload",
+             "Arc Overload - 1",
              "Mirror Image"
             ],
             "primaryChamp": "Ghost",
@@ -4582,7 +4582,7 @@
             "classes": "Mutant",
             "pathNodes": [
              "Lionheart",
-             "Arc Overload",
+             "Arc Overload - 1",
              "Mirror Image"
             ],
             "primaryChamp": "Ghost",
@@ -4595,7 +4595,7 @@
             "classes": "Cosmic",
             "pathNodes": [
              "Lionheart",
-             "Arc Overload",
+             "Arc Overload - 1",
              "Mirror Image"
             ],
             "primaryChamp": "Ghost",
@@ -4608,7 +4608,7 @@
             "classes": "Science",
             "pathNodes": [
              "Lionheart",
-             "Arc Overload",
+             "Arc Overload - 1",
              "Mirror Image"
             ],
             "primaryChamp": "Ghost",
@@ -4621,7 +4621,7 @@
             "classes": "Mutant",
             "pathNodes": [
              "Lionheart",
-             "Arc Overload",
+             "Arc Overload - 1",
              "Mirror Image"
             ],
             "primaryChamp": "Ghost",
@@ -4634,7 +4634,7 @@
             "classes": "Tech",
             "pathNodes": [
              "Lionheart",
-             "Arc Overload",
+             "Arc Overload - 1",
              "Mirror Image"
             ],
             "primaryChamp": "Ghost",
@@ -4647,7 +4647,7 @@
             "classes": "Mutant",
             "pathNodes": [
              "Lionheart",
-             "Arc Overload",
+             "Arc Overload - 1",
              "Mirror Image"
             ],
             "primaryChamp": "Ghost",
@@ -4660,7 +4660,7 @@
             "classes": "Tech",
             "pathNodes": [
              "Lionheart",
-             "Arc Overload",
+             "Arc Overload - 1",
              "Mirror Image"
             ],
             "primaryChamp": "Ghost",
@@ -4844,7 +4844,7 @@
             "classes": "Cosmic",
             "pathNodes": [
              "Tenacity - 3",
-             "Buff Duration",
+             "Enhanced Buff Duration - 3",
              "Fury"
             ],
             "primaryChamp": "Ægon",
@@ -4857,7 +4857,7 @@
             "classes": "Cosmic",
             "pathNodes": [
              "Tenacity - 3",
-             "Buff Duration",
+             "Enhanced Buff Duration - 3",
              "Fury"
             ],
             "primaryChamp": "Ægon",
@@ -4870,7 +4870,7 @@
             "classes": "Cosmic",
             "pathNodes": [
              "Tenacity - 3",
-             "Buff Duration",
+             "Enhanced Buff Duration - 3",
              "Fury"
             ],
             "primaryChamp": "Ægon",
@@ -4883,7 +4883,7 @@
             "classes": "Cosmic",
             "pathNodes": [
              "Tenacity - 3",
-             "Buff Duration",
+             "Enhanced Buff Duration - 3",
              "Fury"
             ],
             "primaryChamp": "Doctor Doom",
@@ -4896,7 +4896,7 @@
             "classes": "Cosmic",
             "pathNodes": [
              "Tenacity - 3",
-             "Buff Duration",
+             "Enhanced Buff Duration - 3",
              "Fury"
             ],
             "primaryChamp": "Ægon",
@@ -4909,7 +4909,7 @@
             "classes": "Cosmic",
             "pathNodes": [
              "Tenacity - 3",
-             "Buff Duration",
+             "Enhanced Buff Duration - 3",
              "Fury"
             ],
             "primaryChamp": "Doctor Doom",
@@ -4922,7 +4922,7 @@
             "classes": "Cosmic",
             "pathNodes": [
              "Tenacity - 3",
-             "Buff Duration",
+             "Enhanced Buff Duration - 3",
              "Fury"
             ],
             "primaryChamp": "Ægon",
@@ -4935,7 +4935,7 @@
             "classes": "Cosmic",
             "pathNodes": [
              "Tenacity - 3",
-             "Buff Duration",
+             "Enhanced Buff Duration - 3",
              "Fury"
             ],
             "primaryChamp": "Doctor Doom",
@@ -4948,7 +4948,7 @@
             "classes": "Cosmic",
             "pathNodes": [
              "Tenacity - 3",
-             "Buff Duration",
+             "Enhanced Buff Duration - 3",
              "Fury"
             ],
             "primaryChamp": "Doctor Doom",
@@ -5160,7 +5160,7 @@
             "classes": "Cosmic",
             "pathNodes": [
              "Flare",
-             "Color Blind"
+             "Colorblind"
             ],
             "primaryChamp": "Doctor Doom",
             "backupChamp": "Nick Fury",
@@ -5172,7 +5172,7 @@
             "classes": "Mutant",
             "pathNodes": [
              "Flare",
-             "Color Blind"
+             "Colorblind"
             ],
             "primaryChamp": "Ghost",
             "backupChamp": "Hyperion",
@@ -5184,7 +5184,7 @@
             "classes": "Mystic",
             "pathNodes": [
              "Flare",
-             "Color Blind"
+             "Colorblind"
             ],
             "primaryChamp": "Captain America (Infinity War)",
             "backupChamp": "Nick Fury",
@@ -5746,7 +5746,7 @@
             "defender": "Hulk (Ragnarok)",
             "classes": "Science",
             "pathNodes": [
-             "Color Blind",
+             "Colorblind",
              "Brute Force",
              "Skill Wrath"
             ],
@@ -5759,7 +5759,7 @@
             "defender": "Storm (Pyramid X)",
             "classes": "Mutant",
             "pathNodes": [
-             "Color Blind",
+             "Colorblind",
              "Brute Force",
              "Tech Wrath"
             ],
@@ -5772,7 +5772,7 @@
             "defender": "Nick Fury",
             "classes": "Skill",
             "pathNodes": [
-             "Color Blind",
+             "Colorblind",
              "Brute Force",
              "Mutant Wrath"
             ],
@@ -5785,7 +5785,7 @@
             "defender": "Thor (Jane Foster)",
             "classes": "Mystic",
             "pathNodes": [
-             "Color Blind",
+             "Colorblind",
              "Brute Force",
              "Science Wrath"
             ],
@@ -5798,7 +5798,7 @@
             "defender": "Sentinel",
             "classes": "Tech",
             "pathNodes": [
-             "Color Blind",
+             "Colorblind",
              "Brute Force",
              "Cosmic Wrath"
             ],
@@ -5811,7 +5811,7 @@
             "defender": "The Champion",
             "classes": "Cosmic",
             "pathNodes": [
-             "Color Blind",
+             "Colorblind",
              "Brute Force",
              "Mystic Wrath"
             ],
@@ -6003,9 +6003,9 @@
             "defender": "Mister Sinister",
             "classes": "Mutant",
             "pathNodes": [
-             "Life Cycle",
+             "Lifecycle - 1",
              "Hurt Locker",
-             "Technical Suppression"
+             "Technical Supression"
             ],
             "primaryChamp": "Warlock",
             "backupChamp": "Doctor Doom",
@@ -6016,9 +6016,9 @@
             "defender": "Ultron",
             "classes": "Tech",
             "pathNodes": [
-             "Life Cycle",
+             "Lifecycle - 1",
              "Hurt Locker",
-             "Technical Suppression"
+             "Technical Supression"
             ],
             "primaryChamp": "Magneto",
             "backupChamp": "Warlock",
@@ -6029,9 +6029,9 @@
             "defender": "Old Man Logan",
             "classes": "Mutant",
             "pathNodes": [
-             "Life Cycle",
+             "Lifecycle - 1",
              "Hurt Locker",
-             "Technical Suppression"
+             "Technical Supression"
             ],
             "primaryChamp": "Magneto",
             "backupChamp": "Warlock",
@@ -6042,9 +6042,9 @@
             "defender": "Guillotine",
             "classes": "Mystic",
             "pathNodes": [
-             "Life Cycle",
+             "Lifecycle - 1",
              "Hurt Locker",
-             "Technical Suppression"
+             "Technical Supression"
             ],
             "primaryChamp": "Magneto",
             "backupChamp": "Archangel",
@@ -6055,9 +6055,9 @@
             "defender": "Sabretooth",
             "classes": "Mutant",
             "pathNodes": [
-             "Life Cycle",
+             "Lifecycle - 1",
              "Hurt Locker",
-             "Technical Suppression"
+             "Technical Supression"
             ],
             "primaryChamp": "Warlock",
             "backupChamp": "Archangel",
@@ -6068,9 +6068,9 @@
             "defender": "Guillotine 2099",
             "classes": "Tech",
             "pathNodes": [
-             "Life Cycle",
+             "Lifecycle - 1",
              "Hurt Locker",
-             "Technical Suppression"
+             "Technical Supression"
             ],
             "primaryChamp": "Magneto",
             "backupChamp": "Warlock",
@@ -6297,7 +6297,7 @@
             "classes": "Mystic",
             "pathNodes": [
              "Clapback",
-             "Buffet",
+             "Buffet - 3",
              "Eat Crow"
             ],
             "primaryChamp": "Human Torch",
@@ -6310,7 +6310,7 @@
             "classes": "Mutant",
             "pathNodes": [
              "Clapback",
-             "Buffet",
+             "Buffet - 3",
              "Eat Crow"
             ],
             "primaryChamp": "Captain America (Infinity War)",
@@ -6323,7 +6323,7 @@
             "classes": "Mystic",
             "pathNodes": [
              "Clapback",
-             "Buffet",
+             "Buffet - 3",
              "Eat Crow"
             ],
             "primaryChamp": "Captain America (Infinity War)",
@@ -6336,7 +6336,7 @@
             "classes": "Cosmic",
             "pathNodes": [
              "Clapback",
-             "Buffet",
+             "Buffet - 3",
              "Eat Crow"
             ],
             "primaryChamp": "Human Torch",
@@ -6349,7 +6349,7 @@
             "classes": "Mystic",
             "pathNodes": [
              "Clapback",
-             "Buffet",
+             "Buffet - 3",
              "Eat Crow"
             ],
             "primaryChamp": "Human Torch",
@@ -6362,7 +6362,7 @@
             "classes": "Mutant",
             "pathNodes": [
              "Clapback",
-             "Buffet",
+             "Buffet - 3",
              "Eat Crow"
             ],
             "primaryChamp": "Human Torch",
@@ -6565,66 +6565,66 @@
             "fightNumber": 1,
             "defender": "Black Bolt",
             "pathNodes": [
-             "Energy Adoption: Ice 2",
-             "Energy Adoption: Fire 2",
-             "Blood in the Water 2",
+             "Energy Adoption: Ice - 1",
+             "Energy Adoption: Fire - 2",
+             "Blood in the Water - 2",
              "Stun Vulnerability",
-             "Juggling Act"
+             "Juggling Act - Coldsnap/Incinerate"
             ]
            },
            {
             "fightNumber": 2,
             "defender": "Professor X",
             "pathNodes": [
-             "Energy Adoption: Ice 2",
-             "Energy Adoption: Fire 2",
-             "Blood in the Water 2",
+             "Energy Adoption: Ice - 1",
+             "Energy Adoption: Fire - 2",
+             "Blood in the Water - 2",
              "Stun Vulnerability",
-             "Juggling Act"
+             "Juggling Act - Coldsnap/Incinerate"
             ]
            },
            {
             "fightNumber": 3,
             "defender": "Scarlet Witch",
             "pathNodes": [
-             "Energy Adoption: Ice 2",
-             "Energy Adoption: Fire 2",
-             "Blood in the Water 2",
+             "Energy Adoption: Ice - 1",
+             "Energy Adoption: Fire - 2",
+             "Blood in the Water - 2",
              "Stun Vulnerability",
-             "Juggling Act"
+             "Juggling Act - Coldsnap/Incinerate"
             ]
            },
            {
             "fightNumber": 4,
             "defender": "Stryfe",
             "pathNodes": [
-             "Energy Adoption: Ice 2",
-             "Energy Adoption: Fire 2",
-             "Blood in the Water 2",
+             "Energy Adoption: Ice - 1",
+             "Energy Adoption: Fire - 2",
+             "Blood in the Water - 2",
              "Stun Vulnerability",
-             "Juggling Act"
+             "Juggling Act - Coldsnap/Incinerate"
             ]
            },
            {
             "fightNumber": 5,
             "defender": "Captain Marvel (Movie)",
             "pathNodes": [
-             "Energy Adoption: Ice 2",
-             "Energy Adoption: Fire 2",
-             "Blood in the Water 2",
+             "Energy Adoption: Ice - 1",
+             "Energy Adoption: Fire - 2",
+             "Blood in the Water - 2",
              "Stun Vulnerability",
-             "Juggling Act"
+             "Juggling Act - Coldsnap/Incinerate"
             ]
            },
            {
             "fightNumber": 6,
             "defender": "Juggernaut",
             "pathNodes": [
-             "Energy Adoption: Ice 2",
-             "Energy Adoption: Fire 2",
-             "Blood in the Water 2",
+             "Energy Adoption: Ice - 1",
+             "Energy Adoption: Fire - 2",
+             "Blood in the Water - 2",
              "Stun Vulnerability",
-             "Juggling Act"
+             "Juggling Act - Coldsnap/Incinerate"
             ]
            }
           ]
@@ -6818,54 +6818,54 @@
             "fightNumber": 1,
             "defender": "Black Widow (Deadly Origin)",
             "pathNodes": [
-             "Power Shield",
+             "Power Shield - 3",
              "Life Transfer",
-             "Spectre of Ailment 1"
+             "Spectre of Ailment - 1"
             ]
            },
            {
             "fightNumber": 2,
             "defender": "Longshot",
             "pathNodes": [
-             "Power Shield",
+             "Power Shield - 3",
              "Life Transfer",
-             "Spectre of Ailment 1"
+             "Spectre of Ailment - 1"
             ]
            },
            {
             "fightNumber": 3,
             "defender": "Spider-Man (Miles Morales)",
             "pathNodes": [
-             "Power Shield",
+             "Power Shield - 3",
              "Life Transfer",
-             "Spectre of Ailment 1"
+             "Spectre of Ailment - 1"
             ]
            },
            {
             "fightNumber": 4,
             "defender": "Phoenix",
             "pathNodes": [
-             "Power Shield",
+             "Power Shield - 3",
              "Life Transfer",
-             "Spectre of Ailment 1"
+             "Spectre of Ailment - 1"
             ]
            },
            {
             "fightNumber": 5,
             "defender": "Black Panther (Civil War)",
             "pathNodes": [
-             "Power Shield",
+             "Power Shield - 3",
              "Life Transfer",
-             "Spectre of Ailment 1"
+             "Spectre of Ailment - 1"
             ]
            },
            {
             "fightNumber": 6,
             "defender": "Medusa",
             "pathNodes": [
-             "Power Shield",
+             "Power Shield - 3",
              "Life Transfer",
-             "Spectre of Ailment 1"
+             "Spectre of Ailment - 1"
             ]
            }
           ]
@@ -7055,8 +7055,8 @@
             "pathNodes": [
              "Rust and Ruin",
              "Repulsive",
-             "Thorns",
-             "Enhanced Abilities",
+             "Thorns (Physical) - 3",
+             "Gifted (Ability Accuracy) - 2",
              "Superiority: Even Footing"
             ]
            },
@@ -7066,8 +7066,8 @@
             "pathNodes": [
              "Rust and Ruin",
              "Repulsive",
-             "Thorns",
-             "Enhanced Abilities",
+             "Thorns (Physical) - 3",
+             "Gifted (Ability Accuracy) - 2",
              "Superiority: Even Footing"
             ]
            },
@@ -7077,8 +7077,8 @@
             "pathNodes": [
              "Rust and Ruin",
              "Repulsive",
-             "Thorns",
-             "Enhanced Abilities",
+             "Thorns (Physical) - 3",
+             "Gifted (Ability Accuracy) - 2",
              "Superiority: Even Footing"
             ]
            },
@@ -7088,8 +7088,8 @@
             "pathNodes": [
              "Rust and Ruin",
              "Repulsive",
-             "Thorns",
-             "Enhanced Abilities",
+             "Thorns (Physical) - 3",
+             "Gifted (Ability Accuracy) - 2",
              "Superiority: Even Footing"
             ]
            },
@@ -7099,8 +7099,8 @@
             "pathNodes": [
              "Rust and Ruin",
              "Repulsive",
-             "Thorns",
-             "Enhanced Abilities",
+             "Thorns (Physical) - 3",
+             "Gifted (Ability Accuracy) - 2",
              "Superiority: Even Footing"
             ]
            },
@@ -7110,8 +7110,8 @@
             "pathNodes": [
              "Rust and Ruin",
              "Repulsive",
-             "Thorns",
-             "Enhanced Abilities",
+             "Thorns (Physical) - 3",
+             "Gifted (Ability Accuracy) - 2",
              "Superiority: Even Footing"
             ]
            }
@@ -7541,8 +7541,8 @@
             "fightNumber": 1,
             "defender": "Spider-Man (Miles Morales)",
             "pathNodes": [
-             "Rage",
-             "Powershield",
+             "Rage 2.5",
+             "Power Shield - 3",
              "Hurt Locker",
              "Poison Vulnerability"
             ]
@@ -7551,8 +7551,8 @@
             "fightNumber": 2,
             "defender": "Psylocke",
             "pathNodes": [
-             "Rage",
-             "Powershield",
+             "Rage 2.5",
+             "Power Shield - 3",
              "Hurt Locker",
              "Poison Vulnerability"
             ]
@@ -7561,8 +7561,8 @@
             "fightNumber": 3,
             "defender": "Quake",
             "pathNodes": [
-             "Rage",
-             "Powershield",
+             "Rage 2.5",
+             "Power Shield - 3",
              "Hurt Locker",
              "Poison Vulnerability"
             ]
@@ -7571,8 +7571,8 @@
             "fightNumber": 4,
             "defender": "Ghost Rider",
             "pathNodes": [
-             "Rage",
-             "Powershield",
+             "Rage 2.5",
+             "Power Shield - 3",
              "Hurt Locker",
              "Poison Vulnerability"
             ]
@@ -7581,8 +7581,8 @@
             "fightNumber": 5,
             "defender": "Captain America (Infinity War)",
             "pathNodes": [
-             "Rage",
-             "Powershield",
+             "Rage 2.5",
+             "Power Shield - 3",
              "Hurt Locker",
              "Poison Vulnerability"
             ]
@@ -7591,8 +7591,8 @@
             "fightNumber": 6,
             "defender": "Ægon",
             "pathNodes": [
-             "Rage",
-             "Powershield",
+             "Rage 2.5",
+             "Power Shield - 3",
              "Hurt Locker",
              "Poison Vulnerability"
             ]
@@ -7735,60 +7735,60 @@
             "fightNumber": 1,
             "defender": "Ultron",
             "pathNodes": [
-             "Buff Synthesis",
+             "Buff Synthesis - Fury/Precision",
              "Special Connoisseur",
              "Icarus",
-             "Matador"
+             "Matador - 3"
             ]
            },
            {
             "fightNumber": 2,
             "defender": "Silver Surfer",
             "pathNodes": [
-             "Buff Synthesis",
+             "Buff Synthesis - Fury/Precision",
              "Special Connoisseur",
              "Icarus",
-             "Matador"
+             "Matador - 3"
             ]
            },
            {
             "fightNumber": 3,
             "defender": "Hulkbuster",
             "pathNodes": [
-             "Buff Synthesis",
+             "Buff Synthesis - Fury/Precision",
              "Special Connoisseur",
              "Icarus",
-             "Matador"
+             "Matador - 3"
             ]
            },
            {
             "fightNumber": 4,
             "defender": "Gambit",
             "pathNodes": [
-             "Buff Synthesis",
+             "Buff Synthesis - Fury/Precision",
              "Special Connoisseur",
              "Icarus",
-             "Matador"
+             "Matador - 3"
             ]
            },
            {
             "fightNumber": 5,
             "defender": "Captain Marvel (Movie)",
             "pathNodes": [
-             "Buff Synthesis",
+             "Buff Synthesis - Fury/Precision",
              "Special Connoisseur",
              "Icarus",
-             "Matador"
+             "Matador - 3"
             ]
            },
            {
             "fightNumber": 6,
             "defender": "Guillotine 2099",
             "pathNodes": [
-             "Buff Synthesis",
+             "Buff Synthesis - Fury/Precision",
              "Special Connoisseur",
              "Icarus",
-             "Matador"
+             "Matador - 3"
             ]
            }
           ]
@@ -7986,9 +7986,9 @@
             "defender": "Thor (Jane Foster)",
             "pathNodes": [
              "Special Delivery",
-             "Matador",
-             "Special 1 Bias",
-             "Power Shield",
+             "Matador - 3",
+             "Defender Bias (Special 1)",
+             "Power Shield - 3",
              "Hurt Locker"
             ]
            },
@@ -7997,9 +7997,9 @@
             "defender": "Red Goblin",
             "pathNodes": [
              "Special Delivery",
-             "Matador",
-             "Special 1 Bias",
-             "Power Shield",
+             "Matador - 3",
+             "Defender Bias (Special 1)",
+             "Power Shield - 3",
              "Hurt Locker"
             ]
            },
@@ -8008,9 +8008,9 @@
             "defender": "Masacre",
             "pathNodes": [
              "Special Delivery",
-             "Matador",
-             "Special 1 Bias",
-             "Power Shield",
+             "Matador - 3",
+             "Defender Bias (Special 1)",
+             "Power Shield - 3",
              "Hurt Locker"
             ]
            },
@@ -8019,9 +8019,9 @@
             "defender": "Magneto (White Suit)",
             "pathNodes": [
              "Special Delivery",
-             "Matador",
-             "Special 1 Bias",
-             "Power Shield",
+             "Matador - 3",
+             "Defender Bias (Special 1)",
+             "Power Shield - 3",
              "Hurt Locker"
             ]
            },
@@ -8030,9 +8030,9 @@
             "defender": "Tigra",
             "pathNodes": [
              "Special Delivery",
-             "Matador",
-             "Special 1 Bias",
-             "Power Shield",
+             "Matador - 3",
+             "Defender Bias (Special 1)",
+             "Power Shield - 3",
              "Hurt Locker"
             ]
            },
@@ -8041,9 +8041,9 @@
             "defender": "Hyperion",
             "pathNodes": [
              "Special Delivery",
-             "Matador",
-             "Special 1 Bias",
-             "Power Shield",
+             "Matador - 3",
+             "Defender Bias (Special 1)",
+             "Power Shield - 3",
              "Hurt Locker"
             ]
            }
@@ -8227,8 +8227,8 @@
             "fightNumber": 1,
             "defender": "Ultron",
             "pathNodes": [
-             "Buffed Up",
-             "Prey on the Feeble 2",
+             "Buffed Up - 2",
+             "Prey on the Feeble - 2",
              "Shake and Bake",
              "Impatience"
             ]
@@ -8237,8 +8237,8 @@
             "fightNumber": 2,
             "defender": "Jubilee",
             "pathNodes": [
-             "Buffed Up",
-             "Prey on the Feeble 2",
+             "Buffed Up - 2",
+             "Prey on the Feeble - 2",
              "Shake and Bake",
              "Impatience"
             ]
@@ -8247,8 +8247,8 @@
             "fightNumber": 3,
             "defender": "Hulkbuster",
             "pathNodes": [
-             "Buffed Up",
-             "Prey on the Feeble 2",
+             "Buffed Up - 2",
+             "Prey on the Feeble - 2",
              "Shake and Bake",
              "Impatience"
             ]
@@ -8257,8 +8257,8 @@
             "fightNumber": 4,
             "defender": "Black Panther (Civil War)",
             "pathNodes": [
-             "Buffed Up",
-             "Prey on the Feeble 2",
+             "Buffed Up - 2",
+             "Prey on the Feeble - 2",
              "Shake and Bake",
              "Impatience"
             ]
@@ -8267,8 +8267,8 @@
             "fightNumber": 5,
             "defender": "Howard the Duck",
             "pathNodes": [
-             "Buffed Up",
-             "Prey on the Feeble 2",
+             "Buffed Up - 2",
+             "Prey on the Feeble - 2",
              "Shake and Bake",
              "Impatience"
             ]
@@ -8277,8 +8277,8 @@
             "fightNumber": 6,
             "defender": "Emma Frost",
             "pathNodes": [
-             "Buffed Up",
-             "Prey on the Feeble 2",
+             "Buffed Up - 2",
+             "Prey on the Feeble - 2",
              "Shake and Bake",
              "Impatience"
             ]
@@ -8464,9 +8464,9 @@
             "pathNodes": [
              "Acclimation",
              "Triple Threat",
-             "Use It or Lose It 2",
-             "Power Shield",
-             "Enhanced Power Drain"
+             "Use It Or Lose It - 2",
+             "Power Shield - 3",
+             "Enhanced Power Removal - 2"
             ]
            },
            {
@@ -8475,9 +8475,9 @@
             "pathNodes": [
              "Acclimation",
              "Triple Threat",
-             "Use It or Lose It 2",
-             "Power Shield",
-             "Enhanced Power Drain"
+             "Use It Or Lose It - 2",
+             "Power Shield - 3",
+             "Enhanced Power Removal - 2"
             ]
            },
            {
@@ -8486,9 +8486,9 @@
             "pathNodes": [
              "Acclimation",
              "Triple Threat",
-             "Use It or Lose It 2",
-             "Power Shield",
-             "Enhanced Power Drain"
+             "Use It Or Lose It - 2",
+             "Power Shield - 3",
+             "Enhanced Power Removal - 2"
             ]
            },
            {
@@ -8497,9 +8497,9 @@
             "pathNodes": [
              "Acclimation",
              "Triple Threat",
-             "Use It or Lose It 2",
-             "Power Shield",
-             "Enhanced Power Drain"
+             "Use It Or Lose It - 2",
+             "Power Shield - 3",
+             "Enhanced Power Removal - 2"
             ]
            },
            {
@@ -8508,9 +8508,9 @@
             "pathNodes": [
              "Acclimation",
              "Triple Threat",
-             "Use It or Lose It 2",
-             "Power Shield",
-             "Enhanced Power Drain"
+             "Use It Or Lose It - 2",
+             "Power Shield - 3",
+             "Enhanced Power Removal - 2"
             ]
            },
            {
@@ -8519,9 +8519,9 @@
             "pathNodes": [
              "Acclimation",
              "Triple Threat",
-             "Use It or Lose It 2",
-             "Power Shield",
-             "Enhanced Power Drain"
+             "Use It Or Lose It - 2",
+             "Power Shield - 3",
+             "Enhanced Power Removal - 2"
             ]
            }
           ]
@@ -8706,66 +8706,66 @@
             "fightNumber": 1,
             "defender": "Stryfe",
             "pathNodes": [
-             "Redoubled Determination 3",
-             "Right Back at It 2",
-             "Live Wire",
+             "Redoubled Determination - 3",
+             "Right Back At It - 2",
+             "Live Wire!",
              "Shock Vulnerability",
-             "Thunderstruck"
+             "Thunderstruck - 2"
             ]
            },
            {
             "fightNumber": 2,
             "defender": "Guillotine 2099",
             "pathNodes": [
-             "Redoubled Determination 3",
-             "Right Back at It 2",
-             "Live Wire",
+             "Redoubled Determination - 3",
+             "Right Back At It - 2",
+             "Live Wire!",
              "Shock Vulnerability",
-             "Thunderstruck"
+             "Thunderstruck - 2"
             ]
            },
            {
             "fightNumber": 3,
             "defender": "Punisher",
             "pathNodes": [
-             "Redoubled Determination 3",
-             "Right Back at It 2",
-             "Live Wire",
+             "Redoubled Determination - 3",
+             "Right Back At It - 2",
+             "Live Wire!",
              "Shock Vulnerability",
-             "Thunderstruck"
+             "Thunderstruck - 2"
             ]
            },
            {
             "fightNumber": 4,
             "defender": "Dragon Man",
             "pathNodes": [
-             "Redoubled Determination 3",
-             "Right Back at It 2",
-             "Live Wire",
+             "Redoubled Determination - 3",
+             "Right Back At It - 2",
+             "Live Wire!",
              "Shock Vulnerability",
-             "Thunderstruck"
+             "Thunderstruck - 2"
             ]
            },
            {
             "fightNumber": 5,
             "defender": "Psycho-Man",
             "pathNodes": [
-             "Redoubled Determination 3",
-             "Right Back at It 2",
-             "Live Wire",
+             "Redoubled Determination - 3",
+             "Right Back At It - 2",
+             "Live Wire!",
              "Shock Vulnerability",
-             "Thunderstruck"
+             "Thunderstruck - 2"
             ]
            },
            {
             "fightNumber": 6,
             "defender": "Mister Negative",
             "pathNodes": [
-             "Redoubled Determination 3",
-             "Right Back at It 2",
-             "Live Wire",
+             "Redoubled Determination - 3",
+             "Right Back At It - 2",
+             "Live Wire!",
              "Shock Vulnerability",
-             "Thunderstruck"
+             "Thunderstruck - 2"
             ]
            }
           ]
@@ -8946,60 +8946,60 @@
             "fightNumber": 1,
             "defender": "Jubilee",
             "pathNodes": [
-             "Technical Suppression",
+             "Technical Supression",
              "Grudge",
              "Picture of Health",
-             "Aggression: Regeneration"
+             "Aggression (Regeneration)"
             ]
            },
            {
             "fightNumber": 2,
             "defender": "Ronin",
             "pathNodes": [
-             "Technical Suppression",
+             "Technical Supression",
              "Grudge",
              "Picture of Health",
-             "Aggression: Regeneration"
+             "Aggression (Regeneration)"
             ]
            },
            {
             "fightNumber": 3,
             "defender": "Mister Sinister",
             "pathNodes": [
-             "Technical Suppression",
+             "Technical Supression",
              "Grudge",
              "Picture of Health",
-             "Aggression: Regeneration"
+             "Aggression (Regeneration)"
             ]
            },
            {
             "fightNumber": 4,
             "defender": "Rhino",
             "pathNodes": [
-             "Technical Suppression",
+             "Technical Supression",
              "Grudge",
              "Picture of Health",
-             "Aggression: Regeneration"
+             "Aggression (Regeneration)"
             ]
            },
            {
             "fightNumber": 5,
             "defender": "Black Widow (Classic)",
             "pathNodes": [
-             "Technical Suppression",
+             "Technical Supression",
              "Grudge",
              "Picture of Health",
-             "Aggression: Regeneration"
+             "Aggression (Regeneration)"
             ]
            },
            {
             "fightNumber": 6,
             "defender": "Apocalypse",
             "pathNodes": [
-             "Technical Suppression",
+             "Technical Supression",
              "Grudge",
              "Picture of Health",
-             "Aggression: Regeneration"
+             "Aggression (Regeneration)"
             ]
            }
           ]
@@ -9162,66 +9162,66 @@
             "fightNumber": 1,
             "defender": "Luke Cage",
             "pathNodes": [
-             "Redoubled Determination 2",
+             "Redoubled Determination - 2",
              "Poison Vulnerability",
-             "Right Back at It 2",
+             "Right Back At It - 2",
              "Acid Wash",
-             "Toxicant"
+             "Toxicant? Toxi-can!"
             ]
            },
            {
             "fightNumber": 2,
             "defender": "Sabretooth",
             "pathNodes": [
-             "Redoubled Determination 2",
+             "Redoubled Determination - 2",
              "Poison Vulnerability",
-             "Right Back at It 2",
+             "Right Back At It - 2",
              "Acid Wash",
-             "Toxicant"
+             "Toxicant? Toxi-can!"
             ]
            },
            {
             "fightNumber": 3,
             "defender": "Thor (Ragnarok)",
             "pathNodes": [
-             "Redoubled Determination 2",
+             "Redoubled Determination - 2",
              "Poison Vulnerability",
-             "Right Back at It 2",
+             "Right Back At It - 2",
              "Acid Wash",
-             "Toxicant"
+             "Toxicant? Toxi-can!"
             ]
            },
            {
             "fightNumber": 4,
             "defender": "Nightcrawler",
             "pathNodes": [
-             "Redoubled Determination 2",
+             "Redoubled Determination - 2",
              "Poison Vulnerability",
-             "Right Back at It 2",
+             "Right Back At It - 2",
              "Acid Wash",
-             "Toxicant"
+             "Toxicant? Toxi-can!"
             ]
            },
            {
             "fightNumber": 5,
             "defender": "Green Goblin",
             "pathNodes": [
-             "Redoubled Determination 2",
+             "Redoubled Determination - 2",
              "Poison Vulnerability",
-             "Right Back at It 2",
+             "Right Back At It - 2",
              "Acid Wash",
-             "Toxicant"
+             "Toxicant? Toxi-can!"
             ]
            },
            {
             "fightNumber": 6,
             "defender": "Emma Frost",
             "pathNodes": [
-             "Redoubled Determination 2",
+             "Redoubled Determination - 2",
              "Poison Vulnerability",
-             "Right Back at It 2",
+             "Right Back At It - 2",
              "Acid Wash",
-             "Toxicant"
+             "Toxicant? Toxi-can!"
             ]
            }
           ]
@@ -9430,7 +9430,7 @@
             "pathNodes": [
              "Burnout",
              "Time to Strike",
-             "Kinetic Transference 3"
+             "Kinetic Transference - 3"
             ]
            },
            {
@@ -9439,7 +9439,7 @@
             "pathNodes": [
              "Burnout",
              "Time to Strike",
-             "Kinetic Transference 3"
+             "Kinetic Transference - 3"
             ]
            },
            {
@@ -9448,7 +9448,7 @@
             "pathNodes": [
              "Burnout",
              "Time to Strike",
-             "Kinetic Transference 3"
+             "Kinetic Transference - 3"
             ]
            },
            {
@@ -9457,7 +9457,7 @@
             "pathNodes": [
              "Burnout",
              "Time to Strike",
-             "Kinetic Transference 3"
+             "Kinetic Transference - 3"
             ]
            },
            {
@@ -9466,7 +9466,7 @@
             "pathNodes": [
              "Burnout",
              "Time to Strike",
-             "Kinetic Transference 3"
+             "Kinetic Transference - 3"
             ]
            },
            {
@@ -9475,7 +9475,7 @@
             "pathNodes": [
              "Burnout",
              "Time to Strike",
-             "Kinetic Transference 3"
+             "Kinetic Transference - 3"
             ]
            }
           ]
@@ -9655,9 +9655,9 @@
             "pathNodes": [
              "Arcane Zeal",
              "Turtling",
-             "Power Shield 2.0",
-             "Static Defence 3",
-             "Armor Break Immunity"
+             "Adaptive Power Shield",
+             "Static Defence - 3",
+             "Immunity (Armor Break)"
             ]
            },
            {
@@ -9666,9 +9666,9 @@
             "pathNodes": [
              "Arcane Zeal",
              "Turtling",
-             "Power Shield 2.0",
-             "Static Defence 3",
-             "Armor Break Immunity"
+             "Adaptive Power Shield",
+             "Static Defence - 3",
+             "Immunity (Armor Break)"
             ]
            },
            {
@@ -9677,9 +9677,9 @@
             "pathNodes": [
              "Arcane Zeal",
              "Turtling",
-             "Power Shield 2.0",
-             "Static Defence 3",
-             "Armor Break Immunity"
+             "Adaptive Power Shield",
+             "Static Defence - 3",
+             "Immunity (Armor Break)"
             ]
            },
            {
@@ -9688,9 +9688,9 @@
             "pathNodes": [
              "Arcane Zeal",
              "Turtling",
-             "Power Shield 2.0",
-             "Static Defence 3",
-             "Armor Break Immunity"
+             "Adaptive Power Shield",
+             "Static Defence - 3",
+             "Immunity (Armor Break)"
             ]
            },
            {
@@ -9699,9 +9699,9 @@
             "pathNodes": [
              "Arcane Zeal",
              "Turtling",
-             "Power Shield 2.0",
-             "Static Defence 3",
-             "Armor Break Immunity"
+             "Adaptive Power Shield",
+             "Static Defence - 3",
+             "Immunity (Armor Break)"
             ]
            },
            {
@@ -9710,9 +9710,9 @@
             "pathNodes": [
              "Arcane Zeal",
              "Turtling",
-             "Power Shield 2.0",
-             "Static Defence 3",
-             "Armor Break Immunity"
+             "Adaptive Power Shield",
+             "Static Defence - 3",
+             "Immunity (Armor Break)"
             ]
            }
           ]
@@ -9893,10 +9893,10 @@
             "defender": "Ghost",
             "pathNodes": [
              "Cosmic Fracture",
-             "Ionized Armor 2",
-             "Divine Barrier 3",
+             "Ionized Armor - 2",
+             "Divine Barrier - 3",
              "Tactical Recycling",
-             "Powerful"
+             "Powerful - 1"
             ]
            },
            {
@@ -9904,10 +9904,10 @@
             "defender": "She-Hulk",
             "pathNodes": [
              "Cosmic Fracture",
-             "Ionized Armor 2",
-             "Divine Barrier 3",
+             "Ionized Armor - 2",
+             "Divine Barrier - 3",
              "Tactical Recycling",
-             "Powerful"
+             "Powerful - 1"
             ]
            },
            {
@@ -9915,10 +9915,10 @@
             "defender": "Peni Parker",
             "pathNodes": [
              "Cosmic Fracture",
-             "Ionized Armor 2",
-             "Divine Barrier 3",
+             "Ionized Armor - 2",
+             "Divine Barrier - 3",
              "Tactical Recycling",
-             "Powerful"
+             "Powerful - 1"
             ]
            },
            {
@@ -9926,10 +9926,10 @@
             "defender": "Emma Frost",
             "pathNodes": [
              "Cosmic Fracture",
-             "Ionized Armor 2",
-             "Divine Barrier 3",
+             "Ionized Armor - 2",
+             "Divine Barrier - 3",
              "Tactical Recycling",
-             "Powerful"
+             "Powerful - 1"
             ]
            },
            {
@@ -9937,10 +9937,10 @@
             "defender": "Psycho-Man",
             "pathNodes": [
              "Cosmic Fracture",
-             "Ionized Armor 2",
-             "Divine Barrier 3",
+             "Ionized Armor - 2",
+             "Divine Barrier - 3",
              "Tactical Recycling",
-             "Powerful"
+             "Powerful - 1"
             ]
            },
            {
@@ -9948,10 +9948,10 @@
             "defender": "Hulk (Ragnarok)",
             "pathNodes": [
              "Cosmic Fracture",
-             "Ionized Armor 2",
-             "Divine Barrier 3",
+             "Ionized Armor - 2",
+             "Divine Barrier - 3",
              "Tactical Recycling",
-             "Powerful"
+             "Powerful - 1"
             ]
            }
           ]
@@ -10533,7 +10533,7 @@
             "defender": "Hercules",
             "pathNodes": [
              "Smorgasbord",
-             "Bubble Shield 1",
+             "Bubble Shield - 1",
              "Foresight"
             ]
            },
@@ -10542,7 +10542,7 @@
             "defender": "Doctor Octopus",
             "pathNodes": [
              "Smorgasbord",
-             "Bubble Shield 1",
+             "Bubble Shield - 1",
              "Foresight"
             ]
            },
@@ -10551,7 +10551,7 @@
             "defender": "Odin",
             "pathNodes": [
              "Smorgasbord",
-             "Bubble Shield 1",
+             "Bubble Shield - 1",
              "Foresight"
             ]
            },
@@ -10560,7 +10560,7 @@
             "defender": "Yondu",
             "pathNodes": [
              "Smorgasbord",
-             "Bubble Shield 1",
+             "Bubble Shield - 1",
              "Foresight"
             ]
            },
@@ -10569,7 +10569,7 @@
             "defender": "Silver Surfer",
             "pathNodes": [
              "Smorgasbord",
-             "Bubble Shield 1",
+             "Bubble Shield - 1",
              "Foresight"
             ]
            },
@@ -10578,7 +10578,7 @@
             "defender": "Warlock",
             "pathNodes": [
              "Smorgasbord",
-             "Bubble Shield 1",
+             "Bubble Shield - 1",
              "Foresight"
             ]
            }
@@ -10818,9 +10818,9 @@
             "classes": "Mutant",
             "pathNodes": [
              "Defective Defense",
-             "Weapon - X-Gene",
-             "Disarm - Heavy Attack",
-             "Unarmed - Heavy Attack"
+             "WEAPON - Exceptional X-Gene",
+             "DISARM - Heavy Attack",
+             "DISARMED - Heavy Attack"
             ],
             "primaryChamp": "Domino",
             "backupChamp": "Colossus",
@@ -10832,9 +10832,9 @@
             "classes": "Science",
             "pathNodes": [
              "Defective Defense",
-             "Weapon - X-Gene",
-             "Disarm - Heavy Attack",
-             "Unarmed - Heavy Attack"
+             "WEAPON - Exceptional X-Gene",
+             "DISARM - Heavy Attack",
+             "DISARMED - Heavy Attack"
             ],
             "primaryChamp": "Colossus",
             "backupChamp": "Domino",
@@ -10846,9 +10846,9 @@
             "classes": "Mutant",
             "pathNodes": [
              "Defective Defense",
-             "Weapon - X-Gene",
-             "Disarm - Heavy Attack",
-             "Unarmed - Heavy Attack"
+             "WEAPON - Exceptional X-Gene",
+             "DISARM - Heavy Attack",
+             "DISARMED - Heavy Attack"
             ],
             "primaryChamp": "Colossus",
             "backupChamp": "Void",
@@ -10860,9 +10860,9 @@
             "classes": "Skill",
             "pathNodes": [
              "Defective Defense",
-             "Weapon - X-Gene",
-             "Disarm - Heavy Attack",
-             "Unarmed - Heavy Attack"
+             "WEAPON - Exceptional X-Gene",
+             "DISARM - Heavy Attack",
+             "DISARMED - Heavy Attack"
             ],
             "primaryChamp": "Archangel",
             "backupChamp": "Apocalypse",
@@ -10874,9 +10874,9 @@
             "classes": "Mutant",
             "pathNodes": [
              "Defective Defense",
-             "Weapon - X-Gene",
-             "Disarm - Heavy Attack",
-             "Unarmed - Heavy Attack"
+             "WEAPON - Exceptional X-Gene",
+             "DISARM - Heavy Attack",
+             "DISARMED - Heavy Attack"
             ],
             "primaryChamp": "Domino",
             "backupChamp": "Colossus",
@@ -10888,9 +10888,9 @@
             "classes": "Skill",
             "pathNodes": [
              "Defective Defense",
-             "Weapon - X-Gene",
-             "Disarm - Heavy Attack",
-             "Unarmed - Heavy Attack"
+             "WEAPON - Exceptional X-Gene",
+             "DISARM - Heavy Attack",
+             "DISARMED - Heavy Attack"
             ],
             "primaryChamp": "Domino",
             "backupChamp": "Colossus",
@@ -11120,8 +11120,8 @@
             "defender": "Sentry",
             "classes": "Science",
             "pathNodes": [
-             "Combo Party",
-             "Right Back At It",
+             "Combo Party - 2",
+             "Right Back At It - 3",
              "Double Down",
              "Skill Wrath"
             ],
@@ -11134,8 +11134,8 @@
             "defender": "Loki",
             "classes": "Mystic",
             "pathNodes": [
-             "Combo Party",
-             "Right Back At It",
+             "Combo Party - 2",
+             "Right Back At It - 3",
              "Double Down",
              "Skill Wrath"
             ],
@@ -11148,8 +11148,8 @@
             "defender": "Human Torch",
             "classes": "Science",
             "pathNodes": [
-             "Combo Party",
-             "Right Back At It",
+             "Combo Party - 2",
+             "Right Back At It - 3",
              "Double Down",
              "Skill Wrath"
             ],
@@ -11162,8 +11162,8 @@
             "defender": "Black Widow (Claire Voyant)",
             "classes": "Mystic",
             "pathNodes": [
-             "Combo Party",
-             "Right Back At It",
+             "Combo Party - 2",
+             "Right Back At It - 3",
              "Double Down",
              "Skill Wrath"
             ],
@@ -11176,8 +11176,8 @@
             "defender": "Invisible Woman",
             "classes": "Science",
             "pathNodes": [
-             "Combo Party",
-             "Right Back At It",
+             "Combo Party - 2",
+             "Right Back At It - 3",
              "Double Down",
              "Skill Wrath"
             ],
@@ -11190,8 +11190,8 @@
             "defender": "Medusa",
             "classes": "Cosmic",
             "pathNodes": [
-             "Combo Party",
-             "Right Back At It",
+             "Combo Party - 2",
+             "Right Back At It - 3",
              "Double Down",
              "Skill Wrath"
             ],
@@ -11360,8 +11360,8 @@
             "defender": "Wolverine",
             "classes": "Mutant",
             "pathNodes": [
-             "Rage",
-             "Combo Party",
+             "Rage 1.5",
+             "Combo Party - 2",
              "Aggressive",
              "Juke"
             ],
@@ -11374,8 +11374,8 @@
             "defender": "Shang-Chi",
             "classes": "Skill",
             "pathNodes": [
-             "Rage",
-             "Combo Party",
+             "Rage 1.5",
+             "Combo Party - 2",
              "Aggressive",
              "Juke"
             ],
@@ -11388,8 +11388,8 @@
             "defender": "Wolverine (X-23)",
             "classes": "Mutant",
             "pathNodes": [
-             "Rage",
-             "Combo Party",
+             "Rage 1.5",
+             "Combo Party - 2",
              "Aggressive",
              "Juke"
             ],
@@ -11402,8 +11402,8 @@
             "defender": "Quake",
             "classes": "Science",
             "pathNodes": [
-             "Rage",
-             "Combo Party",
+             "Rage 1.5",
+             "Combo Party - 2",
              "Aggressive",
              "Juke"
             ],
@@ -11416,8 +11416,8 @@
             "defender": "Sabretooth",
             "classes": "Mutant",
             "pathNodes": [
-             "Rage",
-             "Combo Party",
+             "Rage 1.5",
+             "Combo Party - 2",
              "Aggressive",
              "Juke"
             ],
@@ -11430,8 +11430,8 @@
             "defender": "The Overseer",
             "classes": "Science",
             "pathNodes": [
-             "Rage",
-             "Combo Party",
+             "Rage 1.5",
+             "Combo Party - 2",
              "Aggressive",
              "Juke"
             ],
@@ -11867,11 +11867,11 @@
             "defender": "Thor (Jane Foster)",
             "classes": "Mystic",
             "pathNodes": [
-             "Superiority - Paragon",
+             "Superiority: Paragon",
              "Set in Stone",
              "Spite",
              "Foresight",
-             "Hale and Hearty"
+             "Hale and Hearty - 2"
             ],
             "primaryChamp": "Mister Fantastic",
             "backupChamp": "Void",
@@ -11882,11 +11882,11 @@
             "defender": "Black Bolt",
             "classes": "Cosmic",
             "pathNodes": [
-             "Superiority - Paragon",
+             "Superiority: Paragon",
              "Set in Stone",
              "Spite",
              "Foresight",
-             "Hale and Hearty"
+             "Hale and Hearty - 2"
             ],
             "primaryChamp": "Longshot",
             "backupChamp": "Doctor Doom",
@@ -11897,11 +11897,11 @@
             "defender": "Ghost Rider",
             "classes": "Mystic",
             "pathNodes": [
-             "Superiority - Paragon",
+             "Superiority: Paragon",
              "Set in Stone",
              "Spite",
              "Foresight",
-             "Hale and Hearty"
+             "Hale and Hearty - 2"
             ],
             "primaryChamp": "Human Torch",
             "backupChamp": "Void",
@@ -11912,11 +11912,11 @@
             "defender": "King Groot",
             "classes": "Cosmic",
             "pathNodes": [
-             "Superiority - Paragon",
+             "Superiority: Paragon",
              "Set in Stone",
              "Spite",
              "Foresight",
-             "Hale and Hearty"
+             "Hale and Hearty - 2"
             ],
             "primaryChamp": "Black Widow (Claire Voyant)",
             "backupChamp": "Mordo",
@@ -11927,11 +11927,11 @@
             "defender": "Yondu",
             "classes": "Tech",
             "pathNodes": [
-             "Superiority - Paragon",
+             "Superiority: Paragon",
              "Set in Stone",
              "Spite",
              "Foresight",
-             "Hale and Hearty"
+             "Hale and Hearty - 2"
             ],
             "primaryChamp": "Hercules",
             "backupChamp": "Hyperion",
@@ -11942,11 +11942,11 @@
             "defender": "Dragon Man",
             "classes": "Mystic",
             "pathNodes": [
-             "Superiority - Paragon",
+             "Superiority: Paragon",
              "Set in Stone",
              "Spite",
              "Foresight",
-             "Hale and Hearty"
+             "Hale and Hearty - 2"
             ],
             "primaryChamp": "Mister Fantastic",
             "backupChamp": "Void",
@@ -12113,7 +12113,7 @@
             "classes": "Skill",
             "pathNodes": [
              "Seeing Red",
-             "Caltrops",
+             "Caltrops - 4",
              "Acclimation",
              "Escalation",
              "Coolant Leak"
@@ -12128,7 +12128,7 @@
             "classes": "Science",
             "pathNodes": [
              "Seeing Red",
-             "Caltrops",
+             "Caltrops - 4",
              "Acclimation",
              "Escalation",
              "Coolant Leak"
@@ -12143,7 +12143,7 @@
             "classes": "Skill",
             "pathNodes": [
              "Seeing Red",
-             "Caltrops",
+             "Caltrops - 4",
              "Acclimation",
              "Escalation",
              "Coolant Leak"
@@ -12158,7 +12158,7 @@
             "classes": "Mystic",
             "pathNodes": [
              "Seeing Red",
-             "Caltrops",
+             "Caltrops - 4",
              "Acclimation",
              "Escalation",
              "Coolant Leak"
@@ -12173,7 +12173,7 @@
             "classes": "Skill",
             "pathNodes": [
              "Seeing Red",
-             "Caltrops",
+             "Caltrops - 4",
              "Acclimation",
              "Escalation",
              "Coolant Leak"
@@ -12188,7 +12188,7 @@
             "classes": "Mutant",
             "pathNodes": [
              "Seeing Red",
-             "Caltrops",
+             "Caltrops - 4",
              "Acclimation",
              "Escalation",
              "Coolant Leak"
@@ -15720,11 +15720,11 @@
             "defender": "Cosmic Ghost Rider",
             "classes": "Cosmic",
             "pathNodes": [
-             "Snowballing (Fury)",
+             "Snowballing (Fury) - 3",
              "Personal Space (Fury)",
-             "Long Distance",
-             "Occult Immunity",
-             "Crippling Strike"
+             "Long Distance Eternity",
+             "Occult Immunity - Punish Special",
+             "Crippling Strike - 1"
             ],
             "primaryChamp": "Ronan",
             "backupChamp": "Rintrah",
@@ -15735,11 +15735,11 @@
             "defender": "Silver Centurion",
             "classes": "Tech",
             "pathNodes": [
-             "Snowballing (Fury)",
+             "Snowballing (Fury) - 3",
              "Personal Space (Fury)",
-             "Long Distance",
-             "Occult Immunity",
-             "Crippling Strike"
+             "Long Distance Eternity",
+             "Occult Immunity - Punish Special",
+             "Crippling Strike - 1"
             ],
             "primaryChamp": "Ronan",
             "backupChamp": "Absorbing Man",
@@ -15750,11 +15750,11 @@
             "defender": "Hulkling",
             "classes": "Cosmic",
             "pathNodes": [
-             "Snowballing (Fury)",
+             "Snowballing (Fury) - 3",
              "Personal Space (Fury)",
-             "Long Distance",
-             "Occult Immunity",
-             "Crippling Strike"
+             "Long Distance Eternity",
+             "Occult Immunity - Punish Special",
+             "Crippling Strike - 1"
             ],
             "primaryChamp": "Ronan",
             "backupChamp": "Absorbing Man",
@@ -15765,11 +15765,11 @@
             "defender": "Storm (Pyramid X)",
             "classes": "Mutant",
             "pathNodes": [
-             "Snowballing (Fury)",
+             "Snowballing (Fury) - 3",
              "Personal Space (Fury)",
-             "Long Distance",
-             "Occult Immunity",
-             "Crippling Strike"
+             "Long Distance Eternity",
+             "Occult Immunity - Punish Special",
+             "Crippling Strike - 1"
             ],
             "primaryChamp": "Ronan",
             "backupChamp": "Absorbing Man",
@@ -15780,11 +15780,11 @@
             "defender": "Yondu",
             "classes": "Tech",
             "pathNodes": [
-             "Snowballing (Fury)",
+             "Snowballing (Fury) - 3",
              "Personal Space (Fury)",
-             "Long Distance",
-             "Occult Immunity",
-             "Crippling Strike"
+             "Long Distance Eternity",
+             "Occult Immunity - Punish Special",
+             "Crippling Strike - 1"
             ],
             "primaryChamp": "Ronan",
             "backupChamp": "Absorbing Man",
@@ -15795,11 +15795,11 @@
             "defender": "Sersi",
             "classes": "Cosmic",
             "pathNodes": [
-             "Snowballing (Fury)",
+             "Snowballing (Fury) - 3",
              "Personal Space (Fury)",
-             "Long Distance",
-             "Occult Immunity",
-             "Crippling Strike"
+             "Long Distance Eternity",
+             "Occult Immunity - Punish Special",
+             "Crippling Strike - 1"
             ],
             "primaryChamp": "Absorbing Man",
             "backupChamp": "Black Widow (Claire Voyant)",
@@ -17094,11 +17094,11 @@
             "defender": "Squirrel Girl",
             "classes": "Skill",
             "pathNodes": [
-             "X-Terminate",
-             "Rubber Band",
-             "Power Shield",
-             "Power Snack",
-             "Incinerate Immunity",
+             "X-Terminate - 3",
+             "Rubber Band - 2",
+             "Power Shield - 3",
+             "Power Snack - 1",
+             "Immunity (Incinerate)",
              "Adamant Axiom"
             ],
             "primaryChamp": "Kate Bishop",
@@ -17110,11 +17110,11 @@
             "defender": "Morbius",
             "classes": "Science",
             "pathNodes": [
-             "X-Terminate",
-             "Rubber Band",
-             "Power Shield",
-             "Power Snack",
-             "Incinerate Immunity",
+             "X-Terminate - 3",
+             "Rubber Band - 2",
+             "Power Shield - 3",
+             "Power Snack - 1",
+             "Immunity (Incinerate)",
              "Adamant Axiom"
             ],
             "primaryChamp": "Kate Bishop",
@@ -17126,11 +17126,11 @@
             "defender": "The Hood",
             "classes": "Mystic",
             "pathNodes": [
-             "X-Terminate",
-             "Rubber Band",
-             "Power Shield",
-             "Power Snack",
-             "Incinerate Immunity",
+             "X-Terminate - 3",
+             "Rubber Band - 2",
+             "Power Shield - 3",
+             "Power Snack - 1",
+             "Immunity (Incinerate)",
              "Adamant Axiom"
             ],
             "primaryChamp": "Joe Fixit",
@@ -17142,11 +17142,11 @@
             "defender": "Mole Man",
             "classes": "Skill",
             "pathNodes": [
-             "X-Terminate",
-             "Rubber Band",
-             "Power Shield",
-             "Power Snack",
-             "Incinerate Immunity",
+             "X-Terminate - 3",
+             "Rubber Band - 2",
+             "Power Shield - 3",
+             "Power Snack - 1",
+             "Immunity (Incinerate)",
              "Adamant Axiom"
             ],
             "primaryChamp": "Bishop",
@@ -17158,11 +17158,11 @@
             "defender": "Mister Negative",
             "classes": "Science",
             "pathNodes": [
-             "X-Terminate",
-             "Rubber Band",
-             "Power Shield",
-             "Power Snack",
-             "Incinerate Immunity",
+             "X-Terminate - 3",
+             "Rubber Band - 2",
+             "Power Shield - 3",
+             "Power Snack - 1",
+             "Immunity (Incinerate)",
              "Adamant Axiom"
             ],
             "primaryChamp": "Kate Bishop",
@@ -17174,11 +17174,11 @@
             "defender": "Baron Zemo",
             "classes": "Skill",
             "pathNodes": [
-             "X-Terminate",
-             "Rubber Band",
-             "Power Shield",
-             "Power Snack",
-             "Incinerate Immunity",
+             "X-Terminate - 3",
+             "Rubber Band - 2",
+             "Power Shield - 3",
+             "Power Snack - 1",
+             "Immunity (Incinerate)",
              "Adamant Axiom"
             ],
             "primaryChamp": "Domino",
@@ -17425,8 +17425,8 @@
             "pathNodes": [
              "Muscle Wizard",
              "Can't Stop Won't Stop",
-             "Down And Out",
-             "Act of War",
+             "Down and Out - 1",
+             "Act of War - 2",
              "Adamant Axiom"
             ],
             "primaryChamp": "Juggernaut",
@@ -17440,8 +17440,8 @@
             "pathNodes": [
              "Muscle Wizard",
              "Can't Stop Won't Stop",
-             "Down And Out",
-             "Act of War",
+             "Down and Out - 1",
+             "Act of War - 2",
              "Adamant Axiom"
             ],
             "primaryChamp": "Juggernaut",
@@ -17455,8 +17455,8 @@
             "pathNodes": [
              "Muscle Wizard",
              "Can't Stop Won't Stop",
-             "Down And Out",
-             "Act of War",
+             "Down and Out - 1",
+             "Act of War - 2",
              "Adamant Axiom"
             ],
             "primaryChamp": "Symbiote Supreme",
@@ -17470,8 +17470,8 @@
             "pathNodes": [
              "Muscle Wizard",
              "Can't Stop Won't Stop",
-             "Down And Out",
-             "Act of War",
+             "Down and Out - 1",
+             "Act of War - 2",
              "Adamant Axiom"
             ],
             "primaryChamp": "Kushala",
@@ -17485,8 +17485,8 @@
             "pathNodes": [
              "Muscle Wizard",
              "Can't Stop Won't Stop",
-             "Down And Out",
-             "Act of War",
+             "Down and Out - 1",
+             "Act of War - 2",
              "Adamant Axiom"
             ],
             "primaryChamp": "Wiccan",
@@ -17500,8 +17500,8 @@
             "pathNodes": [
              "Muscle Wizard",
              "Can't Stop Won't Stop",
-             "Down And Out",
-             "Act of War",
+             "Down and Out - 1",
+             "Act of War - 2",
              "Adamant Axiom"
             ],
             "primaryChamp": "Juggernaut",
@@ -17518,11 +17518,12 @@
             "defender": "Blade",
             "classes": "Skill",
             "pathNodes": [
-             "Scourge",
-             "Proliferate - Special Punish",
-             "Clarify - Heavy",
-             "Buff Toggle - Unblockable",
-             "Striker Vulnerability"
+             "SCOURGE - Disorient",
+             "SCOURGE - Prowess",
+             "PROLIFERATE - Punish Special",
+             "CLARIFY - Heavy Knockdown",
+             "Buff Toggle (Unblockable) 3",
+             "Striker Vulnerability - 2"
             ],
             "primaryChamp": "Onslaught",
             "backupChamp": "Archangel",
@@ -17533,11 +17534,12 @@
             "defender": "Hulk (Immortal)",
             "classes": "Science",
             "pathNodes": [
-             "Scourge",
-             "Proliferate - Special Punish",
-             "Clarify - Heavy",
-             "Buff Toggle - Unblockable",
-             "Striker Vulnerability"
+             "SCOURGE - Disorient",
+             "SCOURGE - Prowess",
+             "PROLIFERATE - Punish Special",
+             "CLARIFY - Heavy Knockdown",
+             "Buff Toggle (Unblockable) 3",
+             "Striker Vulnerability - 2"
             ],
             "primaryChamp": "Kate Bishop",
             "backupChamp": "Nick Fury",
@@ -17548,11 +17550,12 @@
             "defender": "Dormammu",
             "classes": "Mystic",
             "pathNodes": [
-             "Scourge",
-             "Proliferate - Special Punish",
-             "Clarify - Heavy",
-             "Buff Toggle - Unblockable",
-             "Striker Vulnerability"
+             "SCOURGE - Disorient",
+             "SCOURGE - Prowess",
+             "PROLIFERATE - Punish Special",
+             "CLARIFY - Heavy Knockdown",
+             "Buff Toggle (Unblockable) 3",
+             "Striker Vulnerability - 2"
             ],
             "primaryChamp": "Silk",
             "backupChamp": "Spider-Ham",
@@ -17563,11 +17566,12 @@
             "defender": "Black Widow (Deadly Origin)",
             "classes": "Skill",
             "pathNodes": [
-             "Scourge",
-             "Proliferate - Special Punish",
-             "Clarify - Heavy",
-             "Buff Toggle - Unblockable",
-             "Striker Vulnerability"
+             "SCOURGE - Disorient",
+             "SCOURGE - Prowess",
+             "PROLIFERATE - Punish Special",
+             "CLARIFY - Heavy Knockdown",
+             "Buff Toggle (Unblockable) 3",
+             "Striker Vulnerability - 2"
             ],
             "primaryChamp": "Onslaught",
             "backupChamp": "Archangel",
@@ -17578,11 +17582,12 @@
             "defender": "Joe Fixit",
             "classes": "Science",
             "pathNodes": [
-             "Scourge",
-             "Proliferate - Special Punish",
-             "Clarify - Heavy",
-             "Buff Toggle - Unblockable",
-             "Striker Vulnerability"
+             "SCOURGE - Disorient",
+             "SCOURGE - Prowess",
+             "PROLIFERATE - Punish Special",
+             "CLARIFY - Heavy Knockdown",
+             "Buff Toggle (Unblockable) 3",
+             "Striker Vulnerability - 2"
             ],
             "primaryChamp": "Kate Bishop",
             "backupChamp": "Black Cat",
@@ -17593,11 +17598,12 @@
             "defender": "Killmonger",
             "classes": "Skill",
             "pathNodes": [
-             "Scourge",
-             "Proliferate - Special Punish",
-             "Clarify - Heavy",
-             "Buff Toggle - Unblockable",
-             "Striker Vulnerability"
+             "SCOURGE - Disorient",
+             "SCOURGE - Prowess",
+             "PROLIFERATE - Punish Special",
+             "CLARIFY - Heavy Knockdown",
+             "Buff Toggle (Unblockable) 3",
+             "Striker Vulnerability - 2"
             ],
             "primaryChamp": "Hercules",
             "backupChamp": "Hyperion",
@@ -17845,9 +17851,9 @@
             "defender": "Luke Cage",
             "classes": "Science",
             "pathNodes": [
-             "Go for the Throat",
-             "Natural Armor",
-             "Blood in the Water"
+             "Go For the Throat - 3",
+             "Natural Armor - 2",
+             "Blood in the Water - 1"
             ],
             "primaryChamp": "Kingpin",
             "backupChamp": "Kate Bishop",
@@ -17858,9 +17864,9 @@
             "defender": "Morningstar",
             "classes": "Mystic",
             "pathNodes": [
-             "Go for the Throat",
-             "Natural Armor",
-             "Blood in the Water"
+             "Go For the Throat - 3",
+             "Natural Armor - 2",
+             "Blood in the Water - 1"
             ],
             "primaryChamp": "Kate Bishop",
             "backupChamp": "Crossbones",
@@ -17871,9 +17877,9 @@
             "defender": "Red Goblin",
             "classes": "Cosmic",
             "pathNodes": [
-             "Go for the Throat",
-             "Natural Armor",
-             "Blood in the Water"
+             "Go For the Throat - 3",
+             "Natural Armor - 2",
+             "Blood in the Water - 1"
             ],
             "primaryChamp": "Kingpin",
             "backupChamp": "Shang-Chi",
@@ -17884,9 +17890,9 @@
             "defender": "Mister Fantastic",
             "classes": "Science",
             "pathNodes": [
-             "Go for the Throat",
-             "Natural Armor",
-             "Blood in the Water"
+             "Go For the Throat - 3",
+             "Natural Armor - 2",
+             "Blood in the Water - 1"
             ],
             "primaryChamp": "Falcon",
             "backupChamp": "Kate Bishop",
@@ -17897,9 +17903,9 @@
             "defender": "Juggernaut",
             "classes": "Mystic",
             "pathNodes": [
-             "Go for the Throat",
-             "Natural Armor",
-             "Blood in the Water"
+             "Go For the Throat - 3",
+             "Natural Armor - 2",
+             "Blood in the Water - 1"
             ],
             "primaryChamp": "Shang-Chi",
             "backupChamp": "Kingpin",
@@ -17910,9 +17916,9 @@
             "defender": "Spider-Ham",
             "classes": "Science",
             "pathNodes": [
-             "Go for the Throat",
-             "Natural Armor",
-             "Blood in the Water"
+             "Go For the Throat - 3",
+             "Natural Armor - 2",
+             "Blood in the Water - 1"
             ],
             "primaryChamp": "Kate Bishop",
             "backupChamp": "Mole Man",
@@ -17929,10 +17935,10 @@
             "classes": "Skill",
             "pathNodes": [
              "Can't Touch This",
-             "Reach Within",
-             "Shadow Boxing",
-             "Obstinate Charge",
-             "X-Striker"
+             "Reach Within - 1",
+             "Shadowboxing - 1",
+             "Obstinate Charge - 2",
+             "X-Striker - 1"
             ],
             "primaryChamp": "Kate Bishop",
             "backupChamp": "Apocalypse",
@@ -17944,10 +17950,10 @@
             "classes": "Science",
             "pathNodes": [
              "Can't Touch This",
-             "Reach Within",
-             "Shadow Boxing",
-             "Obstinate Charge",
-             "X-Striker"
+             "Reach Within - 1",
+             "Shadowboxing - 1",
+             "Obstinate Charge - 2",
+             "X-Striker - 1"
             ],
             "primaryChamp": "Shang-Chi",
             "backupChamp": "Kate Bishop",
@@ -17959,10 +17965,10 @@
             "classes": "Mystic",
             "pathNodes": [
              "Can't Touch This",
-             "Reach Within",
-             "Shadow Boxing",
-             "Obstinate Charge",
-             "X-Striker"
+             "Reach Within - 1",
+             "Shadowboxing - 1",
+             "Obstinate Charge - 2",
+             "X-Striker - 1"
             ],
             "primaryChamp": "Archangel",
             "backupChamp": "Bishop",
@@ -17974,10 +17980,10 @@
             "classes": "Skill",
             "pathNodes": [
              "Can't Touch This",
-             "Reach Within",
-             "Shadow Boxing",
-             "Obstinate Charge",
-             "X-Striker"
+             "Reach Within - 1",
+             "Shadowboxing - 1",
+             "Obstinate Charge - 2",
+             "X-Striker - 1"
             ],
             "primaryChamp": "Kate Bishop",
             "backupChamp": "Apocalypse",
@@ -17989,10 +17995,10 @@
             "classes": "Science",
             "pathNodes": [
              "Can't Touch This",
-             "Reach Within",
-             "Shadow Boxing",
-             "Obstinate Charge",
-             "X-Striker"
+             "Reach Within - 1",
+             "Shadowboxing - 1",
+             "Obstinate Charge - 2",
+             "X-Striker - 1"
             ],
             "primaryChamp": "Venom",
             "backupChamp": "Venompool",
@@ -18004,10 +18010,10 @@
             "classes": "Skill",
             "pathNodes": [
              "Can't Touch This",
-             "Reach Within",
-             "Shadow Boxing",
-             "Obstinate Charge",
-             "X-Striker"
+             "Reach Within - 1",
+             "Shadowboxing - 1",
+             "Obstinate Charge - 2",
+             "X-Striker - 1"
             ],
             "primaryChamp": "Kate Bishop",
             "backupChamp": "Storm (Pyramid X)",
@@ -18218,11 +18224,11 @@
             "defender": "Nebula",
             "classes": "Tech",
             "pathNodes": [
-             "Cosmic Horror",
+             "Cosmic Horror - 3",
              "Mix Master",
              "True Lies",
              "Adamant Axiom",
-             "Roll with the Punches"
+             "Roll With The Punches"
             ],
             "primaryChamp": "Hyperion",
             "backupChamp": "Venom",
@@ -18233,11 +18239,11 @@
             "defender": "Vulture",
             "classes": "Tech",
             "pathNodes": [
-             "Cosmic Horror",
+             "Cosmic Horror - 3",
              "Mix Master",
              "True Lies",
              "Adamant Axiom",
-             "Roll with the Punches"
+             "Roll With The Punches"
             ],
             "primaryChamp": "Venom",
             "backupChamp": "Hulkling",
@@ -18248,11 +18254,11 @@
             "defender": "Jubilee",
             "classes": "Mutant",
             "pathNodes": [
-             "Cosmic Horror",
+             "Cosmic Horror - 3",
              "Mix Master",
              "True Lies",
              "Adamant Axiom",
-             "Roll with the Punches"
+             "Roll With The Punches"
             ],
             "primaryChamp": "Hulkling",
             "backupChamp": "Hercules",
@@ -18263,11 +18269,11 @@
             "defender": "Moon Knight",
             "classes": "Skill",
             "pathNodes": [
-             "Cosmic Horror",
+             "Cosmic Horror - 3",
              "Mix Master",
              "True Lies",
              "Adamant Axiom",
-             "Roll with the Punches"
+             "Roll With The Punches"
             ],
             "primaryChamp": "Gladiator",
             "backupChamp": "Cosmic Ghost Rider",
@@ -18278,11 +18284,11 @@
             "defender": "Magneto",
             "classes": "Mutant",
             "pathNodes": [
-             "Cosmic Horror",
+             "Cosmic Horror - 3",
              "Mix Master",
              "True Lies",
              "Adamant Axiom",
-             "Roll with the Punches"
+             "Roll With The Punches"
             ],
             "primaryChamp": "Hyperion",
             "backupChamp": "Venom",
@@ -18293,11 +18299,11 @@
             "defender": "Hulkbuster",
             "classes": "Tech",
             "pathNodes": [
-             "Cosmic Horror",
+             "Cosmic Horror - 3",
              "Mix Master",
              "True Lies",
              "Adamant Axiom",
-             "Roll with the Punches"
+             "Roll With The Punches"
             ],
             "primaryChamp": "The Serpent",
             "backupChamp": "Hulkling",
@@ -18313,12 +18319,12 @@
             "defender": "Captain America (WWII)",
             "classes": "Science",
             "pathNodes": [
-             "Scourge - Evade",
-             "Scourge - Cleanse",
-             "Proliferate - Special Knockdown",
-             "Clarify - Cornered",
-             "Buff Toggle - Unstoppable",
-             "Special 2 Bias"
+             "SCOURGE - Evade",
+             "SCOURGE - Cleanse",
+             "PROLIFERATE - Special Knockdown",
+             "CLARIFY - Cornered",
+             "Buff Toggle (Unstoppable) 2",
+             "Defender Bias (Special 2)"
             ],
             "primaryChamp": "Kate Bishop",
             "backupChamp": "Shang-Chi",
@@ -18329,12 +18335,12 @@
             "defender": "Iron Fist (Immortal)",
             "classes": "Mystic",
             "pathNodes": [
-             "Scourge - Evade",
-             "Scourge - Cleanse",
-             "Proliferate - Special Knockdown",
-             "Clarify - Cornered",
-             "Buff Toggle - Unstoppable",
-             "Special 2 Bias"
+             "SCOURGE - Evade",
+             "SCOURGE - Cleanse",
+             "PROLIFERATE - Special Knockdown",
+             "CLARIFY - Cornered",
+             "Buff Toggle (Unstoppable) 2",
+             "Defender Bias (Special 2)"
             ],
             "primaryChamp": "Silk",
             "backupChamp": "Archangel",
@@ -18345,12 +18351,12 @@
             "defender": "Wasp",
             "classes": "Science",
             "pathNodes": [
-             "Scourge - Evade",
-             "Scourge - Cleanse",
-             "Proliferate - Special Knockdown",
-             "Clarify - Cornered",
-             "Buff Toggle - Unstoppable",
-             "Special 2 Bias"
+             "SCOURGE - Evade",
+             "SCOURGE - Cleanse",
+             "PROLIFERATE - Special Knockdown",
+             "CLARIFY - Cornered",
+             "Buff Toggle (Unstoppable) 2",
+             "Defender Bias (Special 2)"
             ],
             "primaryChamp": "Kate Bishop",
             "backupChamp": "Shang-Chi",
@@ -18361,12 +18367,12 @@
             "defender": "Falcon",
             "classes": "Skill",
             "pathNodes": [
-             "Scourge - Evade",
-             "Scourge - Cleanse",
-             "Proliferate - Special Knockdown",
-             "Clarify - Cornered",
-             "Buff Toggle - Unstoppable",
-             "Special 2 Bias"
+             "SCOURGE - Evade",
+             "SCOURGE - Cleanse",
+             "PROLIFERATE - Special Knockdown",
+             "CLARIFY - Cornered",
+             "Buff Toggle (Unstoppable) 2",
+             "Defender Bias (Special 2)"
             ],
             "primaryChamp": "Archangel",
             "backupChamp": "Kate Bishop",
@@ -18377,12 +18383,12 @@
             "defender": "Hulk",
             "classes": "Science",
             "pathNodes": [
-             "Scourge - Evade",
-             "Scourge - Cleanse",
-             "Proliferate - Special Knockdown",
-             "Clarify - Cornered",
-             "Buff Toggle - Unstoppable",
-             "Special 2 Bias"
+             "SCOURGE - Evade",
+             "SCOURGE - Cleanse",
+             "PROLIFERATE - Special Knockdown",
+             "CLARIFY - Cornered",
+             "Buff Toggle (Unstoppable) 2",
+             "Defender Bias (Special 2)"
             ],
             "primaryChamp": "Shang-Chi",
             "backupChamp": "Silk",
@@ -18393,12 +18399,12 @@
             "defender": "America Chavez",
             "classes": "Mystic",
             "pathNodes": [
-             "Scourge - Evade",
-             "Scourge - Cleanse",
-             "Proliferate - Special Knockdown",
-             "Clarify - Cornered",
-             "Buff Toggle - Unstoppable",
-             "Special 2 Bias"
+             "SCOURGE - Evade",
+             "SCOURGE - Cleanse",
+             "PROLIFERATE - Special Knockdown",
+             "CLARIFY - Cornered",
+             "Buff Toggle (Unstoppable) 2",
+             "Defender Bias (Special 2)"
             ],
             "primaryChamp": "Silk",
             "backupChamp": "Spider-Gwen",
@@ -18548,11 +18554,11 @@
             "defender": "The Champion",
             "classes": "Cosmic",
             "pathNodes": [
-             "Scourge - Power Detonation",
-             "Scourge - Physical Burst",
-             "Proliferate - Striker",
-             "Clarify - Dash Intercept",
-             "Footloose"
+             "SCOURGE - Power Detonation",
+             "SCOURGE - Physical Damage Burst",
+             "PROLIFERATE - Striker",
+             "CLARIFY - Intercept",
+             "Footloose - 3"
             ],
             "primaryChamp": "Symbiote Supreme",
             "backupChamp": "Wiccan",
@@ -18563,11 +18569,11 @@
             "defender": "Storm",
             "classes": "Mutant",
             "pathNodes": [
-             "Scourge - Power Detonation",
-             "Scourge - Physical Burst",
-             "Proliferate - Striker",
-             "Clarify - Dash Intercept",
-             "Footloose"
+             "SCOURGE - Power Detonation",
+             "SCOURGE - Physical Damage Burst",
+             "PROLIFERATE - Striker",
+             "CLARIFY - Intercept",
+             "Footloose - 3"
             ],
             "primaryChamp": "Hyperion",
             "backupChamp": "Cosmic Ghost Rider",
@@ -18578,11 +18584,11 @@
             "defender": "Heimdall",
             "classes": "Cosmic",
             "pathNodes": [
-             "Scourge - Power Detonation",
-             "Scourge - Physical Burst",
-             "Proliferate - Striker",
-             "Clarify - Dash Intercept",
-             "Footloose"
+             "SCOURGE - Power Detonation",
+             "SCOURGE - Physical Damage Burst",
+             "PROLIFERATE - Striker",
+             "CLARIFY - Intercept",
+             "Footloose - 3"
             ],
             "primaryChamp": "Wiccan",
             "backupChamp": "Symbiote Supreme",
@@ -18593,11 +18599,11 @@
             "defender": "Howard the Duck",
             "classes": "Tech",
             "pathNodes": [
-             "Scourge - Power Detonation",
-             "Scourge - Physical Burst",
-             "Proliferate - Striker",
-             "Clarify - Dash Intercept",
-             "Footloose"
+             "SCOURGE - Power Detonation",
+             "SCOURGE - Physical Damage Burst",
+             "PROLIFERATE - Striker",
+             "CLARIFY - Intercept",
+             "Footloose - 3"
             ],
             "primaryChamp": "Hyperion",
             "backupChamp": "Hercules",
@@ -18608,11 +18614,11 @@
             "defender": "Red Skull",
             "classes": "Tech",
             "pathNodes": [
-             "Scourge - Power Detonation",
-             "Scourge - Physical Burst",
-             "Proliferate - Striker",
-             "Clarify - Dash Intercept",
-             "Footloose"
+             "SCOURGE - Power Detonation",
+             "SCOURGE - Physical Damage Burst",
+             "PROLIFERATE - Striker",
+             "CLARIFY - Intercept",
+             "Footloose - 3"
             ],
             "primaryChamp": "Hercules",
             "backupChamp": "Odin",
@@ -18623,11 +18629,11 @@
             "defender": "Nova",
             "classes": "Cosmic",
             "pathNodes": [
-             "Scourge - Power Detonation",
-             "Scourge - Physical Burst",
-             "Proliferate - Striker",
-             "Clarify - Dash Intercept",
-             "Footloose"
+             "SCOURGE - Power Detonation",
+             "SCOURGE - Physical Damage Burst",
+             "PROLIFERATE - Striker",
+             "CLARIFY - Intercept",
+             "Footloose - 3"
             ],
             "primaryChamp": "Wiccan",
             "backupChamp": "Symbiote Supreme",
@@ -20453,8 +20459,12 @@
             "fightNumber": 1,
             "defender": "Viv Vision",
             "pathNodes": [
-             "Scourage - Armor Up / Power Drain / Proflierate",
-             "Eradicate - Corner Knockdown / Inexorable / Brace For Impact"
+             "SCOURGE - Armor Up",
+             "SCOURGE - Power Drain",
+             "PROLIFERATE - Combo Threshold",
+             "ERADICATE - Corner Knockdown",
+             "THRESHOLD - Inexorable",
+             "Brace For Impact (Interrupt Heavy) - 2"
             ],
             "primaryChamp": "King Groot",
             "backupChamp": "Vox, Omega Sentinel, Silk, Galan, Jabari Panther"
@@ -20463,8 +20473,12 @@
             "fightNumber": 2,
             "defender": "Magneto (House of X)",
             "pathNodes": [
-             "Scourage - Armor Up / Power Drain / Proflierate",
-             "Eradicate - Corner Knockdown / Inexorable / Brace For Impact"
+             "SCOURGE - Armor Up",
+             "SCOURGE - Power Drain",
+             "PROLIFERATE - Combo Threshold",
+             "ERADICATE - Corner Knockdown",
+             "THRESHOLD - Inexorable",
+             "Brace For Impact (Interrupt Heavy) - 2"
             ],
             "primaryChamp": "King Groot",
             "backupChamp": "Vox, Omega Sentinel, Silk, Galan, Jabari Panther"
@@ -20473,8 +20487,12 @@
             "fightNumber": 3,
             "defender": "Luke Cage",
             "pathNodes": [
-             "Scourage - Armor Up / Power Drain / Proflierate",
-             "Eradicate - Corner Knockdown / Inexorable / Brace For Impact"
+             "SCOURGE - Armor Up",
+             "SCOURGE - Power Drain",
+             "PROLIFERATE - Combo Threshold",
+             "ERADICATE - Corner Knockdown",
+             "THRESHOLD - Inexorable",
+             "Brace For Impact (Interrupt Heavy) - 2"
             ],
             "primaryChamp": "King Groot",
             "backupChamp": "Vox, Omega Sentinel, Silk, Galan, Jabari Panther"
@@ -20483,8 +20501,12 @@
             "fightNumber": 4,
             "defender": "Psycho-Man",
             "pathNodes": [
-             "Scourage - Armor Up / Power Drain / Proflierate",
-             "Eradicate - Corner Knockdown / Inexorable / Brace For Impact"
+             "SCOURGE - Armor Up",
+             "SCOURGE - Power Drain",
+             "PROLIFERATE - Combo Threshold",
+             "ERADICATE - Corner Knockdown",
+             "THRESHOLD - Inexorable",
+             "Brace For Impact (Interrupt Heavy) - 2"
             ],
             "primaryChamp": "King Groot",
             "backupChamp": "Vox, Omega Sentinel, Silk, Galan, Jabari Panther"
@@ -20493,8 +20515,12 @@
             "fightNumber": 5,
             "defender": "Cassie Lang",
             "pathNodes": [
-             "Scourage - Armor Up / Power Drain / Proflierate",
-             "Eradicate - Corner Knockdown / Inexorable / Brace For Impact"
+             "SCOURGE - Armor Up",
+             "SCOURGE - Power Drain",
+             "PROLIFERATE - Combo Threshold",
+             "ERADICATE - Corner Knockdown",
+             "THRESHOLD - Inexorable",
+             "Brace For Impact (Interrupt Heavy) - 2"
             ],
             "primaryChamp": "King Groot",
             "backupChamp": "Vox, Omega Sentinel, Silk, Galan, Jabari Panther"
@@ -20503,8 +20529,12 @@
             "fightNumber": 6,
             "defender": "Ant-Man (Future)",
             "pathNodes": [
-             "Scourage - Armor Up / Power Drain / Proflierate",
-             "Eradicate - Corner Knockdown / Inexorable / Brace For Impact"
+             "SCOURGE - Armor Up",
+             "SCOURGE - Power Drain",
+             "PROLIFERATE - Combo Threshold",
+             "ERADICATE - Corner Knockdown",
+             "THRESHOLD - Inexorable",
+             "Brace For Impact (Interrupt Heavy) - 2"
             ],
             "primaryChamp": "King Groot",
             "backupChamp": "Vox, Omega Sentinel, Silk, Galan, Jabari Panther"
@@ -20893,8 +20923,11 @@
             "fightNumber": 1,
             "defender": "Iron Man (Infamous)",
             "pathNodes": [
-             "Empyreal Defiance / Gimme Shelter / Rich Get Richer",
-             "Even Punishment / Power Lapse"
+             "Empyreal Defiance",
+             "Gimme Shelter - 2",
+             "Rich get Richer (Power) - 2",
+             "Even Punishment",
+             "Power Lapse - 2"
             ],
             "primaryChamp": "King Groot",
             "backupChamp": "Vox, Serpent, Venom, Hulkling, Superior Iron Man"
@@ -20903,8 +20936,11 @@
             "fightNumber": 2,
             "defender": "Odin",
             "pathNodes": [
-             "Empyreal Defiance / Gimme Shelter / Rich Get Richer",
-             "Even Punishment / Power Lapse"
+             "Empyreal Defiance",
+             "Gimme Shelter - 2",
+             "Rich get Richer (Power) - 2",
+             "Even Punishment",
+             "Power Lapse - 2"
             ],
             "primaryChamp": "King Groot",
             "backupChamp": "Vox, Serpent, Venom, Hulkling, Superior Iron Man"
@@ -20913,8 +20949,11 @@
             "fightNumber": 3,
             "defender": "Warlock",
             "pathNodes": [
-             "Empyreal Defiance / Gimme Shelter / Rich Get Richer",
-             "Even Punishment / Power Lapse"
+             "Empyreal Defiance",
+             "Gimme Shelter - 2",
+             "Rich get Richer (Power) - 2",
+             "Even Punishment",
+             "Power Lapse - 2"
             ],
             "primaryChamp": "King Groot",
             "backupChamp": "Vox, Serpent, Venom, Hulkling, Superior Iron Man"
@@ -20923,8 +20962,11 @@
             "fightNumber": 4,
             "defender": "Okoye",
             "pathNodes": [
-             "Empyreal Defiance / Gimme Shelter / Rich Get Richer",
-             "Even Punishment / Power Lapse"
+             "Empyreal Defiance",
+             "Gimme Shelter - 2",
+             "Rich get Richer (Power) - 2",
+             "Even Punishment",
+             "Power Lapse - 2"
             ],
             "primaryChamp": "King Groot",
             "backupChamp": "Vox, Serpent, Venom, Hulkling, Superior Iron Man"
@@ -20933,8 +20975,11 @@
             "fightNumber": 5,
             "defender": "Red Skull",
             "pathNodes": [
-             "Empyreal Defiance / Gimme Shelter / Rich Get Richer",
-             "Even Punishment / Power Lapse"
+             "Empyreal Defiance",
+             "Gimme Shelter - 2",
+             "Rich get Richer (Power) - 2",
+             "Even Punishment",
+             "Power Lapse - 2"
             ],
             "primaryChamp": "King Groot",
             "backupChamp": "Vox, Serpent, Venom, Hulkling, Superior Iron Man"
@@ -20943,8 +20988,11 @@
             "fightNumber": 6,
             "defender": "Venom",
             "pathNodes": [
-             "Empyreal Defiance / Gimme Shelter / Rich Get Richer",
-             "Even Punishment / Power Lapse"
+             "Empyreal Defiance",
+             "Gimme Shelter - 2",
+             "Rich get Richer (Power) - 2",
+             "Even Punishment",
+             "Power Lapse - 2"
             ],
             "primaryChamp": "King Groot",
             "backupChamp": "Vox, Serpent, Venom, Hulkling, Superior Iron Man"
@@ -21301,8 +21349,11 @@
             "fightNumber": 1,
             "defender": "Captain America (WWII)",
             "pathNodes": [
-             "Punishment Glutton / DoT Com",
-             "Rapid Metabolism / LD Relationship / Buff Toggle Unblockable"
+             "Punishment Glutton",
+             "Dot Com - 1",
+             "Rapid Metabolism - 2",
+             "Long Distance Relationship (Weakness)",
+             "Buff Toggle (Unblockable) 3"
             ],
             "primaryChamp": "Kingpin",
             "backupChamp": "Mole Man, Okoye, Chee'ilth, Nick Fury"
@@ -21311,8 +21362,11 @@
             "fightNumber": 2,
             "defender": "Jack O'Lantern",
             "pathNodes": [
-             "Punishment Glutton / DoT Com",
-             "Rapid Metabolism / LD Relationship / Buff Toggle Unblockable"
+             "Punishment Glutton",
+             "Dot Com - 1",
+             "Rapid Metabolism - 2",
+             "Long Distance Relationship (Weakness)",
+             "Buff Toggle (Unblockable) 3"
             ],
             "primaryChamp": "Kingpin",
             "backupChamp": "Mole Man, Okoye, Chee'ilth, Nick Fury"
@@ -21321,8 +21375,11 @@
             "fightNumber": 3,
             "defender": "Beta Ray Bill",
             "pathNodes": [
-             "Punishment Glutton / DoT Com",
-             "Rapid Metabolism / LD Relationship / Buff Toggle Unblockable"
+             "Punishment Glutton",
+             "Dot Com - 1",
+             "Rapid Metabolism - 2",
+             "Long Distance Relationship (Weakness)",
+             "Buff Toggle (Unblockable) 3"
             ],
             "primaryChamp": "Kingpin",
             "backupChamp": "Mole Man, Okoye, Chee'ilth, Nick Fury"
@@ -21331,8 +21388,11 @@
             "fightNumber": 4,
             "defender": "Abomination (Immortal)",
             "pathNodes": [
-             "Punishment Glutton / DoT Com",
-             "Rapid Metabolism / LD Relationship / Buff Toggle Unblockable"
+             "Punishment Glutton",
+             "Dot Com - 1",
+             "Rapid Metabolism - 2",
+             "Long Distance Relationship (Weakness)",
+             "Buff Toggle (Unblockable) 3"
             ],
             "primaryChamp": "Chee'ilth",
             "backupChamp": "Okoye, Kingpin, Mole Man"
@@ -21341,8 +21401,11 @@
             "fightNumber": 5,
             "defender": "Medusa",
             "pathNodes": [
-             "Punishment Glutton / DoT Com",
-             "Rapid Metabolism / LD Relationship / Buff Toggle Unblockable"
+             "Punishment Glutton",
+             "Dot Com - 1",
+             "Rapid Metabolism - 2",
+             "Long Distance Relationship (Weakness)",
+             "Buff Toggle (Unblockable) 3"
             ],
             "primaryChamp": "Okoye",
             "backupChamp": "Chee'ilth, Kingpin, Mole Man"
@@ -21351,8 +21414,11 @@
             "fightNumber": 6,
             "defender": "Mister Fantastic",
             "pathNodes": [
-             "Punishment Glutton / DoT Com",
-             "Rapid Metabolism / LD Relationship / Buff Toggle Unblockable"
+             "Punishment Glutton",
+             "Dot Com - 1",
+             "Rapid Metabolism - 2",
+             "Long Distance Relationship (Weakness)",
+             "Buff Toggle (Unblockable) 3"
             ],
             "primaryChamp": "Okoye",
             "backupChamp": "Kingpin, Chee'ilth, Mole Man"
@@ -21368,8 +21434,11 @@
             "fightNumber": 1,
             "defender": "Carnage",
             "pathNodes": [
-             "Powerful From Afar / Opportunist",
-             "Steady Perseverance / Missing in Action / Occult Immunity"
+             "Powerful From Afar",
+             "Opportunist - 1",
+             "Steady Perseverance - 2",
+             "Missing in Action - 2",
+             "Occult Immunity - Interrupt"
             ],
             "primaryChamp": "Spider-Man (Pavitr)",
             "backupChamp": "Nico Minoru, Shathra, Wiccan"
@@ -21378,8 +21447,11 @@
             "fightNumber": 2,
             "defender": "Stryfe",
             "pathNodes": [
-             "Powerful From Afar / Opportunist",
-             "Steady Perseverance / Missing in Action / Occult Immunity"
+             "Powerful From Afar",
+             "Opportunist - 1",
+             "Steady Perseverance - 2",
+             "Missing in Action - 2",
+             "Occult Immunity - Interrupt"
             ],
             "primaryChamp": "Ironheart",
             "backupChamp": "Shathra, Wiccan, Nico Minoru"
@@ -21388,8 +21460,11 @@
             "fightNumber": 3,
             "defender": "Gorr",
             "pathNodes": [
-             "Powerful From Afar / Opportunist",
-             "Steady Perseverance / Missing in Action / Occult Immunity"
+             "Powerful From Afar",
+             "Opportunist - 1",
+             "Steady Perseverance - 2",
+             "Missing in Action - 2",
+             "Occult Immunity - Interrupt"
             ],
             "primaryChamp": "Nico Minoru",
             "backupChamp": "Spider-Man (Pavitr), Shathra, Wiccan"
@@ -21398,8 +21473,11 @@
             "fightNumber": 4,
             "defender": "Gambit",
             "pathNodes": [
-             "Powerful From Afar / Opportunist",
-             "Steady Perseverance / Missing in Action / Occult Immunity"
+             "Powerful From Afar",
+             "Opportunist - 1",
+             "Steady Perseverance - 2",
+             "Missing in Action - 2",
+             "Occult Immunity - Interrupt"
             ],
             "primaryChamp": "Shathra",
             "backupChamp": "Spider-Man (Pavitr), Nico Minoru, Wiccan"
@@ -21408,8 +21486,11 @@
             "fightNumber": 5,
             "defender": "Cosmic Ghost Rider",
             "pathNodes": [
-             "Powerful From Afar / Opportunist",
-             "Steady Perseverance / Missing in Action / Occult Immunity"
+             "Powerful From Afar",
+             "Opportunist - 1",
+             "Steady Perseverance - 2",
+             "Missing in Action - 2",
+             "Occult Immunity - Interrupt"
             ],
             "primaryChamp": "Spider-Man (Pavitr)",
             "backupChamp": "Nico Minoru, Shathra, Wiccan"
@@ -21418,8 +21499,11 @@
             "fightNumber": 6,
             "defender": "Magneto (House of X)",
             "pathNodes": [
-             "Powerful From Afar / Opportunist",
-             "Steady Perseverance / Missing in Action / Occult Immunity"
+             "Powerful From Afar",
+             "Opportunist - 1",
+             "Steady Perseverance - 2",
+             "Missing in Action - 2",
+             "Occult Immunity - Interrupt"
             ],
             "primaryChamp": "Wiccan",
             "backupChamp": "Nico Minoru, Shathra, Spider-Man (Pavitr)"
@@ -21435,8 +21519,10 @@
             "fightNumber": 1,
             "defender": "Diablo",
             "pathNodes": [
-             "Vexing Blight / Recurring Poison",
-             "Robust Rivalry / Heal Block Immunity"
+             "Vexing Blight",
+             "Recurring Poison",
+             "Robust Rivalry",
+             "Immunity (Heal Block)"
             ],
             "primaryChamp": "Scorpion",
             "backupChamp": "The Leader, Anti-Venom, Hulk"
@@ -21445,8 +21531,10 @@
             "fightNumber": 2,
             "defender": "The Champion",
             "pathNodes": [
-             "Vexing Blight / Recurring Poison",
-             "Robust Rivalry / Heal Block Immunity"
+             "Vexing Blight",
+             "Recurring Poison",
+             "Robust Rivalry",
+             "Immunity (Heal Block)"
             ],
             "primaryChamp": "The Leader",
             "backupChamp": "Scorpion, Hulk, Anti-Venom"
@@ -21455,8 +21543,10 @@
             "fightNumber": 3,
             "defender": "Absorbing Man",
             "pathNodes": [
-             "Vexing Blight / Recurring Poison",
-             "Robust Rivalry / Heal Block Immunity"
+             "Vexing Blight",
+             "Recurring Poison",
+             "Robust Rivalry",
+             "Immunity (Heal Block)"
             ],
             "primaryChamp": "Anti-Venom",
             "backupChamp": "Scorpion, The Leader, Hulk"
@@ -21465,8 +21555,10 @@
             "fightNumber": 4,
             "defender": "Hyperion",
             "pathNodes": [
-             "Vexing Blight / Recurring Poison",
-             "Robust Rivalry / Heal Block Immunity"
+             "Vexing Blight",
+             "Recurring Poison",
+             "Robust Rivalry",
+             "Immunity (Heal Block)"
             ],
             "primaryChamp": "She-Hulk (Deathless)",
             "backupChamp": "Scorpion, Anti-Venom, The Leader"
@@ -21475,8 +21567,10 @@
             "fightNumber": 5,
             "defender": "Old Man Logan",
             "pathNodes": [
-             "Vexing Blight / Recurring Poison",
-             "Robust Rivalry / Heal Block Immunity"
+             "Vexing Blight",
+             "Recurring Poison",
+             "Robust Rivalry",
+             "Immunity (Heal Block)"
             ],
             "primaryChamp": "The Leader",
             "backupChamp": "Scorpion, Hulk, Anti-Venom"
@@ -21485,8 +21579,10 @@
             "fightNumber": 6,
             "defender": "Tigra",
             "pathNodes": [
-             "Vexing Blight / Recurring Poison",
-             "Robust Rivalry / Heal Block Immunity"
+             "Vexing Blight",
+             "Recurring Poison",
+             "Robust Rivalry",
+             "Immunity (Heal Block)"
             ],
             "primaryChamp": "Hulk",
             "backupChamp": "Scorpion, Anti-Venom, The Leader"
@@ -21653,8 +21749,10 @@
             "fightNumber": 1,
             "defender": "Captain America (Sam Wilson)",
             "pathNodes": [
-             "Cosmic Avalanche / Bear Necessity",
-             "Battery Powered Armor / Empyreal Defiance"
+             "Cosmic Avalanche",
+             "Bear Necessity - 3",
+             "Battery Powered Armor - 2",
+             "Empyreal Defiance"
             ],
             "primaryChamp": "Karolina Dean",
             "backupChamp": "Ronan, Vox, Gladiator"
@@ -21663,8 +21761,10 @@
             "fightNumber": 2,
             "defender": "Patriot",
             "pathNodes": [
-             "Cosmic Avalanche / Bear Necessity",
-             "Battery Powered Armor / Empyreal Defiance"
+             "Cosmic Avalanche",
+             "Bear Necessity - 3",
+             "Battery Powered Armor - 2",
+             "Empyreal Defiance"
             ],
             "primaryChamp": "Ronan",
             "backupChamp": "Karolina Dean, Vox, Medusa"
@@ -21673,8 +21773,10 @@
             "fightNumber": 3,
             "defender": "Shocker",
             "pathNodes": [
-             "Cosmic Avalanche / Bear Necessity",
-             "Battery Powered Armor / Empyreal Defiance"
+             "Cosmic Avalanche",
+             "Bear Necessity - 3",
+             "Battery Powered Armor - 2",
+             "Empyreal Defiance"
             ],
             "primaryChamp": "Vox",
             "backupChamp": "Karolina Dean, Medusa, Hercules"
@@ -21683,8 +21785,10 @@
             "fightNumber": 4,
             "defender": "Thor (Ragnarok)",
             "pathNodes": [
-             "Cosmic Avalanche / Bear Necessity",
-             "Battery Powered Armor / Empyreal Defiance"
+             "Cosmic Avalanche",
+             "Bear Necessity - 3",
+             "Battery Powered Armor - 2",
+             "Empyreal Defiance"
             ],
             "primaryChamp": "Ronan",
             "backupChamp": "Karolina Dean, Vox, Medusa"
@@ -21693,8 +21797,10 @@
             "fightNumber": 5,
             "defender": "Galan",
             "pathNodes": [
-             "Cosmic Avalanche / Bear Necessity",
-             "Battery Powered Armor / Empyreal Defiance"
+             "Cosmic Avalanche",
+             "Bear Necessity - 3",
+             "Battery Powered Armor - 2",
+             "Empyreal Defiance"
             ],
             "primaryChamp": "Karolina Dean",
             "backupChamp": "Ronan, Vox, Gladiator"
@@ -21703,8 +21809,10 @@
             "fightNumber": 6,
             "defender": "Iron Man (Infinity War)",
             "pathNodes": [
-             "Cosmic Avalanche / Bear Necessity",
-             "Battery Powered Armor / Empyreal Defiance"
+             "Cosmic Avalanche",
+             "Bear Necessity - 3",
+             "Battery Powered Armor - 2",
+             "Empyreal Defiance"
             ],
             "primaryChamp": "Gladiator",
             "backupChamp": "Karolina Dean, Vox, Medusa"
@@ -21720,8 +21828,11 @@
             "fightNumber": 1,
             "defender": "Beast",
             "pathNodes": [
-             "Fractured Arena / Armored Core",
-             "Achilles Heel / Hurt Locker / I Am Root"
+             "Fractured Arena (Tech)",
+             "Armored Core - 1",
+             "Achilles Heel - 3",
+             "Hurt Locker",
+             "I Am Root! (Special Attacks)"
             ],
             "primaryChamp": "Nimrod",
             "backupChamp": "Red Skull, Ironheart, Ant-Man (Future)"
@@ -21730,8 +21841,11 @@
             "fightNumber": 2,
             "defender": "Anti-Venom",
             "pathNodes": [
-             "Fractured Arena / Armored Core",
-             "Achilles Heel / Hurt Locker / I Am Root"
+             "Fractured Arena (Tech)",
+             "Armored Core - 1",
+             "Achilles Heel - 3",
+             "Hurt Locker",
+             "I Am Root! (Special Attacks)"
             ],
             "primaryChamp": "Red Skull",
             "backupChamp": "Nimrod, Ironheart, Warlock"
@@ -21740,8 +21854,11 @@
             "fightNumber": 3,
             "defender": "Dazzler",
             "pathNodes": [
-             "Fractured Arena / Armored Core",
-             "Achilles Heel / Hurt Locker / I Am Root"
+             "Fractured Arena (Tech)",
+             "Armored Core - 1",
+             "Achilles Heel - 3",
+             "Hurt Locker",
+             "I Am Root! (Special Attacks)"
             ],
             "primaryChamp": "Ant-Man (Future)",
             "backupChamp": "Nimrod, Ironheart, Warlock"
@@ -21750,8 +21867,11 @@
             "fightNumber": 4,
             "defender": "Hulk",
             "pathNodes": [
-             "Fractured Arena / Armored Core",
-             "Achilles Heel / Hurt Locker / I Am Root"
+             "Fractured Arena (Tech)",
+             "Armored Core - 1",
+             "Achilles Heel - 3",
+             "Hurt Locker",
+             "I Am Root! (Special Attacks)"
             ],
             "primaryChamp": "Ironheart",
             "backupChamp": "Red Skull, Ant-Man (Future), Warlock"
@@ -21760,8 +21880,11 @@
             "fightNumber": 5,
             "defender": "Longshot",
             "pathNodes": [
-             "Fractured Arena / Armored Core",
-             "Achilles Heel / Hurt Locker / I Am Root"
+             "Fractured Arena (Tech)",
+             "Armored Core - 1",
+             "Achilles Heel - 3",
+             "Hurt Locker",
+             "I Am Root! (Special Attacks)"
             ],
             "primaryChamp": "Spider-Man (Stark Enhanced)",
             "backupChamp": "Nimrod, Red Skull, Ironheart"
@@ -21770,8 +21893,11 @@
             "fightNumber": 6,
             "defender": "Gentle",
             "pathNodes": [
-             "Fractured Arena / Armored Core",
-             "Achilles Heel / Hurt Locker / I Am Root"
+             "Fractured Arena (Tech)",
+             "Armored Core - 1",
+             "Achilles Heel - 3",
+             "Hurt Locker",
+             "I Am Root! (Special Attacks)"
             ],
             "primaryChamp": "Nimrod",
             "backupChamp": "Ironheart, Ant-Man (Future), Warlock"
@@ -21787,8 +21913,10 @@
             "fightNumber": 1,
             "defender": "Masacre",
             "pathNodes": [
-             "Mutual Combo Shield / Combo Conundrum",
-             "Cruel Combos / Special Connoisseur"
+             "Mutual Combo Shield",
+             "Combo Conundrum - 3",
+             "Cruel Combos - 3",
+             "Special Connoisseur"
             ],
             "primaryChamp": "Storm",
             "backupChamp": "Cyclops (Blue Team), Jean Grey, Onslaught"
@@ -21797,8 +21925,10 @@
             "fightNumber": 2,
             "defender": "Red Hulk",
             "pathNodes": [
-             "Mutual Combo Shield / Combo Conundrum",
-             "Cruel Combos / Special Connoisseur"
+             "Mutual Combo Shield",
+             "Combo Conundrum - 3",
+             "Cruel Combos - 3",
+             "Special Connoisseur"
             ],
             "primaryChamp": "Cyclops (Blue Team)",
             "backupChamp": "Storm, Jean Grey, Onslaught"
@@ -21807,8 +21937,10 @@
             "fightNumber": 3,
             "defender": "Red Goblin",
             "pathNodes": [
-             "Mutual Combo Shield / Combo Conundrum",
-             "Cruel Combos / Special Connoisseur"
+             "Mutual Combo Shield",
+             "Combo Conundrum - 3",
+             "Cruel Combos - 3",
+             "Special Connoisseur"
             ],
             "primaryChamp": "Jean Grey",
             "backupChamp": "Storm, Cyclops (Blue Team), Onslaught"
@@ -21817,8 +21949,10 @@
             "fightNumber": 4,
             "defender": "Chee'ilth",
             "pathNodes": [
-             "Mutual Combo Shield / Combo Conundrum",
-             "Cruel Combos / Special Connoisseur"
+             "Mutual Combo Shield",
+             "Combo Conundrum - 3",
+             "Cruel Combos - 3",
+             "Special Connoisseur"
             ],
             "primaryChamp": "Onslaught",
             "backupChamp": "Storm, Jean Grey, Cyclops (Blue Team)"
@@ -21827,8 +21961,10 @@
             "fightNumber": 5,
             "defender": "Quake",
             "pathNodes": [
-             "Mutual Combo Shield / Combo Conundrum",
-             "Cruel Combos / Special Connoisseur"
+             "Mutual Combo Shield",
+             "Combo Conundrum - 3",
+             "Cruel Combos - 3",
+             "Special Connoisseur"
             ],
             "primaryChamp": "Storm",
             "backupChamp": "Jean Grey, Cyclops (Blue Team), Onslaught"
@@ -21837,8 +21973,10 @@
             "fightNumber": 6,
             "defender": "Elsa Bloodstone",
             "pathNodes": [
-             "Mutual Combo Shield / Combo Conundrum",
-             "Cruel Combos / Special Connoisseur"
+             "Mutual Combo Shield",
+             "Combo Conundrum - 3",
+             "Cruel Combos - 3",
+             "Special Connoisseur"
             ],
             "primaryChamp": "Cyclops (Blue Team)",
             "backupChamp": "Storm, Jean Grey, Onslaught"
@@ -22021,8 +22159,10 @@
             "fightNumber": 1,
             "defender": "Abomination",
             "pathNodes": [
-             "Superiority: Even Footing / Head Rush",
-             "Reverberating Performance / Palette Cleanser"
+             "Superiority: Even Footing",
+             "Head Rush",
+             "Reverberating Performance - 3",
+             "Palette Cleanser - 2"
             ],
             "primaryChamp": "Spider-Woman (Jessica Drew)",
             "backupChamp": "Okoye, Silk, Scorpion"
@@ -22031,8 +22171,10 @@
             "fightNumber": 2,
             "defender": "Gwenpool",
             "pathNodes": [
-             "Superiority: Even Footing / Head Rush",
-             "Reverberating Performance / Palette Cleanser"
+             "Superiority: Even Footing",
+             "Head Rush",
+             "Reverberating Performance - 3",
+             "Palette Cleanser - 2"
             ],
             "primaryChamp": "Blade",
             "backupChamp": "Okoye, Nick Fury, Mole Man"
@@ -22041,8 +22183,10 @@
             "fightNumber": 3,
             "defender": "Human Torch",
             "pathNodes": [
-             "Superiority: Even Footing / Head Rush",
-             "Reverberating Performance / Palette Cleanser"
+             "Superiority: Even Footing",
+             "Head Rush",
+             "Reverberating Performance - 3",
+             "Palette Cleanser - 2"
             ],
             "primaryChamp": "Captain America (Infinity War)",
             "backupChamp": "Spider-Woman (Jessica Drew), Silk, Spider-Ham"
@@ -22051,8 +22195,10 @@
             "fightNumber": 4,
             "defender": "Black Widow (Deadly Origin)",
             "pathNodes": [
-             "Superiority: Even Footing / Head Rush",
-             "Reverberating Performance / Palette Cleanser"
+             "Superiority: Even Footing",
+             "Head Rush",
+             "Reverberating Performance - 3",
+             "Palette Cleanser - 2"
             ],
             "primaryChamp": "Okoye",
             "backupChamp": "Nick Fury, Shang-Chi, Mole Man"
@@ -22061,8 +22207,10 @@
             "fightNumber": 5,
             "defender": "Spider-Gwen",
             "pathNodes": [
-             "Superiority: Even Footing / Head Rush",
-             "Reverberating Performance / Palette Cleanser"
+             "Superiority: Even Footing",
+             "Head Rush",
+             "Reverberating Performance - 3",
+             "Palette Cleanser - 2"
             ],
             "primaryChamp": "Okoye",
             "backupChamp": "Spider-Woman (Jessica Drew), Silk, Scorpion"
@@ -22071,8 +22219,10 @@
             "fightNumber": 6,
             "defender": "Spider-Man (Stealth Suit)",
             "pathNodes": [
-             "Superiority: Even Footing / Head Rush",
-             "Reverberating Performance / Palette Cleanser"
+             "Superiority: Even Footing",
+             "Head Rush",
+             "Reverberating Performance - 3",
+             "Palette Cleanser - 2"
             ],
             "primaryChamp": "Okoye",
             "backupChamp": "Nick Fury, Blade, Mole Man"
@@ -22088,8 +22238,10 @@
             "fightNumber": 1,
             "defender": "Punisher 2099",
             "pathNodes": [
-             "Deep Impact / Power Shield",
-             "Kinetic Instigator / Caltrops"
+             "Deep Impact",
+             "Power Shield - 1",
+             "Kinetic Instigator",
+             "Caltrops - 3"
             ],
             "primaryChamp": "Prowler",
             "backupChamp": "Bastion, Ant-Man (Future), Warlock"
@@ -22098,8 +22250,10 @@
             "fightNumber": 2,
             "defender": "Namor",
             "pathNodes": [
-             "Deep Impact / Power Shield",
-             "Kinetic Instigator / Caltrops"
+             "Deep Impact",
+             "Power Shield - 1",
+             "Kinetic Instigator",
+             "Caltrops - 3"
             ],
             "primaryChamp": "Onslaught",
             "backupChamp": "Colossus, Iceman, Apocalypse"
@@ -22108,8 +22262,10 @@
             "fightNumber": 3,
             "defender": "Nimrod",
             "pathNodes": [
-             "Deep Impact / Power Shield",
-             "Kinetic Instigator / Caltrops"
+             "Deep Impact",
+             "Power Shield - 1",
+             "Kinetic Instigator",
+             "Caltrops - 3"
             ],
             "primaryChamp": "Bastion",
             "backupChamp": "Ant-Man (Future), Prowler, Red Skull"
@@ -22118,8 +22274,10 @@
             "fightNumber": 4,
             "defender": "Magneto",
             "pathNodes": [
-             "Deep Impact / Power Shield",
-             "Kinetic Instigator / Caltrops"
+             "Deep Impact",
+             "Power Shield - 1",
+             "Kinetic Instigator",
+             "Caltrops - 3"
             ],
             "primaryChamp": "Onslaught",
             "backupChamp": "Colossus, Iceman, Bishop"
@@ -22128,8 +22286,10 @@
             "fightNumber": 5,
             "defender": "Psycho-Man",
             "pathNodes": [
-             "Deep Impact / Power Shield",
-             "Kinetic Instigator / Caltrops"
+             "Deep Impact",
+             "Power Shield - 1",
+             "Kinetic Instigator",
+             "Caltrops - 3"
             ],
             "primaryChamp": "Ant-Man (Future)",
             "backupChamp": "Bastion, Prowler, Warlock"
@@ -22138,8 +22298,10 @@
             "fightNumber": 6,
             "defender": "Northstar",
             "pathNodes": [
-             "Deep Impact / Power Shield",
-             "Kinetic Instigator / Caltrops"
+             "Deep Impact",
+             "Power Shield - 1",
+             "Kinetic Instigator",
+             "Caltrops - 3"
             ],
             "primaryChamp": "Onslaught",
             "backupChamp": "Colossus, Bishop, Apocalypse"
@@ -22155,8 +22317,10 @@
             "fightNumber": 1,
             "defender": "Viv Vision",
             "pathNodes": [
-             "Superiority: Top Dog / Swing and a Miss",
-             "Escalating Armor / Wavering Bravado"
+             "Superiority: Top Dog",
+             "Swing and a Miss",
+             "Escalating Armor (Buff) - 3",
+             "Wavering Bravado - 1"
             ],
             "primaryChamp": "Karolina Dean",
             "backupChamp": "Gladiator, Hulkling, Medusa"
@@ -22165,8 +22329,10 @@
             "fightNumber": 2,
             "defender": "Karolina Dean",
             "pathNodes": [
-             "Superiority: Top Dog / Swing and a Miss",
-             "Escalating Armor / Wavering Bravado"
+             "Superiority: Top Dog",
+             "Swing and a Miss",
+             "Escalating Armor (Buff) - 3",
+             "Wavering Bravado - 1"
             ],
             "primaryChamp": "Doctor Strange",
             "backupChamp": "Nico Minoru, Kushala, America Chavez"
@@ -22175,8 +22341,10 @@
             "fightNumber": 3,
             "defender": "Iron Man",
             "pathNodes": [
-             "Superiority: Top Dog / Swing and a Miss",
-             "Escalating Armor / Wavering Bravado"
+             "Superiority: Top Dog",
+             "Swing and a Miss",
+             "Escalating Armor (Buff) - 3",
+             "Wavering Bravado - 1"
             ],
             "primaryChamp": "Gladiator",
             "backupChamp": "Karolina Dean, Hulkling, Medusa"
@@ -22185,8 +22353,10 @@
             "fightNumber": 4,
             "defender": "King Groot",
             "pathNodes": [
-             "Superiority: Top Dog / Swing and a Miss",
-             "Escalating Armor / Wavering Bravado"
+             "Superiority: Top Dog",
+             "Swing and a Miss",
+             "Escalating Armor (Buff) - 3",
+             "Wavering Bravado - 1"
             ],
             "primaryChamp": "Nico Minoru",
             "backupChamp": "Kushala, Doctor Strange, Doctor Doom"
@@ -22195,8 +22365,10 @@
             "fightNumber": 5,
             "defender": "Red Skull",
             "pathNodes": [
-             "Superiority: Top Dog / Swing and a Miss",
-             "Escalating Armor / Wavering Bravado"
+             "Superiority: Top Dog",
+             "Swing and a Miss",
+             "Escalating Armor (Buff) - 3",
+             "Wavering Bravado - 1"
             ],
             "primaryChamp": "Gladiator",
             "backupChamp": "Karolina Dean, Medusa, Corvus Glaive"
@@ -22205,8 +22377,10 @@
             "fightNumber": 6,
             "defender": "Super-Skrull",
             "pathNodes": [
-             "Superiority: Top Dog / Swing and a Miss",
-             "Escalating Armor / Wavering Bravado"
+             "Superiority: Top Dog",
+             "Swing and a Miss",
+             "Escalating Armor (Buff) - 3",
+             "Wavering Bravado - 1"
             ],
             "primaryChamp": "Kushala",
             "backupChamp": "Nico Minoru, America Chavez, Doctor Doom"
@@ -22393,8 +22567,10 @@
             "fightNumber": 1,
             "defender": "Iron Man (Silver Centurion)",
             "pathNodes": [
-             "Paradox Breakdown / Paradox: Specials",
-             "Entropic Generator / Beat The Buzzer"
+             "Paradox Breakdown",
+             "Paradox: Specials",
+             "Entropic Generator",
+             "Beat The Buzzer - 2"
             ],
             "primaryChamp": "Hulkling",
             "backupChamp": "Serpent, Venom, Medusa"
@@ -22403,8 +22579,10 @@
             "fightNumber": 2,
             "defender": "Storm (Pyramid X)",
             "pathNodes": [
-             "Paradox Breakdown / Paradox: Specials",
-             "Entropic Generator / Beat The Buzzer"
+             "Paradox Breakdown",
+             "Paradox: Specials",
+             "Entropic Generator",
+             "Beat The Buzzer - 2"
             ],
             "primaryChamp": "Spider-Man (Stark Enhanced)",
             "backupChamp": "Prowler, Ironheart, Bastion"
@@ -22413,8 +22591,10 @@
             "fightNumber": 3,
             "defender": "Ultron",
             "pathNodes": [
-             "Paradox Breakdown / Paradox: Specials",
-             "Entropic Generator / Beat The Buzzer"
+             "Paradox Breakdown",
+             "Paradox: Specials",
+             "Entropic Generator",
+             "Beat The Buzzer - 2"
             ],
             "primaryChamp": "Serpent",
             "backupChamp": "Hulkling, Venom, Angela"
@@ -22423,8 +22603,10 @@
             "fightNumber": 4,
             "defender": "Cassandra Nova",
             "pathNodes": [
-             "Paradox Breakdown / Paradox: Specials",
-             "Entropic Generator / Beat The Buzzer"
+             "Paradox Breakdown",
+             "Paradox: Specials",
+             "Entropic Generator",
+             "Beat The Buzzer - 2"
             ],
             "primaryChamp": "Prowler",
             "backupChamp": "Ironheart, Spider-Man (Stark Enhanced), Warlock"
@@ -22433,8 +22615,10 @@
             "fightNumber": 5,
             "defender": "Yondu",
             "pathNodes": [
-             "Paradox Breakdown / Paradox: Specials",
-             "Entropic Generator / Beat The Buzzer"
+             "Paradox Breakdown",
+             "Paradox: Specials",
+             "Entropic Generator",
+             "Beat The Buzzer - 2"
             ],
             "primaryChamp": "Hulkling",
             "backupChamp": "Serpent, Venom, Medusa"
@@ -22443,8 +22627,10 @@
             "fightNumber": 6,
             "defender": "Havok",
             "pathNodes": [
-             "Paradox Breakdown / Paradox: Specials",
-             "Entropic Generator / Beat The Buzzer"
+             "Paradox Breakdown",
+             "Paradox: Specials",
+             "Entropic Generator",
+             "Beat The Buzzer - 2"
             ],
             "primaryChamp": "Ironheart",
             "backupChamp": "Prowler, Warlock, Kang"
@@ -22460,8 +22646,10 @@
             "fightNumber": 1,
             "defender": "Falcon",
             "pathNodes": [
-             "Paradox: Knock Down / Entropic Extinction",
-             "Cross Counter / Quantum Immunity"
+             "Paradox: Knock Down",
+             "Entropic Extinction",
+             "Cross Counter - 1",
+             "Quantum Immunity"
             ],
             "primaryChamp": "Okoye",
             "backupChamp": "Nick Fury, Kate Bishop, Onslaught"
@@ -22470,8 +22658,10 @@
             "fightNumber": 2,
             "defender": "Daredevil (Hell's Kitchen)",
             "pathNodes": [
-             "Paradox: Knock Down / Entropic Extinction",
-             "Cross Counter / Quantum Immunity"
+             "Paradox: Knock Down",
+             "Entropic Extinction",
+             "Cross Counter - 1",
+             "Quantum Immunity"
             ],
             "primaryChamp": "Onslaught",
             "backupChamp": "Jean Grey, Bishop, Domino"
@@ -22480,8 +22670,10 @@
             "fightNumber": 3,
             "defender": "Cassie Lang",
             "pathNodes": [
-             "Paradox: Knock Down / Entropic Extinction",
-             "Cross Counter / Quantum Immunity"
+             "Paradox: Knock Down",
+             "Entropic Extinction",
+             "Cross Counter - 1",
+             "Quantum Immunity"
             ],
             "primaryChamp": "Okoye",
             "backupChamp": "Nick Fury, Kate Bishop, Shang-Chi"
@@ -22490,8 +22682,10 @@
             "fightNumber": 4,
             "defender": "Ronin",
             "pathNodes": [
-             "Paradox: Knock Down / Entropic Extinction",
-             "Cross Counter / Quantum Immunity"
+             "Paradox: Knock Down",
+             "Entropic Extinction",
+             "Cross Counter - 1",
+             "Quantum Immunity"
             ],
             "primaryChamp": "Jean Grey",
             "backupChamp": "Onslaught, Bishop, Archangel"
@@ -22500,8 +22694,10 @@
             "fightNumber": 5,
             "defender": "Luke Cage",
             "pathNodes": [
-             "Paradox: Knock Down / Entropic Extinction",
-             "Cross Counter / Quantum Immunity"
+             "Paradox: Knock Down",
+             "Entropic Extinction",
+             "Cross Counter - 1",
+             "Quantum Immunity"
             ],
             "primaryChamp": "Okoye",
             "backupChamp": "Nick Fury, Kate Bishop, Chee'ilth"
@@ -22510,8 +22706,10 @@
             "fightNumber": 6,
             "defender": "Mister Knight",
             "pathNodes": [
-             "Paradox: Knock Down / Entropic Extinction",
-             "Cross Counter / Quantum Immunity"
+             "Paradox: Knock Down",
+             "Entropic Extinction",
+             "Cross Counter - 1",
+             "Quantum Immunity"
             ],
             "primaryChamp": "Onslaught",
             "backupChamp": "Jean Grey, Bishop, Apocalypse"
@@ -22527,8 +22725,10 @@
             "fightNumber": 1,
             "defender": "Air-Walker",
             "pathNodes": [
-             "Paradox: Combo / Entropic Prowess",
-             "Quantum Surge / Rise to Power"
+             "Paradox: Combo",
+             "Entropic Prowess",
+             "Quantum Surge",
+             "Rise to Power - 1"
             ],
             "primaryChamp": "Doctor Voodoo",
             "backupChamp": "Shathra, Kushala, Dormammu"
@@ -22537,8 +22737,10 @@
             "fightNumber": 2,
             "defender": "Dragon Man",
             "pathNodes": [
-             "Paradox: Combo / Entropic Prowess",
-             "Quantum Surge / Rise to Power"
+             "Paradox: Combo",
+             "Entropic Prowess",
+             "Quantum Surge",
+             "Rise to Power - 1"
             ],
             "primaryChamp": "Count Nefaria",
             "backupChamp": "Captain America (Infinity War), Human Torch, Scorpion"
@@ -22547,8 +22749,10 @@
             "fightNumber": 3,
             "defender": "Adam Warlock",
             "pathNodes": [
-             "Paradox: Combo / Entropic Prowess",
-             "Quantum Surge / Rise to Power"
+             "Paradox: Combo",
+             "Entropic Prowess",
+             "Quantum Surge",
+             "Rise to Power - 1"
             ],
             "primaryChamp": "Shathra",
             "backupChamp": "Doctor Voodoo, Kushala, Rintrah"
@@ -22557,8 +22761,10 @@
             "fightNumber": 4,
             "defender": "Sorcerer Supreme",
             "pathNodes": [
-             "Paradox: Combo / Entropic Prowess",
-             "Quantum Surge / Rise to Power"
+             "Paradox: Combo",
+             "Entropic Prowess",
+             "Quantum Surge",
+             "Rise to Power - 1"
             ],
             "primaryChamp": "Captain America (Infinity War)",
             "backupChamp": "Human Torch, Spider-Ham, Silk"
@@ -22567,8 +22773,10 @@
             "fightNumber": 5,
             "defender": "Vision (Aarkus)",
             "pathNodes": [
-             "Paradox: Combo / Entropic Prowess",
-             "Quantum Surge / Rise to Power"
+             "Paradox: Combo",
+             "Entropic Prowess",
+             "Quantum Surge",
+             "Rise to Power - 1"
             ],
             "primaryChamp": "Shathra",
             "backupChamp": "Doctor Voodoo, America Chavez, Rintrah"
@@ -22577,8 +22785,10 @@
             "fightNumber": 6,
             "defender": "Spider-Man (Supreme)",
             "pathNodes": [
-             "Paradox: Combo / Entropic Prowess",
-             "Quantum Surge / Rise to Power"
+             "Paradox: Combo",
+             "Entropic Prowess",
+             "Quantum Surge",
+             "Rise to Power - 1"
             ],
             "primaryChamp": "Human Torch",
             "backupChamp": "Captain America (Infinity War), Spider-Ham, Silk"
@@ -22781,8 +22991,11 @@
             "fightNumber": 1,
             "defender": "She-Hulk",
             "pathNodes": [
-             "Weapon: Hel Blade / Disarm: Heavy",
-             "Stoppable (Intercept) / Resonating Aegis"
+             "WEAPON - Hel Blade",
+             "DISARM - Heavy Attack",
+             "DISARMED - Heavy Attack",
+             "Stoppable (Intercept) - 1",
+             "Resonating Aegis (Special Attacks) - 1"
             ],
             "primaryChamp": "Chee'ilth",
             "backupChamp": "Okoye, Valkyrie, Shang-Chi"
@@ -22791,8 +23004,11 @@
             "fightNumber": 2,
             "defender": "The Maker",
             "pathNodes": [
-             "Weapon: Hel Blade / Disarm: Heavy",
-             "Stoppable (Intercept) / Resonating Aegis"
+             "WEAPON - Hel Blade",
+             "DISARM - Heavy Attack",
+             "DISARMED - Heavy Attack",
+             "Stoppable (Intercept) - 1",
+             "Resonating Aegis (Special Attacks) - 1"
             ],
             "primaryChamp": "Karolina Dean",
             "backupChamp": "Hulkling, Serpent, Angela"
@@ -22801,8 +23017,11 @@
             "fightNumber": 3,
             "defender": "The Overseer",
             "pathNodes": [
-             "Weapon: Hel Blade / Disarm: Heavy",
-             "Stoppable (Intercept) / Resonating Aegis"
+             "WEAPON - Hel Blade",
+             "DISARM - Heavy Attack",
+             "DISARMED - Heavy Attack",
+             "Stoppable (Intercept) - 1",
+             "Resonating Aegis (Special Attacks) - 1"
             ],
             "primaryChamp": "Chee'ilth",
             "backupChamp": "Valkyrie, Nick Fury, Okoye"
@@ -22811,8 +23030,11 @@
             "fightNumber": 4,
             "defender": "Ant-Man (Future)",
             "pathNodes": [
-             "Weapon: Hel Blade / Disarm: Heavy",
-             "Stoppable (Intercept) / Resonating Aegis"
+             "WEAPON - Hel Blade",
+             "DISARM - Heavy Attack",
+             "DISARMED - Heavy Attack",
+             "Stoppable (Intercept) - 1",
+             "Resonating Aegis (Special Attacks) - 1"
             ],
             "primaryChamp": "Hulkling",
             "backupChamp": "Karolina Dean, Serpent, Venom"
@@ -22821,8 +23043,11 @@
             "fightNumber": 5,
             "defender": "Titania",
             "pathNodes": [
-             "Weapon: Hel Blade / Disarm: Heavy",
-             "Stoppable (Intercept) / Resonating Aegis"
+             "WEAPON - Hel Blade",
+             "DISARM - Heavy Attack",
+             "DISARMED - Heavy Attack",
+             "Stoppable (Intercept) - 1",
+             "Resonating Aegis (Special Attacks) - 1"
             ],
             "primaryChamp": "Valkyrie",
             "backupChamp": "Chee'ilth, Shang-Chi, Okoye"
@@ -22831,8 +23056,11 @@
             "fightNumber": 6,
             "defender": "Ironheart",
             "pathNodes": [
-             "Weapon: Hel Blade / Disarm: Heavy",
-             "Stoppable (Intercept) / Resonating Aegis"
+             "WEAPON - Hel Blade",
+             "DISARM - Heavy Attack",
+             "DISARMED - Heavy Attack",
+             "Stoppable (Intercept) - 1",
+             "Resonating Aegis (Special Attacks) - 1"
             ],
             "primaryChamp": "Hulkling",
             "backupChamp": "Karolina Dean, Serpent, Medusa"
@@ -22848,8 +23076,10 @@
             "fightNumber": 1,
             "defender": "Winter Soldier",
             "pathNodes": [
-             "Weapon: Micro-Stinger / Disarm: Dodge SP",
-             "Escalating Prowess / Prowess Makes Perfect"
+             "WEAPON - Micro-Stinger",
+             "DISARM - Dodge Specials",
+             "Escalating Prowess (Buff) - 3",
+             "Prowess Makes Perfect (Buff) - 3"
             ],
             "primaryChamp": "Storm",
             "backupChamp": "Cyclops (Blue Team), Onslaught, Bishop"
@@ -22858,8 +23088,10 @@
             "fightNumber": 2,
             "defender": "Kushala",
             "pathNodes": [
-             "Weapon: Micro-Stinger / Disarm: Dodge SP",
-             "Escalating Prowess / Prowess Makes Perfect"
+             "WEAPON - Micro-Stinger",
+             "DISARM - Dodge Specials",
+             "Escalating Prowess (Buff) - 3",
+             "Prowess Makes Perfect (Buff) - 3"
             ],
             "primaryChamp": "Scorpion",
             "backupChamp": "Spider-Woman (Jessica Drew), Spider-Ham, Human Torch"
@@ -22868,8 +23100,10 @@
             "fightNumber": 3,
             "defender": "Blade",
             "pathNodes": [
-             "Weapon: Micro-Stinger / Disarm: Dodge SP",
-             "Escalating Prowess / Prowess Makes Perfect"
+             "WEAPON - Micro-Stinger",
+             "DISARM - Dodge Specials",
+             "Escalating Prowess (Buff) - 3",
+             "Prowess Makes Perfect (Buff) - 3"
             ],
             "primaryChamp": "Cyclops (Blue Team)",
             "backupChamp": "Storm, Onslaught, Apocalypse"
@@ -22878,8 +23112,10 @@
             "fightNumber": 4,
             "defender": "Mangog",
             "pathNodes": [
-             "Weapon: Micro-Stinger / Disarm: Dodge SP",
-             "Escalating Prowess / Prowess Makes Perfect"
+             "WEAPON - Micro-Stinger",
+             "DISARM - Dodge Specials",
+             "Escalating Prowess (Buff) - 3",
+             "Prowess Makes Perfect (Buff) - 3"
             ],
             "primaryChamp": "Spider-Woman (Jessica Drew)",
             "backupChamp": "Scorpion, Spider-Ham, Hulk"
@@ -22888,8 +23124,10 @@
             "fightNumber": 5,
             "defender": "Kate Bishop",
             "pathNodes": [
-             "Weapon: Micro-Stinger / Disarm: Dodge SP",
-             "Escalating Prowess / Prowess Makes Perfect"
+             "WEAPON - Micro-Stinger",
+             "DISARM - Dodge Specials",
+             "Escalating Prowess (Buff) - 3",
+             "Prowess Makes Perfect (Buff) - 3"
             ],
             "primaryChamp": "Storm",
             "backupChamp": "Onslaught, Cyclops (Blue Team), Bishop"
@@ -22898,8 +23136,10 @@
             "fightNumber": 6,
             "defender": "Werewolf by Night",
             "pathNodes": [
-             "Weapon: Micro-Stinger / Disarm: Dodge SP",
-             "Escalating Prowess / Prowess Makes Perfect"
+             "WEAPON - Micro-Stinger",
+             "DISARM - Dodge Specials",
+             "Escalating Prowess (Buff) - 3",
+             "Prowess Makes Perfect (Buff) - 3"
             ],
             "primaryChamp": "Captain America (Infinity War)",
             "backupChamp": "Scorpion, Spider-Woman (Jessica Drew), Spider-Ham"
@@ -22915,8 +23155,10 @@
             "fightNumber": 1,
             "defender": "Colossus",
             "pathNodes": [
-             "Weapon: Infernal Contract / Disarm: Well-Timed Block",
-             "Combat Deja Vu / Empyreal Defiance"
+             "WEAPON - Infernal Contract",
+             "DISARM - Well-Timed Block",
+             "Combat Déjà vu (Prowess Buff)",
+             "Empyreal Defiance"
             ],
             "primaryChamp": "Spider-Man (Stark Enhanced)",
             "backupChamp": "Bastion, Nimrod, Red Skull"
@@ -22925,8 +23167,10 @@
             "fightNumber": 2,
             "defender": "Vox",
             "pathNodes": [
-             "Weapon: Infernal Contract / Disarm: Well-Timed Block",
-             "Combat Deja Vu / Empyreal Defiance"
+             "WEAPON - Infernal Contract",
+             "DISARM - Well-Timed Block",
+             "Combat Déjà vu (Prowess Buff)",
+             "Empyreal Defiance"
             ],
             "primaryChamp": "Doctor Strange",
             "backupChamp": "Spider-Man (Pavitr), Kushala, America Chavez"
@@ -22935,8 +23179,10 @@
             "fightNumber": 3,
             "defender": "Storm",
             "pathNodes": [
-             "Weapon: Infernal Contract / Disarm: Well-Timed Block",
-             "Combat Deja Vu / Empyreal Defiance"
+             "WEAPON - Infernal Contract",
+             "DISARM - Well-Timed Block",
+             "Combat Déjà vu (Prowess Buff)",
+             "Empyreal Defiance"
             ],
             "primaryChamp": "Bastion",
             "backupChamp": "Spider-Man (Stark Enhanced), Red Skull, Nimrod"
@@ -22945,8 +23191,10 @@
             "fightNumber": 4,
             "defender": "Venom",
             "pathNodes": [
-             "Weapon: Infernal Contract / Disarm: Well-Timed Block",
-             "Combat Deja Vu / Empyreal Defiance"
+             "WEAPON - Infernal Contract",
+             "DISARM - Well-Timed Block",
+             "Combat Déjà vu (Prowess Buff)",
+             "Empyreal Defiance"
             ],
             "primaryChamp": "Spider-Man (Pavitr)",
             "backupChamp": "Kushala, Doctor Strange, Doctor Doom"
@@ -22955,8 +23203,10 @@
             "fightNumber": 5,
             "defender": "Dani Moonstar",
             "pathNodes": [
-             "Weapon: Infernal Contract / Disarm: Well-Timed Block",
-             "Combat Deja Vu / Empyreal Defiance"
+             "WEAPON - Infernal Contract",
+             "DISARM - Well-Timed Block",
+             "Combat Déjà vu (Prowess Buff)",
+             "Empyreal Defiance"
             ],
             "primaryChamp": "Bastion",
             "backupChamp": "Red Skull, Spider-Man (Stark Enhanced), Warlock"
@@ -22965,8 +23215,10 @@
             "fightNumber": 6,
             "defender": "Sersi",
             "pathNodes": [
-             "Weapon: Infernal Contract / Disarm: Well-Timed Block",
-             "Combat Deja Vu / Empyreal Defiance"
+             "WEAPON - Infernal Contract",
+             "DISARM - Well-Timed Block",
+             "Combat Déjà vu (Prowess Buff)",
+             "Empyreal Defiance"
             ],
             "primaryChamp": "Spider-Man (Pavitr)",
             "backupChamp": "Kushala, America Chavez, Doctor Doom"
@@ -23096,8 +23348,11 @@
             "fightNumber": 1,
             "defender": "Scream",
             "pathNodes": [
-             "Scourge: Power Gain / Proliferate: Striker",
-             "Matador / Threshold: Root / Eradicate: Parry"
+             "SCOURGE - Power Gain",
+             "PROLIFERATE - Striker",
+             "Matador - 3",
+             "THRESHOLD - Root",
+             "ERADICATE - Well-Timed Block Special"
             ],
             "primaryChamp": "Kushala",
             "backupChamp": "Nico Minoru, Doctor Strange, Juggernaut"
@@ -23106,8 +23361,11 @@
             "fightNumber": 2,
             "defender": "Hulk (Ragnarok)",
             "pathNodes": [
-             "Scourge: Power Gain / Proliferate: Striker",
-             "Matador / Threshold: Root / Eradicate: Parry"
+             "SCOURGE - Power Gain",
+             "PROLIFERATE - Striker",
+             "Matador - 3",
+             "THRESHOLD - Root",
+             "ERADICATE - Well-Timed Block Special"
             ],
             "primaryChamp": "Baron Zemo",
             "backupChamp": "Okoye, Kate Bishop, Shang-Chi"
@@ -23116,8 +23374,11 @@
             "fightNumber": 3,
             "defender": "Hela",
             "pathNodes": [
-             "Scourge: Power Gain / Proliferate: Striker",
-             "Matador / Threshold: Root / Eradicate: Parry"
+             "SCOURGE - Power Gain",
+             "PROLIFERATE - Striker",
+             "Matador - 3",
+             "THRESHOLD - Root",
+             "ERADICATE - Well-Timed Block Special"
             ],
             "primaryChamp": "Doctor Strange",
             "backupChamp": "Kushala, Nico Minoru, America Chavez"
@@ -23126,8 +23387,11 @@
             "fightNumber": 4,
             "defender": "Spider-Man (Miles Morales)",
             "pathNodes": [
-             "Scourge: Power Gain / Proliferate: Striker",
-             "Matador / Threshold: Root / Eradicate: Parry"
+             "SCOURGE - Power Gain",
+             "PROLIFERATE - Striker",
+             "Matador - 3",
+             "THRESHOLD - Root",
+             "ERADICATE - Well-Timed Block Special"
             ],
             "primaryChamp": "Okoye",
             "backupChamp": "Nick Fury, Kate Bishop, Chee'ilth"
@@ -23136,8 +23400,11 @@
             "fightNumber": 5,
             "defender": "Proxima Midnight",
             "pathNodes": [
-             "Scourge: Power Gain / Proliferate: Striker",
-             "Matador / Threshold: Root / Eradicate: Parry"
+             "SCOURGE - Power Gain",
+             "PROLIFERATE - Striker",
+             "Matador - 3",
+             "THRESHOLD - Root",
+             "ERADICATE - Well-Timed Block Special"
             ],
             "primaryChamp": "Nico Minoru",
             "backupChamp": "Kushala, Doctor Strange, Juggernaut"
@@ -23146,8 +23413,11 @@
             "fightNumber": 6,
             "defender": "Quicksilver",
             "pathNodes": [
-             "Scourge: Power Gain / Proliferate: Striker",
-             "Matador / Threshold: Root / Eradicate: Parry"
+             "SCOURGE - Power Gain",
+             "PROLIFERATE - Striker",
+             "Matador - 3",
+             "THRESHOLD - Root",
+             "ERADICATE - Well-Timed Block Special"
             ],
             "primaryChamp": "Okoye",
             "backupChamp": "Kate Bishop, Nick Fury, Silver Sable"
@@ -23163,8 +23433,10 @@
             "fightNumber": 1,
             "defender": "Doctor Voodoo",
             "pathNodes": [
-             "Scourge: Regeneration / Proliferate: Dodge",
-             "Root or Rooted / Shed Skin"
+             "SCOURGE - Regeneration (Buff)",
+             "PROLIFERATE - Dodge",
+             "Root or Rooted",
+             "Shed Skin - 1"
             ],
             "primaryChamp": "The Leader",
             "backupChamp": "Anti-Venom, Void, Captain America (Infinity War)"
@@ -23173,8 +23445,10 @@
             "fightNumber": 2,
             "defender": "Sauron",
             "pathNodes": [
-             "Scourge: Regeneration / Proliferate: Dodge",
-             "Root or Rooted / Shed Skin"
+             "SCOURGE - Regeneration (Buff)",
+             "PROLIFERATE - Dodge",
+             "Root or Rooted",
+             "Shed Skin - 1"
             ],
             "primaryChamp": "Ironheart",
             "backupChamp": "Warlock, Red Skull, Bastion"
@@ -23183,8 +23457,10 @@
             "fightNumber": 3,
             "defender": "Mojo",
             "pathNodes": [
-             "Scourge: Regeneration / Proliferate: Dodge",
-             "Root or Rooted / Shed Skin"
+             "SCOURGE - Regeneration (Buff)",
+             "PROLIFERATE - Dodge",
+             "Root or Rooted",
+             "Shed Skin - 1"
             ],
             "primaryChamp": "Anti-Venom",
             "backupChamp": "The Leader, Void, Scorpion"
@@ -23193,8 +23469,10 @@
             "fightNumber": 4,
             "defender": "Sabretooth",
             "pathNodes": [
-             "Scourge: Regeneration / Proliferate: Dodge",
-             "Root or Rooted / Shed Skin"
+             "SCOURGE - Regeneration (Buff)",
+             "PROLIFERATE - Dodge",
+             "Root or Rooted",
+             "Shed Skin - 1"
             ],
             "primaryChamp": "Warlock",
             "backupChamp": "Ironheart, Bastion, Red Skull"
@@ -23203,8 +23481,10 @@
             "fightNumber": 5,
             "defender": "Wiccan",
             "pathNodes": [
-             "Scourge: Regeneration / Proliferate: Dodge",
-             "Root or Rooted / Shed Skin"
+             "SCOURGE - Regeneration (Buff)",
+             "PROLIFERATE - Dodge",
+             "Root or Rooted",
+             "Shed Skin - 1"
             ],
             "primaryChamp": "Void",
             "backupChamp": "The Leader, Anti-Venom, Human Torch"
@@ -23213,8 +23493,10 @@
             "fightNumber": 6,
             "defender": "Bishop",
             "pathNodes": [
-             "Scourge: Regeneration / Proliferate: Dodge",
-             "Root or Rooted / Shed Skin"
+             "SCOURGE - Regeneration (Buff)",
+             "PROLIFERATE - Dodge",
+             "Root or Rooted",
+             "Shed Skin - 1"
             ],
             "primaryChamp": "Ironheart",
             "backupChamp": "Warlock, Red Skull, Nimrod"
@@ -23455,9 +23737,10 @@
             "defender": "Scarlet Witch",
             "classes": "Mystic",
             "pathNodes": [
-             "Brace for Impact",
-             "Buff Nullify into Power Gain (7 Nullifies = 1 Bar of Power)",
-             "Enhanced Parry (small Power Gain on Parry)"
+             "Brace For Impact (Punish Special) - 1",
+             "Nullify Thy Strengths - 1",
+             "Nullify Countdown - 1",
+             "Enhanced Parry (Power Gain) - 2"
             ],
             "primaryChamp": "America Chavez",
             "backupChamp": "Patriot",
@@ -23473,10 +23756,11 @@
             "defender": "Hulk (Ragnarok)",
             "classes": "Science",
             "pathNodes": [
-             "Boxed In",
-             "Periodic Unstoppable (Stun Immune while Unstoppable)",
-             "Special-Punish Grit (6s Grit Passive after punishing Specials)",
-             "Matador"
+             "Boxed In - 2",
+             "Buff Toggle (Unstoppable) 2",
+             "Pressing Matters",
+             "Stoppable (Punish Special) - 1",
+             "Matador - 3"
             ],
             "primaryChamp": "Valkyrie",
             "backupChamp": "The Serpent",
@@ -23492,10 +23776,10 @@
             "defender": "Hulkbuster",
             "classes": "Tech",
             "pathNodes": [
-             "Alternating Root and Reverse Controls on Specials",
-             "Made of Rubber (reflected damage reduced per Debuff on Hulkbuster)",
+             "I Reveal My Trap Card! (Special Attacks)",
+             "Made of Rubber - 2",
              "Stun Shield (first Parry removes charge, second Parry stuns)",
-             "Guaranteed Critical Hits while Attacker is Shocked"
+             "Shockingly Brilliant"
             ],
             "primaryChamp": "Joe Fixit",
             "backupChamp": "Abomination (Immortal)",
@@ -23676,7 +23960,7 @@
             "defender": "Black Widow (Scytalis)",
             "classes": "Skill",
             "pathNodes": [
-             "Unshackled Node: Reversal triggered when bypassing Scytalis's Evade"
+             "Scytalis Unshackled"
             ],
             "primaryChamp": "Dust",
             "backupChamp": "Bishop",
@@ -23870,10 +24154,10 @@
             "defender": "Superior Iron Man",
             "classes": "Cosmic",
             "pathNodes": [
-             "Permanent Fumble (cannot Dex Special Attacks)",
-             "Breach during Specials (must Well-Timed Block/Parry Specials)",
-             "Matador (half a Bar of Power when defender throws a Special)",
-             "Distance Power Gain (defender gains Power Gain Buff when Attacker is far away)"
+             "Face Me, Coward!",
+             "See The Light",
+             "Matador - 2",
+             "Powerful From Afar"
             ],
             "primaryChamp": "Iron Man",
             "backupChamp": "Ironheart",
@@ -23889,8 +24173,8 @@
             "defender": "Black Widow (Deadly Origin)",
             "classes": "Skill",
             "pathNodes": [
-             "Special 2 Boost (+50% SP2 damage, -50% other Special damage)",
-             "Post-Special Root Timer (6s timer after defender Specials; inflicts 4s Root unless knocked down first)"
+             "Specialist - 2",
+             "Hostile Takedown (Root) - 1"
             ],
             "primaryChamp": "Photon",
             "backupChamp": "Black Panther",
@@ -23906,12 +24190,12 @@
             "defender": "Captain America (Sam Wilson)",
             "classes": "Tech",
             "pathNodes": [
-             "Natural Armor",
-             "Extended Armor Breaks (+25% potency, +100% duration)",
-             "Special Burst Lock Down",
-             "Limited Opening",
-             "Proximity Falter (close = Attacker Falter; far = Defender Falter)",
-             "Periodic Power Gain (every 15s)"
+             "Natural Armor - 2",
+             "Extended Armor Breaks (Attacker) - 3",
+             "Special Burst Lock Down (Attacker) - 2",
+             "Limited Opening (Stun) - 2",
+             "Diversion - 1",
+             "Avarice"
             ],
             "primaryChamp": "Scream",
             "notes": "Bring a Cosmic #Offensive: Burst champion with Armor Break to strip his Armor Ups and disable his Special Auto-Block. Manage spacing around the Proximity Falter mechanic and watch for his 15s Power Gain."
@@ -24074,7 +24358,7 @@
             "defender": "Hulk (Bahamet)",
             "classes": "Science",
             "pathNodes": [
-             "Unshackled Node: Reaching SP3 starts a cooldown; failing to throw a Special drains all Power and then regenerates it back"
+             "Bahamet Unshackled"
             ],
             "primaryChamp": "Kingpin",
             "backupChamp": "Shang-Chi",
