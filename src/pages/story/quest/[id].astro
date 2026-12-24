@@ -94,6 +94,7 @@ const pathNodes = [...new Set(quest.pathGuide?.paths.flatMap((p) => p.fights.fla
             <p class="mt-2 text-xs text-zinc-500">Node effects from <a class="underline text-blue-400" href="https://marvel-contestofchampions.fandom.com/wiki/Node" target="_blank" rel="noopener">the MCOC wiki</a> and the quest map data.</p>
           </details>
         )}
+        {quest.pathGuide.tipsEstimated && <p class="text-xs text-zinc-500">Some fight tips here are estimates from the node effects and each defender’s counter notes. They have not been tested in game.</p>}
         {quest.pathGuide.paths.map((p) => (
           <div class="space-y-2">
             <p class="text-sm font-semibold text-zinc-200">{p.name}</p>
