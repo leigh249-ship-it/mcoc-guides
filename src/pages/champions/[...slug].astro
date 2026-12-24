@@ -264,6 +264,9 @@ const categoryColors: Record<Backlink['category'], string> = {
       </section>
     )}
 
+    {champ.synergySourceUrl && (
+      <p class="text-xs text-zinc-500">Synergies: <a href={champ.synergySourceUrl} class="underline hover:text-zinc-300" rel="noopener">Kabam Champion Spotlight</a></p>
+    )}
     {champ.sourceUrl && (
       <p class="text-xs text-zinc-500">Source: <a href={champ.sourceUrl} class="underline hover:text-zinc-300" rel="noopener">{champ.sourceUrl.includes('playcontestofchampions.com') ? 'Kabam Champion Spotlight' : 'MCOC Wiki'}</a></p>
     )}
