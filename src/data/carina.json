@@ -479,7 +479,7 @@
         "hazards": "Crossbones boss starts you Poisoned and regains health with Arc Overload."
       },
       "pathGuide": {
-        "pathName": "Act 6.1.5 — Left Easy Path (Removes Bane Node from Crossbones)",
+        "pathName": "Act 6.1.5: the Superior Iron Man path to Crossbones",
         "recommendedTeam": "5-Star Rogue (MVP), Wolverine, Storm, Gambit, Jubilee (pick any 5 of the 8 eligible 90s X-Men)",
         "globalNotes": "Power Struggle applies to the whole quest: you gain Power only when the defender fills a bar. Crossbones is the boss; he Poisons you from the start and heals every 20 seconds.",
         "pathFights": [
@@ -537,7 +537,7 @@
             "defender": "Crossbones",
             "primaryChamp": "5-Star Rogue",
             "backupChamp": "Wolverine / Storm",
-            "notes": "Power Struggle: you gain Power only when the defender fills a bar. You are Poisoned from the start: 60 seconds on the clock without immunity. Every 20 seconds they gain Armor Up and a big Regeneration. Their hits can Stun you. Nullify or Stagger his Furies; Incinerate immunity stops his SP2 damage over time. Matchup: Post-nerf Crossbones has Poison (not Biohazard) + Vigor. Rogue shrinks Poison duration by 70% and heals with SP1; burst hard between Vigor procs (or bring Storm/Gambit for high burst damage)."
+            "notes": "Power Struggle: you gain Power only when the defender fills a bar. You are Poisoned from the start: 60 seconds on the clock without immunity. Every 20 seconds they gain Armor Up and a big Regeneration. Their hits can Stun you. Nullify or Stagger his Furies; Incinerate immunity stops his SP2 damage over time. Matchup: Rogue shrinks the Poison's duration by 70% and heals with SP1; hit hardest between Arc Overload heals, or bring Storm/Gambit for burst."
           }
         ],
         "mapId": "6-1-5"
@@ -729,7 +729,7 @@
             "defender": "Hulk (Ragnarok)",
             "primaryChamp": "6-Star Ms. Marvel (Kamala Khan)",
             "backupChamp": null,
-            "notes": "They Purify and are Debuff immune while dashing. Champions that shrug off Debuffs (Agent Venom, Purify) beat his Enervate and both Stuns, and he has no built-in protection from Bleed or Incinerate. Hyperion's Power Gain and Cosmic Charges hurt him because his damage is all Physical. Be careful throwing Specials into Black Panther (Civil War), since his Stuns are risky against him. He does well against Magik (Heal Block and Face Me), Mephisto (his Incinerate aura keeps Face Me up) and Mordo (an Unstoppable SMASH Heavy punches through Block)."
+            "notes": "They Purify and are Debuff immune while dashing. Champions that shrug off Debuffs (Agent Venom, Purify) beat his Enervate and both Stuns, and he has no built-in protection from Bleed or Incinerate. Hyperion's Power Gain and Cosmic Charges hurt him because his damage is all Physical."
           },
           {
             "fightNumber": 8,
@@ -1646,7 +1646,7 @@
         "teams": "5-Star King Groot (MVP path carry), Ultron (double immune), Wolverine (Regen), Joe Fixit, Squirrel Girl (boss only)",
         "alternateTeamGuide": "5-Star Ultron (MVP — double immune + Bleeds for Medusa), King Groot, Luke Cage, Red Hulk, Wolverine",
         "strategy": "Viable with sustain path carries. King Groot shrugs Bleed/Poison with Fury stacks and heals massively via SP3 (zero Recoil) to clear Biohazard; Ultron is double-immune; keep Squirrel Girl healthy for Medusa and favor heavy/SP3 bleeds over SP1/SP2 spam.",
-        "masteryTweaks": "Ultron is the #1 Suicides swap here: double-immune AND applies Bleeds on crits to clear Act 6.3.1 Medusa's Do You Bleed node without special spam. Pair with Luke Cage (Bleed immune) or King Groot (Poison immune + Regen) for the path.",
+        "masteryTweaks": "Ultron is the #1 Suicides swap here: double-immune AND applies Bleeds on crits to clear Medusa's Bloody Mess node without special spam. Pair with Luke Cage (Bleed immune) or King Groot (sheds Debuffs with Fury and regenerates) for the path.",
         "hazards": "Medusa's Bloody Mess node; Squirrel Girl loses health quickly to Recoil and Poison."
       },
       "pathGuide": {
@@ -1877,7 +1877,7 @@
         "hazards": "Grandmaster Phase 3 reverses your controls, and Phase 4 needs your Special 3."
       },
       "pathGuide": {
-        "pathName": "Act 6.4.6 — Masochism Path (Activates +50% Wounded Attack vs. Grandmaster)",
+        "pathName": "Act 6.4.6: the Psylocke path to The Grandmaster",
         "recommendedTeam": "6-Star (and/or 5-Star) Hulk (Ragnarok — MVP), Thor (Ragnarok), Korg",
         "globalNotes": "Hulk (Ragnarok) can carry most of the path. The Grandmaster only takes damage from hits, is capped at 5% of his health per hit, and needs a Special 3 to finish.",
         "pathFights": [
@@ -1893,7 +1893,7 @@
             "defender": "Doctor Octopus",
             "primaryChamp": "Hulk (Ragnarok)",
             "backupChamp": "Korg / Thor (Ragnarok)",
-            "notes": "Play around Masochism (trigger Parry heal cooldown, then combo); bait SP1. Block Proficiency is his weak point; pressure him before Chemistry Research builds it up."
+            "notes": "Bait Special 1. Block Proficiency is his weak point; pressure him before Chemistry Research builds it up."
           },
           {
             "fightNumber": 3,
@@ -1942,7 +1942,7 @@
             "defender": "Warlock",
             "primaryChamp": "Hulk (Ragnarok)",
             "backupChamp": "Thor (Ragnarok)",
-            "notes": "Avoid triggering Regen under Infection; bait SP1 cleanly. Bleed, Poison, Coldsnap and Frostbite do nothing to him. Opponents with several unique Buffs shorten the Infection by 6 seconds each, and Special Attacks against him cannot crit while his Armor Up is up."
+            "notes": "Dodge the first hit of his Specials, which removes all your Power. Keep hitting so his Armor Up does not stack, and stay under 2 Fury Buffs or he gains Power and hits harder. He Purifies a Debuff and heals (7-second cooldown), and can give you extra Virus charges. Bleed, Poison, Coldsnap and Frostbite do nothing to him. Opponents with several unique Buffs shorten the Infection by 6 seconds each, and Special Attacks against him cannot crit while his Armor Up is up."
           },
           {
             "fightNumber": 10,
@@ -1956,7 +1956,7 @@
             "defender": "Grandmaster",
             "primaryChamp": "Hulk (Ragnarok) / Thor (Ragnarok)",
             "backupChamp": "Korg",
-            "notes": "Phase 1 (100-70%): he bans tactics and you gain no Power; pass his Special 1 prompts to make him Wounded. Phase 2 (69-30%): he is Stun immune; finish the five challenges for a Wounded window. Phase 3 (29-1%): answer his timed challenges; controls reverse every 42.5 seconds. Phase 4: survive 18 seconds, then finish with your Special 3."
+            "notes": "Phase 1 (100-70%): he bans tactics and you gain no Power; pass his Special 1 prompts to make him Wounded. Phase 2 (69-30%): he is Stun immune; finish the five challenges for a Wounded window. Phase 3 (29-1%): answer his timed challenges; controls reverse every 42.5 seconds. Phase 4: survive 18 seconds, then finish with your Special 3. Which Ruleset applies (Uncertainty, Liability, Technique, Inflation or Evaluation) depends on your path."
           }
         ],
         "mapId": "6-4-6"
