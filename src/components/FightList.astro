@@ -1,0 +1,71 @@
+---
+// Every fight of a Special Quest map: what each node asks of you and champions that answer it.
+import { getCollection } from 'astro:content';
+import eventMaps from '../data/eventMaps.json';
+import releaseYears from '../data/releaseYears.json';
+import { buildRecommended } from '../data/recommended';
+import { sameDefender } from '../data/mapMatch';
+import { nodeAnswer, fightNeeds, pickChampions, gatePool, type Champ } from '../data/fightPicks';
+
+interface Props { id: string; globalNodes?: string[]; gates?: string[]; restrictions?: string; classPairs?: boolean }
+const { id, globalNodes = [], gates = [], restrictions = '', classPairs = false } = Astro.props;
+type Fight = { d: string; n: string[]; boss?: boolean };
+const map = (eventMaps.quests as unknown as Record<string, { global: string[]; fights: Fight[]; routes: number[][] }>)[id];
+
+const collection = await getCollection('champions');
+const champs: Champ[] = collection.map((c) => ({ ...(c.data as unknown as Omit<Champ, 'id'>), id: c.id.replace(/\.json$/, '') }));
+const used = buildRecommended(champs.map((c) => ({ id: c.id, name: c.name })));
+const popularity = (cid: string) => used.get(cid)?.length ?? 0;
+// Only released champions; Recruits (2-star only) have no release year here and are left out.
+const years = releaseYears as Record<string, number>;
+const released = champs.filter((c) => years[c.name]);
+const pool = restrictions.includes('Deathless') ? released.filter((c) => c.tags.includes('#Deathless')) : released;
+const gateFor = new Map(gates.map((g) => [g.slice(0, g.indexOf(': ')), g.slice(g.indexOf(': ') + 2)]));
+const PAIRS = [['Science', 'Tech'], ['Cosmic', 'Skill'], ['Mutant', 'Mystic']];
+
+const view = (map?.fights ?? []).map((f) => {
+  const defender = champs.find((c) => sameDefender(f.d, c.name));
+  const needs = fightNeeds([...globalNodes, ...map.global, ...f.n], defender);
+  const gate = gateFor.get(f.d);
+  const gated = gate ? gatePool(pool, gate, years) : null;
+  let lines: { label: string; picks: ReturnType<typeof pickChampions> }[];
+  if (gate) lines = gated ? [{ label: `Picks with ${gate}`, picks: pickChampions(gated, needs, defender, popularity, 5, false) }] : [];
+  else if (classPairs) lines = PAIRS.map((pair) => ({ label: pair.join(' or '), picks: pickChampions(pool.filter((c) => pair.includes(c.class)), needs, defender, popularity, 3, false) }));
+  else lines = [{ label: 'Picks', picks: pickChampions(pool, needs, defender, popularity) }];
+  return { ...f, defender, lines: lines.filter((l) => l.picks.length) };
+});
+
+// Group by route; a fight shared between routes is written out once.
+const shown = new Set<number>();
+const routes = (map?.routes ?? []).filter((r) => r.length > 1);
+const groups = routes.map((r, i) => {
+  const fresh = r.filter((x) => !shown.has(x));
+  fresh.forEach((x) => shown.add(x));
+  return { title: routes.length > 1 ? `Route ${i + 1}` : '', shared: r.filter((x) => !fresh.includes(x)), fresh };
+});
+const rest = (map?.fights ?? []).map((_, i) => i).filter((i) => !shown.has(i));
+if (rest.length) groups.push({ title: routes.length ? 'Other fights' : '', shared: [], fresh: rest });
+---
+{map && (
+  <details class="text-sm" data-pagefind-ignore>
+    <summary class="cursor-pointer font-semibold text-zinc-200">Fight by fight: node answers and picks ({map.fights.length})</summary>
+    <p class="mt-2 text-xs text-zinc-500">Picks are matched from the immunities and abilities on each champion page, with class advantage and use in other guides here as tie-breaks. They have not been tested in these fights, and some abilities only work under certain conditions, so read the champion page.</p>
+    {groups.filter((g) => g.fresh.length || g.shared.length).map((g) => (
+      <div class="mt-3 space-y-2">
+        {g.title && <h3 class="font-semibold text-zinc-200">{g.title}</h3>}
+        {g.shared.length > 0 && <p class="text-zinc-500">Also on this route, written out above: {g.shared.map((x) => view[x].d).join(', ')}</p>}
+        <ol class="space-y-2">
+          {g.fresh.map((x) => (
+            <li class="border-l-2 border-zinc-800 pl-3">
+              <p class="font-semibold text-zinc-100">{view[x].defender ? <a class="hover:text-emerald-300 hover:underline" href={`/champions/${view[x].defender!.id}`}>{view[x].d}</a> : view[x].d}{view[x].boss ? ' (boss)' : ''}{view[x].defender && <span class="font-normal text-zinc-500"> · {view[x].defender!.class}</span>}</p>
+              {view[x].n.length > 0 && <ul class="text-zinc-400">{view[x].n.map((n) => <li><span class="text-zinc-300">{n}:</span> {nodeAnswer(n)?.[0]}</li>)}</ul>}
+              {view[x].lines.map((l) => (
+                <p class="text-zinc-300"><span class="text-zinc-500">{l.label}:</span> {l.picks.map((p, i) => <>{i > 0 && ' · '}<a class="text-emerald-300 hover:underline" href={`/champions/${p.id}`}>{p.name}</a>{p.why.length > 0 && <span class="text-zinc-500"> ({p.why.join(', ')})</span>}</>)}</p>
+              ))}
+            </li>
+          ))}
+        </ol>
+      </div>
+    ))}
+  </details>
+)}

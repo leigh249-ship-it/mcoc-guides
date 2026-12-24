@@ -1,0 +1,2687 @@
+{
+ "...You Get The Horns!": [
+  "Intercepts feed it Furies; the fifth hands them to you as a 200% Fury, so finish the set then burst."
+ ],
+ "Ability Power Rate Alteration Immune": [
+  "Petrify will not slow their Power; use drain, burn or lock instead.",
+  [
+   "pc"
+  ]
+ ],
+ "Achilles Heel": [
+  "Damage with Specials, Heavies and Unblockables."
+ ],
+ "Active Regeneration": [
+  "Heal Block does nothing. Out-damage it, or lower Regeneration Rate and use non-hit damage.",
+  [
+   "dot"
+  ]
+ ],
+ "Acts Of Peace": [
+  "Dodge back after Special 2 to strip Energizes and heal; dash in only when you need Hostility."
+ ],
+ "Adamant Axiom": [
+  "Ability Accuracy reduction will not touch any node here; answer them by play."
+ ],
+ "Adaptive Override": [
+  "Know which damage type you are on; a Heavy knockdown swaps it."
+ ],
+ "Adaptive Power Shield": [
+  "Play for Specials; higher bars hit much harder."
+ ],
+ "Adrenochrome": [
+  "Stack Debuffs before their Special so the Fury is short and burns them.",
+  [
+   "dot",
+   "nd"
+  ]
+ ],
+ "Against the Ropes": [
+  "Keep them off their wall, or attack without contact.",
+  [
+   "nc"
+  ]
+ ],
+ "Aggression (Armor Up)": [
+  "Stay on them, or Armor Break the stacks.",
+  [
+   "ab"
+  ]
+ ],
+ "Aggression (Fury)": [
+  "Stay on them, or Nullify.",
+  [
+   "nu"
+  ]
+ ],
+ "Aggression (Precision)": [
+  "Do not give them a long gap; keep hitting."
+ ],
+ "Aggression (Prowess)": [
+  "Do not give them a long gap before their Special."
+ ],
+ "Aggression (Regeneration)": [
+  "Keep hitting, or Heal Block.",
+  [
+   "hb"
+  ]
+ ],
+ "Agile Reversal": [
+  "Throw a Special before any hit type runs out."
+ ],
+ "All Natural": [
+  "No Buffs for you and no Debuffs on them: bring raw, buff-free damage.",
+  [
+   "raw"
+  ]
+ ],
+ "Always Forward": [
+  "No healing past their starting Health; chip and regeneration stalling lose nothing extra."
+ ],
+ "Always Going Backwards": [
+  "Dodge back at least every 6 seconds."
+ ],
+ "Apex Predators": [
+  "Every 30 seconds all Buffs go; hold fewer than them or be ready for their Unblockable."
+ ],
+ "Arc Overload": [
+  "Heal Block and Armor Break the 6 second Buff windows, or Nullify them.",
+  [
+   "hb",
+   "ab",
+   "nu"
+  ]
+ ],
+ "Arcane Zeal": [
+  "Mystic: Nullify to make the Furies permanent.",
+  [
+   "nu"
+  ]
+ ],
+ "Armored Assault": [
+  "Armor Break removes both the bonus and the Unblockable.",
+  [
+   "ab"
+  ]
+ ],
+ "Arms Race": [
+  "Keep their Power low; spend yours when theirs is under a bar.",
+  [
+   "pc"
+  ]
+ ],
+ "Arrogance": [
+  "Take an occasional block or hit to shed Falter."
+ ],
+ "Arrow To The Knee": [
+  "Interrupt their Heavy to take the Cruelties."
+ ],
+ "Aspect of Evolution": [
+  "Stop bars filling: drain, burn or lock.",
+  [
+   "pc"
+  ]
+ ],
+ "Assault Battery": [
+  "Knock them down with a Special to cash the battery; never get knocked down yourself."
+ ],
+ "Back Against Their Wall - Fury (Attacker)": [
+  "Fight near their wall for up to ten Furies."
+ ],
+ "Back Against Your Wall - Protection (Defender)": [
+  "Keep them away from your wall or they gain Protection."
+ ],
+ "Backblast": [
+  "Keep single Crits under 5% of their Health and avoid repeated guaranteed Crits, or be Incinerate immune.",
+  [
+   "ii"
+  ]
+ ],
+ "Backboard Brawler": [
+  "Do not pin them in the corner for long."
+ ],
+ "Backhanded Compliment": [
+  "Heavy to Taunt and slow their Power."
+ ],
+ "Bait and Switch": [
+  "Expect your Buffs to be stripped more the longer you go without a proc.",
+  [
+   "raw"
+  ]
+ ],
+ "Bane": [
+  "Land the first hit and keep trading the Curse back quickly."
+ ],
+ "Be Like Water": [
+  "Avoid non-damaging Debuffs, or dex the Unblockable.",
+  [
+   "dot"
+  ]
+ ],
+ "Beast of Burden": [
+  "Lead with the Debuff that matters; each one on them shortens the next."
+ ],
+ "Beat The Buzzer": [
+  "Spend every bar within 8 seconds of filling it."
+ ],
+ "Biohazard": [
+  "Bring Bleed and Poison immunity.",
+  [
+   "bi",
+   "pi"
+  ]
+ ],
+ "Biotic Adoption: Spikes": [
+  "Incinerate turns it off; otherwise avoid Rupture."
+ ],
+ "Biotic Adoption: Venom": [
+  "Shock turns it off; or bring Poison immunity.",
+  [
+   "pi",
+   "si"
+  ]
+ ],
+ "Bleed Vulnerability": [
+  "Bleed them for triple damage.",
+  [
+   "bleed"
+  ]
+ ],
+ "Blood in the Water": [
+  "Purify or be immune to their Debuffs.",
+  [
+   "pu"
+  ]
+ ],
+ "Bob and Weave": [
+  "Intercept or dex every 10 seconds to stop the guaranteed Crits."
+ ],
+ "Bolster - Energy": [
+  "Use physical damage over time.",
+  [
+   "bleed"
+  ]
+ ],
+ "Boost Buff (Armor Up)": [
+  "Armor Break; do not fish for Crits into the Armor Ups.",
+  [
+   "ab"
+  ]
+ ],
+ "Boost Buff (Unstoppable)": [
+  "Slow, or wait it out.",
+  [
+   "sl"
+  ]
+ ],
+ "Boxed In": [
+  "Short arena: intercept and dex timing is tighter."
+ ],
+ "Brace For Impact (Interrupt Heavy)": [
+  "Interrupt a Heavy to switch it off."
+ ],
+ "Break the Ice": [
+  "Dodge instead of blocking, and intercept to send Frostbite back; Coldsnap/Frostbite immunity helps.",
+  [
+   "ci"
+  ]
+ ],
+ "Breakneck Speed": [
+  "Knock them down with a Special to hand the Whiplash back."
+ ],
+ "Brutal Refresher": [
+  "Avoid knocking them down when their Power matters."
+ ],
+ "Brute Force": [
+  "Land a hit at least every 6 seconds."
+ ],
+ "Bubble Shield": [
+  "Dodge rather than block."
+ ],
+ "Buff Synthesis - Armor Up/Precision": [
+  "Precision while holding Armor Up gives True Strike."
+ ],
+ "Buff Synthesis - Cruelty/Precision": [
+  "Precision while holding Cruelty lets you block Unblockables."
+ ],
+ "Buff Synthesis - Fury/Precision": [
+  "Precision while holding a Fury gives Prowess."
+ ],
+ "Buff Toggle (Unblockable)": [
+  "Dodge through the 2 second window every 10 seconds."
+ ],
+ "Buff Toggle (Unstoppable)": [
+  "Slow, or back off for 4 seconds in every 12.",
+  [
+   "sl"
+  ]
+ ],
+ "Buffed Up": [
+  "You need three Buffs up to damage them.",
+  [
+   "buffs"
+  ]
+ ],
+ "Buffet": [
+  "Your Buffs feed their healing; use a low-Buff attacker or Heal Block.",
+  [
+   "raw",
+   "hb"
+  ]
+ ],
+ "Buffet Over Time": [
+  "Your Buffs feed their healing; use a low-Buff attacker or Heal Block.",
+  [
+   "raw",
+   "hb"
+  ]
+ ],
+ "Bullet Time": [
+  "Do not rely on Stun; dex their Basics to cash the Evade charges."
+ ],
+ "Burnout": [
+  "Do not dex their Specials (block them) to avoid extra charges."
+ ],
+ "Bust a Groove": [
+  "Watch the 15 second swap: hold Basics or Specials accordingly, or use True Strike or True Accuracy.",
+  [
+   "ts"
+  ]
+ ],
+ "CQC Expert": [
+  "Well-Timed Block each contact hit of their Specials."
+ ],
+ "Calcify": [
+  "Purify or be ready for low Power and healing; keep their bars low.",
+  [
+   "pu",
+   "pc"
+  ]
+ ],
+ "Caltrops": [
+  "Avoid dodging back, or be Bleed immune.",
+  [
+   "bi"
+  ]
+ ],
+ "Can't Stop Won't Stop": [
+  "Only Unstoppable attackers damage them properly.",
+  [
+   "unst"
+  ]
+ ],
+ "Cascading Failure": [
+  "Do not chain Crits inside 2 seconds, or bring a low-Crit champion."
+ ],
+ "Caustic Temper (Buff)": [
+  "Needs a Fury up, plus Poison immunity.",
+  [
+   "pi",
+   "fury"
+  ]
+ ],
+ "Cement Shoes": [
+  "Block something every so often to shed charges."
+ ],
+ "Chair Larceny": [
+  "Their Flux is larger; no special answer."
+ ],
+ "Chaos Magic": [
+  "Intercept to clear charges before they expire; no Poison or Power Drain on either side of you."
+ ],
+ "Chitinous Thorns": [
+  "Armor Break, attack without contact, or be Bleed immune.",
+  [
+   "bi",
+   "ab"
+  ]
+ ],
+ "Chum The Waters": [
+  "Every dodge Heal Blocks and weakens both sides; block or intercept instead."
+ ],
+ "Civil Warzone": [
+  "Armor Break before they Special so the Armor cannot become Fury.",
+  [
+   "ab"
+  ]
+ ],
+ "Clapback": [
+  "Apply only damage-over-time you are immune to.",
+  [
+   "bi",
+   "pi"
+  ]
+ ],
+ "Clean Slate": [
+  "Refresh Debuffs before their Special ends, or wait out the 4 seconds."
+ ],
+ "Clean Sweep": [
+  "Knock them down to clear your own Debuffs."
+ ],
+ "Cleaning Contact": [
+  "Do not hit into block while you want your Debuffs to stay; they clean yours."
+ ],
+ "Close Encounters": [
+  "Stay close."
+ ],
+ "Cold Feet": [
+  "Do not stand near a charging Heavy."
+ ],
+ "Cold Fusion": [
+  "Do not use Coldsnap or Frostbite."
+ ],
+ "Cold Shoulder": [
+  "Keep Debuffs under six before their Special, or be Coldsnap immune.",
+  [
+   "ci"
+  ]
+ ],
+ "Cold Turkey": [
+  "Do not rely on Purify."
+ ],
+ "Combat Déjà vu (Placebo)": [
+  "Alternate Light and Medium openers."
+ ],
+ "Combat Déjà vu (Unblockable)": [
+  "Alternate Light and Medium openers."
+ ],
+ "Combat Déjà vu (Weakness)": [
+  "Alternate Light and Medium openers."
+ ],
+ "Combo Bonus": [
+  "Free combo on entry; combo scalers gain."
+ ],
+ "Combo Party": [
+  "Keep your combo alive; losing it costs damage per Cruelty."
+ ],
+ "Combo Shield (Attacker)": [
+  "You start with a Combo Shield."
+ ],
+ "Combo Up": [
+  "Intercept to pause their meter."
+ ],
+ "Combo Warm-Up": [
+  "They start at 1,000 combo; expect full combo scaling at once."
+ ],
+ "Compelled Duel - Special Attacks": [
+  "Do not stand near them when they Special unless you can block it all."
+ ],
+ "Composite Construction": [
+  "Tech champions cannot have Ability Accuracy changed."
+ ],
+ "Concussive Resonance": [
+  "Do not hit into their block."
+ ],
+ "Confusing Specials": [
+  "Hold position until the reversal wears off."
+ ],
+ "Contagion": [
+  "Poison immunity.",
+  [
+   "pi"
+  ]
+ ],
+ "Coolant Leak": [
+  "Robots: be Incinerate immune or skip the Bleed risk.",
+  [
+   "ii"
+  ]
+ ],
+ "Cosmic Ascendancy": [
+  "Cosmic attackers hit hardest."
+ ],
+ "Cosmic Avalanche": [
+  "Cosmic: stack unique Buffs before Specials.",
+  [
+   "buffs"
+  ]
+ ],
+ "Cosmic Shielding": [
+  "Hold three unique Buffs or do nothing.",
+  [
+   "buffs"
+  ]
+ ],
+ "Countdown to Lockdown (Special 1)": [
+  "Count their Special 1s; after four they cannot use it."
+ ],
+ "Counterstrike": [
+  "Block or intercept rather than dexing ten times."
+ ],
+ "Crack in the Armor": [
+  "Cosmic: Damaging effects Armor Break them and build your Fury.",
+  [
+   "dot"
+  ]
+ ],
+ "Cramping": [
+  "Purify or avoid Weakness.",
+  [
+   "pu"
+  ]
+ ],
+ "Crippling Detonation": [
+  "Keep a damaging Debuff on them when they fill a bar.",
+  [
+   "dot"
+  ]
+ ],
+ "Crippling Failure": [
+  "Use guaranteed (100%) effects, not chance ones."
+ ],
+ "Crippling Strike": [
+  "Lead with a Striker for longer-lasting pressure."
+ ],
+ "Crisis of Opportunity": [
+  "Be in your own Special when the 20 seconds expire."
+ ],
+ "Crit Me Baby One More Time": [
+  "Bring a heavy Critical attacker.",
+  [
+   "cr"
+  ]
+ ],
+ "Crit Me With Your Best Shot": [
+  "Only Criticals do damage.",
+  [
+   "cr"
+  ]
+ ],
+ "Critical Eye": [
+  "Intercept to strip the Unblockable charges."
+ ],
+ "Critical Interruption": [
+  "Intercept for guaranteed Crits."
+ ],
+ "Critical Setup": [
+  "Repeat the same combo ender for a guaranteed Crit.",
+  [
+   "cr"
+  ]
+ ],
+ "Cross Counter": [
+  "Knock them down with a Heavy within 10 seconds of their Special."
+ ],
+ "Crumbling Armor": [
+  "Keep landing hits."
+ ],
+ "Crush Crush Revolution (Debuff)": [
+  "Do not double dash back."
+ ],
+ "Cutting Wires": [
+  "Robots: Bleed becomes Shock; be Shock immune or skip.",
+  [
+   "si"
+  ]
+ ],
+ "Daemon: Mimic": [
+  "Avoid Well-Timed Blocks when Phase matters and spend Solar Energy with combo enders.",
+  [
+   "ts"
+  ]
+ ],
+ "Danger Zone": [
+  "Stay close when the 12 second mark hits so you do not lose out."
+ ],
+ "Dash Vulnerability": [
+  "Intercept while they dash for triple damage."
+ ],
+ "Daunting Detonation": [
+  "Have enough Specials to clear all five charges within 30 seconds."
+ ],
+ "Daunting Power Shield": [
+  "Damage them during your Specials only."
+ ],
+ "Dauntless": [
+  "Open with your Striker."
+ ],
+ "Dawn of Intensity": [
+  "Strip Furies with a Medium ender, Heavy and Special finishers, one each.",
+  [
+   "nu"
+  ]
+ ],
+ "Dawn of Protection": [
+  "Strip Protection with a Medium ender, Heavy and Special finishers, one each."
+ ],
+ "Dazed and Confused": [
+  "Space your Well-Timed Blocks more than 7 seconds apart."
+ ],
+ "Death by Debuffs": [
+  "Spread repeated non-Stun Debuffs; hit damage is worthless.",
+  [
+   "nd",
+   "dot"
+  ]
+ ],
+ "Debilitate": [
+  "Their Debuffs last double: immunity or Purify.",
+  [
+   "pu"
+  ]
+ ],
+ "Debilitating Refund": [
+  "Stay clean, or their Specials are free.",
+  [
+   "pu"
+  ]
+ ],
+ "Debuff Synthesis - Stun/Armor Break": [
+  "Armor Break while they are stunned for a Coldsnap that stops Evade.",
+  [
+   "ab"
+  ]
+ ],
+ "Debuff Synthesis - Stun/Bleed": [
+  "Bleed while they are stunned for a Poison that also cuts healing.",
+  [
+   "bleed"
+  ]
+ ],
+ "Debuff to Defend": [
+  "Keep damaging them by hits, not damage over time, once they have three Debuffs.",
+  [
+   "raw"
+  ]
+ ],
+ "Decaying Battery": [
+  "Damage over time is stored: make them finish Specials, or use hit damage you can force out."
+ ],
+ "Decisive Strike": [
+  "Open with a Striker to drop the Protection."
+ ],
+ "Decorative Armor": [
+  "A cosmetic 1-rating Armor Up that returns; useful or harmful for buff-triggered kits."
+ ],
+ "Deep Impact": [
+  "Throw Specials into their block."
+ ],
+ "Defective Defense": [
+  "Dodge, or parry rather than hold block."
+ ],
+ "Defender Bias (Aggressive)": [
+  "Expect Heavies and dashes; punish."
+ ],
+ "Defender Bias (Alternate Specials)": [
+  "Track the 10 second swap between Special 1 and 2."
+ ],
+ "Defender Bias (Defensive)": [
+  "Expect blocking; bring Heavies."
+ ],
+ "Defender Bias (Heavy Attack)": [
+  "Punish the extra Heavies."
+ ],
+ "Defender Bias (Rising)": [
+  "They throw Specials 1, 2, 3 in order."
+ ],
+ "Defender Bias (Special 1 and 2)": [
+  "Be ready for Special 1 and 2."
+ ],
+ "Defender Bias (Special 1)": [
+  "Learn their Special 1."
+ ],
+ "Defender Bias (Special 2)": [
+  "Expect Special 2."
+ ],
+ "Defender Bias (Special Attacks)": [
+  "Expect Specials early."
+ ],
+ "Defender Reluctancy (Special 1)": [
+  "They hold past bar 1; expect Special 2."
+ ],
+ "Defensive Transference": [
+  "Armor Break, or avoid blocking.",
+  [
+   "ab"
+  ]
+ ],
+ "Demigod Essence": [
+  "Keep hitting them or their block to delay Unblockable."
+ ],
+ "Despair": [
+  "Do not plan on healing while debuffed.",
+  [
+   "pu"
+  ]
+ ],
+ "Destructive Feedback": [
+  "Back off while the shield is up and let it expire onto them."
+ ],
+ "Diversion": [
+  "Back out of range when the 15 second timer hits."
+ ],
+ "Divine Barrier": [
+  "Mystics: Nullify outside the 6 second immune window."
+ ],
+ "Dizzy": [
+  "Deny their Evade with True Strike or Ability Accuracy reduction.",
+  [
+   "ts",
+   "aar"
+  ]
+ ],
+ "Do Not Disturb": [
+  "Land non-damaging Debuffs to cut their Ability Accuracy.",
+  [
+   "nd",
+   "aar"
+  ]
+ ],
+ "Do Not Go Gentle": [
+  "Intercept or land Heavies to strip charges before the knockout."
+ ],
+ "Dodge Souls (Prowess)": [
+  "Intercept and block instead of dexing."
+ ],
+ "Dodge This!": [
+  "Do not count on dex, Evade or Miss right after your Special."
+ ],
+ "Don't Bully Me - Energize": [
+  "Do not sit in your own corner."
+ ],
+ "Don't Interrupt Me!": [
+  "Do not Medium-intercept while holding Buffs you need."
+ ],
+ "Double Tap": [
+  "Her ammo applies twice: immunity or Purify.",
+  [
+   "pu",
+   "bi"
+  ]
+ ],
+ "Down and Out": [
+  "Have a Special ready before landing a Heavy knockdown."
+ ],
+ "Draw 5 Cards": [
+  "Platinumpool starts with five cards."
+ ],
+ "Dulled": [
+  "Crits fall off with Buffs and Debuffs; use a low-effect hitter.",
+  [
+   "raw"
+  ]
+ ],
+ "Ebb and Flow - Heavy": [
+  "Land a Heavy to open a damage window."
+ ],
+ "Ebb and Flow - Intercept": [
+  "Intercept to open a damage window."
+ ],
+ "Ebb and Flow - Knock Down": [
+  "Knock down to open a damage window."
+ ],
+ "Electric Defense": [
+  "Armor Break before attacking.",
+  [
+   "ab"
+  ]
+ ],
+ "Electric Fluctuations": [
+  "Short Buffs; Robots suffer badly.",
+  [
+   "raw"
+  ]
+ ],
+ "Embrace Your Fate": [
+  "Do not bring immunity or Purify; take the Debuffs.",
+  [
+   "noimm"
+  ]
+ ],
+ "Empowered Immunity (Power Gain)": [
+  "Do not apply Debuffs they are immune to."
+ ],
+ "Empyreal Defiance": [
+  "Nullify, Stagger and Fate Seal will not work on them."
+ ],
+ "Encroaching Root": [
+  "Be in a Special when the 12 second Root lands."
+ ],
+ "Encroaching Stun": [
+  "Be in a Special when the 20 second Stun lands."
+ ],
+ "Energetic Overconfidence": [
+  "Spend Power before reaching 3 bars."
+ ],
+ "Energize": [
+  "They gain Power faster: drain, burn or lock.",
+  [
+   "pc"
+  ]
+ ],
+ "Energy Actuator": [
+  "Stay close."
+ ],
+ "Energy Adoption: Fire": [
+  "Bleed turns it off; or be Incinerate immune.",
+  [
+   "ii",
+   "bleed"
+  ]
+ ],
+ "Energy Adoption: Ice": [
+  "Armor Break turns it off; or be Coldsnap immune.",
+  [
+   "ci",
+   "ab"
+  ]
+ ],
+ "Energy Adoption: Lightning": [
+  "Poison turns it off; or be Shock immune.",
+  [
+   "si"
+  ]
+ ],
+ "Energy Convert": [
+  "Only charge a Heavy when you want Power turned into Fury."
+ ],
+ "Enhanced Bleed": [
+  "Bleed immunity.",
+  [
+   "bi"
+  ]
+ ],
+ "Enhanced Buff Duration": [
+  "Nullify.",
+  [
+   "nu"
+  ]
+ ],
+ "Enhanced Fury": [
+  "Nullify.",
+  [
+   "nu"
+  ]
+ ],
+ "Enhanced Parry (Armor Break)": [
+  "Parry to Armor Break them."
+ ],
+ "Enhanced Parry (Armor Up)": [
+  "Parry for Armor."
+ ],
+ "Enhanced Parry (Power Gain)": [
+  "Parry for Power."
+ ],
+ "Enhanced Power Removal": [
+  "Expect harsher Power loss."
+ ],
+ "Enhanced Recovery": [
+  "Heal Block.",
+  [
+   "hb"
+  ]
+ ],
+ "Enhanced Shock": [
+  "Shock immunity.",
+  [
+   "si"
+  ]
+ ],
+ "Enhanced Soldier": [
+  "Do not rely on Evade when intercepted yourself."
+ ],
+ "Enhanced Special 1": [
+  "Dex the Unblockable first hit."
+ ],
+ "Erudite Ruse": [
+  "Science: do not reduce their Power Rate."
+ ],
+ "Escalating Assault": [
+  "Make them whiff to burn Unblockable charges."
+ ],
+ "Escalating Pierce": [
+  "Do not stall."
+ ],
+ "Ethereal Retribution": [
+  "After opening, land at least 5 hits within 3 seconds."
+ ],
+ "Evasive Maneuvers": [
+  "Stun them, or hit with True Strike after a knockdown.",
+  [
+   "ts"
+  ]
+ ],
+ "Even Punishment": [
+  "Every Stun costs you a Buff.",
+  [
+   "raw"
+  ]
+ ],
+ "Explosive Personality": [
+  "Armor Break, or stay off their block.",
+  [
+   "ab"
+  ]
+ ],
+ "Extend": [
+  "Their effects last far longer: immunity, Purify or Nullify.",
+  [
+   "pu",
+   "nu"
+  ]
+ ],
+ "Extinction Protocol": [
+  "Spend your Power early."
+ ],
+ "Face Me, Coward!": [
+  "You are Fumbled: damage over time beats Crit reliance.",
+  [
+   "dot"
+  ]
+ ],
+ "Faltering Finishers": [
+  "Repeat a combo ender to Falter them."
+ ],
+ "Faltering Mind": [
+  "Avoid their Falter; Defensive abilities will not save you.",
+  [
+   "pu"
+  ]
+ ],
+ "Fancy Footwork": [
+  "Spend Power or be dodging back every 15 seconds."
+ ],
+ "Feat of Energy": [
+  "Fill your first bar when you can handle their full bar.",
+  [
+   "pc"
+  ]
+ ],
+ "Feats of Power": [
+  "Keep their Power low, or Nullify.",
+  [
+   "pc",
+   "nu"
+  ]
+ ],
+ "Feeling Blessed (Cruelty)": [
+  "Nullify or ignore; it returns.",
+  [
+   "nu"
+  ]
+ ],
+ "Feeling Blessed (Precision)": [
+  "Nullify or ignore; it returns.",
+  [
+   "nu"
+  ]
+ ],
+ "Feline Ferocity": [
+  "Tigra's senses last double."
+ ],
+ "Fight or Flight": [
+  "Stay far at the 12 second mark to take the Unstoppable yourself.",
+  [
+   "sl"
+  ]
+ ],
+ "Finish Them": [
+  "Damage over time makes them throw more Specials; punish."
+ ],
+ "Finisher": [
+  "Build a long combo, then Special."
+ ],
+ "Fissure": [
+  "Block less; dodge."
+ ],
+ "Fist of the North Star": [
+  "Specials only after a dash or a punish."
+ ],
+ "Flabbergasted": [
+  "Avoid hitting with Lights into block; Purify helps.",
+  [
+   "pu"
+  ]
+ ],
+ "Flare": [
+  "Kill within 60 seconds."
+ ],
+ "Float Like a Butterfly...": [
+  "Its Fury only runs after you dex or Evade; block or intercept instead."
+ ],
+ "Flux Dispersal": [
+  "Land a Heavy to clear their damage reduction."
+ ],
+ "Footloose": [
+  "After their Specials, wait out the 7 second Evade and Unstoppable, or use True Strike.",
+  [
+   "ts",
+   "sl"
+  ]
+ ],
+ "Force of Will": [
+  "Ability Accuracy reduction will not work; do not plan around it."
+ ],
+ "Foreseen Consequences": [
+  "Learn which Special they picked: take that one and keep them off the other."
+ ],
+ "Foresight": [
+  "Intercept for triple damage."
+ ],
+ "Fractured Guard": [
+  "Block sparingly and clear the Armor Breaks with your Specials."
+ ],
+ "Free Spirited": [
+  "Your Spirit fills faster."
+ ],
+ "Freight Train": [
+  "Do not try to hit them mid-dash; Nullify hands you a Fury.",
+  [
+   "nu"
+  ]
+ ],
+ "From My Cold Dead Hands": [
+  "Do not Nullify, Stagger, Fate Seal or Armor Break their Armor.",
+  [
+   "raw"
+  ]
+ ],
+ "Fuel the Fire": [
+  "Nullify or avoid triggering their Fury.",
+  [
+   "nu"
+  ]
+ ],
+ "Fury": [
+  "Nullify.",
+  [
+   "nu"
+  ]
+ ],
+ "Galactic Intervention": [
+  "Expect short immune windows when Terrax gains charges; wait them out."
+ ],
+ "Galvanize": [
+  "Every 15 seconds swaps between Shock on block hits and Unblockables: Shock immunity covers the first.",
+  [
+   "si"
+  ]
+ ],
+ "Gamma Induced Rage": [
+  "Keep hitting so Fragility never drops; wait through your gap only during their Specials."
+ ],
+ "Gauss Warp": [
+  "Shock them to strip the Gauss charges.",
+  [
+   "shock"
+  ]
+ ],
+ "Genetic Refinement": [
+  "Apocalypse counts you as a Mutant."
+ ],
+ "Gifted (Ability Accuracy)": [
+  "Expect their abilities to trigger more.",
+  [
+   "aar"
+  ]
+ ],
+ "Gifted (Criticals)": [
+  "Do not eat hits."
+ ],
+ "Gifted (Energy Resistance)": [
+  "Use physical damage."
+ ],
+ "Gifted (Physical Resistance)": [
+  "Use energy damage."
+ ],
+ "Gimme Shelter": [
+  "Hold two or more Buffs to switch off Autoblock.",
+  [
+   "buffs"
+  ]
+ ],
+ "Give No Quarter": [
+  "Break the Force Field with Specials, adding non-damaging Debuffs first.",
+  [
+   "nd"
+  ]
+ ],
+ "Giving Chase (Passive)": [
+  "Alternate your blocks to pick Pursuit or Vigilance."
+ ],
+ "Going Nowhere Fast": [
+  "Purify or shrug off Root.",
+  [
+   "pu"
+  ]
+ ],
+ "Golden Barbed Opportunity": [
+  "After their Special, strike with a Heavy or Special within 4 seconds."
+ ],
+ "Got a Light?": [
+  "Incinerate immunity.",
+  [
+   "ii"
+  ]
+ ],
+ "Grudge": [
+  "Heal Block or Power Lock them for double Power Rate.",
+  [
+   "hb"
+  ]
+ ],
+ "Guilty Appearance": [
+  "Throw Specials regularly to reset the Fury timer."
+ ],
+ "Hale and Hearty": [
+  "Knock them down with a Heavy to cancel the Regeneration, or Heal Block.",
+  [
+   "hb"
+  ]
+ ],
+ "Hard Knock Life": [
+  "Well-Timed Block to Disorient them."
+ ],
+ "Haunted": [
+  "Do not let Debuffs sit when they dash back; avoid hitting while Faltered.",
+  [
+   "raw"
+  ]
+ ],
+ "Hazard Shift - Shock, Bleed": [
+  "Bring Shock and Bleed immunity.",
+  [
+   "si",
+   "bi"
+  ]
+ ],
+ "Heal Block - Passive": [
+  "No healing: use a champion that does not need it."
+ ],
+ "Heal or Hide": [
+  "Stay close when the 12 second timer hits, or Heal Block.",
+  [
+   "hb"
+  ]
+ ],
+ "Healthy Disposition": [
+  "Watch the Stun, Slow, Heal Block rotation before applying each."
+ ],
+ "Heavy Assault": [
+  "Do not get hit by their Heavy; punish with yours after it."
+ ],
+ "Heavy Hands": [
+  "Leave 8 seconds between Heavies."
+ ],
+ "Heavy-Handed": [
+  "Armor Break, and dex their Specials.",
+  [
+   "ab"
+  ]
+ ],
+ "Heavy-Hitter": [
+  "Do not interrupt Heavies; back off and punish."
+ ],
+ "High Energy Diet": [
+  "Physical damage only, and no Incinerate, Shock or Coldsnap.",
+  [
+   "bleed"
+  ]
+ ],
+ "High Voltage": [
+  "Tech with power control gets an extra Shock.",
+  [
+   "pc"
+  ]
+ ],
+ "Higher, Further, Faster": [
+  "Well-Timed Block the Specials during Ignition; avoid hitting into block early."
+ ],
+ "Hit Me, I Dare You": [
+  "Armor Break the Armor Up every ten hits.",
+  [
+   "ab"
+  ]
+ ],
+ "Hot and Bothered": [
+  "Incinerate yourself only on purpose; immunity keeps your Defensive abilities.",
+  [
+   "ii"
+  ]
+ ],
+ "Hubris": [
+  "Damage them with Specials during their Specials, or wait and let Hubris hit back."
+ ],
+ "Hunter Sense": [
+  "Damaging Debuffs give you True Accuracy.",
+  [
+   "dot"
+  ]
+ ],
+ "Hurt Locker": [
+  "Alternate Specials, or remove the Blast with a Heavy."
+ ],
+ "I Am Root! (Special 1)": [
+  "Block Special 1 instead of dexing."
+ ],
+ "I Am Root! (Special Attacks)": [
+  "Block their Specials instead of dexing."
+ ],
+ "I Can Do This All Day": [
+  "Armor Break repeatedly.",
+  [
+   "ab"
+  ]
+ ],
+ "I Reveal My Trap Card! (Special Attacks)": [
+  "Alternates Root and reversed controls on their Specials: block through them."
+ ],
+ "I Said Freeze!": [
+  "Do not intercept while Debuffed.",
+  [
+   "pu"
+  ]
+ ],
+ "I'm Not Your Punching Bag Anymore": [
+  "See the Winter Soldier breakdown above."
+ ],
+ "Immovable Object": [
+  "Combo of five gives a block against Unblockables."
+ ],
+ "Immune-Efficient (Fury)": [
+  "Do not apply effects they are immune to."
+ ],
+ "Immunity (Armor Break)": [
+  "Do not rely on Armor Break."
+ ],
+ "Immunity (Bleed)": [
+  "Do not rely on Bleed."
+ ],
+ "Immunity (Coldsnap)": [
+  "Do not rely on Coldsnap."
+ ],
+ "Immunity (Damaging Effects)": [
+  "Hit damage only.",
+  [
+   "raw"
+  ]
+ ],
+ "Immunity (Debuffs)": [
+  "Do not rely on Debuffs.",
+  [
+   "raw"
+  ]
+ ],
+ "Immunity (Incinerate)": [
+  "Do not rely on Incinerate."
+ ],
+ "Immunity (Poison)": [
+  "Do not rely on Poison."
+ ],
+ "Immunity (Shock)": [
+  "Do not rely on Shock."
+ ],
+ "Immunity (Stun)": [
+  "No Stun: intercept and punish instead."
+ ],
+ "Impatience": [
+  "Cosmic with chance-based Buffs gains Fury here."
+ ],
+ "Impending Extortion": [
+  "Let them build a bar within 14 seconds; do not drain it all."
+ ],
+ "Incinerate Vulnerability": [
+  "Incinerate them for triple damage.",
+  [
+   "incinerate"
+  ]
+ ],
+ "Indomitable": [
+  "Heal reversal will not work; Heal Block to stop healing.",
+  [
+   "hb"
+  ]
+ ],
+ "Infectious Wrath": [
+  "Tech: Heal Block builds your Fury.",
+  [
+   "hb"
+  ]
+ ],
+ "Inflated Ego": [
+  "Let them hold three Buffs, or you cannot damage them."
+ ],
+ "Insult To Injury": [
+  "Purify or be immune to their Debuffs.",
+  [
+   "pu"
+  ]
+ ],
+ "Insurance Policy (Flourish)": [
+  "Do not invalidate their Prowess."
+ ],
+ "Invade": [
+  "Heavies into block hit hard both ways; do not turtle."
+ ],
+ "Invulnerability Boost": [
+  "You shrug off the first three hits."
+ ],
+ "Ionized Armor": [
+  "Armor Break.",
+  [
+   "ab"
+  ]
+ ],
+ "Ironclad": [
+  "Armor Break before attacking.",
+  [
+   "ab"
+  ]
+ ],
+ "Iso-Infused": [
+  "A bigger fight; no special answer."
+ ],
+ "Juke": [
+  "Alternate combo enders."
+ ],
+ "Just Deserts": [
+  "Do not remove or prevent their Buffs.",
+  [
+   "raw"
+  ]
+ ],
+ "Keeping Watch": [
+  "Keep their Power low.",
+  [
+   "pc"
+  ]
+ ],
+ "Kinetic Absorption": [
+  "You gain Power from hitting block."
+ ],
+ "Kinetic Conveyance": [
+  "You gain Power when they hit your block."
+ ],
+ "Kinetic Instigator": [
+  "You gain Power from hitting block."
+ ],
+ "Kinetic Reactor": [
+  "Block less."
+ ],
+ "Kinetic Transference": [
+  "Do not let them hit your block."
+ ],
+ "Languor": [
+  "Do not hit zero Power."
+ ],
+ "Lazarus": [
+  "Keep your combo alive: every 20 hits removes a revive."
+ ],
+ "Legends Of The Realm": [
+  "Fewer, bigger hits mean a shorter Special 3 lock; multi-hit attackers help."
+ ],
+ "Level Headed": [
+  "Infuriate and Intimidate do not work."
+ ],
+ "Lifecycle": [
+  "Damage over time is useless; knock down to disable the revive, then finish.",
+  [
+   "raw"
+  ]
+ ],
+ "Light 'em Up": [
+  "Incinerate or Shock them to shut down Evade and Auto-Block.",
+  [
+   "incinerate",
+   "shock"
+  ]
+ ],
+ "Like A Caged Animal": [
+  "Use your Heavy area and keep them inside it."
+ ],
+ "Limber": [
+  "Do not rely on long Stuns late on."
+ ],
+ "Lionheart": [
+  "Do not reverse or reduce their healing with Debuffs.",
+  [
+   "raw"
+  ]
+ ],
+ "Live Wire!": [
+  "Shock immunity.",
+  [
+   "si"
+  ]
+ ],
+ "Long Distance Eternity": [
+  "Stay far to pause their Buffs."
+ ],
+ "Long Distance Relationship (Fatigue)": [
+  "Back off regularly to shed Fatigue, or Purify.",
+  [
+   "pu"
+  ]
+ ],
+ "Long Distance Relationship (Stagger)": [
+  "Back off regularly to shed Stagger, or Purify.",
+  [
+   "pu"
+  ]
+ ],
+ "Long Distance Relationship (Weakness)": [
+  "Back off regularly to shed Weakness, or Purify.",
+  [
+   "pu"
+  ]
+ ],
+ "Made of Rubber": [
+  "Stack Debuffs to take less.",
+  [
+   "nd",
+   "dot"
+  ]
+ ],
+ "Major Aspect of Death": [
+  "Never take a Special 3; drain, burn or lock.",
+  [
+   "pc"
+  ]
+ ],
+ "Make A Stand": [
+  "Knock them down to drop the Protection for 15 seconds."
+ ],
+ "Matador": [
+  "You only get Power from their Specials; bait them."
+ ],
+ "Meltdown": [
+  "Trade Specials to keep the timer on their side."
+ ],
+ "Mercy": [
+  "Dex, then Well-Timed Block to give them Mercy, then Special."
+ ],
+ "Mess With The Bull...": [
+  "Do not interrupt their Heavy."
+ ],
+ "Micro-Reflect": [
+  "Use True Strike or wait out Glances.",
+  [
+   "ts"
+  ]
+ ],
+ "Mighty Charge": [
+  "Apply Debuffs after their dash, not before."
+ ],
+ "Mind’s Eye": [
+  "Skill: deny Evade to build Fury.",
+  [
+   "ts",
+   "aar"
+  ]
+ ],
+ "Minor Aspect of Death": [
+  "Do not take a Special 3.",
+  [
+   "pc"
+  ]
+ ],
+ "Missed Opportunity": [
+  "Block their Specials instead of dexing."
+ ],
+ "Mix Master": [
+  "Never repeat a Basic Attack."
+ ],
+ "Mix-Up": [
+  "Wait 5 seconds after their Specials."
+ ],
+ "More With Less": [
+  "Dex Specials for cheaper ones of your own."
+ ],
+ "Moth to the Flame": [
+  "Keep landing Basics and stay close before each Special."
+ ],
+ "Mutual Energize": [
+  "Expect Specials constantly on both sides.",
+  [
+   "pc"
+  ]
+ ],
+ "Mutual Spectre": [
+  "Healing hurts both sides."
+ ],
+ "Mystic Ascendancy": [
+  "Mystic or Science attackers."
+ ],
+ "Mystic Disruption": [
+  "Fate Seal, Stagger or Soul Barb them.",
+  [
+   "nu"
+  ]
+ ],
+ "Mystic Focus": [
+  "Mystics: hold block or charge to gain Power."
+ ],
+ "Mystic Ward": [
+  "Do not rely on Nullify."
+ ],
+ "Nano-Plague": [
+  "Robots: Poison becomes Shock; be Shock immune or skip.",
+  [
+   "si"
+  ]
+ ],
+ "Natural Armor": [
+  "Keep an Armor Break on them.",
+  [
+   "ab"
+  ]
+ ],
+ "Necrotic Boon - Ablative Shield": [
+  "Break the Shield with non-Heavy hits; below 40% time your attacks around the shared Unblockable."
+ ],
+ "Necrotic Boon - Adaptive Body": [
+  "Avoid being Parried; below 70% keep Crits down or Armor Break.",
+  [
+   "ab"
+  ]
+ ],
+ "Necrotic Boon - Adaptive Protocols": [
+  "Limit knockdowns so Protocol Charges stay low."
+ ],
+ "Necrotic Boon - Alchemical Ingredients": [
+  "Rotate with Lights, brew with a Medium ender, dash back and hold block to drink the one they picked."
+ ],
+ "Necrotic Boon - Black Vortex": [
+  "Do not strip their Prowess; make every 10th hit a Light; dex Special 1 instead of blocking it."
+ ],
+ "Necrotic Boon - Bloodlust": [
+  "Back off often to drain Bloodshed."
+ ],
+ "Necrotic Boon - Control Box": [
+  "Do the action shown before 12 seconds run out."
+ ],
+ "Necrotic Boon - Corruption": [
+  "Do not let their Basics touch you or your block."
+ ],
+ "Necrotic Boon - Death Touch": [
+  "Block nothing while Death Touch is up; dex for 8 seconds."
+ ],
+ "Necrotic Boon - Dragonfang": [
+  "Stop hitting each other's block so Pierce falls off."
+ ],
+ "Necrotic Boon - EXO-8 Falcon": [
+  "Avoid hitting their block."
+ ],
+ "Necrotic Boon - Equilibrium": [
+  "Misty's two charges level out; no special answer."
+ ],
+ "Necrotic Boon - Firearms Expert": [
+  "Well-Timed Block their non-contact Special hits."
+ ],
+ "Necrotic Boon - Fireworks": [
+  "Attack with the colour that is lit; do not dex their Specials."
+ ],
+ "Necrotic Boon - Force Field": [
+  "Stay far to stop the Armor, and hit their block to remove it.",
+  [
+   "ab"
+  ]
+ ],
+ "Necrotic Boon - Genetic Enhancement": [
+  "Use up 6 Lights, 6 Mediums and 2 Heavies to strip their codes."
+ ],
+ "Necrotic Boon - Haymakers": [
+  "Dash back twice quickly to pause the Haymakers."
+ ],
+ "Necrotic Boon - Hunting Trap": [
+  "Bait traps off with your Specials."
+ ],
+ "Necrotic Boon - Hydration": [
+  "Keep Attuma under control by hitting block below 70% and dashing back below 40%."
+ ],
+ "Necrotic Boon - Imperius Rex": [
+  "Keep a damaging Debuff on them or you do nothing.",
+  [
+   "dot"
+  ]
+ ],
+ "Necrotic Boon - Kinetic Potential": [
+  "Do not strike while they hold 5 charges; watch the class they are on."
+ ],
+ "Necrotic Boon - Labors of Resilience": [
+  "Strip Protection with unstunned Heavies, intercepts and interrupts, never the same way twice below 40%."
+ ],
+ "Necrotic Boon - Lock-On": [
+  "Never go 6 seconds without landing a hit."
+ ],
+ "Necrotic Boon - Mixed Emotions": [
+  "Your damage is useless: intercept in Anger, hit block in Sadness."
+ ],
+ "Necrotic Boon - Monkey Schemes": [
+  "Knock them down before 10 seconds pass."
+ ],
+ "Necrotic Boon - Nano-Ant Swarm": [
+  "Alternate Specials."
+ ],
+ "Necrotic Boon - Nova Force": [
+  "Step out of range before 6 seconds."
+ ],
+ "Necrotic Boon - Odinforce": [
+  "They need six Buffs before you can damage them; keep theirs on."
+ ],
+ "Necrotic Boon - Parallel Dimensions": [
+  "Do not knock them down twice within 12 seconds."
+ ],
+ "Necrotic Boon - Portal Block": [
+  "Hit their block before 15 seconds pass."
+ ],
+ "Necrotic Boon - Power of Galactus": [
+  "Knock them down before 15 seconds pass; do not Nullify it."
+ ],
+ "Necrotic Boon - Psionic Control": [
+  "Do not Purify.",
+  [
+   "noimm"
+  ]
+ ],
+ "Necrotic Boon - Pterodactyl Weapons": [
+  "Critical hits pause their Unblockable but feed Prowess.",
+  [
+   "cr"
+  ]
+ ],
+ "Necrotic Boon - Quicksand": [
+  "Stay clean of Debuffs and do not Stun them."
+ ],
+ "Necrotic Boon - Reckless Research": [
+  "Get them to vary Specials; avoid taking the last hit."
+ ],
+ "Necrotic Boon - Rending Talons": [
+  "Dex one hit to clear Wither; block to strip Power Gain."
+ ],
+ "Necrotic Boon - Smokeworld": [
+  "Do not be Armor Break or Coldsnap immune; wait after Special 3."
+ ],
+ "Necrotic Boon - Solar Flare": [
+  "Do not touch them during Solar Flare."
+ ],
+ "Necrotic Boon - Soul Capture": [
+  "Avoid your damage-over-time expiring; keep block hits low."
+ ],
+ "Necrotic Boon - Spell Slots": [
+  "Never sit on the same number of bars as them for 12 seconds."
+ ],
+ "Necrotic Boon - Spider-Totem": [
+  "Only your Buffs damage them: bring a champion that gains many.",
+  [
+   "buffs"
+  ]
+ ],
+ "Necrotic Boon - Taa'an Biology": [
+  "Stay far or close to choose who is Special Locked; keep off their block below 70%."
+ ],
+ "Necrotic Boon - Tactical Programming": [
+  "Keep your back to the wall to clear Stun Immunity charges."
+ ],
+ "Necrotic Boon - Telepathic Illusion": [
+  "Track the 15 second swap; their Specials hand you the effect."
+ ],
+ "Necrotic Boon - Tempests": [
+  "Block sparingly below 40%."
+ ],
+ "Necrotic Boon - Terminal Velocity": [
+  "Do not rely on True Strike; intercept every 10 seconds below 40%."
+ ],
+ "Necrotic Boon - The Power Cosmic": [
+  "Strip or outlast Buffs to make them Debuff themselves.",
+  [
+   "nu"
+  ]
+ ],
+ "Necrotic Boon - Tippy-Toe": [
+  "Do not Heavy a stunned Squirrel Girl late in the fight; bring Debuff resilience."
+ ],
+ "Necrotic Boon - Toxic Aura": [
+  "Be Poison immune to stack their own Poison, but watch for Acid Burn after 12.",
+  [
+   "pi"
+  ]
+ ],
+ "Necrotic Boon - Vibro-Shock": [
+  "Back out of range when they charge a Heavy."
+ ],
+ "Necrotic Boon - Warrior Spirit": [
+  "Do not block during Primal Sense; use Mediums during Huntress Sense."
+ ],
+ "Necrotic Boon - Wushu Strikes": [
+  "Track their Wushu combos and ready them with your Heavy."
+ ],
+ "Neutralizing Aura": [
+  "Step out before 2 seconds, again and again."
+ ],
+ "Newton's Law": [
+  "Intercept while they are Unstoppable to Slow them and take it.",
+  [
+   "sl"
+  ]
+ ],
+ "Next to Godliness": [
+  "Keep Buffs low on both sides before knockdowns.",
+  [
+   "raw"
+  ]
+ ],
+ "No Hit-M...ercy (Buff)": [
+  "Do not knock them down, or Nullify the Cruelty.",
+  [
+   "nu"
+  ]
+ ],
+ "No Hit-M...ercy (Passive)": [
+  "Do not knock them down."
+ ],
+ "No Retreat!": [
+  "Do not dash back twice in 1.2 seconds."
+ ],
+ "No Surrender!": [
+  "Keep bars filled against Degeneration; knockdowns throw it back."
+ ],
+ "Not Afraid of Stings": [
+  "Stack Debuffs before your Special to reflect their damage.",
+  [
+   "nd"
+  ]
+ ],
+ "Null Gain": [
+  "Land a Special every 10 seconds."
+ ],
+ "Nullify Countdown": [
+  "Do not feed them Buffs to Nullify.",
+  [
+   "raw"
+  ]
+ ],
+ "Obstinate Charge": [
+  "Well-Timed Block, then intercept while the immunity is down."
+ ],
+ "Occult Equilibrium": [
+  "Mystic healers drain them."
+ ],
+ "Occult Immunity - Heavy": [
+  "Heavy knockdown before you Nullify.",
+  [
+   "nu"
+  ]
+ ],
+ "Odometer": [
+  "Move as little as you can to keep the count under 100."
+ ],
+ "Offensive Specialty": [
+  "Block their Specials instead of dexing."
+ ],
+ "On The Brink": [
+  "Block less into them; do not stall while they are Unblockable."
+ ],
+ "On The Prowl": [
+  "Wait out the Special Lock after each bar."
+ ],
+ "One Armed Bandit": [
+  "Knock down only when you want the Buff shown; three matching wipes them for damage."
+ ],
+ "One Eye Open": [
+  "Do not hit them while stunned."
+ ],
+ "One Too Many Hits": [
+  "Wait 8 seconds after they gain a bar before your Special."
+ ],
+ "Oscillate": [
+  "Attack in the Armor phase, respect the Fury phase.",
+  [
+   "ab"
+  ]
+ ],
+ "Outburst": [
+  "Do not Nullify unless you are ready to lose it for 15 seconds."
+ ],
+ "Outlast": [
+  "Damage drops as their Health falls."
+ ],
+ "Outside In": [
+  "Stay close."
+ ],
+ "Painful Retreat": [
+  "Land 10 hits to clear Power Sting."
+ ],
+ "Palette Cleanser": [
+  "Apply Debuffs after the 5 second Cleanse."
+ ],
+ "Parry": [
+  "Intercept rather than hit into their block."
+ ],
+ "Parry Vulnerability": [
+  "Parry for big damage."
+ ],
+ "Particle Protector": [
+  "Use True Strike.",
+  [
+   "ts"
+  ]
+ ],
+ "Pass the Buck": [
+  "Intercept to hand the Power Sting back."
+ ],
+ "Perpetual Motion": [
+  "Use a Striker or keep their Power low.",
+  [
+   "pc"
+  ]
+ ],
+ "Persistent Pressure": [
+  "Prowess shortens their Unstoppable; or Slow it.",
+  [
+   "sl"
+  ]
+ ],
+ "Phases of Combat": [
+  "See the Winter Soldier breakdown above."
+ ],
+ "Picture of Health": [
+  "Regeneration reduction will not work; Heal Block.",
+  [
+   "hb"
+  ]
+ ],
+ "Pillow Hands": [
+  "Avoid Crits, or Purify.",
+  [
+   "pu"
+  ]
+ ],
+ "Placebo": [
+  "Harmless Buffs for you."
+ ],
+ "Plagued Mind": [
+  "Spend Power before it drains."
+ ],
+ "Playing Favorites": [
+  "Use the Basic Attack they chose."
+ ],
+ "Pleasure to Burn": [
+  "Incinerate them or deal almost nothing.",
+  [
+   "incinerate"
+  ]
+ ],
+ "Poison Vulnerability": [
+  "Poison them for triple damage.",
+  [
+   "poison"
+  ]
+ ],
+ "Polka Dot Power (Debuff)": [
+  "Power only comes while they have a damaging Debuff.",
+  [
+   "dot"
+  ]
+ ],
+ "Power Alternator": [
+  "Stay at or under their Power."
+ ],
+ "Power Armor": [
+  "Armor Break.",
+  [
+   "ab"
+  ]
+ ],
+ "Power Axis": [
+  "Spend Power early; your gain is fast only under one bar."
+ ],
+ "Power Bond": [
+  "Power draining is nearly useless."
+ ],
+ "Power Buildup": [
+  "Do not let them reach 2 bars for long.",
+  [
+   "pc"
+  ]
+ ],
+ "Power Coupling": [
+  "End combos early, before the fifth opener."
+ ],
+ "Power Creep": [
+  "Do not feed Purify or Cleanse.",
+  [
+   "raw"
+  ]
+ ],
+ "Power Efficiency": [
+  "Expect twice the Specials; drain or lock.",
+  [
+   "pc"
+  ]
+ ],
+ "Power Extortion": [
+  "Do not let your Power be drained."
+ ],
+ "Power Focus": [
+  "Push them past the threshold and their gain crawls."
+ ],
+ "Power Generator": [
+  "Intercept to remove charges; knock down only when they are low."
+ ],
+ "Power Lapse": [
+  "Drain effects weaken each time; use them sparingly."
+ ],
+ "Power Of Will": [
+  "Ability Accuracy reduction will not work."
+ ],
+ "Power Overflow": [
+  "Strip Prowess, or dex before they Special at 10.",
+  [
+   "nu"
+  ]
+ ],
+ "Power Removal": [
+  "Dex the first hit of their Specials."
+ ],
+ "Power Reserve": [
+  "Specials are half price for both."
+ ],
+ "Power Reversal": [
+  "Do not use Power Gain Buffs."
+ ],
+ "Power Shield": [
+  "Only your Specials do damage: build Power fast."
+ ],
+ "Power Snack": [
+  "Use a champion without Buffs.",
+  [
+   "raw"
+  ]
+ ],
+ "Power Start (Attacker)": [
+  "You start with a bar."
+ ],
+ "Power Struggle": [
+  "You gain Power only when they do; never drain them."
+ ],
+ "Power Thief - Miss": [
+  "Use True Strike or Accuracy so you do not Miss.",
+  [
+   "ts"
+  ]
+ ],
+ "Power Through Sickness": [
+  "Purify or be immune.",
+  [
+   "pu"
+  ]
+ ],
+ "Power to Cower": [
+  "Long combos speed them up; reset with Special 3."
+ ],
+ "Powerful": [
+  "Do not plan on power control."
+ ],
+ "Powerful Cleanse": [
+  "Spend a throwaway Debuff to remove the Cleanse, then apply the real ones.",
+  [
+   "nd"
+  ]
+ ],
+ "Powerful From Afar": [
+  "Stay close."
+ ],
+ "Powerless": [
+  "Do not bring Power Drain immunity."
+ ],
+ "Predictive Guard": [
+  "Alternate combo enders."
+ ],
+ "Press the Advantage": [
+  "Do not apply Undermine."
+ ],
+ "Pressing Matters": [
+  "Slow or wait out Unstoppable before trying to Stun.",
+  [
+   "sl"
+  ]
+ ],
+ "Pressure Gauge": [
+  "Keep the gauge between 1 and 9 by mixing hits with blocks and Specials."
+ ],
+ "Prey on the Feeble": [
+  "Do not let Buffs expire before their Special.",
+  [
+   "raw"
+  ]
+ ],
+ "Prey on the Weak": [
+  "Use a low-Buff champion.",
+  [
+   "raw"
+  ]
+ ],
+ "Program Upgrades": [
+  "Reverse their healing, or burst; Heal Block will not work."
+ ],
+ "Prowess Build Up - Power Gain": [
+  "Strip Prowess with Nullify, or keep it under three.",
+  [
+   "nu"
+  ]
+ ],
+ "Prowess Build Up - Unblockable": [
+  "Strip Prowess, or dex their Specials.",
+  [
+   "nu"
+  ]
+ ],
+ "Prowess Puncture": [
+  "Dex rather than block when they gain Prowess."
+ ],
+ "Prowess Surge": [
+  "Spend bars sparingly; do not remove the Prowess."
+ ],
+ "Pulling Rank - 7-Stars": [
+  "7-Star attackers gain Attack."
+ ],
+ "Pumping Iron": [
+  "Hold three Buffs.",
+  [
+   "buffs"
+  ]
+ ],
+ "Purified Slate": [
+  "Apply Debuffs after their Special."
+ ],
+ "Quickspark": [
+  "Hit them every 6 seconds, or be Incinerate immune.",
+  [
+   "ii"
+  ]
+ ],
+ "Ragnarok": [
+  "Stun little and do not get stunned."
+ ],
+ "Recharge": [
+  "Do not hold block; it charges them faster than you."
+ ],
+ "Redlining": [
+  "Stay under 75% Power."
+ ],
+ "Redoubled Determination": [
+  "Keep Debuffs to a minimum.",
+  [
+   "raw"
+  ]
+ ],
+ "Reinforcing Rush": [
+  "Intercept their dash for Reinforce."
+ ],
+ "Reinvigorated (Fury)": [
+  "Heal Block.",
+  [
+   "hb"
+  ]
+ ],
+ "Reinvigorated (Unblockable)": [
+  "Heal Block.",
+  [
+   "hb"
+  ]
+ ],
+ "Repulsive": [
+  "Purify or immunity to stay clean.",
+  [
+   "pu"
+  ]
+ ],
+ "Resistance Is Futile": [
+  "Do not bring immunities that they trigger into.",
+  [
+   "noimm"
+  ]
+ ],
+ "Resolute Mind": [
+  "Well-Timed Block their Unblockable Specials."
+ ],
+ "Resonating Aegis (Special Attacks)": [
+  "Alternate Specials to burn the Indestructible charge."
+ ],
+ "Restrict and Refute": [
+  "Do not rely on Prowess while intercepting."
+ ],
+ "Retaliate": [
+  "Block their Specials for Fury."
+ ],
+ "Return Policy": [
+  "Do not Nullify or Armor Break their Buffs.",
+  [
+   "raw"
+  ]
+ ],
+ "Return to Sender (Bleed)": [
+  "Bleed immunity, or do not Bleed them.",
+  [
+   "bi"
+  ]
+ ],
+ "Rich get Richer (Fury)": [
+  "Hold more unique Buffs than they do.",
+  [
+   "buffs"
+  ]
+ ],
+ "Rich get Richer (Power)": [
+  "Hold more unique Buffs than they do.",
+  [
+   "buffs"
+  ]
+ ],
+ "Ricochet": [
+  "Keep off your wall when they have bars."
+ ],
+ "Ride Block": [
+  "Well-Timed Block their Specials."
+ ],
+ "Ride Roughshod": [
+  "Use a Striker to steal the Debuff Immunity."
+ ],
+ "Riot (Buff)": [
+  "Alternate Heavy openers and Special knockdowns to choose Unblockable or Unstoppable."
+ ],
+ "Rise to Power": [
+  "Back off for 4 seconds after knocking them down."
+ ],
+ "Rising Sun": [
+  "Land a Heavy before 10 Furies."
+ ],
+ "Root or Rooted": [
+  "Stay far when the 12 second timer hits to Root them."
+ ],
+ "Rubber Band": [
+  "Stop short of each tenth hit or be ready to dex."
+ ],
+ "Run and Gun": [
+  "Dash in, never back."
+ ],
+ "Ruptured Eardrums": [
+  "Rupture or Rupture immunity trades Power."
+ ],
+ "Rushdown": [
+  "Knock them down to restore charges; do not block their dashes."
+ ],
+ "Rust and Ruin": [
+  "Purify the Armor Breaks before five.",
+  [
+   "pu"
+  ]
+ ],
+ "SSStylish!!!": [
+  "Crits build your combo faster.",
+  [
+   "cr"
+  ]
+ ],
+ "Sadist": [
+  "Keep Debuffs on you to a minimum.",
+  [
+   "raw"
+  ]
+ ],
+ "Safeguard": [
+  "Only damage over time and bursts matter.",
+  [
+   "dot"
+  ]
+ ],
+ "Sands Of Time": [
+  "Power control works for 4 seconds after their Special; keep hitting to hold it off."
+ ],
+ "Scared Stiff": [
+  "Land a hit every 10 seconds, or Purify.",
+  [
+   "pu"
+  ]
+ ],
+ "Scared Stiff (Passive)": [
+  "Land a hit every 10 seconds."
+ ],
+ "Science Wrath": [
+  "Science attackers."
+ ],
+ "Scrap Wars": [
+  "Armor Break trades armor with them.",
+  [
+   "ab"
+  ]
+ ],
+ "Scrubbed Clean (Light Combo Ender)": [
+  "End on a Light before 16 seconds."
+ ],
+ "Second Wind (Damage Reflection)": [
+  "Do not feed Purify or Cleanse.",
+  [
+   "raw"
+  ]
+ ],
+ "Selective Timestream": [
+  "Keep Incinerate or Shock on them or they reset to full.",
+  [
+   "incinerate",
+   "shock"
+  ]
+ ],
+ "Set Up and Spike": [
+  "Stack seven or more Debuffs before a knockdown, or none.",
+  [
+   "nd",
+   "dot"
+  ]
+ ],
+ "Set in Stone": [
+  "Intercept to Petrify them; do not hit block."
+ ],
+ "Shake and Bake": [
+  "Knock them down to clear Concussions."
+ ],
+ "Shank": [
+  "Bleed immunity, or keep off their block.",
+  [
+   "bi"
+  ]
+ ],
+ "Sharpened Claws": [
+  "Bleed immunity, or dex instead of block.",
+  [
+   "bi"
+  ]
+ ],
+ "Shed Skin": [
+  "Knock them down within 10 seconds of gaining a bar."
+ ],
+ "Shifting Immunity - Bleed and Poison": [
+  "Time your Bleed or Poison to the 10 second swap, or use something else."
+ ],
+ "Shock Tether": [
+  "Make contact every 6 seconds, or be Shock immune.",
+  [
+   "si"
+  ]
+ ],
+ "Shock Vulnerability": [
+  "Shock them for triple damage.",
+  [
+   "shock"
+  ]
+ ],
+ "Shocking Force (Passive)": [
+  "Hit every 6 seconds."
+ ],
+ "Shockingly Brilliant": [
+  "Shock them for guaranteed Crits.",
+  [
+   "shock"
+  ]
+ ],
+ "Siphoning Strength": [
+  "Mystic power control builds your Fury.",
+  [
+   "pc"
+  ]
+ ],
+ "Sixth Sense": [
+  "Lead with Heavies and Specials; True Strike helps.",
+  [
+   "ts"
+  ]
+ ],
+ "Size Matters": [
+  "Larger attackers beat Glance."
+ ],
+ "Slap Me Not": [
+  "Do not Nullify if you need Stun."
+ ],
+ "Slip and Roll": [
+  "Open with Lights, or use True Strike.",
+  [
+   "ts"
+  ]
+ ],
+ "Sloped Armor": [
+  "Armor Break.",
+  [
+   "ab"
+  ]
+ ],
+ "Slow Learner": [
+  "Wait 15 seconds between Specials, or Purify the Petrify.",
+  [
+   "pu"
+  ]
+ ],
+ "Smorgasbord": [
+  "Do not apply Debuffs past nine per 30 seconds, or push to ten for Degeneration."
+ ],
+ "Smothering Constitution": [
+  "Purify Stifle.",
+  [
+   "pu"
+  ]
+ ],
+ "Sorcerer Striker": [
+  "Mystic with a Striker."
+ ],
+ "Spaced Armor": [
+  "Armor Break before Nullifying.",
+  [
+   "ab"
+  ]
+ ],
+ "Special 1 Prevention": [
+  "They have no Special 1."
+ ],
+ "Special 3 Prevention (Attacker)": [
+  "No Special 3 for you."
+ ],
+ "Special Attack Heal Block": [
+  "Do not rely on healing."
+ ],
+ "Special Burst Lock Down": [
+  "Dex their Specials, then wait 5 seconds to heal.",
+  [
+   "pu"
+  ]
+ ],
+ "Special Burst Lock Down (Attacker)": [
+  "Specials Heal Block and Armor Break them."
+ ],
+ "Special Connoisseur": [
+  "Gain a Prowess, then use Specials.",
+  [
+   "buffs"
+  ]
+ ],
+ "Special Delivery": [
+  "Special before 15 Basic hits."
+ ],
+ "Special Fate Seal Lock Down": [
+  "Do not rely on Buffs after their Special.",
+  [
+   "raw"
+  ]
+ ],
+ "Special Interference": [
+  "Do not use the same Special they just did."
+ ],
+ "Specialist": [
+  "Use Special 1."
+ ],
+ "Spectre of Ailment": [
+  "Purify or be immune if you need healing.",
+  [
+   "pu"
+  ]
+ ],
+ "Spiked Armor": [
+  "Keep Crits low."
+ ],
+ "Spite": [
+  "Fight with no Buffs.",
+  [
+   "raw"
+  ]
+ ],
+ "Sponsorship Deal": [
+  "Mojo completes a Prompt every 20 seconds; kill fast."
+ ],
+ "Spontaneous Combustion": [
+  "Back off during Nova Form.",
+  [
+   "ii"
+  ]
+ ],
+ "Stacking Power": [
+  "Your Power comes only from Buffs.",
+  [
+   "buffs"
+  ]
+ ],
+ "Stage Fright": [
+  "Wait 15 seconds between Specials."
+ ],
+ "Stalwart Shield": [
+  "Armor Break so your Debuffs last.",
+  [
+   "ab"
+  ]
+ ],
+ "Stampede": [
+  "Interrupt their Heavy to clear charges."
+ ],
+ "Stand Still!": [
+  "Block or intercept instead of dexing."
+ ],
+ "Standing in Fear (Fatigue)": [
+  "Step out every couple of seconds to shed their Fatigue."
+ ],
+ "Static Blast": [
+  "Dex their Specials."
+ ],
+ "Stay Awhile and Listen (Passive)": [
+  "Avoid or Purify Root.",
+  [
+   "pu"
+  ]
+ ],
+ "Steady As She Goes": [
+  "Dex rather than block."
+ ],
+ "Steady Buildup - Fury": [
+  "Keep your Debuffs under three.",
+  [
+   "pu",
+   "raw"
+  ]
+ ],
+ "Steady Buildup - Unblockable": [
+  "Keep your Debuffs under three; do not Purify.",
+  [
+   "raw"
+  ]
+ ],
+ "Steady Loses The Race": [
+  "Do not bring Reverse Controls immunity."
+ ],
+ "Steady Perseverance": [
+  "Stun between their Specials, with their unique Buffs stripped.",
+  [
+   "nu"
+  ]
+ ],
+ "Stoppable (Punish Heavy)": [
+  "Punish Heavies for Grit."
+ ],
+ "Stoppable (Punish Special)": [
+  "Punish Specials for Grit."
+ ],
+ "Stress Test": [
+  "Block to pause their Buffs, dex to shorten new ones."
+ ],
+ "Strike Back": [
+  "Do not Special into them when they are near a bar.",
+  [
+   "pc"
+  ]
+ ],
+ "Strike Out": [
+  "Striker right after their Special."
+ ],
+ "Striker Vulnerability": [
+  "Bring a hard-hitting Striker."
+ ],
+ "Stun Vulnerability": [
+  "Parry, then hit for triple damage."
+ ],
+ "Stung Once, Twice Shy": [
+  "Wait 6 seconds after each bar before your Special."
+ ],
+ "Stunning Immunity": [
+  "Do not trigger immunities if you need Stun."
+ ],
+ "Stunning Reflection (Poison, Incinerate)": [
+  "Poison or Incinerate them before trying to Stun.",
+  [
+   "poison",
+   "incinerate"
+  ]
+ ],
+ "Stymied Defenses": [
+  "No Evade or Auto-Block, and Armor is ignored: play clean."
+ ],
+ "Subterfuge - Block": [
+  "Well-Timed Block for Fury."
+ ],
+ "Super Power Shield Turbo": [
+  "Hit their block with Special 1 and 2."
+ ],
+ "Super-Masochism": [
+  "Debuffs bounce back: time them inside the cooldown, or be immune to your own.",
+  [
+   "raw"
+  ]
+ ],
+ "Supercharge": [
+  "Drain, burn or lock.",
+  [
+   "pc"
+  ]
+ ],
+ "Superiority: Even Footing": [
+  "Match their class for the bonus."
+ ],
+ "Superiority: Paragon": [
+  "Bring a #Hero for the bonus."
+ ],
+ "Superiority: Scoundrel": [
+  "Bring a #Villain for the bonus."
+ ],
+ "Superiority: Top Dog": [
+  "Bring class advantage for the bonus."
+ ],
+ "Superiority: Underdog": [
+  "Bring class disadvantage for the bonus and 40% Attack."
+ ],
+ "Suppressive Barrage": [
+  "Dex rather than block."
+ ],
+ "Surge Protector": [
+  "Land Basics, then a Special, for burst damage."
+ ],
+ "Swing and a Miss": [
+  "Falter them for Fury."
+ ],
+ "Swipe Left. The Other Left!": [
+  "Wait out the reversal, or be immune."
+ ],
+ "Tactical Adjustment": [
+  "Bleed immune attackers feed Nick charges unless they are Mutants."
+ ],
+ "Take Your Medicine": [
+  "Well-Timed Block to Tranquilize."
+ ],
+ "Take the Bait": [
+  "Use Mediums to set the Root trap."
+ ],
+ "Tantrum": [
+  "Concuss, Disorient, Enervate or Taunt them before knocking down.",
+  [
+   "nd"
+  ]
+ ],
+ "Tech Ascendancy": [
+  "Tech or Cosmic attackers."
+ ],
+ "Technical Supression": [
+  "Tech attackers Heal Block with Specials."
+ ],
+ "Tenacity": [
+  "Use effects that reapply or are Passive."
+ ],
+ "The Best Defense...": [
+  "Use True Strike.",
+  [
+   "ts",
+   "aar"
+  ]
+ ],
+ "The Floor is Lava": [
+  "Do not knock them down with non-damaging Debuffs on them, or be Incinerate resistant."
+ ],
+ "The Walls Are Closing In": [
+  "Spend 10 of every 30 seconds with a back to the wall."
+ ],
+ "Third Law": [
+  "Do not gain Unblockable, Unstoppable, Indestructible, Power Gain or Evade.",
+  [
+   "raw"
+  ]
+ ],
+ "Thunderstruck": [
+  "Shock them or deal almost nothing.",
+  [
+   "shock"
+  ]
+ ],
+ "Ticking Time Bomb": [
+  "Hit their block to remove Fuses before three."
+ ],
+ "Time to Strike": [
+  "Heal Block or Power Lock them.",
+  [
+   "hb"
+  ]
+ ],
+ "Timing is Everything": [
+  "Dodge back, hold block and release as the 0.6 second timer ends."
+ ],
+ "To Defenestrate Is To Care": [
+  "Special straight after your Heavy for an Unblockable."
+ ],
+ "Tough as Nails": [
+  "Keep hitting, or Armor Break.",
+  [
+   "ab"
+  ]
+ ],
+ "Tranquility": [
+  "Plan around the 20 second reset."
+ ],
+ "Transducer": [
+  "Use it quickly; your Power leaks."
+ ],
+ "Trap Nodes Disabled": [
+  "The boss's trap nodes are off."
+ ],
+ "True Focus": [
+  "Evade will not work."
+ ],
+ "True Lies": [
+  "Do not rely on True Strike or True Accuracy."
+ ],
+ "Tunnel Vision": [
+  "Never repeat an action."
+ ],
+ "Turn the Tide": [
+  "Use the Special that is currently lit."
+ ],
+ "Turtling": [
+  "Hit every 6 seconds."
+ ],
+ "Two To Tango": [
+  "Combo Shield for both under 30."
+ ],
+ "UNLIMITED POWER!": [
+  "Apply as few Debuffs as you can.",
+  [
+   "raw"
+  ]
+ ],
+ "Unavoidable Destiny": [
+  "Never bring an immunity that triggers here.",
+  [
+   "noimm"
+  ]
+ ],
+ "Unblockable Specials": [
+  "Dex their Specials."
+ ],
+ "Under Pressure": [
+  "Do not dash back twice quickly."
+ ],
+ "Under Pressure - Passive": [
+  "Do not dash back twice quickly."
+ ],
+ "Underhanded Comment": [
+  "Nullify their Buffs.",
+  [
+   "nu"
+  ]
+ ],
+ "Unmastered (Regeneration)": [
+  "No Salve or Willpower."
+ ],
+ "Unnatural Selection (Untouchable)": [
+  "Wait 2 seconds after their Specials."
+ ],
+ "Unstoppable Force": [
+  "Use an Unstoppable attacker.",
+  [
+   "unst"
+  ]
+ ],
+ "Unwavering Combo": [
+  "Their combo scaling never resets."
+ ],
+ "Vigor": [
+  "Heal Block.",
+  [
+   "hb"
+  ]
+ ],
+ "Vigorous Assault": [
+  "Heal Block.",
+  [
+   "hb"
+  ]
+ ],
+ "Vital Strikes": [
+  "Do not block."
+ ],
+ "Warpath": [
+  "Purify carefully and intercept to cash their Furies."
+ ],
+ "Wavering Will - Heavy": [
+  "Heavy first, then reduce Ability Accuracy.",
+  [
+   "aar"
+  ]
+ ],
+ "Wavering Will - Intercept": [
+  "Intercept first, then reduce Ability Accuracy.",
+  [
+   "aar"
+  ]
+ ],
+ "Wax On Wax Off": [
+  "Nullify to Purify yourself.",
+  [
+   "nu"
+  ]
+ ],
+ "While the Iron is Hot": [
+  "Hit them at their wall for Prowess, then Special."
+ ],
+ "Whittle Down": [
+  "Keep three Debuffs on them.",
+  [
+   "nd",
+   "dot"
+  ]
+ ],
+ "Window of Opportunity - Stun": [
+  "Do not Stun while the immunity is up."
+ ],
+ "Wombo Combo": [
+  "Knock down after their Special to cash the Prowess."
+ ],
+ "Wounded Animal": [
+  "Do not Heal Block or remove their Regeneration.",
+  [
+   "raw"
+  ]
+ ],
+ "You Are Already Dead (Light Combo Ender)": [
+  "End on a Light within 6 seconds, or dex their Special's last hit."
+ ],
+ "You Can't See Me": [
+  "Hit their block between Well-Timed Blocks."
+ ],
+ "You Spiral Me Round": [
+  "Spiral throws blades with Specials; dex them."
+ ],
+ "Zero to Hero": [
+  "Stay far to pause the Indestructible."
+ ]
+}

@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import CompleteToggle from '../../../components/CompleteToggle.astro';
 import QuestMap from '../../../components/QuestMap.astro';
+import FightList from '../../../components/FightList.astro';
 import guides from '../../../data/eventGuides.json';
 import eventMaps from '../../../data/eventMaps.json';
 
@@ -99,6 +100,7 @@ const champLink = (name: string) => slugOf.get(name.replace(/’/g, "'").toLower
             <ul class="mt-2 space-y-1 text-zinc-300">{q.gates.map((g) => <li><strong class="text-zinc-100">{g.slice(0, g.indexOf(': '))}:</strong> {g.slice(g.indexOf(': ') + 2)}</li>)}</ul>
           </details>
         )}
+        <FightList id={q.map} globalNodes={q.globalNodes?.map((n) => n.name)} gates={q.gates} restrictions={q.restrictions} classPairs={!!q.pathNodes} />
         <QuestMap id={q.map} db={eventMaps} heading="Map and nodes" sourceUrl={`https://www.mcocvault.com/quests/${q.map}`} />
       </section>
     ))}
