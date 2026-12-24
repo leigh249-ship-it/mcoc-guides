@@ -74,7 +74,7 @@ const shareImage = new URL('/og-image.png', Astro.site).href;
           <button
             id="open-mobile-nav"
             type="button"
-            class="min-[1240px]:hidden p-2 -ml-2 rounded-lg text-zinc-400 hover:text-zinc-100 hover:bg-zinc-900"
+            class="min-[1180px]:hidden p-2 -ml-2 rounded-lg text-zinc-400 hover:text-zinc-100 hover:bg-zinc-900"
             aria-label="Open menu"
             aria-expanded="false"
           >
@@ -87,7 +87,7 @@ const shareImage = new URL('/og-image.png', Astro.site).href;
             MCOC<span class="text-blue-500">Guides</span>
           </a>
 
-          <nav class="hidden min-[1240px]:flex items-center gap-1">
+          <nav class="hidden min-[1180px]:flex items-center gap-1">
             {navLinks.map((link) => {
               const isActive = currentPath.startsWith(link.href) || (link.href === '/story' && currentPath.startsWith('/epilogue'));
               const linkClass = `px-3 py-1.5 rounded-md text-sm font-medium whitespace-nowrap transition ${
@@ -139,7 +139,7 @@ const shareImage = new URL('/og-image.png', Astro.site).href;
 
       <nav
         id="mobile-nav"
-        class="hidden min-[1240px]:hidden border-t border-zinc-800 bg-zinc-950 px-4 py-3 space-y-1"
+        class="hidden min-[1180px]:hidden border-t border-zinc-800 bg-zinc-950 px-4 py-3 space-y-1"
       >
         {navLinks.map((link) => {
           const isActive = currentPath.startsWith(link.href) || (link.href === '/story' && currentPath.startsWith('/epilogue'));
