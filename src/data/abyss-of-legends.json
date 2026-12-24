@@ -439,7 +439,7 @@
   },
   {
    "n": 15,
-   "defender": "Cyclops (Blue Team)",
+   "defender": "Cyclops (New Xavier School)",
    "cls": "Mutant",
    "hp": "5.78M",
    "ability": "Unique 2-Mode Abyssal Enhancement: Gains 1 bar every 10s (no hit power). Starts in SPREADSHOT MODE (Dexterity disabled, Evade/Auto-Block -100% AAR, Parry grants 100% Perfect Block carrying through whole special!). Switches after every Special to OVERCHARGED MODE (Specials are Unblockable & cannot Miss — MUST DEX!).",
@@ -586,8 +586,8 @@
   {
    "name": "Path 1 — Easy Path (First-Time Completion)",
    "count": 20,
-   "roadblocks": "Mephisto, Iron Man (IW) <15%, Mordo, Cyclops (Blue Team), Invisible Woman, Nameless Collector",
-   "order": "Thing -> Omega Red -> Quake -> Medusa -> Mephisto -> Captain Marvel (Movie) -> Ghost -> Iron Man (IW) -> Joe Fixit -> Mordo -> Venom the Duck -> Howard the Duck -> Hyperion -> The Champion -> Cyclops (Blue Team) -> Loki -> Ægon -> Invisible Woman -> Cull Obsidian -> Nameless Collector",
+   "roadblocks": "Mephisto, Iron Man (IW) <15%, Mordo, Cyclops (New Xavier School), Invisible Woman, Nameless Collector",
+   "order": "Thing -> Omega Red -> Quake -> Medusa -> Mephisto -> Captain Marvel (Movie) -> Ghost -> Iron Man (IW) -> Joe Fixit -> Mordo -> Venom the Duck -> Howard the Duck -> Hyperion -> The Champion -> Cyclops (New Xavier School) -> Loki -> Ægon -> Invisible Woman -> Cull Obsidian -> Nameless Collector",
    "strategy": "First-time completion, Mutant Domination, Carina's Challengers, and Vol. 4 Hero/Villain Abyss runs.",
    "difficulty": {
     "rating": "4/5 - Very Hard",
@@ -598,7 +598,7 @@
    "name": "Path 3/1 Short Hybrid (Modern Carina Shortcut — 17 Fights)",
    "count": 17,
    "roadblocks": "Darkhawk, Luke Cage (Unblockable/Unstoppable Intercept), Old Man Logan, Havok, Dormammu, Nameless Collector",
-   "order": "Darkhawk -> Luke Cage -> [Turn Down] Old Man Logan -> Havok -> Dormammu -> [Merge onto Path 1] Joe Fixit -> Mordo -> Venom the Duck -> Howard the Duck -> Hyperion -> The Champion -> Cyclops (Blue Team) -> Loki -> Ægon -> Invisible Woman -> Cull Obsidian -> Nameless Collector",
+   "order": "Darkhawk -> Luke Cage -> [Turn Down] Old Man Logan -> Havok -> Dormammu -> [Merge onto Path 1] Joe Fixit -> Mordo -> Venom the Duck -> Howard the Duck -> Hyperion -> The Champion -> Cyclops (New Xavier School) -> Loki -> Ægon -> Invisible Woman -> Cull Obsidian -> Nameless Collector",
    "strategy": "Modern 7-Star Vol. 4 Carina's Challenges (skips 8 Path 1 fights including Omega Red, Mephisto, Ghost, IMIW for 5 fights!).",
    "difficulty": {
     "rating": "4/5 - Very Hard",

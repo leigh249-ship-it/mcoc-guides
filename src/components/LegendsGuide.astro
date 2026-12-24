@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import CompleteToggle from './CompleteToggle.astro';
+import LegendsMap from './LegendsMap.astro';
 const { data } = Astro.props;
 
 const diffStyle = (s: number) => (s >= 4 ? 'text-red-300 border-red-500/40 bg-red-500/10' : s === 3 ? 'text-amber-300 border-amber-500/40 bg-amber-500/10' : 'text-emerald-300 border-emerald-500/40 bg-emerald-500/10');
@@ -61,6 +62,8 @@ const hasNotes = data.rewards.some((r: any) => r.notes);
       </div>
     </section>
 
+    <LegendsMap id={data.slug} fights={data.fights} />
+
     <section class="space-y-4">
       <h2 class="text-xl font-bold border-b border-zinc-800 pb-2">{data.fightsTitle}</h2>
       <nav class="flex flex-wrap gap-2 text-xs">
@@ -107,6 +110,7 @@ const hasNotes = data.rewards.some((r: any) => r.notes);
 
     <section class="space-y-3">
       <h2 class="text-xl font-bold border-b border-zinc-800 pb-2">All exploration paths</h2>
+      <p class="text-sm text-amber-300">For the route itself, use the runs on <a class="underline" href="#map">the map</a>. The orders below are older notes, and from Path 2 on some of them do not match the map. The roadblocks and tips still apply.</p>
       <div class="space-y-3">
         {data.paths.map((p: any) => (
           <div class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 text-sm space-y-2">
