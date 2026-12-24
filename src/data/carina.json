@@ -2336,76 +2336,68 @@
           {
             "fightNumber": 1,
             "defender": "Hercules",
-            "approxHp": "Left Path",
             "primaryChamp": "Nimrod / Ultron",
             "backupChamp": "Warlock / Dragon Man",
-            "notes": "Bait SP1/SP2 cleanly; manage Immortality timer and avoid eating cornered combos."
+            "notes": "Stay close so his Indestructible and Unblockable Buffs count down, knock him down to clear your Concussions and never go 6 seconds without a hit. Matchup: Bait SP1/SP2 cleanly; manage Immortality timer and avoid eating cornered combos."
           },
           {
             "fightNumber": 2,
             "defender": "Havok",
-            "approxHp": "Left Path",
             "primaryChamp": "Warlock",
             "backupChamp": "Ultron / Nimrod",
-            "notes": "Warlock's permanent Armor Up completely shuts down Havok's Plasma Detonation!"
+            "notes": "You are Heal Blocked. Parry to keep an Armor Up running and keep hitting so you are never Armor Broken. A Precision buff on top of Armor Up cancels both. Matchup: Warlock's permanent Armor Up completely shuts down Havok's Plasma Detonation!"
           },
           {
             "fightNumber": 3,
             "defender": "Warlock",
-            "approxHp": "Left Path",
             "primaryChamp": "Ultron / Nebula",
             "backupChamp": "Dragon Man / Warlock",
-            "notes": "Watch Infection and disable Willpower if taking Degen; Nebula's Shock bursts or Ultron's Evade/Regen handle him well."
+            "notes": "Only Critical Hits damage him and basic attacks do nothing: intercept for guaranteed crits, then use a Special. Matchup: Watch Infection and disable Willpower if taking Degen; Nebula's Shock bursts or Ultron's Evade/Regen handle him well."
           },
           {
             "fightNumber": 4,
             "defender": "Nick Fury",
-            "approxHp": "Left Path",
             "primaryChamp": "Nimrod / Warlock",
             "backupChamp": "Ultron / Omega Sentinel",
-            "notes": "Push past Decoy into Real Nick Fury; Warlock/Omega Sentinel shut down his healing cleanly."
+            "notes": "Do not strike his Block (Bleed) and block sparingly (Disorient). He chains Specials while you have a debuff, and has a second life. Matchup: Push past Decoy into Real Nick Fury; Warlock/Omega Sentinel shut down his healing cleanly."
           },
           {
             "fightNumber": 5,
             "defender": "M.O.D.O.K.",
-            "approxHp": "Left Path",
             "primaryChamp": "Warlock / Dragon Man",
             "backupChamp": "Ultron / Nebula",
-            "notes": "Mid-path swap before Fight 5! Use Heavy attacks to break Flux/Auto-Block and punish SP1/SP2 cleanly."
+            "notes": "Stay in range, avoid Heavy knockdowns and do not feed his Block. A well-timed block as he dashes in removes his Stun immunity. Power resets every 20 seconds. Matchup: Mid-path swap before Fight 5! Use Heavy attacks to break Flux/Auto-Block and punish SP1/SP2 cleanly."
           },
           {
             "fightNumber": 6,
             "defender": "Blade",
-            "approxHp": "Left Path",
             "primaryChamp": "Ultron / Warlock",
             "backupChamp": "Dragon Man / Nimrod",
-            "notes": "Double-immune #Robots ignore Blade's Bleeds completely; bait SP1/SP2 cleanly."
+            "notes": "His Specials are Unblockable. Use your own before he does to clear surge charges, and do not let him hit you or your Block while his shield is up. Matchup: Double-immune #Robots ignore Blade's Bleeds completely; bait SP1/SP2 cleanly."
           },
           {
             "fightNumber": 7,
             "defender": "Terrax",
-            "approxHp": "Left Path",
             "primaryChamp": "Dragon Man / Ultron",
             "backupChamp": "Warlock / Nebula",
-            "notes": "Stay clear of Rock Field when Terrax throws specials; Dragon Man's corner pressure melts him."
+            "notes": "Keep debuffs on him to cut the damage you take back, keep him above one bar of Power, throw a Special before your 15 hit charges run out and intercept to drop his Protection. Matchup: Stay clear of Rock Field when Terrax throws specials; Dragon Man's corner pressure melts him."
           },
           {
             "fightNumber": 8,
             "defender": "Dragon Man",
-            "approxHp": "Left Path",
             "primaryChamp": "Warlock / Nimrod",
             "backupChamp": "Dragon Man / Ultron",
-            "notes": "Manage Dragon Man's Power Gain by blocking/punishing SP1 cleanly; watch Cornered."
+            "notes": "Parry to Armor Break him, and watch the Unstoppable every 8 seconds, the Unblockable charges and his fast Power gain. Matchup: Manage Dragon Man's Power Gain by blocking/punishing SP1 cleanly; watch Cornered."
           },
           {
             "fightNumber": 9,
-            "defender": "Nameless Thanos (Boss)",
-            "approxHp": "Boss",
+            "defender": "Nameless Thanos",
             "primaryChamp": "Dragon Man / Warlock",
             "backupChamp": "Ultron / Guillotine 2099",
-            "notes": "Nameless Thanos: Phase 1 intercept/heavy through Bleed; Phase 2 Reverse Controls; Phase 3 (below 40% Stun Immune) intercept to trigger Safeguard before SP3."
+            "notes": "No Power until 95% health, then stones add up to three bars at 65% and 30%. Back off while he has Death Touch. Matchup: Nameless Thanos: Phase 1 intercept/heavy through Bleed; Phase 2 Reverse Controls; Phase 3 (below 40% Stun Immune) intercept to trigger Safeguard before SP3."
           }
-        ]
+        ],
+        "mapId": "me_painquest_accpt_quest"
       }
     },
     {
@@ -2447,76 +2439,68 @@
           {
             "fightNumber": 1,
             "defender": "Peni Parker",
-            "approxHp": "Right Path",
             "primaryChamp": "Ghost / Juggernaut",
             "backupChamp": "Crossbones / Red Hulk",
-            "notes": "Break Peni's Sync Shield with heavy/burst hits; Ghost SP2 melts her cleanly."
+            "notes": "Stay close (you heal up close and take damage far away), land a Special at least every 10 seconds, and reset your Light, Medium and Heavy charges with Specials. Well-timed blocks build a fuse that explodes. Matchup: Break Peni's Sync Shield with heavy/burst hits; Ghost SP2 melts her cleanly."
           },
           {
             "fightNumber": 2,
             "defender": "Ikaris",
-            "approxHp": "Right Path",
             "primaryChamp": "Juggernaut",
             "backupChamp": "Ghost / Baron Zemo",
-            "notes": "Juggernaut's Unstoppable + Nullify/Stagger smashes through Ikaris's Energize bursts."
+            "notes": "Knock him down to drop his Protection. Do not intercept his dash, which makes him debuff immune, and remember Stuns give him Fury. Matchup: Juggernaut's Unstoppable + Nullify/Stagger smashes through Ikaris's Energize bursts."
           },
           {
             "fightNumber": 3,
             "defender": "Scorpion",
-            "approxHp": "Right Path",
             "primaryChamp": "Crossbones / Baron Zemo",
             "backupChamp": "Ghost / Luke Cage",
-            "notes": "Shrug/Cleanse Scorpion's Sting debuffs; punish SP2 cleanly."
+            "notes": "Spend each bar within 8 seconds of filling it but never sit at zero, leave 15 seconds between Specials and knock him down to drop his Protection. Matchup: Shrug/Cleanse Scorpion's Sting debuffs; punish SP2 cleanly."
           },
           {
             "fightNumber": 4,
             "defender": "Kraven",
-            "approxHp": "Right Path",
             "primaryChamp": "Ghost / Juggernaut",
             "backupChamp": "Baron Zemo / Crossbones",
-            "notes": "Watch Kraven's Traps and Root; Ghost phases traps/DoTs effortlessly."
+            "notes": "You gain a bar only when he uses a Special. Do not fall far behind (Root), do not Nullify his buffs, and avoid blocking more than you must. Matchup: Watch Kraven's Traps and Root; Ghost phases traps/DoTs effortlessly."
           },
           {
             "fightNumber": 5,
-            "defender": "Overseer",
-            "approxHp": "Right Path",
+            "defender": "The Overseer",
             "primaryChamp": "Juggernaut / Crossbones",
             "backupChamp": "Baron Zemo / Luke Cage",
-            "notes": "Swap into all-#Thunderbolts here! Manage Encroaching Stun with Zemo Cleanse or Crossbones Shrug."
+            "notes": "You are Heal Blocked. Be on a Special when the 20-second Stun is due, keep your Power below his and do not attack into his Well-Timed Block. Matchup: Swap into all-#Thunderbolts here! Manage Encroaching Stun with Zemo Cleanse or Crossbones Shrug."
           },
           {
             "fightNumber": 6,
             "defender": "Crossbones",
-            "approxHp": "Right Path",
             "primaryChamp": "Ghost / Luke Cage",
             "backupChamp": "Juggernaut / Red Hulk",
-            "notes": "Transfer Bane cleanly; Luke Cage ignores Bleed and tanks hits safely."
+            "notes": "You need three buffs to damage him. His Block heals him when struck by him on yours and can poison you, and the first hit of the fight places a Curse, so land it. Matchup: Transfer Bane cleanly; Luke Cage ignores Bleed and tanks hits safely."
           },
           {
             "fightNumber": 7,
             "defender": "Bishop",
-            "approxHp": "Right Path",
             "primaryChamp": "Ghost / Juggernaut",
             "backupChamp": "Luke Cage / Red Hulk",
-            "notes": "Watch Bishop's Prowess/Energy feedback; Ghost phases SP1/SP2 cleanly."
+            "notes": "Stay close to generate Power, pass the Meltdown timer back with a Special, never use the same Special twice in a row and keep making contact. Matchup: Watch Bishop's Prowess/Energy feedback; Ghost phases SP1/SP2 cleanly."
           },
           {
             "fightNumber": 8,
             "defender": "Dormammu",
-            "approxHp": "Right Path",
             "primaryChamp": "Juggernaut / Luke Cage",
             "backupChamp": "Red Hulk / Ghost",
-            "notes": "Manage Degen/Buff transfer cleanly; bait SP2."
+            "notes": "You need three buffs to damage him. Knock him down to move your Degeneration onto him, and wait out the Evade and Unstoppable after his Specials. Matchup: Manage Degen/Buff transfer cleanly; bait SP2."
           },
           {
             "fightNumber": 9,
-            "defender": "Nameless Thanos (Boss)",
-            "approxHp": "Boss",
+            "defender": "Nameless Thanos",
             "primaryChamp": "Juggernaut (MVP)",
             "backupChamp": "Ghost / Luke Cage",
-            "notes": "Juggernaut's Reverse Controls immunity dominates Phase 2 of Nameless Thanos and bursts Phase 3 rapidly."
+            "notes": "No Power until 95% health, then stones add up to three bars at 65% and 30%. Back off while he has Death Touch. Matchup: Juggernaut's Reverse Controls immunity dominates Phase 2 of Nameless Thanos and bursts Phase 3 rapidly."
           }
-        ]
+        ],
+        "mapId": "me_painquest_accpt_quest"
       }
     },
     {
@@ -2558,76 +2542,68 @@
           {
             "fightNumber": 1,
             "defender": "Peni Parker",
-            "approxHp": "Right Path",
             "primaryChamp": "Magneto (Red)",
             "backupChamp": "Juggernaut / Toad",
-            "notes": "Magneto (#Metal!) turns Peni Parker into an easy SP3 nuke."
+            "notes": "Stay close (you heal up close and take damage far away), land a Special at least every 10 seconds, and reset your Light, Medium and Heavy charges with Specials. Well-timed blocks build a fuse that explodes. Matchup: Magneto (#Metal!) turns Peni Parker into an easy SP3 nuke."
           },
           {
             "fightNumber": 2,
             "defender": "Ikaris",
-            "approxHp": "Right Path",
             "primaryChamp": "Juggernaut",
             "backupChamp": "Scarlet Witch / Rogue",
-            "notes": "Juggernaut crushes Ikaris's buff/energize loops with Mystic class advantage."
+            "notes": "Knock him down to drop his Protection. Do not intercept his dash, which makes him debuff immune, and remember Stuns give him Fury. Matchup: Juggernaut crushes Ikaris's buff/energize loops with Mystic class advantage."
           },
           {
             "fightNumber": 3,
             "defender": "Scorpion",
-            "approxHp": "Right Path",
             "primaryChamp": "Toad / Juggernaut",
             "backupChamp": "Rogue / Magneto (Red)",
-            "notes": "Toad's Poison immunity + Regen shrugs Scorpion's chip; punish SP2."
+            "notes": "Spend each bar within 8 seconds of filling it but never sit at zero, leave 15 seconds between Specials and knock him down to drop his Protection. Matchup: Toad's Poison immunity + Regen shrugs Scorpion's chip; punish SP2."
           },
           {
             "fightNumber": 4,
             "defender": "Kraven",
-            "approxHp": "Right Path",
             "primaryChamp": "Juggernaut",
             "backupChamp": "Rogue / Toad",
-            "notes": "Keep unstoppable momentum going and respect Kraven's Root traps."
+            "notes": "You gain a bar only when he uses a Special. Do not fall far behind (Root), do not Nullify his buffs, and avoid blocking more than you must. Matchup: Keep unstoppable momentum going and respect Kraven's Root traps."
           },
           {
             "fightNumber": 5,
-            "defender": "Overseer",
-            "approxHp": "Right Path",
+            "defender": "The Overseer",
             "primaryChamp": "Juggernaut / Rogue",
             "backupChamp": "Toad / Magneto (Red)",
-            "notes": "Mid-path swap into all-#Brotherhood! Time Encroaching Stun cleanly."
+            "notes": "You are Heal Blocked. Be on a Special when the 20-second Stun is due, keep your Power below his and do not attack into his Well-Timed Block. Matchup: Mid-path swap into all-#Brotherhood! Time Encroaching Stun cleanly."
           },
           {
             "fightNumber": 6,
             "defender": "Crossbones",
-            "approxHp": "Right Path",
             "primaryChamp": "Toad / Juggernaut",
             "backupChamp": "Magneto (Red) / Rogue",
-            "notes": "Time Bane transfers carefully; Toad's healing offsets chip."
+            "notes": "You need three buffs to damage him. His Block heals him when struck by him on yours and can poison you, and the first hit of the fight places a Curse, so land it. Matchup: Time Bane transfers carefully; Toad's healing offsets chip."
           },
           {
             "fightNumber": 7,
             "defender": "Bishop",
-            "approxHp": "Right Path",
             "primaryChamp": "Juggernaut / Rogue",
             "backupChamp": "Toad",
-            "notes": "Bait SP1/SP2 and avoid feeding Bishop energy/Prowess; Juggernaut bursts through."
+            "notes": "Stay close to generate Power, pass the Meltdown timer back with a Special, never use the same Special twice in a row and keep making contact. Matchup: Bait SP1/SP2 and avoid feeding Bishop energy/Prowess; Juggernaut bursts through."
           },
           {
             "fightNumber": 8,
             "defender": "Dormammu",
-            "approxHp": "Right Path",
             "primaryChamp": "Juggernaut / Scarlet Witch",
             "backupChamp": "Rogue / Toad",
-            "notes": "Keep buffs controlled to minimize Dormammu's Degen; bait SP2."
+            "notes": "You need three buffs to damage him. Knock him down to move your Degeneration onto him, and wait out the Evade and Unstoppable after his Specials. Matchup: Keep buffs controlled to minimize Dormammu's Degen; bait SP2."
           },
           {
             "fightNumber": 9,
-            "defender": "Nameless Thanos (Boss)",
-            "approxHp": "Boss",
+            "defender": "Nameless Thanos",
             "primaryChamp": "Juggernaut (MVP)",
             "backupChamp": "Magneto (Red) / Rogue",
-            "notes": "Juggernaut is Reverse-Controls immune for Thanos Phase 2 and hits hard through Phase 3 Safeguard intercepts."
+            "notes": "No Power until 95% health, then stones add up to three bars at 65% and 30%. Back off while he has Death Touch. Matchup: Juggernaut is Reverse-Controls immune for Thanos Phase 2 and hits hard through Phase 3 Safeguard intercepts."
           }
-        ]
+        ],
+        "mapId": "me_painquest_accpt_quest"
       }
     },
     {
@@ -2669,76 +2645,68 @@
           {
             "fightNumber": 1,
             "defender": "Peni Parker",
-            "approxHp": "Right Path",
             "primaryChamp": "Future Ant-Man / Cosmic Ghost Rider",
             "backupChamp": "America Chavez / Absorbing Man",
-            "notes": "Power-control or burst through Sync Shield cleanly."
+            "notes": "Stay close (you heal up close and take damage far away), land a Special at least every 10 seconds, and reset your Light, Medium and Heavy charges with Specials. Well-timed blocks build a fuse that explodes. Matchup: Power-control or burst through Sync Shield cleanly."
           },
           {
             "fightNumber": 2,
             "defender": "Ikaris",
-            "approxHp": "Right Path",
             "primaryChamp": "America Chavez / Kushala",
             "backupChamp": "Absorbing Man",
-            "notes": "Chavez's Negative Dimensions punish Ikaris's Power Gain; Kushala melts his buffs."
+            "notes": "Knock him down to drop his Protection. Do not intercept his dash, which makes him debuff immune, and remember Stuns give him Fury. Matchup: Chavez's Negative Dimensions punish Ikaris's Power Gain; Kushala melts his buffs."
           },
           {
             "fightNumber": 3,
             "defender": "Scorpion",
-            "approxHp": "Right Path",
             "primaryChamp": "Absorbing Man / Future Ant-Man",
             "backupChamp": "America Chavez",
-            "notes": "Absorbing Man's immunities and Regen shrug Scorpion's Sting pressure."
+            "notes": "Spend each bar within 8 seconds of filling it but never sit at zero, leave 15 seconds between Specials and knock him down to drop his Protection. Matchup: Absorbing Man's immunities and Regen shrug Scorpion's Sting pressure."
           },
           {
             "fightNumber": 4,
             "defender": "Kraven",
-            "approxHp": "Right Path",
             "primaryChamp": "America Chavez / Kushala",
             "backupChamp": "Absorbing Man",
-            "notes": "Respect Kraven's Root/Traps; Chavez heavy-chains safely."
+            "notes": "You gain a bar only when he uses a Special. Do not fall far behind (Root), do not Nullify his buffs, and avoid blocking more than you must. Matchup: Respect Kraven's Root/Traps; Chavez heavy-chains safely."
           },
           {
             "fightNumber": 5,
-            "defender": "Overseer",
-            "approxHp": "Right Path",
+            "defender": "The Overseer",
             "primaryChamp": "America Chavez / Absorbing Man",
             "backupChamp": "Kushala / Future Ant-Man",
-            "notes": "Mid-path swap into all-#Dimensional Being! Manage Encroaching Stun timers with special throws."
+            "notes": "You are Heal Blocked. Be on a Special when the 20-second Stun is due, keep your Power below his and do not attack into his Well-Timed Block. Matchup: Mid-path swap into all-#Dimensional Being! Manage Encroaching Stun timers with special throws."
           },
           {
             "fightNumber": 6,
             "defender": "Crossbones",
-            "approxHp": "Right Path",
             "primaryChamp": "Absorbing Man / Kushala",
             "backupChamp": "America Chavez",
-            "notes": "Transfer Bane cleanly and punish Crossbones's Furies with Mystic control."
+            "notes": "You need three buffs to damage him. His Block heals him when struck by him on yours and can poison you, and the first hit of the fight places a Curse, so land it. Matchup: Transfer Bane cleanly and punish Crossbones's Furies with Mystic control."
           },
           {
             "fightNumber": 7,
             "defender": "Bishop",
-            "approxHp": "Right Path",
             "primaryChamp": "Absorbing Man / Future Ant-Man",
             "backupChamp": "America Chavez",
-            "notes": "Absorbing Man (Magma/Uru form) or Future Ant-Man mitigates Bishop's energy bursts."
+            "notes": "Stay close to generate Power, pass the Meltdown timer back with a Special, never use the same Special twice in a row and keep making contact. Matchup: Absorbing Man (Magma/Uru form) or Future Ant-Man mitigates Bishop's energy bursts."
           },
           {
             "fightNumber": 8,
             "defender": "Dormammu",
-            "approxHp": "Right Path",
             "primaryChamp": "America Chavez / Absorbing Man",
             "backupChamp": "Kushala",
-            "notes": "Chavez punishes Dormammu's power gain cleanly; bait SP2."
+            "notes": "You need three buffs to damage him. Knock him down to move your Degeneration onto him, and wait out the Evade and Unstoppable after his Specials. Matchup: Chavez punishes Dormammu's power gain cleanly; bait SP2."
           },
           {
             "fightNumber": 9,
-            "defender": "Nameless Thanos (Boss)",
-            "approxHp": "Boss",
+            "defender": "Nameless Thanos",
             "primaryChamp": "America Chavez (MVP)",
             "backupChamp": "Absorbing Man / Kushala",
-            "notes": "Chavez's heavy-special rhythm and tankiness dominate Nameless Thanos through all 3 phases."
+            "notes": "No Power until 95% health, then stones add up to three bars at 65% and 30%. Back off while he has Death Touch. Matchup: Chavez's heavy-special rhythm and tankiness dominate Nameless Thanos through all 3 phases."
           }
-        ]
+        ],
+        "mapId": "me_painquest_accpt_quest"
       }
     },
     {
@@ -2780,76 +2748,68 @@
           {
             "fightNumber": 1,
             "defender": "Peni Parker",
-            "approxHp": "Right Path",
             "primaryChamp": "Medusa / Guardian",
             "backupChamp": "America Chavez / She-Hulk",
-            "notes": "Medusa's Armor Shattered shuts down Peni's Tech kit completely!"
+            "notes": "Stay close (you heal up close and take damage far away), land a Special at least every 10 seconds, and reset your Light, Medium and Heavy charges with Specials. Well-timed blocks build a fuse that explodes. Matchup: Medusa's Armor Shattered shuts down Peni's Tech kit completely!"
           },
           {
             "fightNumber": 2,
             "defender": "Ikaris",
-            "approxHp": "Right Path",
             "primaryChamp": "America Chavez / Nico Minoru",
             "backupChamp": "She-Hulk / Sasquatch",
-            "notes": "Chavez and Nico feast on Ikaris's Power Gain & Energize buffs."
+            "notes": "Knock him down to drop his Protection. Do not intercept his dash, which makes him debuff immune, and remember Stuns give him Fury. Matchup: Chavez and Nico feast on Ikaris's Power Gain & Energize buffs."
           },
           {
             "fightNumber": 3,
             "defender": "Scorpion",
-            "approxHp": "Right Path",
             "primaryChamp": "She-Hulk / Photon",
             "backupChamp": "Guardian / Medusa",
-            "notes": "She-Hulk is Poison-immune; punish Scorpion's SP2 cleanly."
+            "notes": "Spend each bar within 8 seconds of filling it but never sit at zero, leave 15 seconds between Specials and knock him down to drop his Protection. Matchup: She-Hulk is Poison-immune; punish Scorpion's SP2 cleanly."
           },
           {
             "fightNumber": 4,
             "defender": "Kraven",
-            "approxHp": "Right Path",
             "primaryChamp": "America Chavez / She-Hulk",
             "backupChamp": "Guardian / Sasquatch",
-            "notes": "Watch Kraven's Traps and Root; She-Hulk's Slow handles Unstoppable cleanly."
+            "notes": "You gain a bar only when he uses a Special. Do not fall far behind (Root), do not Nullify his buffs, and avoid blocking more than you must. Matchup: Watch Kraven's Traps and Root; She-Hulk's Slow handles Unstoppable cleanly."
           },
           {
             "fightNumber": 5,
-            "defender": "Overseer",
-            "approxHp": "Right Path",
+            "defender": "The Overseer",
             "primaryChamp": "America Chavez / She-Hulk",
             "backupChamp": "Guardian / Photon",
-            "notes": "Mid-path swap here! Time specials cleanly through Encroaching Stun."
+            "notes": "You are Heal Blocked. Be on a Special when the 20-second Stun is due, keep your Power below his and do not attack into his Well-Timed Block. Matchup: Mid-path swap here! Time specials cleanly through Encroaching Stun."
           },
           {
             "fightNumber": 6,
             "defender": "Crossbones",
-            "approxHp": "Right Path",
             "primaryChamp": "Guardian / Medusa",
             "backupChamp": "She-Hulk / Sasquatch",
-            "notes": "Transfer Bane cleanly; Guardian's high Block Proficiency keeps HP topped up."
+            "notes": "You need three buffs to damage him. His Block heals him when struck by him on yours and can poison you, and the first hit of the fight places a Curse, so land it. Matchup: Transfer Bane cleanly; Guardian's high Block Proficiency keeps HP topped up."
           },
           {
             "fightNumber": 7,
             "defender": "Bishop",
-            "approxHp": "Right Path",
             "primaryChamp": "Guardian / Photon",
             "backupChamp": "America Chavez / She-Hulk",
-            "notes": "Guardian's high Energy Resistance and SP2 Shock melt Bishop cleanly."
+            "notes": "Stay close to generate Power, pass the Meltdown timer back with a Special, never use the same Special twice in a row and keep making contact. Matchup: Guardian's high Energy Resistance and SP2 Shock melt Bishop cleanly."
           },
           {
             "fightNumber": 8,
             "defender": "Dormammu",
-            "approxHp": "Right Path",
             "primaryChamp": "America Chavez / She-Hulk",
             "backupChamp": "Guardian / Photon",
-            "notes": "Control Dormammu's power cleanly and bait SP2."
+            "notes": "You need three buffs to damage him. Knock him down to move your Degeneration onto him, and wait out the Evade and Unstoppable after his Specials. Matchup: Control Dormammu's power cleanly and bait SP2."
           },
           {
             "fightNumber": 9,
-            "defender": "Nameless Thanos (Boss)",
-            "approxHp": "Boss",
+            "defender": "Nameless Thanos",
             "primaryChamp": "America Chavez / She-Hulk",
             "backupChamp": "Guardian / Photon",
-            "notes": "She-Hulk's Fury ramps and Chavez's durability make Nameless Thanos very manageable."
+            "notes": "No Power until 95% health, then stones add up to three bars at 65% and 30%. Back off while he has Death Touch. Matchup: She-Hulk's Fury ramps and Chavez's durability make Nameless Thanos very manageable."
           }
-        ]
+        ],
+        "mapId": "me_painquest_accpt_quest"
       }
     },
     {
@@ -2891,76 +2851,68 @@
           {
             "fightNumber": 1,
             "defender": "Hercules",
-            "approxHp": "Left Path",
             "primaryChamp": "Spider-Man Supreme / Spider-Ham",
             "backupChamp": "Silk / Spider-Man 2099",
-            "notes": "Spider-Man Supreme feasts on Hercules's buffs; bait SP1/SP2 cleanly."
+            "notes": "Stay close so his Indestructible and Unblockable Buffs count down, knock him down to clear your Concussions and never go 6 seconds without a hit. Matchup: Spider-Man Supreme feasts on Hercules's buffs; bait SP1/SP2 cleanly."
           },
           {
             "fightNumber": 2,
             "defender": "Havok",
-            "approxHp": "Left Path",
             "primaryChamp": "Peni Parker / Spider-Man 2099",
             "backupChamp": "Spider-Ham",
-            "notes": "Peni's Armor/Sync Shield ignores Havok Plasma Detonation cleanly."
+            "notes": "You are Heal Blocked. Parry to keep an Armor Up running and keep hitting so you are never Armor Broken. A Precision buff on top of Armor Up cancels both. Matchup: Peni's Armor/Sync Shield ignores Havok Plasma Detonation cleanly."
           },
           {
             "fightNumber": 3,
             "defender": "Warlock",
-            "approxHp": "Left Path",
             "primaryChamp": "Spider-Man 2099 / Silk",
             "backupChamp": "Spider-Ham / Peni Parker",
-            "notes": "Avoid triggering Regen under Infection; Spider-Man 2099 stays buff-free and melts Warlock."
+            "notes": "Only Critical Hits damage him and basic attacks do nothing: intercept for guaranteed crits, then use a Special. Matchup: Avoid triggering Regen under Infection; Spider-Man 2099 stays buff-free and melts Warlock."
           },
           {
             "fightNumber": 4,
             "defender": "Nick Fury",
-            "approxHp": "Left Path",
             "primaryChamp": "Spider-Ham / Silk",
             "backupChamp": "Spider-Man 2099",
-            "notes": "Porker Poppers shred Nick Fury's rapid specials; push past Decoy cleanly."
+            "notes": "Do not strike his Block (Bleed) and block sparingly (Disorient). He chains Specials while you have a debuff, and has a second life. Matchup: Porker Poppers shred Nick Fury's rapid specials; push past Decoy cleanly."
           },
           {
             "fightNumber": 5,
             "defender": "M.O.D.O.K.",
-            "approxHp": "Left Path",
             "primaryChamp": "Miles Morales (MVP)",
             "backupChamp": "Silk / Spider-Man 2099",
-            "notes": "Mid-path swap into all-#Spider-Verse Heroes! Miles's Camouflage completely cheeses Unblockable M.O.D.O.K."
+            "notes": "Stay in range, avoid Heavy knockdowns and do not feed his Block. A well-timed block as he dashes in removes his Stun immunity. Power resets every 20 seconds. Matchup: Mid-path swap into all-#Spider-Verse Heroes! Miles's Camouflage completely cheeses Unblockable M.O.D.O.K."
           },
           {
             "fightNumber": 6,
             "defender": "Blade",
-            "approxHp": "Left Path",
             "primaryChamp": "Miles Morales / Spider-Man 2099",
             "backupChamp": "Silk / Spider-Ham",
-            "notes": "Miles misses Blade's unblockables cleanly; watch Bleeds."
+            "notes": "His Specials are Unblockable. Use your own before he does to clear surge charges, and do not let him hit you or your Block while his shield is up. Matchup: Miles misses Blade's unblockables cleanly; watch Bleeds."
           },
           {
             "fightNumber": 7,
             "defender": "Terrax",
-            "approxHp": "Left Path",
             "primaryChamp": "Spider-Man 2099 / Silk",
             "backupChamp": "Spider-Ham / Peni Parker",
-            "notes": "Respect Rock Field and bait SP1/SP2; S2099's Wither curbs Terrax's Power Gain."
+            "notes": "Keep debuffs on him to cut the damage you take back, keep him above one bar of Power, throw a Special before your 15 hit charges run out and intercept to drop his Protection. Matchup: Respect Rock Field and bait SP1/SP2; S2099's Wither curbs Terrax's Power Gain."
           },
           {
             "fightNumber": 8,
             "defender": "Dragon Man",
-            "approxHp": "Left Path",
             "primaryChamp": "Spider-Man 2099 / Spider-Ham",
             "backupChamp": "Silk / Miles Morales",
-            "notes": "S2099's buff-free kit avoids feeding Dragon Man; control Power Gain cleanly."
+            "notes": "Parry to Armor Break him, and watch the Unstoppable every 8 seconds, the Unblockable charges and his fast Power gain. Matchup: S2099's buff-free kit avoids feeding Dragon Man; control Power Gain cleanly."
           },
           {
             "fightNumber": 9,
-            "defender": "Nameless Thanos (Boss)",
-            "approxHp": "Boss",
+            "defender": "Nameless Thanos",
             "primaryChamp": "Spider-Man 2099 (MVP)",
             "backupChamp": "Silk / Miles Morales",
-            "notes": "Spider-Man 2099 is the premier Thanos counter here—buff-free, Exhaustion/Wither control, and smooth intercepting in Phase 3."
+            "notes": "No Power until 95% health, then stones add up to three bars at 65% and 30%. Back off while he has Death Touch. Matchup: Spider-Man 2099 is the premier Thanos counter here—buff-free, Exhaustion/Wither control, and smooth intercepting in Phase 3."
           }
-        ]
+        ],
+        "mapId": "me_painquest_accpt_quest"
       }
     },
     {
@@ -3897,60 +3849,54 @@
           {
             "fightNumber": 1,
             "defender": "Titania",
-            "approxHp": "Necro P1",
             "primaryChamp": "Serpent",
             "backupChamp": "Angela / Beta Ray Bill",
-            "notes": "Keep her cornered so she doesn't dash-trigger Haymaker; if Haymaker activates, dash back once and whiff a light to wait it out."
+            "notes": "Each well-timed block builds Tranquilize on you, so block with purpose. Do not dash back twice in quick succession unless you mean to pause her Haymakers. Matchup: Keep her cornered so she doesn't dash-trigger Haymaker; if Haymaker activates, dash back once and whiff a light to wait it out."
           },
           {
             "fightNumber": 2,
             "defender": "Vision (Aarkus)",
-            "approxHp": "Necro P1",
             "primaryChamp": "Kushala / Serpent",
             "backupChamp": "Angela / Odin",
-            "notes": "Kushala melts his Power Gain/Armor buffs via Soul Barb; Serpent's Coldsnap immunity + burst also carries cleanly."
+            "notes": "Each well-timed block Tranquilizes you. An SP3 Special Locks you for 6 seconds, and Armor Break or Coldsnap immunity or Purify feeds him Power. Matchup: Kushala melts his Power Gain/Armor buffs via Soul Barb; Serpent's Coldsnap immunity + burst also carries cleanly."
           },
           {
             "fightNumber": 3,
             "defender": "Omega Sentinel",
-            "approxHp": "Necro P1",
             "primaryChamp": "Serpent / Beta Ray Bill",
             "backupChamp": "Odin / Kushala",
-            "notes": "Watch Auto-Block Incinerates and rooted specials; Odin's True Strike or Serpent's True Focus cuts right through Auto-Block."
+            "notes": "Three phases: her Auto-Block can Parry you from the start, Critical Hits give her Armor Up below 70%, and blocking makes her Armor Break immune below 40%. Matchup: Watch Auto-Block Incinerates and rooted specials; Odin's True Strike or Serpent's True Focus cuts right through Auto-Block."
           },
           {
             "fightNumber": 4,
             "defender": "Air-Walker",
-            "approxHp": "Necro P1",
             "primaryChamp": "Serpent / Kushala",
             "backupChamp": "Odin / Beta Ray Bill",
-            "notes": "KNOCK HIM DOWN before his 15-second timer expires or he goes Unstoppable + massive Regen; never let him hit SP3."
+            "notes": "Knock him down at least every 15 seconds or he gains his Power of Galactus and three bars. He Evades half of Medium attacks, and keep him out of the corner. Matchup: KNOCK HIM DOWN before his 15-second timer expires or he goes Unstoppable + massive Regen; never let him hit SP3."
           },
           {
             "fightNumber": 5,
             "defender": "Captain Britain",
-            "approxHp": "Necro P1",
             "primaryChamp": "Serpent / Angela",
             "backupChamp": "Beta Ray Bill / Odin",
-            "notes": "Watch Reverse Controls from Exhaustion/Prowess; block first hit of SP1 and dex second, or carry with Serpent's burst."
+            "notes": "She Evades half of Medium attacks. A debuff Purified off you reverses your controls. Do not fight with her back to the wall using contact hits. Matchup: Watch Reverse Controls from Exhaustion/Prowess; block first hit of SP1 and dex second, or carry with Serpent's burst."
           },
           {
             "fightNumber": 6,
             "defender": "Wiccan",
-            "approxHp": "Necro P1",
             "primaryChamp": "Serpent / Angela",
             "backupChamp": "Beta Ray Bill / Odin",
-            "notes": "Watch Neutralize/Incinerate (avoid spamming buffs into Neutralize); high-sig Angela shrugs debuffs cleanly."
+            "notes": "Keep your bar count different from theirs: 12 seconds level and they steal all your Power. Mind the wall. Matchup: Watch Neutralize/Incinerate (avoid spamming buffs into Neutralize); high-sig Angela shrugs debuffs cleanly."
           },
           {
             "fightNumber": 7,
-            "defender": "Psycho-Man (Half-Path Final Fight)",
-            "approxHp": "Necro P1",
+            "defender": "Psycho-Man",
             "primaryChamp": "Serpent / Odin",
             "backupChamp": "Beta Ray Bill / Angela",
-            "notes": "Follow his 3 Control Box prompts (Block an attack, throw a Special, throw a Heavy) to avoid burst damage. Challenge completes here!"
+            "notes": "Perform the action the Control Box asks for (Heavy, Special or Block) within 12 seconds or lose your buffs and 15% health. Matchup: Follow his 3 Control Box prompts (Block an attack, throw a Special, throw a Heavy) to avoid burst damage. Challenge completes here!"
           }
-        ]
+        ],
+        "mapId": "me_necropolis_quest"
       }
     },
     {
@@ -3992,60 +3938,54 @@
           {
             "fightNumber": 1,
             "defender": "Sauron",
-            "approxHp": "Necro P3",
             "primaryChamp": "Onslaught",
             "backupChamp": "Mister Sinister",
-            "notes": "Do NOT parry when Sauron hits 10 Prowess (passive Bleed); Onslaught's Neuroshocks + non-contact hits crush him cleanly."
+            "notes": "Critical Hits give him Prowess but pause his Unblockable for 2 seconds. He Evades half of Medium attacks. Matchup: Do NOT parry when Sauron hits 10 Prowess (passive Bleed); Onslaught's Neuroshocks + non-contact hits crush him cleanly."
           },
           {
             "fightNumber": 2,
             "defender": "Hit-Monkey",
-            "approxHp": "Necro P3",
             "primaryChamp": "Onslaught / Cyclops",
             "backupChamp": "Mister Sinister / Kitty Pryde",
-            "notes": "Deadly combo damage + purify schemes—watch Medium-evade trap node and bait SP1 strictly."
+            "notes": "Knock him down at least every 10 seconds to stop both of his modes switching on. He Evades half of Medium attacks. Matchup: Deadly combo damage + purify schemes—watch Medium-evade trap node and bait SP1 strictly."
           },
           {
             "fightNumber": 3,
             "defender": "America Chavez",
-            "approxHp": "Necro P3",
             "primaryChamp": "Mister Sinister",
             "backupChamp": "Onslaught / Kitty Pryde",
-            "notes": "Sinister's Parry-Heavy Degens & massive Regen melt Chavez safely; never eat an unblockable SP2."
+            "notes": "She changes dimension on knockdowns. Below 70% never let the same one trigger twice in a row, or she steals all your Power. Matchup: Sinister's Parry-Heavy Degens & massive Regen melt Chavez safely; never eat an unblockable SP2."
           },
           {
             "fightNumber": 4,
             "defender": "Air-Walker",
-            "approxHp": "Necro P3",
             "primaryChamp": "Onslaught",
             "backupChamp": "Mister Sinister",
-            "notes": "Knock him down every <15s to prevent massive Regen/Unstoppable; Onslaught can solo this cleanly."
+            "notes": "Knock him down at least every 15 seconds or he gains his Power of Galactus and three bars. He Evades half of Medium attacks, and keep him out of the corner. Matchup: Knock him down every <15s to prevent massive Regen/Unstoppable; Onslaught can solo this cleanly."
           },
           {
             "fightNumber": 5,
             "defender": "Captain Britain",
-            "approxHp": "Necro P3",
             "primaryChamp": "Mister Sinister (MVP)",
             "backupChamp": "Onslaught / Kitty Pryde",
-            "notes": "Mister Sinister is Reverse-Controls IMMUNE—trivializes Captain Britain's worst hazard!"
+            "notes": "She Evades half of Medium attacks. A debuff Purified off you reverses your controls. Do not fight with her back to the wall using contact hits. Matchup: Mister Sinister is Reverse-Controls IMMUNE—trivializes Captain Britain's worst hazard!"
           },
           {
             "fightNumber": 6,
             "defender": "Wiccan",
-            "approxHp": "Necro P3",
             "primaryChamp": "Onslaught",
             "backupChamp": "Mister Sinister",
-            "notes": "Onslaught's passive Neuroshocks ignore Wiccan's Neutralize/buff punishment completely."
+            "notes": "Keep your bar count different from theirs: 12 seconds level and they steal all your Power. Mind the wall. Matchup: Onslaught's passive Neuroshocks ignore Wiccan's Neutralize/buff punishment completely."
           },
           {
             "fightNumber": 7,
-            "defender": "Psycho-Man (Half-Path Final Fight)",
-            "approxHp": "Necro P3",
+            "defender": "Psycho-Man",
             "primaryChamp": "Mister Sinister / Onslaught",
             "backupChamp": "Kitty Pryde",
-            "notes": "Execute all 3 Control Box prompts (Block, Special, Heavy) while respecting Medium-attack Evades. Challenge completes here!"
+            "notes": "Perform the action the Control Box asks for (Heavy, Special or Block) within 12 seconds or lose your buffs and 15% health. Matchup: Execute all 3 Control Box prompts (Block, Special, Heavy) while respecting Medium-attack Evades. Challenge completes here!"
           }
-        ]
+        ],
+        "mapId": "me_necropolis_quest"
       }
     },
     {
@@ -4087,60 +4027,54 @@
           {
             "fightNumber": 1,
             "defender": "Jubilee",
-            "approxHp": "Necro P4",
             "primaryChamp": "Kate Bishop / Ægon",
             "backupChamp": "Shuri / Wong",
-            "notes": "Easy opener to ramp Ægon or settle into Kate's Coldsnap loop; dex SP1/SP2 cleanly."
+            "notes": "Attack with the basic that matches her Firework colour (orange Heavy, pink Light, blue Medium). The wrong one, or using Dexterity on her Specials, hands her a full bar. Matchup: Easy opener to ramp Ægon or settle into Kate's Coldsnap loop; dex SP1/SP2 cleanly."
           },
           {
             "fightNumber": 2,
-            "defender": "Immortal Abomination",
-            "approxHp": "Necro P4",
+            "defender": "Abomination (Immortal)",
             "primaryChamp": "Kate Bishop / Shuri",
             "backupChamp": "Ægon / Void",
-            "notes": "Keep Acid Burn/Poison stacks managed; Kate's Tranquilize shuts down his Poisons completely!"
+            "notes": "Poison immunity works for you: each immune trigger puts a Poison on him. Critical hits against him apply Stifle and Fatigue to you. Matchup: Keep Acid Burn/Poison stacks managed; Kate's Tranquilize shuts down his Poisons completely!"
           },
           {
             "fightNumber": 3,
             "defender": "Diablo",
-            "approxHp": "Necro P4",
             "primaryChamp": "Void / Sandman",
             "backupChamp": "Kate Bishop / Ægon",
-            "notes": "Key heal-control fight! Void or Sandman's SP1 Petrify reverses/halts Diablo's huge potion Regen."
+            "notes": "He picks an Alchemical Ingredient every 18 seconds. Match it: Light attacks rotate yours, a Medium combo ender brews it, then dash back and hold Block to drink. Missing it costs 15% health. Matchup: Key heal-control fight! Void or Sandman's SP1 Petrify reverses/halts Diablo's huge potion Regen."
           },
           {
             "fightNumber": 4,
             "defender": "Squirrel Girl",
-            "approxHp": "Necro P4",
             "primaryChamp": "Wong / Kate Bishop",
             "backupChamp": "Shuri / Ægon",
-            "notes": "Watch Tippy-Toe Ruptures (throw specials/knockdowns carefully; don't heavy while stunned or she goes Unstoppable)."
+            "notes": "Keep a damaging debuff on her or you collect Power Detonations. Willpower is removed, controls reverse after her Specials and do not Heavy her while she is Stunned. Matchup: Watch Tippy-Toe Ruptures (throw specials/knockdowns carefully; don't heavy while stunned or she goes Unstoppable)."
           },
           {
             "fightNumber": 5,
             "defender": "Silver Centurion",
-            "approxHp": "Necro P4",
             "primaryChamp": "Kate Bishop / Shuri",
             "backupChamp": "Ægon / Wong",
-            "notes": "Dangerous Lock-On makes his specials cost 0 power—keep hitting within 6s and control power tightly."
+            "notes": "Hit at least every 6 seconds or his Lock-On comes sooner, and while it is up his Specials are free. Controls reverse after his Specials. Matchup: Dangerous Lock-On makes his specials cost 0 power—keep hitting within 6s and control power tightly."
           },
           {
             "fightNumber": 6,
             "defender": "Spider-Man 2099",
-            "approxHp": "Necro P4",
             "primaryChamp": "Kate Bishop / Shuri",
             "backupChamp": "Ægon / Shang-Chi",
-            "notes": "Avoid blocking carelessly so S2099 doesn't stack Power Gain; punish SP1 cleanly."
+            "notes": "Willpower is removed. Avoid a hit with Dexterity to shake off the Wither, and block to strip his Power Gain. Controls reverse after his Specials. Matchup: Avoid blocking carelessly so S2099 doesn't stack Power Gain; punish SP1 cleanly."
           },
           {
             "fightNumber": 7,
-            "defender": "Sunspot (Half-Path Final Fight)",
-            "approxHp": "Necro P4",
+            "defender": "Sunspot",
             "primaryChamp": "Kate Bishop / Wong",
             "backupChamp": "Shuri / Ægon",
-            "notes": "Once Flare charges run out, hitting him triggers Power Stings & removes Block Proficiency—avoid throwing specials when Stung. Challenge completes here!"
+            "notes": "Shock immune. Critical Hits and his Specials drain his Solar Charges; in Solar Flare, contact burns you, so keep your Specials for after it. Matchup: Once Flare charges run out, hitting him triggers Power Stings & removes Block Proficiency—avoid throwing specials when Stung. Challenge completes here!"
           }
-        ]
+        ],
+        "mapId": "me_necropolis_quest"
       }
     },
     {
@@ -4182,60 +4116,54 @@
           {
             "fightNumber": 1,
             "defender": "Odin",
-            "approxHp": "Necro P6",
             "primaryChamp": "Kushala (Solo MVP)",
             "backupChamp": "America Chavez / Absorbing Man",
-            "notes": "Takes 0 damage unless Odin has 6+ buffs! Kushala places Ignition buffs on him automatically and melts him with SP2 Soul Barb."
+            "notes": "He takes no damage with fewer than six buffs on you. Your Block is nearly perfect here, and his Heavy charge locks both of you. Matchup: Takes 0 damage unless Odin has 6+ buffs! Kushala places Ignition buffs on him automatically and melts him with SP2 Soul Barb."
           },
           {
             "fightNumber": 2,
             "defender": "Black Widow (Claire Voyant)",
-            "approxHp": "Necro P6",
             "primaryChamp": "America Chavez / Future Ant-Man",
             "backupChamp": "Wong / Absorbing Man",
-            "notes": "Watch Death Touch and inverted controls after SP1/SP2; SP2 Buff Immunity heals nicely with Willpower."
+            "notes": "You are immune to Bleed, Poison and Incinerate. When her Clairvoyance reaches 0 or 20 she gets Death Touch and one hit kills: back off for 8 seconds. Matchup: Watch Death Touch and inverted controls after SP1/SP2; SP2 Buff Immunity heals nicely with Willpower."
           },
           {
             "fightNumber": 3,
             "defender": "Shang-Chi",
-            "approxHp": "Necro P6",
             "primaryChamp": "Future Ant-Man / America Chavez",
             "backupChamp": "Wong / Kushala",
-            "notes": "Perform Shang-Chi's Wushu combos (MM, MLLM, etc.) to give him Chi charges before he throws SP1; Heavy resets strikes in Phases 1–2."
+            "notes": "Watch which combos he has readied, land Heavies to ready them and keep him supplied with Chi by letting him use SP1 sparingly. A Special with no Chi costs 15% health. Matchup: Perform Shang-Chi's Wushu combos (MM, MLLM, etc.) to give him Chi charges before he throws SP1; Heavy resets strikes in Phases 1–2."
           },
           {
             "fightNumber": 4,
             "defender": "Squirrel Girl",
-            "approxHp": "Necro P6",
             "primaryChamp": "Future Ant-Man / Wong",
             "backupChamp": "America Chavez",
-            "notes": "Time knockdowns to manage Tippy-Toe Ruptures; high-sig Future Ant-Man turns Bleeds into sustain and drops massive SP2 Disintegrations."
+            "notes": "Keep a damaging debuff on her or you collect Power Detonations. Willpower is removed, controls reverse after her Specials and do not Heavy her while she is Stunned. Matchup: Time knockdowns to manage Tippy-Toe Ruptures; high-sig Future Ant-Man turns Bleeds into sustain and drops massive SP2 Disintegrations."
           },
           {
             "fightNumber": 5,
             "defender": "Silver Centurion",
-            "approxHp": "Necro P6",
             "primaryChamp": "Future Ant-Man (MVP)",
             "backupChamp": "Wong / Absorbing Man",
-            "notes": "Hardest fight on Path 6—Lock-On grants free specials. Future Ant-Man's Power Detonation/control is the cleanest #Dimensional Being answer!"
+            "notes": "Hit at least every 6 seconds or his Lock-On comes sooner, and while it is up his Specials are free. Controls reverse after his Specials. Matchup: Hardest fight on Path 6—Lock-On grants free specials. Future Ant-Man's Power Detonation/control is the cleanest #Dimensional Being answer!"
           },
           {
             "fightNumber": 6,
             "defender": "Spider-Man 2099",
-            "approxHp": "Necro P6",
             "primaryChamp": "America Chavez / Future Ant-Man",
             "backupChamp": "Wong / Kushala",
-            "notes": "Watch inverted controls after SP1 and avoid giving him excessive Power Gain from blocks."
+            "notes": "Willpower is removed. Avoid a hit with Dexterity to shake off the Wither, and block to strip his Power Gain. Controls reverse after his Specials. Matchup: Watch inverted controls after SP1 and avoid giving him excessive Power Gain from blocks."
           },
           {
             "fightNumber": 7,
-            "defender": "Sunspot (Half-Path Final Fight)",
-            "approxHp": "Necro P6",
+            "defender": "Sunspot",
             "primaryChamp": "Wong / Future Ant-Man",
             "backupChamp": "America Chavez",
-            "notes": "Manage Flare charges and avoid throwing specials while Power Stung; watch inverted controls after SP1. Challenge completes here!"
+            "notes": "Shock immune. Critical Hits and his Specials drain his Solar Charges; in Solar Flare, contact burns you, so keep your Specials for after it. Matchup: Manage Flare charges and avoid throwing specials while Power Stung; watch inverted controls after SP1. Challenge completes here!"
           }
-        ]
+        ],
+        "mapId": "me_necropolis_quest"
       }
     },
     {
@@ -4277,124 +4205,110 @@
           {
             "fightNumber": 1,
             "defender": "Titania",
-            "approxHp": "Section 1",
             "primaryChamp": "Wong / Chee'ilth",
             "backupChamp": "Adam Warlock / Photon",
-            "notes": "Keep Titania cornered to prevent dash-Haymaker; ramp Wong's spells safely on Fight 1!"
+            "notes": "Each well-timed block builds Tranquilize on you, so block with purpose. Do not dash back twice in quick succession unless you mean to pause her Haymakers. Matchup: Keep Titania cornered to prevent dash-Haymaker; ramp Wong's spells safely on Fight 1!"
           },
           {
             "fightNumber": 2,
             "defender": "Vision (Aarkus)",
-            "approxHp": "Section 1",
             "primaryChamp": "Wong / Wiccan",
             "backupChamp": "Spider-Ham / Photon",
-            "notes": "Wong's Energy sustain or Wiccan's Neutralize melts Aarkus's Power Gain & Armor buffs."
+            "notes": "Each well-timed block Tranquilizes you. An SP3 Special Locks you for 6 seconds, and Armor Break or Coldsnap immunity or Purify feeds him Power. Matchup: Wong's Energy sustain or Wiccan's Neutralize melts Aarkus's Power Gain & Armor buffs."
           },
           {
             "fightNumber": 3,
             "defender": "Omega Sentinel",
-            "approxHp": "Section 1",
             "primaryChamp": "Adam Warlock / Wong",
             "backupChamp": "Ironheart / Photon",
-            "notes": "Adam Warlock's guaranteed crits/stasis tear through Omega Sentinel cleanly."
+            "notes": "Three phases: her Auto-Block can Parry you from the start, Critical Hits give her Armor Up below 70%, and blocking makes her Armor Break immune below 40%. Matchup: Adam Warlock's guaranteed crits/stasis tear through Omega Sentinel cleanly."
           },
           {
             "fightNumber": 4,
             "defender": "Air-Walker",
-            "approxHp": "Section 1",
             "primaryChamp": "Wong / Adam Warlock",
             "backupChamp": "Chee'ilth / Photon",
-            "notes": "Knock Air-Walker down every <15s to stop massive Regen/Unstoppable."
+            "notes": "Knock him down at least every 15 seconds or he gains his Power of Galactus and three bars. He Evades half of Medium attacks, and keep him out of the corner. Matchup: Knock Air-Walker down every <15s to stop massive Regen/Unstoppable."
           },
           {
             "fightNumber": 5,
             "defender": "Captain Britain",
-            "approxHp": "Section 1",
             "primaryChamp": "Wiccan (MVP) / Wong",
             "backupChamp": "Photon / Adam Warlock",
-            "notes": "Wiccan is Reverse-Controls IMMUNE—cleanest answer to Captain Britain!"
+            "notes": "She Evades half of Medium attacks. A debuff Purified off you reverses your controls. Do not fight with her back to the wall using contact hits. Matchup: Wiccan is Reverse-Controls IMMUNE—cleanest answer to Captain Britain!"
           },
           {
             "fightNumber": 6,
             "defender": "Wiccan",
-            "approxHp": "Section 1",
             "primaryChamp": "Photon / Chee'ilth",
             "backupChamp": "Spider-Ham / Adam Warlock",
-            "notes": "Avoid stacking buffs into Wiccan's Neutralize; Photon & Chee'ilth shred him cleanly."
+            "notes": "Keep your bar count different from theirs: 12 seconds level and they steal all your Power. Mind the wall. Matchup: Avoid stacking buffs into Wiccan's Neutralize; Photon & Chee'ilth shred him cleanly."
           },
           {
             "fightNumber": 7,
             "defender": "Psycho-Man",
-            "approxHp": "Section 1",
             "primaryChamp": "Wong / Chee'ilth",
             "backupChamp": "Photon / Spider-Ham",
-            "notes": "Complete all 3 Control Box prompts (Block, Special, Heavy); Wong heals through mistakes."
+            "notes": "Perform the action the Control Box asks for (Heavy, Special or Block) within 12 seconds or lose your buffs and 15% health. Matchup: Complete all 3 Control Box prompts (Block, Special, Heavy); Wong heals through mistakes."
           },
           {
             "fightNumber": 8,
             "defender": "Guardian",
-            "approxHp": "Section 2",
             "primaryChamp": "Adam Warlock / Wong",
             "backupChamp": "Chee'ilth / Ironheart",
-            "notes": "Section 2 Trap Node: Alternate combo enders (MLLLM then MLLLL) or defender 100% Auto-Blocks!"
+            "notes": "Never repeat a combo ender. Step away or strike his Block to manage his stacking Armor Up. Matchup: Section 2 Trap Node: Alternate combo enders (MLLLM then MLLLL) or defender 100% Auto-Blocks!"
           },
           {
             "fightNumber": 9,
             "defender": "Valkyrie",
-            "approxHp": "Section 2",
             "primaryChamp": "Adam Warlock / Chee'ilth",
             "backupChamp": "Wong / Photon",
-            "notes": "Watch Pierce/Bulwark on block; alternate combo enders cleanly."
+            "notes": "Never repeat a combo ender. Hitting a Block on either side builds her Pierce and combo, and Pierce makes her Specials cost Power again. Matchup: Watch Pierce/Bulwark on block; alternate combo enders cleanly."
           },
           {
             "fightNumber": 10,
             "defender": "Red Guardian",
-            "approxHp": "Section 2",
             "primaryChamp": "Wong / Spider-Ham",
             "backupChamp": "Chee'ilth / Photon",
-            "notes": "Watch Trauma/Shield fractures; bait SP1 and alternate combo enders."
+            "notes": "Never repeat a combo ender. Break his Ablative Shield with non-Heavy hits, and expect shared Unblockables below 40%. Matchup: Watch Trauma/Shield fractures; bait SP1 and alternate combo enders."
           },
           {
             "fightNumber": 11,
             "defender": "Captain America (Sam Wilson)",
-            "approxHp": "Section 2",
             "primaryChamp": "Wong / Spider-Ham",
             "backupChamp": "Adam Warlock / Photon",
-            "notes": "Dex SP1 cleanly and avoid Lock-On Auto-Block; remember to alternate combo enders."
+            "notes": "After your Special you cannot Dexterity or Evade for 8 seconds, and hitting his Block stacks Ruptures on you. Do not repeat a combo ender. Matchup: Dex SP1 cleanly and avoid Lock-On Auto-Block; remember to alternate combo enders."
           },
           {
             "fightNumber": 12,
             "defender": "Dragon Man",
-            "approxHp": "Section 2",
             "primaryChamp": "Wong / Photon",
             "backupChamp": "Chee'ilth / Spider-Ham",
-            "notes": "Block 1 hit of SP1 or push SP2 to remove Power Gain; avoid getting cornered."
+            "notes": "After your Special you cannot Dexterity or Evade for 8 seconds. Three Critical Hits make him Stun immune; pinning yourself to the wall clears the charges. Matchup: Block 1 hit of SP1 or push SP2 to remove Power Gain; avoid getting cornered."
           },
           {
             "fightNumber": 13,
             "defender": "Captain America (Infinity War)",
-            "approxHp": "Section 2",
             "primaryChamp": "Wong / Chee'ilth",
             "backupChamp": "Spider-Ham / Photon",
-            "notes": "Watch Kinetic Potential Glancing; bait SP1 and alternate combo enders."
+            "notes": "He cycles his class ability every 8 seconds, including Well-Timed Block effects. Do not let him build 5 Kinetic Potential before you strike. Matchup: Watch Kinetic Potential Glancing; bait SP1 and alternate combo enders."
           },
           {
             "fightNumber": 14,
             "defender": "Nova",
-            "approxHp": "Section 2",
             "primaryChamp": "Wong / Wiccan",
             "backupChamp": "Chee'ilth / Photon",
-            "notes": "Wiccan/Wong punish Nova's Fury/Auto-Block buffs; don't dash carelessly into his Nova Flame."
+            "notes": "He builds Nova Force while you stay close; at five charges your Power burns. Step out regularly. You can only Nullify him while he dashes. Matchup: Wiccan/Wong punish Nova's Fury/Auto-Block buffs; don't dash carelessly into his Nova Flame."
           },
           {
             "fightNumber": 15,
-            "defender": "Nameless Grandmaster (Boss)",
-            "approxHp": "Boss",
+            "defender": "Nameless Grandmaster",
             "primaryChamp": "Wiccan (Phases 3–4) + Wong / Photon",
             "backupChamp": "Adam Warlock / Chee'ilth",
-            "notes": "Nameless Grandmaster: Execute Phase 1 Banning & Phase 2 Grandmaster Says prompts; bring Wiccan for Reverse-Controls immunity in Phases 3 & 4 (SP1/SP2/SP3 Intercept)."
+            "notes": "His Heavy is an instant knockout and three Impotency tokens arm his SP3. Phase 1 (to 60%): no Power; earn tokens with combo enders, never repeat a banned tactic, stand still on Red Light, and wound him after his SP1. Phase 2 (to 30%): do each Challenge only when he says 'Grandmaster Says', otherwise wait it out. Phase 3 (to 2%): your controls are reversed, a timed Challenge every few seconds, every fifth wounds him. Phase 4: intercept to remove Protection, then SP1, SP2 and SP3 in that order remove his remaining safeguards. Matchup: Nameless Grandmaster: Execute Phase 1 Banning & Phase 2 Grandmaster Says prompts; bring Wiccan for Reverse-Controls immunity in Phases 3 & 4 (SP1/SP2/SP3 Intercept)."
           }
-        ]
+        ],
+        "mapId": "me_necropolis_quest"
       }
     },
     {
@@ -4436,124 +4350,110 @@
           {
             "fightNumber": 1,
             "defender": "Titania",
-            "approxHp": "Section 1",
             "primaryChamp": "Deathless She-Hulk",
             "backupChamp": "Deathless Thanos",
-            "notes": "Keep Titania cornered; D-She-Hulk's Fear/Trauma melts her cleanly."
+            "notes": "Each well-timed block builds Tranquilize on you, so block with purpose. Do not dash back twice in quick succession unless you mean to pause her Haymakers. Matchup: Keep Titania cornered; D-She-Hulk's Fear/Trauma melts her cleanly."
           },
           {
             "fightNumber": 2,
             "defender": "Vision (Aarkus)",
-            "approxHp": "Section 1",
             "primaryChamp": "Deathless Thanos",
             "backupChamp": "Deathless King Groot",
-            "notes": "D-Thanos's massive burst & durability power through Aarkus; D-KG shrugs Coldsnap/Armor Break."
+            "notes": "Each well-timed block Tranquilizes you. An SP3 Special Locks you for 6 seconds, and Armor Break or Coldsnap immunity or Purify feeds him Power. Matchup: D-Thanos's massive burst & durability power through Aarkus; D-KG shrugs Coldsnap/Armor Break."
           },
           {
             "fightNumber": 3,
             "defender": "Omega Sentinel",
-            "approxHp": "Section 1",
             "primaryChamp": "Deathless Thanos / Guillotine",
             "backupChamp": "Deathless Vision",
-            "notes": "Note: In Phase 3 Omega Sentinel is Armor Break immune (blocking D-Thanos's Armor Shatter)—use D-Guillotine's SP1 Neutralize to close cleanly!"
+            "notes": "Three phases: her Auto-Block can Parry you from the start, Critical Hits give her Armor Up below 70%, and blocking makes her Armor Break immune below 40%. Matchup: Note: In Phase 3 Omega Sentinel is Armor Break immune (blocking D-Thanos's Armor Shatter)—use D-Guillotine's SP1 Neutralize to close cleanly!"
           },
           {
             "fightNumber": 4,
             "defender": "Air-Walker",
-            "approxHp": "Section 1",
             "primaryChamp": "Deathless She-Hulk",
             "backupChamp": "Deathless Thanos",
-            "notes": "Heavy-knockdown every <15s to stop Air-Walker's Regen; D-She-Hulk's Trauma destroys him."
+            "notes": "Knock him down at least every 15 seconds or he gains his Power of Galactus and three bars. He Evades half of Medium attacks, and keep him out of the corner. Matchup: Heavy-knockdown every <15s to stop Air-Walker's Regen; D-She-Hulk's Trauma destroys him."
           },
           {
             "fightNumber": 5,
             "defender": "Captain Britain",
-            "approxHp": "Section 1",
             "primaryChamp": "Deathless Vision / Thanos",
             "backupChamp": "Deathless She-Hulk",
-            "notes": "Watch Reverse Controls after specials; D-Vision's power control keeps her locked down."
+            "notes": "She Evades half of Medium attacks. A debuff Purified off you reverses your controls. Do not fight with her back to the wall using contact hits. Matchup: Watch Reverse Controls after specials; D-Vision's power control keeps her locked down."
           },
           {
             "fightNumber": 6,
             "defender": "Wiccan",
-            "approxHp": "Section 1",
             "primaryChamp": "Deathless Guillotine (CHEESE MVP)",
             "backupChamp": "Deathless Thanos",
-            "notes": "Spam Deathless Guillotine's SP1 Spectre—Wiccan degens himself down rapidly!"
+            "notes": "Keep your bar count different from theirs: 12 seconds level and they steal all your Power. Mind the wall. Matchup: Spam Deathless Guillotine's SP1 Spectre—Wiccan degens himself down rapidly!"
           },
           {
             "fightNumber": 7,
             "defender": "Psycho-Man",
-            "approxHp": "Section 1",
             "primaryChamp": "Deathless Thanos / King Groot",
             "backupChamp": "Deathless She-Hulk",
-            "notes": "Complete Control Box prompts cleanly (Block, Special, Heavy); D-KG heals through minor mistakes."
+            "notes": "Perform the action the Control Box asks for (Heavy, Special or Block) within 12 seconds or lose your buffs and 15% health. Matchup: Complete Control Box prompts cleanly (Block, Special, Heavy); D-KG heals through minor mistakes."
           },
           {
             "fightNumber": 8,
             "defender": "Guardian",
-            "approxHp": "Section 2",
             "primaryChamp": "Deathless Thanos",
             "backupChamp": "Deathless She-Hulk",
-            "notes": "Section 2 Trap Node: Alternate combo enders (MLLLM / MLLLL) to avoid 100% Auto-Block."
+            "notes": "Never repeat a combo ender. Step away or strike his Block to manage his stacking Armor Up. Matchup: Section 2 Trap Node: Alternate combo enders (MLLLM / MLLLL) to avoid 100% Auto-Block."
           },
           {
             "fightNumber": 9,
             "defender": "Valkyrie",
-            "approxHp": "Section 2",
             "primaryChamp": "Deathless Thanos / Vision",
             "backupChamp": "Deathless She-Hulk",
-            "notes": "Avoid blocking Valkyrie's combos (Pierce); alternate combo enders cleanly."
+            "notes": "Never repeat a combo ender. Hitting a Block on either side builds her Pierce and combo, and Pierce makes her Specials cost Power again. Matchup: Avoid blocking Valkyrie's combos (Pierce); alternate combo enders cleanly."
           },
           {
             "fightNumber": 10,
             "defender": "Red Guardian",
-            "approxHp": "Section 2",
             "primaryChamp": "Deathless She-Hulk",
             "backupChamp": "Deathless Thanos",
-            "notes": "Clean Trauma/burst fight; bait SP1 and alternate combo enders."
+            "notes": "Never repeat a combo ender. Break his Ablative Shield with non-Heavy hits, and expect shared Unblockables below 40%. Matchup: Clean Trauma/burst fight; bait SP1 and alternate combo enders."
           },
           {
             "fightNumber": 11,
             "defender": "Captain America (Sam Wilson)",
-            "approxHp": "Section 2",
             "primaryChamp": "Deathless Thanos",
             "backupChamp": "Deathless She-Hulk",
-            "notes": "Dex SP1 cleanly and keep alternate combo enders going."
+            "notes": "After your Special you cannot Dexterity or Evade for 8 seconds, and hitting his Block stacks Ruptures on you. Do not repeat a combo ender. Matchup: Dex SP1 cleanly and keep alternate combo enders going."
           },
           {
             "fightNumber": 12,
             "defender": "Dragon Man",
-            "approxHp": "Section 2",
             "primaryChamp": "Deathless She-Hulk",
             "backupChamp": "Deathless Thanos",
-            "notes": "Control Dragon Man's Power Gain by blocking 1 hit of SP1; D-She-Hulk melts him."
+            "notes": "After your Special you cannot Dexterity or Evade for 8 seconds. Three Critical Hits make him Stun immune; pinning yourself to the wall clears the charges. Matchup: Control Dragon Man's Power Gain by blocking 1 hit of SP1; D-She-Hulk melts him."
           },
           {
             "fightNumber": 13,
             "defender": "Captain America (Infinity War)",
-            "approxHp": "Section 2",
             "primaryChamp": "Deathless Thanos / She-Hulk",
             "backupChamp": "Deathless King Groot",
-            "notes": "Bait SP1 cleanly and alternate combo enders to avoid Auto-Block."
+            "notes": "He cycles his class ability every 8 seconds, including Well-Timed Block effects. Do not let him build 5 Kinetic Potential before you strike. Matchup: Bait SP1 cleanly and alternate combo enders to avoid Auto-Block."
           },
           {
             "fightNumber": 14,
             "defender": "Nova",
-            "approxHp": "Section 2",
             "primaryChamp": "Deathless Thanos",
             "backupChamp": "Deathless King Groot",
-            "notes": "Respect Nova's medium dash reach and Auto-Block; D-Thanos powers right through."
+            "notes": "He builds Nova Force while you stay close; at five charges your Power burns. Step out regularly. You can only Nullify him while he dashes. Matchup: Respect Nova's medium dash reach and Auto-Block; D-Thanos powers right through."
           },
           {
             "fightNumber": 15,
-            "defender": "Nameless Grandmaster (Boss)",
-            "approxHp": "Boss",
+            "defender": "Nameless Grandmaster",
             "primaryChamp": "Deathless Thanos + Deathless She-Hulk",
             "backupChamp": "Full 5-Champ Deathless Squad",
-            "notes": "Nameless Grandmaster: Execute all 4 phases with D-Thanos & D-She-Hulk carrying damage; use Team Revives in Phases 3–4 (no native Reverse-Controls immunity on squad)."
+            "notes": "His Heavy is an instant knockout and three Impotency tokens arm his SP3. Phase 1 (to 60%): no Power; earn tokens with combo enders, never repeat a banned tactic, stand still on Red Light, and wound him after his SP1. Phase 2 (to 30%): do each Challenge only when he says 'Grandmaster Says', otherwise wait it out. Phase 3 (to 2%): your controls are reversed, a timed Challenge every few seconds, every fifth wounds him. Phase 4: intercept to remove Protection, then SP1, SP2 and SP3 in that order remove his remaining safeguards. Matchup: Nameless Grandmaster: Execute all 4 phases with D-Thanos & D-She-Hulk carrying damage; use Team Revives in Phases 3–4 (no native Reverse-Controls immunity on squad)."
           }
-        ]
+        ],
+        "mapId": "me_necropolis_quest"
       }
     },
     {
