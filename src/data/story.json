@@ -19319,7 +19319,9 @@
            "name": "No Escape - 3",
            "effect": "Each time the Defender attempts an evade, they gain a Physical Resistance Passive, increasing Physical Resistance by 30% for 10 seconds. Max 3 Stacks."
           }
-         ]
+         ],
+         "coreMechanics": "You generate Power by yourself and cannot gain it any other way: fire before you hold 3 bars or lose all Power and half your Health. After each Special you cannot dex or Evade for 8 seconds. Never repeat a Basic attack (she Evades it); each of her evades and Auto-Blocks adds Physical Resistance and Power.",
+         "weakness": "Varied Basic attacks, Energy damage and steady Special use."
         },
         {
          "name": "Rintrah",
@@ -19362,7 +19364,9 @@
            "name": "Immunity (Stun)",
            "effect": "The Defender is Immune to Stun effects."
           }
-         ]
+         ],
+         "coreMechanics": "Stun immune and Unstoppable during Heavies. Every 12 seconds someone goes Unstoppable: him if you are close, you if you are far. Intercept for +200% Attack. Armor Break loses strength as it stacks, and knocking him down removes 5 Mystical Charges.",
+         "weakness": "Intercept damage that needs no Stun."
         },
         {
          "name": "Toad",
@@ -19425,7 +19429,9 @@
            "name": "Combat Déjà vu (Prowess Buff)",
            "effect": "Whenever the Attacker lands the same type of Basic Attack twice in a row, the Defender gains a +50% Prowess Buff for 10 seconds."
           }
-         ]
+         ],
+         "coreMechanics": "Removing or blocking any of his Buffs costs you 25% Health. His Stun, Slow and Heal Block immunity rotates every 8 seconds. He gains Power whenever you leave striking range, and repeating a Basic attack gives him Prowess, which brings 90% Block Penetration. Poison immune.",
+         "weakness": "Buff-neutral attackers that stay close."
         }
        ],
        "source": {
@@ -19491,7 +19497,9 @@
            "name": "Cold Turkey - 3",
            "effect": "Whenever a Debuff is Purified or Cleansed off of the Attacker, they take a burst of Degeneration damage equal to 40% of the Defender's Attack."
           }
-         ]
+         ],
+         "coreMechanics": "3 Cleanses eat your Debuffs; using them all Roots you for 4 seconds. Each string that does not raise your Combo by 5 makes your hits Glance, and every Debuff Purified off you costs a big Degeneration burst. She cannot fire Special 2. Poison and Shock immune.",
+         "weakness": "Full Basic strings with no reliance on your own Purify."
         },
         {
          "name": "Shuri",
@@ -19550,7 +19558,9 @@
            "name": "Brute Force",
            "effect": "If the Attacker hasn't landed a hit in 6 seconds they take Direct Damage, losing 100% of their total Health over 30 seconds. Landing a hit removes the Damage and resets the timer. The strength of this Damage is affected by Class Relationships."
           }
-         ]
+         ],
+         "coreMechanics": "50% Protection drops for 15 seconds only when you knock her down, and a knockdown also makes her Auto-Block the next hit. Land a hit at least every 6 seconds or you start losing Health. True Strike and True Sense fail, and a knockdown gives her Power if she hits you right after.",
+         "weakness": "Aggressive attackers that knock down and then pause one beat."
         },
         {
          "name": "Nightcrawler",
@@ -19597,7 +19607,9 @@
            "name": "Emotional Walls - 2",
            "effect": "The Attacker’s Well-Timed Blocks inflict a Debuff on the Defender for 5 seconds. This Debuff cycles between Slow or Panic, starting with Slow."
           }
-         ]
+         ],
+         "coreMechanics": "Without a Shock on him he takes 90% less damage. Well-Timed Blocks add Fuse charges that burst at 3 (hit his Block to remove them), and you get Rooted unless you block often enough. His Evades Disorient you, and your Well-Timed Blocks Slow or Panic him.",
+         "weakness": "Shock attackers, ideally Tech with power control."
         }
        ],
        "source": {
@@ -19667,7 +19679,9 @@
            "name": "Power Of Will",
            "effect": "The Defender's Ability Accuracy cannot be reduced."
           }
-         ]
+         ],
+         "coreMechanics": "You cannot heal. Each bar you fill Taunts you, and Concussion stacks until you knock him down. Every 12 seconds he goes Unblockable (you do, if you are out of range). He may Nullify your Buffs when struck, and his Ability Accuracy cannot be reduced.",
+         "weakness": "Frequent knockdowns, no reliance on healing or Buffs."
         },
         {
          "name": "Iron Man (Infamous)",
@@ -19726,7 +19740,9 @@
            "name": "Truly Great",
            "effect": "Each Well-Timed Block during a Special Attack grants the Attacker a True Damage Passive for 10 seconds each stack increases Attack Rating by 20%. Additionally while the Attacker has a True Damage or True Strike effect they have 100% Perfect Block chance on Well-Timed Blocks."
           }
-         ]
+         ],
+         "coreMechanics": "He takes no damage while you have fewer than 3 Buffs. Each hit reduces the next until you land a Heavy. After his Special he is Debuff Immune unless you keep Debuffs on him when he fires. Well-Timed Blocks on his Specials give you True Damage. Armor Break immune.",
+         "weakness": "Buff-stacking attackers that weave Heavies."
         },
         {
          "name": "Storm",
@@ -19773,7 +19789,9 @@
            "name": "Crumbling Armor",
            "effect": "If the Attacker hasn't landed a hit in 6 seconds they receive an Armor Break Debuff, reducing their Armor by 250. If an Armor Break is active on the Attacker when they trigger an Armor Up Buff, that Armor Up is immediately removed. Landing a hit removes an Armor Break and resets the timer."
           }
-         ]
+         ],
+         "coreMechanics": "He takes no damage while he has under 3 Buffs, so do not Nullify below that. You have permanent Fumble, a 6-second gap between your hits Armor Breaks you, and Well-Timed Blocks Bleed both of you. 10 Prowess makes her Special Unblockable. Shock immune.",
+         "weakness": "Direct damage without Fumble-sensitive Debuffs."
         }
        ],
        "source": {
@@ -19839,7 +19857,9 @@
            "name": "Defender Bias (Aggressive)",
            "effect": "The Defender is more likely to use Heavy Attacks and Dash Attacks."
           }
-         ]
+         ],
+         "coreMechanics": "Only #Villain champions can gain Power. Every 8 seconds you are Rooted unless you keep landing hits. After his Special he Evades and goes Unstoppable, and knockdowns let him gain Power for 4 seconds if he hits you or your Block.",
+         "weakness": "#Villain attackers that stay close and keep hitting."
         },
         {
          "name": "Absorbing Man",
@@ -19902,7 +19922,9 @@
            "name": "Bully (Unblockable) - 1",
            "effect": "While either Champion is Cornered, every 2 seconds the Defender gains a stackable Unblockable Passive for 3 seconds. These are paused while either Champion is Cornered and expire one at a time."
           }
-         ]
+         ],
+         "coreMechanics": "He goes Unstoppable every 8 seconds, and cornering gives him Unblockable. He cannot heal above his starting Health and healing on either side cannot be reversed. You gain Placebo Buffs unless you keep a non-damaging Debuff (not Stun) on him. Parry to Armor Break him.",
+         "weakness": "Parry, with a non-Stun Debuff always up."
         },
         {
          "name": "Titania",
@@ -19949,7 +19971,9 @@
            "name": "I Am Root! (Special Attacks)",
            "effect": "The Attacker is Passively Rooted during the Defender’s Special Attacks."
           }
-         ]
+         ],
+         "coreMechanics": "A second Well-Timed Block within 5 seconds Falters you. Her Specials Root you, reverse your controls afterwards, and Heal Block and Fate Seal you. Purify or Debuff immunity costs you 30% Health. Cornering Stifles you. She is Buff immune.",
+         "weakness": "Attackers that neither Purify nor resist Debuffs."
         }
        ],
        "source": {
@@ -20035,7 +20059,9 @@
            "name": "Down and Out - 3",
            "effect": "Whenever the Attacker knocks the Defender down with a Heavy Attack, they have 6 seconds to use a Special Attack or they take 50% of their max Health as a burst of Direct Damage."
           }
-         ]
+         ],
+         "coreMechanics": "After a Heavy knockdown, fire a Special within 6 seconds or lose half your Health. Every 20 seconds you are Stunned, her Block gives her brief Unstoppable, and each of her Buffs cuts your Defensive Ability Accuracy. She blocks Unblockables. Poison immune.",
+         "weakness": "Nullify and Buff punishment; avoid Heavy enders without a bar."
         },
         {
          "name": "Black Bolt",
@@ -20082,7 +20108,9 @@
            "name": "Adamant Axiom",
            "effect": "The effects of Quest and Battlegrounds Nodes cannot have their Ability Accuracy modified."
           }
-         ]
+         ],
+         "coreMechanics": "90% Protection except for 15 seconds after a knockdown. Every block reverses your controls (the next block restores them). Intercepting him with a Medium strips your Buffs, and every 7 seconds he Purifies a Debuff for Power.",
+         "weakness": "Knockdown-and-burst attackers that avoid Medium intercepts."
         },
         {
          "name": "Karnak",
@@ -20129,7 +20157,9 @@
            "name": "Brute Force",
            "effect": "If the Attacker hasn't landed a hit in 6 seconds they take Direct Damage, losing 100% of their total Health over 30 seconds. Landing a hit removes the Damage and resets the timer. The strength of this Damage is affected by Class Relationships."
           }
-         ]
+         ],
+         "coreMechanics": "You start Rooted: Dodge 6 of his Basic attacks to free yourself and Root him. All damage goes into a battery, released on him by your Special knockdown or on you if you are knocked down. Land a hit every 6 seconds or take damage, and space Specials 15 seconds apart. Non-damaging Debuffs make him Unblockable.",
+         "weakness": "Dexing attackers with big Special knockdowns."
         }
        ],
        "source": {
@@ -20347,7 +20377,9 @@
            "name": "Buff Toggle (Unblockable) 2",
            "effect": "Every 9 seconds, the Defender gains an Unblockable Buff for 3 seconds."
           }
-         ]
+         ],
+         "coreMechanics": "The last hit of his Special marks you for death in 7 seconds: Intercept him to clear it. 60% Protection lasts until a knockdown, and he takes no damage with fewer than 3 Debuffs on him. Stun immune, immune to power control, and Unblockable every 9 seconds.",
+         "weakness": "Multiple Debuffs, knockdowns and intercepts."
         },
         {
          "name": "Korg",
@@ -20410,7 +20442,9 @@
            "name": "Empowered Immunity (Power Gain) - 1",
            "effect": "Whenever the Defender is Immune to a Debuff, they gain 33% of a Bar of Power."
           }
-         ]
+         ],
+         "coreMechanics": "His Dashes Purify and block Debuffs. He takes half damage from anything but Specials, Heavies and Unblockables. Staying close for 4 seconds Roots you, and he is Debuff Immune after Specials unless several Debuffs are active. Debuffs he is immune to give him Power.",
+         "weakness": "Heavy and Special damage that keeps Debuffs up."
         },
         {
          "name": "Heimdall",
@@ -20457,7 +20491,9 @@
            "name": "Piercing Pursuit",
            "effect": "When the Attacker Dashes backward the Defender gains a 10% Pierce Passive, Max: 5. Intercepting the Defender removes all Pierces gained by this ability and prevents the Defender from gaining more for 6 seconds."
           }
-         ]
+         ],
+         "coreMechanics": "Armor Break and Nullify fail until you knock him down (20-second window). He regenerates 25% every 20 seconds, stacked Armor Up makes Light and Medium hits inflict Plasma, and backing off gives him Power and Pierce. Intercept to strip the Pierce.",
+         "weakness": "Knockdown into Armor Break or Nullify, staying close."
         }
        ],
        "classOrTagGates": "Class gates by path: Cosmic, Science, Mutant",
@@ -20528,7 +20564,9 @@
            "name": "Cosmic Shielding - 2",
            "effect": "This Defender takes 100% less damage while the Attacker has 3 or more Unique Buffs."
           }
-         ]
+         ],
+         "coreMechanics": "All his hits are crits through Block until you Dodge or Intercept him. He takes no damage while you have 3 or more unique Buffs, a Stun is Purified when you hit him with a Basic, and he Evades after his Specials. Slow immune.",
+         "weakness": "Few-Buff attackers that do not rely on Stun."
         },
         {
          "name": "Captain America (Infinity War)",
@@ -20595,7 +20633,9 @@
            "name": "Cross Counter - 3",
            "effect": "Whenever the Defender finishes a Special Attack, unless this timer is already active the Attacker has 6 seconds to knock the Defender down with a Heavy Attack or they are dealt a burst of Direct Damage equal to 33% of their max Health."
           }
-         ]
+         ],
+         "coreMechanics": "Only crits hurt him. Stop while the 10-second Kinetic Shield is up. After each of his Specials, knock him down with a Heavy within 6 seconds or lose a third of your Health. Repeat a combo ender to force a crit, block to shed Cement charges, and never let your Combo reset.",
+         "weakness": "Guaranteed crits with easy Heavy knockdowns."
         },
         {
          "name": "Iron Man (Infinity War)",
@@ -20646,7 +20686,9 @@
            "name": "True Lies",
            "effect": "The Attacker's True Strike, True Accuracy, True Focus, and True Sense abilities suffer -100% Ability Accuracy."
           }
-         ]
+         ],
+         "coreMechanics": "Specials can only be fired during or after a Dash, or after punishing a Heavy or Special. Each hit on his Block strips one of his Armor Ups. Land a hit every 8 seconds or get Shocked, and at 3 bars fire within 3 seconds or lose all Power. At 15% he goes Indestructible and Furious.",
+         "weakness": "Aggressive Dash-and-Special attackers."
         }
        ],
        "classOrTagGates": "Class gates by path: Mystic, Skill, Tech",
@@ -20717,7 +20759,9 @@
            "name": "Fool Me Once (Stun) - 2",
            "effect": "Whenever a Stun expires naturally on the Defender, they become Immune to Stun effects for 7 seconds. Cooldown 3 seconds."
           }
-         ]
+         ],
+         "coreMechanics": "70% Protection drops for 25 seconds after each of his Specials. You gain Power only when he does and lose it when he fires. Meltdown passes to whoever did not last use a Special. Stuns that expire make him Stun immune, and resisting his Power effects costs 20% Health.",
+         "weakness": "Damage inside the window after his Specials."
         },
         {
          "name": "Purgatory",
@@ -20784,7 +20828,9 @@
            "name": "Defender Bias (Special 1 and 2)",
            "effect": "This Defender is more likely to activate Special Attacks 1 and 2."
           }
-         ]
+         ],
+         "coreMechanics": "Damage dealt while she is Stunned is reflected to you, so do not parry-combo. Land hits to avoid being Rooted, vary your Basics or gain Placebos, and expect her to be Untouchable briefly after Specials. Being Immune to a Buff Concusses you.",
+         "weakness": "Intercept or Dex attackers that do not Stun."
         },
         {
          "name": "Mister Sinister",
@@ -20827,7 +20873,9 @@
            "name": "Limber - 2",
            "effect": "Each time the Defender receives a Stun Debuff, they reduce the Duration of further Stun Debuffs by 20%."
           }
-         ]
+         ],
+         "coreMechanics": "Your controls are reversed for the whole fight unless you are a #Robot or have Psychic Shielding. His Heavy Stuns you if you carry a Debuff and stand close. Intercept for guaranteed crits. Stuns shorten as you stack them, and he is Bleed immune.",
+         "weakness": "Robots or Psychic Shielding champions."
         }
        ],
        "pathGuide": {
@@ -20996,7 +21044,9 @@
            "name": "Gifted (Ability Accuracy) - 4",
            "effect": "The Defender's Ability Accuracy is increased by 150%."
           }
-         ]
+         ],
+         "coreMechanics": "He takes no damage with fewer than 3 Buffs. Your controls reverse on an 8-second cycle, and immunity to that costs 10% Health per second. Specials are Unblockable, his Armor Up rises when anyone fills a bar, and Ability Accuracy is increased by 150%. Incinerate immune.",
+         "weakness": "Attackers that do not Nullify and are not immune to reversed controls."
         },
         {
          "name": "Mister Negative",
@@ -21059,7 +21109,9 @@
            "name": "The Best Defense... 1",
            "effect": "The Defender gains +20% Evade and Auto-Block Ability Accuracy. Triggering Evade or Auto-Block grants the Defender 10% of a Bar of Power."
           }
-         ]
+         ],
+         "coreMechanics": "Without a Bleed on him he takes 90% less damage. Your Damaging effects cannot take hold until you Intercept him, so open with an intercept, then Bleed. He Evades some Physical Light attacks and goes Unblockable every 9 seconds.",
+         "weakness": "Bleed after an intercept."
         },
         {
          "name": "Namor",
@@ -21110,7 +21162,9 @@
            "name": "I Am Root! (Special Attacks)",
            "effect": "The Attacker is Passively Rooted during the Defender’s Special Attacks."
           }
-         ]
+         ],
+         "coreMechanics": "Both of you Bleed every 5 seconds, and any Debuff on you gives him +150% Attack. His Specials Root you, you lose Block Proficiency as you block, and he is Debuff Immune after Specials. Unstoppable every 10 seconds, power control immune.",
+         "weakness": "Bleed-immune attackers that stay Debuff free."
         }
        ],
        "classOrTagGates": "Class gates by path: Science, Mystic, Skill",
@@ -21177,7 +21231,9 @@
            "name": "Combat Déjà vu (Weakness)",
            "effect": "Whenever the Attacker lands the same type of Basic Attack twice in a row, they are inflicted with a 30% Weakness Debuff for 12 seconds."
           }
-         ]
+         ],
+         "coreMechanics": "Without Heal Block she takes 90% less damage. Each non-damaging Debuff on you shuts off your healing, every 12 seconds one of you regenerates (you, if you are far), and repeating a Basic attack Weakens you. Finishing a Heavy halves both sides' Regeneration and Power.",
+         "weakness": "Heal Block that lasts."
         },
         {
          "name": "The Leader",
@@ -21240,7 +21296,9 @@
            "name": "Immune System (Non-Damaging Debuff) - 2",
            "effect": "Whenever the Defender is inflicted with a non-Damaging Debuff they become Immune to non-Damaging Debuffs for 6 seconds. Cooldown: 5 seconds."
           }
-         ]
+         ],
+         "coreMechanics": "After a non-damaging Debuff he is Immune to more for 6 seconds. His Specials start a 10-second timer to Heavy-knock him down or lose a third of your Health. Staying far Roots you, and intercepts speed up his Power. Incinerate, Coldsnap and Rupture give you Endurance.",
+         "weakness": "Damage over time and reliable Heavy knockdowns."
         },
         {
          "name": "Super-Skrull",
@@ -21291,7 +21349,9 @@
            "name": "Defender Bias (Special 1 and 2)",
            "effect": "This Defender is more likely to activate Special Attacks 1 and 2."
           }
-         ]
+         ],
+         "coreMechanics": "Neutralize and Fate Seal fail. Firing a Special puts a Power Detonation on you, his Falters wipe your Defensive Ability Accuracy, and you burn if you do not strike every 6 seconds. His Fury only ticks down once intercepted. Triggering an immunity makes him Stun immune.",
+         "weakness": "Attackers with few immunities that intercept."
         }
        ],
        "pathGuide": {
@@ -21629,7 +21689,9 @@
           {
            "champion": "Okoye"
           }
-         ]
+         ],
+         "coreMechanics": "75% Protection drops for 15 seconds when you intercept. Her hits can lower your Energy Resistance through Block, Well-Timed Blocks Disorient you, and your Debuffs cut your healing.",
+         "weakness": "Intercept-heavy attackers."
         },
         {
          "name": "Shathra",
@@ -21681,7 +21743,9 @@
           {
            "champion": "Doctor Doom"
           }
-         ]
+         ],
+         "coreMechanics": "She takes no damage while you hold 3 or more unique Buffs. Every 15 seconds she is Indestructible and Unblockable while you stand close, so back away. Placebos arrive every 5 seconds unless a non-Stun, non-damaging Debuff resets them. Stun immune.",
+         "weakness": "Low-Buff attackers with non-damaging Debuffs."
         },
         {
          "name": "Joe Fixit",
@@ -21717,7 +21781,9 @@
           {
            "champion": "Venom"
           }
-         ]
+         ],
+         "coreMechanics": "Without a Bleed he takes 90% less damage. Every damaging Debuff Power Locks you briefly. Every 15 seconds you lose all Power unless you are mid-Special or Dodging back, and blocking shrinks your Block Proficiency. Poison immune.",
+         "weakness": "Bleed, with Specials timed to the 15-second clock."
         }
        ],
        "pathGuide": {
@@ -22033,7 +22099,9 @@
           {
            "champion": "Shang-Chi"
           }
-         ]
+         ],
+         "coreMechanics": "Debuffs on her soak your damage to yourself and cut your healing, so keep them few. Dashing back twice in quick succession drains your Health. Every 12 seconds one side goes Unblockable (you, if out of range). 5 crits give you Endurance.",
+         "weakness": "Crit attackers that rarely Dodge back."
         },
         {
          "name": "Arnim Zola",
@@ -22077,7 +22145,9 @@
           {
            "champion": "Hulkling"
           }
-         ]
+         ],
+         "coreMechanics": "He takes no damage while you have fewer than 4 Buffs, so bring a champion that keeps 4 up. Three Well-Timed Blocks make both sides immune to Disintegration for 15 seconds. Bleed and Poison immune.",
+         "weakness": "Champions that hold 4 or more Buffs at once."
         },
         {
          "name": "Crossbones",
@@ -22117,7 +22187,9 @@
           {
            "champion": "Onslaught"
           }
-         ]
+         ],
+         "coreMechanics": "90% Protection drops for 15 seconds only when intercepted. Nullify, Stagger and Fate Seal fail, he gains permanent Pierce every 5 seconds, any block reverses your controls, and his Fury only counts down after you Dodge or Evade.",
+         "weakness": "Intercept players with burst damage."
         }
        ],
        "pathGuide": {
@@ -22435,7 +22507,9 @@
           {
            "champion": "Red Skull"
           }
-         ]
+         ],
+         "coreMechanics": "You gain Power only by blocking his Special hits, and he takes 90% less damage outside your Specials, where higher levels hit much harder. His contact Specials must be Well-Timed blocked, they Root you, and he alternates Special 1 and 2 locks. No Special 3.",
+         "weakness": "Perfect blockers with a heavy Special."
         },
         {
          "name": "Count Nefaria",
@@ -22495,7 +22569,9 @@
           {
            "champion": "Shang-Chi"
           }
-         ]
+         ],
+         "coreMechanics": "He Auto-Blocks 90% of Basic attacks until knocked down (8-second cooldown). A knockdown gives him an Evade charge. Land a hit every 6 seconds or get Shocked, and each block shrinks your Block Proficiency. Bleed and Power Steal immune.",
+         "weakness": "Unblockable or Special-based openers."
         },
         {
          "name": "Arcade",
@@ -22527,7 +22603,9 @@
           {
            "champion": "Angela"
           }
-         ]
+         ],
+         "coreMechanics": "Without a Fury he takes 90% less damage, and hitting him can Poison you. Well-Timed Blocks stack Sleep: hit his Block to shed charges. Every 16 seconds someone gets Undermine (you, if out of range).",
+         "weakness": "Fury attackers that do not need long parry chains."
         }
        ],
        "pathGuide": {
@@ -22839,7 +22917,9 @@
           {
            "champion": "Hulkling"
           }
-         ]
+         ],
+         "coreMechanics": "Your Basics do nothing: damage comes from Specials at +300%. You gain a fixed third of a bar only when she fires. The fighting space is halved, one side is Rooted every 12 seconds (her if you are far), and her Specials are Unblockable. Empyreal Defiance stops Nullify.",
+         "weakness": "Big Special damage and safe dexing."
         },
         {
          "name": "Jean Grey",
@@ -22891,7 +22971,9 @@
           {
            "champion": "Nimrod"
           }
-         ]
+         ],
+         "coreMechanics": "Damaging Debuffs do nothing and a Knockout Shield heals her unless you knock her down just before the last hit. Make her Specials hit you or your Block, or she Purifies your Debuffs. Her Dash and first hit are Stun immune until you Well-Timed block.",
+         "weakness": "Direct damage with good blocking."
         },
         {
          "name": "Dark Phoenix",
@@ -22935,7 +23017,9 @@
           {
            "champion": "Kushala"
           }
-         ]
+         ],
+         "coreMechanics": "Heroes gain no Power, so use a #Villain. Strikes from either side can Poison, her Dash and first hit are Stun immune, and nobody heals above their starting Health. #Villain attackers double Bleed, Poison, Incinerate and Shock durations. Bleed immune.",
+         "weakness": "#Villain attackers with damaging Debuffs."
         }
        ],
        "pathGuide": {
@@ -23247,7 +23331,9 @@
           {
            "champion": "Medusa"
           }
-         ]
+         ],
+         "coreMechanics": "Any single hit over 5% is capped and drops the shield for 10 seconds, so chip first, then fire the big one. Armor Up Power Burns you when you hit, you must stay close, controls reverse on his Specials, and Civil Warrior can block Unblockables.",
+         "weakness": "Multi-hit attackers; Nullify is useless."
         },
         {
          "name": "Ægon",
@@ -23311,7 +23397,9 @@
           {
            "champion": "Storm"
           }
-         ]
+         ],
+         "coreMechanics": "You do 75% less damage unless you are Unstoppable; Brawl gives both sides Unstoppable every 10 seconds, so burst then. Staying far Roots you, both sides hold Combo Shields, and intercepting his Dash earns a huge Block buff. Slow immune.",
+         "weakness": "Attackers that hit hard in Unstoppable windows."
         },
         {
          "name": "Guillotine",
@@ -23359,7 +23447,9 @@
           {
            "champion": "Scorpion"
           }
-         ]
+         ],
+         "coreMechanics": "75% Protection drops for 15 seconds on knockdown. She is Stun immune until intercepted, blocking makes both sides Bleed, and Purifying a Debuff costs you Health. Your damage type swaps between Physical and Energy after each Heavy knockdown, and Debuffs cut your healing.",
+         "weakness": "Intercepts and knockdowns without Purify."
         }
        ],
        "pathGuide": {
