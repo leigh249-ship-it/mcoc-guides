@@ -11,7 +11,7 @@
   "immunities": [
     "Immune to Heal Block",
     "-25% Regeneration Rate vs #Silver Champions",
-    "gains half potency from Mystic Dispersion mastery"
+    "Gains half potency from Mystic Dispersion mastery"
   ],
   "utility": [
     "Special 1 (Wallachian Warlord): 6 sword hits; inflicts 40s Slow Passive on activation; each sword hit Nullifies 1 Buff (stealing Fury Buffs at 2x potency) and inflicts 3s Bleed Passive after Nullifying (58.2 - 3167.7 Direct Damage).",

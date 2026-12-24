@@ -13,7 +13,7 @@
   ],
   "immunities": [
     "Learn the Foe - Passive: Each Debuff placed on Taskmaster reduces future Debuff Potency by 10%",
-    "at 100% reduction, becomes Immune to Debuffs"
+    "At 100% reduction, becomes Immune to Debuffs"
   ],
   "utility": [
     "Special 1 (Use their Weaknesses): Causes 5s Bleed dealing X damage (26.1 / 69 / 173.1 / 346.95 / 591.9) per Debuff triggered on opponent this fight (max 10). Gains +X Attack (60.9 / 161 / 403.9 / 809.55 / 1381.1) per Debuff active on either fighter.",

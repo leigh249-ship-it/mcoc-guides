@@ -11,7 +11,7 @@
   ],
   "immunities": [
     "Made of Mush - Passive: Immune to Armor Break, Armor Shatter, and Bleed effects",
-    "prevents Critical Hits from dealing bonus Damage"
+    "Prevents Critical Hits from dealing bonus Damage"
   ],
   "utility": [
     "Special 1 (Armed and Dangerous): On activation and each contact hit (2 hits), 100% chance to place 15s Toxic Pustule Buff on opponent (total 3 Pustules).",

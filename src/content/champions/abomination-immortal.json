@@ -11,7 +11,7 @@
   ],
   "immunities": [
     "Takes 100% less damage from Poison effects and Poison recovery reduction is 50% less effective",
-    "each Self-Inflicted Poison (max 10) grants +X Physical Resistance (2★ 147.83 / 3★ 160.87 / 4★ 173.91 / 5★ 182.61 / 6★ 195.65 / 7★ 239.13) (first 5 reduce Opponent Inequity by 12% each)"
+    "Each Self-Inflicted Poison (max 10) grants +X Physical Resistance (2★ 147.83 / 3★ 160.87 / 4★ 173.91 / 5★ 182.61 / 6★ 195.65 / 7★ 239.13) (first 5 reduce Opponent Inequity by 12% each)"
   ],
   "utility": [
     "Special 1 (Toxic Roll): On activation, inflicts non-stacking 20% Petrify Debuff (25s) and self-inflicts +4 Poisons (+6 while Toxic Aura is active).",

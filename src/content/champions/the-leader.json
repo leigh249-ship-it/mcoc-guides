@@ -12,7 +12,7 @@
   ],
   "immunities": [
     "Full Poison Immunity",
-    "reduces non-SP3 incoming damage by 1% per personal Debuff on opponent (Defender: 3% vs Skill, 4% vs non-Skill)"
+    "Reduces non-SP3 incoming damage by 1% per personal Debuff on opponent (Defender: 3% vs Skill, 4% vs non-Skill)"
   ],
   "utility": [
     "Special 1 (Gamma-infused Aerial Combat): Each hit inflicts 1 Spectre Debuff (works through Block). Final hit inflicts 9s 25% Vitality Passive if opponent's Regen Rate is <=0%.",

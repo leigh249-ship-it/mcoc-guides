@@ -11,7 +11,7 @@
   "immunities": [
     "Always Active: Immune to all Power Steal and Poison",
     "Regeneration Rate cannot be decreased or increased by outside sources",
-    "takes -95% less damage from Bleed effects and gains +25% Critical Resistance while Bleeding"
+    "Takes -95% less damage from Bleed effects and gains +25% Critical Resistance while Bleeding"
   ],
   "utility": [
     "Special 1 (Life Force Beam): After SP1 ends, heals for 25% of damage dealt per physical burst hit for 10s (all Specials pause Extinction Mode Degeneration for 8s on activation and remove Prowess Passives at end).",

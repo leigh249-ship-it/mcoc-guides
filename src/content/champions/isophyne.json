@@ -9,7 +9,7 @@
   ],
   "immunities": [
     "Immune to Bleed, Coldsnap, and Frostbite (Mystic Eidol)",
-    "gains +X Energy Resistance per Ego Passive (67.1 to 99.74 by tier)"
+    "Gains +X Energy Resistance per Ego Passive (67.1 to 99.74 by tier)"
   ],
   "utility": [
     "Special 1 (ISO Harvest): First hit inflicts 14s Energy Vulnerability Passive (392.42 to 583.33 by tier; paused during Specials/Strikers; +1 if above 2 Power Bars, max 8). Final hit Nullifies 2 Buffs.",

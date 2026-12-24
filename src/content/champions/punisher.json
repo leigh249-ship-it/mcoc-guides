@@ -11,7 +11,7 @@
   "immunities": [
     "40% Bleed Resistance",
     "Immune to Wither",
-    "gains stacking +X Physical Resistance Passives (127.96 to 206.99, max 20) on 1st or 3rd Light Attack"
+    "Gains stacking +X Physical Resistance Passives (127.96 to 206.99, max 20) on 1st or 3rd Light Attack"
   ],
   "utility": [
     "Special 1 (Street Justice): First hit inflicts 20s 50% Injury Passive; if Unstoppable, pauses it, gun shots are Guaranteed Crits, and final shot grants 10s Precision Passive (+728.57 to 1178.57 Crit Rating) & +300% Bleed tick rate.",

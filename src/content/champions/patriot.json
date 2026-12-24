@@ -8,9 +8,9 @@
     "#Young Avengers"
   ],
   "immunities": [
-    "incoming Weakness effects and Opponent's Inequity Mastery suffer 76% reduced potency",
+    "Incoming Weakness effects and Opponent's Inequity Mastery suffer 76% reduced potency",
     "Base Regeneration Rate is 44% and cannot be lowered further",
-    "gains indefinite Steadfast Passive at 5+ non-Damaging Debuffs (3 vs Science)"
+    "Gains indefinite Steadfast Passive at 5+ non-Damaging Debuffs (3 vs Science)"
   ],
   "utility": [
     "Special 1 (Here's the Windup): Each of 4 hits grants +3 additional Combo Meter. For each multiple of 10 Combo passed during this attack, final hit inflicts one Physical Vulnerability Debuff (-X Armor: 566.67 / 616.67 / 666.67 / 700 / 750 / 916.67) for 30s.",

@@ -11,7 +11,7 @@
   ],
   "immunities": [
     "Born to Kill (Always Active): Regeneration Rate cannot be reduced below 100%",
-    "lowers duration of incoming Bleed effects by 90% and Poison effects by 60%"
+    "Lowers duration of incoming Bleed effects by 90% and Poison effects by 60%"
   ],
   "utility": [
     "Special 1 (Arterial Strike): Personal Bleed, Rupture, and Cruelty effects are paused during this Special Attack and for 5 seconds after.",

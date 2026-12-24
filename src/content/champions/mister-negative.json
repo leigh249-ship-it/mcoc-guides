@@ -9,8 +9,8 @@
   ],
   "immunities": [
     "Immune to Nullify, Stagger, and Fateseal",
-    "reduces enemy Degeneration potency by 40% per unique Debuff on enemy",
-    "each Light Energy grants Energy Resistance via Signature Ability (31.87-182.62 / 34.15-195.66 / 41.74-239.14)"
+    "Reduces enemy Degeneration potency by 40% per unique Debuff on enemy",
+    "Each Light Energy grants Energy Resistance via Signature Ability (31.87-182.62 / 34.15-195.66 / 41.74-239.14)"
   ],
   "utility": [
     "Special 1 (Art of Lightforce): Gains 30s Bulwark Passive (+X Block Proficiency per Light Energy; tiers: 566.67-916.67), converts all Light Energy to Dark Energy (inflicting 60% Delirium Debuff for 0.8s per Light Energy converted); final hit inflicts 20s Exhaustion (225 / 241.07 / 375).",

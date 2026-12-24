@@ -9,8 +9,8 @@
     "#Size: S"
   ],
   "immunities": [
-    "Bleed or Poison triggers a non-stacking Self-Repair Buff healing 20% missing health over 10s (ends early if Stunned)",
-    "gains Passive Energy Resistance per personal non-Damaging Debuff on enemy (Signature Ability)",
+    "Resists Bleed and Poison: takes no damage from either, and Poison cannot reduce her Regeneration Rate", "Bleed or Poison triggers a non-stacking Self-Repair Buff healing 20% missing health over 10s (ends early if Stunned)",
+    "Gains Passive Energy Resistance per personal non-Damaging Debuff on enemy (Signature Ability)",
     "Ability Accuracy cannot be modified vs Mutants",
     "100% chance to resist Block Break when hit by Heavy while Auto-Blocking"
   ],

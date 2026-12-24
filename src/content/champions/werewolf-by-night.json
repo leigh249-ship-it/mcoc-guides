@@ -11,7 +11,7 @@
   ],
   "immunities": [
     "Immune to Heal Block",
-    "incoming Poisons suffer -90% duration",
+    "Incoming Poisons suffer -90% duration",
     "-50% Regeneration Rate vs #Silver Champions"
   ],
   "utility": [

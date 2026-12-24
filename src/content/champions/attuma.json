@@ -10,7 +10,7 @@
   ],
   "immunities": [
     "Conditional Incinerate Immunity at 10 stacks of Hydration",
-    "incoming Bleed Debuffs suffer 50-90% reduced potency (via Signature Ability)",
+    "Incoming Bleed Debuffs suffer 50-90% reduced potency (via Signature Ability)",
     "Purifies non-damaging Debuffs (including Stun and Infuriate) into Concussions"
   ],
   "utility": [

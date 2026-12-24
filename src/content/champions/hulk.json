@@ -13,7 +13,7 @@
   ],
   "immunities": [
     "Full Poison immunity",
-    "up to 90% Degeneration Resistance (scales with missing Health)"
+    "Up to 90% Degeneration Resistance (scales with missing Health)"
   ],
   "utility": [
     "Groundswell: Final hit inflicts a 4-second Stun Debuff (+100% duration in Gamma Rage); each infliction reduces its duration by 60% until next Gamma Rage.",

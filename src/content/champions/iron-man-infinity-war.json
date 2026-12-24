@@ -12,7 +12,7 @@
   "immunities": [
     "Molecular Armor grants full immunity to Bleed and Coldsnap while active",
     "Critical Resistance increases by X (231.82 - 375) per active Armor effect",
-    "each Armor reduces Power Drain/Steal/Burn effectiveness by 18%"
+    "Each Armor reduces Power Drain/Steal/Burn effectiveness by 18%"
   ],
   "utility": [
     "Special 1 (Zero-point Blasts): First hit is Unblockable Blade Arm inflicting 16s Heal Block vs Regeneration. Repulsor projectiles generate zero Power and have 100% chance to Shock for X Energy Damage (175 / 465 / 1165 / 2324 / 3965 / 10071) over 16s (+up to 50% duration based on opponent's Power).",

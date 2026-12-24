@@ -12,7 +12,7 @@
   ],
   "immunities": [
     "Always Active: Immunity to Reversed Controls (Pre-Fight Presence of the Moondragon grants 3 Dragon of the Moon Charges for Reversed Controls Immunity)",
-    "reduces incoming Bleed, Power Sting, Degeneration, and Poison potency by 30% (+50% flat during Psionic Transcendence)"
+    "Reduces incoming Bleed, Power Sting, Degeneration, and Poison potency by 30% (+50% flat during Psionic Transcendence)"
   ],
   "utility": [
     "Special 1 (Psionic Flow State): After final hit, gains 3 Psionic Charges and channels up to 6 more (stops if acting or struck). After final hit, incoming Basic Attacks Passively Miss for 3.1s.",
