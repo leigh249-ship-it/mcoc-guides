@@ -1982,7 +1982,7 @@
       },
       "standard": {
         "teams": "Knull (MVP), Symbiote Supreme, Miles Morales, Mysterio, Anti-Venom, Scorpion, Spider-Ham",
-        "strategy": "Enter Abyss Path 2/3 toward Green Goblin, defeat Green Goblin (control his regen/charges with Peni Heal Block, Spider-Ham Porker Poppers, or S2099), then quit out immediately once the objective completes."
+        "strategy": "Take the 12-fight route through Darkhawk and Luke Cage, cross to Green Goblin after The Champion, and quit once he falls."
       },
       "suicides": {
         "verdict": "Viable (Alt Team / Partial)",
@@ -1994,119 +1994,102 @@
         "hazards": "Green Goblin Bag of Tricks DoT + Recoil on SP1/SP2 spam."
       },
       "pathGuide": {
-        "pathName": "Abyss of Legends — Path 1 Fork to Green Goblin (15 Fights — Quit After GG)",
-        "recommendedTeam": "Knull (MVP), Symbiote Supreme (Mystic MVP), Miles Morales, Mysterio (or Anti-Venom / Scorpion / Spider-Ham)",
-        "globalNotes": "Eligible pool is #Spider-Verse Heroes, #Symbiote, and/or #Sinister Six. Objective completes immediately upon defeating Green Goblin—do NOT continue to Collector unless also exploring Abyss.",
+        "pathName": "Abyss of Legends: Path 3 and 3/1 to The Champion, then across to Green Goblin (12 fights)",
+        "recommendedTeam": "Anti-Venom, Knull, Spider-Ham, Spider-Man (Stealth Suit), Symbiote Supreme",
+        "globalNotes": "Start on Darkhawk, turn down to Old Man Logan and Havok, merge onto the Easy Path at Joe Fixit, and after The Champion cross over to Green Goblin. You only need to beat him, so do not continue to the Collector. The team and picks come from simula67's run, which used 13 revives.",
         "pathFights": [
           {
             "fightNumber": 1,
-            "defender": "Thing",
-            "primaryChamp": "Mysterio / Miles Morales",
-            "backupChamp": "Spider-Ham / Knull",
-            "notes": "At 15 rock stacks he turns Unstoppable. Count them and bait a Special before then. Matchup: Count Rock Stacks cleanly (push to 15 and bait SP1); Mysterio Poison-heavy loop or Miles Morales unblockable miss cheese works great."
+            "defender": "Darkhawk",
+            "primaryChamp": "Anti-Venom",
+            "backupChamp": "Knull",
+            "notes": "Tech: steals Power while Armored Up, switches into an Unblockable mode and heals in Shield mode. Anti-Venom soloed it: stack Spectre early and intercept with Special 1 when Darkhawk throws Special 2 to reverse the healing."
           },
           {
             "fightNumber": 2,
-            "defender": "Omega Red",
-            "primaryChamp": "Spider-Ham / Mysterio",
-            "backupChamp": "Knull / Miles Morales",
-            "notes": "Spores build while you stand close and Degenerate you. Back off between combos; Bleeding him speeds them up. Matchup: Back off regularly to clear Death Spores; Mysterio is Poison-immune and Spider-Ham Porker Poppers melt him."
+            "defender": "Luke Cage",
+            "primaryChamp": "Spider-Man (Stealth Suit)",
+            "backupChamp": "She-Hulk",
+            "notes": "Every 20 seconds he turns Unstoppable and Unblockable until you intercept him. Keep Slow running so it never starts, reload with Special 3 and be ready to dodge for a long time."
           },
           {
             "fightNumber": 3,
-            "defender": "Quake",
-            "primaryChamp": "Mysterio / Knull",
-            "backupChamp": "Spider-Ham / Scorpion",
-            "notes": "A very long health bar. Punish Heavy charges at once or you are Concussed. Matchup: Watch SP1 dexes; Mysterio's 3-gas Heavy -> SP3 Poison loop or Knull's armor breaks chew through her 5.77M HP."
+            "defender": "Old Man Logan",
+            "primaryChamp": "Anti-Venom",
+            "backupChamp": null,
+            "notes": "The easiest fight on the route. Get your Spectre up in the first 20 hits, then Parry, Heavy and Special 1 while his healing is reversed."
           },
           {
             "fightNumber": 4,
-            "defender": "Medusa",
-            "primaryChamp": "Symbiote Supreme",
-            "backupChamp": "Spider-Man Supreme / Knull",
-            "notes": "Unstoppable every 30 seconds unless you Nullify a buff; Auto-Block at three Furies. Matchup: Symbiote Supreme SP3/SP2 Nullify-Stagger completely deletes Medusa's Furies and Auto-Block."
+            "defender": "Havok",
+            "primaryChamp": "Knull",
+            "backupChamp": null,
+            "notes": "His Plasma detonates on champions without an Armor Up. Knull can solo: build roughly 50 to 60 Living Abyss stacks, then use Special 3 for Corruption."
           },
           {
             "fightNumber": 5,
-            "defender": "Mephisto",
-            "primaryChamp": "Spider-Gwen / Anti-Venom",
-            "backupChamp": "Scorpion / Knull",
-            "notes": "Incinerate aura, your buffs are blocked at the start and he regenerates heavily below 30%. Matchup: Slow/Incinerate-safe options shine; bait SP1 and stay clear during Aura of Incineration."
+            "defender": "Dormammu",
+            "primaryChamp": "Spider-Ham",
+            "backupChamp": "Knull",
+            "notes": "Brought for Spider-Ham's Degeneration resistance. Knull also resists it, but Dormammu has class advantage, so his Evade chance rises once Corruption is active."
           },
           {
             "fightNumber": 6,
-            "defender": "Captain Marvel (Movie)",
-            "primaryChamp": "Symbiote Supreme",
-            "backupChamp": "Spider-Man Supreme",
-            "notes": "Unstoppable every 30 seconds unless you Nullify, and Indestructible at 25 Binary charges. Matchup: Symbiote Supreme nullifies Binary buffs for massive Stagger/Bleed damage; dump specials quickly to avoid Power Flood."
+            "defender": "Joe Fixit",
+            "primaryChamp": "Anti-Venom",
+            "backupChamp": null,
+            "notes": "Turn Despair back on before this one: without it the healing reversal does too little to finish him."
           },
           {
             "fightNumber": 7,
-            "defender": "Ghost",
-            "primaryChamp": "Spider-Gwen / Knull",
-            "backupChamp": "Anti-Venom / Spider-Ham",
-            "notes": "Armor Break her: hitting into her Armor Up ten times steals all your Power. She Phases often. Matchup: Don't hit into Phase; Armor Break (Knull) or Slow/baiting heavies keeps Ghost locked down."
+            "defender": "Mordo",
+            "primaryChamp": "Spider-Ham",
+            "backupChamp": "Anti-Venom",
+            "notes": "The worst fight on the route: he holds his Specials and Astral Evades. Knull's Symbiote synergy lets your Symbiotes survive his Special 3."
           },
           {
             "fightNumber": 8,
-            "defender": "Iron Man (Infinity War)",
-            "primaryChamp": "Venom / Knull",
-            "backupChamp": "Symbiote Supreme / Scorpion",
-            "notes": "Armor Break him. Below 15% he Auto-Blocks and gains Power constantly. Matchup: Bring Armor Break or True Strike (Venom below 18% HP / Knull) to bypass IMIW's final 15% Auto-Block."
+            "defender": "Venom the Duck",
+            "primaryChamp": "Symbiote Supreme",
+            "backupChamp": null,
+            "notes": "Throw Special 3 while he is carrying the Buffs from his Special 1 and repeat. A clean solo, around ten minutes."
           },
           {
             "fightNumber": 9,
-            "defender": "Joe Fixit",
-            "primaryChamp": "Miles Morales",
-            "backupChamp": "Anti-Venom / Knull",
-            "notes": "Every 10 seconds he gains a buff or you take a debuff; SP3 strips his buffs. His Hearts regeneration can undo a whole run. Matchup: Miles's Camouflage completely cheeses Joe Fixit's unblockable specials; quit early if he rolls Hearts Regen without heal block."
+            "defender": "Howard the Duck",
+            "primaryChamp": "Knull",
+            "backupChamp": null,
+            "notes": "Build about 60 Living Abyss stacks with Heavies, then release. Parry him to switch off his Degeneration or Regeneration."
           },
           {
             "fightNumber": 10,
-            "defender": "Mordo",
-            "primaryChamp": "Knull / Spider-Gwen",
-            "backupChamp": "Scorpion / Spider-Ham",
-            "notes": "Astral Evade triggers even from the 1% Abyss Evade, and he builds Power while blocking. Do not hit into his Parry. Matchup: Never hit into Parry-stun; Knull ignores Astral Evade with True Accuracy or Spider-Gwen Heavy Slow locks him down."
+            "defender": "Hyperion",
+            "primaryChamp": "Symbiote Supreme",
+            "backupChamp": null,
+            "notes": "Symbiote Supreme's Bleeds do the damage, so keep landing hits to tick them down."
           },
           {
             "fightNumber": 11,
-            "defender": "Venom the Duck",
-            "primaryChamp": "Symbiote Supreme",
-            "backupChamp": "Spider-Man Supreme",
-            "notes": "Unstoppable every 30 seconds unless you Nullify, with fast-stacking buffs. Matchup: Symbiote Supreme feasts on VtD's stacked buffs via Nullify + Mystic Dispersion."
+            "defender": "The Champion",
+            "primaryChamp": null,
+            "backupChamp": null,
+            "notes": "A normal Champion fight: the main danger is being caught by an Evade."
           },
           {
             "fightNumber": 12,
-            "defender": "Howard the Duck",
-            "primaryChamp": "Knull / Venom",
-            "backupChamp": "Symbiote Supreme / Mysterio",
-            "notes": "Heavy Armor Ups that steal your Power after ten hits. Armor Break early. Matchup: Strip ISO-Loader Armor Ups cleanly with Knull/Venom or nullifies."
-          },
-          {
-            "fightNumber": 13,
-            "defender": "Hyperion",
-            "primaryChamp": "Symbiote Supreme",
-            "backupChamp": "Spider-Man Supreme / Miles Morales",
-            "notes": "Very fast Power gain towards a lethal SP3. Keep him throwing SP1 and SP2. Matchup: Nullify Power Gain buffs continuously with Symbiote Supreme; bait SP1/SP2 aggressively."
-          },
-          {
-            "fightNumber": 14,
-            "defender": "The Champion",
-            "primaryChamp": "Symbiote Supreme",
-            "backupChamp": "Spider-Man Supreme / Spider-Gwen",
-            "notes": "Unstoppable on a timer and from his own abilities, plus regeneration. Nullify, Stagger or Slow him. Matchup: Keep Stagger/Slow active to shut down Unstoppable; Symbiote Supreme shreds his buffs."
-          },
-          {
-            "fightNumber": 15,
-            "defender": "Green Goblin (Fork Right After The Champion — OBJECTIVE COMPLETE)",
-            "approxHp": "Abyss Fork",
-            "primaryChamp": "Knull / Mysterio",
-            "backupChamp": "Anti-Venom / Scorpion",
-            "notes": "Take the fork right after The Champion straight to Green Goblin! Knull shreds his shield charges and Mysterio's Poisons bypass them completely. QUIT QUEST right after beating Green Goblin—Collector is NOT required!"
+            "defender": "Green Goblin",
+            "primaryChamp": "Knull",
+            "backupChamp": "Mysterio",
+            "notes": "Your target. Non-critical hits do more here, so turn off Precision masteries for this fight; Knull's instant Bleeds scale with hit damage. Quit once he is down."
           }
         ]
       },
       "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=-9ONgvAgid8",
+          "title": "Abyss Green Goblin Carina Challenge Strategy Guide",
+          "by": "simula67"
+        },
         {
           "url": "/special-quests/abyss-of-legends/",
           "title": "Abyss of Legends full guide",
@@ -4032,7 +4015,7 @@
       "pathGuide": {
         "pathName": "The Necropolis — Path 1 Half-Path (Titania to Psycho-Man, 7 Fights — No Grandmaster)",
         "recommendedTeam": "Serpent (MVP), Odin (Prefights), Beta Ray Bill, Angela, Kushala (or Heimdall)",
-        "globalNotes": "Half-path challenge ONLY—stops after Fight 7 (Psycho-Man); Grandmaster NOT required. Avoid relying on Hercules (Necropolis nerfs his immortality). Path 1 Trap Node: don't dash back twice during defender Unstoppable/Unblockable.",
+        "globalNotes": "Half-path challenge: it stops after fight 7 (Psycho-Man) and the Grandmaster is not required. Do not rely on Hercules, whose immortality is weakened here. Well-timed Blocks Tranquilize you throughout, and from the fourth fight defenders Evade half of your Mediums and hurt you for striking them against the wall.",
         "pathFights": [
           {
             "fightNumber": 1,
