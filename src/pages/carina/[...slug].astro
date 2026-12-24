@@ -4,6 +4,8 @@ import CompleteToggle from '../../components/CompleteToggle.astro';
 import ShowCompleted from '../../components/ShowCompleted.astro';
 import { carinaVolumes, carinaChallenges, verdictStyle } from '../../data/carina';
 import eventMaps from '../../data/eventMaps.json';
+import questMaps from '../../data/questMaps.json';
+import earlyMaps from '../../data/story-acts-1-5-maps.json';
 
 export function getStaticPaths() {
   return [
@@ -18,9 +20,15 @@ const challenge = kind === 'challenge' ? carinaChallenges.find((c) => c.id === i
 const volumeOfChallenge = challenge ? carinaVolumes.find((v) => v.id === challenge.volumeId)! : null;
 const list = volume ? carinaChallenges.filter((c) => c.volumeId === volume.id) : [];
 const siblings = challenge ? carinaChallenges.filter((c) => c.volumeId === challenge.volumeId) : [];
-const map = challenge?.pathGuide?.mapId ? (eventMaps.quests as unknown as Record<string, { fights: { d: string; n: string[] }[] }>)[challenge.pathGuide.mapId] : undefined;
-const nodeText = eventMaps.nodes as Record<string, string>;
+type MapData = { nodes: Record<string, string>; quests: Record<string, { global?: string[]; fights: { d: string; n: string[] }[] }> };
+const mapId = challenge?.pathGuide?.mapId;
+const mapFile = mapId ? ([eventMaps, questMaps, earlyMaps] as unknown as MapData[]).find((m) => m.quests[mapId]) : undefined;
+const map = mapId ? mapFile?.quests[mapId] : undefined;
+const nodeText = mapFile?.nodes ?? {};
 const nodesFor = (defender: string) => map?.fights.find((f) => f.d === defender)?.n ?? [];
+// MCOC Vault files story quests as a07_ch03_q06 (Acts 1-3 under "p"), event quests by their own id.
+const story = mapId?.match(/^(\d)-(\d)-(\d)$/);
+const vaultUrl = `https://www.mcocvault.com/quests/${story ? `${+story[1] <= 3 ? 'p' : 'a'}0${story[1]}_ch0${story[2]}_q0${story[3]}` : mapId}`;
 const idx = challenge ? siblings.findIndex((c) => c.id === challenge.id) : -1;
 const title = volume ? volume.name : `${challenge!.name} · ${challenge!.volume}`;
 const questShort = (q: string) => q.split(/ [(–—-] ?/)[0].replace(/^Act (\d\.\d)\.\d.*/, 'Act $1').replace(/^Epilogue (E-\d).*/, 'Epilogue $1');
@@ -128,6 +136,14 @@ const desc = volume ? `Carina's Challenges ${volume.name}: all ${volume.challeng
           <p class="text-sm font-semibold text-zinc-200">{challenge.pathGuide.pathName}</p>
           {challenge.pathGuide.recommendedTeam && <div><span class="text-xs uppercase tracking-wider text-zinc-500">Recommended team</span><p class="text-zinc-200 text-sm">{challenge.pathGuide.recommendedTeam}</p></div>}
           {challenge.pathGuide.globalNotes && <div><span class="text-xs uppercase tracking-wider text-zinc-500">Global notes</span><p class="text-zinc-300 text-sm">{challenge.pathGuide.globalNotes}</p></div>}
+          {map?.global && map.global.length > 0 && (
+            <details class="text-xs">
+              <summary class="cursor-pointer text-amber-400/90 hover:text-amber-300">Nodes on every fight ({map.global.length})</summary>
+              <ul class="mt-2 space-y-1.5">
+                {map.global.map((n) => <li class="text-zinc-400"><strong class="text-zinc-200">{n}:</strong> {nodeText[n]}</li>)}
+              </ul>
+            </details>
+          )}
           <div class="space-y-2">
             {challenge.pathGuide.pathFights.map((f) => (
               <div class="rounded-lg bg-zinc-900 border border-zinc-800 p-4 text-sm space-y-1.5">
@@ -163,7 +179,7 @@ const desc = volume ? `Carina's Challenges ${volume.name}: all ${volume.challeng
           <ul class="text-sm space-y-1">
             {challenge.videos.map((v) => <li><a href={v.url} target="_blank" rel="noopener" class="text-blue-400 hover:underline">{v.title}</a> <span class="text-zinc-500">by {v.by}</span></li>)}
           </ul>
-          {map && <p class="text-xs text-zinc-500">Node text: <a href={`https://www.mcocvault.com/quests/${challenge.pathGuide!.mapId}`} target="_blank" rel="noopener" class="hover:underline">MCOC Vault</a>.</p>}
+          {map && <p class="text-xs text-zinc-500">Node text: <a href={vaultUrl} target="_blank" rel="noopener" class="hover:underline">MCOC Vault</a>.</p>}
         </section>
       )}
 

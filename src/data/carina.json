@@ -2973,8 +2973,8 @@
       "releaseDateLabel": "Feb 2024",
       "progressionReq": "Paragon+",
       "questPath": "Act 7.3.6 (Death May Die – Kang)",
-      "rosterRestriction": "5-Star Spider-Man (Stark Enhanced) only",
-      "keyNotes": "Defeat 7.3.6 Kang; rewards 6-Star Champion Selector & Deathless piece",
+      "rosterRestriction": "5-Star Spider-Man (Stark Enhanced) only, without using a choice node",
+      "keyNotes": "Clear Act 7.3.6 with him. Explore the other paths first so the nodes linked to Kang are already switched off.",
       "rewardsSummary": "6-Star Champion Selector, Deathless Piece / 7-Star Rank-Up Fragments",
       "difficulty": {
         "score": 3,
@@ -2982,49 +2982,87 @@
         "rating": "3/5 - Hard"
       },
       "standard": {
-        "teams": "5-Star Spider-Man (Stark Enhanced) solo",
-        "strategy": "Take the Night Thrasher / Armor Break lane to build 10–11 Paradox charges (triggers Willpower healing + huge Prowess without shrinking Kang's time loop via Cyclops); build Poise charges and nuke 7.3.6 Kang during Wounded phases."
+        "teams": "5-Star Spider-Man (Stark Enhanced) solo (Rank 5, ascended if you can)",
+        "strategy": "Take the path that starts with Cyclops. Every fight before the boss shares the same nodes: keep hitting so you never get the Armor Break, Parry once for a free Armor Break on the defender, and block as little as you can because every ten blocks makes their next attack Unblockable. Bring a relic and boosts."
       },
       "suicides": {
         "verdict": "Not Recommended (Turn OFF)",
         "verdictKey": "not_recommended",
-        "teams": "5-Star Spider-Man (Stark Enhanced) solo (Suicides NOT recommended)",
-        "alternateTeamGuide": "5-Star Spider-Man (Stark Enhanced) solo (no alternate champ allowed)",
-        "strategy": "Turn Suicides OFF. Stark Spidey has zero Bleed/Poison immunity and throws frequent SP1/SP2s during Kang's Wounded windows; if kept on, lean on Armor Break Willpower healing from the Night Thrasher path and use SP3 when possible to dodge Recoil.",
-        "masteryTweaks": "Turn Suicides OFF. Zero immunities + frequent SP1/SP2s during Kang Wounded windows. If kept ON, run 3/3 Coagulate and take Night Thrasher/Armor Break lane for Paradox Willpower healing.",
-        "hazards": "Zero immunities + frequent Wounded-phase specials + 5-Star HP pool."
+        "teams": "5-Star Spider-Man (Stark Enhanced) solo",
+        "alternateTeamGuide": null,
+        "strategy": "Turn Suicides off. Stark Spider-Man has no Bleed or Poison immunity and throws a lot of Specials, so Recoil hurts across Kang's long fight.",
+        "masteryTweaks": "Keep Willpower: he has Debuffs and regeneration to work with and every bit of healing helps.",
+        "hazards": null
       },
       "pathGuide": {
-        "pathName": "Act 7.3.6 — Night Thrasher / Armor Break Lane -> Kang",
-        "recommendedTeam": "5-Star Spider-Man (Stark Enhanced) (Solo — High Sig recommended)",
-        "globalNotes": "Take the Night Thrasher / Armor Break lane to stack 10–11 Paradox charges (gives massive Prowess + Willpower healing without shrinking Kang's time loop via Cyclops). Turn Suicides OFF.",
+        "pathName": "Act 7.3.6 Death May Die: the Cyclops path",
+        "mapId": "7-3-6",
+        "recommendedTeam": "5-Star Spider-Man (Stark Enhanced), solo",
+        "globalNotes": "The sixth fight is Professor X in both video runs below; MCOC Vault's map shows Super-Skrull in that spot.",
         "pathFights": [
           {
             "fightNumber": 1,
-            "defender": "Night Thrasher / Armor Break Paradox Lane (Fights 1–6)",
-            "approxHp": "Act 7.3",
-            "primaryChamp": "5-Star Spider-Man (Stark Enhanced)",
-            "backupChamp": "None (Solo)",
-            "notes": "Build 10–11 Paradox charges safely along the Armor Break lane (triggers free Willpower healing!). Avoid Cyclops lane so Kang's timer isn't shortened."
+            "defender": "Cyclops (Blue Team) (Legacy)",
+            "primaryChamp": "Spider-Man (Stark Enhanced)",
+            "backupChamp": null,
+            "notes": "The easiest fight. Keep him on one bar, where SP1 is simple to dodge. Land a hit at least every 6 seconds. Once your Parry has put the Armor Break on him, stop fishing for Parries: it does not stack and each block builds the Bubble Shield."
           },
           {
             "fightNumber": 2,
-            "defender": "7.3.6 Kang — Phase 1 & Phase 2",
-            "approxHp": "Act 7.3 Boss",
-            "primaryChamp": "5-Star Spider-Man (Stark Enhanced)",
-            "backupChamp": "None (Solo)",
-            "notes": "Dex attacks to build 10 Poise charges, trigger Kang's Wounded windows via Paradox/prompts, and unleash massive SP2 bursts during Wounded phases."
+            "defender": "Black Widow (Deadly Origin)",
+            "primaryChamp": "Spider-Man (Stark Enhanced)",
+            "backupChamp": null,
+            "notes": "Both of her first two Specials are easy to dodge. Keeping her below two bars is safer because SP2 hits harder if you miss the dodge. Watch for the Evade after SP1."
           },
           {
             "fightNumber": 3,
-            "defender": "7.3.6 Kang — Final Phase (Time Loop)",
-            "approxHp": "Act 7.3 Boss",
-            "primaryChamp": "5-Star Spider-Man (Stark Enhanced)",
-            "backupChamp": "None (Solo)",
-            "notes": "Maintain 10 Poise charges, time the countdown cleanly so you don't get rewound mid-combo, and finish with boosted SP2s."
+            "defender": "Colossus",
+            "primaryChamp": "Spider-Man (Stark Enhanced)",
+            "backupChamp": null,
+            "notes": "Simple fight: SP1 and SP2 are both easy to dodge. Do not let him reach SP3."
+          },
+          {
+            "fightNumber": 4,
+            "defender": "Masacre",
+            "primaryChamp": "Spider-Man (Stark Enhanced)",
+            "backupChamp": null,
+            "notes": "Keep him on one bar. His SP2 is much harder to dodge than SP1. Use your Heavy to drain some of his Power."
+          },
+          {
+            "fightNumber": 5,
+            "defender": "The Overseer",
+            "primaryChamp": "Spider-Man (Stark Enhanced)",
+            "backupChamp": null,
+            "notes": "Watch the Auto-Block when he fires SP1 or SP2, it is the dangerous part of the fight. Use your Heavy to drain Power."
+          },
+          {
+            "fightNumber": 6,
+            "defender": "Professor X",
+            "primaryChamp": "Spider-Man (Stark Enhanced)",
+            "backupChamp": null,
+            "notes": "Stop attacking while you are Faltered and wait for it to expire. Both Specials dodge easily, SP2 most of all."
+          },
+          {
+            "fightNumber": 7,
+            "defender": "Kang",
+            "primaryChamp": "Spider-Man (Stark Enhanced)",
+            "backupChamp": null,
+            "notes": "Four phases. Wound him by meeting his Power requests: the number by the timer under his health bar is the bar of Power you must have or spend before time runs out, and missing it takes a big chunk of health. Phase 1 (to 91%): three charges. Keep him on SP1 and dodge it for extra Power. Phase 2 (to 51%): four charges; he gains Fury, which your charges move over to you. Phase 3 (to 2%): six charges; your Power drains steadily, and ending two combos the same way burns half a bar. Phase 4: race him to SP3, staying close so you gain the Power and he does not. Dodge everything while he is Indestructible between phases."
           }
         ]
-      }
+      },
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=fgwkvU0LEfg",
+          "title": "Tale of Two Kangs Part 1 with Stark Spider-Man",
+          "by": "Valtoq"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=1X0bl5zrt_w",
+          "title": "7.3.6 completion with Stark Spider-Man",
+          "by": "MCOC NOOB"
+        }
+      ]
     },
     {
       "id": "ccp-1-feb-2024-2-lagacy-s-challenge-a-tale-of-two-kangs-part-2",
@@ -3036,8 +3074,8 @@
       "releaseDateLabel": "Feb 2024",
       "progressionReq": "Paragon+",
       "questPath": "Act 7.4.6 (No Tomorrow – Superior Kang)",
-      "rosterRestriction": "5-Star Spider-Man (Stark Enhanced) only",
-      "keyNotes": "Defeat 7.4.6 Superior Kang; awards \"Pirate King\" title upon completing Lagacy's Challenge",
+      "rosterRestriction": "5-Star Spider-Man (Stark Enhanced) only, without using a choice node",
+      "keyNotes": "Clear Act 7.4.6 with him. Skip the boss choice node that lets you change champions.",
       "rewardsSummary": "7-Star Shards / Rank-Up Resources + \"Pirate King\" Title (upon completing Part 1 & 2)",
       "difficulty": {
         "score": 3,
@@ -3046,48 +3084,86 @@
       },
       "standard": {
         "teams": "5-Star Spider-Man (Stark Enhanced) solo",
-        "strategy": "Take the safest lane to 7.4.6 Superior Kang; build 10 Poise charges via dexing, execute Kang's phase prompts cleanly, and unleash boosted SP2s during Wounded windows to minimize revives."
+        "strategy": "Take the path that starts with Diablo. The path runs on Paradox charges: knocking a defender down gives you one, ending a combo with a Light Attack removes one, and at two or fewer the defender is Unblockable. Sit at 8 or 9 for fast Power and never reach 12. Hitting into their Block also gives you Power. Bring health, attack and class boosts."
       },
       "suicides": {
         "verdict": "Not Recommended (Turn OFF)",
         "verdictKey": "not_recommended",
-        "teams": "5-Star Spider-Man (Stark Enhanced) solo (Suicides NOT recommended)",
-        "alternateTeamGuide": "5-Star Spider-Man (Stark Enhanced) solo (no alternate champ allowed)",
-        "strategy": "Turn Suicides OFF. Superior Kang's multi-phase fight punishes constant Poison + Recoil chip damage; if forced to run Suicides, max Willpower + Coagulate and hold specials exclusively for Wounded burst windows (SP2 finisher or SP3).",
-        "masteryTweaks": "Turn Suicides OFF. Superior Kang's phase prompts force regular SP1/SP2 throws; Recoil + Liquid Courage melts 5-Star Stark Spidey before Phase 3–4.",
-        "hazards": "Forced special prompts in Superior Kang phases + zero immunities."
+        "teams": "5-Star Spider-Man (Stark Enhanced) solo",
+        "alternateTeamGuide": null,
+        "strategy": "Turn Suicides off. The boss fight is long and forces you to evade over and over, so steady Recoil and Poison damage works against you.",
+        "masteryTweaks": "Keep Willpower on for the path. It is disabled against Superior Kang.",
+        "hazards": null
       },
       "pathGuide": {
-        "pathName": "Act 7.4.6 — Safest Outer Lane -> Superior Kang",
-        "recommendedTeam": "5-Star Spider-Man (Stark Enhanced) (Solo)",
-        "globalNotes": "Pick the cleanest lane for Stark Spidey to reach Superior Kang with full health. Turn Suicides OFF—Superior Kang forces frequent special throws.",
+        "pathName": "Act 7.4.6 No Tomorrow: the Diablo path to Superior Kang",
+        "mapId": "7-4-6",
+        "recommendedTeam": "5-Star Spider-Man (Stark Enhanced), solo",
+        "globalNotes": "The video run used about eight or nine revives, mostly on the boss. Power is levelled out on a timer if you have more than the defender, so do not sit on a full bar.",
         "pathFights": [
           {
             "fightNumber": 1,
-            "defender": "Act 7.4.6 Safest Path Defenders (Fights 1–6)",
-            "approxHp": "Act 7.4",
-            "primaryChamp": "5-Star Spider-Man (Stark Enhanced)",
-            "backupChamp": "None (Solo)",
-            "notes": "Ramp 10 Poise charges via dexing and use Stark Spidey's Taunt on Heavies to bait specials safely all the way to Superior Kang."
+            "defender": "Diablo",
+            "primaryChamp": "Spider-Man (Stark Enhanced)",
+            "backupChamp": null,
+            "notes": "Build your Paradox here: throw SP1 to knock him down, and use a Heavy while he is Stunned for another charge. Get to 8 or 9, then end a combo with a Light Attack before a Special to stay there."
           },
           {
             "fightNumber": 2,
-            "defender": "Superior Kang — Phases 1–2",
-            "approxHp": "Act 7.4 Boss",
-            "primaryChamp": "5-Star Spider-Man (Stark Enhanced)",
-            "backupChamp": "None (Solo)",
-            "notes": "Build 10 Poise charges, execute Kang's beam/special timing prompts to trigger Wounded windows, and nuke with SP2."
+            "defender": "Gamora",
+            "primaryChamp": "Spider-Man (Stark Enhanced)",
+            "backupChamp": null,
+            "notes": "Dex to build your Spider-Sense to 10 charges before unloading. She does not always Auto-Evade, and one Special can take you out."
           },
           {
             "fightNumber": 3,
-            "defender": "Superior Kang — Phases 3–4 (Final Burn)",
-            "approxHp": "Act 7.4 Boss",
-            "primaryChamp": "5-Star Spider-Man (Stark Enhanced)",
-            "backupChamp": "None (Solo)",
-            "notes": "Stay calm during power-bar/beam prompts, trigger Wounded cleanly, and close the fight with Poise-boosted SP2s to earn the Pirate King title."
+            "defender": "America Chavez",
+            "primaryChamp": "Spider-Man (Stark Enhanced)",
+            "backupChamp": null,
+            "notes": "She is slow to throw Specials. Use the odd Heavy to control her Power and bait SP1. Her SP2 Unblockable hurts if your evade does not trigger."
+          },
+          {
+            "fightNumber": 4,
+            "defender": "Red Goblin",
+            "primaryChamp": "Spider-Man (Stark Enhanced)",
+            "backupChamp": null,
+            "notes": "He has class advantage. Getting clipped by a Special takes your AI offline and with it your auto-evade, so keep him on SP1 and evade cleanly. If he turns passive, stand still and let the Taunt force a Special."
+          },
+          {
+            "fightNumber": 5,
+            "defender": "Mephisto",
+            "primaryChamp": "Spider-Man (Stark Enhanced)",
+            "backupChamp": null,
+            "notes": "The most annoying fight on the path: constant Power gain and Incinerate. Play slowly, wait out each Special, then go back in. Expect to spend a revive or two."
+          },
+          {
+            "fightNumber": 6,
+            "defender": "Anti-Venom",
+            "primaryChamp": "Spider-Man (Stark Enhanced)",
+            "backupChamp": null,
+            "notes": "He gets in the way of your evades, so dodge by hand. Keep him on SP1: dodging SP2 too early gets you hit."
+          },
+          {
+            "fightNumber": 7,
+            "defender": "Kang",
+            "primaryChamp": "Spider-Man (Stark Enhanced)",
+            "backupChamp": null,
+            "notes": "This is Superior Kang: damage is capped and reduced until you Wound him with 10 Slipstream Charges. Earn them by dodging or Parrying the beam he fires when he counters you (after a Parry, a Special or a Heavy, or by intercepting). Never use the same opening twice in a row or he stuns you. Phase 1: more buffs on you means more damage. Phase 2: debuffs on him count, and the beam now comes slow, normal or fast. Phase 3: buffs on you count, and he blocks your last two openings. Phase 4: damaging debuffs count, his SP1 and SP2 also change speed, and you finish him with five basic hits. His SP3 is an instant knockout."
           }
         ]
-      }
+      },
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=5VqdYWGMNEw",
+          "title": "7.4.6 completion with Stark Spider-Man",
+          "by": "MCOC NOOB"
+        },
+        {
+          "url": "https://marvel-contestofchampions.fandom.com/wiki/Superior_Kang",
+          "title": "Superior Kang abilities",
+          "by": "MCOC Wiki"
+        }
+      ]
     },
     {
       "id": "ccp-1-feb-2024-3-karatemike-s-challenge-a-classic-threat",
@@ -3099,8 +3175,8 @@
       "releaseDateLabel": "Feb 2024",
       "progressionReq": "Paragon+",
       "questPath": "The Grandmaster's Gauntlet (Nick Fury & Thanos)",
-      "rosterRestriction": "Iron Man, Thor, Black Widow, Hawkeye, and Ant-Man only",
-      "keyNotes": "2-part objective (Part 1: Nick Fury, Part 2: Thanos); rewards 2-Star Baron Zemo for House of Zemo",
+      "rosterRestriction": "Iron Man, Thor, Black Widow, Hawkeye and Ant-Man only",
+      "keyNotes": "Two objectives in one run: defeat Nick Fury (fight 20), then Nameless Thanos (fight 21). Do it in the Gauntlet, not the harder Ordeal.",
       "rewardsSummary": "5,000x 7-Star Shards, 1x 6-Star Champion Selector, 1x 2-Star Baron Zemo",
       "difficulty": {
         "score": 4,
@@ -3108,193 +3184,180 @@
         "rating": "4/5 - Very Hard"
       },
       "standard": {
-        "teams": "7-Star / 6-Star Iron Man (OG rework only), Thor, Black Widow, Hawkeye, Ant-Man",
-        "strategy": "Two-part Grandmaster's Gauntlet run (Part 1: Nick Fury, Part 2: Thanos); reworked OG Iron Man carries high-armor/block matchups and Spider-Ham/Doom, Ant-Man handles glancing/debuff fights, Hawkeye controls power, and Thor/Black Widow cover burst windows."
+        "teams": "Ant-Man, Thor, Black Widow, Iron Man, Hawkeye",
+        "strategy": "Bring all five and pick by matchup, with relics and boosts. The video run used Iron Man, Hawkeye and Ant-Man as 7-Stars at rank 2, and maxed 6-Star Thor and Black Widow."
       },
       "suicides": {
         "verdict": "Not Recommended (Turn OFF)",
         "verdictKey": "not_recommended",
-        "teams": "Classic OG Iron Man (high Armor/Willpower), Ant-Man (Poison immune + Glancing), Hawkeye, Thor, Black Widow (Suicides Challenging)",
-        "alternateTeamGuide": "7-Star/6-Star Ant-Man (Poison immune), Iron Man (OG rework — SP3), Thor, Black Widow, Hawkeye",
-        "strategy": "Challenging with Suicides — turn OFF for cheapest clear. Ant-Man is Poison-immune and Glances hits well, while OG Iron Man's Armor/Willpower helps offset chip, but Gauntlet fights (especially Mojo, Void, and Thanos) punish Recoil heavily; stick to SP3/basic loops if keeping them on.",
-        "masteryTweaks": "Turn Suicides OFF for the Gauntlet stretch (Void/Mojo/Terrax/Thanos punish Recoil & Willpower). If keeping ON, lean on Poison-immune Ant-Man and Iron Man SP3 loops.",
-        "hazards": "Gauntlet Void (Heal Reversal vs. Willpower), Mojo, Terrax, long Thanos fight."
+        "teams": "Ant-Man, Thor, Black Widow, Iron Man, Hawkeye",
+        "alternateTeamGuide": null,
+        "strategy": "Turn Suicides off. Twenty-one long fights, several of which limit healing or punish Specials, leave no room for Recoil.",
+        "masteryTweaks": null,
+        "hazards": null
       },
       "pathGuide": {
-        "pathName": "The Grandmaster's Gauntlet — Full 20 Fights + Nameless Thanos (Part 1: Nick Fury, Part 2: Thanos)",
-        "recommendedTeam": "7-Star/6-Star Iron Man (OG Rework ONLY), Ant-Man, Thor, Black Widow, Hawkeye",
-        "globalNotes": "2-Part objective (Part 1 completes at Fight 20 Nick Fury; Part 2 at Fight 21 Thanos). Reworked OG Iron Man is the primary carry; Ant-Man owns iBom and Mojo.",
+        "pathName": "The Grandmaster's Gauntlet: all 20 fights, then Nameless Thanos",
+        "mapId": "me_grandmastergauntlet_1",
+        "recommendedTeam": "Ant-Man, Thor, Black Widow, Iron Man, Hawkeye",
+        "globalNotes": "Each fight has its own nodes; open them below. Champion picks are from the video run.",
         "pathFights": [
           {
             "fightNumber": 1,
             "defender": "Doctor Doom",
-            "approxHp": "Path 1",
-            "primaryChamp": "Iron Man (OG Rework)",
-            "backupChamp": "Ant-Man / Thor",
-            "notes": "OG Iron Man's high Armor + Armor Break handles Doom cleanly; watch Bubble Shield."
+            "primaryChamp": "Ant-Man",
+            "backupChamp": null,
+            "notes": "Use a medium-sized champion: their intercepts and Heavies cannot be Glanced, and Glanced hits come back at you for double. Skip Black Widow. Block only to Parry, because every ten blocks makes his next attack Unblockable. When he gains the Mystic Aura after SP1, hold your Heavies and Specials."
           },
           {
             "fightNumber": 2,
             "defender": "Terrax",
-            "approxHp": "Path 1",
-            "primaryChamp": "Iron Man (OG Rework)",
-            "backupChamp": "Ant-Man / Hawkeye",
-            "notes": "Wait out Rock Field; OG Iron Man tanks chip comfortably."
+            "primaryChamp": "Thor",
+            "backupChamp": null,
+            "notes": "Thor is Bleed immune here and can stun him with Specials. Stay close: leaving range feeds him Power. Keep him in his storm and avoid letting him reach SP3 outside it."
           },
           {
             "fightNumber": 3,
             "defender": "Vision",
-            "approxHp": "Path 1",
-            "primaryChamp": "Iron Man (OG Rework)",
-            "backupChamp": "Thor / Black Widow",
-            "notes": "OG Iron Man's Armor/Power control handles Vision's Power Bond cleanly."
+            "primaryChamp": "Thor",
+            "backupChamp": null,
+            "notes": "He fires his Specials in order, SP1 then SP2 then SP3. SP3 ends you, so do as much as you can before it."
           },
           {
             "fightNumber": 4,
             "defender": "M.O.D.O.K.",
-            "approxHp": "Path 1",
-            "primaryChamp": "Iron Man (OG Rework)",
-            "backupChamp": "Black Widow / Hawkeye",
-            "notes": "Parry-heavy through Auto-Block; watch Stun Vulnerability + Enhanced SP1."
+            "primaryChamp": "Black Widow",
+            "backupChamp": null,
+            "notes": "Parry sparingly; keep at most two Disorients. Hit hard right after each Stun. Use SP1 only, as your other Specials deal half damage. Watch the Auto-Block."
           },
           {
             "fightNumber": 5,
             "defender": "Spider-Ham",
-            "approxHp": "Path 1",
-            "primaryChamp": "Ant-Man / Iron Man (OG)",
-            "backupChamp": "Hawkeye",
-            "notes": "Avoid throwing specials with Porker Poppers active; Ant-Man Glancing reduces mistakes."
+            "primaryChamp": "Black Widow",
+            "backupChamp": null,
+            "notes": "Immune to all debuffs, including Stun, and likes to block and evade. Both sides gain Power fast, so play patiently."
           },
           {
             "fightNumber": 6,
             "defender": "Wolverine (Weapon X)",
-            "approxHp": "Path 2",
-            "primaryChamp": "Iron Man (OG Rework)",
-            "backupChamp": "Hawkeye / Black Widow",
-            "notes": "Control Weapon X's Rage/Unstoppable carefully; Hawkeye Bleed/Power Drain helps."
+            "primaryChamp": "Iron Man",
+            "backupChamp": null,
+            "notes": "Long buffs and heavy regeneration, and he takes less damage as his health drops. Both Specials are easy to dodge."
           },
           {
             "fightNumber": 7,
             "defender": "Thing",
-            "approxHp": "Path 2",
-            "primaryChamp": "Hawkeye / Black Widow",
-            "backupChamp": "Iron Man (OG Rework)",
-            "notes": "Count Rock Stacks to 15 and bait SP1; Hawkeye's Bleed/Power Drain controls Thing safely."
+            "primaryChamp": "Black Widow",
+            "backupChamp": null,
+            "notes": "Bleed immunity cycles on and off, and his Specials are Unblockable. He swaps between Fury and Armor Up every 15 seconds. Dodge both Specials."
           },
           {
             "fightNumber": 8,
             "defender": "Korg",
-            "approxHp": "Path 2",
-            "primaryChamp": "Iron Man (OG Rework)",
-            "backupChamp": "Ant-Man / Hawkeye",
-            "notes": "Light-intercept / avoid hitting into Thorns without Armor; strip Rock Shield carefully."
+            "primaryChamp": "Black Widow",
+            "backupChamp": null,
+            "notes": "Never repeat a basic attack or he Evades the second. Use a Heavy to clear his dispersal charges before they pile up (keep under 10). Push him to SP2; SP1 is harder."
           },
           {
             "fightNumber": 9,
             "defender": "Dragon Man",
-            "approxHp": "Path 2",
-            "primaryChamp": "Iron Man (OG Rework)",
-            "backupChamp": "Ant-Man / Thor",
-            "notes": "Watch Power Gain and Cornered; OG Iron Man's Armor/Block keeps him safe."
+            "primaryChamp": "Ant-Man",
+            "backupChamp": null,
+            "notes": "Stun immune. He gets stronger every time he fills a bar, so finish quickly. Ant-Man's Power drain is nearly useless here; use SP1 to start the stings, then SP2. Push him to SP2."
           },
           {
             "fightNumber": 10,
             "defender": "Black Panther (Civil War)",
-            "approxHp": "Path 2",
-            "primaryChamp": "Iron Man (OG Rework)",
-            "backupChamp": "Hawkeye / Ant-Man",
-            "notes": "Don't hit into Reflective Armor; wait out Cleanse charges before special bursts."
+            "primaryChamp": "Thor",
+            "backupChamp": "Iron Man",
+            "notes": "Armor Breaks matter: his Armor Up makes him Unblockable and he regenerates. After his Special he gains Evade and Unstoppable, so wait them out. Do not Stun him or you get Stunned."
           },
           {
             "fightNumber": 11,
             "defender": "Nightcrawler",
-            "approxHp": "Path 3",
-            "primaryChamp": "Black Widow / Iron Man (OG)",
-            "backupChamp": "Ant-Man",
-            "notes": "Switch Nightcrawler to Swashbuckling mode early, then parry-combo cleanly."
+            "primaryChamp": "Iron Man",
+            "backupChamp": "Hawkeye",
+            "notes": "He swaps Precision and Cruelty, evades a lot and gains Power each time he does. Keep him on SP2."
           },
           {
             "fightNumber": 12,
             "defender": "Spider-Gwen",
-            "approxHp": "Path 3",
-            "primaryChamp": "Iron Man (OG Rework)",
-            "backupChamp": "Black Widow / Hawkeye",
-            "notes": "Do NOT parry carelessly (trap/stun immune mechanics); intercept or heavy-punish specials."
+            "primaryChamp": "Hawkeye",
+            "backupChamp": null,
+            "notes": "Do not Stun her: the Stun comes back on you, and damage done while she is Stunned is reflected. Hawkeye's Slow from Heavies or the relic helps against her Evade."
           },
           {
             "fightNumber": 13,
             "defender": "Domino",
-            "approxHp": "Path 3",
-            "primaryChamp": "Iron Man (OG Rework)",
-            "backupChamp": "Ant-Man",
-            "notes": "OG Iron Man's Tech class advantage + Armor mitigates Domino's Critical Failure chip."
+            "primaryChamp": "Iron Man",
+            "backupChamp": null,
+            "notes": "Only Specials and relics deal damage, and you gain a bar only when she uses a Special. Each Stun on her is shorter than the last."
           },
           {
             "fightNumber": 14,
             "defender": "Mojo",
-            "approxHp": "Path 3",
             "primaryChamp": "Ant-Man",
-            "backupChamp": "Iron Man (OG Rework)",
-            "notes": "Ant-Man's buff-free kit + Glancing avoids feeding Mojo's Hater/Followers prompts!"
+            "backupChamp": null,
+            "notes": "He completes his prompt every 20 seconds. Staying close builds Stagger and backing off removes it. Keep him on SP1."
           },
           {
             "fightNumber": 15,
-            "defender": "Immortal Abomination",
-            "approxHp": "Path 3",
-            "primaryChamp": "Ant-Man (MVP)",
-            "backupChamp": "Iron Man (OG Rework)",
-            "notes": "Ant-Man is Poison-immune—hard counters Immortal Abomination's Acid Burn/Poison easily!"
+            "defender": "Abomination (Immortal)",
+            "primaryChamp": "Ant-Man",
+            "backupChamp": null,
+            "notes": "Bring a Poison-immune, non-Bleed champion. Do not dash back twice in a row or you get Disoriented. Keep him on SP1."
           },
           {
             "fightNumber": 16,
             "defender": "Apocalypse",
-            "approxHp": "Path 4",
-            "primaryChamp": "Iron Man (OG Rework)",
-            "backupChamp": "Thor / Hawkeye",
-            "notes": "Dex SP1/SP2 cleanly; OG Iron Man's durability carries through Apocalypse's chip."
+            "primaryChamp": "Iron Man",
+            "backupChamp": null,
+            "notes": "Damage over time on you makes him throw Specials more often. Both are awkward to dodge."
           },
           {
             "fightNumber": 17,
             "defender": "Sasquatch",
-            "approxHp": "Path 4",
-            "primaryChamp": "Iron Man (OG Rework)",
-            "backupChamp": "Hawkeye / Thor",
-            "notes": "Watch Wrath of Tanaraq; avoid triggering massive Regen below 40% HP."
+            "primaryChamp": "Ant-Man",
+            "backupChamp": null,
+            "notes": "Damaging debuffs do nothing and he has a knockout shield that heals him; finish with a Heavy or Special. Parry rarely. A triggered buff is Nullified and gives him half a bar."
           },
           {
             "fightNumber": 18,
             "defender": "Killmonger",
-            "approxHp": "Path 4",
-            "primaryChamp": "Iron Man (OG Rework)",
-            "backupChamp": "Thor / Ant-Man",
-            "notes": "Use Armor Breaks (OG Iron Man / Thor) to shut down Killmonger's Reverberation!"
+            "primaryChamp": "Thor",
+            "backupChamp": "Iron Man",
+            "notes": "You gain Power only while he has a damaging debuff, and blocking gives you Bleeds. Thor's Furies or Iron Man's Armor Ups carry this one."
           },
           {
             "fightNumber": 19,
             "defender": "Void",
-            "approxHp": "Path 4",
-            "primaryChamp": "Ant-Man / Iron Man (OG)",
+            "primaryChamp": "Black Widow",
             "backupChamp": "Hawkeye",
-            "notes": "Stay close/heavy to avoid Long Distance Relationship; clear Void debuffs every 10 hits."
+            "notes": "Only Specials and relics deal damage. Watch the timer and back off before the Weakness stacks up."
           },
           {
             "fightNumber": 20,
             "defender": "Nick Fury",
-            "approxHp": "Path 4",
-            "primaryChamp": "Iron Man (OG Rework)",
-            "backupChamp": "Hawkeye / Black Widow",
-            "notes": "PART 1 CHECKPOINT! Push Nick Fury to SP2 to manage Tactical Charges; defeat him for Part 1 rewards (2-Star Baron Zemo)."
+            "primaryChamp": null,
+            "backupChamp": null,
+            "notes": "He regenerates every 15 seconds and has a second life. Push him to SP2, as SP1 is hard to dodge. Do not use Ant-Man."
           },
           {
             "fightNumber": 21,
-            "defender": "Nameless Thanos (Boss)",
-            "approxHp": "Boss",
-            "primaryChamp": "Iron Man (OG Rework)",
-            "backupChamp": "Full Team (Ant-Man / Thor / Hawkeye / BW)",
-            "notes": "PART 2 FINAL BOSS! Wait out Phase 1 Bleed aura, navigate Phase 2 Reverse Controls, and intercept for Safeguard in Phase 3 before SP3."
+            "defender": "Nameless Thanos",
+            "primaryChamp": null,
+            "backupChamp": null,
+            "notes": "He only gains Power once his stones wake: one bar below 95% health, two below 65%, three below 30%. After the last one he also gets Death Touch for a few seconds, where one hit kills: back off. Stay aggressive and use your relics."
           }
         ]
-      }
+      },
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=Djfi84QgRVo",
+          "title": "KarateMike's Challenge: A Classic Threat, all fights",
+          "by": "Valtoq"
+        }
+      ]
     },
     {
       "id": "ccp-1-feb-2024-4-karatemike-s-challenge-house-of-zemo",
@@ -3306,8 +3369,8 @@
       "releaseDateLabel": "Feb 2024",
       "progressionReq": "Paragon+",
       "questPath": "The Grandmaster's Gauntlet (Nick Fury & Thanos)",
-      "rosterRestriction": "Baron Zemo only (any star rarities)",
-      "keyNotes": "2-part objective (Part 1: Nick Fury, Part 2: Thanos); awards \"House of Zemo\" title",
+      "rosterRestriction": "Baron Zemo only, any rarity",
+      "keyNotes": "Two objectives: defeat Nick Fury (fight 20), then Nameless Thanos (fight 21). Do it in the Gauntlet, not the harder Ordeal.",
       "rewardsSummary": "7-Star Rank-Up Resources (T6CC / T4A Fragments) + \"House of Zemo\" Title",
       "difficulty": {
         "score": 4,
@@ -3315,193 +3378,185 @@
         "rating": "4/5 - Very Hard"
       },
       "standard": {
-        "teams": "Baron Zemo team (7-Star/6-Star main carry + lower-star Baron Zemos for synergy/revive efficiency)",
-        "strategy": "Two-part Grandmaster's Gauntlet run (Part 1: Nick Fury, Part 2: Thanos); chain Baron Zemo's Cleanse + Root + Bleed loops aggressively while keeping Bleed-immune fights (Doom, Korg, Dragon Man, Thanos) manageable through Cleanse and Disorient/Root control."
+        "teams": "Baron Zemo (your highest rank; extra Baron Zemo copies fill the other slots)",
+        "strategy": "The video run used a rank 5 ascended 7-Star and still spent some revives. A ranked 6-Star works but is slower, and rank 3 or better is advised. Bring boosts."
       },
       "suicides": {
         "verdict": "Viable (Alt Team / Partial)",
         "verdictKey": "viable",
-        "teams": "Baron Zemo team (Viable — Instant Cleanse!)",
-        "alternateTeamGuide": "7-Star/6-Star Baron Zemo (main) + lower-star Baron Zemos for synergy",
-        "strategy": "Surprisingly viable with Suicides! Baron Zemo immediately Cleanses Double Edge and Liquid Courage at fight start (converting them safely without taking Poison/Bleed damage!), giving free +60% attack—just be careful with SP1/SP2 Recoil on long Gauntlet fights and use SP3 when low HP.",
-        "masteryTweaks": "Zemo's Cleanse passively purifies Double Edge & Liquid Courage at fight start for free +60% attack. Stick to basics/SP3 on shorter fights, or turn OFF for Void/Thanos if SP1/SP2 Root cycling drains HP via Recoil.",
-        "hazards": "Recoil from SP1/SP2 Root cycling; Gauntlet Void if Cleanse is on cooldown."
+        "teams": "Baron Zemo",
+        "alternateTeamGuide": null,
+        "strategy": "Possible but untested: Zemo starts each fight with 5 Cleanses, but the video run did not use Suicides and Recoil adds up over 21 fights. Turn it off if you are not sure.",
+        "masteryTweaks": null,
+        "hazards": null
       },
       "pathGuide": {
-        "pathName": "The Grandmaster's Gauntlet — Full 20 Fights + Nameless Thanos (Part 1: Nick Fury, Part 2: Thanos)",
-        "recommendedTeam": "Highest-Rank Baron Zemo (Main Carry) + lower-star Baron Zemos (all slots Baron Zemo only)",
-        "globalNotes": "2-Part objective (Nick Fury + Thanos). Zemo's Cleanse trivializes Void, iBom, and Spider-Ham; Bleed-immune fights (Vision, Thing, Korg, Dragon Man, Thanos) rely on Root + Disorient.",
+        "pathName": "The Grandmaster's Gauntlet: all 20 fights, then Nameless Thanos",
+        "mapId": "me_grandmastergauntlet_1",
+        "recommendedTeam": "Baron Zemo",
+        "globalNotes": "Zemo Roots the opponent once his 5 Cleanses run out, then piles on Bleeds that never expire. Several fights below change that plan.",
         "pathFights": [
           {
             "fightNumber": 1,
             "defender": "Doctor Doom",
-            "approxHp": "Path 1",
-            "primaryChamp": "Baron Zemo (Main)",
-            "backupChamp": "Lower-Star Baron Zemos",
-            "notes": "Bleed-immune Doom? No, Doom is Shock/Armor Break immune—Zemo's Root + Bleeds shred Doom! Watch Bubble Shield."
+            "primaryChamp": "Baron Zemo",
+            "backupChamp": null,
+            "notes": "Only intercepts and Heavies avoid being Glanced, so play Parry then Heavy. Avoid extra blocks (every ten makes his next attack Unblockable). After SP1 he has an aura: wait it out."
           },
           {
             "fightNumber": 2,
             "defender": "Terrax",
-            "approxHp": "Path 1",
-            "primaryChamp": "Baron Zemo (Main)",
-            "backupChamp": "Lower-Star Baron Zemos",
-            "notes": "Wait out Rock Field; Cleanse lets Zemo ignore Armor Breaks cleanly."
+            "primaryChamp": "Baron Zemo",
+            "backupChamp": null,
+            "notes": "He stays in his storm and cannot fire Specials from it. Use SP2 and keep the pressure on."
           },
           {
             "fightNumber": 3,
             "defender": "Vision",
-            "approxHp": "Path 1",
-            "primaryChamp": "Baron Zemo (Main)",
-            "backupChamp": "Lower-Star Baron Zemos",
-            "notes": "Vision is Bleed-immune (Robot)—rely on Zemo's Root + Disorient + raw crit bursts; manage Power Bond."
+            "primaryChamp": "Baron Zemo",
+            "backupChamp": null,
+            "notes": "His Specials go in order up to a lethal SP3. Plan on doing as much damage as you can, then using one revive."
           },
           {
             "fightNumber": 4,
             "defender": "M.O.D.O.K.",
-            "approxHp": "Path 1",
-            "primaryChamp": "Baron Zemo (Main)",
-            "backupChamp": "Lower-Star Baron Zemos",
-            "notes": "Cleanse shrugs Auto-Block parry hazards; keep Root chains rolling."
+            "primaryChamp": "Baron Zemo",
+            "backupChamp": null,
+            "notes": "Keep at most two Disorients, attack hard while he is Stunned, and use SP1 only. Watch the Auto-Block."
           },
           {
             "fightNumber": 5,
             "defender": "Spider-Ham",
-            "approxHp": "Path 1",
-            "primaryChamp": "Baron Zemo (Main)",
-            "backupChamp": "Lower-Star Baron Zemos",
-            "notes": "Cleanse removes Porker Poppers cleanly—safe Zemo matchup!"
+            "primaryChamp": "Baron Zemo",
+            "backupChamp": null,
+            "notes": "Immune to all debuffs, so no Stuns, Roots or Bleeds. Keep him on SP1 and be patient."
           },
           {
             "fightNumber": 6,
             "defender": "Wolverine (Weapon X)",
-            "approxHp": "Path 2",
-            "primaryChamp": "Baron Zemo (Main)",
-            "backupChamp": "Lower-Star Baron Zemos",
-            "notes": "Bleed + Root shred Weapon X; watch Rage/Unstoppable timers."
+            "primaryChamp": "Baron Zemo",
+            "backupChamp": null,
+            "notes": "Heavy regeneration. Be aggressive and use SP2 to stack Bleeds, watching for Unblockable and Unstoppable."
           },
           {
             "fightNumber": 7,
             "defender": "Thing",
-            "approxHp": "Path 2",
-            "primaryChamp": "Baron Zemo (Main)",
-            "backupChamp": "Lower-Star Baron Zemos",
-            "notes": "Bleed-immune Thing: count Rock Stacks to 15, bait SP1, and chip with Root + Disorient."
+            "primaryChamp": "Baron Zemo",
+            "backupChamp": null,
+            "notes": "Bleed immune on a 10-second cycle and his Specials are Unblockable. At 15 rock stacks he turns Unstoppable; a Special from him clears them."
           },
           {
             "fightNumber": 8,
             "defender": "Korg",
-            "approxHp": "Path 2",
-            "primaryChamp": "Baron Zemo (Main)",
-            "backupChamp": "Lower-Star Baron Zemos",
-            "notes": "Bleed-immune Korg: Cleanse shrugs Purify/Thorns pressure; stick to light attacks to strip Rock Shield."
+            "primaryChamp": "Baron Zemo",
+            "backupChamp": null,
+            "notes": "Never repeat a basic attack. Clear his dispersal charges with a Heavy before they reach 10. Push him to SP2."
           },
           {
             "fightNumber": 9,
             "defender": "Dragon Man",
-            "approxHp": "Path 2",
-            "primaryChamp": "Baron Zemo (Main)",
-            "backupChamp": "Lower-Star Baron Zemos",
-            "notes": "Bleed-immune Dragon Man (Robot): avoid Cornered, manage Power Gain, and burn via Root bursts."
+            "primaryChamp": "Baron Zemo",
+            "backupChamp": null,
+            "notes": "Stun immune and he grows with every bar. He gains Power very fast, so aim to have him throw SP2."
           },
           {
             "fightNumber": 10,
             "defender": "Black Panther (Civil War)",
-            "approxHp": "Path 2",
-            "primaryChamp": "Baron Zemo (Main)",
-            "backupChamp": "Lower-Star Baron Zemos",
-            "notes": "Wait out BPCW's Cleanse/Reflective Armor before unloading Zemo's SP1/SP2 Root chains."
+            "primaryChamp": "Baron Zemo",
+            "backupChamp": null,
+            "notes": "Do not Stun him or you get Stunned. Wait out the Evade and Unstoppable after his Special, and expect some regeneration."
           },
           {
             "fightNumber": 11,
             "defender": "Nightcrawler",
-            "approxHp": "Path 3",
-            "primaryChamp": "Baron Zemo (Main)",
-            "backupChamp": "Lower-Star Baron Zemos",
-            "notes": "Switch Nightcrawler to Swashbuckling early; Zemo's Cleanse + Bleeds shred him."
+            "primaryChamp": "Baron Zemo",
+            "backupChamp": null,
+            "notes": "Keep him on SP2. Use your Specials only while he is Stunned, and avoid triggering his Evade, which gives him Power."
           },
           {
             "fightNumber": 12,
             "defender": "Spider-Gwen",
-            "approxHp": "Path 3",
-            "primaryChamp": "Baron Zemo (Main)",
-            "backupChamp": "Lower-Star Baron Zemos",
-            "notes": "Cleanse/Root stops Spider-Gwen's Evade—don't get clipped by unblockable SP1."
+            "primaryChamp": "Baron Zemo",
+            "backupChamp": null,
+            "notes": "Do not Stun her at all. Triggering her Evade gives her Power, so keep her to SP2."
           },
           {
             "fightNumber": 13,
             "defender": "Domino",
-            "approxHp": "Path 3",
-            "primaryChamp": "Baron Zemo (Main)",
-            "backupChamp": "Lower-Star Baron Zemos",
-            "notes": "Expect some Critical Failure ticks from Cleanse/AAR; keep aggressive Root pressure up."
+            "primaryChamp": "Baron Zemo",
+            "backupChamp": null,
+            "notes": "Only Specials deal damage and you gain a bar when she uses one. Stun her sparingly and dodge her long debuffs."
           },
           {
             "fightNumber": 14,
             "defender": "Mojo",
-            "approxHp": "Path 3",
-            "primaryChamp": "Baron Zemo (Main)",
-            "backupChamp": "Lower-Star Baron Zemos",
-            "notes": "Zemo's buff-free kit + Cleanse handles Mojo cleanly—watch prompts."
+            "primaryChamp": "Baron Zemo",
+            "backupChamp": null,
+            "notes": "He completes a prompt every 20 seconds and Degeneration is the danger. Keep him on SP1 and manage Stagger by stepping away. Expect to revive once."
           },
           {
             "fightNumber": 15,
-            "defender": "Immortal Abomination",
-            "approxHp": "Path 3",
-            "primaryChamp": "Baron Zemo (Main)",
-            "backupChamp": "Lower-Star Baron Zemos",
-            "notes": "Cleanse shrugs iBom's Poison debuffs on demand! Huge Zemo win."
+            "defender": "Abomination (Immortal)",
+            "primaryChamp": "Baron Zemo",
+            "backupChamp": null,
+            "notes": "Use basic attacks only: your Specials Bleed him, and purifying the Bleed backfires on you. Do not dash back twice in a row."
           },
           {
             "fightNumber": 16,
             "defender": "Apocalypse",
-            "approxHp": "Path 4",
-            "primaryChamp": "Baron Zemo (Main)",
-            "backupChamp": "Lower-Star Baron Zemos",
-            "notes": "Cleanse helps early before Apoc ramps; bait SP1/SP2 cleanly and stack Bleeds."
+            "primaryChamp": "Baron Zemo",
+            "backupChamp": null,
+            "notes": "Damage over time on you makes him fire Specials sooner; without it he is slow to, so do not let him climb to SP3."
           },
           {
             "fightNumber": 17,
             "defender": "Sasquatch",
-            "approxHp": "Path 4",
-            "primaryChamp": "Baron Zemo (Main)",
-            "backupChamp": "Lower-Star Baron Zemos",
-            "notes": "Watch Wrath of Tanaraq; Zemo's huge Bleed stacks cut through Sasquatch's HP pool."
+            "primaryChamp": "Baron Zemo",
+            "backupChamp": null,
+            "notes": "Bleeds do nothing. He has a knockout shield: knock him down with a Heavy and follow with a Special. Parry rarely and keep him no higher than SP2."
           },
           {
             "fightNumber": 18,
             "defender": "Killmonger",
-            "approxHp": "Path 4",
-            "primaryChamp": "Baron Zemo (Main)",
-            "backupChamp": "Lower-Star Baron Zemos",
-            "notes": "Manage Killmonger's Power Gain/Reverberation carefully—Cleanse handles Bleeds."
+            "primaryChamp": "Baron Zemo",
+            "backupChamp": null,
+            "notes": "You gain Power only while he has debuffs, so keep Bleeds on him. Blocking gives you Bleeds; Stun without letting him hit your block."
           },
           {
             "fightNumber": 19,
             "defender": "Void",
-            "approxHp": "Path 4",
-            "primaryChamp": "Baron Zemo (Main)",
-            "backupChamp": "Lower-Star Baron Zemos",
-            "notes": "Zemo's Cleanse passively purifies Void's intimidating debuffs—avoid Long Distance Relationship!"
+            "primaryChamp": "Baron Zemo",
+            "backupChamp": null,
+            "notes": "Only Specials deal damage. Watch the Weakness timer and step back before it stacks. An easy matchup otherwise."
           },
           {
             "fightNumber": 20,
             "defender": "Nick Fury",
-            "approxHp": "Path 4",
-            "primaryChamp": "Baron Zemo (Main)",
-            "backupChamp": "Lower-Star Baron Zemos",
-            "notes": "PART 1 CHECKPOINT! Push Nick Fury to SP2, chain Bleed/Root through Decoy and Real Fury."
+            "primaryChamp": "Baron Zemo",
+            "backupChamp": null,
+            "notes": "He regenerates every 15 seconds and has a second life. Keep him on SP2 and be aggressive."
           },
           {
             "fightNumber": 21,
-            "defender": "Nameless Thanos (Boss)",
-            "approxHp": "Boss",
-            "primaryChamp": "Baron Zemo (Main)",
-            "backupChamp": "Lower-Star Baron Zemos",
-            "notes": "PART 2 FINAL BOSS! Bleed-immune Nameless Thanos—use Zemo's Root + SP1/SP2 crits; respect Phase 1 Bleed aura, Phase 2 Reverse Controls, and Phase 3 Safeguard intercepts."
+            "defender": "Nameless Thanos",
+            "primaryChamp": "Baron Zemo",
+            "backupChamp": null,
+            "notes": "No Power until he drops below 95% health. Root him, use relics and never let up. Back off when he has Death Touch in the last stretch."
           }
         ]
-      }
+      },
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=HQACGB1a9tY",
+          "title": "KarateMike's Challenge: House of Zemo, all fights",
+          "by": "Valtoq"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Pfva1ChE0cU",
+          "title": "House of Zemo with 7-Star Zemo, all fights",
+          "by": "No Buddy Mcoc"
+        }
+      ]
     },
     {
       "id": "ccp-1-feb-2024-5-fintech-s-challenge-animal-instinct",
@@ -3705,8 +3760,8 @@
       "releaseDateLabel": "Feb 2024",
       "progressionReq": "Paragon+",
       "questPath": "Eternity of Pain – Acceptance (Grief Incarnate – Dragon Man)",
-      "rosterRestriction": "Mojo only",
-      "keyNotes": "Defeat Grief Incarnate Dragon Man with only Mojo on the team (no full path or Nameless Thanos required); awards \"The Main Character\" title",
+      "rosterRestriction": "Mojo only (several Mojos of different rarities are allowed)",
+      "keyNotes": "Stop after Dragon Man, the eighth fight. No full clear or Nameless Thanos needed.",
       "rewardsSummary": "7-Star Rank-Up Resources (T6CC / T4A Fragments) + \"The Main Character\" Title",
       "difficulty": {
         "score": 5,
@@ -3714,89 +3769,94 @@
         "rating": "5/5 - Everest"
       },
       "standard": {
-        "teams": "Mojo solo (7-Star or 6-Star R5 Ascended)",
-        "strategy": "Enter EoP – Acceptance (Grief Incarnate) left path and fight through Hercules, Havok, Warlock, Nick Fury, MODOK, Blade, Terrax, and Dragon Man; complete Mojo's Prompts to keep Anti-Life Field & Degen rolling, then QUIT immediately after defeating Dragon Man (no Nameless Thanos needed)."
+        "teams": "Mojo (7-Star, 6-Star and 5-Star together for the synergy)",
+        "strategy": "Enter Eternity of Pain: Acceptance on Grief Incarnate and win the first eight fights. Put your boosts on and bring revives: Warlock and M.O.D.O.K. are the walls."
       },
       "suicides": {
         "verdict": "Not Recommended (Turn OFF)",
         "verdictKey": "not_recommended",
-        "teams": "Mojo solo (Suicides NOT recommended)",
-        "alternateTeamGuide": "Mojo solo (no alternate champ allowed)",
-        "strategy": "Strongly turn Suicides OFF. Mojo lacks Bleed/Poison immunity and must spam SP1/SP2 to refresh Anti-Life Field and prompts; Recoil + Liquid Courage drains him rapidly on Warlock and Dragon Man. Turn Recoil off and invest in Mystic Dispersion (MD 4–5) instead.",
-        "masteryTweaks": "Turn Suicides OFF. Mojo lacks immunities and relies on nonstop SP1/SP2 throws to cycle Prompts & Anti-Life Field against Grief Incarnate Dragon Man.",
-        "hazards": "Zero immunities + heavy SP1/SP2 prompt cycling + Dragon Man Cornered pressure."
+        "teams": "Mojo",
+        "alternateTeamGuide": null,
+        "strategy": "Turn Suicides off. Mojo has no immunities and several of these fights block healing or punish Specials.",
+        "masteryTweaks": null,
+        "hazards": null
       },
       "pathGuide": {
-        "pathName": "Eternity of Pain – Grief Incarnate (Fights 1–8 Ending at Dragon Man — Quit After)",
-        "recommendedTeam": "Mojo (Solo — 7-Star or 6-Star R5 Ascended; Mystic Dispersion 4–5, Suicides OFF)",
-        "globalNotes": "Objective completes immediately upon defeating Dragon Man (Fight 8)—do NOT continue past Dragon Man!",
+        "pathName": "Eternity of Pain: Acceptance, Grief Incarnate (first 8 fights)",
+        "mapId": "me_painquest_accpt_quest2",
+        "recommendedTeam": "Mojo (7-Star, 6-Star, 5-Star)",
+        "globalNotes": "Keep your relic equipped on whichever Mojo you lead with.",
         "pathFights": [
           {
             "fightNumber": 1,
             "defender": "Hercules",
-            "approxHp": "Grief Incarnate",
             "primaryChamp": "Mojo",
-            "backupChamp": "None (Solo)",
-            "notes": "Run Mystic Dispersion 4–5 and turn Suicides OFF. Complete Prompts early to start Anti-Life Field & Degen melting Hercules."
+            "backupChamp": null,
+            "notes": "Stay close so his Indestructible and Unblockable Buffs count down. Knock him down to clear your Concussions, keep hitting so you never idle 6 seconds, and intercept for the attack boost. Watch his Power when either of you holds Block."
           },
           {
             "fightNumber": 2,
             "defender": "Havok",
-            "approxHp": "Grief Incarnate",
             "primaryChamp": "Mojo",
-            "backupChamp": "None (Solo)",
-            "notes": "Watch Plasma charges; push to SP2/Anti-Life Field bursts while completing Prompts quickly."
+            "backupChamp": null,
+            "notes": "You are Heal Blocked. Keep a Parry Armor Up running at all times for his Plasma and keep hitting to avoid Armor Break. A Precision buff plus Armor Up cancels both, so watch your buffs. Bait SP2."
           },
           {
             "fightNumber": 3,
             "defender": "Warlock",
-            "approxHp": "Grief Incarnate",
             "primaryChamp": "Mojo",
-            "backupChamp": "None (Solo)",
-            "notes": "Toughest mid-lane fight (no healing under Infection + Degen)—stay aggressive on Prompts and cycle Anti-Life Field."
+            "backupChamp": null,
+            "notes": "Only Critical Hits hurt him and basic attacks do nothing. Intercept for guaranteed crits, Stun him, then fire SP1. Repeat. Expect to spend several revives."
           },
           {
             "fightNumber": 4,
             "defender": "Nick Fury",
-            "approxHp": "Grief Incarnate",
             "primaryChamp": "Mojo",
-            "backupChamp": "None (Solo)",
-            "notes": "Fury's buffs feed Mojo's Degen rapidly; push past Decoy cleanly and bait SP2."
+            "backupChamp": null,
+            "notes": "Do not hit into his Block (Bleed) and block little (Disorient; dash back and hold Block to remove one). Bait SP2 rather than SP1, which he can make Unblockable. He has a second life."
           },
           {
             "fightNumber": 5,
             "defender": "M.O.D.O.K.",
-            "approxHp": "Grief Incarnate",
             "primaryChamp": "Mojo",
-            "backupChamp": "None (Solo)",
-            "notes": "Watch Auto-Block and Unblockable timings; Heavy-punish openings to advance Prompts."
+            "backupChamp": null,
+            "notes": "Stay in range, skip Heavies and do not feed his Block. A well-timed block as he dashes in removes his Stun immunity. Power resets every 20 seconds. Watch the Auto-Block."
           },
           {
             "fightNumber": 6,
             "defender": "Blade",
-            "approxHp": "Grief Incarnate",
             "primaryChamp": "Mojo",
-            "backupChamp": "None (Solo)",
-            "notes": "Bait SP1 strictly and never get clipped by Bleeds; let Anti-Life Field Degen do the work."
+            "backupChamp": null,
+            "notes": "Your Special clears his surge charges and bursts him, so fire before he does. While his Kinetic Shield is up, do not let him hit you or your Block. Keep him on SP1."
           },
           {
             "fightNumber": 7,
             "defender": "Terrax",
-            "approxHp": "Grief Incarnate",
             "primaryChamp": "Mojo",
-            "backupChamp": "None (Solo)",
-            "notes": "Stay out of Rock Field; Terrax's buffs expire right into massive Mojo Degeneration!"
+            "backupChamp": null,
+            "notes": "A good matchup. Debuffs on him cut the damage you take back. Keep him above one bar or the extortion timer bursts you, throw a Special before your 15 hit charges run out, and intercept to strip his Protection. Leave him alone when he is using a Heavy."
           },
           {
             "fightNumber": 8,
-            "defender": "Dragon Man (OBJECTIVE COMPLETE — QUIT AFTER!)",
-            "approxHp": "Grief Incarnate",
+            "defender": "Dragon Man",
             "primaryChamp": "Mojo",
-            "backupChamp": "None (Solo)",
-            "notes": "Final required fight! Watch Cornered and block SP1 to drop Power Gain; melt him with Anti-Life Field Degen. QUIT right after Dragon Man—fights 9–17 and Thanos are NOT required!"
+            "backupChamp": null,
+            "notes": "Parry to Armor Break him. Watch the Unstoppable every 8 seconds, the Unblockable charges and his very fast Power gain. Beating him completes the challenge."
           }
         ]
-      }
+      },
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=z7hxxbRToKM",
+          "title": "One-Man Show with only Mojo, all eight fights",
+          "by": "Valtoq"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ImG_cQBmZeU",
+          "title": "One-Man Show walkthrough",
+          "by": "-NAGASE-"
+        }
+      ]
     },
     {
       "id": "10th-anniv-necro-dec-2024-1-worthy-gods",
