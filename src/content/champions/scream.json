@@ -24,11 +24,20 @@
     "Special 3 (Let Down Your Hair): Gains up to 8 Madness and up to 2 of each Hybrid Buff; until end of next Special, Madness-consuming Special abilities consume 0 while still triggering."
   ],
   "awakening": {
-    "summary": "Bad Hair Day (Always Active) - Consuming Madness gives 12.56-25.06% chance for 5s Regeneration Buff (3% missing Health); vs #Symbiotes, each Madness gives 6.38–25.06% chance for extra Madness; reduces Tech Armor Up Ability Accuracy."
+    "summary": "Bad Hair Day (Always Active) - Consuming Madness gives 12.56-25.06% chance for 5s Regeneration Buff (3% missing Health); vs #Symbiotes, each Madness gives 6.38–25.06% chance for extra Madness; reduces Tech Armor Up Ability Accuracy.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Regeneration and Madness gains against #Symbiotes."
   },
   "notableSynergies": [],
   "synergyBonuses": "Hair Today, Gone Tomorrow (Medusa: Scream Auto-Block grants +1 copy of selected Hybrid Buff; Medusa Armor Shattered end inflicts 4s -475 Armor Break per personal Fury); Silence and Misery (Anti-Venom, Carnage: Scream/Carnage -10% Opponent Defensive Combat Power Rate per unique personal Debuff; Anti-Venom Mutation Passives +20% duration); The Munchies (Morbius, Storm, Moon Knight: Scream/Morbius with Fervor & Storm/Moon Knight vs Damaging effect gain +475 Basic Attack Crit Rating per living Synergy Champion); Bloody Marys (Wolverine (X-23), Squirrel Girl, Jabari Panther, Black Cat, White Tiger: +15% Bleed potency); I Answer With A Scream (Knull, Symbiote Supreme, Venompool, Venom the Duck: +115 Crit Damage Rating); Separation Anxiety (Venom, Agent Venom, Spider-Man (Symbiote), Carnage, Red Goblin: +6% Health). || Incoming: Shouty Supporter (Summoned Symbiote) — Summoned Symbiote: +5000 Block Proficiency. Unique Synergy: Does not stack with duplicate synergies.",
   "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Scream",
   "bestRelic": "Venom (Bleed Vulnerability and potency)",
-  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-scream/"
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-scream/",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Awakened, spending Madness can Regenerate her.",
+  "rotations": {
+    "short": "Use second Mediums for Hybrid Buffs, then SP1.",
+    "long": "Keep Madness at 6+, then use SP2 for a burst and SP3 to refill."
+  },
+  "defenseTips": "Use Bleed and Armor Break immunity, although immunity to one brings more of the other."
 }

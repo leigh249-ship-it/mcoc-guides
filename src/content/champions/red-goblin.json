@@ -17,9 +17,19 @@
     "Seething Madness — Activates Frenzy for 30s and inflicts 7 random Carnage Bomb Debuffs with +50% duration."
   ],
   "awakening": {
-    "summary": "Symbiotic Empowerment — While Frenzy is active, Special Attacks generate +1 Symbiote Buff with 90%–35% reduced potency."
+    "summary": "Symbiotic Empowerment — While Frenzy is active, Special Attacks generate +1 Symbiote Buff with 90%–35% reduced potency.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Symbiote Buffs from Specials during Frenzy."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Self Centered (Carnage, Green Goblin: Red Goblin +1 Bloodlust on first quest win); Family Feud (Venom: lose 1 less Bloodlust when defeated); Hatred (Spider-Man (Symbiote): +30% Buff duration during Frenzy); Osborn to be Wild (Iron Patriot: +15% Fury/Energize potency during Frenzy); Symbiote Consciousness (Carnage, Symbiote Supreme, Venom the Duck: +15% Crit Damage per Symbiote on team); Nemesis Lv3 (Spider-Man (Classic), Spider-Man (Stark Enhanced), Spider-Man (Stealth Suit): +6% Attack). Incoming: Galan (Villains across the Cosmos), Jack O'Lantern (Pumpkin Spice Bombings), Kindred (Compound Madness), Knull (Vessels of Darkness), Sandman (Sinister Substitutes), Scream (Separation Anxiety Lv3), Spider-Man (Miles Morales) (Spider-Senses…Tingling), Spider-Punk (This Ain't MAX, Pal!!), Summoned Symbiote (Abnormal Norman — Incursion only).",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Red_Goblin"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Red_Goblin",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity and no healing.",
+  "rotations": {
+    "short": "Build Buffs, then use SP2 for Carnage Bombs.",
+    "long": "Activate Frenzy with SP3 and pile on Debuffs."
+  },
+  "defenseTips": "Nullify his Buffs, or Purify his Debuffs.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-red-goblin/"
 }

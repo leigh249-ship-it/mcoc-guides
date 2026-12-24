@@ -22,9 +22,19 @@
     "Special 3 (Soul Chains): Places a counter on herself (damage dealt increases it, damage taken reduces it); reaching 100 captures the Soul, reaching 0 loses it (max 1 Soul captured per fight)."
   ],
   "awakening": {
-    "summary": "Soul Link - Passive: Starts fight with 1 Captured Soul if <1. Siphons enemy Fury, Power Gain, or Regeneration Buffs, reducing potency by X% (25-50.01% [2-4 Star] / 22.83-60% [5-6 Star]) and granting her own 15s Buff."
+    "summary": "Soul Link - Passive: Starts fight with 1 Captured Soul if <1. Siphons enemy Fury, Power Gain, or Regeneration Buffs, reducing potency by X% (25-50.01% [2-4 Star] / 22.83-60% [5-6 Star]) and granting her own 15s Buff.",
+    "needed": "Required",
+    "sigLevel": "Souls and Buff siphoning define her."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Masters of the Sword (Guillotine) — Morningstar: At the start of the fight, if she has less than 2 Captured Souls, she gains 1. Guillotine: Temporary Soul charges last 10 seconds longer. Unique Synergy: Does not stack with duplicate synergies. | Soul Seeker (Mephisto) — Morningstar: Starts the fight with 1 Bar of Power. Mephisto: +1 Soul at the beginning of the fight. Unique Synergy: Does not stack with duplicate synergies. | Warrior Queens (Magik, Angela) — Morningstar: Buffs last 20% Longer. Angela: Buffs last 20% Longer. Magik: +500 Critical Rating and +500 Critical Damage while Limbo is active. Unique Synergy: Does not stack with duplicate synergies. || Incoming: Mystic Tyrants (Doctor Doom) — Doctor Doom: Successful Nullifies deal a burst of energy damage equal to 20% of Doom’s Attack. Solo Synergy. | Nemesis - Level 3 (Guillotine) — All Champions: +6% Attack Rating. | Deathless Enemies (Guillotine (Deathless)) — Synergy Champions: For each Synergy Champion present, gain 40 Critical Rating and 2% Ability Power Rate. Unique Synergy: Does not stack with duplicate synergies. | Our Shared Curse (Guillotine 2099) — Guillotine 2099: +30% Degeneration Potency. Morningstar: +300 Critical Damage per Captured Soul. Unique Synergy: Does not stack with duplicate synergies. | Contest Originals - Level 3 (Lumatrix) — All Champions: +4% Health, Attack Rating and Combat Power Rate. | Soul Seeker (Mephisto) — Morningstar: Starts the fight with 1 Bar of Power. Mephisto: +1 Soul at the beginning of the fight. Unique Synergy: Does not stack with duplicate synergies. | Unchained (Purgatory) — Purgatory: Inflict a Soul Neutralize every 25 seconds. Morningstar: +50% Ability Power Rate while below 1 Bar of Power. Unique Synergy: Does not stack with duplicate synergies. | Mystic Observation (Sentinel) — Sentinel: While fighting Mystic Champions, the Opponent’s Power Lock effects suffer 50% reduced duration. Each time a Power Lock expires, Sentinel instantly generates 1.5 Bars of Power. Solo Synergy. | Bunker Punks (Silk) — Silk: +500 Armor Rating and Block Proficiency. Solo Synergy. | From the Contest (Spider-Man (Supreme)) — Spider-Man (Supreme): Critical Hits from Light or Heavy Attacks grant a Spider-Seal Buff to the Opponent. Morningstar: Special 2 Attacks deals an extra, half-potency Burst of Energy Damage per Captured Soul. Unique Synergy: Does not stack with duplicate synergies. | Armored Bodies (The Destroyer) — The Destroyer: +4458 Attack Rating during Special Attack 1. Morningstar: +1178 Critical Rating during Special Attack 1. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Morningstar"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Morningstar",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Bleed immune, so Double Edge is free.",
+  "rotations": {
+    "short": "Use SP1 as soon as you can.",
+    "long": "Collect Souls across fights, then SP2 to Nullify and SP3 to capture more."
+  },
+  "defenseTips": "Do not attack with contact once she has 1 Soul, and use Energy Resistance.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-morningstar/"
 }

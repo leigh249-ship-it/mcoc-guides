@@ -19,9 +19,19 @@
     "Special 3 (Yaka Attacka): 100% chance for 20s Precision Buff (up to 916.67) and indefinite non-stacking Passive Special Concussion (-100% Ability Accuracy during opponent's next Special)."
   ],
   "awakening": {
-    "summary": "Centaurian Archery (Passive): For each Debuff on Opponent, inflicts a 15.47–40% (15–30.01% on 2–4★) Weakness Debuff when they activate a Special Attack, reducing their Attack Rating for 5 seconds."
+    "summary": "Centaurian Archery (Passive): For each Debuff on Opponent, inflicts a 15.47–40% (15–30.01% on 2–4★) Weakness Debuff when they activate a Special Attack, reducing their Attack Rating for 5 seconds.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Weakness when you use Specials."
   },
   "notableSynergies": [],
   "synergyBonuses": "Friends (Rocket Raccoon: +130 Armor Rating); Enemies (Ronan: +155 Crit Rating); It Ain't Easy (Beast, Nightcrawler: +400 Block Penetration); Rivals (Star-Lord: +115 Crit Damage Rating). || Incoming: Mercenary Competition (Crossbones) — Mercenary & Villain Champions: +5% Attack Rating & +400 Critical Damage Rating. Crossbones: [Contempt] is expanded to include any Non-Villain Champion. Unique Synergy: Does not stack with duplicate synergies. | This One Puts The “Guard” In Guardian! (Mantis) — #Guardian Champions and Synergy Champions: +350 Block Proficiency for each Synergy Champion present. | You still usin’ Scrap for Weapons, Boy? (Rocket Raccoon) — Rocket Raccoon: Max Scrap Metal increased to 60. Yondu: Special Attack 2 Fury duration increased by 50%. Unique Synergy: Does not stack with duplicate synergies. | Tech Advancement (Sentinel) — Sentinel: While fighting Tech Champions, the Opponent’s effects that Steal, Burn, or Drain Sentinel’s Power suffer 30% reduced potency. Solo Synergy. | Punk’s Panache (Titania) — Synergy Champions: Special Attacks do not generate Power for the Opponent if Titania is alive, and gain +10% Attack Rating if Captain Marvel is alive, +750 Critical Rating if Storm is alive, and +400 Critical Damage Rating if Yondu is alive. Unique Synergy: Does not stack with duplicate synergies. | Power of Money (Yellowjacket) — Villain Champions: +5% Attack Rating. Yellowjacket: Inflicting a Debuff grants +10 Core Charge. Cooldown: 10 seconds. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Yondu"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Yondu",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity and no healing.",
+  "rotations": {
+    "short": "Use SP1 to Heal Block.",
+    "long": "Load the Yaka Arrow to Rupture, then use SP2 for Fury."
+  },
+  "defenseTips": "Purify his Debuffs.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-yondu/"
 }

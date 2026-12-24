@@ -23,7 +23,9 @@
     "Special 2: Bleed that stops healing and transfers it to her. Special 3: Fear for 40 seconds and 2 extra Furies"
   ],
   "awakening": {
-    "summary": "The Darkness Outside the Cave: starts every fight with a Fear Passive that removes Unblockable Ability Accuracy and Perfect Block Chance, and once per fight, at 15% Health, she gains a Power Gain Buff for her full Power."
+    "summary": "The Darkness Outside the Cave: starts every fight with a Fear Passive that removes Unblockable Ability Accuracy and Perfect Block Chance, and once per fight, at 15% Health, she gains a Power Gain Buff for her full Power.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds a starting Fear and a low Health Power Gain."
   },
   "rotations": {
     "short": "Throw Special 1 for an extra Fury. Each Fury makes her hits Power Steal. Special 2's Bleed blocks all healing.",
@@ -31,5 +33,8 @@
   },
   "defenseTips": "She cannot be Nullified, and she steals Power whenever you gain it. As a Defender her Power Gain at 15% only triggers once per quest.",
   "synergyBonuses": "Outgoing: Ultimate Teammates (Iron Fist, Luke Cage, Nova, Spider-Man (Classic)) — Synergy Champions: +4% Perfect Block Chance for each unique Synergy Champion on the team. If all Synergy Champions are present, also gain +30% Attack Rating. Unique Synergy: Does not stack with duplicate synergies. | Avengers Academy (Hawkeye, Quicksilver, Tigra, Wolverine (X-23)) — Synergy Champions: +100 Critical Rating for each unique Synergy Champion on the team. If all Synergy Champions are present, also gain +300 Critical Damage Rating. Unique Synergy: Does not stack with duplicate synergies. | Contrast Cast (Black Panther, Mister Negative) — Black Panther: +15% personal Debuff duration. Mister Negative: +15% personal Buff and Debuff duration. White Tiger: +15% personal Buff duration. Unique Synergy: Does not stack with duplicate synergies. | Amulets Of Power (Darkhawk, Elsa Bloodstone) — Darkhawk: Holding Block grants a Fury Passive every 0.2 seconds, each increasing Attack Rating by +10% for 2 seconds. Elsa Bloodstone: After Purifying a Debuff, gain a non-stacking Cruelty Buff increasing Critical Damage Rating by +600 for 9 seconds. White Tiger: +20% Special Damage. Unique Synergy: Does not stack with duplicate synergies. | Avatars (Ghost Rider, Juggernaut, Moon Knight, Silk) — Synergy Champions: At the start of each fight, rapidly gain 50% of a Bar of Power. If a Relic is equipped, also gain 20% Spirit Gauge. Unique Synergy: Does not stack with duplicate synergies. | Mano A Mano (Gladiator) — Gladiator: Charging a Heavy Attack while the Opponent’s back is against the wall grants a Fury Buff increasing Attack Rating by +50.5% for 2 seconds, paused during Gladiator’s Special Attacks. Max stacks: 3. White Tiger: Power Steal has a 49.5% chance of not going on cooldown. Unique Synergy: Does not stack with duplicate synergies. || Incoming: Taking Up The Mantle (Patriot) — Patriot: On activation, Special Attack 1 generates 6 Combo. White Tiger: Activating a Striker pauses personal Precision Passives for 6 seconds. Unique Synergy: Does not stack with duplicate synergies. | The Mighty Avengers (Photon) — #Mighty Avengers: +200 Physical Resistance per Debuff on the Opponent. Max: +1000. Unique Synergy: Does not stack with duplicate synergies. | Parallel Enemies (Prowler) — Prowler and White Tiger: Punishing the Opponent's Special Attacks grants a +300 Cruelty Passive for 10 seconds. Unique Synergy: Does not stack with duplicate synergies. | Bloody Marys - Level 3 (Scream) — All Champions: Gain 15% increased Bleed potency.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/White_Tiger"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/White_Tiger",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity and no healing of her own.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-white-tiger/"
 }

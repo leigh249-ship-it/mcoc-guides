@@ -15,8 +15,17 @@
     "Commanding Bolt — Grants 7s +20% Prowess Passive (max 3) on activation; on hit inflicts a 2.80s Stun Passive."
   ],
   "awakening": {
-    "summary": "Symbiosis — Shortens Symbioid Mutation Passive duration by 1–2.15s and increases Symbiosis Passive potency by 5%–15.35%."
+    "summary": "Symbiosis — Shortens Symbioid Mutation Passive duration by 1–2.15s and increases Symbiosis Passive potency by 5%–15.35%.",
+    "needed": "Nice to Have",
+    "sigLevel": "Stronger Symbiosis."
   },
   "notableSynergies": [],
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Symbioid_(Mutant)"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Symbioid_(Mutant)",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No listed Bleed or Poison immunity and no healing.",
+  "rotations": {
+    "short": "Use SP2 to Stun.",
+    "long": "Stack Prowess with Specials and use SP2."
+  },
+  "defenseTips": "Use Energy damage, or Stun immunity."
 }

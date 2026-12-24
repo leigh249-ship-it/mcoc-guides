@@ -8,7 +8,9 @@
     "#Defensive: Tank",
     "#Size: XL"
   ],
-  "immunities": ["Incoming Bleed, Incinerate and Shock potency is reduced by 150%"],
+  "immunities": [
+    "Incoming Bleed, Incinerate and Shock potency is reduced by 150%"
+  ],
   "utility": [
     "His Debuffs have 50% more Ability Accuracy against Skill Champions",
     "Neuroshock Passives: both Champions' attacks have a 15% chance to inflict one (more on Critical Hits and Unblockable Specials)",
@@ -19,7 +21,9 @@
     "Special 3: a 3 second Stun and 20 Neuroshocks"
   ],
   "awakening": {
-    "summary": "Pure Psionic Entity lets him block Unblockable Specials from Skill Champions, increases Daunted potency, and gives his Specials Block Penetration per non-damaging Debuff."
+    "summary": "Pure Psionic Entity lets him block Unblockable Specials from Skill Champions, increases Daunted potency, and gives his Specials Block Penetration per non-damaging Debuff.",
+    "needed": "Nice to Have",
+    "sigLevel": "Lets him block Skill champions' Unblockable Specials and strengthens Daunted."
   },
   "rotations": {
     "short": "Build Neuroshocks with attacks and Special 1, then use Special 2 to convert them into Degeneration, or Special 3 to inflict 20 at once with a Stun.",
@@ -28,5 +32,8 @@
   "defenseTips": "Opponents with #Psychic Shielding avoid his Delirium. #Metal champions cannot remove Neuroshocks when defending against him.",
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Enemies Lv.3 (Captain America, Spider-Man (Classic), Gambit, Hulk, Wolverine) — All Champions: Gain +155 Critical Rating. | Takeover (Sentinel) — Onslaught: +1290 Block Proficiency. Solo Synergy. | Final Boss (Apocalypse) — Onslaught: When Onslaught’s Combo Meter passes a multiple of 20, gain a non-stacking Crush Charge. Solo Synergy. | Red Onslaught (Red Skull) — Onslaught: Against Skill Champions, while attacking, Onslaught Passively Regenerates 85% of incoming Physical Damage. Solo Synergy. | Close Enough (Cable, Stryfe) — Onslaught: Striking an Opponent or their Block while they are Unstoppable consumes 3 personal Daunted effects and removes the Unstoppable. Cooldown: 20 seconds. Solo Synergy. | Mutant Absorption (Professor X, Magneto, Magneto (House of X)) — Onslaught: When defeating a Mutant Champion, Onslaught Passively Regenerates 15% of his missing Health. Solo Synergy. || Incoming: Charmed, I’m Sure (Enchantress) — Enchantress: Charm effects last an additional +10 seconds. Other Attacking and Defending Synergy Champions: +10% Attack Rating, but -20% Attack Rating when fighting Enchantress. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Onslaught"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Onslaught",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Bleeds do him no damage, so Double Edge is free.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-onslaught/"
 }

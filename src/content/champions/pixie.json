@@ -22,11 +22,20 @@
     "Special 3 (Pixie Dust): Cooldown: 70 seconds. Pixie blows dust onto her opponent that makes them see sunshine, lollipops, and rainbows…before she throws her soul dagger right at their face. Gain a 33% Power Efficiency Passive for the duration of this Special Attack. Consume all Soul Wisps to increase Pixie’s Attack Rating by +X per Soul Wisp consumed for the duration of this Special. [Attack Rating by tier (2★–7★): 2★: 94.25 | 3★: 249.78 | 4★: 626.24 | 5★: 1255.06 | 6★: 2141.37 | 7★: 5437.89]"
   ],
   "awakening": {
-    "summary": "Heart and Soul - Always Active: While Skill Opponents are suffering from Pixie’s personal Neuroshocks, they cannot Evade. When Pixie would gain a Soul Wisp while her personal Prowess are active, there is a X% chance to gain an additional Prowess lasting for the time remaining on her Prowess. [Chance % by tier (2★–7★): 2★: 10 - 28.88% | 3★: 10 - 28.88% | 4★: 10 - 28.88% | 5★: 10 - 35% | 6★: 10 - 35% | 7★: 10 - 35%] As a Defender, for each active Special Attack Cooldown, Pixie has a 20% chance to cast Mists of Morpheus and Evade incoming Basic Attacks."
+    "summary": "Heart and Soul - Always Active: While Skill Opponents are suffering from Pixie’s personal Neuroshocks, they cannot Evade. When Pixie would gain a Soul Wisp while her personal Prowess are active, there is a X% chance to gain an additional Prowess lasting for the time remaining on her Prowess. [Chance % by tier (2★–7★): 2★: 10 - 28.88% | 3★: 10 - 28.88% | 4★: 10 - 28.88% | 5★: 10 - 35% | 6★: 10 - 35% | 7★: 10 - 35%] As a Defender, for each active Special Attack Cooldown, Pixie has a 20% chance to cast Mists of Morpheus and Evade incoming Basic Attacks.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Evade denial on Skill champions and more Soul Wisps."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Meine Kleine Fee (Nightcrawler) — Pixie: Activating a Special Attack 1 above 2 Bars of Power causes the final hit to inflict an additional Neuroshock. Nightcrawler: Dodging Special Attacks grants Nightcrawler an additional Prowess. Cooldown: 0.3 seconds. Unique Synergy: Does not stack with duplicate synergies. | Expanded Repertoire (Scarlet Witch) — Pixie: Neuroshocks inflicted via Mists of Morpheus have their duration increased by 20% and also prevent Skill Champions from Evading. Scarlet Witch: Activating a Well-Timed Special has a 50% chance to grant an additional Instability. Unique Synergy: Does not stack with duplicate synergies. | Eager to Learn (Doctor Strange) — Pixie: Oshtur’s Refusal now includes Incinerate effects. Doctor Strange: The Wither Passives inflicted by Oshtur’s Refuge have their potency increased by 50%. Unique Synergy: Does not stack with duplicate synergies. | The Caliber of One’s Soul (Magik, Madelyne Pryor) — Pixie: 33% increased personal Power Efficiency potency. Magik: When a personal Falter causes an attack to Miss, the Opponent is inflicted with a non-stacking 500 Degeneration Passive for 10 seconds. Madelyne Pryor: Madelyne triggers the effects of her Opponent entering the pit on activation of Special Attack 2. Unique Synergy: Does not stack with duplicate synergies. | Not This Again (Dormammu, Mephisto, Kindred, Purgatory) — Pixie: +10% Attack Rating when fighting #Dimensional Beings. Other Synergy Champions: +6% Ability Power Rate. Unique Synergy: Does not stack with duplicate synergies. | Time to get Infernal (Colossus, Nightcrawler, Wolverine) — All Champions: +130 Armor Rating and +5% Incinerate Resistance.",
   "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Pixie",
   "bestRelic": "Storm battlecast (longer Prowess)",
-  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-pixie/"
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-pixie/",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Purified Debuffs return as Passives, and her Heavy cuts Bleed by 90% for a window.",
+  "rotations": {
+    "short": "Keep Specials off cooldown with Light Attacks and use SP1.",
+    "long": "Bank Soul Wisps with SP1, then use SP2 and SP3."
+  },
+  "defenseTips": "Do not take her bait into the Evade counter while she charges."
 }

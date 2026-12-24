@@ -23,9 +23,19 @@
     "Special 3 (Billion-Dollar Punch): Gains Superior Fury Buff (+86.5 - 4986.5 Attack Rating) for 10s; while active, pauses all other Superior Buffs (won't trigger if active)."
   ],
   "awakening": {
-    "summary": "Extremis 3.0verload - Always Active: Below 30% Health, increases Superior Regeneration potency by X% (50 - 279.76% [2-4 Star] / 48 - 304.1% [5-7 Star]). Reduces Endo-Sym Armor Auto-Block cooldown by X% (0.07 - 0.39% [2-4 Star] / 10.01 - 49.99% [5-7 Star]). When inflicted with Bleed, Incinerate, or Shock, pauses personal Buffs for X seconds (0.5 - 1.9s [2-4 Star] / 0.61 - 2.06s [5-7 Star])."
+    "summary": "Extremis 3.0verload - Always Active: Below 30% Health, increases Superior Regeneration potency by X% (50 - 279.76% [2-4 Star] / 48 - 304.1% [5-7 Star]). Reduces Endo-Sym Armor Auto-Block cooldown by X% (0.07 - 0.39% [2-4 Star] / 10.01 - 49.99% [5-7 Star]). When inflicted with Bleed, Incinerate, or Shock, pauses personal Buffs for X seconds (0.5 - 1.9s [2-4 Star] / 0.61 - 2.06s [5-7 Star]).",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Regeneration and a shorter Auto-Block cooldown."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: My Suit is Better (Cassie Lang, Ant-Man, Wasp, Ant-Man (Future)) — Superior Iron Man: Tony’s suit advances further, allowing him to ensure the second Superior Buff gained via Medium Attacks will be a Superior Regeneration with 10% increased potency. Solo Synergy. | Foresight (Daredevil (Classic), Daredevil (Hell's Kitchen)) — Superior Iron Man: For each fight the team has won, increase the Attack Rating gained per Superior Buff by 10%, up to 100%. Solo Synergy. | Enemies - Level 3 (Captain America) — All Champions: +155 Critical Rating. | Rivals - Level 3 (Daredevil (Classic)) — All Champions: +115 Critical Damage Rating. | Teammates - Level 3 (Thor) — All Champions: +5% Perfect Block Chance. || Incoming: Masterminds - Level 3 (Beast) — All Champions: +15% Attack Rating once a Combo of 15 or more hits is reached. | Enemies - Level 3 (Captain America) — All Champions: +155 Critical Rating. | Rivals - Level 3 (Civil Warrior) — All Champions: +115 Critical Damage Rating. | Rivals - Level 3 (Daredevil (Classic)) — All Champions: +115 Critical Damage Rating. | Family - Level 3 (Hulkbuster) — All Champions: +6% Health. | A.I. Upgrade (Iron Man (Infinity War)) — All Champions: Recover from Armor Break up to 10% faster. | Romance - Level 3 (She-Hulk) — All Champions: +5% Combat Power Rate. | Iron Men (Silver Centurion) — Silver Centurion: While Locked-On Special Attack 1 inflicts Energy Vulnerability, decreasing Energy Resistance by 15% for 10 seconds. Superior Iron Man: Increase the potency of Superior Fury and Armor Up's by 25%. Unique Synergy: Does not stack with duplicate synergies. | More Doom than Doom (The Maker) — The Maker: At the start of each fight and when activating a Special Attack 3, inflict a non-stacking Ensnare Passive for 15 seconds, refreshed on knockdown. Superior Iron Man: Knocking down the Opponent with a Heavy Attack grants a non-stacking +300 Superior Cruelty Buff for 10 seconds. This Buff will not trigger if already active. Unique Synergy: Does not stack with duplicate synergies. | Family - Level 3 (Ultron) — All Champions: +6% Health. | Friends - Level 3 (War Machine) — All Champions: +130 Armor Rating. | Idol - Level 3 (Yellowjacket) — All Champions: +4% Health & Attack Rating.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Superior_Iron_Man"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Superior_Iron_Man",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Resists Bleed and can gain Regeneration Buffs.",
+  "rotations": {
+    "short": "Collect Superior Buffs with second Mediums and Intercepts, then use SP2.",
+    "long": "Hold 5 unique Buffs for the Auto-Block and use SP3 for Fury."
+  },
+  "defenseTips": "Nullify or Atrophy his Buffs.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-superior-iron-man/"
 }

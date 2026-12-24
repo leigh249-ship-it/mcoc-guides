@@ -8,16 +8,30 @@
     "#Size: XL",
     "#Thunderbolts"
   ],
-  "immunities": ["Resists Poison and Incinerate: his Passive removes those Debuffs and turns them into Heat Charges (100% chance)","Blocking has 60% chance to convert Energy Attacks (including all Mystic attacks) into Heat Charges","Signature grants Physical Resistance and Incinerate Damage Resistance per Heat Charge"],
+  "immunities": [
+    "Resists Poison and Incinerate: his Passive removes those Debuffs and turns them into Heat Charges (100% chance)",
+    "Blocking has 60% chance to convert Energy Attacks (including all Mystic attacks) into Heat Charges",
+    "Signature grants Physical Resistance and Incinerate Damage Resistance per Heat Charge"
+  ],
   "utility": [
     "Blistering Assault: Gains 2 additional Heat Charges.",
     "Scorched Earth: Expends 2 Heat Charges to Regenerate X Health (2★ 126.65 / 3★ 336.5 / 4★ 843.8 / 5★ 1691.85 / 6★ 2886.85 / 7★ 7332.55).",
     "Necessary Measures: Expends 3 Heat Charges to Incinerate Opponent for X Energy Damage (2★ 712 / 3★ 1904 / 4★ 4796 / 5★ 9656 / 6★ 16476 / 7★ 41848) over 8s, removing Perfect Block Chance and reducing Block Proficiency by 50%."
   ],
   "awakening": {
-    "summary": "Second Strike (Passive): Starts fight with 2 Heat Charges; each Heat Charge grants +X Physical Resistance (2★ 52.58-220.43 / 3★ 57.22-239.88 / 4★ 61.86-259.33 / 5★ 66.06-313.79 / 6★ 70.78-336.21 / 7★ 86.51-410.92) and 8.06–20% (8.07–15.03% on 2–4★) Incinerate Damage Resistance."
+    "summary": "Second Strike (Passive): Starts fight with 2 Heat Charges; each Heat Charge grants +X Physical Resistance (2★ 52.58-220.43 / 3★ 57.22-239.88 / 4★ 61.86-259.33 / 5★ 66.06-313.79 / 6★ 70.78-336.21 / 7★ 86.51-410.92) and 8.06–20% (8.07–15.03% on 2–4★) Incinerate Damage Resistance.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Physical Resistance and starting Heat Charges."
   },
   "notableSynergies": [],
   "synergyBonuses": "Enemies (Abomination: +155 Crit Rating); Nemesis (Hulk: +6% Attack Rating); Teammates (Wolverine (X-23): +5% Perfect Block Chance); Thunderbolts (Elektra, Agent Venom: -15% Special Damage). Incoming: Abomination, Abomination (Immortal), Agent Venom, Chee'ilth, Domino, Guardian, Loki, Masacre, Omega Red, Punisher, She-Hulk, Sorcerer Supreme, Spider-Gwen, Sunspot, Terrax, The Leader, Venompool, Wolverine (X-23).",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Red_Hulk"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Red_Hulk",
+  "suicideRating": "Friendly",
+  "suicideNotes": "His Passive turns Poison and Incinerate into Heat Charges, so Liquid Courage helps him, and SP2 heals.",
+  "rotations": {
+    "short": "Build Heat Charges and use SP3 to Incinerate.",
+    "long": "Spend Heat Charges with SP2 to Regenerate, and SP3 when offense matters."
+  },
+  "defenseTips": "Use Physical Resistance, and do not feed him Poison or Incinerate.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-red-hulk/"
 }

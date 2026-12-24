@@ -20,9 +20,20 @@
     "Special 3 (Lethal Kiss): 100% chance to Power Steal 27% of opponent's Power. Activates 1 Buff per type Replicated during the fight; Buffs stay active as long as Rogue keeps touching opponent, who cannot activate them."
   ],
   "awakening": {
-    "summary": "Psyche Absorption - Passive: Every Life or Power Steal has an X% chance (10 - 35% [2-4 Star] / 23.65 - 39.96% [5-6 Star]) to be Critical, increasing the amount absorbed."
+    "summary": "Psyche Absorption - Passive: Every Life or Power Steal has an X% chance (10 - 35% [2-4 Star] / 23.65 - 39.96% [5-6 Star]) to be Critical, increasing the amount absorbed.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Critical Life and Power Steal."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Family - Level 3 (Nightcrawler) — All Champions: +6% Health. | Mutant Agenda - Level 3 (Deadpool) — Mutant Champions: Special Attack hits gain +12% Attack Rating. | Rivals - Level 3 (Ms. Marvel) — All Champions: ++115 Critical Damage Rating. | Romance - Level 3 (Gambit) — All Champions: +5% Combat Power Rate. || Incoming: Hands-On Approach (Absorbing Man) — Absorbing Man: Reduce the duration of non-damaging Debuffs other than Stuns by 50%. Rogue: The timer for Rogue’s Replicated Buffs is paused during the Opponent’s Special Attacks. Unique Synergy: Does not stack with duplicate synergies. | Teammates - Level 3 (Cable) — All Champions: +5% Perfect Block Chance. | Stolen Memories (Captain Marvel) — Captain Marvel: When entering Binary Ignition, become Unstoppable for 4 seconds. Rogue: All Physical attacks deal an additional 15% of Damage dealt as Energy Damage. Unique Synergy: Does not stack with duplicate synergies. | Friends - Level 3 (Colossus) — All Champions: +130 Armor Rating. | Teammates - Level 3 (Doctor Voodoo) — All Champions: +5% Perfect Block Chance. | Romance - Level 3 (Gambit) — All Champions: +5% Combat Power Rate. | Teammates - Level 3 (Gentle) — All Champions: +5% Perfect Block Chance. | Romance - Level 3 (Human Torch) — All Champions: +5% Combat Power Rate. | Petite (Jubilee) — Jubilee: +20% Prowess Potency. Rogue: +5% Attack Rating for each Unique Buff. Unique Synergy: Does not stack with duplicate synergies. | Enemies - Level 3 (Lady Deathstrike) — All Champions: +155 Critical Rating. | Heartthrob (Longshot) — Longshot: Longshot’s Special 2 has a 42% chance to inflict an additional Incinerate for each Bad Karma removed by Fate Seal. Rogue: Whenever stealing a Buff Rogue deals 20% of her Base Attack as Degeneration damage for each Buff stolen. All Female Champions: +200 Critical Rating and +12% increased Ability Accuracy. Unique Synergy: Does not stack with duplicate synergies. | Mutant Agenda - Level 3 (Magneto) — Mutant Champions: Special Attack hits gain +12% Attack Rating. | Merc With A Mouth (Platinumpool) — Platinumpool: Increase the chance to draw the Blood Drive Card. Solo Synergy. | Teammates - Level 3 (Psylocke) — All Champions: +5% Perfect Block Chance. | Teammates - Level 3 (Quicksilver) — All Champions: +5% Perfect Block Chance. | Mr. and Mrs. X (Spiral) — Spiral: Gain Immunity to Reverse Controls. Rogue: The Opponent starts the fight with an indefinite 1500 Precision Buff. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Rogue"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Rogue",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Debuffs on her last 70% less, and she steals Life.",
+  "rotations": {
+    "short": "Use SP2 to steal Power.",
+    "long": "Copy Buffs with SP1 and use SP3 to activate them."
+  },
+  "defenseTips": "Bring a champion with few Buffs.",
+  "bestRelic": "Gambit battlecast",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-rogue/"
 }

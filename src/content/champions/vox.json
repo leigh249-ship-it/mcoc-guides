@@ -27,7 +27,9 @@
     "Special 3: True Damage, converts every Corrupted Buff into Corrupted Intensifies, and permanently Neutralizes #Inhuman opponents"
   ],
   "awakening": {
-    "summary": "Lethal Edge: scythe contact increases the damage of his active Degenerations, and his Degenerations pause when he strikes Block."
+    "summary": "Lethal Edge: scythe contact increases the damage of his active Degenerations, and his Degenerations pause when he strikes Block.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Degeneration damage on scythe contact."
   },
   "rotations": {
     "short": "Use Medium and Light Attacks for Corrupted Furies and Cruelty, then Special 1 or 2 to turn the Corrupted Buffs into Degenerations.",
@@ -35,5 +37,8 @@
   },
   "defenseTips": "Nullify costs him Health per Corrupted Buff removed. He is immune to Power Drain, Burn and Lock, and Special Lock.",
   "synergyBonuses": "Outgoing: WE ARE… ALL OF YOU (Vox) — All Vox: +2% Attack Rating for each other Vox on the team. | JOIN OR DIE (Black Bolt, Medusa, Karnak) — Vox: For each #Inhuman a Vox has defeated over the course of the Quest, they start each fight with a Corrupted Intensify. Inhuman Royal Family: Start each fight with an indefinite Fury Buff for each #Inhuman a Vox has defeated over the course of the Quest, each granting 100% Attack Rating. Unique Synergy: Does not stack with duplicate synergies. | THE VILLAIN’S WEAKNESS (Thor, Thor (Jane Foster), Beta Ray Bill) — Attacking and Defending Vox: While fighting against Synergy Champions, receive +10% damage from hits involving hammers. Other Synergy Champions: Attacks involving hammers have +10% Attack Rating. Unique Synergy: Does not stack with duplicate synergies. | TRIPLE EDGE (Knull, Morbius) — Synergy Champions: Lose an additional +5% Health from the Double Edge Mastery, but it grants an additional +10% Attack Rating. Unique Synergy: Does not stack with duplicate synergies. | WAKE ME UP (Sandman, Mantis) — Synergy Champions: Incoming Sleep effects gain 30% increased duration, but grant a 50% Fury Buff for 10 seconds when they expire. Unique Synergy: Does not stack with duplicate synergies. | NOTHIN PERSONNEL (Captain Marvel) — Synergy Champions: +20% Attack Rating when fighting #Avengers. Unique Synergy: Does not stack with duplicate synergies. || Incoming: Harm Implements (Madelyne Pryor) — Madelyne Pryor: The Force Field is limited to 50% of its max capacity, but 10% of integrity gained that would exceed that amount is Instantly Regenerated instead. Vox: Corrupted Intensify stack limit is reduced to 20, but when one is replaced due to the stack limit, inflict an Instant Degeneration dealing 10% of Attack Rating as Direct Damage. Unique Synergy: Does not stack with duplicate synergies. | Polearm Pals (The Serpent) — Synergy Champions: Striking the Opponent while their back is against the wall grants a 500 potency Cruelty Buff for 6 seconds. This does not reapply if active. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Vox"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Vox",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Poison immune, so Liquid Courage is free; no Bleed resistance for Double Edge.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-vox/"
 }

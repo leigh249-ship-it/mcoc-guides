@@ -19,11 +19,20 @@
     "Special 3 (The Courage to Protect): First hit is Guaranteed Critical; Crits pause Buffs and non-Stun Debuffs for 1.5s. For every 10% Max Health Opponent is missing, gains +X Attack Rating (37 / 98 / 245.4 / 491.8 / 839.2 / 2131.4) and Opponent Passively suffers -10% Ability Accuracy."
   ],
   "awakening": {
-    "summary": "Midnight Angel - Always Active: Grants 3 Ranks of Deep Wounds Mastery (enhanced to include Shock Debuffs and inflict Instant Shocks). While Okoye's Health Points are lower than her Opponent's, all Endurance and Precision Buffs on her expire X% slower (5 - 35% [2-4 Star] / 5 - 45% [5-7 Star])."
+    "summary": "Midnight Angel - Always Active: Grants 3 Ranks of Deep Wounds Mastery (enhanced to include Shock Debuffs and inflict Instant Shocks). While Okoye's Health Points are lower than her Opponent's, all Endurance and Precision Buffs on her expire X% slower (5 - 35% [2-4 Star] / 5 - 45% [5-7 Star]).",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Deep Wounds that covers Shock."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Guardian of Wakanda’s Throne (Black Panther, Black Panther (Civil War), Killmonger) — Okoye: +10% Attack Rating, doubled once the Opponent is brought below 50% Max Health. Black Panther, Black Panther (Civil War), Killmonger: If Okoye is alive, gain Block Proficiency equal to 25% of Critical Rating. Unique Synergy: Does not stack with duplicate synergies. | Weapon & Warfare Wisdom (Chee'ilth, The Serpent, Adam Warlock) — Okoye: Once per fight when Okoye’s Block is broken by an Unblockable attack, inflict a Weakness Debuff reducing Attack Rating by 85% for 10 (15) seconds. Synergy Champions: 15% increased Debuff duration. Unique Synergy: Does not stack with duplicate synergies. | Protector of Crowns (Heimdall, Medusa, Valkyrie) — Synergy Champions: +3% Health and +3% Attack Rating. Once per fight, Evading an attack, Landing a Heavy Attack, or Knocking the Opponent down with a Special Attack grants +7% Attack Rating until the end of the fight. Unique Synergy: Does not stack with duplicate synergies. | Midnight Angels (Shuri) — Okoye: If Awakened, gain 15% increased Debuff duration. Otherwise, gain Level 1 of Okoye’s Signature Ability. Shuri: Shock Debuffs gain 25% increased duration. Unique Synergy: Does not stack with duplicate synergies. | Wakanda's Friend (Black Widow (Deadly Origin), Captain America (Infinity War), Thor (Ragnarok), Vision (Age of Ultron)) — All Champions: +130 Armor Rating. | Wakanda's Family (Jabari Panther, Storm, Storm (Pyramid X)) — All Champions: +6% Health. | Wakanda's Enemy (Attuma, Corvus Glaive, Cull Obsidian, Proxima Midnight) — All Champions: +155 Critical Rating. || Incoming: Wakanda’s Family (M'Baku) — All Champions: +6% Health. | Tempered in Battle (Star-Lord (Stellar-Forged)) — Synergy Champions: While a Combo Shield is active, gain +8% Attack Rating. Unique Synergy: Does not stack with duplicate synergies.",
   "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Okoye",
   "bestRelic": "Black Panther battlecast (Guaranteed Critical Hits and anti-Evade)",
-  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-okoye/"
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-okoye/",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity and no healing.",
+  "rotations": {
+    "short": "Build combo with Light Attacks and use SP1 to pause the Opponent's Debuffs.",
+    "long": "Cycle 50 combo Vicious, refresh Bleeds and Shocks with a Heavy at 30+."
+  },
+  "defenseTips": "Punish Debuff or Buff activation, and use Bleed and Shock immunity."
 }

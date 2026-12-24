@@ -22,9 +22,19 @@
     "Special 3 (Channel the Void): Instead of Solar Energy, gains a Regeneration Buff for each Buff converted into a Passive, healing +X (23.5 / 62.45 / 156.6 / 313.98 / 535.76 / 1360.82) over 15s (max 20)."
   ],
   "awakening": {
-    "summary": "Molecular Reformation - Passive: When struck by a basic attack, gain an Indestructible Passive for 2s (Cooldown: 89.7 - 60.15s [2-4 Star] / 89.7 - 29.7s [5-7 Star]). Entering a Solar Form with >20 Solar Energy pauses personal Debuffs for X seconds (0.1 - 0.3s / 0.1 - 0.5s) per Solar Energy over 20."
+    "summary": "Molecular Reformation - Passive: When struck by a basic attack, gain an Indestructible Passive for 2s (Cooldown: 89.7 - 60.15s [2-4 Star] / 89.7 - 29.7s [5-7 Star]). Entering a Solar Form with >20 Solar Energy pauses personal Debuffs for X seconds (0.1 - 0.3s / 0.1 - 0.5s) per Solar Energy over 20.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Indestructible when struck and more in Solar Forms."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Other Half (Void) — Sentry: After a Special Attack 3, Sentry inflicts a Fear of the Void Passive. Fear of the Void combines a 60% Agility, 35% Fatigue, and 100% Petrify’s effects for 20 seconds. Unique Synergy: Does not stack with duplicate synergies. | Friends - Level 3 (Black Widow, Vision, Hawkeye, Captain America) — All Champions: +155 Critical Rating. | Rivals - Level 3 (Hulk) — All Champions: +115 Critical Damage Rating. || Incoming: Friends - Level 3 (Ægon) — Ægon: Well-Timed Blocks guarantee Ægon’s next hit will be a Critical Hit. Sentry: +100 Critical Rating and Critical Damage Rating for each Reality Warp. Unique Synergy: Does not stack with duplicate synergies. | Dark Avengers - Level 3 (Bullseye) — All Champions: +5% Perfect Block Chance. | Great Guys (Gladiator) — Synergy Champions: While far from the Opponent, gain an indefinite Unstoppable Buff. This Buff will not trigger while being struck by the Opponent, and is removed if either Champion re-enters striking distance. Unique Synergy: Does not stack with duplicate synergies. | One Way or Another (Invisible Woman) — Synergy Champions: Passive Fury, Prowess, Regeneration, Indestructible, and Limbo effects last 10% longer. Unique Synergy: Does not stack with duplicate synergies. | Darkness Inside You (Knull) — Knull: While the Opponent is suffering from 12+ Armor Breaks, Knull gains an indefinite Energize Buff, increasing Combat Power Rate by 15%. Solo Synergy. | Shared Knowledge – Robotics (Mister Fantastic) — Tech and Science Champions: Tech and Science Champion’s Debuffs also apply an indefinite Power Sting, dealing Direct Damage equal to 60% of their Attack Rating when the Opponent activates a Special Attack. The Power Sting stacks up to 3 times. Unique Synergy: Does not stack with duplicate synergies. | Persistent Force (The Champion) — The Champion: When The Champion has 3 or more Persistent Charges, he starts the fight with an Indestructible Buff, ignoring all incoming damage for 8 seconds. Sentry: 3% increased Personal Debuff duration for each Reality Warp. Unique Synergy: Does not stack with duplicate synergies. | Engulfed by the Void (Void) — Void: When activating his Special 3, The Void gains a Reality Warp charge for 30 seconds, increasing the duration of any Fury effects activated afterward by 20 seconds. Unique Synergy: Does not stack with duplicate synergies. | …Time We Changed Too (Vulture) — Vulture: +5% Attack Rating & Immunity to Poison effects. Other Synergy Champions: +5% Attack Rating & +15% Buff Duration. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Sentry"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Sentry",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity; only SP3 Regenerates.",
+  "rotations": {
+    "short": "Inflict Debuffs and use SP2 for Fury.",
+    "long": "Turn Buffs into Passives, climb the Solar Forms and use SP3 to Regenerate."
+  },
+  "defenseTips": "Purify his Debuffs and use Energy Resistance.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-sentry/"
 }

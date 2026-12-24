@@ -20,7 +20,15 @@
   "bestRelic": "Morbius Relic",
   "synergyBonuses": "The Victorious Four – Reed (Human Torch (Victorious), Invisible Woman (Victorious), Thing (Victorious)) — Mister Fantastic (Victorious): with all three present, Intercepting inflicts Halt, Misstep (cannot Evade) and Tracking Debuffs for 10s. Unique Synergy. | Flexible Feats – Johnny (Human Torch (Victorious)) — Human Torch (Victorious): Mister Fantastic (Victorious)'s Victory Charges also make Human Torch's personal Furies 10% stronger (only the highest rarity Mister Fantastic (Victorious) counts). Unique Synergy. | Flexible Feats – Sue (Invisible Woman (Victorious)) — Invisible Woman (Victorious): Mister Fantastic (Victorious)'s Victory Charges also make Invisible Woman's personal Furies 10% stronger (only the highest rarity Mister Fantastic (Victorious) counts). Unique Synergy. | Flexible Feats – Ben (Thing (Victorious)) — Thing (Victorious): Mister Fantastic (Victorious)'s Victory Charges also make Thing's personal Furies 10% stronger (only the highest rarity Mister Fantastic (Victorious) counts). Unique Synergy. | Champion of Latveria (Doctor Doom) — Mister Fantastic (Victorious): a personal Shock has a 50% chance to inflict an extra 40% Shock Debuff for 2s. Unique Synergy. | Great Minds Think Alike (Mister Fantastic, The Maker) — All Champions: Heavy Attack hits gain +20% Attack Rating.",
   "awakening": {
-    "summary": "Together, Victorious: at the start of each fight, inflict a 40% Suppression Debuff per #Victorious Four Champion on the team (max 4), each lasting 4s and expiring one at a time. Gain +195.65 Energy and Physical Resistance for each Debuff on the Opponent, up to 10."
+    "summary": "Together, Victorious: at the start of each fight, inflict a 40% Suppression Debuff per #Victorious Four Champion on the team (max 4), each lasting 4s and expiring one at a time. Gain +195.65 Energy and Physical Resistance for each Debuff on the Opponent, up to 10.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Suppression per Victorious Four teammate and Resistances per Debuff on the Opponent."
   },
-  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-the-victorious-four/"
+  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-the-victorious-four/",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity and no healing.",
+  "rotations": {
+    "short": "Shock with Mediums, then charge a Heavy to Stun.",
+    "long": "Alternate Mediums and Heavies, and use Specials during the Provoke for Furious Victory."
+  }
 }

@@ -15,8 +15,17 @@
     "Cast a Spell on You — Final hit of Special Attacks Nullifies up to 2 Buffs on the Opponent."
   ],
   "awakening": {
-    "summary": "Symbiosis — Shortens Symbioid Mutation Passive duration by 1–2.15s and increases Symbiosis Passive potency by 5%–15.35%."
+    "summary": "Symbiosis — Shortens Symbioid Mutation Passive duration by 1–2.15s and increases Symbiosis Passive potency by 5%–15.35%.",
+    "needed": "Nice to Have",
+    "sigLevel": "Stronger Symbiosis."
   },
   "notableSynergies": [],
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Symbioid_(Mystic)"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Symbioid_(Mystic)",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No listed Bleed or Poison immunity and no healing.",
+  "rotations": {
+    "short": "Use a Special to Nullify Buffs.",
+    "long": "Keep Nullifying with Specials as Buffs appear."
+  },
+  "defenseTips": "Use Energy damage and do not rely on Buffs."
 }

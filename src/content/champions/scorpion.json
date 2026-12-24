@@ -8,7 +8,9 @@
     "#Offensive: Burst",
     "#Size: M"
   ],
-  "immunities": ["Immune to the two Damage over Time effects he did not pick in the Pre-Fight (Shock and Rupture by default)"],
+  "immunities": [
+    "Immune to the two Damage over Time effects he did not pick in the Pre-Fight (Shock and Rupture by default)"
+  ],
   "utility": [
     "Sting Debuffs (max 30 stacks) on Medium Attacks: Poison by default, or Shock or Rupture chosen Pre-Fight",
     "If the opponent triggers a Special while stung, he inflicts a burst of damage per Sting stack",
@@ -19,7 +21,9 @@
     "Special 3: 3 second Stun, 10 Torments, and Fury from Heavy charges"
   ],
   "awakening": {
-    "summary": "Cybernetically Enhanced Armor: he can block Unblockable Specials while the opponent is Taunted (not against Skill), and heals against a Petrified opponent who tries to Heal."
+    "summary": "Cybernetically Enhanced Armor: he can block Unblockable Specials while the opponent is Taunted (not against Skill), and heals against a Petrified opponent who tries to Heal.",
+    "needed": "Nice to Have",
+    "sigLevel": "Lets him block Unblockables under Taunt and heal against Petrify."
   },
   "rotations": {
     "short": "Stack Sting Debuffs with Medium Attacks, then throw Special 2 for bursts of Sting damage per stack and a Petrify.",
@@ -28,5 +32,8 @@
   "defenseTips": "His Stings are Debuffs, so Purify effects reduce him. As a defender he gains Scorpion-Sense every 15 seconds unless you reach a target Combo count.",
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Get Over Here (Iceman) — Scorpion: Final hit of Special Attack 2 inflicts a Stun Debuff on the Opponent, Stunning them for 3 seconds. Iceman: +1124 Critical Rating while the Opponent is suffering from a Coldsnap effect. Unique Synergy: Does not stack with duplicate synergies. | Enemy of Alchemax (Spider-Man 2099) — Scorpion: If Scorpion-Sense is active and Scorpion is Stunned, Scorpion’s Evade Ability Accuracy is increased to 100%. Spider-Man 2099: When Striking the Opponent's Block, each Wither Debuff on the Opponent has a 50% chance to inflict an additional Rupture. Unique Synergy: Does not stack with duplicate synergies. | Problems With Cartoons (Spider-Ham) — Scorpion: 25% chance to inflict Sting Debuffs on light attacks. Spider-Ham: When triggering Porker Poppers, 30% chance to inflict a Concussion Debuff, reducing Ability Accuracy by 40% for 10 second(s). Unique Synergy: Does not stack with duplicate synergies. | JJJ Demanded It (Spider-Man (Stealth Suit), Spider-Man (Stark Enhanced)) — Scorpion: +15% Perfect Block Chance while Scorpion-Sense is active. Spider-Man (Stealth Suit): Dashing back causes Spider-Man’s Web Cartridge Debuffs to be paused for 3.5 seconds. Spider-Man (Stark Enhanced): Refreshing a Taunt by Dodging Back and Idling for 1 second also inflicts a Cowardice Debuff on the Opponent reducing Special Attack Damage by 25% for 10 seconds. Unique Synergy: Does not stack with duplicate synergies. | Dressed For A Funeral (Venom, Agent Venom) — Scorpion: Gain a Fury Passive for each Sting Debuff on the Opponent, increasing Attack Rating by 10%. Venom: Gain 25 Power per Unique Buff over 5 seconds whenever Venom gains a Genetic Memory Buff. Agent Venom: When inflicting the Opponent with Bleed, also inflict an Incinerate Debuff, reducing Block Proficiency by 50% and dealing 220% of Attack in Energy Damage over 4 second(s). Unique Synergy: Does not stack with duplicate synergies. | Enemies - Level 3 (Spider-Man (Classic), Spider-Man (Symbiote), Spider-Man (Miles Morales), Spider-Gwen) — All Champions: +155 Critical Rating. | Teammates - Level 3 (Doctor Octopus, Green Goblin, Vulture, Kraven, Mysterio) — All Champions: +5% Perfect Block Chance. || Incoming: The Enemy of My Frenemy (Black Cat) — All Champions: +155 Critical Rating. | Sinister Manipulator (Kindred) — Synergy Champions: +15% Attack Rating against #Spider-Verse Heroes. Unique Synergy: Does not stack with duplicate synergies. | Sinister Substitutes (Sandman) — Synergy Champions: When fighting #Heroes, Combat Power Rate is increased by 10%. Unique Synergy: Does not stack with duplicate synergies. | Insidious (Shocker) — Synergy Champions: +250 Critical Resistance, doubled when fighting #Spider-Verse Heroes. Unique Synergy: Does not stack with duplicate synergies. | I Hired You (Spider-Slayer (J. Jonah Jameson)) — Spider-Slayer (J. Jonah Jameson): Completing a Headline grants a 4% missing Health Self-Repair Buff for 5 seconds. Scorpion: After a fight begins, receive a basic Headline prompt to complete within 7 seconds. Completing it pays out a Power Gain Passive, granting 25% of a Bar of Power over 8 seconds. Receive a new Headline 20 seconds after one ends. Unique Synergy: Does not stack with duplicate synergies. | Dressed For A Funeral (Toad) — Toad: 30% chance to inflict a non-stacking Disorient Debuff reducing Defensive Ability Accuracy and Block Proficiency by 50% for 8 seconds when a Poison expires. Scorpion: On a Heavy Attack inflict a Slow Debuff lasting for 10 second(s). Opponents with Natural Class Advantage cannot be slowed. When the Opponent fails to Evade, Scorpion inflicts a burst of Sting Debuff Damage. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Scorpion"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Scorpion",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Choosing Poison in the pre-fight makes him Poison immune, so Liquid Courage is free.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-scorpion/"
 }

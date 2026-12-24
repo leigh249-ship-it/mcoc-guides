@@ -17,7 +17,9 @@
     "Special 3 (Total Focus) permanently grants +X Critical Damage Rating (2★ 147.83 / 3★ 160.87 / 4★ 173.91 / 5★ 182.61 / 6★ 195.65 / 7★ 239.13) for the rest of the fight and grants 4 Chi Charges."
   ],
   "awakening": {
-    "summary": "Master of Kung Fu makes Critical Hits deal a percentage of hit damage (by tier, before Block Proficiency, Armor, and Resistances) as a burst of Physical Damage, and allows Shang-Chi to land Critical Hits and trigger on-Crit personal abilities through Block."
+    "summary": "Master of Kung Fu makes Critical Hits deal a percentage of hit damage (by tier, before Block Proficiency, Armor, and Resistances) as a burst of Physical Damage, and allows Shang-Chi to land Critical Hits and trigger on-Crit personal abilities through Block.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Physical bursts on Critical Hits."
   },
   "rotations": {
     "short": "Perform Wushu Strikes in intentional order to build Chi Charges and utility (ending combos in a Light attack to avoid spending a Strike), use Heavy Attack to reset Wushu Strikes and gain Precision Buffs, then cash out Chi Charges with Special 2.",
@@ -26,5 +28,8 @@
   "defenseTips": "Shang-Chi gains utility through Wushu Strikes even into Block, and when awakened can Crit through Block for burst Physical Damage. Per the wiki Weaknesses section, nodes or champions that punish Critical Hits or Guaranteed Critical Hits, or that have Critical Resistance, counter him effectively.",
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Shadowland (Mister Negative) — Shang-Chi: Dodging an attack with Perfect Timing inflicts a Falter Passive, causing 100% of the Opponent’s attacks to Miss for 2 second(s). Contact Attacks bypass this Falter and remove the effect. Mister Negative: Degeneration Debuffs triggered in Special Attack 2 have a 10% chance to inflict an additional copy of themselves. Unique Synergy: Does not stack with duplicate synergies. | Master Martial Artists (Iron Fist, Iron Fist (Immortal)) — Shang-Chi: Start the fight with 4 Chi Charge(s). Iron Fist: Each hit in all Special Attacks are Guaranteed Critical Hits and gain a flat +35% personal Armor Break Ability Accuracy. Unique Synergy: Does not stack with duplicate synergies. | The Way of the Spider (Spider-Man (Classic)) — Shang-Chi: Critical Hits bypass +20% of Armor and Resistances. Spider-Man (Classic): Spider-Man can use Perfect-Timing while performing a Well-timed Block or Dodging an Attack to inflict a Physical Vulnerability Debuff reducing the Opponent's Physical Resistance by 1400 for 30 seconds. Max: 3 stack(s). Unique Synergy: Does not stack with duplicate synergies. | Eyes of the Dragon (Captain America, Black Widow, Beast, Ant-Man) — Synergy Champions: Landing a Critical Hit grants an additional +2% Critical Damage Rating. Max 100 hits. Unique Synergy: Does not stack with duplicate synergies. | Heroes for Hire - Level 3 (Luke Cage, She-Hulk) — All Champions: +85 Block Proficiency & Physical Resistance. | Enemies - Level 3 (Elektra) — All Champions: +155 Critical Rating. || Incoming: Agents of Atlas (Silk) — Synergy Champions: +10 Critical Rating for each hit in the Combo Meter. Max hits: 100. Unique Synergy: Does not stack with duplicate synergies. | Responsible Adults (Wong) — Wong: Special Attack 1 grants an additional 10 Eldritch Energy. Shang-Chi: Special Attack 3 Readies all Unreadied Wushu Strikes and triggers Guaranteed Crits for 8 second(s). Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Shang-Chi"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Shang-Chi",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity and no healing.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-shang-chi/"
 }

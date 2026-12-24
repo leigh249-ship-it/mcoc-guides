@@ -15,9 +15,19 @@
     "Comedy of Errors: Stuns Opponent for 3.5 seconds; with Pure of Heart active, gains up to +X Attack Rating (2★ 173 / 3★ 458 / 4★ 1148 / 5★ 2301 / 6★ 3927 / 7★ 9973) based on Good Karma."
   ],
   "awakening": {
-    "summary": "Fortune Favors the Lucky (Passive): 18–60% (14.4–48% on 2–4★) chance to Nullify any Buff and replace it with Bad Karma; Nullifying a True Strike, Unstoppable, or Unblockable Buff grants Longshot a matching Buff for 2–7s (2–5.6s on 2–4★)."
+    "summary": "Fortune Favors the Lucky (Passive): 18–60% (14.4–48% on 2–4★) chance to Nullify any Buff and replace it with Bad Karma; Nullifying a True Strike, Unstoppable, or Unblockable Buff grants Longshot a matching Buff for 2–7s (2–5.6s on 2–4★).",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds a Nullify that replaces Buffs with Bad Karma."
   },
   "notableSynergies": [],
   "synergyBonuses": "Civil War Stories (Captain America (Infinity War), Captain America: Longshot starts with 5 Good Karma vs Villains; Cap IW starts with 1 Kinetic Potential vs Avengers/New Avengers; Cap -110% Ability Power Rate vs Fatigued); Mojoverse (Mojo: Mojo 50% chance not to lose Followers on failed Prompt; Longshot SP1 deals Degen vs Bleed-immune); Heartthrob (Rogue: Longshot SP2 42% chance for extra Incinerate per Bad Karma removed; Rogue deals 20% Degen per stolen Buff; Female Champions +200 Crit Rating & +12% AA); Probably OP (Domino: Longshot Pure of Heart +4s; Domino +10% Power bar if Opponent unstruck during Stun). Incoming: America Chavez, Arcade, Black Cat, Captain Britain, Dazzler, Jubilee, Kushala, Mojo, Spider-Man 2099, Spiral, Yelena Belova.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Longshot"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Longshot",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity and no healing.",
+  "rotations": {
+    "short": "Use SP2 to Incinerate and keep Fate Seal up.",
+    "long": "Keep Fate Seal up all fight and use SP3 with high Good Karma."
+  },
+  "defenseTips": "Use Incinerate immunity or Purify to drop his Fate Seal.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-longshot/"
 }

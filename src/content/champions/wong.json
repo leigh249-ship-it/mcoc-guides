@@ -24,9 +24,19 @@
     "Special 3 (Dimensional Portal World Tour): Final hit applies Fate Seal Debuff for 3s (+1s per active Spell). Refreshes all active Spells (or casts one of each Spell if none active)."
   ],
   "awakening": {
-    "summary": "Mastery of the Mystic Arts - Always Active: Pre-Fight Mandala selection starts fight with enhanced 14-26s Spell (immune to Wither). Instantly Nullifies Indestructible and Immortality Buffs on non-Science opponents, dealing burst of X Energy Damage (38.6 / 102.4 / 256.6 / 514.4 / 877.6 / 2229.2)."
+    "summary": "Mastery of the Mystic Arts - Always Active: Pre-Fight Mandala selection starts fight with enhanced 14-26s Spell (immune to Wither). Instantly Nullifies Indestructible and Immortality Buffs on non-Science opponents, dealing burst of X Energy Damage (38.6 / 102.4 / 256.6 / 514.4 / 877.6 / 2229.2).",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds a starting Spell and Nullifies Indestructible and Immortality."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: 177A Bleecker Street (Doctor Strange) — Wong: Maximum Eldritch Energy increased to 125. Doctor Strange: Personal Fate Seals gain 50% increased duration. Unique Synergy: Does not stack with duplicate synergies. | Next In Line (Doctor Voodoo, Magik, Wiccan) — Wong: Spell durations are increased by 20%. Doctor Voodoo: Power Gain Buffs and Power Drain Debuffs gain 25% increased duration. Magik: If the Opponent has 1 or more Buffs active, Special Attack 1 is Passively Unblockable. Wiccan: Spell Pause duration is increased by +2 seconds. Unique Synergy: Does not stack with duplicate synergies. | That hurt, Emil (Abomination) — Wong: Gain 2 Eldritch Energy when hitting or struck by a Light or Medium Attack. Abomination: Landing a Heavy Attack will pause Fury Buffs for 6 second(s). Unique Synergy: Does not stack with duplicate synergies. | Responsible Adults (Shang-Chi) — Wong: Special Attack 1 grants an additional 10 Eldritch Energy. Shang-Chi: Special Attack 3 Readies all Unreadied Wushu Strikes and triggers Guaranteed Crits for 8 second(s). Unique Synergy: Does not stack with duplicate synergies. | When’s the Wedding? (Iron Man (Infinity War)) — Wong: While Virtue of Valtorr is active, apply Incinerates instead of Energy Damage, for 4 second(s). Max Stacks: 5. Iron Man (Infinity War): Plasma Passives are paused during Iron Man’s Special Attacks. Unique Synergy: Does not stack with duplicate synergies. || Incoming: Shadows on the Road Ahead (Kushala) — Synergy Champions: Activating a Special Attack 3 grants a non-stacking 10% Amplify Passive for 15 seconds. Unique Synergy: Does not stack with duplicate synergies. | Too Many Sorcerers… (Mordo) — Mordo: While fighting Mystic Champions, Mordo is Immune to Nullify and Fate Seal. Synergy Champions: +6% Attack Rating. Unique Synergy: Does not stack with duplicate synergies. | Mustache Panache (Spider-Slayer (J. Jonah Jameson)) — Synergy Champions: Intercepting the Opponent grants a non-stacking +15% Confidence Passive for 10 seconds. Unique Synergy: Does not stack with duplicate synergies. | Now You’re Punching with Portals (Spot) — Spot: Portal Blocks that block Basic Attacks grant Spot a non-stacking Fury Buff increasing Attack Rating by 20% for 6 seconds. Wong: Gain +20% Offensive Combat Power Rate while Wong has 3 active Spells or fewer. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Wong"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Wong",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity; his Regeneration only comes from Energy Damage.",
+  "rotations": {
+    "short": "Use SP1 to cast a Spell.",
+    "long": "Stack 3 Spells, then use SP2 or SP3."
+  },
+  "defenseTips": "Use Wither and punish his frequent Specials.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-wong/"
 }

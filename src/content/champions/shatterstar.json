@@ -22,10 +22,18 @@
     "Special 3 (Primetime Television): once per fight, gain 2 indefinite 10% Uncanny Passives."
   ],
   "awakening": {
-    "summary": "Mojoworld Gladiator: overstacked Daunted becomes a bonus 5.02–15.04% Daunted Passive for 10s (max 4). Also unlocks Cross-Fight Sponsorship on the Pre-Fight screen, once per Quest: the next Mutant or Mystic Champion to take it gets 80% reduced potency on Bleeds from Quest Nodes for 4 fights."
+    "summary": "Mojoworld Gladiator: overstacked Daunted becomes a bonus 5.02–15.04% Daunted Passive for 10s (max 4). Also unlocks Cross-Fight Sponsorship on the Pre-Fight screen, once per Quest: the next Mutant or Mystic Champion to take it gets 80% reduced potency on Bleeds from Quest Nodes for 4 fights.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds bonus Daunted and Cross-Fight Sponsorship."
   },
   "defenseTips": "Punished Heavy Attacks and Combo Meter milestones put Daunted on you, so be careful when to commit a Heavy. Don't rely on Bleed.",
   "bestRelic": "Mister Sinister battlecast or Magneto statcast",
   "synergyBonuses": "Sky-High Ratings (Spiral, Mojo) — Shatterstar: +10% Daunted potency. Spiral: Dancing Blades reduce the Opponent's Ability Power Rate by 20%. Mojo: the Opponent gains a Hater Buff for 8s at the start of each fight. Requires 6★ or higher. Unique Synergy. | Parents of Gaveedra (Longshot, Dazzler) — Shatterstar: the Uncanny from 6+ Daunted is 25% stronger. Longshot: his Incinerates can't be Purified by non-Science Champions. Dazzler: starts each fight with High Tempo for 12s, and using a Special with it grants 10 Tempo. Requires 5★ or higher. Unique Synergy. | Son of Gaveedra (Longshot) — Synergy Champions: +5% Attack Rating. Requires 3★ or higher. Unique Synergy. | Hell on Earth (Mephisto) — Shatterstar: twice per fight, an expiring Daunted is replaced. Mephisto: knocking out #Heroes and #Mercenaries grants +1 Soul Charge. Requires 3★ or higher. Unique Synergy. | Teammates (Deadpool, Cable, Domino, Captain Britain) — All Champions: +5% Perfect Block Chance. Unique Synergy. | Friends (Colossus, Negasonic Teenage Warhead) — All Champions: +130 Armor Rating. Unique Synergy.",
-  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-shatterstar/"
+  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-shatterstar/",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Takes no Bleed damage from Debuffs, so Double Edge is free.",
+  "rotations": {
+    "short": "Hold Block to Glance and punish Heavy Attacks for Daunted.",
+    "long": "With 6 or more Daunted, get to 2 bars for Uncanny, use SP3 early and keep using Specials."
+  }
 }

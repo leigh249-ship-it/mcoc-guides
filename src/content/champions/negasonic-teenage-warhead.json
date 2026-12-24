@@ -19,9 +19,19 @@
     "Special 3 (Fiery Thunderous Warhead): Inflicts 1 Stun, Incinerate Vulnerability (24s), and 3 Incinerates, all at +50% duration."
   ],
   "awakening": {
-    "summary": "Offensive Predetermination (Always Active) - As Attacker, Evade Counter-Attack inflicts X Incinerates (40-100% scaling shown); personal Incinerates paused during Specials; Striker Hits and Counter-Attacks pause Incinerate and Incinerate Vulnerability like Light Attacks."
+    "summary": "Offensive Predetermination (Always Active) - As Attacker, Evade Counter-Attack inflicts X Incinerates (40-100% scaling shown); personal Incinerates paused during Specials; Striker Hits and Counter-Attacks pause Incinerate and Incinerate Vulnerability like Light Attacks.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Incinerates on her Evade counter."
   },
   "notableSynergies": [],
   "synergyBonuses": "Acquaintances. WHAT?! DEADPOOL & NTW ARE BFFS FOREVER! (Deadpool: +130 Armor Rating); Teammates (Domino, Hit-Monkey, Masacre, Colossus: +5% Perfect Block Chance); Pride (America Chavez, Chee'ilth, Hulkling, Wiccan: +90 Armor, Block Proficiency, Energy Resistance, Physical Resistance); Idol (Emma Frost: +4% Health & Attack Rating); One Was Already Too Many (Deadpool, Goldpool, Platinumpool, Deadpool (X-Force): NTW inflicts 60% potency Rupture Passives vs Incinerate-Immune Opponents; Deadpools +10% Regen & Bleed/Shbleed potency); Revivified Support Group (Doctor Strange, Human Torch, Moon Knight, Phoenix: NTW 100% Precognition Evade below 5% Health; Synergy Champions +10% Health). || Incoming: Back from the Dead (Count Nefaria) — Synergy Champions: When starting a fight at 20% or 40% Health, gain a Regeneration Buff restoring 12.5% of missing Health over 6 seconds. Unique Synergy: Does not stack with duplicate synergies. | Friends - Level 3 (Deadpool (X-Force)) — All Champions: +130 Armor Rating. | Cannon Event (Spider-Man (Pavitr Prabhakar)) — Synergy Champions: Start each fight with a Glass Cannons Anonymous Buff, granting +3000 Armor and +650 Critical Resistance for 2 seconds. This Buff is paused until struck. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Negasonic_Teenage_Warhead"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Negasonic_Teenage_Warhead",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity and no healing.",
+  "rotations": {
+    "short": "Charge a Heavy to Evade, then stack Incinerates with Mediums.",
+    "long": "Build up to 40 Incinerates, refresh them with SP1 and add more with SP2."
+  },
+  "defenseTips": "Use Incinerate immunity or Energy Resistance.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-negasonic-teenage-warhead/"
 }

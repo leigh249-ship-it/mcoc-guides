@@ -15,8 +15,17 @@
     "Uprising Blade — Shares the Special Attacks effect listed for SP1."
   ],
   "awakening": {
-    "summary": "Symbiosis (Passive) — Shortens Symbioid Mutation Passive duration by 1–2.15s and increases Symbiosis Passive potency by 5%–15.35%."
+    "summary": "Symbiosis (Passive) — Shortens Symbioid Mutation Passive duration by 1–2.15s and increases Symbiosis Passive potency by 5%–15.35%.",
+    "needed": "Nice to Have",
+    "sigLevel": "Stronger Symbiosis."
   },
   "notableSynergies": [],
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Symbioid_(Cosmic)"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Symbioid_(Cosmic)",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No listed Bleed or Poison immunity and no healing.",
+  "rotations": {
+    "short": "Use Special Attacks for a chance at Fury.",
+    "long": "Let Symbiosis add Physical Resistance and keep using Specials."
+  },
+  "defenseTips": "Use Energy damage against its Physical Resistance."
 }

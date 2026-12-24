@@ -21,7 +21,9 @@
     "Special 3: Incinerate for 30 seconds, then Phasing"
   ],
   "awakening": {
-    "summary": "Black Vortex Empowerment: while Phased she takes no damage, and her Incinerates can retrigger themselves once."
+    "summary": "Black Vortex Empowerment: while Phased she takes no damage, and her Incinerates can retrigger themselves once.",
+    "needed": "Nice to Have",
+    "sigLevel": "No damage while Phased, and Incinerates can retrigger."
   },
   "rotations": {
     "short": "Build Prowess with Critical Hits and Stuns, then stay Phased as much as you can; the wiki suggests Parry, dash back, then dash forward.",
@@ -30,5 +32,8 @@
   "defenseTips": "Incinerate-Immune opponents are bad for her. Cowardice removes all her Prowess. She is strong against Special Attacks that are hard to dodge, because Phasing avoids their hits.",
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Shadowy History (Wolverine) — Kitty Pryde: When Phase expires, there is a 30% chance to consume no Prowess. Wolverine: Landing a Heavy Attack converts all Regeneration Buffs into Fury Buffs, each increasing Attack Rating by 10% for 12 seconds. Max stacks 4. Unique Synergy: Does not stack with duplicate synergies. | Just A Phase (Ghost) — Kitty Pryde: Each Miss that occurs during Phase grants +2 additional Prowess, these can stack above the normal limit. Ghost: Entering Phase during the Opponent’s Special Attack grants a Fury Buff, increasing Attack Rating by 10% for 6 seconds. Unique Synergy: Does not stack with duplicate synergies. | Through Thick And Thin (Emma Frost) — Kitty Pryde: Become Immune to reverse controls, and each time this immunity is triggered gain +1 personal Prowess. Cooldown 0.8 seconds. Emma Frost: +20% Attack Rating in diamond form and +20% Combat Power Rate in telepathic form. Unique Synergy: Does not stack with duplicate synergies. | Vicious Kitty (Tigra) — Kitty Pryde: While 10+ Prowess are active, become Passively Unblockable while Phased. Tigra: Neutralize effects last +35% longer. Unique Synergy: Does not stack with duplicate synergies. | Worth A Shot (Magneto) — Kitty Pryde: When Phasing gain +1 Fury Buff for each Debuff on Kitty, each increasing Attack Rating by 7% for 5 seconds Max 5. Magneto: The first hit of every Special Attack inflicts a Weakness Debuff, reducing Attack Rating by 30% for 6 seconds. Unique Synergy: Does not stack with duplicate synergies. | Fire and Dragons (Dragon Man, Sauron) — Kitty Pryde: Increase the duration of Incinerate Debuffs by +10% and Passive Incinerates by +15%. Dragon Man: If no Power Charges are active, Special Attack 2 inflicts up to 3 additional Incinerate Debuffs. Sauron: When Sauron activates a Special Attack with Max Health, inflict 3 Incinerate Passives, dealing 100% Attack Rating as Energy Damage over 6 second(s). Max 6 stack(s). Unique Synergy: Does not stack with duplicate synergies. | Friends - Level 3 (Professor X, Nightcrawler, Storm, Cyclops (New Xavier School)) — All Champions: +130 Armor Rating. | Romance - Level 3 (Colossus, Star-Lord) — All Champions: +5% Combat Power Rate. || Incoming: Your Favorite Mutant’s Favorite Mutant (Dazzler) — Dazzler: Gain Incinerate Immunity thanks to Lockheed’s assistance. Kitty Pryde: The first hit of Special Attack 1 inflicts a 30% Incinerate Vulnerability Passive for 10 seconds. Unique Synergy: Does not stack with duplicate synergies. | Terminated (Nimrod) — Nimrod: Unblockable Special Attacks create 1 Armor Up per defeated Mutant in a Quest. Up to 5. Kitty Pryde: Heavy Attacks are guaranteed critical hits. Cooldown 8 seconds. Unique Synergy: Does not stack with duplicate synergies. | Romance - Level 3 (Spider-Man (Classic)) — All Champions: +5% Combat Power Rate. | Friends - Level 3 (Storm) — All Champions: +130 Armor Rating.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Kitty_Pryde"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Kitty_Pryde",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Awakened, she takes no damage while Phased, which also covers Recoil.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-kitty-pryde/"
 }

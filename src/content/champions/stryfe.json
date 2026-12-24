@@ -24,9 +24,19 @@
     "Special 3 (Your Mind, My Playground): Converts all Telepathic Charges into Persistent Telepathic Charges; if enemy is Shocked, inflicts 30s Passive Concussion (-30% Ability Accuracy)."
   ],
   "awakening": {
-    "summary": "Substantial Psionic Power (Passive): 31.67%-70% chance to gain +1 extra Telepathic Charge when gaining charges from other sources; 6.94%-20.01% chance on Glancing a Basic Attack to activate SP1 Invisibility for 3s."
+    "summary": "Substantial Psionic Power (Passive): 31.67%-70% chance to gain +1 extra Telepathic Charge when gaining charges from other sources; 6.94%-20.01% chance on Glancing a Basic Attack to activate SP1 Invisibility for 3s.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Charges and Invisibility on Glances."
   },
   "notableSynergies": [],
   "synergyBonuses": "Miss Me? (Ebony Maw: Stryfe inflicts 3s 100% Passive Falter once per fight after being struck by Basic; Ebony Maw +15% Attack vs Falter); Bull Targets (Guillotine, Thor, The Hood: Stryfe starts Invisible; The Hood +50% Attack while Invisible; Guillotine Souls +30% duration & paused during Specials; Thor Specials grant +3 +10% Fury Buffs 6s); Cloned at Birth (Cable: Stryfe starts with +5 Telepathic Charges; Cable Specials grant 50% less Power vs Degen); Big Bad Dad (Apocalypse: Stryfe SP2 final hit pauses Shock 4s & Horseman Unblockable at 20 Charges; Apocalypse SP1/SP2 +25% burst potency up to +300%); Enemies (Havok, Mister Sinister, Beast: +155 Crit Rating); Family? (Phoenix, Cyclops (New Xavier School), Cyclops (Blue Team), Cable: +6% Health). Incoming: Close Enough (Onslaught), Re: The Apocalypse (Spiral).",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Stryfe"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Stryfe",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No listed Bleed or Poison immunity and no healing.",
+  "rotations": {
+    "short": "Build Telepathic Charges with Heavies, then use SP2.",
+    "long": "Keep Charges high, go Invisible with SP1 and follow with a Heavy burst."
+  },
+  "defenseTips": "Do not lean on Unstoppable, and avoid Missing, which feeds his Charges.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-stryfe/"
 }

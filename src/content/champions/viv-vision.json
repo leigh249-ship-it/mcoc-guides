@@ -20,9 +20,19 @@
     "Special 3 (Awakened Awareness): Indefinite non-stacking Fury Buff (+609.25 / 1039.5 / 2639.75 Attack Rating; unaffected by Ability Accuracy), granting +75% Ability Accuracy and Reversed Controls Immunity while active."
   ],
   "awakening": {
-    "summary": "Proteinoid Android (Passive) - Above 5 Solar Energy, +5-10% flat Power gained on consumption; 5-hit Combo inflicts dormant Energy Vulnerability (max 5); SP1 hits convert them into 17s Energy Vulnerability Passives (233.34-525 / 250.01-562.5 / 305.56-687.5)."
+    "summary": "Proteinoid Android (Passive) - Above 5 Solar Energy, +5-10% flat Power gained on consumption; 5-hit Combo inflicts dormant Energy Vulnerability (max 5); SP1 hits convert them into 17s Energy Vulnerability Passives (233.34-525 / 250.01-562.5 / 305.56-687.5).",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Power and Energy Vulnerability from Solar Energy."
   },
   "notableSynergies": [],
   "synergyBonuses": "evenanandro1dcancry (Viv Vision: once per Quest activates 1 of 3 Pre-Fights for other #Heroes except vs Cosmic — Threat Assessment -25% Ability Accuracy reduction, Countermeasures -25% non-Stun Non-Damaging Debuff duration, Interference -40% Power Drain/Burn potency); I Will Save Her (Vision, Vision (Age of Ultron): Viv starts next fight with 20s 10% Max Health Self-Repair Buff after sitting out a fight; Visions +0.5% Attack per % of Viv's missing Health); Go For Champions! (Ms. Marvel (Kamala Khan), Cyclops (Blue Team), Gwenpool, Spider-Man (Miles Morales): +5% Attack per unique Synergy Champion; Viv gains +1 Pre-Fight use after winning a fight); VVVVVV (Valkyrie, Venom, Vision (Aarkus), Void, Vulture: personal Buffs & Debuffs +10% potency); Hologramastery (Mysterio: Viv 5% Evade Basics +2% per Solar Energy; Mysterio Illusion Gas Power Drain +66% & Miss +40%). || Incoming: Sick Kicks (Cassie Lang) — Synergy Champions: All attacks involving shoes have their Attack Rating increased by 5%. | The Illusionists (Dani Moonstar) — Synergy Champions: Dodging an attack with the Dexterity Mastery grants a non-stacking 20% Physical Resistance Passive for 10 seconds. Unique Synergy: Does not stack with duplicate synergies. | Friends - Level 3 (Falcon (Joaquín Torres)) — All Champions: +130 Armor Rating. | Real Girl (High Evolutionary) — High Evolutionary: +288 Critical Rating and +53 Critical Damage Rating. Viv Vision: +1733 Block Proficiency. Unique Synergy: Does not stack with duplicate synergies. | Champions (Ironheart) — Ironheart, Viv Vision: Reduce the duration of Armor Up cooldowns by 2 seconds. Unique Synergy: Does not stack with duplicate synergies. | Taking Up The Mantle (Patriot) — Patriot: On activation, Special Attack 1 generates 6 Combo. Viv Vision: Generate Solar Energy more quickly when striking with Light or Medium Attacks. Unique Synergy: Does not stack with duplicate synergies. | Deathless Counterparts - Level 2 (Vision (Deathless)) — All Champions: +6% Health.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Viv_Vision"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Viv_Vision",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Bleed and Poison immune, so Double Edge and Liquid Courage are free.",
+  "rotations": {
+    "short": "Use SP1 for Power control.",
+    "long": "Land 5-hit combos for Energy Vulnerability and use SP1 to convert it."
+  },
+  "defenseTips": "Use high Combat Power Rate or passive Power Gain.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-viv-vision/"
 }

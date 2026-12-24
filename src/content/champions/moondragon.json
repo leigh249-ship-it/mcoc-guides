@@ -26,9 +26,19 @@
     "Special 3 (The Dragon of the Moon's Flame): Inflicts 25s Incinerate Debuff (X Energy Damage: 381.8 / 1012 / 2536.9 / 5085.3 / 8677.9 / 22038.6), removing Perfect Block Chance and decreasing Block Proficiency by 50%. During Psionic Transcendence, inflicts Critical Incinerate Passive and pauses Psionic Transcendence while active."
   ],
   "awakening": {
-    "summary": "Disciple of the Shao-Lorn - While Psionic Transcendence is Active: Heavy Attacks gain X Critical Rating while under 1 Bar of Power (425-1699.74 [2-Star] to 687.5-4124.92 [7-Star]) and inflict indefinite Energy Vulnerability Debuff (or trigger Mind Blast when punishing a Special). Special Attacks are Passively Unblockable."
+    "summary": "Disciple of the Shao-Lorn - While Psionic Transcendence is Active: Heavy Attacks gain X Critical Rating while under 1 Bar of Power (425-1699.74 [2-Star] to 687.5-4124.92 [7-Star]) and inflict indefinite Energy Vulnerability Debuff (or trigger Mind Blast when punishing a Special). Special Attacks are Passively Unblockable.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Critical Rating and damaging effects from Heavies in Transcendence."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: In the Name of the Moon (Moon Knight, Dani Moonstar, Silk) — Moondragon: When Psionic Transcendence ends, gain 5 Psionic Charges. Moon Knight: While under 2 Bars of Power, Critical Hits grant 3.5% of Max Power. Dani Moonstar: Deal 20% of Base Attack as a burst of Energy Damage each time the Opponent Misses. Silk: Personal bursts of damage are multiplied by 20% of Silk’s Critical Damage Multiplier. Unique Synergy: Does not stack with duplicate synergies. | Psycho-Mantis (Mantis) — Moondragon: While Psionic Transcendence is not active, gain a +750 Energy Resistance Buff. Mantis: Start each fight with a dormant Physical Resistance Charge. When struck, the charge is removed and replaced with a 1400 Physical Resistance Buff for 6 seconds. Unique Synergy: Does not stack with duplicate synergies. | The Bald and the Beautiful (Gorr, Luke Cage, Kingpin, Vision (Aarkus)) — Synergy Champions: While attacking, gain a 950 Energy Resistance Passive. | Open Palm Technique (Iron Fist, Iron Fist (Immortal)) — Moondragon: Hitting the Opponent’s Block with Basic Attacks grants a non-stacking Fury Passive increasing Attack Rating by 20% for 4 seconds. Iron Fist, Iron Fist (Immortal): Critical Hits grant an indefinite Heavy Proficiency Passive increasing Attack Rating by +20% during Heavy Attacks. Max stacks: 3. These Passives are removed after landing a Heavy Attack. Unique Synergy: Does not stack with duplicate synergies. || Incoming: Galactic Breakout (Beta Ray Bill) — Beta Ray Bill: The final hit of a Special Attack Pulverizes 3 Armor Ups, each dealing 100% of Attack as Direct Damage. Moondragon: If Psionic Transcendence is not active, Mind Blasts trigger 2 times when punishing the Opponent’s Special Attacks. Unique Synergy: Does not stack with duplicate synergies. | Rivals - Level 3 (Mr. Knight) — All Champions: +115 Critical Damage Rating.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Moondragon"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Moondragon",
+  "suicideRating": "Neutral",
+  "suicideNotes": "Resists damaging effects, but only Reversed Controls immunity and no healing.",
+  "rotations": {
+    "short": "Intercept to start combos for Mind Blasts.",
+    "long": "Build 20 Psionic Charges, then stay in Transcendence and use SP2."
+  },
+  "defenseTips": "Use Incinerate and other Energy effects, and Power Sting.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-moondragon/"
 }

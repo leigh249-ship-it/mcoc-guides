@@ -24,9 +24,19 @@
     "Special 3 (Physical Disruption): Burns up to 200% of a Power Bar for proportionate Direct Damage; unconditionally gains 1 Phase Charge and 20s Heal Block Passive."
   ],
   "awakening": {
-    "summary": "Phase Shift - Always Active: While Opponent is Heal Blocked, gains +X Attack Rating (403.27 - 1005.99 [6-Star] / 1024.15 - 2554.86 [7-Star]). Every 4% Opponent Max Health prevented by Heal Block inflicts instant Degeneration Direct Damage (612.32 - 1408.06 [6-Star] / 1555.09 - 3575.96 [7-Star])."
+    "summary": "Phase Shift - Always Active: While Opponent is Heal Blocked, gains +X Attack Rating (403.27 - 1005.99 [6-Star] / 1024.15 - 2554.86 [7-Star]). Every 4% Opponent Max Health prevented by Heal Block inflicts instant Degeneration Direct Damage (612.32 - 1408.06 [6-Star] / 1555.09 - 3575.96 [7-Star]).",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Attack against Heal Blocked Opponents."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Artificial Souls (Vision) — Vision (Deathless): Gaining a Bar of Power grants a Precision Buff increasing Critical Rating by +275 for 8 seconds. Vision: Burning a Bar of Power grants a +40% Fury Buff for 8 seconds. Max stacks: 3. Unique Synergy: Does not stack with duplicate synergies. | Forerunner (She-Hulk (Deathless)) — Vision (Deathless): Start each fight with an indefinite Cruelty Passive increasing Critical Damage Rating by +125 for each #Deathless Champion on the team. She-Hulk (Deathless): Increase the Ability Accuracy of personal Trauma effects by +1% flat for each #Deathless Champion on the team. Unique Synergy: Does not stack with duplicate synergies. | Deathless Processor (Thanos (Deathless)) — Vision (Deathless): Upon triggering an Immunity, Burn 50% of a Bar of Power from the Opponent, dealing Direct Damage proportionate to the amount lost. If this reduces the Opponent’s Power below any full Bar, gain a Phase Charge. This ability has a 12 second cooldown. Thanos (Deathless): Gain Immunity to Power Burn and Power Drain effects. Unique Synergy: Does not stack with duplicate synergies. | Deathless Counterparts - Level 2 (Ultron (Classic), Ultron, Viv Vision, Scarlet Witch (Classic), Wiccan) — All Champions: +6% Health. || Incoming: Precursor (King Groot (Deathless)) — King Groot (Deathless): For each #Deathless Champion on the team, start each fight with 1 additional personal Fury Buff. During Malice cooldown, gain 1% flat chance to gain Fury Charges for each #Deathless Champion on the team. Vision (Deathless): Start each fight with an indefinite Fury Passive that increases by +6% potency for each #Deathless Champion on the team. Unique Synergy: Does not stack with duplicate synergies. | Twisted Insight (Thanos (Deathless)) — Vision (Deathless): Gain Immunity to Reverse Controls. Additionally, after the Opponent activates a Special Attack, Vision Power Burns 1 Bar of their Power. If this Burns at least 50% of a Bar of Power, gain 1 personal Phase Charge. Unique Synergy: Does not stack with duplicate synergies. | Umbral Vanguard (Thanos (Deathless)) — Synergy Champions: In the Necropolis, gain +50 Vengeance Charges. If all Champions are present:. Vision (Deathless): Personal Fury max stack increases by +6, and their pause is increased by +5 seconds. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Vision_(Deathless)"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Vision_(Deathless)",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Bleed and Poison immune, so Double Edge is free.",
+  "rotations": {
+    "short": "Drain a full bar with SP2, then Well-Timed Block to Phase.",
+    "long": "Bank Phase Charges, Phase for Fury and use SP3 when you need the Power Burn."
+  },
+  "defenseTips": "Use Power Burn or Power Lock immunity and keep him off his Specials.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-vision-deathless/"
 }

@@ -7,7 +7,9 @@
     "#Offensive: Raw Damage",
     "#Size: XL"
   ],
-  "immunities": ["Immune to all effects that modify Regeneration Rate, except Poison"],
+  "immunities": [
+    "Immune to all effects that modify Regeneration Rate, except Poison"
+  ],
   "utility": [
     "Base Regeneration Rate starts at 50%",
     "Rage: a Debuff with no effect of its own, gained from taking damage, Evades or Auto-Blocks, and by Purifying Debuffs (60% chance)",
@@ -19,7 +21,9 @@
     "Special 3: 4 Rage, refreshes Overpower, and a 3.5 second Stun"
   ],
   "awakening": {
-    "summary": "True Nature starts the fight with 2-4 Rages active, and when Overpower ends he has a chance to gain up to 5 more."
+    "summary": "True Nature starts the fight with 2-4 Rages active, and when Overpower ends he has a chance to gain up to 5 more.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds starting Rages and more after Overpower."
   },
   "rotations": {
     "short": "Take Debuffs to increase his Attack, then Purify 8 to trigger Overpower, which makes his Specials Unblockable.",
@@ -28,5 +32,8 @@
   "defenseTips": "Debuffs make him stronger, so Debuff-heavy champions can backfire. Regeneration Rate changes do not affect him.",
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Bane of Hell’s Kitchen (Daredevil (Classic), Daredevil (Hell's Kitchen)) — Kingpin: While Unstoppable, Kingpin gains +15% Attack Rating and cannot be Passively Evaded. Daredevil (Hell's Kitchen): When struck or blocking an attack, 50% chance to gain a 5 second, non-stacking Rage Debuff with no effect. Daredevil (Classic): +60% Precision Buff duration. Unique Synergy: Does not stack with duplicate synergies. | Competition (The Hood, Joe Fixit) — Kingpin: +100% Rage Purify Ability Accuracy. The Hood: +25% Invisibility duration. Joe Fixit: Unique Dead Man's Hand Debuffs provide +10% Debuff Duration. Unique Synergy: Does not stack with duplicate synergies. | Defenders Destroyer (Iron Fist, Iron Fist (Immortal), Elektra, Luke Cage) — Kingpin: Enter the fight with 2 Rage. Iron Fist, Iron Fist (Immortal): +25% Armor duration and Potency. Elektra: +25% Bleed Ability Accuracy & duration. Luke Cage: Up to +60% Attack Rating based on Physical Resistance. Unique Synergy: Does not stack with duplicate synergies. | Rivals - Level 3 (Mister Sinister, M.O.D.O.K., Ultron, Loki) — All Champions: +115 Critical Damage Rating. || Incoming: The Enemy of My Frenemy (Black Cat) — All Champions: +155 Critical Rating. | Nemesis - Level 3 (Daredevil (Hell's Kitchen)) — All Champions: +6% Attack Rating. | Unending Ambition (Diablo) — Diablo: Personal Poison Debuffs become Passive and gain +10% Potency. Kingpin: Gain 1 Rage each time the opponent Nullifies a Buff. Unique Synergy: Does not stack with duplicate synergies. | My Contest Now (Magneto) — Magneto: While fighting #Hero Champions, Special Attacks gain +15% Attack rating and gain a Cruelty Buff lasting 14 seconds and increasing Critical Damage Rating by 800. Solo Synergy. | Rage On (Mangog) — Mangog: When becoming Enraged, inflict the Opponent with a 5 seconds Suppression Debuff reducing their Combat Power Rate by 30%. Solo Synergy. | Masterminds (Mister Sinister) — Mister Sinister, Kingpin: Each time the opponent uses a Special Attack they become Power Locked for 6 seconds. Unique Synergy: Does not stack with duplicate synergies. | The Bald and the Beautiful (Moondragon) — Synergy Champions: While attacking, gain a 950 Energy Resistance Passive. | Kings of the World (Namor) — All Champions: Each member of this Synergy increases the teams Special Attack damage by +12% for as long as they are alive (max 36%). Unique Synergy: Does not stack with duplicate synergies. | Rivals - Level 3 (Punisher) — All Champions: +115 Critical Damage Rating. | Dark Illuminati (Red Skull) — All Villains: +20% Armor. Unique Synergy: Does not stack with duplicate synergies. | Skill Training (Sentinel) — Sentinel: While fighting Skill Champions, gain +1000 Critical Resistance. Solo Synergy. | Big and Tall (Solvarch) — Solvarch: The first time each fight Solvarch’s ISO Core reaches 0 Charge, they gain 25 Charge. Kingpin: At the start of each fight, gain a Rage Debuff. Unique Synergy: Does not stack with duplicate synergies. | Darkforce Project Funding (Spot) — Spot: Start each fight with 2 Spots. Kingpin: Start each fight with +1 Rage Debuff. Unique Synergy: Does not stack with duplicate synergies. | Crime Bosses (The Hood) — Villain Champions: +150 Armor Rating, +150 Critical Rating, +5% Perfect Block Chance & +5% Health. Unique Synergy: Does not stack with duplicate synergies. | Battlerealm’s Changing… (Vulture) — Vulture: +5% Attack Rating & Immunity to Shock effects. Other Synergy Champions: +5% Attack Rating & +15% Debuff Duration. Unique Synergy: Does not stack with duplicate synergies. | Power of Money (Yellowjacket) — Villain Champions: +5% Attack Rating. Yellowjacket: Inflicting a Debuff grants +10 Core Charge. Cooldown: 10 seconds. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Kingpin"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Kingpin",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Debuffs raise his Attack and Kabam recommends Willpower; Liquid Courage and Double Edge feed Overpower.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-kingpin/"
 }

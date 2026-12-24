@@ -27,7 +27,9 @@
     "Special 1 (Chill of Fear): Fear and an instant Coldsnap. Special 2 (Maelstrom of Nightmares): Direct Damage multiplied by 250% of the opponent's Armor Rating. Special 3 (Hour of the All-Father): doubles Culforce and Fury gains for 40 seconds"
   ],
   "awakening": {
-    "summary": "Immortal Resilience: each Culforce Charge gives Attack Rating (higher near the wall), Stun immunity during the opponent's Specials, and Death Immunity once per fight."
+    "summary": "Immortal Resilience: each Culforce Charge gives Attack Rating (higher near the wall), Stun immunity during the opponent's Specials, and Death Immunity once per fight.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Attack, Stun immunity in your Specials and one Death Immunity."
   },
   "rotations": {
     "short": "Gain Culforce Charges by having his Buffs end, being drained, and knocking the opponent down with Specials. Special 1 inflicts Fear, and Special 2 hits hard against Armored opponents.",
@@ -36,5 +38,8 @@
   "defenseTips": "He is tough to lock, heal-block or Fate Seal. As a defender he starts with 3 Dread and inflicts Fear when the opponent triggers Unblockable or Unstoppable effects.",
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Minister Of Justice (The Destroyer, Odin) — Synergy Champions: While the Opponent is below 25% Max Health, gain a 20% Flourish Passive. Unique Synergy: Does not stack with duplicate synergies. | Hammer Time (Thor, Thor (Jane Foster), Cull Obsidian, Iron Man (Infinity War)) — Synergy Champions: Hammer attacks gain +20% Attack Rating. Unique Synergy: Does not stack with duplicate synergies. | Polearm Pals (Vox, Terrax, Galan, Jabari Panther, Mister Negative) — Synergy Champions: Striking the Opponent while their back is against the wall grants a 500 potency Cruelty Buff for 6 seconds. This does not reapply if active. Unique Synergy: Does not stack with duplicate synergies. | The Main Event (Absorbing Man, Titania, Attuma) — #Cul's Worthy: Instant Damaging effects gain 15% potency. The Serpent: Personal Fury effects are 8% more potent for each #Cul’s Worthy Champion on the team. Unique Synergy: Does not stack with duplicate synergies. || Incoming: Weapon & Warfare Wisdom (Okoye) — Okoye: Once per fight when Okoye’s Block is broken by an Unblockable attack, inflict a Weakness Debuff reducing Attack Rating by 85% for 10 (15) seconds. Synergy Champions: 15% increased Debuff duration. Unique Synergy: Does not stack with duplicate synergies. | Mustache Panache (Spider-Slayer (J. Jonah Jameson)) — Synergy Champions: Intercepting the Opponent grants a non-stacking +15% Confidence Passive for 10 seconds. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/The_Serpent"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/The_Serpent",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Incoming Bleed lasts 90% less.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-the-serpent/"
 }

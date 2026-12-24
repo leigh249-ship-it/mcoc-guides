@@ -8,7 +8,10 @@
     "#Defensive: Guard",
     "#Size: S"
   ],
-  "immunities": ["Immune to Shock and Precision effects that are not her own","Ability Accuracy cannot be altered"],
+  "immunities": [
+    "Immune to Shock and Precision effects that are not her own",
+    "Ability Accuracy cannot be altered"
+  ],
   "utility": [
     "Her attacks are non-contact and deal Energy Damage; she cannot land Critical Hits without her personal Precisions",
     "Kinetic Matrix (max 10 charges): gained when struck or blocking; at max they become Armor Up Passives (up to 20)",
@@ -18,7 +21,9 @@
     "Special 1: Precision Passives. Special 2: a Shock per Critical Shock. Special 3: 20 charges and burst damage per Shock"
   ],
   "awakening": {
-    "summary": "Vibranium Aegis lets her block Unblockable Special Attacks and gives Perfect Block chance for each personal Armor Up Passive."
+    "summary": "Vibranium Aegis lets her block Unblockable Special Attacks and gives Perfect Block chance for each personal Armor Up Passive.",
+    "needed": "Nice to Have",
+    "sigLevel": "Lets her block Unblockable Specials."
   },
   "rotations": {
     "short": "Block or Well-Time Block to build Matrix charges, then use Light and Medium Attacks to put on Shocks. Special 1 gives Precision Passives that turn the next hits into guaranteed Critical Hits.",
@@ -27,5 +32,8 @@
   "defenseTips": "Shock and Precision opponents cannot affect her, and her Ability Accuracy cannot be changed. Special attacks against her can be blocked even when Unblockable.",
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Usapho (Black Panther, Black Panther (Civil War)) — Synergy Champions: +10% Health and +10% Shock and Bleed potency. Unique Synergy: Does not stack with duplicate synergies. | Utshaba (Attuma, Namor) — Synergy Champions: Start each fight with 10 indefinite Precision Passives. These Precisions are consumed by Light and Medium hits to become Guaranteed Critical Hits. Unique Synergy: Does not stack with duplicate synergies. | Q Branch (Beast, Iron Man (Infamous), Mister Fantastic) — Synergy Champions: Start each fight with an indefinite Failsafe Charge. When struck by a Special Attack 1 or 2, consume the Failsafe to gain an Indestructible Passive for the duration of the Special. Unique Synergy: Does not stack with duplicate synergies. | Women In STEM (Invisible Woman, Thor (Jane Foster), Wasp) — Synergy Champions: +100 Attack Rating and +200 Block Proficiency for each Synergy Champion present. Unique Synergy: Does not stack with duplicate synergies. | Rival Metallurgy (Misty Knight) — Synergy Champions: Shock and Coldsnap effects gain +20% potency and are paused during the Opponent’s Special Attacks. Unique Synergy: Does not stack with duplicate synergies. | Real Livewire (Nebula) — Synergy Champions: For every 5 personal Shock effects removed by personal abilities, inflict an identical Shock effect. Unique Synergy: Does not stack with duplicate synergies. || Incoming: Wakanda Strong (Ironheart) — Shuri: Special Attack 1 hits have a 30% chance to inflict a personal Shock Debuff. Ironheart: Final hit of Special Attack 1 grants an Unstoppable Buff for 8 seconds. Unique Synergy: Does not stack with duplicate synergies. | Powerful Princesses (Karolina Dean) — Karolina Dean: Karolina’s Special 3 cannot be activated unless charging a Heavy Attack. Shuri: Special 1 hits grant an additional Matrix Charge. Unique Synergy: Does not stack with duplicate synergies. | Wakanda’s Family (M'Baku) — All Champions: +6% Health. | Midnight Angels (Okoye) — Okoye: If Awakened, gain 15% increased Debuff duration. Otherwise, gain Level 1 of Okoye’s Signature Ability. Shuri: Shock Debuffs gain 25% increased duration. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Shuri"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Shuri",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity and no healing.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-shuri/"
 }

@@ -8,7 +8,10 @@
     "#Offensive: Damage Over Time",
     "#Size: L"
   ],
-  "immunities": ["Stun (at 15 or more Mystical Charges)","Armor Break is 50% less potent per other Armor Break on him"],
+  "immunities": [
+    "Stun (at 15 or more Mystical Charges)",
+    "Armor Break is 50% less potent per other Armor Break on him"
+  ],
   "utility": [
     "Gains Attack Rating per Armor Break Debuff on him",
     "Each hit has a 60% chance to inflict Neutralize (100% and stronger against Cosmic and Superior Champions)",
@@ -17,7 +20,9 @@
     "Special 1: charges and a Fury. Special 2: bonus Attack per Rupture. Special 3: regenerates Health per charge and pushes the opponent to the wall"
   ],
   "awakening": {
-    "summary": "Never Back Down gives a Power Gain Buff (max 3) when the opponent fails to gain a Buff below 20 Mystical Charges, and Regeneration when he is struck or blocks while Unstoppable."
+    "summary": "Never Back Down gives a Power Gain Buff (max 3) when the opponent fails to gain a Buff below 20 Mystical Charges, and Regeneration when he is struck or blocks while Unstoppable.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Power Gain and Regeneration."
   },
   "rotations": {
     "short": "Neutralize the opponent and build Mystical Charges, push them against the wall, and hit with a fourth Light Attack to Root himself.",
@@ -26,5 +31,8 @@
   "defenseTips": "Armor Break barely works on him, and he becomes Stun Immune at 15 charges. Knocking him down removes 5 charges, and his charges are lost 15 seconds after he inflicts a Rupture.",
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Enemies of the Mystic Realm (Dormammu, Vision (Aarkus)) — Rintrah: Start the Fight with 5 Mystical Charges. Dormammu: After Adding 1 Detonation Charge by Heavy Attack, Light attacks have a 30% chance to add 10 Detonation Charges. Vision (Aarkus): Increase Coldsnap Debuff damage by 50%. Unique Synergy: Does not stack with duplicate synergies. | Live and Die by the Horns (Mangog, Rhino, Purgatory) — Rintrah: 30% chance to inflict a personal Rupture whenever one is removed by his Special Attack 2. Mangog: +10% Attack Rating per Stagger on Opponent. Rhino: +25% Crit Rating when Unstoppable. Purgatory: Inflicting Incinerate on the Opponent Passively grants 10% of a Bar of Power over 1.5 seconds. Unique Synergy: Does not stack with duplicate synergies. | No Sword Left Behind (Taskmaster, Captain Britain) — Rintrah: Personal Neutralize duration increased by +1 second. Taskmaster: Increase the duration of Exploit Weakness Passive by 5 second(s). Captain Britain: Every time a Debuff is purified, deal a burst of 25% Attack Rating as Energy Damage to Opponent. Unique Synergy: Does not stack with duplicate synergies. | Unacceptabull (M.O.D.O.K.) — Rintrah: The final hit of Special Attack 1 inflicts 4 personal Ruptures. M.O.D.O.K.: On landing a Critical Hit, if both a personal Incinerate and Bleed on Opponent, pause them for 6 second(s). Unique Synergy: Does not stack with duplicate synergies. || Incoming: Anthropomorphism (Beta Ray Bill) — Synergy Champions: The first Special Attack activated in a fight cost 33% less Power. Unique Synergy: Does not stack with duplicate synergies. | Suit of Lights (Lumatrix) — Lumatrix: When the Opponent Evades, Lumatrix gains their Invisibility Passive for 3 seconds. If Lumatrix’s Invisibility is on cooldown, it is removed first. Rintrah: Rintrah becomes passively Unstoppable while Dashing towards the Opponent. If struck while Dashing and Unstoppable, this effect goes on cooldown for 15 seconds. Unique Synergy: Does not stack with duplicate synergies. | Nemesis - Level 3 (Mordo) — All Champions: +6% Attack Rating.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Rintrah"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Rintrah",
+  "suicideRating": "Friendly",
+  "suicideNotes": "SP3 regenerates Health.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-rintrah/"
 }

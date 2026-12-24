@@ -26,7 +26,9 @@
     "Special 1 (Light is Faster Still): Overload, and an Unblockable final hit in Pure Light Form. Special 2 (Letting Loose): Taunt, and Unblockable with a 3 second Untouchable in Pure Light Form. Special 3 (Microwave Burst Barrage): +5 max Charges (3 times) and Regeneration at 20+ Charges"
   ],
   "awakening": {
-    "summary": "The Full Spectrum makes her immune to Neutralize, lowers the opponent's Block Proficiency for every Debuff on them (and raises hers by half as much), and gives a chance to inflict Energy Vulnerability when she is struck by or blocks a Light Attack."
+    "summary": "The Full Spectrum makes her immune to Neutralize, lowers the opponent's Block Proficiency for every Debuff on them (and raises hers by half as much), and gives a chance to inflict Energy Vulnerability when she is struck by or blocks a Light Attack.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Neutralize immunity and Block Proficiency control."
   },
   "rotations": {
     "short": "Parry non-contact attacks, build Electromagnetic Charges from Debuffs and Misses, and enter Pure Light Form at 10 or more Charges by dodging back and holding block for 1.2 seconds.",
@@ -35,5 +37,8 @@
   "defenseTips": "Bleed does nothing against her. She is good against tanky Mystics with Critical Hit resistance, such as Rintrah or Doom, because of Sunder.",
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: The Mighty Avengers (Luke Cage, She-Hulk, Captain America (Sam Wilson), White Tiger) — #Mighty Avengers: +200 Physical Resistance per Debuff on the Opponent. Max: +1000. Unique Synergy: Does not stack with duplicate synergies. | Nextwave (Elsa Bloodstone) — Photon: Unblockable hits deal 4% of Attack as a burst of Direct Damage for each personal Debuff on the Opponent. Elsa Bloodstone: When Counter-Attacking with her Revolver, Elsa inflicts a Slow Passive for 3 seconds. She cannot Miss while this effect is active. Unique Synergy: Does not stack with duplicate synergies. | The Marvels (Ms. Marvel (Kamala Khan), Captain Marvel) — Photon: Pause Electromagnetic Charges for an additional 3 seconds. Captain Marvel: Gain 2 Energy Charges. Ms. Marvel (Kamala Khan): Refresh up to 3 personal Buffs. Unique Synergy: Does not stack with duplicate synergies. | Monochrome (Mister Negative) — Photon: Reduce the potency of incoming Degeneration effects by 20% for each unique personal Debuff on the Opponent. Mister Negative: When activating his personal Evade, inflict a non-stacking Slow Debuff for 5 seconds. Cooldown: 8 seconds. Unique Synergy: Does not stack with duplicate synergies. || Incoming: Alone Together (Blue Marvel) — Synergy Champions: During the Opponent’s Special Attacks, personal Overload and Regeneration effects expire and tick 50% more slowly, respectively. Unique Synergy: Does not stack with duplicate synergies. | Romance - Level 3 (Blue Marvel) — All Champions: +5% Combat Power Rate. | Ladies of Luminosity (Karolina Dean) — Synergy Champions: The Opponent suffers -225 Energy Resistance. | Science Research (Sentinel) — Sentinel: While fighting Science Champions, the Opponent's Debuffs suffer 50% reduced duration. Solo Synergy.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Photon"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Photon",
+  "suicideRating": "Neutral",
+  "suicideNotes": "Bleed immune, so Double Edge is free, but she has no Poison immunity or healing.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-photon/"
 }

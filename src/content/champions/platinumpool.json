@@ -26,9 +26,19 @@
     "Special 3 (Calling Card): Inflicts Bleed Debuff dealing X Direct Damage (3425.4 [5-Star] / 5844.3 [6-Star] / 14841.75 [7-Star]) over 32s (scales with Special Attack Damage). Discards all active Cards and draws 3 more."
   ],
   "awakening": {
-    "summary": "Legendary Boost - Passive: Unlocks a very low chance to draw the Legendary Boost Card. Increases potency of all Common Card effects by 20.34 - 60%."
+    "summary": "Legendary Boost - Passive: Unlocks a very low chance to draw the Legendary Boost Card. Increases potency of all Common Card effects by 20.34 - 60%.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds a Legendary card chance and stronger common cards."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Merc With A Mouth (Rogue) — Platinumpool: Increase the chance to draw the Blood Drive Card. Solo Synergy. | Crossover? (Star-Lord) — Platinumpool: Increase the chance to draw the Throwing Fists Card. Solo Synergy. | Stuck In Limbo (Magik) — Platinumpool: Increase the chance to draw the Payback Card. Solo Synergy. | Deathwish (Doctor Doom) — Platinumpool: Increase the chance to draw the Sumopool Card. Solo Synergy. | Chaotic Energy (Scarlet Witch (Classic)) — Platinumpool: Increase the potency of the Special Surprise Card by 30%. Solo Synergy. | Goodfella (Joe Fixit) — Platinumpool: Increase the potency of the Mode Mixer Card by 30%. Solo Synergy. || Incoming: Mercenary Competition (Crossbones) — Mercenary & Villain Champions: +5% Attack Rating & +400 Critical Damage Rating. Crossbones: [Contempt] is expanded to include any Non-Villain Champion. Unique Synergy: Does not stack with duplicate synergies. | Not So Uncanny (Howard the Duck) — Howard the Duck: Knocking the opponent down grants Howard 1 Prowess Buff for each Prowess effect on them, each increasing Special Attack Damage by 10% for 10 seconds. Then all their Prowess are invalidated. Other Synergy Champions: +12% Prowess duration and Potency. Unique Synergy: Does not stack with duplicate synergies. | One Was Already Too Many (Negasonic Teenage Warhead) — Negasonic Teenage Warhead: Opponents that are Immune to personal Incinerates are inflicted with matching Rupture Passives with 60% of the original potency. These Ruptures are still treated as Incinerates by the rest of Negasonic’s abilities and effects. Deadpools: 10% increased Regeneration and Bleed (and Shbleed!) potency. Unique Synergy: Does not stack with duplicate synergies. | Fourth Wall Crawler (Spider-Ham) — Spider-Ham: Porker Popper duration is increased by 20%. Platinumpool: Gain an indefinite Fury Buff whenever a Debuff expires on the Opponent, increasing Attack Rating by +10%, stacking up to 10 times. Unique Synergy: Does not stack with duplicate synergies. | 1. Start With Fresh Deadpool (Venompool) — Venompool: When the Cookin’ Meter hits 100, 40% chance to gain a Regeneration Buff, recovering 5% of Max Health over 15 seconds. Synergy Champions: +4% Health & Attack Rating. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Platinumpool"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Platinumpool",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Has a once per fight Regeneration below 35% Health, and Basic hits pause his Bleeds.",
+  "rotations": {
+    "short": "Use SP1 to Bleed, then SP2 to Stun.",
+    "long": "Draw cards with SP2 and Bleed with SP3."
+  },
+  "defenseTips": "Heal Block him.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-platinumpool/"
 }

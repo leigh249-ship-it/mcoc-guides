@@ -16,9 +16,19 @@
     "Black Light Brutality: 100% chance to Stun for 6s and inflict 6s Armor Break Debuff (removes 1 Armor Up Buff and reduces Armor Rating by X (2★ 1700 / 3★ 1850 / 4★ 2000 / 5★ 2100 / 6★ 2250))."
   ],
   "awakening": {
-    "summary": "Ultimate Mission - Extinguish All Hope: Reach 100 Combo Meter hits to gain 1 permanent Fury Buff per completed mission (tiers: 246.88-607.96 / 491.79-1364.72 / 839.08-2328.48 Attack) plus permanent Passive True Accuracy."
+    "summary": "Ultimate Mission - Extinguish All Hope: Reach 100 Combo Meter hits to gain 1 permanent Fury Buff per completed mission (tiers: 246.88-607.96 / 491.79-1364.72 / 839.08-2328.48 Attack) plus permanent Passive True Accuracy.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds permanent Fury per completed mission."
   },
   "notableSynergies": [],
   "synergyBonuses": "Unmerciful Punishment (Nebula: Proxima +15% Attack during True Accuracy; Nebula starts with 10 Amp Charges); Asgardian Hunt (Thor (Ragnarok): Proxima gains Combo Shield below 50 hits; Thor Ragnarok Boon of the Gods requires 10 fewer hits / 5 fewer when struck); Special Assist (Corvus Glaive: Proxima Ultimate Mission Combo Meter requirement drops to 75 hits); Infinity Enemies (Doctor Strange, Scarlet Witch (Classic), Vision (Age of Ultron), Hulk (Ragnarok): +7% Attack Rating). || Incoming: Combo Breakers (Ægon) — Ægon, Proxima Midnight: Activates Combo Shield for 5 seconds when this Champion would lose their Combo Meter. This ability activates only 1 time per fight. Unique Synergy: Does not stack with duplicate synergies. | Warriors of the Stars (Ægon) — Ægon, Proxima Midnight: +25% Potency to Fury effects. Unique Synergy: Does not stack with duplicate synergies. | Challenge Defenses (Corvus Glaive) — Corvus Glaive: Use a Heavy or Special Attack to knock down an opponent that used Evade or Auto-Block in a fight. Once this mission is complete, his True Damage becomes True Strike. Unique Synergy: Does not stack with duplicate synergies. | Invasive Force (Cull Obsidian) — Cull Obsidian: New Mission: Disarm their Tech: Knockout a Tech Champion. This mission can only be completed once each Quest. Solo Synergy. | Lieutenants of The Black Order (Ebony Maw) — All Members of Thanos Army: When the fight starts, gain a True Damage Buff allowing Attacks to bypass Armor and Resistances for 30 seconds. Unique Synergy: Does not stack with duplicate synergies. | Enemies - Level 3 (Hulkbuster) — All Champions: +155 Critical Rating. | Wakanda’s Enemy (M'Baku) — All Champions: +155 Critical Rating. | Wakanda's Enemy (Okoye) — All Champions: +155 Critical Rating.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Proxima_Midnight"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Proxima_Midnight",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity and no healing.",
+  "rotations": {
+    "short": "Use SP3 to Stun and Armor Break.",
+    "long": "Reach 100 combo for missions, use SP1 against Regeneration and SP2 to Stun."
+  },
+  "defenseTips": "Knock out her combo and finish before missions stack; do not lean on Regeneration.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-proxima-midnight/"
 }

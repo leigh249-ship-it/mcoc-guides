@@ -15,9 +15,19 @@
     "Special 3 (Eternal Pyre): Inflicts 12s Incinerate Debuff (removes Perfect Block Chance and -50% Block Proficiency; partial tiers: 80.1 / 210.15 / 3021.3)."
   ],
   "awakening": {
-    "summary": "Ancient Molecular Control (Always Active): While Glancing Buff is active, Glanced hits (non-Blocked) grant a Regeneration Buff healing 5–15% (5–13% on 2–4★) of damage taken per Transmutation over 3s; gains a Power Gain Buff (15% Power Bar over 1.5s) whenever Sersi's Fury or Glancing Buffs expire or are Nullified."
+    "summary": "Ancient Molecular Control (Always Active): While Glancing Buff is active, Glanced hits (non-Blocked) grant a Regeneration Buff healing 5–15% (5–13% on 2–4★) of damage taken per Transmutation over 3s; gains a Power Gain Buff (15% Power Bar over 1.5s) whenever Sersi's Fury or Glancing Buffs expire or are Nullified.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Regeneration from Glanced hits."
   },
   "notableSynergies": [],
   "synergyBonuses": "Eternal Partner (Ikaris: Sersi Transmutations +10% Energy Resistance & -3% Opponent Energy Resistance; Ikaris Energize +5%/-1.5%); Partygoers (Hercules: Sersi Unblockable Block-breaking Special hits Guaranteed Crits; Hercules +1 Strength per 10 Combo); Ham's Odyssey (Spider-Ham: Sersi 60% chance for 6s Unstoppable on Glancing expiry; Spider-Ham +2 Porker Poppers on Unblockable Special vs Taunted); Eternal Knockout (Invisible Woman: Sersi Transmutations +200 Block Proficiency); Unrequited Romance (Captain America, Captain America (Infinity War): Sersi starts with indefinite +100 Armor Up). || Incoming: Odyssey (Cyclops (Blue Team)) — Cyclops (Blue Team): +10% Attack Rating for each Champion Cyclops defeats in a Quest. Max: 5. Other Synergy Champions: Damaging Debuffs gain 20% increased potency. Unique Synergy: Does not stack with duplicate synergies. | Blood and Gorr (Gorr) — Gorr: The recovery reduction from Poison effects on Gorr is 50% less effective. Solo Synergy. | Chai Time (Spider-Man (Pavitr Prabhakar)) — Synergy Champions: At the start of each fight, rapidly gain 50% of a Bar of Power. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Sersi"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Sersi",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Awakened Glancing Buff regenerates, and damaging Debuffs on her are shorter with Buffs.",
+  "rotations": {
+    "short": "Use SP1 from range for Unblockable.",
+    "long": "Gather Transmutation Buffs, then use SP2 close for Fury."
+  },
+  "defenseTips": "Stagger or Fate Seal before her Glancing Buff, and use Poison.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-sersi/"
 }

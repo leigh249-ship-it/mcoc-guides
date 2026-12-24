@@ -24,7 +24,9 @@
     "Special 1 (Encroaching Pestilence): 5 Infestation Charges through Block and a Degeneration. Special 2 (Centipede Assault): 5 charges twice and Power Steal. Special 3 (Bad End): bonus Attack, more against Nightmare Outbreak"
   ],
   "awakening": {
-    "summary": "Nightmare's Resurrection gives up to bonus Degeneration potency from missing Health, and once per fight at 5% Health he roots himself, cannot be knocked out, activates Dread Aura and triggers Nightmare Outbreak at 30+ charges."
+    "summary": "Nightmare's Resurrection gives up to bonus Degeneration potency from missing Health, and once per fight at 5% Health he roots himself, cannot be knocked out, activates Dread Aura and triggers Nightmare Outbreak at 30+ charges.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Degeneration from missing Health and a once per fight survival."
   },
   "rotations": {
     "short": "Hit with Specials to dump 5 Infestation Charges at once, which triggers instant Degenerations and gets him to Nightmare Outbreak faster.",
@@ -32,5 +34,8 @@
   },
   "defenseTips": "A Heavy Attack on him shortens Nightmare Outbreak by 70%. Punishing him while he recovers from a Special pauses Infestation Charges for 8 seconds (14 against #Spider-Verse Heroes).",
   "synergyBonuses": "Outgoing: Dinner Party (Spider-Man (Miles Morales), Silk, Spider-Man (Classic)) — Kindred: +10% Degeneration effect potency. Solo Synergy. | Sinister Manipulator (Mysterio, Vulture, Kraven, Scorpion, Doctor Octopus) — Synergy Members: +15% Attack Rating against #Spider-Verse Heroes. Unique Synergy: Does not stack with duplicate synergies. | Compound Madness (Green Goblin, Red Goblin, Iron Patriot) — Kindred: When Nightmare Outbreak activates, gain an Unstoppable Buff for 7 seconds. Green Goblin: +10% Combat Power Rate while under 1 Bar of Power. Red Goblin: When charging a Heavy Attack, gain a 20% Energize Buff for 5 seconds. Cooldown: 7.5 seconds. Iron Patriot: 30% chance when gaining an Armor Up Buff to inflict a 10% Physical Vulnerability Debuff for 12 seconds. Max stacks: 3. Unique Synergy: Does not stack with duplicate synergies. | Revenant Birth (Mephisto) — Kindred: Activating Dread Aura grants an Unblockable Passive for 3 seconds. Cooldown: 20 seconds. Solo Synergy. || Incoming: Stayin’ Alive (Dazzler) — Dazzler: Once per Quest when receiving damage that would knock her out, Dazzler gains an Immortality Buff for 6 seconds. Other Synergy Champions: Dodging back after landing exactly 4 consecutive Basic Attacks grants a non-stacking 10.4% Vitality Buff for 10.4 seconds. Unique Synergy: Does not stack with duplicate synergies. | Terrors in the Night (Jack O'Lantern) — Jack O'Lantern: Potency of the Cowardice Debuff is increased by 50%. Kindred: Chilling Howl, Nightmare Outbreak and Psionic Glide inflict a 15% Weakness Debuff for 15 seconds. These cannot re-trigger if active. Unique Synergy: Does not stack with duplicate synergies. | How Low Can You Go? (Madelyne Pryor) — All Champions: +3% Attack Rating for each #Dimensional Being on the team. | Not This Again (Pixie) — Pixie: +10% Attack Rating when fighting #Dimensional Beings. Other Synergy Champions: +6% Ability Power Rate. Unique Synergy: Does not stack with duplicate synergies. | Mystic Observation (Sentinel) — Sentinel: While fighting Mystic Champions, the Opponent’s Power Lock effects suffer 50% reduced duration. Each time a Power Lock expires, Sentinel instantly generates 1.5 Bars of Power. Solo Synergy.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Kindred"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Kindred",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Poison immune, so Liquid Courage is free, and Nightmare Outbreak regenerates them.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-kindred/"
 }

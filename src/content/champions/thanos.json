@@ -20,9 +20,19 @@
     "Special 3 (Exterminate): 100% chance to inflict 7s Heal Block."
   ],
   "awakening": {
-    "summary": "Immortality - Passive: Passively reduces opponent's base Attack by 10 - 40% [2-4 Star] / 10.15 - 40% [5-7 Star]."
+    "summary": "Immortality - Passive: Passively reduces opponent's base Attack by 10 - 40% [2-4 Star] / 10.15 - 40% [5-7 Star].",
+    "needed": "Nice to Have",
+    "sigLevel": "Lowers the Opponent's base Attack."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Enemies - Level 3 (Star-Lord, Hulk) — All Champions: +155 Critical Rating. | Family - Level 3 (Gamora) — All Champions: +6% Health. | Nemesis - Level 3 (Deadpool, Deadpool (X-Force)) — All Champions: +6% Attack Rating. || Incoming: Infinity Avatars (Adam Warlock) — Adam Warlock, Thanos: Hits that deal True Damage deal an additional 8% of Base Attack Rating. Unique Synergy: Does not stack with duplicate synergies. | Display of Strength (Cull Obsidian) — Cull Obsidian: New Mission - Show Your Might: Knockout a Champion while the Rout Buff is active. This mission can only be completed once each Quest. Solo Synergy. | Enemies - Level 3 (Deadpool (X-Force)) — All Champions: +155 Critical Rating. | Farm to Table (Galan) — Galan: Converting Resistances into Planetary Mass creates an additional 5 Planetary Mass per Resistance. Thanos: The first time Thanos would be knocked out in each fight, he gains an Indestructible Buff, keeping the Mad Titan alive for 8 seconds. Unique Synergy: Does not stack with duplicate synergies. | Punching Purple People (Jessica Jones) — Synergy Champions: Filling a Bar of Power randomly grants a dormant Unblockable, True Damage, or 40% Prowess Charge. Charges are removed and replaced with their corresponding Buffs during this Champion’s next Special Attack. Jessica Jones: Striking a Champion who has an active Unblockable, True Damage, or Prowess effect grants a Fury Passive, increasing Attack Rating by 30% for 8 seconds. Unique Synergy: Does not stack with duplicate synergies. | Big Bads (Maestro (Cosmic)) — Synergy Champions: +100 Armor Rating, +100 Critical Rating, +100 Critical Damage Rating, and +3% Perfect Block Chance, doubled when fighting the final node in a Quest. Unique Synergy: Does not stack with duplicate synergies. | This One Has Enemies (Mantis) — All Champions: +155 Critical Rating. | Family - Level 3 (Nebula) — All Champions: +6% Health. | Enemies - Level 3 (Odin) — All Champions: +155 Critical Rating. | Enemies - Level 3 (Spider-Gwen) — All Champions: +155 Critical Rating. | Beat Up the Universe (Squirrel Girl) — Squirrel Girl: When Tippy-Toe would Purify all non-damaging Debuffs on Squirrel Girl, also Purify 1 damaging Debuff(s). This can only be used once per fight. Thanos: +10% Attack Rating while fighting Hero Champions. Unique Synergy: Does not stack with duplicate synergies. | Enemies - Level 3 (Star-Lord (Stellar-Forged)) — All Champions: +155 Critical Rating. | Hydra Rebel (The Overseer) — The Overseer: 50% chance to gain an Indefinite Gamma Power when the Opponent launches a Special while taunted. Thanos: Fury also grants a Power Gain Buff, gaining half of a bar of Power over 7 second(s). Unique Synergy: Does not stack with duplicate synergies. | Rivals - Level 3 (Ultron (Classic)) — All Champions: +115 Critical Damage Rating. | Trophy Case (Wolverine (Weapon X)) — Wolverine (Weapon X): Start the fight with 5 Rage charges. Thanos: Start the fight with a Fury Buff, granting 50% of your Base Attack for 15 Seconds. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Thanos"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Thanos",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity and no healing.",
+  "rotations": {
+    "short": "Gather Fury and Armor, then use SP1 or SP2 to Heal Block.",
+    "long": "Let the fight run for Buffs and Heal Block with Specials."
+  },
+  "defenseTips": "Armor Break him and do not rely on healing.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-thanos/"
 }

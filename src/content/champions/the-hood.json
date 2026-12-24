@@ -8,16 +8,28 @@
     "#Size: M",
     "#Cabal"
   ],
-  "immunities": ["While Invisible: immune to all Stun effects (Signature Ability)"],
+  "immunities": [
+    "While Invisible: immune to all Stun effects (Signature Ability)"
+  ],
   "utility": [
     "Eldritch Arc: 100% chance to inflict 7.5s Shock Debuff (X Energy Damage (2★ 259.5 / 3★ 687 / 4★ 1722 / 5★ 3451.5 / 6★ 5890.5 / 7★ 14959.5)); if Shock expires after its full duration, 100% chance to inflict 3s Stun Debuff.",
     "Occult Onslaught: 100% chance to apply 6.5s Fate Seal (Nullifies all Buffs, prevents new Buffs, reduces Opponent Ability Accuracy by 65%); activates Invisibility at end of attack.",
     "Dark Pact: +X Attack Rating (2★ 129.75 / 3★ 343.5 / 4★ 861 / 5★ 1725.75 / 6★ 2945.25 / 7★ 7479.75) per full bar of Power the Opponent has; 100% chance to inflict 10s Bleed (X Direct Damage (2★ 190.3 / 3★ 503.8 / 4★ 1262.8 / 5★ 2531.1 / 6★ 4319.7 / 7★ 10970.3))."
   ],
   "awakening": {
-    "summary": "Dark Dealings (While Invisible): Immune to all Stun effects; firing a Bullet while Invisible has a 25–45% (20–39.99% on 2–4★) chance to Steal 10% of Opponent's current Power and gain twice that amount."
+    "summary": "Dark Dealings (While Invisible): Immune to all Stun effects; firing a Bullet while Invisible has a 25–45% (20–39.99% on 2–4★) chance to Steal 10% of Opponent's current Power and gain twice that amount.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Stun immunity and Power Steal while Invisible."
   },
   "notableSynergies": [],
   "synergyBonuses": "Not the Hero… (M.O.D.O.K., Mole Man, Mysterio, Mojo: Villains +3% Health & Attack; Hood loads 3 bullets on knockdown); …But the Best Villain (Abomination, King Groot, Ronan, Vulture: Villains +3% Health & Attack; Hood Invisibility starts at 140% Miss chance); Crime Bosses (Joe Fixit, Kingpin: Villains +150 Armor, +150 Crit Rating, +5% Perfect Block, +5% Health); Dark Empowerment (Dormammu: Non-Robot Villains 20% chance to Revive at 10% Health on KO); Enemies (Doctor Voodoo, Punisher, Tigra, Doctor Strange: +155 Crit Rating); Teammates (Iron Patriot, Loki, Terrax, Taskmaster: +5% Perfect Block Chance). || Incoming: Out of this World (America Chavez) — America Chavez: Dark Dimension Regenerate 30% of damage dealt to the Opponent by this Dimension. Dimensional Beings: +25% resistance to Degeneration Damage. Unique Synergy: Does not stack with duplicate synergies. | Colleagues in Crime (Count Nefaria) — Count Nefaria: At the start of each fight, activate Ionic Overcharge for 50% of its normal duration. No Ionic Charges are lost the first time Ionic Overcharge expires. The Hood: Once per fight when the Hood has 0 Bullets, he loads 12 Bullets. Unique Synergy: Does not stack with duplicate synergies. | Inseparable - Level 3 (Dormammu) — All Champions: +9% Special 3 Damage. | The Untouchables (Ghost) — Ghost: Take no damage while Phasing. The Hood: Start the fight Invisible. Unique Synergy: Does not stack with duplicate synergies. | Unphased (Invisible Woman) — Synergy Champions: When the Opponent Misses, generate 10% of a Bar of Power. Unique Synergy: Does not stack with duplicate synergies. | Competition (Kingpin) — Kingpin: +100% Rage Purify Ability Accuracy. The Hood: +25% Invisibility duration. Unique Synergy: Does not stack with duplicate synergies. | Darkness Inside You (Knull) — Knull: While the Opponent is suffering from 12+ Armor Breaks, Knull gains an indefinite Energize Buff, increasing Combat Power Rate by 15%. Solo Synergy. | A Being Darker Than I (Mister Negative) — Mister Negative: When inflicting Delirium there is a 50% chance to also inflict an Enervate Debuff for 2 seconds, preventing the Opponent from gaining Power when struck. The Hood: Heavy Attacks place an Energy Vulnerability Debuff on the Opponent, reducing Energy Resistance by 700 for 8 seconds. Unique Synergy: Does not stack with duplicate synergies. | Sharp Dressed Men (Mr. Knight) — All Champions: +155 Critical Rating. | Dimensional Buddies (Purgatory) — #Dimensional Beings: Gain Bleed Immunity, 20% increased Ability Accuracy, and +900 Armor Rating. Unique Synergy: Does not stack with duplicate synergies. | Mystic Observation (Sentinel) — Sentinel: While fighting Mystic Champions, the Opponent’s Power Lock effects suffer 50% reduced duration. Each time a Power Lock expires, Sentinel instantly generates 1.5 Bars of Power. Solo Synergy. | Bull Targets (Stryfe) — Stryfe: Start the fight with Invisibility active. The Hood: +50% Attack Rating while Invisible. Unique Synergy: Does not stack with duplicate synergies. | Horrible Bosses (Titania) — Titania: Debuffs gain +50% Ability Accuracy for each other Synergy Champion present, increased to +100% for each defeated Synergy Champion. Does not affect Debuffs from Titania’s Signature Ability. Solo Synergy. | Altercations (Wiccan) — Wiccan: Increases the Potency of Incinerates by 25%. The Hood: Once per fight, Special 3 grants no Power and the Opponent counts as having one extra Bar of Power. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/The_Hood"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/The_Hood",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity and no healing.",
+  "rotations": {
+    "short": "Use SP2 to Fate Seal.",
+    "long": "Fire bullets while Invisible to steal Power and use SP3 when the Opponent holds full bars."
+  },
+  "defenseTips": "Nullify his Invisibility.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-the-hood/"
 }

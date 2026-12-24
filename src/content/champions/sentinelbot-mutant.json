@@ -18,9 +18,18 @@
     "Special 2 (Microwave Detonators): Fire a salvo of custom explosives, optimized for the Sentinelbot's primary target. Each hit inflicts a Neuroshock Passive dealing Energy Damage per Analysis Charge over a fixed 10 seconds."
   ],
   "awakening": {
-    "summary": "Adaptive Matrix - Always Active: When not fighting at Class Disadvantage, Sentinelbot's Attack Rating is increased by 0.1% - 0.5% per Analysis Charge, and the Opponent's is lowered by the same percentage."
+    "summary": "Adaptive Matrix - Always Active: When not fighting at Class Disadvantage, Sentinelbot's Attack Rating is increased by 0.1% - 0.5% per Analysis Charge, and the Opponent's is lowered by the same percentage.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Attack for it and less for you per Analysis Charge."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Data Share: Off-Meta (Sentinelbot (Cosmic), Sentinelbot (Mystic), Sentinelbot (Science), Sentinelbot (Skill), Sentinelbot (Tech)) — All Champions: +5% Special Damage. | We Are Sentinel (Sentinel) — Sentinel: Enter the first fight in a quest with +1 spare Sentinel bot. All Sentinelbots: +10 max Analysis Charges. || Incoming: Data Share: A-Move (Sentinelbot (Cosmic)) — All Champions: +4% Attack Rating. | Data Share: ECO (Sentinelbot (Mystic)) — All Champions: +90 Energy Resistance. | Data Share: Rush (Sentinelbot (Science)) — All Champions: +90 Physical Resistance. | Data Share: APM (Sentinelbot (Skill)) — All Champions: +90 Critical Rating. | Data Share: Macro (Sentinelbot (Tech)) — All Champions: +90 Armor Rating.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Sentinelbot_(Mutant)"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Sentinelbot_(Mutant)",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Bleed and Poison immune, so Double Edge and Liquid Courage are free.",
+  "rotations": {
+    "short": "Use SP1 to Bleed.",
+    "long": "Build Analysis Charges and use Specials."
+  },
+  "defenseTips": "Use a champion with Class Advantage, which stops Adaptive Matrix."
 }

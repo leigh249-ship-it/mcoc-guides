@@ -20,7 +20,9 @@
     "Special 1: may Nullify Buffs and inflicts an Incinerate for each. Special 2: Soul Barb. Special 3: a stack of every Blessing and Degeneration"
   ],
   "awakening": {
-    "summary": "Spirit Rider lengthens the pause on activating her weakest Blessing, gives her Damaging Debuffs a chance to become stronger Passives per active Blessing, and replaces the Despair Mastery with a Regeneration reduction that scales with her Passives."
+    "summary": "Spirit Rider lengthens the pause on activating her weakest Blessing, gives her Damaging Debuffs a chance to become stronger Passives per active Blessing, and replaces the Despair Mastery with a Regeneration reduction that scales with her Passives.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds longer Blessing pauses, stronger Debuffs and Regeneration in place of Despair."
   },
   "rotations": {
     "short": "Parry the opponent's Special, punish it with a Heavy, or intercept with your own Special to trigger the longer Blessings. Special 1 turns their Buffs into Incinerates.",
@@ -29,5 +31,8 @@
   "defenseTips": "Bleed and Incinerate are useless against her. She gains Power whenever you gain a Buff, so Buff-heavy champions feed her.",
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: First (Dani Moonstar, Chee'ilth) — Dani Moonstar: The first time each fight Dani would be struck, she gains a Combo Shield Passive for 5 seconds. Chee'ilth: Chee’ilth has a 100% chance to block Unblockable Special Attacks while she has 8 or more personal Cleanse Passives. Kushala: Blessings of Power reduce the Opponent’s Ability Power Rate by an additional -10% each. Unique Synergy: Does not stack with duplicate synergies. | Fire Cleanses (Longshot, Masacre, Phoenix, Sunspot) — Synergy champions except for Kushala: Incinerate effects are 15% more potent. Kushala: For each Damaging effect on the Opponent, Heavy Attacks deal extra damage equal to 5% of Kushala’s base attack. Unique Synergy: Does not stack with duplicate synergies. | Shadows on the Road Ahead (Doctor Strange, Sorcerer Supreme, Wong, Doctor Voodoo) — Synergy Champions: Activating a Special Attack 3 grants a non-stacking 10% Amplify Passive for 15 seconds. Unique Synergy: Does not stack with duplicate synergies. | Shadows on the Road Behind (Ghost Rider, Cosmic Ghost Rider) — Synergy Champions: Damaging Effects gain 10% increased potency. Unique Synergy: Does not stack with duplicate synergies. || Incoming: Family (Chee'ilth) — All Champions: +6% Health. | Candle Heads (Jack O'Lantern) — Synergy Champions: When Immune to an Incinerate effect, gain a non-stacking +15% Bulwark Passive increasing Block Proficiency by 725 for 15 seconds. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Kushala"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Kushala",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Bleed immune, so Double Edge is free.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-kushala/"
 }

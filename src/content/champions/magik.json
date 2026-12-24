@@ -17,11 +17,20 @@
     "Singularity: Grants Opponent no Power; 100% chance to Nullify all Buffs and increase Attack by +X (2★ 113.1 / 3★ 300.95 / 4★ 753.35 / 5★ 1510.6) for each Buff removed."
   ],
   "awakening": {
-    "summary": "Darkchyld (Passive): Filling a Power bar gives a 25% chance (+12.5% at 2 bars, +25% at 3 bars, scaled by 1–100% Signature multiplier) to enter Limbo for 3 seconds."
+    "summary": "Darkchyld (Passive): Filling a Power bar gives a 25% chance (+12.5% at 2 bars, +25% at 3 bars, scaled by 1–100% Signature multiplier) to enter Limbo for 3 seconds.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Limbo time when filling Power Bars."
   },
   "notableSynergies": [],
   "synergyBonuses": "Friends (Storm: +130 Armor Rating); Enemies (Juggernaut: +155 Crit Rating); Family (Colossus, Unstoppable Colossus: +5% Health); Teammates (Cyclops (New Xavier School), Guillotine: +5% Perfect Block Chance). || Incoming: Family - Level 2 (Colossus) — All Champions: +5% Health. | Teammates - Level 3 (Dani Moonstar) — All Champions: +5% Perfect Block Chance. | Teammates - Level 3 (Gentle) — All Champions: +5% Perfect Block Chance. | Rivals - Level 3 (Guillotine) — All Champions: +115 Critical Damage Rating. | Enchanted Blades (Heimdall) — All Champions except Heimdall: Once per fight Heimdall will intercede on your behalf, dash back and hold Block for 1.5 seconds to gain an infinite Duration Precision Buff increasing Critical Rate by 250. Unique Synergy: Does not stack with duplicate synergies. | One Way or Another (Invisible Woman) — Synergy Champions: Passive Fury, Prowess, Regeneration, Indestructible, and Limbo effects last 10% longer. Unique Synergy: Does not stack with duplicate synergies. | Teammates - Level 3 (Karnak) — All Champions: +5% Perfect Block Chance. | My Brotherhood (Magneto) — Magneto: Knocking the opponent down has a 100% chance to inflict a 12 seconds Heal Block Debuff. [Magnet] Inflict a Heal Block Passive instead. Solo Synergy. | Teammates - Level 3 (Magneto (House of X)) — All Champions: +5% Perfect Block Chance. | Warrior Queens (Morningstar) — Morningstar: Buffs last 20% longer. Magik: +500 Critical Rating and +500 Critical Damage while Limbo is active. Unique Synergy: Does not stack with duplicate synergies. | Sisters of the Abbey (Nico Minoru) — Nico Minoru: New Pre-Fight spell: Ritual – Nico consumes 30% of her current Health at the start of the fight and stores it as Adrenaline. Other Synergy Champions: +30% Stimulate Passive while Blocking. Unique Synergy: Does not stack with duplicate synergies. | Stuck In Limbo (Platinumpool) — Platinumpool: Increase the chance to draw the Payback Card. Solo Synergy. | Dimensional Buddies (Purgatory) — #Dimensional Beings: Gain Bleed Immunity, 20% increased Ability Accuracy, and +900 Armor Rating. Unique Synergy: Does not stack with duplicate synergies. | Another Dimension (Spot) — Spot: Portal Block gains a flat 10% chance to Resist Unblockable and Heavy Attacks per Spot. Magik: While the Opponent has 0 power, gain a Fury Buff increasing Attack Rating by 15%. Unique Synergy: Does not stack with duplicate synergies. | Friends - Level 3 (Storm) — All Champions: +130 Armor Rating. | Friends - Level 3 (Sunspot) — All Champions: +130 Armor Rating. Increased to up to +330 based on Sunspot's Signature Level. | Family - Level 3 (Unstoppable Colossus) — All Champions: +6% Health. | SelfFriends (Warlock) — Warlock: Special Attacks generate -70% less Power in Opponents. Magik: Attack Rating is increased by 50% while in Limbo. Unique Synergy: Does not stack with duplicate synergies. | Next In Line (Wong) — Wong: Spell durations are increased by 20%. Magik: If the Opponent has 1 or more Buffs active, Special Attack 1 is Passively Unblockable. Unique Synergy: Does not stack with duplicate synergies.",
   "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Magik",
   "bestRelic": "Ghost Rider battlecast (Degeneration synergy)",
-  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-magik/"
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-magik/",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Time in Limbo restores Health, which offsets suicide damage.",
+  "rotations": {
+    "short": "Fill a Power Bar to enter Limbo, then use SP2 to Power Lock.",
+    "long": "Keep throwing Specials for Limbo time, and use SP3 to strip all Buffs."
+  },
+  "defenseTips": "Bring a champion who does not rely on Buffs or Power gain, and Heal Block her."
 }

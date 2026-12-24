@@ -24,11 +24,20 @@
     "Special 3 (From Limbo With Love): 60s cooldown; Power Steals all full Bars of Power (gains 50% stolen); after 10s, opponent gains a 15s Power Gain Buff (50% Bar) per Bar stolen."
   ],
   "awakening": {
-    "summary": "The Goblin Queen - Starts Quest with 1 Goblin Horde (+1 on defeating Defender, max 1-4 rounded down); starts each fight with 5-20% Uncanny Passive per Horde until Special activation; Pre-Fight Menu spends Hordes for Crib Swap (Nullifies opponent's first Buff; after 15s opponent gains 30s +X (2★ 231.82 / 3★ 252.27 / 4★ 272.73 / 5★ 286.36 / 6★ 306.82 / 7★ 375) Cruelty Buff) and Goblin Instigators (inflicts 30% Infuriate Debuff while pit is active)."
+    "summary": "The Goblin Queen - Starts Quest with 1 Goblin Horde (+1 on defeating Defender, max 1-4 rounded down); starts each fight with 5-20% Uncanny Passive per Horde until Special activation; Pre-Fight Menu spends Hordes for Crib Swap (Nullifies opponent's first Buff; after 15s opponent gains 30s +X (2★ 231.82 / 3★ 252.27 / 4★ 272.73 / 5★ 286.36 / 6★ 306.82 / 7★ 375) Cruelty Buff) and Goblin Instigators (inflicts 30% Infuriate Debuff while pit is active).",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Goblin Hordes that carry through the quest."
   },
   "notableSynergies": [],
   "synergyBonuses": "Identity Crises (Jean Grey, Phoenix: Madelyne & Jean Force Field starting integrity +10%; Phoenix gains indefinite Untouchable Passive when Cosmic Flame Aura Stun fails due to Immunity); Unhappy Family (Cyclops (Blue Team), Cable: -5% Health, +10% Attack); The Monster Who Created Me (Mister Sinister: 3s 20% Hinder Debuff at fight start per Madelyne Pryor on team); Keys to the Kingdom (Magik: Madelyne Special Inexorable works vs non-Science; Magik starts with 10% Uncanny Passive until Special); Harm Implements (Vox: Madelyne Force Field capped at 50% max, excess 10% Instantly Regenerates; Vox Corrupted Intensify cap 20, replaced stacks inflict 10% Attack Instant Degeneration); All New Sisterhood (Lady Deathstrike, Psylocke, Spiral, Enchantress: +3% Attack per female Champion); Ghosts and Goblins (Ghost, Green Goblin: +3% Attack per #Villain); How Low Can You Go? (Dormammu, Mephisto, Kindred, Purgatory: +3% Attack per #Dimensional Being). || Incoming: Super Specimen (Cassandra Nova) — Synergy Champions: Activating a Special Attack 2 triggers the following non-stacking effects for 20 seconds:. Cassandra Nova: Inflict a 450 Energy Vulnerability Passive. Madelyne Pryor: +450 Bulwark Passive. Unique Synergy: Does not stack with duplicate synergies. | The Caliber of One’s Soul (Pixie) — Pixie: 33% increased personal Power Efficiency potency. Madelyne Pryor: Madelyne triggers the effects of her Opponent entering the pit on activation of Special Attack 2. Unique Synergy: Does not stack with duplicate synergies.",
   "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Madelyne_Pryor",
   "bestRelic": "Iron Fist battlecast (Buff Potency Down stacks with her Hinder)",
-  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-madelyne-pryor/"
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-madelyne-pryor/",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Force Field blocks Bleed while attacking, so Double Edge is cheap.",
+  "rotations": {
+    "short": "Interrupt to place Misery and weaken Buffs with SP1.",
+    "long": "Charge Heavies to keep the Force Field up, use SP2 to Hinder and SP3 to steal Power."
+  },
+  "defenseTips": "Avoid Buffs and do not attack into Heavy openings."
 }

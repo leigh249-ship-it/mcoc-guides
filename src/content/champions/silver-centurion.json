@@ -24,9 +24,19 @@
     "Special 3 (Electrical Cage): Activates Lock-On unconditionally. Inflicts 28s Slow Debuff and 10s Power Drain Debuff removing 1 Bar of Power (+25% Bar per Plasma stack)."
   ],
   "awakening": {
-    "summary": "Improved Lock-On - Passive: Personal Shock and Plasma Debuffs become Passives and their duration is increased by X% (5 - 14.99% [2-4 Star] / 5.49 - 25% [5-6 Star]). While Locked-On, Block Proficiency is increased by +X (188.89 - 1133.41 to 284.51 - 3375.07)."
+    "summary": "Improved Lock-On - Passive: Personal Shock and Plasma Debuffs become Passives and their duration is increased by X% (5 - 14.99% [2-4 Star] / 5.49 - 25% [5-6 Star]). While Locked-On, Block Proficiency is increased by +X (188.89 - 1133.41 to 284.51 - 3375.07).",
+    "needed": "Nice to Have",
+    "sigLevel": "Longer Shocks and Plasma, which become Passives."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Pet Pals (Squirrel Girl, Mole Man) — Silver Centurion: If the Opponent is suffering less than 5 stacks of Plasma, Special Attack 2 inflicts one extra Plasma. Squirrel Girl, Mole Man: +20% Attack Rating during Special Attack 1. Unique Synergy: Does not stack with duplicate synergies. | Patriot Garrison (Captain America, Captain America (Infinity War), Captain America (WWII)) — Captain America, Captain America (Infinity War), Captain America (WWII): Each time the Opponent is immune to a Stun effect, gain an Unstoppable Buff for 1 second. Unique Synergy: Does not stack with duplicate synergies. | Asgardian Republic (Thor (Jane Foster), Thor, Thor (Ragnarok)) — Thor: Landing any Special Attack inflicts a Shock Debuff dealing 40% of Attack over 8 seconds. Thor (Jane Foster): Personal Shock effects last 25% longer. Thor (Ragnarok): Heavy Attacks inflict a Shock Debuff, dealing 50% of Attack over 8 seconds. Unique Synergy: Does not stack with duplicate synergies. | Iron Men (Iron Man, Iron Man (Infinity War), Superior Iron Man) — Silver Centurion: While Locked-On Special Attack 1 inflicts Energy Vulnerability, decreasing Energy Resistance by 15% for 10 seconds. Iron Man (Infinity War): Each Molecular Armor effect increases the potency of Armor Break by 10%. Superior Iron Man: Increase the potency of Superior Fury and Armor Up's by 25%. Iron Man: Special Attacks inflict a Plasma Passive dealing 40% of Attack over 6 seconds. Unique Synergy: Does not stack with duplicate synergies. | Champions of Battleworld (Sorcerer Supreme, Storm (Pyramid X), Jabari Panther) — Silver Centurion: Critical Rating is increased by +397. Solo Synergy. | Family - Level 3 (War Machine) — All Champions: +6% Health. || Incoming: Cybernetics Upgrade – Blitz (Gamora) — Gamora: Personal Buffs gain +20% duration. Begin the fight with 1 Fury and 1 Cruelty Buff. Synergy Champions: +5% Attack Rating. Unique Synergy: Does not stack with duplicate synergies. | Champions of Battleworld (Jabari Panther) — Jabari Panther: Stun Debuffs inflicted on the Opponent last 0.7 second(s) longer. Unique Synergy: Does not stack with duplicate synergies. | Silver Linings (Silver Samurai) — Silver Samurai: Medium and Heavy Attacks gain +155 Critical Rating. All #Silver Champions: +155 Critical Damage Rating. Unique Synergy: Does not stack with duplicate synergies. | Champions of Battleworld (Sorcerer Supreme) — Sorcerer Supreme: Rapidly gain a Bar of Power at the start of the Fight. Solo Synergy. | Champions of Battleworld (Storm (Pyramid X)) — Storm (Pyramid X): Opponent Nullify effects suffer -50% Ability Accuracy. Solo Synergy.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Silver_Centurion"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Silver_Centurion",
+  "suicideRating": "Friendly",
+  "suicideNotes": "His Armor Up grants Bleed immunity, so Double Edge is mostly free while it lasts.",
+  "rotations": {
+    "short": "Get Lock-On ready and use SP1 to Heal Block.",
+    "long": "Fuse Shock and Incinerate into Plasma, then fire a Special."
+  },
+  "defenseTips": "Break his Armor Up, or use Shock immunity.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-silver-centurion/"
 }

@@ -17,9 +17,19 @@
     "Buried Alive: Inflicts a 2-second Stun Debuff and an Armor Break Debuff (-X Armor Rating (2★ 1133.33 / 3★ 1233.33 / 4★ 1333.33 / 5★ 1400 / 6★ 1500 / 7★ 1833.33) for 25s, max 1)."
   ],
   "awakening": {
-    "summary": "Galactus' Favor (Passive): If Terrax has <1 Power Cosmic at fight start, gains 2; starts each fight with Rock Field active and 33.03–66% (33.08–66% on 2–4★) of Max Power."
+    "summary": "Galactus' Favor (Passive): If Terrax has <1 Power Cosmic at fight start, gains 2; starts each fight with Rock Field active and 33.03–66% (33.08–66% on 2–4★) of Max Power.",
+    "needed": "Nice to Have",
+    "sigLevel": "Starts fights with Rock Field and more Power."
   },
   "notableSynergies": [],
   "synergyBonuses": "Heralds of Galactus (Silver Surfer, Air-Walker, Cosmic Ghost Rider: Terrax gains +1 Indestructible Charge Buff when Rock Field starts); Death & Resurrection (Phoenix: Terrax Well-Timed Blocks +3% Power Bar; Phoenix +50% Rite of the Phoenix Buff duration); Elders' Game (Red Hulk, Mordo: Terrax +15% Armor Break chance in Rock Field; Red Hulk Heavy consumes Heat Charge for 50% Armor Break 8s; Mordo Heavy-charge Evade 25s cooldown); Prisoner (Annihilus: Terrax +15% Attack Rating; Annihilus Fury Buffs +1s). || Incoming: Heralds of Galactus (Air-Walker) — Air-Walker: Cross Fight Ability – The first fight Air-Walker participates in grants him an indefinite Precision Buff, increasing Critical Rating by +450 for that fight and the next 2 fights he participates in. Solo Synergy. | Heralds of Galactus (Cosmic Ghost Rider) — Cosmic Ghost Rider: Once Per Fight: Dash Back and Hold Block for 1.2 seconds, the next Judgment you attempt to trigger has -100% Ability Accuracy. Unique Synergy: Does not stack with duplicate synergies. | Benders Of Earth (Dust) — Synergy Champions: +4% Attack Rating for each unique Synergy Champion on the team. | Heralds across the Battlerealm - III (Galan) — Terrax: If this Champion is a Herald, Terrax gains +60% Combat Power Rate while Rock Field is active. Unique Synergy: Does not stack with duplicate synergies. | Fantastic Fiends (Mole Man) — Mole Man: While Frenzied, Mole Man’s attacks lower Defensive Ability Accuracy by 50% fighting against the #Fantastic Four. Terrax: 20% chance to Purify a Debuff. Unique Synergy: Does not stack with duplicate synergies. | Herald of Galactus (Silver Surfer) — Silver Surfer: Once per fight, if Silver Surfer were to lose more than 25% of his life in a single hit he instead consumes the Power Cosmic Buff and gains an Indestructible Buff for 6 seconds. Solo Synergy. | Teammates - Level 3 (The Hood) — All Champions: +5% Perfect Block Chance. | Cosmic Control (The Overseer) — The Overseer: Increase Cosmic Mode duration by 0.66 second(s) per Gamma Power. Terrax: When Heavy Charging gains an Unstoppable Buff that lasts for 1 second(s). If Struck while this effect is up, it goes on cooldown for 25 seconds. Unique Synergy: Does not stack with duplicate synergies. | Polearm Pals (The Serpent) — Synergy Champions: Striking the Opponent while their back is against the wall grants a 500 potency Cruelty Buff for 6 seconds. This does not reapply if active. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Terrax"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Terrax",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Bleed immune, so Double Edge is free.",
+  "rotations": {
+    "short": "Use SP1 for Attack Charges.",
+    "long": "Stay close while Rock Field is up and use Heavies to add damage."
+  },
+  "defenseTips": "Keep your distance; his Rock Field damage grows while he is near you.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-terrax/"
 }

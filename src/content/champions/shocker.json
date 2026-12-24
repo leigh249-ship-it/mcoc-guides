@@ -21,9 +21,19 @@
     "Special 3 (Excessive Property Damage): An overwhelming force blasts back the opponent before Shocker finishes the job himself. Gain a 100% Energize Passive until the next time Shocker reaches 2 Bars of Power. While this Energize is active, Vibro-Shock Charge max is increased to 150."
   ],
   "awakening": {
-    "summary": "Percussive Kickback - Always Active: Whenever Shocker is Stunned or the Opponent gains a Prowess, gain 3 Vibro-Shock Charges. Shocker’s first Special Attack 1 in each fight costs X% less Power. [Power Cost % by tier (2★–7★): 2★–4★: 10 - 80% | 5★–7★: 10 - 100%]"
+    "summary": "Percussive Kickback - Always Active: Whenever Shocker is Stunned or the Opponent gains a Prowess, gain 3 Vibro-Shock Charges. Shocker’s first Special Attack 1 in each fight costs X% less Power. [Power Cost % by tier (2★–7★): 2★–4★: 10 - 80% | 5★–7★: 10 - 100%]",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Charges when he is Stunned or you gain Prowess."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Don’t Mock the Shocker! (Punisher, Spider-Man (Classic)) — Shocker: At 50+ Vibro-Shock Charges, Defenders are 50% more likely to activate Special Attacks. Solo Synergy: Only affects this Champion and does not stack. | Insidious (Doctor Octopus, Mysterio, Rhino, Scorpion, Daredevil (Classic)) — Synergy Champions: +250 Critical Resistance, doubled when fighting #Spider-Verse Heroes. Unique Synergy: Does not stack with duplicate synergies. | No Safe is Safe (Ant-Man, Black Cat) — Ant-Man: The final hit of Special Attack 1 gains +5% Attack Rating for each Debuff on the Opponent. Black Cat: Hits that steal the Calling Card are Guaranteed Critical Hits. Shocker: While Unblockable, gain +25% Attack Rating. Unique Synergy: Does not stack with duplicate synergies. | Homecoming Crasher (Spider-Man (Stark Enhanced), Vulture, Silk) — Synergy Champions: Medium Attacks inflict a Damage Over Time Debuff dealing 20% of Attack over 2 seconds. The type of Debuff is specific to each Synergy Champion. Shocker: Shock Debuffs. Silk, Spider-Man (Stark Enchanced): Rupture Debuffs. Vulture: 10% Disintegration Debuffs. Unique Synergy: Does not stack with duplicate synergies. | You Can't Escape Me! (Spider-Man (Symbiote)) — Shocker: Activating a Special Attack inflicts a non-stacking 50% Cowardice Debuff for 10 seconds. Spider-Man (Symbiote): Activating a Special Attack grants a True Strike Buff for 10 seconds. Unique Synergy: Does not stack with duplicate synergies. || Incoming: Sinister Substitutes (Sandman) — Synergy Champions: When fighting #Heroes, Combat Power Rate is increased by 10%. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Shocker"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Shocker",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity and no healing.",
+  "rotations": {
+    "short": "Reach 50 Charges, then land a fully charged Heavy.",
+    "long": "Hold 50 or more Charges for Unblockable dashes and Auto-Block, then cash in with the Heavy."
+  },
+  "defenseTips": "His damage sits in one Heavy hit, so bring a champion that caps damage.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-shocker/"
 }

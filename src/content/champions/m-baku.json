@@ -21,11 +21,20 @@
     "Special 3 (Ghekre’s Grace): Call upon the spirit of Ghekre to finish off the Opponent. Purify all Debuffs and gain a non-stacking +X Fury Passive for 60 seconds with +10% flat potency per Debuff Purified. Max potency increase: +40%. [Attack Rating by tier (2★–7★): 2★: 17.9 | 3★: 47.6 | 4★: 119.3 | 5★: 239.2 | 6★: 408.1 | 7★: 1036.4] Gain +5 Combo Meter and an indefinite Cleanse Passive for each Debuff Purified this way. Max Cleanses: 5."
   ],
   "awakening": {
-    "summary": "The Fearless One - Always Active: While Unstoppable, M’Baku gains +X% Combat Adrenaline. [Adrenaline % by tier (2★–7★): 2★: 15.22 - 26% | 3★: 15.22 - 26% | 4★: 15.22 - 26% | 5★: 15.22 - 35% | 6★: 15.22 - 35% | 7★: 15.22 - 35%] When an Evade or Auto-Block fails to trigger due to True Accuracy, M’Baku deals a burst of X Direct Damage. Cooldown: 5 seconds. [Direct Damage by tier (2★–7★): 2★: 179 | 3★: 476 | 4★: 1193 | 5★: 2392 | 6★: 4081 | 7★: 10364] Reaching 50 Combo Meter for the first time each fight indefinitely increases the duration of M’Baku’s personal Furies by X%. [Duration % by tier (2★–7★): 2★: 10.02 - 20.38% | 3★: 10.02 - 20.38% | 4★: 10.02 - 20.38% | 5★: 10.02 - 25.01% | 6★: 10.02 - 25.01% | 7★: 10.02 - 25.01%]"
+    "summary": "The Fearless One - Always Active: While Unstoppable, M’Baku gains +X% Combat Adrenaline. [Adrenaline % by tier (2★–7★): 2★: 15.22 - 26% | 3★: 15.22 - 26% | 4★: 15.22 - 26% | 5★: 15.22 - 35% | 6★: 15.22 - 35% | 7★: 15.22 - 35%] When an Evade or Auto-Block fails to trigger due to True Accuracy, M’Baku deals a burst of X Direct Damage. Cooldown: 5 seconds. [Direct Damage by tier (2★–7★): 2★: 179 | 3★: 476 | 4★: 1193 | 5★: 2392 | 6★: 4081 | 7★: 10364] Reaching 50 Combo Meter for the first time each fight indefinitely increases the duration of M’Baku’s personal Furies by X%. [Duration % by tier (2★–7★): 2★: 10.02 - 20.38% | 3★: 10.02 - 20.38% | 4★: 10.02 - 20.38% | 5★: 10.02 - 25.01% | 6★: 10.02 - 25.01% | 7★: 10.02 - 25.01%]",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Adrenaline while Unstoppable and damage when Evades fail."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Gorilla Warfare (Jabari Panther) — M'Baku: Charging a Heavy Attack grants a personal Unstoppable. Knocking the Opponent into a wall from outside their corner with a Heavy Attack deals an additional burst of Direct Damage equal to 100% of the hit damage the Opponent has taken during the attack. Cooldown: 10 seconds. Jabari Panther: When Jabari Panther would gain a Huntress Charge while the Hunt is active, pause the Hunt for 1 second. Unique Synergy: Does not stack with duplicate synergies. | Voices of Wakanda (Black Panther, Black Panther (Civil War)) — M'Baku: During the Opponent’s Special Attacks, personal Bleeds have 25% reduced Tick Rate. Black Panther, Black Panther (Civil War): Activating a Special Attack grants a +10% Fury Passive for the duration of the attack and 10 seconds after. Unique Synergy: Does not stack with duplicate synergies. | A Worthy Challenger (Namor) — M'Baku: Mighty Roar passively grants 35% Spirit. This goes on cooldown until a Striker is activated. Namor: Start each fight with 3 Outrage that are retriggered when IMPERIUS REX ends. Unique Synergy: Does not stack with duplicate synergies. | Bark at the Moon (Werewolf By Night, Sabretooth) — Synergy Champions: After performing a personal roar or howl ability, gain a non-stacking 10% Vicious Passive for 5 seconds. Unique Synergy: Does not stack with duplicate synergies. | Wakanda’s Family (Okoye, Shuri) — All Champions: +6% Health. | Wakanda’s Enemy (Cull Obsidian, Proxima Midnight, Attuma, Corvus Glaive) — All Champions: +155 Critical Rating.",
   "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/M'Baku",
   "bestRelic": "Valkyrie (helps through Block and builds Spirit for more Strikers)",
-  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-mbaku/"
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-mbaku/",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity and no healing.",
+  "rotations": {
+    "short": "Finish a Heavy for Mighty Roar, then attack with Fury up.",
+    "long": "Keep combo past 40 and use SP1 to refresh Furies."
+  },
+  "defenseTips": "Avoid relying on Evade or Auto-Block against his True Accuracy, and do not rely on Coldsnap."
 }

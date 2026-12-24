@@ -7,16 +7,30 @@
     "#Dimensional Being",
     "#Size: M"
   ],
-  "immunities": ["Immune to Poison, Frostbite and Coldsnap","Immune to Passive Ability Accuracy modifications","Resists Incinerate: takes no Energy Damage from it and generates 12% of a Bar of Power per second instead"],
+  "immunities": [
+    "Immune to Poison, Frostbite and Coldsnap",
+    "Immune to Passive Ability Accuracy modifications",
+    "Resists Incinerate: takes no Energy Damage from it and generates 12% of a Bar of Power per second instead"
+  ],
   "utility": [
     "Soul Imprisonment: Consumes 1 Persistent Soul Charge to imprison Opponent's Soul (-100% chance to activate Buffs for 15s); Incinerates Opponent for X Energy Damage (2★ 103.8 / 3★ 274.8 / 4★ 688.8 / 5★ 1380.6 / 6★ 2356.2) over 4s, removing Perfect Block Chance and reducing Block Proficiency by 50%.",
     "Aura of Incineration: Activates an Aura of Incineration around himself for 8 seconds.",
     "Alternate Reality: Once per fight, instantly drains up to 2 Power Bars from Opponent; if maximum is drained, activates Aura of Incineration for the rest of the fight."
   ],
   "awakening": {
-    "summary": "Burning Aura (When Attacked): 6.32–18.98% for 5s (5.4–14.98% for 4s on 2–4★) chance to activate Aura of Incineration (+120% chance on Well-Timed Blocks); Immune to Passive Ability Accuracy Modifications."
+    "summary": "Burning Aura (When Attacked): 6.32–18.98% for 5s (5.4–14.98% for 4s on 2–4★) chance to activate Aura of Incineration (+120% chance on Well-Timed Blocks); Immune to Passive Ability Accuracy Modifications.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds chances to activate the Aura when struck."
   },
   "notableSynergies": [],
   "synergyBonuses": "Demons (Dormammu: Mephisto & Dormammu +80% Energy Resistance while taking DoT); Soul Seeker (Morningstar: Morningstar starts with 1 Power Bar; Mephisto +1 Soul at fight start); Pact with a Demon (Ghost Rider, Doctor Strange: Mephisto +70% Incinerate potency; Doctor Strange +10% Regen potency; Ghost Rider +10% Attack). Incoming: Black Widow (Claire Voyant), Blade, Cassie Lang, Diablo, Guillotine 2099, Hela, Hulk (Immortal), Iron Man (Infamous), Kindred, Madelyne Pryor, Morningstar, Odin, Omega Red, Pixie, Purgatory, Scarlet Witch, She-Hulk, Silver Surfer, Spot, Sunspot, Symbiote Supreme, The Champion.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Mephisto"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Mephisto",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Immune to Poison, so Liquid Courage is free, and awakened Souls fuel Regeneration.",
+  "rotations": {
+    "short": "Use SP2 for the Aura of Incineration.",
+    "long": "Spend Soul Charges with SP1, keep the Aura up and use SP3 once to drain Power."
+  },
+  "defenseTips": "Do not lean on Buffs, and use non-contact attacks while his Aura burns.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-mephisto/"
 }

@@ -19,9 +19,19 @@
     "Special 3 (Scent of Blood): Gains Rage Charges up to 25 and goes Berserk; 100% chance for 15s Bleed (10462 shown)."
   ],
   "awakening": {
-    "summary": "Boundless Rage (Passive) - Decreases Berserk Rage Cooldown by 2-7s; starts fight with Regeneration Buff scaled to Rage Charges ended last fight (max 25; tiers include 2355.68-4709.7, 4019.62-8036.4, 10209.76-20412.3)."
+    "summary": "Boundless Rage (Passive) - Decreases Berserk Rage Cooldown by 2-7s; starts fight with Regeneration Buff scaled to Rage Charges ended last fight (max 25; tiers include 2355.68-4709.7, 4019.62-8036.4, 10209.76-20412.3).",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Regeneration at fight start."
   },
   "notableSynergies": [],
   "synergyBonuses": "A Gang of… (Wolverine, Old Man Logan, Wolverine (X-23): Regen Buffs grant +15% Attack Rating); Lab Partners (Sabretooth: +15% Bleed Debuff potency); Trophy Case (Kang the Conqueror, Thanos, Goldpool: Weapon X starts with 5 Rage charges; Goldpool/Thanos/Kang start with 15s +50% Base Attack Fury Buff). || Incoming: Mongrels (Enemies) - Level 3 (Franken-Castle) — All Champions: +155 Critical Rating. | Adamantium Arrows (Hawkeye) — Hawkeye: Arrow Strikes remove all Rock Stacks & Rock Charges from the opponent. Synergy Champions: +7% Attack Rating. Unique Synergy: Does not stack with duplicate synergies. | True Hatred (Lady Deathstrike) — Lady Deathstrike: When defeating #X-Men, gain a Cross-Fight Fury Buff, increasing Attack Rating by 20%. The Fury Buff potency increases by 200% when defeating any Wolverine. Wolverine (Weapon X): When a personal Bleed Debuff is Purified, inflict a Passive Bleed with the same duration and 70% of the potency. Unique Synergy: Does not stack with duplicate synergies. | Rage On (Mangog) — Mangog: When becoming Enraged, inflict the Opponent with a 5 seconds Suppression Debuff reducing their Combat Power Rate by 30%. Solo Synergy. | Bunker Punks (Silk) — Silk: +500 Armor Rating and Block Proficiency. Solo Synergy. | Looking For A Hand? (Silver Samurai) — Silver Samurai: While the Opponent is cornered, gain +300 Critical Rating. Other Synergy Champions: While either Champion is cornered, personal Bleed Debuffs gain 20% increased potency. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Wolverine_(Weapon_X)"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Wolverine_(Weapon_X)",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Takes half potency from Bleeds, and awakened he starts with Regeneration.",
+  "rotations": {
+    "short": "Build 15 Rage, then use SP1 to go Berserk.",
+    "long": "Keep hitting to hold Berserk and use SP3 to refill Rage."
+  },
+  "defenseTips": "Armor Break him and Heal Block his Regeneration.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-wolverine-weapon-x/"
 }

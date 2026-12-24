@@ -20,11 +20,20 @@
     "Special 3 (Mega Visor Blast): Inflicts 15s Degeneration Passive (528 to 30504 by tier). Grants 10s 33% Energize Passive (paused during Specials; locks SP3 and stops SP1/SP2 from granting opponent Power) and 6s Unblockable Buff."
   ],
   "awakening": {
-    "summary": "Ultimate Asgardian Weapon - Passive: Personal Power Gain pauses at 3 Bars; while Power Gain is active, SP3 damage rises by 1-42.5% (2-4★) / 2.2-50% (5-7★). Protection potency rises by 1-4.25% / 1.03-5% per Buff. When struck, inflicts instant Rupture (40% prevented damage as Physical, capped at 70.4-4067.2 by tier) destroying Indestructible/Immortality Buffs."
+    "summary": "Ultimate Asgardian Weapon - Passive: Personal Power Gain pauses at 3 Bars; while Power Gain is active, SP3 damage rises by 1-42.5% (2-4★) / 2.2-50% (5-7★). Protection potency rises by 1-4.25% / 1.03-5% per Buff. When struck, inflicts instant Rupture (40% prevented damage as Physical, capped at 70.4-4067.2 by tier) destroying Indestructible/Immortality Buffs.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds SP3 damage during Power Gain."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Asgardian Weapon (Odin, Loki) — The Destroyer: +20% Fury potency. Odin: Activating a Special Attack 2 grants a Placebo Buff that has no effect and lasts for the duration of the Special. Loki: After a Buff Steal, all remaining Buffs have a 50% chance to be Nullified. Unique Synergy: Does not stack with duplicate synergies. | Soul Possession (The Overseer, Maestro (Cosmic)) — The Destroyer: The first hit of a Special Attack Destroys one Unstoppable and Unblockable Buff on the Opponent, replacing them with Rubble Buffs that last 10 seconds. Maestro (Cosmic): +25% Cosmic Radiation potency. The Overseer: Personal Taunt Cooldown is reduced by 10 seconds. Unique Synergy: Does not stack with duplicate synergies. | Piloted (Peni Parker, Howard the Duck) — The Destroyer: +2750 Energy Resistance. Peni Parker: +25% Power Burn potency. Howard the Duck: When the Opponent Purifies a Stun Debuff, or is Immune to it, gain 1 personal Fury Buff. Unique Synergy: Does not stack with duplicate synergies. | Armored Bodies (Morningstar) — The Destroyer: +4458 Attack Rating during Special Attack 1. Morningstar: +1178 Critical Rating during Special Attack 1. Unique Synergy: Does not stack with duplicate synergies. | Enemies - Level 3 (Thor, Thor (Jane Foster), Thor (Ragnarok), Hercules, Hulk) — All Champions: +155 Critical Rating. || Incoming: Minister of Justice (The Serpent) — Synergy Champions: While the Opponent is below 25% Max Health, gain a 20% Flourish Passive. Unique Synergy: Does not stack with duplicate synergies.",
   "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/The_Destroyer",
   "bestRelic": "Ghost Rider (stronger, extra Degeneration for the Special 2 loop) or Juggernaut",
-  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-the-destroyer/"
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-the-destroyer/",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Bleed and Poison immune, so Double Edge and Liquid Courage are free.",
+  "rotations": {
+    "short": "Intercept and punish for Charges, then use SP2.",
+    "long": "Build to 100 Charges for 4 Bars of Power and spend them on Specials."
+  },
+  "defenseTips": "Use non-Damaging Debuffs or Wither."
 }

@@ -9,21 +9,26 @@
     "#Size: L"
   ],
   "immunities": [
-    "Passive: resistant to Bleed effects, reducing their potency and duration by 65%",
+    "Resistant to Bleed and Coldsnap: 65% less potency and duration (scales with Class Relationships)",
     "Base Physical Resistance: 255 to 337",
     "Base Energy Resistance: -157 to -209 (a weakness)"
   ],
   "utility": [
-    "How to play: choose your form by how much Health you bring in: above half for damage, below half for survival.",
-    "Always Active: incoming Bleeds are 65% weaker and shorter.",
-    "Freestyle (over 50% Health): Critical Hits have a 60% chance to Bleed for 121.8 to 2775.5 (2★ to 6★) over 4s.",
-    "Acrobatic (under 50% Health): 85% chance to cut Physical Critical Damage taken by 85%, and the Opponent gains 55% less Power when struck.",
-    "Special 1 (Freestyle Combat): Employs Freestyle combat form (Critical hits have 60% chance to inflict 121.8 to 2775.5 (2★ to 6★) Bleed damage over 4s). 55% chance to Stun for 1.5 seconds.",
-    "Special 2 (Acrobatic Kicks): Employs Acrobatic combat form (85% chance to reduce incoming Physical Critical Damage by 85%, opponent gains 55% less Power when hit). 80% chance to Stun for 2.5 seconds.",
-    "Special 3 (Animalistic Instincts): Increases Attack by X (5.22 / 13.89 / 34.77 / 69.72 / 118.95) per hit in the combo meter, up to a maximum of 150% total Attack increase."
+    "How to play: track the Rupture Counter and make the hit that empties it a Medium, then build Uncanny and spend it on an Empowered Special.",
+    "Ability Accuracy: can't be reduced by Skill champions. Against other non-Tech classes this covers his own abilities, but not his Evade or Unstoppable.",
+    "Regeneration Rate can't be reduced below 100% (Tech champions can take it to 40%).",
+    "Regeneration: 25% of the damage from a Critical Hit, 40% of Physical Thorns damage, and 1% of Max Health over 20s for every 15 hits in the Opponent's combo (max 3).",
+    "Rupture Counter: starts at 8 and drops with Basic hits. At 0 it resets and inflicts a 1381.2 Rupture for 20s (two if a Medium empties it, max 20). Being knocked down by a Heavy or having a Special punished adds 2 to the counter. As a Defender, blocked Basic hits count.",
+    "His personal Ruptures tick 50% faster during his Specials, plus twice the total potency of Daunted on the Opponent.",
+    "Uncanny: one 6% stack per 2 Ruptures (max 5, or 7 as a Defender). At max, the next Special 1 or 2 is Empowered: 80% Daunted and Root for the attack, and each hit inflicts a 3683.2 Rupture (half potency through Block). It then removes all Uncanny.",
+    "Special 1 (Flurry Kicks): Regeneration of 2% missing Health over 20s (max 2) and a 50% Daunted for 22s (max 2). As a Defender, overstacking the Daunted gives Uncanny unless he is Heal Blocked.",
+    "Special 2 (Breaking Strikes): each hit inflicts a 736.64 Rupture per Rupture on the Opponent. If it misses, he gains Uncanny and Evades for 4s.",
+    "Special 3 (Animalistic Instincts): refreshes his Daunteds and Counter Ruptures and inflicts 6 Ruptures of 2762.4 over 20s."
   ],
   "awakening": {
-    "summary": "Chain Combo - Passive: In Freestyle form, Medium-Light-Light-Light-Medium combo inflicts X Direct Damage per blow (8.7-48.68 to 240.32-1313.41) and increases Critical Rating by X (89.47-118.42) for 5s. In Acrobatic form, Block-Medium-Light-Light-Medium combo Regenerates X Health per move (6.71-37.57 to 185.68-1031.87) and reduces opponent Power gain by 50% for 5s."
+    "summary": "The Real McCoy: doubles the base potency of his Regenerations. If his Special is punished while he isn't Unstoppable, the next one grants Unstoppable for 4s. Being Stunned by Parry inflicts 2 Ruptures (1 more while Unstoppable or Evading).",
+    "needed": "Nice to Have",
+    "sigLevel": "Doubles Regeneration and adds counters to punishes and Parry, mostly a defense boost."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Friends - Level 3 (Gambit) — All Champions: +130 Armor Rating. | Enemies - Level 3 (Iron Patriot) — All Champions: +155 Critical Rating. | Masterminds - Level 3 (Superior Iron Man, Black Panther) — All Champions: +15% Attack Rating once a Combo of 15 or more hits is reached. | Mutant Agenda - Level 3 (Nightcrawler, Colossus) — Mutant Champions: Special Attack hits gain +12% Attack Rating. || Incoming: Mutant Agenda - Level 3 (Archangel) — Mutant Champions: Special Attack hits gain +12% Attack Rating. | The Destiny Inside Me (Bastion) — Bastion: For each defeated Synergy Champion on the team, gain +6% Attack Rating. Mutant Champions: For each Mutant Champion on the team, gain +4% Attack Rating. Unique Synergy: Does not stack with duplicate synergies. | Mutant Evolution (Captain America (Infinity War)) — Mutant Champions: Gain a permanent Passive +20% Prowess. Unique Synergy: Does not stack with duplicate synergies. | Friends - Level 3 (Colossus) — All Champions: +130 Armor Rating. | Teammates - Level 3 (Dark Phoenix) — All Champions: +5% Perfect Block Chance. | Beauty and the Beast (Elsa Bloodstone) — Elsa Bloodstone: The Cooldown for Elsa’s Evade counter attack is reduced by 2 seconds. Beast: Beast’s Special 3 Fury is maintained until his Combo Meter is Lost. Unique Synergy: Does not stack with duplicate synergies. | Teammates - Level 3 (Gambit) — All Champions: +5% Perfect Block Chance. | Cybernetics Upgrade - Tactics (Gamora) — Gamora: Godslayer Strike recharges 20% faster. Additionally, gain +20% Attack Rating during Special Attacks. Synergy Champions: +5% Attack Rating. Unique Synergy: Does not stack with duplicate synergies. | Furry Frenemies (Hit-Monkey) — Hit-Monkey: Critical Hits have a 30% chance to Armor Break the Opponent for 6 second(s), reducing their Armor Rating by 700. Beast: Activate Combo Shield for 5 second(s) when this Champion would lose their Combo Meter from being struck. This activates only once per fight. Unique Synergy: Does not stack with duplicate synergies. | Teammates - Level 3 (Karnak) — All Champions: +5% Perfect Block Chance. | Big Game (Kraven) — Synergy Champions: Stunning a Stun Immune Champion will instead inflict a non-stacking Concussion Debuff, reducing Ability Accuracy by 60% for 5 second(s). Unique Synergy: Does not stack with duplicate synergies. | Enemies - Level 3 (Lady Deathstrike) — All Champions: +155 Critical Rating. | Beach Bods (Namor) — All Champions: Each member of this Synergy increases the team's Attack Rating by +8% for as long as they are alive (max 24%). Unique Synergy: Does not stack with duplicate synergies. | Friends - Level 3 (Nightcrawler) — All Champions: +130 Armor Rating. | Teammates - Level 3 (Phoenix) — All Champions: +5% Perfect Block Chance. | Gateway (Professor X) — All Mutants and X-Men except Professor X: Gain 6% of a bar of Power every 10 second(s) for each Cerebro Charge. Max 24%. Beast: Increase the duration of Freestyle and Acrobatic Combo Success by 5 second(s). Unique Synergy: Does not stack with duplicate synergies. | Break Out (Quicksilver) — Quicksilver: Whiplash damage increases by 25%. Beast: Reduce the Opponent’s Purify Ability Accuracy by -100% for 3 second(s) after a Well-Timed Block. Unique Synergy: Does not stack with duplicate synergies. | A Bit Too Feral (Sauron) — Synergy Champions: Gain 15% Attack Rating for being under 50% Health and an extra 25% Attack Rating for being under 20% Health. Sauron: While under 20% Health, also gain 20% Crit Damage. Beast: While under 20% Health, also gain 20% Crit Resist. Unique Synergy: Does not stack with duplicate synergies. | Eyes of the Dragon (Shang-Chi) — Synergy Champions: Landing a Critical Hit grants an additional +2% Critical Damage Rating. Max 100 hits. Unique Synergy: Does not stack with duplicate synergies. | Q Branch (Shuri) — Synergy Champions: Start each fight with an indefinite Failsafe Charge. When struck by a Special Attack 1 or 2, consume the Failsafe to gain an Indestructible Passive for the duration of the Special. Unique Synergy: Does not stack with duplicate synergies. | Enemies - Level 3 (Stryfe) — All Champions: +155 Critical Rating. | Friends - Level 3 (Sunspot) — All Champions: +130 Armor Rating. Increased to up to +330 based on Sunspot’s Signature Level. | Beast Friends (Werewolf By Night) — Synergy Champions: +450 Physical Resistance. | It Ain't Easy - Level 3 (Yondu) — All Champions: +400 Block Penetration.",
@@ -31,5 +36,11 @@
   "suicideRating": "Friendly",
   "suicideNotes": "Bleeds are 65% weaker and he Regenerates, so Double Edge with Recovery works well.",
   "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-beast/",
-  "bestRelic": "Wolverine battlecast (Vicious triggers off his Special 1 Regenerations)"
+  "bestRelic": "Wolverine battlecast (Vicious triggers off his Special 1 Regenerations)",
+  "statBasis": "6★ Rank 5, Signature 200 (Ascended)",
+  "rotations": {
+    "short": "Land Basic hits, finish the Rupture Counter with a Medium and use SP1 to Daunt.",
+    "long": "Build 5 Uncanny, then fire an Empowered SP2. SP3 refreshes Ruptures and sets up the next big SP2."
+  },
+  "defenseTips": "A Tech champion cuts his Regeneration and can stop his Ruptures. Do not let SP1 Daunts stack, block or take his SP2 rather than letting it miss, and watch for the Root when a Special is Empowered."
 }

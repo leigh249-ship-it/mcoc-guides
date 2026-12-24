@@ -25,9 +25,19 @@
     "Special 3 (Ram): Inflicts 10s 20% Intimidate Debuff (Fury, Unstoppable, Trauma paused during Specials)."
   ],
   "awakening": {
-    "summary": "Rhino Armor - Always Active: Gains Critical Resistance equal to 10-50% of Physical Resistance; at 15+ Physical Resistances, contact pauses personal Breach, Taunt, and Trauma Debuffs for 0.1-0.5s."
+    "summary": "Rhino Armor - Always Active: Gains Critical Resistance equal to 10-50% of Physical Resistance; at 15+ Physical Resistances, contact pauses personal Breach, Taunt, and Trauma Debuffs for 0.1-0.5s.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Critical Resistance and pauses Debuffs."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Friends - Level 3 (Abomination) — All Champions: +130 Armor Rating. | Friends - Level 3 (Punisher) — All Champions: +130 Armor Rating. | Enemies - Level 3 (Spider-Man (Classic), Spider-Gwen) — All Champions: +155 Critical Rating. | Teammates - Level 3 (Electro) — All Champions: +5% Perfect Block Chance. || Incoming: Friends - Level 3 (Abomination) — All Champions: +130 Armor Rating. | What You Don’t Know, You’ll Fear (Chee'ilth) — Chee'ilth: When Blocking a Heavy Attack, become Passively Unstoppable for 3 seconds. Cooldown: 45 seconds. [Gamma]: Cooldown becomes 5 seconds. Synergy Champions: +8% Attack Rating. Unique Synergy: Does not stack with duplicate synergies. | Enemies - Level 3 (Deadpool) — All Champions: +155 Critical Rating. | Enemies - Level 3 (Deadpool (X-Force)) — All Champions: +155 Critical Rating. | Friends - Level 3 (Electro) — All Champions: +130 Armor Rating. | Enemies - Level 3 (Ironheart) — All Champions: +155 Critical Rating. | Sinister Six (Kraven) — Synergy Champions: When fighting #Heroes Combat Power Rate is increased by 25%. Unique Synergy: Does not stack with duplicate synergies. | Enemies - Level 3 (Luke Cage) — All Champions: +155 Critical Rating. | Full Speed Ahead (Nova) — Nova: Starting a Dash Attack immediately after Dashing Back generates 5 additional Nova Charges. Rhino: Increase Personal Fury Passive duration by 25%. Unique Synergy: Does not stack with duplicate synergies. | Teammates - Level 3 (Punisher) — All Champions: +5% Perfect Block Chance. | Eastern Blockers (Red Guardian) — Rhino: Starts the fight with a Passive Fury granting +30% Attack Rating for 20 seconds. While this Fury is active Rhino also gains +50% increased Ability Accuracy and inflicts the Opponent with a Slow Debuff. Unique Synergy: Does not stack with duplicate synergies. | Live and Die by the Horns (Rintrah) — Rintrah: 30% chance to inflict a personal Rupture whenever one is removed by his Special Attack 2. Rhino: +25% Crit Rating when Unstoppable. Unique Synergy: Does not stack with duplicate synergies. | Insidious (Shocker) — Synergy Champions: +250 Critical Resistance, doubled when fighting #Spider-Verse Heroes. Unique Synergy: Does not stack with duplicate synergies. | Enemies - Level 3 (Spider-Gwen) — All Champions: +155 Critical Rating. | Teammates - Level 3 (Vulture) — All Champions: +5% Perfect Block Chance.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Rhino"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Rhino",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Resists Bleed Ability Accuracy, which makes Double Edge much safer.",
+  "rotations": {
+    "short": "Stack Physical Resistance and dash in for Fury.",
+    "long": "Reach 15 Resistances, then use SP2 to stack and refresh Trauma."
+  },
+  "defenseTips": "Break his Physical Resistance with Critical Hits and Energy, and Purify Debuffs.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-rhino/"
 }

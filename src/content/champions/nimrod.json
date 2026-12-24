@@ -25,7 +25,9 @@
     "As a defender, filling a Power bar inflicts a 1.5 second Special Lock"
   ],
   "awakening": {
-    "summary": "Zero Tolerance makes his Special Attacks Unblockable during ERADICATE, increases their potency and duration, and gives extra Armor Ups against Mutants."
+    "summary": "Zero Tolerance makes his Special Attacks Unblockable during ERADICATE, increases their potency and duration, and gives extra Armor Ups against Mutants.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Unblockable Specials in ERADICATE and Armor Ups against Mutants."
   },
   "rotations": {
     "short": "Stay in TITAN Protocol and use Well-Timed Blocks to create Armor Ups, which also build Protocol charges. Time Special 1 so both Protocols are active.",
@@ -34,5 +36,8 @@
   "defenseTips": "He is strong against Mutants, who give him bonus Armor Ups. True Strike and abilities that scale with his Armor, such as Serpent or Galan, break through him, and his base Health is below average.",
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: We Are Many (Nimrod, Sentinel, Omega Sentinel) — Robots: +225 Attack Rating for each additional Nimrod or Sentinel on the team. Unique Synergy: Does not stack with duplicate synergies. | Resistance Is Futile (Sentinel, Omega Sentinel) — Nimrod: Up to +25% Armor Rating based on missing Health. Robots: If a Robot is defeated. They gain a Self-Repair Cross-Fight which gets consumed when they enter their next Fight, Regenerating 25% of their missing health over 20 seconds. This effect ends early if Stunned. Unique Synergy: Does not stack with duplicate synergies. | New Wave (Omega Sentinel) — Nimrod: If a personal Shock effect is prevented by Immunity. Nimrod inflicts matching Incinerate Debuffs instead. Incinerate reduces Block Proficiency by 50% and prevents the activation of Perfect Block. Robots: +5% Combat Power Rate for each Shock on the Opponent. Max 50%. Unique Synergy: Does not stack with duplicate synergies. | Advanced Intelligence (Ultron (Classic), Ultron) — Nimrod: Reduce Opponent Purify and Nullify Ability Accuracy by 50%. Robots: 50% Chance to inflict a Stun Debuff lasting 1.5 seconds when performing a Well-Timed block on a non-contact attack. Unique Synergy: Does not stack with duplicate synergies. | Terminated (Kitty Pryde, Storm) — Nimrod: Unblockable Special Attacks create 1 Armor Up per defeated Mutant in a Quest. Up to 5. Storm: Whenever Storm fails to activate a Shock or Stun effect during a Special Attack, she gains 3 Prowess Buffs. Kitty Pryde: Heavy Attacks are guaranteed critical hits. Cooldown 8 seconds. Unique Synergy: Does not stack with duplicate synergies. || Incoming: This is my Family (Bastion) — Bastion: Personal Disintegration effects gain 20% increased duration. Nimrod: While the Opponent is suffering from a personal Shock effect, ERADICATE Protocol expires 30% slower. Unique Synergy: Does not stack with duplicate synergies. | Family - Level 3 (Bastion) — All Champions: +6% Health. | Self-Repairing Sufficiency (Nebula) — Nebula: Start the fight with 1 additional Self-Repair Charge. Self-Repair Recharges 25% faster when Charges run out. Solo Synergy. | Identical CPUs (Omega Sentinel) — Omega Sentinel: Whenever any hit from the Opponent’s Special Attacks does not make contact with Omega Sentinel, she inflicts them with a Shock Passive, dealing 15% Energy Damage over 6 seconds. Solo Synergy. | 6. Adjust Cooking Timer (Venompool) — Venompool: Gain Cookin’ Meter every 3 seconds instead of every 5. Synergy Champions: +4% Health & Attack Rating. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Nimrod"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Nimrod",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Bleed and Poison immune, so suicides are free; SP3 in TITAN Protocol repairs Recoil.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-nimrod/"
 }

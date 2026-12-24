@@ -23,9 +23,19 @@
     "Special 3 (Galaxy-Class Killer): Death by a thousand cuts, faster than you can bat an eye. Nebula gains a Weapon Overcharge Passive lasting 25 seconds. While Active, Nebula has a 65% chance to gain an Amp Charge when making Contact with the Opponent. While active, any contact with the opponent has a 75% chance to inflict a Shock Debuff."
   ],
   "awakening": {
-    "summary": "Firmware Refactoring - Shock Debuffs: While the opponent is suffering from at least 1 Shock Debuff, Nebula’s attacks gain +X% Combat Power Rate (2★ 5-20% / 3★ 5-20% / 4★ 5-20% / 5★ 8-25% / 6★ 8-25%). [Combat Power Rate % by tier (2★–6★): 2★–4★: 5 - 20% | 5★–6★: 8 - 25%]"
+    "summary": "Firmware Refactoring - Shock Debuffs: While the opponent is suffering from at least 1 Shock Debuff, Nebula’s attacks gain +X% Combat Power Rate (2★ 5-20% / 3★ 5-20% / 4★ 5-20% / 5★ 8-25% / 6★ 8-25%). [Combat Power Rate % by tier (2★–6★): 2★–4★: 5 - 20% | 5★–6★: 8 - 25%]",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Combat Power Rate against Shocked Opponents."
   },
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Self-Repairing Sufficiency (Nimrod, Ultron, Hulkbuster, Guillotine 2099) — Nebula: Start the fight with 1 additional Self-Repair Charge. Self-Repair Recharges 25% faster when Charges run out. Solo Synergy: Only affects this Champion and does not stack. | Shock Recursion (Storm, Guardian, Electro, Black Widow (Deadly Origin)) — Nebula: Gaining an Amp Charge Pauses all Shock Debuffs on the opponent for 0.2 seconds. Solo Synergy: Only affects this Champion and does not stack. | Rivals - Level 2 (Gamora) — All Champions: +90 Critical Damage Rating. | Nemesis - Level 3 (Star-Lord, Rocket Raccoon, Groot, Drax) — All Champions: +6% Attack Rating. | Family - Level 3 (Thanos, Gamora) — All Champions: +6% Health. || Incoming: Infinity Enemies - Level 4 (Corvus Glaive) — All Champions: +7% Attack Rating. | Mercenary Competition (Crossbones) — Mercenary & Villain Champions: +5% Attack Rating & +400 Critical Damage Rating. Crossbones: [Contempt] is expanded to include any Non-Villain Champion. Unique Synergy: Does not stack with duplicate synergies. | Sibling Rivalry (Gamora) — Gamora: Robot opponents suffer -10% Ability Accuracy and -2% Attack Rating for each personal Buff on Gamora. Nebula: The first Special 1 each fight is a guaranteed Critical Hit. The same is true for the first Special 2. Synergy Champions: +5% Attack Rating. Unique Synergy: Does not stack with duplicate synergies. | A.I. Uprising (Guillotine 2099) — Nebula, Guillotine 2099: +70% of a Bar of Power each time an immunity prevents a Bleed or Poison effect. This can't trigger more than once every 12 seconds. Unique Synergy: Does not stack with duplicate synergies. | This One Puts The “Guard” In Guardian! (Mantis) — #Guardian Champions and Synergy Champions: Gain 350 Block Proficiency for each Synergy Champion present. | Unmerciful Punishment (Proxima Midnight) — Proxima Midnight: When True Accuracy is active, her Attack Rating is increased by 15%. Nebula: Starts the fight with 10 Amp Charges. Unique Synergy: Does not stack with duplicate synergies. | Real Livewire (Shuri) — Synergy Champions: For every 5 personal Shock effects removed by personal abilities, inflict an identical Shock effect. Unique Synergy: Does not stack with duplicate synergies. | Bluetiful People (Sorcerer Supreme) — All Champions: +400 Block Penetration.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Nebula"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Nebula",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Bleed and Poison immune, so Double Edge and Liquid Courage are free, and she self-repairs.",
+  "rotations": {
+    "short": "Shock with Heavies and SP2.",
+    "long": "Hold Block for Amp Charges and turn them into Shocks, then use SP3."
+  },
+  "defenseTips": "Use Shock immunity or Energy Resistance, and Stun her to stop Self-Repair.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-nebula/"
 }

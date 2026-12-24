@@ -22,9 +22,19 @@
     "Special 3 (Cosmic Assault): Inflicts 20s Physical Vulnerability Debuff (tiers: 566.67 / 616.67 / 666.67 / 700 / 750 / 916.67)."
   ],
   "awakening": {
-    "summary": "Retaliation (Passive): Enemy abilities failing via personal immunity or AAR deal burst Physical Damage (Base Attack scaling) and grant 1 Gamma Power (1s cooldown); striking enemies recovering from Heavy/Special deals burst Physical Damage (302.04-2345.99 / 515.5-4003.99 / 1309.09-10167.96)."
+    "summary": "Retaliation (Passive): Enemy abilities failing via personal immunity or AAR deal burst Physical Damage (Base Attack scaling) and grant 1 Gamma Power (1s cooldown); striking enemies recovering from Heavy/Special deals burst Physical Damage (302.04-2345.99 / 515.5-4003.99 / 1309.09-10167.96).",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Gamma Power and bursts when your abilities fail."
   },
   "notableSynergies": [],
   "synergyBonuses": "Identity Disorder (Hulk, Hulk (Immortal), Hulk (Ragnarok), Joe Fixit: Immune to reverse controls); Hydra Rebel (Red Skull, Thanos: Overseer 50% indefinite Gamma Power on Taunted Opponent Special; Red Skull 8%/Armor Up SP2 Armor Break; Thanos Fury grants Power Gain); Space Surfers (Silver Surfer: Overseer SP2 Energize +450 Crit Rating; Silver Surfer SP2 +450 Precision 12s); Shield Buddies (Captain America Classic/IW/WWII: Overseer 15% Perfect Block; Caps Intercept grants +50% Passive Fury 7s); Cosmic Control (Terrax, Air-Walker: Overseer +0.66s Cosmic Mode per Gamma Power; Terrax/Air-Walker 1s Heavy-charge Unstoppable); Enemies (Doctor Doom: +155 Crit Rating). || Incoming: What You Fear, You’ll Destroy (Chee'ilth) — Chee'ilth: When struck while performing a Heavy Attack, become Passively Unstoppable for 3 seconds. Cooldown: 45 seconds. [Gamma]: Cooldown becomes 5 seconds. Synergy Champions: Damaging effects gain 15% increased potency. Unique Synergy: Does not stack with duplicate synergies. | Crazy Scientists (Lizard) — Lizard: Personal Unstoppable lasts +2 seconds. The Overseer: Against Mystic Champions, gain a Steadfast Passive while at or above 3 Gamma Power. Unique Synergy: Does not stack with duplicate synergies. | Past and Future Self (Maestro (Cosmic)) — Maestro (Cosmic): Gain Neutronium 20% faster. During Superior Rage, Neutronium expires 20% slower. The Overseer: Personal Special Concussion Debuffs gain +10% flat potency but their stack limit is reduced to 4. Unique Synergy: Does not stack with duplicate synergies. | Which Universe Are You Again? (Spider-Man (Pavitr Prabhakar)) — The Overseer, Spider-Man (Pavitr Prabhakar): While the Opponent has more than 2 Bars of Power, inflict a 65% Wither Debuff (Overseer) or Passive (Pavitr). Unique Synergy: Does not stack with duplicate synergies. | From the Contest (Spider-Man (Supreme)) — Spider-Man (Supreme): Critical Hits from Light or Heavy Attacks grant a Spider-Seal Buff to the Opponent. The Overseer: Gain immunity to Neutralize. Unique Synergy: Does not stack with duplicate synergies. | Soul Possession (The Destroyer) — The Destroyer: The first hit of a Special Attack Destroys one Unstoppable and Unblockable Buff on the Opponent, replacing them with Rubble Buffs that last 10 seconds. The Overseer: Personal Taunt Cooldown is reduced by 10 seconds. Unique Synergy: Does not stack with duplicate synergies. | Friend From Work (Thor (Ragnarok)) — Thor (Ragnarok): +15% Attack Rating while Thunder God’s Wrath is active. Other Synergy Champions: When brought below 20% Max Health, gain an Indestructible Passive lasting 5 seconds. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/The_Overseer"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/The_Overseer",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Poison immune, so Liquid Courage is free.",
+  "rotations": {
+    "short": "Let the Opponent gain Power, then use a Special to enter Cosmic Mode.",
+    "long": "Build Gamma Power and use SP1 in Cosmic Mode to Regenerate."
+  },
+  "defenseTips": "Keep your Power bars low and do not rely on Nullify or Poison.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-the-overseer/"
 }

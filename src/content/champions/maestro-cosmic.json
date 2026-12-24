@@ -22,7 +22,9 @@
     "Special 1: bursts of Energy Damage per Fury. Special 2: Furies per ISO-8 Buff. Special 3: 20 Neutronium, and a 4 second Stun during Superior Rage"
   ],
   "awakening": {
-    "summary": "Neutronium Might: each Special Attack gives 3 extra Neutronium and refreshes personal Furies, and each Neutronium adds Block Penetration."
+    "summary": "Neutronium Might: each Special Attack gives 3 extra Neutronium and refreshes personal Furies, and each Neutronium adds Block Penetration.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Neutronium per Special and Block Penetration."
   },
   "rotations": {
     "short": "Build Neutronium with Medium Attacks and Special Attacks to unlock ISO-8 Buffs, then enter Superior Rage at 40.",
@@ -31,5 +33,7 @@
   "defenseTips": "Knocking him down stops Neutronium gain for 6 seconds. He gains Neutronium more slowly against Mystics and loses 5 when knocked down during Superior Rage.",
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Rivals - Level 3 (Blade, Medusa, Spider-Man (Stark Enhanced), Star-Lord) — All Champions: +115 Critical Damage Rating. | By Your Powers Combined (Captain America, Hulk, Iron Man, Ronan) — Maestro (Cosmic): +10% Fury potency for each other Synergy Champion on the team. Solo Synergy. | Big Bads (Red Skull, Kang the Conqueror, Thanos) — Synergy Champions: +100 Armor Rating, +100 Critical Rating, +100 Critical Damage Rating, and +3% Perfect Block Chance, doubled when fighting the final node in a Quest. Unique Synergy: Does not stack with duplicate synergies. | Past and Future Self (The Overseer) — Maestro: Gain Neutronium 20% faster. During Superior Rage, Neutronium expires 20% slower. The Overseer: Personal Special Concussion Debuffs gain +10% flat potency but their stack limit is reduced to 4. Unique Synergy: Does not stack with duplicate synergies. || Incoming: Super Specimen (Cassandra Nova) — Synergy Champions: Activating a Special Attack 2 triggers the following non-stacking effects for 20 seconds:. Cassandra Nova: Inflict a 450 Energy Vulnerability Passive. Maestro (Cosmic): +450 Precision Buff. Unique Synergy: Does not stack with duplicate synergies. | Soul Possession (The Destroyer) — The Destroyer: The first hit of a Special Attack Destroys one Unstoppable and Unblockable Buff on the Opponent, replacing them with Rubble Buffs that last 10 seconds. Maestro (Cosmic): +25% Cosmic Radiation potency. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Maestro_(Cosmic)"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Maestro_(Cosmic)",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Poison immune, so Liquid Courage is free."
 }

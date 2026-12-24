@@ -23,7 +23,15 @@
   "bestRelic": "Captain America (Infinity War) Relic",
   "synergyBonuses": "The Victorious Four – Ben (Human Torch (Victorious), Invisible Woman (Victorious), Mister Fantastic (Victorious)) — Thing (Victorious): with all three present, hits on the Opponent or their Block inflict a 10% Spectre Debuff for 3s (max 15, refreshed by new ones); at max, hitting Block grants them a 50% Vitality Passive for 1s. Unique Synergy. | Hardy Hits – Johnny (Human Torch (Victorious)) — Human Torch (Victorious): Thing (Victorious)'s Victory Charges also make Human Torch's personal Furies 10% stronger (only the highest rarity Thing (Victorious) counts). Unique Synergy. | Hardy Hits – Sue (Invisible Woman (Victorious)) — Invisible Woman (Victorious): Thing (Victorious)'s Victory Charges also make Invisible Woman's personal Furies 10% stronger (only the highest rarity Thing (Victorious) counts). Unique Synergy. | Hardy Hits – Reed (Mister Fantastic (Victorious)) — Mister Fantastic (Victorious): Thing (Victorious)'s Victory Charges also make Mister Fantastic's personal Furies 10% stronger (only the highest rarity Thing (Victorious) counts). Unique Synergy. | Fist of Latveria (Doctor Doom) — Thing (Victorious): reaching 15 Stone Stacks grants a non-stacking +20% Precision Passive for 15s. Unique Synergy. | It's Clobberin' Time! (Thing) — All Champions: Heavy Attack hits gain +20% Attack Rating.",
   "awakening": {
-    "summary": "Together, Victorious: at the start of each fight, inflict a 40% Suppression Debuff per #Victorious Four Champion on the team (max 4), each lasting 4s and expiring one at a time. Gain +195.65 Energy and Physical Resistance for each Debuff on the Opponent, up to 10."
+    "summary": "Together, Victorious: at the start of each fight, inflict a 40% Suppression Debuff per #Victorious Four Champion on the team (max 4), each lasting 4s and expiring one at a time. Gain +195.65 Energy and Physical Resistance for each Debuff on the Opponent, up to 10.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Suppression and bonuses with Victorious Four teammates."
   },
-  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-the-victorious-four/"
+  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-the-victorious-four/",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Bleed immune, so Double Edge is free.",
+  "rotations": {
+    "short": "Fight up close for Stone Stacks, then use SP2.",
+    "long": "Build 15 Stone Stacks, charge a Heavy for Fragility and use SP3 with Victorious Four teammates."
+  }
 }

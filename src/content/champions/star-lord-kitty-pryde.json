@@ -26,10 +26,18 @@
     "Special 3 (My Little Friend): gain Phase, ignoring cooldown, and pause it for 4s. Inflicts an Incinerate dealing 10875 Energy Damage over 30s, +50% base potency per Element Blast, which makes Blasts expire 50% slower."
   ],
   "awakening": {
-    "summary": "Pryde of the Guardians: +562.51 Armor Rating per Element Blast on the Opponent, Ambush is 50% stronger, and Mutant Opponents' Inequity Mastery is 80% less effective."
+    "summary": "Pryde of the Guardians: +562.51 Armor Rating per Element Blast on the Opponent, Ambush is 50% stronger, and Mutant Opponents' Inequity Mastery is 80% less effective.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Armor per Element Blast and stronger Ambush."
   },
   "defenseTips": "As a Defender she Phases by Dashing while you have 3 or fewer unique Buffs, and Phase then goes on cooldown (Cosmic Champions start the fight with it already on cooldown). Don't count on Stun or Neuroshock while she is Phased.",
   "bestRelic": "Vision battlecast, Spider-Man (Stark Enhanced) statcast",
   "synergyBonuses": "All-New All-Different (Iron Man, Thing, Captain Marvel, Angela) — Synergy and #Guardians of the Galaxy Champions: at the start of each fight, a Power Gain giving 10% of a bar per such Champion on the team over 10s. Requires 6★ or higher. Unique Synergy. | Way Way Back in the 1980s (Rogue, Dazzler, Longshot, Psylocke) — Synergy Champions: start each fight with 3 indefinite +20% Prowess Passives, losing 1 after each Special. Requires 5★ or higher. Unique Synergy. | Pride (Shatterstar, Moondragon, Phyla-Vell, Karolina Dean, Kitty Pryde) — All Champions: +90 Armor Rating, Block Proficiency, Energy Resistance and Physical Resistance. Requires 4★ or higher. | It's Complicated (Star-Lord, Colossus) — All Champions: +60 Armor Rating and +3% Combat Power Rate. Requires 3★ or higher. | Friends (Agent Venom, Beta Ray Bill, Mantis, Star-Lord (Stellar-Forged)) — All Champions: +130 Armor Rating. | Teammates (Groot, Drax, Gamora, Rocket Raccoon) — All Champions: +5% Perfect Block Chance.",
-  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-star-lord-kitty-pryde/"
+  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-star-lord-kitty-pryde/",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity and no healing, though Phase blocks Recoil Mastery damage.",
+  "rotations": {
+    "short": "Load Element Blasts with Light and Medium Attacks, then use SP2.",
+    "long": "Phase by Dashing out of Block, then use SP2 while Phased."
+  }
 }

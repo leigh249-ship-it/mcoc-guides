@@ -36,6 +36,12 @@ const categoryColors: Record<RecommendedCategory, string> = {
 const recommendedGroups = (Object.keys(categoryColors) as RecommendedCategory[])
   .map((category) => ({ category, links: recommendedFor.filter((r) => r.category === category) }))
   .filter((g) => g.links.length);
+
+// The "How to play: " utility line is the summary of the How to use section.
+const HOW = 'How to play: ';
+const howLine = champ.utility.find((u) => u.startsWith(HOW))?.slice(HOW.length);
+const howToUse = howLine && howLine[0].toUpperCase() + howLine.slice(1);
+const utility = champ.utility.filter((u) => !u.startsWith(HOW));
 ---
 
 <BaseLayout title={champ.name} maxWidth="max-w-4xl">
@@ -85,27 +91,11 @@ const recommendedGroups = (Object.keys(categoryColors) as RecommendedCategory[])
     </section>
     )}
 
-    <section class:list={['grid gap-4', champ.immunities.length > 0 && 'sm:grid-cols-2']}>
-      {champ.immunities.length > 0 && (
-      <div class="rounded-xl bg-zinc-900/50 border border-zinc-800 p-5">
-        <h2 class="text-base font-semibold mb-2">Immunities & Resistances</h2>
-        <ul class="list-disc pl-5 text-sm text-zinc-300 space-y-1">
-          {champ.immunities.map((item) => <li>{item}</li>)}
-        </ul>
-      </div>
-      )}
-      <div class="rounded-xl bg-zinc-900/50 border border-zinc-800 p-5">
-        <h2 class="text-base font-semibold mb-2">Key Utility</h2>
-        {champ.statBasis && <p class="text-xs text-zinc-500 mb-2">Numbers shown are for {champ.statBasis}.</p>}
-        <ul class="list-disc pl-5 text-sm text-zinc-300 space-y-1">
-          {champ.utility.map((item) => <li>{item}</li>)}
-        </ul>
-      </div>
-    </section>
-
-    {champ.rotations && (
+    {(howToUse || champ.rotations) && (
     <section class="space-y-3">
-      <h2 class="text-xl font-semibold">How to Play (Rotations)</h2>
+      <h2 class="text-xl font-semibold">How to use {champ.name}</h2>
+      {howToUse && <p class="text-sm text-zinc-300">{howToUse}</p>}
+      {champ.rotations && (
       <div class="grid gap-3 text-sm">
         <div class="rounded-lg bg-zinc-900 border border-zinc-800 p-4">
           <strong class="text-blue-400 block mb-1">Short Fights (Questing / BG)</strong>
@@ -122,20 +112,38 @@ const recommendedGroups = (Object.keys(categoryColors) as RecommendedCategory[])
           </div>
         )}
       </div>
+      )}
     </section>
     )}
 
-    <section class="grid sm:grid-cols-2 gap-4 text-sm">
-      <div class={`rounded-xl bg-zinc-900/50 border border-zinc-800 p-5 ${champ.defenseTips ? '' : 'sm:col-span-2'}`}>
-        <h2 class="text-base font-semibold mb-1.5">Signature Ability</h2>
-        <p class="text-zinc-300">{champ.awakening.summary}</p>
-      </div>
-      {champ.defenseTips && (
+    {champ.defenseTips && (
+    <section class="space-y-3">
+      <h2 class="text-xl font-semibold">How to fight {champ.name}</h2>
+      <p class="rounded-lg bg-zinc-900 border border-zinc-800 p-4 text-sm text-zinc-300">{champ.defenseTips}</p>
+    </section>
+    )}
+
+    <section class:list={['grid gap-4', champ.immunities.length > 0 && 'sm:grid-cols-2']}>
+      {champ.immunities.length > 0 && (
       <div class="rounded-xl bg-zinc-900/50 border border-zinc-800 p-5">
-        <h2 class="text-base font-semibold mb-1.5">Fighting Against {champ.name}</h2>
-        <p class="text-zinc-300">{champ.defenseTips}</p>
+        <h2 class="text-base font-semibold mb-2">Immunities & Resistances</h2>
+        <ul class="list-disc pl-5 text-sm text-zinc-300 space-y-1">
+          {champ.immunities.map((item) => <li>{item}</li>)}
+        </ul>
       </div>
       )}
+      <div class="rounded-xl bg-zinc-900/50 border border-zinc-800 p-5">
+        <h2 class="text-base font-semibold mb-2">Key Utility</h2>
+        {champ.statBasis && <p class="text-xs text-zinc-500 mb-2">Numbers shown are for {champ.statBasis}.</p>}
+        <ul class="list-disc pl-5 text-sm text-zinc-300 space-y-1">
+          {utility.map((item) => <li>{item}</li>)}
+        </ul>
+      </div>
+    </section>
+
+    <section class="rounded-xl bg-zinc-900/50 border border-zinc-800 p-5 text-sm">
+      <h2 class="text-base font-semibold mb-1.5">Signature Ability</h2>
+      <p class="text-zinc-300">{champ.awakening.summary}</p>
     </section>
 
     {champ.synergyBonuses && (

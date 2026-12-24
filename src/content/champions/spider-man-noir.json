@@ -23,10 +23,18 @@
     "Special 3 (Put Up Your Dukes): +4608 Light Proficiency Buff for 30s, and 2 Clues if he has fewer than 3 Clues and Cruelties."
   ],
   "awakening": {
-    "summary": "How the Case Crumbles: when the Opponent Auto-Blocks, inflict a 870.53 Crumble Passive for 3s if none is active (shares a cooldown with his Evade). Each Disorient cuts the Opponent's Inequity Mastery by 20%, up to 100%."
+    "summary": "How the Case Crumbles: when the Opponent Auto-Blocks, inflict a 870.53 Crumble Passive for 3s if none is active (shares a cooldown with his Evade). Each Disorient cuts the Opponent's Inequity Mastery by 20%, up to 100%.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Crumble on Auto-Block and weakens Inequity."
   },
   "defenseTips": "He Evades if you attack while you are Unstoppable or his controls are Reversed. His Special 2 applies Crumble even through Block, and hitting your Block then Roots you, so avoid that Special rather than Blocking it.",
   "bestRelic": "Valkyrie or Black Panther Relic",
   "synergyBonuses": "Biting Origins (Hobgoblin, Vulture, Kraven) — Spider-Man Noir: +20% Cunning Passive against #Villains. Synergy Champions: the Double Edge Mastery's Bleed gains 5% potency and lasts 4s longer but grants 10% more Attack Rating, or gives 1 level if unused. Requires 6★ or higher. Unique Synergy. | It Was Necessary (Punisher, Moon Knight, Elektra) — Synergy Champions: the first hit of a combo or Special grants a +10% Cruelty Buff for 15s (max 3), and defeating a #Villain grants a +50% Cruelty Buff for the rest of the Quest. Requires 5★ or higher. Unique Synergy. | Familiar Voices (Ghost Rider) — Synergy Champions: start each fight with 60 +0.6% Fury Passives expiring one per second, 25% stronger against #Villains. Requires 4★ or higher. Unique Synergy. | Knee Breaker (Nick Fury, Luke Cage) — All Champions: +115 Critical Damage Rating. Synergy Champions: Power Stings on them are 50% stronger but have a 50% chance to be Purified. | Noir Is The New Black (Black Bolt, Black Cat, Black Panther (Civil War), Black Widow (Claire Voyant)) — All Champions: +6% Health. || Incoming: Rescue Mission: Distraction (Spider-Man (Pavitr Prabhakar)) — Spider-Man Noir: Crumble lasts 1s longer. Requires 4★ or higher. Unique Synergy. | Dark Spiders (Black Tarantula) — Spider-Man Noir: Evade cooldown reduced by 30%. Requires 4★ or higher. Unique Synergy.",
-  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-spider-man-noir/"
+  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-spider-man-noir/",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No Bleed or Poison immunity and no healing.",
+  "rotations": {
+    "short": "Use SP2 to Crumble, then hit the Block with Light Attacks.",
+    "long": "Solve Clues for Cruelties and Disorients, then use SP1 with 4 or more Disorients."
+  }
 }

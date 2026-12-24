@@ -22,10 +22,18 @@
     "Special 3 (Queen of the Seven Seas): gain a Paruparo (max 2) and inflict Battered. Each Paruparo raises max Physical Vulnerability and Debilitate stacks by 2 and Battered potency by 25%."
   ],
   "awakening": {
-    "summary": "Hydrotherapy: when a non-Instant Poison or Incinerate on her expires, she regenerates 70% of the damage it did over 4s (Degeneration too against Mystic Opponents). Her Debilitate, Tracking and Battered Debuffs become Severe against Mystic Opponents."
+    "summary": "Hydrotherapy: when a non-Instant Poison or Incinerate on her expires, she regenerates 70% of the damage it did over 4s (Degeneration too against Mystic Opponents). Her Debilitate, Tracking and Battered Debuffs become Severe against Mystic Opponents.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Regeneration after Poison and Incinerate."
   },
   "defenseTips": "She cuts Incinerate and Poison durations by 75% and, when awakened, regenerates after they end (Degeneration too for Mystic attackers), so don't rely on those for damage.",
   "bestRelic": "Hulk Relic",
   "synergyBonuses": "Splash Attack (Namor, Attuma) — Synergy Champions: every hit includes a splash attack that does nothing. Every 20 hits in the Combo Meter makes the next 2-3 hits thrash, adding 120% of Attack Rating as a burst of Physical Damage. Requires 3★ or higher. Unique Synergy. | Untouchable Heavy (Tigra, Morbius, Kitty Pryde) — Synergy Champions: charging a Heavy outside Special Attacks grants an Untouchable Passive for 1s, paused while charging or until an attack Misses, with a 30s cooldown after a Miss. Kitty Pryde: the first Miss counts as caused by Phase. Morbius: a Miss gives his Heavy Attack the benefits of a Psionic Glide Medium Attack. Requires 6★ or higher. Unique Synergy. | Medley Relay (Quicksilver, Toad, Pixie) — Synergy Champions: backing up to the left wall starts a 30s timer, and if the Opponent hits the right wall in time, gain a +50% Fury Passive for 20s. Requires 4★ or higher. Unique Synergy. | Water Joins Us (Lady Deathstrike, Silver Samurai, Mister Negative) — All Champions: +2% Attack Rating. | Teammates (Silk, Shang-Chi, Spider-Man (Classic)) — All Champions: +3% Perfect Block Chance.",
-  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-wave/"
+  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-wave/",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Poison barely slows her and cannot cut her Regeneration.",
+  "rotations": {
+    "short": "Charge Heavy Attacks and use SP2 for Battered.",
+    "long": "Dash through Specials with Untouchable Wave, use SP1 for Physical Vulnerability and SP3 for Paruparo."
+  }
 }

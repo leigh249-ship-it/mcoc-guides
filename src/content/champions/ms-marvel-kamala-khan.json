@@ -18,9 +18,19 @@
     "Fake Out: 90% chance to grant a permanent Fury effect (+X Attack Rating (2★ 69.54 / 3★ 184.3 / 4★ 462.08 / 5★ 926.06 / 6★ 1580.04))."
   ],
   "awakening": {
-    "summary": "Morphogenetics (Passive): Increases Fury durations by +2.2–8s (+2–7.5s on 2–4★) and increases Fury potency by +10%."
+    "summary": "Morphogenetics (Passive): Increases Fury durations by +2.2–8s (+2–7.5s on 2–4★) and increases Fury potency by +10%.",
+    "needed": "Nice to Have",
+    "sigLevel": "Longer and stronger Furies."
   },
   "notableSynergies": [],
   "synergyBonuses": "Idol (Ms. Marvel: +4% Health & Attack); Idol (Captain Marvel (Classic): +4% Health & Attack); Teammates (Spider-Man (Miles Morales), Thor (Jane Foster): +5% Perfect Block Chance); Teammates (Vision: +5% Perfect Block Chance). Incoming: Black Bolt, Captain Marvel, Cassie Lang, Dust, Howard the Duck, Ironheart, Kate Bishop, Nick Fury, Photon, She-Hulk, Silk, Spider-Man (Miles Morales), Spider-Man (Stark Enhanced), Spider-Punk, Viv Vision, Wolverine (X-23).",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Ms._Marvel_(Kamala_Khan)"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Ms._Marvel_(Kamala_Khan)",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Poison immune, so Liquid Courage is free.",
+  "rotations": {
+    "short": "Use SP1 to stack Fury and SP3 for a permanent Fury.",
+    "long": "Stack permanent Furies with SP3, then spend SP1 to Nullify."
+  },
+  "defenseTips": "Nullify or Stagger her Furies.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-ms-marvel-kamala-khan/"
 }

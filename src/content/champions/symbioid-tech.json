@@ -15,8 +15,17 @@
     "Overheating Burners — On activation, inflicts a 7.50s Heal Block Debuff (copies Hulkbuster's SP2 animation)."
   ],
   "awakening": {
-    "summary": "Symbiosis — Shortens Symbioid Mutation Passive duration by 1–2.15s and increases Symbiosis Passive potency by 5%–15.35%."
+    "summary": "Symbiosis — Shortens Symbioid Mutation Passive duration by 1–2.15s and increases Symbiosis Passive potency by 5%–15.35%.",
+    "needed": "Nice to Have",
+    "sigLevel": "Stronger Symbiosis."
   },
   "notableSynergies": [],
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Symbioid_(Tech)"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Symbioid_(Tech)",
+  "suicideRating": "Neutral",
+  "suicideNotes": "No listed Bleed or Poison immunity and no healing.",
+  "rotations": {
+    "short": "Use SP2 to Heal Block.",
+    "long": "Keep Heal Block up with SP2."
+  },
+  "defenseTips": "Use Energy damage and do not rely on healing."
 }

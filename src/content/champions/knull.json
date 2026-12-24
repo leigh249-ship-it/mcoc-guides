@@ -10,7 +10,9 @@
     "#Control: Counter",
     "#Size: L"
   ],
-  "immunities": ["+60% Bleed and Poison Resistance, +40% Degeneration Resistance"],
+  "immunities": [
+    "+60% Bleed and Poison Resistance, +40% Degeneration Resistance"
+  ],
   "utility": [
     "Darkness Passives (every 10 hits on the opponent's Combo, max 8) lower their Combat Power Rate by 15% each",
     "Corruption from his Specials: pauses their Armor Breaks, converts Living Abyss into Armor Breaks, and lowers Combat Power Rate per Armor Break",
@@ -20,7 +22,9 @@
     "Special 1 (Swarm): an Encroaching Corruption for 10 seconds that becomes Corruption for 10 seconds. Special 2 (Cull): 10 Armor Breaks. Special 3 (Rend): Corruption for 25 seconds"
   ],
   "awakening": {
-    "summary": "King in Black inflicts extra Living Abyss at the start of the fight, grants Unstoppable and Unblockable when Corruption activates, and replaces their Regeneration with Degeneration at low Health."
+    "summary": "King in Black inflicts extra Living Abyss at the start of the fight, grants Unstoppable and Unblockable when Corruption activates, and replaces their Regeneration with Degeneration at low Health.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds starting Living Abyss, Unstoppable and Degeneration at low Health."
   },
   "rotations": {
     "short": "Throw Special 3 (Corruption for 25 seconds) or Special 1 (delayed Corruption), then use Symbiote Attacks to turn Living Abyss into Armor Breaks and Special 2 to add 10 more.",
@@ -29,5 +33,8 @@
   "defenseTips": "He is hard to Bleed, Poison or Degenerate. Reverse Controls and Armor Breaks apply while he has you Corrupted, so keep track of the Corruption timer.",
   "notableSynergies": [],
   "synergyBonuses": "Outgoing: Knullification (Knull) — All Champions exept Knull: +2% Attack Rating for each of Knull’s active Synergy Bonuses. #Symbiotes gain double. All #Symbiotes except Knull: Once per fight Knull possesses his Symbiote teammate when they would be knocked out, gaining an Indestructible and Fury Buff granting +50% Attack Rating for 10 second(s). When the Indestructible Buff expires, deal 5% of Max Health as Direct Damage to the teammate. Unique Synergy: Does not stack with duplicate synergies. | Vessels of Darkness (Venom, Venom the Duck, Symbiote Supreme, Red Goblin) — Knull: When the Opponent is immune to an effect, Knull gains a Fury Buff, increasing Attack Rating by 35% for 16 seconds. Max 1 stack(s). Solo Synergy. | Abyssal Hosts (Agent Venom, Anti-Venom, Carnage, Venompool) — Knull: Gain an Unblockable Buff during his Special 1 and 2 Attacks. Solo Synergy. | Darkness Inside You (Sentry, Void, The Hood) — Knull: While the Opponent is suffering from 12+ Armor Breaks, Knull gains an indefinite Energize Buff, increasing Combat Power Rate by 15%. Solo Synergy. | Banish the Bright (Silver Surfer, Storm, Thor) — Knull: +15% Attack Rating while the Opponent is Corrupted. Solo Synergy. || Incoming: Consuming Darkness (Gorr) — Gorr: Heavy Hits grant a non-stacking Vicious Buff for 10 second(s), increasing the potency of Damage over Time effects by 20%. Knull: While the Opponent is Corrupted, Necrosword Attacks inflict an additional instant Bleed dealing 30% of Attack Rating in Damage. Unique Synergy: Does not stack with duplicate synergies. | Hive Minds Think Alike (Imperiosa) — Imperiosa: At the start of each fight, inflict a 60% Infuriate Passive for 6 seconds. Knull: Armor Break Debuff duration increased by 50%. Unique Synergy: Does not stack with duplicate synergies. | I Answer With A Scream (Rivals) - Level 3 (Scream) — All Champions: +115 Critical Damage Rating. | Triple Edge (Vox) — Synergy Champions: Lose an additional +5% Health from the Double Edge Mastery, but it grants an additional +10% Attack Rating. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Knull"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Knull",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Resists 60% of Bleed and Poison, so Double Edge and Liquid Courage are cheap.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-knull/"
 }

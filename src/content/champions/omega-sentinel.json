@@ -26,9 +26,19 @@
     "Special 3 (Execute Extinction Protocol): Consumes all personal Incinerate/Plasma Debuffs for burst Energy Damage per Debuff; if none active, inflicts 6 Incinerates (Plasma vs Mutants)."
   ],
   "awakening": {
-    "summary": "Prime Technology (Always Active): Gains X (2★ 300-566.61 / 3★ 326.47-616.61 / 4★ 352.94-666.6 / 5★ 370.59-763.36 / 6★ 397.06-817.89 / 7★ 485.29-999.64) Passive Energy Resistance per personal non-Damaging Debuff on enemy; SP2 inflicts 1 extra Incinerate per enemy Prowess (max 5); 20-50% chance to gain a new Armor Up per Armor Up spent by a Special."
+    "summary": "Prime Technology (Always Active): Gains X (2★ 300-566.61 / 3★ 326.47-616.61 / 4★ 352.94-666.6 / 5★ 370.59-763.36 / 6★ 397.06-817.89 / 7★ 485.29-999.64) Passive Energy Resistance per personal non-Damaging Debuff on enemy; SP2 inflicts 1 extra Incinerate per enemy Prowess (max 5); 20-50% chance to gain a new Armor Up per Armor Up spent by a Special.",
+    "needed": "Nice to Have",
+    "sigLevel": "Adds Energy Resistance and extra Incinerates against Prowess."
   },
   "notableSynergies": [],
   "synergyBonuses": "Oil is Thicker Than Blood (Sentinel: Omega Sentinel Medium-ender Incinerate/Plasma Power Drains 5% Max Power; Sentinel knockdowns Invalidate 1 Prowess); Alpha and Omega (Professor X, Magneto (House of X): Omega Sentinel +35% Self-Repair potency; Prof X/Magneto HoX +1 Persistent Charge on KO); Sentenced to Death (Captain Britain, Psylocke: Omega Sentinel Cowardice Invalidates 1 Prowess; Psylocke Heavy knockdown +2 Psi-Charges; Captain Britain SP1 final Crit grants Unblockable next Special); Identical CPUs (Nimrod: Omega Sentinel inflicts 15% Shock Passive over 6s on non-contact Opponent Special hits); Different But The Same (Omega Red: Omega Sentinel inflicts 10% Armor Break per Armor Up consumed during Specials). || Incoming: This is my Family (Bastion) — Bastion: Personal Disintegration effects gain 20% increased duration. Omega Sentinel: Personal non-Damaging Debuff durations are increased by +2.5 seconds. Unique Synergy: Does not stack with duplicate synergies. | Family - Level 3 (Bastion) — All Champions: +6% Health. | Disco Inferno (Dazzler) — Dazzler: Performing a Dazzling Dash inflicts an Incinerate Debuff dealing 20% of Attack as Energy Damage over 10 seconds. Other Synergy Champions: Incinerate and Plasma Debuffs gain 15% duration. Unique Synergy: Does not stack with duplicate synergies. | Omega Sentinel Potential (Lady Deathstrike) — Lady Deathstrike: +33% Armor Up potency. Omega Sentinel: Increase the Light and Heavy Attacks Debuff pause duration by 2 seconds. Unique Synergy: Does not stack with duplicate synergies. | We Are Many (Nimrod) — Robots: +225 Attack Rating for each additional Nimrod or Sentinel on the team. Unique Synergy: Does not stack with duplicate synergies. | Resistance Is Futile (Nimrod) — Nimrod: Up to +25% Armor Rating based on missing Health. Robots: If a Robot is defeated. They gain a Self-Repair Cross-Fight which gets consumed when they enter their next Fight, Regenerating 25% of their missing health over 20 seconds. This effect ends early if Stunned. Unique Synergy: Does not stack with duplicate synergies. | New Wave (Nimrod) — Nimrod: If a personal Shock effect is prevented by Immunity. Nimrod inflicts matching Incinerate Debuffs instead. Incinerate reduces Block Proficiency by 50% and prevents the activation of Perfect Block. Robots: +5% Combat Power Rate for each Shock on the Opponent. Max 50%. Unique Synergy: Does not stack with duplicate synergies.",
-  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Omega_Sentinel"
+  "sourceUrl": "https://marvel-contestofchampions.fandom.com/wiki/Omega_Sentinel",
+  "suicideRating": "Friendly",
+  "suicideNotes": "Takes no Bleed or Poison damage and self-repairs when hit by them.",
+  "rotations": {
+    "short": "Choose a weapon before the fight and use SP2.",
+    "long": "Stack Incinerates, keep Debuffs paused with Light enders and cash in with SP3."
+  },
+  "defenseTips": "Armor Break or Shatter her to stop her Auto-Block.",
+  "updateSourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-omega-sentinel/"
 }
