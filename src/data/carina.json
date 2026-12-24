@@ -5840,48 +5840,70 @@
       },
       "standard": {
         "teams": "7-Star Carina Tivan (solo)",
-        "strategy": "Execute Scytalis's Trap phases cleanly (push her into Traps while managing Bleed/Unstoppable timers) and capitalize on Carina's burst windows during Scytalis's Wounded phases."
+        "strategy": "Bait the Special that sets her trap, wait for it to arm, then knock her into it and burst. Stay out of corners so the trap does not land where you cannot use it."
       },
       "suicides": {
         "verdict": "Not Recommended (Turn OFF)",
         "verdictKey": "not_recommended",
         "teams": "7-Star Carina Tivan (solo — Suicides NOT recommended)",
         "alternateTeamGuide": "7-Star Carina Tivan solo (no alternate champ allowed)",
-        "strategy": "Turn Suicides OFF. Solo multi-phase Ouroboros boss fights require frequent special throws and tight health management; Recoil + Liquid Courage chip damage forces extra revives. If kept on, max Willpower + Coagulate and hold specials for Wounded phase finishers (or SP3).",
-        "masteryTweaks": "Turn Suicides OFF. Multi-phase Trap mechanics require frequent specials and tight HP control. If forced ON, run 3/3 Coagulate + health boosts and hold specials strictly for Scytalis's wounded burst windows.",
-        "hazards": "Mandatory solo champ + Trap phase special cycling + Recoil/Poison chip."
+        "strategy": "Turn Suicides off: you have one champion, long fights and many Specials, so the Recoil costs revives.",
+        "masteryTweaks": "Turn Suicides off before entering.",
+        "hazards": "Solo team, so every knockout costs a revive or a restart."
       },
       "pathGuide": {
-        "pathName": "Epilogue E-1-2: Twisting Form — Solo Boss Replay (7-Star Carina Tivan)",
+        "pathName": "Epilogue E-1-2: Twisting Form (Black Widow [Scytalis]), solo",
         "recommendedTeam": "7-Star Carina Tivan (Solo Team Only — unlocked via E-4-2)",
-        "globalNotes": "Permanent Elder-locked Ouroboros boss replay. Only 7-Star Carina Tivan may be on your team; awards Cygnus Catalysts (R1–R4 & Ascension 1). Turn Suicides OFF.",
+        "globalNotes": "Against Scytalis, Carina gains +870% Attack and 70% Damage Resistance, and turns Unstoppable and Indestructible for a second when Scytalis Evades. Unshackled Scytalis Purifies Stun before trying to Evade, turns a stopped Evade into a Reversal that gains her Power, adds a short Beeper Debuff after either, and from Phase 2 can turn Inexorable after eight Basic hits outside a trap. Carina basics: build Power Gains with Special 1, whiffs and the first Light hit of a combo until they overflow into Unblockables, then fire a Special with 10 or more for Myriad. Special 2 is the main damage; Special 3 adds a stack of Buffs. The quest is the boss alone, and only your 7-Star Carina can enter.",
         "pathFights": [
           {
             "fightNumber": 1,
-            "defender": "Path to Scytalis (E-1-2)",
-            "approxHp": "Epilogue",
+            "defender": "Target Acquired, 100% to 81%",
             "primaryChamp": "7-Star Carina Tivan",
-            "backupChamp": "None (Solo)",
-            "notes": "Clear the shortest E-1-2 lane cleanly to arrive at Scytalis with full HP; turn Suicides OFF."
+            "backupChamp": null,
+            "notes": "Bait Special 1 and dodge the last projectile to avoid Sabotage. The trap arms after 1.5 seconds: knock her in with a Heavy or a Special. She Evades Medium combo enders for the whole fight."
           },
           {
             "fightNumber": 2,
-            "defender": "Black Widow (Scytalis) — Trap Phases (100% -> 30%)",
-            "approxHp": "E-1-2 Boss",
+            "defender": "Commence Operation, 80% to 41%",
             "primaryChamp": "7-Star Carina Tivan",
-            "backupChamp": "None (Solo)",
-            "notes": "Push Scytalis into her active Traps while managing Bleed/Unstoppable timers to drop her shield and open Wounded burst windows."
+            "backupChamp": null,
+            "notes": "Push her to Special 2. The trap now takes 3.5 seconds to arm and only a knockdown from a Heavy or Special puts her in it."
           },
           {
             "fightNumber": 3,
-            "defender": "Black Widow (Scytalis) — Final Phase (<30%)",
-            "approxHp": "E-1-2 Boss",
+            "defender": "Agent Provocateur, 40% to 6%",
             "primaryChamp": "7-Star Carina Tivan",
-            "backupChamp": "None (Solo)",
-            "notes": "Trigger final Trap sequence cleanly, avoid eating cornered specials, and unload Carina's burst rotation to claim Cygnus Catalysts."
+            "backupChamp": null,
+            "notes": "Back to Special 1, with a 5.5 second wait. Parry and reposition until the trap turns red, then knock her in."
+          },
+          {
+            "fightNumber": 4,
+            "defender": "Final Objective, 5% and below",
+            "primaryChamp": "7-Star Carina Tivan",
+            "backupChamp": null,
+            "notes": "Push her to Special 2 and wait 7.5 seconds. She Evades every Heavy now, so trap her with a Special; the Prowess you gain lets each hit of a Special cut through her armor."
           }
-        ]
-      }
+        ],
+        "unit": "Phase"
+      },
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=RgElyhkNqmk",
+          "title": "How to Complete the Carina Crucible (all seven fights)",
+          "by": "Valtoq"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=994uORM3aCA",
+          "title": "Rank Up Carina Tivan! Full Crucible Guide",
+          "by": "MCOC NOOB"
+        },
+        {
+          "url": "/story/quest/e-1-2/",
+          "title": "Scytalis: full boss rules",
+          "by": "this site"
+        }
+      ]
     },
     {
       "id": "elder-epilogue-carina-oct-2026-2-carina-vs-bahamet",
@@ -5903,48 +5925,70 @@
       },
       "standard": {
         "teams": "7-Star Carina Tivan (solo)",
-        "strategy": "Reflect Bahamet's Radiation blast cleanly using parry/special timing to strip his Volatility Armor and open Wounded burst windows; avoid getting clipped during Radiation overload phases."
+        "strategy": "Stay close so he collects three Volatility Charges, bait Special 1, and send the green Radiation Blast back to open the damage window. Then pour in Specials."
       },
       "suicides": {
         "verdict": "Not Recommended (Turn OFF)",
         "verdictKey": "not_recommended",
         "teams": "7-Star Carina Tivan (solo — Suicides NOT recommended)",
         "alternateTeamGuide": "7-Star Carina Tivan solo (no alternate champ allowed)",
-        "strategy": "Turn Suicides OFF. Bahamet forces deliberate special timing to reflect Volatility waves—taking Recoil damage every reflection cycle drains Carina rapidly. Disable Recoil tree before attempting.",
-        "masteryTweaks": "Turn Suicides OFF. Bahamet's Radiation/Gamma beam parry phases demand frequent specials to ping-pong blasts and push damage windows. If kept ON, run 3/3 Coagulate + boosts and reserve specials strictly for Vulnerability windows.",
-        "hazards": "Mandatory solo champ + forced special timing in Gamma beam phases + chip damage."
+        "strategy": "Turn Suicides off: you have one champion, long fights and many Specials, so the Recoil costs revives.",
+        "masteryTweaks": "Turn Suicides off before entering.",
+        "hazards": "Solo team, so every knockout costs a revive or a restart."
       },
       "pathGuide": {
-        "pathName": "Epilogue E-1-4: Deep Below — Solo Boss Replay (7-Star Carina Tivan)",
+        "pathName": "Epilogue E-1-4: Deep Below (Hulk [Bahamet]), solo",
         "recommendedTeam": "7-Star Carina Tivan (Solo Team Only — unlocked via E-4-2)",
-        "globalNotes": "Permanent Elder-locked Ouroboros boss replay. Only 7-Star Carina Tivan may be on your team; awards Cygnus Catalysts (R1–R4 & Ascension 1). Turn Suicides OFF.",
+        "globalNotes": "Against Bahamet, Carina gains +720% Attack, 70% Damage Resistance, Incinerate immunity and 25 Cleanse Buffs, and her Unblockables become Guaranteed Critical Buffs. Unshackled Bahamet ignores slowing effects, builds Gamma faster, gives you a Fury for each Special (repeating the same Special removes one), and can fire Fire Blasts from Phase 2, spending his extra Volatility Charges for Power. He also gains Attack for each Debuff on you, and sitting on three bars without using a Special empties your Power before it refills. Carina basics: build Power Gains with Special 1, whiffs and the first Light hit of a combo until they overflow into Unblockables, then fire a Special with 10 or more for Myriad. Special 2 is the main damage; Special 3 adds a stack of Buffs. The quest is the boss alone, and only your 7-Star Carina can enter.",
         "pathFights": [
           {
             "fightNumber": 1,
-            "defender": "Path to Bahamet (E-1-4)",
-            "approxHp": "Epilogue",
+            "defender": "In Control, 100% to 81%",
             "primaryChamp": "7-Star Carina Tivan",
-            "backupChamp": "None (Solo)",
-            "notes": "Take the cleanest E-1-4 lane to Bahamet; disable Suicides before entering."
+            "backupChamp": null,
+            "notes": "With three Volatility Charges up, bait Special 1 and throw your own Special into the blast. That earns a Removal Charge and usually knocks him down, stripping the armor."
           },
           {
             "fightNumber": 2,
-            "defender": "Hulk (Bahamet) — Volatility Armor & Gamma Blast Ping-Pong",
-            "approxHp": "E-1-4 Boss",
+            "defender": "Rage Build Up, 80% to 41%",
             "primaryChamp": "7-Star Carina Tivan",
-            "backupChamp": "None (Solo)",
-            "notes": "Parry/special-reflect Bahamet's Radiation wave back at him to strip Volatility Armor and open Vulnerability burst windows."
+            "backupChamp": null,
+            "notes": "Catch the first blast with a Special for the Removal Charge, then rebuild to three charges and reflect the next green blast with a Heavy (the longer, easier window) or a Parry."
           },
           {
             "fightNumber": 3,
-            "defender": "Hulk (Bahamet) — Final Overload Phase",
-            "approxHp": "E-1-4 Boss",
+            "defender": "Gamma Release, 40% to 11%",
             "primaryChamp": "7-Star Carina Tivan",
-            "backupChamp": "None (Solo)",
-            "notes": "Stay sharp on the accelerated Radiation blast ping-pong rhythm and finish during Wounded windows for Cygnus Catalysts."
+            "backupChamp": null,
+            "notes": "Same loop for the green blasts. Dodge every red or orange Fire Blast: you cannot reflect or safely block it."
+          },
+          {
+            "fightNumber": 4,
+            "defender": "Gamma Meltdown, 10% and below",
+            "primaryChamp": "7-Star Carina Tivan",
+            "backupChamp": null,
+            "notes": "Ping-pong the green blasts back with Parries or Heavies while dodging Fire Blasts, until his Corrupted Armor drops and you finish him."
           }
-        ]
-      }
+        ],
+        "unit": "Phase"
+      },
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=RgElyhkNqmk",
+          "title": "How to Complete the Carina Crucible (all seven fights)",
+          "by": "Valtoq"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=994uORM3aCA",
+          "title": "Rank Up Carina Tivan! Full Crucible Guide",
+          "by": "MCOC NOOB"
+        },
+        {
+          "url": "/story/quest/e-1-4/",
+          "title": "Bahamet: full boss rules",
+          "by": "this site"
+        }
+      ]
     },
     {
       "id": "elder-epilogue-carina-oct-2026-3-carina-vs-cerastes",
@@ -5966,48 +6010,70 @@
       },
       "standard": {
         "teams": "7-Star Carina Tivan (solo)",
-        "strategy": "Strip Cerastes's Armor phases via heavy/special counters according to his phase prompts, bait manageable specials, and unload Carina's damage rotation during each Armor-broken Wounded window."
+        "strategy": "Rotate Striker, Heavy and hits into the Block, and keep any one armor from repairing to 300. Break an armor to open a damage window and use Special 3 there for the Armor Breaks. Intercept him with a Light or Medium to end Overdrive between phases."
       },
       "suicides": {
         "verdict": "Not Recommended (Turn OFF)",
         "verdictKey": "not_recommended",
         "teams": "7-Star Carina Tivan (solo — Suicides NOT recommended)",
         "alternateTeamGuide": "7-Star Carina Tivan solo (no alternate champ allowed)",
-        "strategy": "Turn Suicides OFF. Cerastes's long multi-phase Armor-stripping fight punishes constant Poison + Recoil self-damage; only run Suicides if pushing short revive-bursts and stick to SP3 whenever possible.",
-        "masteryTweaks": "Turn Suicides OFF. Stripping Cerastes's Armor phases and maximizing wounded windows involves frequent specials that stack Recoil quickly. If kept ON, max 3/3 Coagulate and hold specials for Armor-down burst windows only.",
-        "hazards": "Mandatory solo champ + frequent specials across Armor phases + Recoil drain."
+        "strategy": "Turn Suicides off: you have one champion, long fights and many Specials, so the Recoil costs revives.",
+        "masteryTweaks": "Turn Suicides off before entering.",
+        "hazards": "Solo team, so every knockout costs a revive or a restart."
       },
       "pathGuide": {
-        "pathName": "Epilogue E-2-2: Horned Destroyer — Solo Boss Replay (7-Star Carina Tivan)",
+        "pathName": "Epilogue E-2-2: Horned Destroyer (Cerastes), solo",
         "recommendedTeam": "7-Star Carina Tivan (Solo Team Only — unlocked via E-4-2)",
-        "globalNotes": "Permanent Elder-locked Ouroboros boss replay. Only 7-Star Carina Tivan may be on your team; awards Cygnus Catalysts (R1–R4 & Ascension 1). Turn Suicides OFF.",
+        "globalNotes": "Against Cerastes, Carina gains +540% Attack, 60% Damage Resistance and 75% Plasma Resistance, her Armor Breaks last four times as long, and her Unblockables become Undermine Buffs. He has three armors, each with 300 stacks: knockdowns damage Leg, hits into his Block damage Shield, and the last hit of a Striker damages Spirit. A damaged armor locks until you damage a different one, so rotate. Unshackled, he repairs twice as fast unless Armor Broken or taking damage, and Auto-Blocked hits give you Plasma. Carina basics: build Power Gains with Special 1, whiffs and the first Light hit of a combo until they overflow into Unblockables, then fire a Special with 10 or more for Myriad. Special 2 is the main damage; Special 3 adds a stack of Buffs. The quest is the boss alone, and only your 7-Star Carina can enter.",
         "pathFights": [
           {
             "fightNumber": 1,
-            "defender": "Path to Cerastes (E-2-2)",
-            "approxHp": "Epilogue",
+            "defender": "Initializing, 100% to 91%",
             "primaryChamp": "7-Star Carina Tivan",
-            "backupChamp": "None (Solo)",
-            "notes": "Clear the shortest lane to Cerastes with Suicides OFF."
+            "backupChamp": null,
+            "notes": "An armor that repairs to 300 triggers its Overcharge. Keep the rotation going and dodge Special 1."
           },
           {
             "fightNumber": 2,
-            "defender": "Cerastes — Armor Phase Cycling (100% -> 25%)",
-            "approxHp": "E-2-2 Boss",
+            "defender": "Directive Found, 90% to 51%",
             "primaryChamp": "7-Star Carina Tivan",
-            "backupChamp": "None (Solo)",
-            "notes": "Execute Cerastes's phase prompts (Heavy/Special counters) to strip Armor stacks and push him into Wounded windows."
+            "backupChamp": null,
+            "notes": "You are Fumbled for the whole phase, so do not try to Dodge his Specials: Parry the hits. All armors start at 225, and hitting a locked one repairs 100 stacks."
           },
           {
             "fightNumber": 3,
-            "defender": "Cerastes — Final Phase (<25%)",
-            "approxHp": "E-2-2 Boss",
+            "defender": "Analysis Complete, 50% to 6%",
             "primaryChamp": "7-Star Carina Tivan",
-            "backupChamp": "None (Solo)",
-            "notes": "Bait manageable specials, complete the final Armor-strip sequence, and burst him down for Cygnus Catalysts."
+            "backupChamp": null,
+            "notes": "He cannot be Stunned. His Specials alternate Fumble (block it) and Crush (dodge it): read the icon first. Hitting a locked armor triggers its Overcharge, and armors start on random stacks."
+          },
+          {
+            "fightNumber": 4,
+            "defender": "I Am Cerastes, 5% to 1%",
+            "primaryChamp": "7-Star Carina Tivan",
+            "backupChamp": null,
+            "notes": "He takes no damage and drains himself only while you are within striking distance. Stay close, Intercept to pause his Unstoppable, then at 1% strike his Block with a Light to end it."
           }
-        ]
-      }
+        ],
+        "unit": "Phase"
+      },
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=RgElyhkNqmk",
+          "title": "How to Complete the Carina Crucible (all seven fights)",
+          "by": "Valtoq"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=994uORM3aCA",
+          "title": "Rank Up Carina Tivan! Full Crucible Guide",
+          "by": "MCOC NOOB"
+        },
+        {
+          "url": "/story/quest/e-2-2/",
+          "title": "Cerastes: full boss rules",
+          "by": "this site"
+        }
+      ]
     },
     {
       "id": "elder-epilogue-carina-oct-2026-4-carina-vs-glykhan",
@@ -6029,48 +6095,63 @@
       },
       "standard": {
         "teams": "7-Star Carina Tivan (solo)",
-        "strategy": "Master Glykhan's phase transitions, Root/Unstoppable timing, and SP1/SP2 dex sequences; conserve health through early phases so you can push cleanly through the aggressive final phase."
+        "strategy": "Bait a Special or Heavy, punish it, extend with a Striker and finish with a Special. Do not dash in carelessly after his Specials."
       },
       "suicides": {
         "verdict": "Not Recommended (Turn OFF)",
         "verdictKey": "not_recommended",
         "teams": "7-Star Carina Tivan (solo — Suicides NOT recommended)",
         "alternateTeamGuide": "7-Star Carina Tivan solo (no alternate champ allowed)",
-        "strategy": "Strongly turn Suicides OFF. Glykhan is an Everest-level multi-phase solo fight with punishing chip/special mechanics where Liquid Courage + Recoil turns minor mistakes into instant KOs.",
-        "masteryTweaks": "Turn Suicides OFF. Glykhan's 4-phase Prowess/Root fight is an endurance test with frequent special exchanges where Recoil + Liquid Courage burns extra revives. If kept ON, maximize Coagulate/health boosts and avoid non-essential SP1/SP2s.",
-        "hazards": "Mandatory solo champ + 4-phase endurance fight + Root/special timing under Recoil."
+        "strategy": "Turn Suicides off: you have one champion, long fights and many Specials, so the Recoil costs revives.",
+        "masteryTweaks": "Turn Suicides off before entering.",
+        "hazards": "Solo team, so every knockout costs a revive or a restart."
       },
       "pathGuide": {
-        "pathName": "Epilogue E-2-4: Plague Cloud — Solo Boss Replay (7-Star Carina Tivan)",
+        "pathName": "Epilogue E-2-4: Plague Cloud (Glykhan), solo",
         "recommendedTeam": "7-Star Carina Tivan (Solo Team Only — unlocked via E-4-2)",
-        "globalNotes": "Permanent Elder-locked Ouroboros boss replay. Only 7-Star Carina Tivan may be on your team; awards Cygnus Catalysts (R1–R4 & Ascension 1). Turn Suicides OFF.",
+        "globalNotes": "Against Glykhan, Carina gains +300% Special Damage and 60% Damage Resistance, her Armor Breaks and Corrosions become Prowess Buffs, and he gets Steadfast while he has fewer than three Banality stacks. He only takes damage from combos that punish his Heavy or a Special. Each trick builds a Divine Punishment (Stun him, hit his Block with Light 1, Intercept twice, damage him with a Striker or a Special) giving you Prowess, up to three stacks each; going past three earns him a Counter-Attack. Unshackled, any Death Immunity on you hands him his Special 3. Carina basics: build Power Gains with Special 1, whiffs and the first Light hit of a combo until they overflow into Unblockables, then fire a Special with 10 or more for Myriad. Special 2 is the main damage; Special 3 adds a stack of Buffs. The quest is the boss alone, and only your 7-Star Carina can enter.",
         "pathFights": [
           {
             "fightNumber": 1,
-            "defender": "Path to Glykhan (E-2-4)",
-            "approxHp": "Epilogue",
+            "defender": "For Justice",
             "primaryChamp": "7-Star Carina Tivan",
-            "backupChamp": "None (Solo)",
-            "notes": "Reach Glykhan cleanly with Suicides OFF and full boosts active (one of the hardest solo replays)."
+            "backupChamp": null,
+            "notes": "Keep him on Special 1, which is easier to dodge. Collect each Punishment no more than three times; 12 stacks in total resets them and gives you three Prowess."
           },
           {
             "fightNumber": 2,
-            "defender": "Glykhan — Phases 1–2 (Prowess & Special Dexes)",
-            "approxHp": "E-2-4 Boss",
+            "defender": "For Vengeance",
             "primaryChamp": "7-Star Carina Tivan",
-            "backupChamp": "None (Solo)",
-            "notes": "Dex Glykhan's SP1/SP2 cleanly to build openings and strip Prowess; manage Root/Unstoppable timers tightly."
+            "backupChamp": null,
+            "notes": "He uses Special 1 or 2 at random at two bars: Unstoppable means Special 1, Unblockable means Special 2. Watch for the Root when he charges a Heavy."
           },
           {
             "fightNumber": 3,
-            "defender": "Glykhan — Phases 3–4 (Final Aggressive Burn)",
-            "approxHp": "E-2-4 Boss",
+            "defender": "For Ouroboros",
             "primaryChamp": "7-Star Carina Tivan",
-            "backupChamp": "None (Solo)",
-            "notes": "Conserve HP for the final Root/special-dex phase and maximize every Wounded window to claim Cygnus Catalysts."
+            "backupChamp": null,
+            "notes": "Punishments start maxed and you now remove them. His Specials reverse your controls after the first hit: keep him on Special 1, block the first hit, then swipe forward to dodge the rest. Once per fight he turns Indestructible for 16 seconds; back off and wait it out."
           }
-        ]
-      }
+        ],
+        "unit": "Phase"
+      },
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=RgElyhkNqmk",
+          "title": "How to Complete the Carina Crucible (all seven fights)",
+          "by": "Valtoq"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=994uORM3aCA",
+          "title": "Rank Up Carina Tivan! Full Crucible Guide",
+          "by": "MCOC NOOB"
+        },
+        {
+          "url": "/story/quest/e-2-4/",
+          "title": "Glykhan: full boss rules",
+          "by": "this site"
+        }
+      ]
     },
     {
       "id": "elder-epilogue-carina-oct-2026-5-carina-vs-orochi",
@@ -6092,48 +6173,98 @@
       },
       "standard": {
         "teams": "7-Star Carina Tivan (solo)",
-        "strategy": "Play around Orochi's phases and bleed/regen mechanics carefully, baiting clean specials and timing Carina's burst specials during safe openings to avoid triggering defensive counters."
+        "strategy": "Stack damaging effects with Special 2 Corrosions, Strikers and Intercepts, wait for the timer, then bait a Heavy and Intercept it with a Special. Never get cornered. About three Backfires clear a phase."
       },
       "suicides": {
         "verdict": "Not Recommended (Turn OFF)",
         "verdictKey": "not_recommended",
         "teams": "7-Star Carina Tivan (solo — Suicides NOT recommended)",
         "alternateTeamGuide": "7-Star Carina Tivan solo (no alternate champ allowed)",
-        "strategy": "Turn Suicides OFF. Extended phase management plus Recoil self-damage heavily increases revive cost; disable Liquid Courage/Double Edge/Recoil for a much cleaner solo.",
-        "masteryTweaks": "Turn Suicides OFF. Managing Orochi's Armor/phase transitions and burst windows punishes self-inflicted Recoil and Poison chip. If kept ON, run 3/3 Coagulate + boosts and save specials for high-damage phases only.",
-        "hazards": "Mandatory solo champ + multi-phase burst cycling + Recoil/Poison attrition."
+        "strategy": "Turn Suicides off: you have one champion, long fights and many Specials, so the Recoil costs revives.",
+        "masteryTweaks": "Turn Suicides off before entering.",
+        "hazards": "Solo team, so every knockout costs a revive or a restart."
       },
       "pathGuide": {
-        "pathName": "Epilogue E-3-2: Forked Branches — Solo Boss Replay (7-Star Carina Tivan)",
+        "pathName": "Epilogue E-3-2: Forked Branches (X-23 [Orochi]), solo",
         "recommendedTeam": "7-Star Carina Tivan (Solo Team Only — unlocked via E-4-2)",
-        "globalNotes": "Permanent Elder-locked Ouroboros boss replay. Only 7-Star Carina Tivan may be on your team; awards Cygnus Catalysts (R1–R4 & Ascension 1). Turn Suicides OFF.",
+        "globalNotes": "Against Orochi, Carina gains +120% Attack, 30% Damage Resistance and four 5% Armor Ups, and can stack far more Corrosions. Orochi heals back almost all damage and cannot be Stunned or Evaded. Ten damaging effects start Violent Purge: while it runs, Intercept her Heavy with a Special to Backfire it for a large burst. Unshackled, she has eight phases with cheaper Specials, and hitting her during or just after a Special burns her Power. Carina basics: build Power Gains with Special 1, whiffs and the first Light hit of a combo until they overflow into Unblockables, then fire a Special with 10 or more for Myriad. Special 2 is the main damage; Special 3 adds a stack of Buffs. The quest is the boss alone, and only your 7-Star Carina can enter.",
         "pathFights": [
           {
             "fightNumber": 1,
-            "defender": "Path to Orochi (E-3-2)",
-            "approxHp": "Epilogue",
+            "defender": "Aspect of Patience",
             "primaryChamp": "7-Star Carina Tivan",
-            "backupChamp": "None (Solo)",
-            "notes": "Take the cleanest E-3-2 lane with Suicides OFF."
+            "backupChamp": null,
+            "notes": "No extra rules: practise the Purge loop here."
           },
           {
             "fightNumber": 2,
-            "defender": "X-23 (Orochi) — Armor & Phase Transitions",
-            "approxHp": "E-3-2 Boss",
+            "defender": "Aspect of Guile",
             "primaryChamp": "7-Star Carina Tivan",
-            "backupChamp": "None (Solo)",
-            "notes": "Play cleanly around Orochi's Bleed/Regen and Armor mechanics; bait clean specials and avoid triggering defensive counters."
+            "backupChamp": null,
+            "notes": "Her Specials leave a short Inexorable. A Heavy removes it."
           },
           {
             "fightNumber": 3,
-            "defender": "X-23 (Orochi) — Final Phase",
-            "approxHp": "E-3-2 Boss",
+            "defender": "Aspect of Strength",
             "primaryChamp": "7-Star Carina Tivan",
-            "backupChamp": "None (Solo)",
-            "notes": "Time Carina's high-output specials strictly inside safe burst windows to finish and claim Cygnus Catalysts."
+            "backupChamp": null,
+            "notes": "Inexorable now lasts five seconds after a Special: remove it with a Heavy before trying to push her back."
+          },
+          {
+            "fightNumber": 4,
+            "defender": "Aspect of Malice",
+            "primaryChamp": "7-Star Carina Tivan",
+            "backupChamp": null,
+            "notes": "Her Specials are Unblockable: dodge them and keep room behind you."
+          },
+          {
+            "fightNumber": 5,
+            "defender": "Aspect of Violence",
+            "primaryChamp": "7-Star Carina Tivan",
+            "backupChamp": null,
+            "notes": "A large permanent Fury. Play the same way and respect every hit."
+          },
+          {
+            "fightNumber": 6,
+            "defender": "Aspect of Corruption",
+            "primaryChamp": "7-Star Carina Tivan",
+            "backupChamp": null,
+            "notes": "All her attacks add Degeneration, even through ordinary Blocks. Dodge, or block only with good timing."
+          },
+          {
+            "fightNumber": 7,
+            "defender": "Aspect of Torment",
+            "primaryChamp": "7-Star Carina Tivan",
+            "backupChamp": null,
+            "notes": "Every 15 seconds you take heavy Degeneration if you are within striking distance: dash back as the timer ends."
+          },
+          {
+            "fightNumber": 8,
+            "defender": "Aspect of Rage",
+            "primaryChamp": "7-Star Carina Tivan",
+            "backupChamp": null,
+            "notes": "She starts with 1.5 to 2 bars or more, stops healing and has no Purge. Punish each Special with a Heavy, which also strips Power."
           }
-        ]
-      }
+        ],
+        "unit": "Phase"
+      },
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=RgElyhkNqmk",
+          "title": "How to Complete the Carina Crucible (all seven fights)",
+          "by": "Valtoq"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=994uORM3aCA",
+          "title": "Rank Up Carina Tivan! Full Crucible Guide",
+          "by": "MCOC NOOB"
+        },
+        {
+          "url": "/story/quest/e-3-2/",
+          "title": "Orochi: full boss rules",
+          "by": "this site"
+        }
+      ]
     },
     {
       "id": "elder-epilogue-carina-oct-2026-6-carina-vs-lotan",
@@ -6155,48 +6286,77 @@
       },
       "standard": {
         "teams": "7-Star Carina Tivan (solo)",
-        "strategy": "Control Lotan's Storm/Shock phases and debuff pacing cleanly, dodging specials consistently and saving Carina's big damage windows for each Wounded transition."
+        "strategy": "Do the phase action, Sanctify Lotan, then unload. Keep a Special ready for the Sleep timer and leave the Maelstrom before the Degeneration builds."
       },
       "suicides": {
         "verdict": "Not Recommended (Turn OFF)",
         "verdictKey": "not_recommended",
         "teams": "7-Star Carina Tivan (solo — Suicides NOT recommended)",
         "alternateTeamGuide": "7-Star Carina Tivan solo (no alternate champ allowed)",
-        "strategy": "Turn Suicides OFF. Combined phase hazard pressure and Recoil/Poison chip rapidly erodes Carina's health bar in solo attempts; run standard non-Recoil masteries instead.",
-        "masteryTweaks": "Turn Suicides OFF. Lotan's Storm/phase mechanics require steady special usage and tight HP management across phases. If kept ON, use 3/3 Coagulate + health boosts and avoid throwing SP1/SP2 outside wounded windows.",
-        "hazards": "Mandatory solo champ + Storm phase chip damage + Recoil drain."
+        "strategy": "Turn Suicides off: you have one champion, long fights and many Specials, so the Recoil costs revives.",
+        "masteryTweaks": "Turn Suicides off before entering.",
+        "hazards": "Solo team, so every knockout costs a revive or a restart."
       },
       "pathGuide": {
-        "pathName": "Epilogue E-3-4: Coiled Storm — Solo Boss Replay (7-Star Carina Tivan)",
+        "pathName": "Epilogue E-3-4: Coiled Storm (Jane Foster [Lotan]), solo",
         "recommendedTeam": "7-Star Carina Tivan (Solo Team Only — unlocked via E-4-2)",
-        "globalNotes": "Permanent Elder-locked Ouroboros boss replay. Only 7-Star Carina Tivan may be on your team; awards Cygnus Catalysts (R1–R4 & Ascension 1). Turn Suicides OFF.",
+        "globalNotes": "Against Lotan, Carina gains +260% Attack, 50% Damage Resistance and Power Steal immunity, keeps her Power Gains and Unblockables from being Banished, and inflicts Weakness and Petrify instead of Armor Breaks and Corrosions. Lotan takes 80% less damage until you strip the Desecrated Charges with the action each phase asks for; at zero they are Sanctified and helpless, so burst. Unshackled, filling your Power bars gives them charges back, and from Phase 2 you fall asleep every 30 seconds unless you are firing a Special as the timer ends. Carina basics: build Power Gains with Special 1, whiffs and the first Light hit of a combo until they overflow into Unblockables, then fire a Special with 10 or more for Myriad. Special 2 is the main damage; Special 3 adds a stack of Buffs. The quest is the boss alone, and only your 7-Star Carina can enter.",
         "pathFights": [
           {
             "fightNumber": 1,
-            "defender": "Path to Lotan (E-3-4)",
-            "approxHp": "Epilogue",
+            "defender": "Seal of Form",
             "primaryChamp": "7-Star Carina Tivan",
-            "backupChamp": "None (Solo)",
-            "notes": "Reach Lotan cleanly with Suicides OFF and boosts active."
+            "backupChamp": null,
+            "notes": "Pin them against their wall, then strike with the second Medium of a combo or with Special 1 (4 charges each)."
           },
           {
             "fightNumber": 2,
-            "defender": "Jane Foster (Lotan) — Storm & Shock Phases",
-            "approxHp": "E-3-4 Boss",
+            "defender": "Seal of Mind",
             "primaryChamp": "7-Star Carina Tivan",
-            "backupChamp": "None (Solo)",
-            "notes": "Control Lotan's Storm/Shock debuff pacing cleanly, dex specials consistently, and open each Wounded transition."
+            "backupChamp": null,
+            "notes": "Go to your own wall, then end combos in Lights: the first and fourth Light each remove 2 charges, a Striker removes 4. Their Heavy is now Unstoppable."
           },
           {
             "fightNumber": 3,
-            "defender": "Jane Foster (Lotan) — Final Phase",
-            "approxHp": "E-3-4 Boss",
+            "defender": "Seal of Direction",
             "primaryChamp": "7-Star Carina Tivan",
-            "backupChamp": "None (Solo)",
-            "notes": "Manage Storm chip carefully and burst through the final Wounded window for Cygnus Catalysts."
+            "backupChamp": null,
+            "notes": "Stay between your wall and the Maelstrom. A well-timed Block removes 2 charges and Special 2 removes 6. They are now Stun immune."
+          },
+          {
+            "fightNumber": 4,
+            "defender": "Seal of Luck",
+            "primaryChamp": "7-Star Carina Tivan",
+            "backupChamp": null,
+            "notes": "Keep one of you in the Maelstrom (ideally Lotan) and either Dodge their attacks (2 charges) or land a Heavy (6 charges). Special 1 is now Unblockable."
+          },
+          {
+            "fightNumber": 5,
+            "defender": "Seal of Soul",
+            "primaryChamp": "7-Star Carina Tivan",
+            "backupChamp": null,
+            "notes": "The Maelstrom fills the stage, so keep hitting to reset the Degeneration. Bait Special 1, dodge twice, then dash forward into the last hit to remove charges. Special 2 is Unblockable."
           }
-        ]
-      }
+        ],
+        "unit": "Phase"
+      },
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=RgElyhkNqmk",
+          "title": "How to Complete the Carina Crucible (all seven fights)",
+          "by": "Valtoq"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=994uORM3aCA",
+          "title": "Rank Up Carina Tivan! Full Crucible Guide",
+          "by": "MCOC NOOB"
+        },
+        {
+          "url": "/story/quest/e-3-4/",
+          "title": "Lotan: full boss rules",
+          "by": "this site"
+        }
+      ]
     },
     {
       "id": "elder-epilogue-carina-oct-2026-7-carina-vs-dread-emperor-doom",
@@ -6218,48 +6378,70 @@
       },
       "standard": {
         "teams": "7-Star Carina Tivan (solo)",
-        "strategy": "Manage Dread Emperor Doom's Aura, Power Gain, and multi-phase cosmic prompts tightly; punish clean openings after his specials and save high-output rotations for Wounded phases."
+        "strategy": "Keep him on Special 1, dash in during his Specials when he has Amplify, and never attack into him while the Aura is up."
       },
       "suicides": {
         "verdict": "Not Recommended (Turn OFF)",
         "verdictKey": "not_recommended",
         "teams": "7-Star Carina Tivan (solo — Suicides NOT recommended)",
         "alternateTeamGuide": "7-Star Carina Tivan solo (no alternate champ allowed)",
-        "strategy": "Strongly turn Suicides OFF. Dread Emperor Doom is an Everest multi-phase solo boss where sustained fight length and forced special usage make Recoil + Liquid Courage severely punishing.",
-        "masteryTweaks": "Turn Suicides OFF. Dread Emperor Doom's multi-phase Aura/Power mechanics are punishing enough without losing 5% HP per special plus Liquid Courage ticks. If kept ON, max 3/3 Coagulate + health boosts and restrict specials to burst windows.",
-        "hazards": "Mandatory solo champ + Everest-tier multi-phase boss + heavy Recoil/Poison attrition."
+        "strategy": "Turn Suicides off: you have one champion, long fights and many Specials, so the Recoil costs revives.",
+        "masteryTweaks": "Turn Suicides off before entering.",
+        "hazards": "Solo team, so every knockout costs a revive or a restart."
       },
       "pathGuide": {
-        "pathName": "Epilogue E-4-2: Cosmic Supremacy — Solo Boss Replay (7-Star Carina Tivan)",
+        "pathName": "Epilogue E-4-2: Cosmic Supremacy (Dread Emperor Doom), solo",
         "recommendedTeam": "7-Star Carina Tivan (Solo Team Only — unlocked via E-4-2)",
-        "globalNotes": "Permanent Elder-locked Ouroboros boss replay. Only 7-Star Carina Tivan may be on your team; awards Cygnus Catalysts (R1–R4 & Ascension 1). Turn Suicides OFF.",
+        "globalNotes": "Against Doom, Carina gains Power Steal immunity, permanently Slows and Petrifies him (each shortening his Aura by a second), and takes 2 Will from him whenever the Aura expires. You win by emptying 99 Will, which carries over between fights. The last hit of your Special takes 4; while he has Amplify, striking into his own Special takes 3 more. Every Light or Medium outside his Aura spends Patience, and at zero he regains Will and lights the Aura. His Heavy and Special 3 are knockouts. Carina basics: build Power Gains with Special 1, whiffs and the first Light hit of a combo until they overflow into Unblockables, then fire a Special with 10 or more for Myriad. Special 2 is the main damage; Special 3 adds a stack of Buffs. The quest is the boss alone, and only your 7-Star Carina can enter.",
         "pathFights": [
           {
             "fightNumber": 1,
-            "defender": "Path to Dread Emperor Doom (E-4-2)",
-            "approxHp": "Epilogue",
+            "defender": "God of Serpent",
             "primaryChamp": "7-Star Carina Tivan",
-            "backupChamp": "None (Solo)",
-            "notes": "Full boosts + Suicides OFF strongly recommended; arrive at Dread Emperor Doom healthy."
+            "backupChamp": null,
+            "notes": "He gains Amplify every time he uses a Special. Bait Special 1: dodge the first blast, dash in, dash back, and repeat to drain Will."
           },
           {
             "fightNumber": 2,
-            "defender": "Dread Emperor Doom — Aura & Power Control Phases",
-            "approxHp": "E-4-2 Boss",
+            "defender": "King of Serpent",
             "primaryChamp": "7-Star Carina Tivan",
-            "backupChamp": "None (Solo)",
-            "notes": "Manage Dread Emperor Doom's Aura, Power Gain, and multi-phase cosmic prompts with strict spacing."
+            "backupChamp": null,
+            "notes": "He only gains Amplify when knocked down: Striker into Heavy, or punish his Heavy while the Aura is off. Then bait a Special. Patience is 30."
           },
           {
             "fightNumber": 3,
-            "defender": "Dread Emperor Doom — Final Everest Phase",
-            "approxHp": "E-4-2 Boss",
+            "defender": "Master of Serpent",
             "primaryChamp": "7-Star Carina Tivan",
-            "backupChamp": "None (Solo)",
-            "notes": "Punish clean post-special openings and dump Carina's biggest burst rotations during Wounded windows to finish all 7 Cygnus Catalyst objectives."
+            "backupChamp": null,
+            "notes": "Amplify comes from his Special 2. Push one Special 2, then keep him on Special 1 until the Amplify is spent. Too many Special 2s in a row give him a free three bars."
+          },
+          {
+            "fightNumber": 4,
+            "defender": "Slave of Serpent",
+            "primaryChamp": "7-Star Carina Tivan",
+            "backupChamp": null,
+            "notes": "He gains Amplify every 2.5 seconds, so keep baiting Special 1 and spending it. Lights and Mediums from him are now lethal. At zero Will, finish him with a Heavy."
           }
-        ]
-      }
+        ],
+        "unit": "Phase"
+      },
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=RgElyhkNqmk",
+          "title": "How to Complete the Carina Crucible (all seven fights)",
+          "by": "Valtoq"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=994uORM3aCA",
+          "title": "Rank Up Carina Tivan! Full Crucible Guide",
+          "by": "MCOC NOOB"
+        },
+        {
+          "url": "/story/quest/e-4-2/",
+          "title": "Dread Emperor Doom: full boss rules",
+          "by": "this site"
+        }
+      ]
     }
   ]
 }
