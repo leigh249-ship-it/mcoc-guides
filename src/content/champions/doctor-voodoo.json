@@ -10,7 +10,7 @@
     "#Carina's Challengers"
   ],
   "immunities": [
-    "While Blocking: +X Energy Resistance (2★ 1700, 3★ 1850, 4★ 2000, 5★ 2100, 6★ 2250, 7★ 2750)"
+    "While Blocking: extra Energy Resistance (2★ 1700, 3★ 1850, 4★ 2000, 5★ 2100, 6★ 2250, 7★ 2750)"
   ],
   "utility": [
     "How to play: place Loa Buffs on the Opponent, which his Special Attacks and synergies can then use.",
@@ -18,12 +18,12 @@
     "Fight start: Regeneration of 292.92 to 15140.76 (2★ to 7★) Health over 10s.",
     "Attacks: 10% chance to put a Loa (a Buff with no effect of its own) on the Opponent.",
     "Heavy Attacks: with more than 1 Bar, spend half a Bar to place a Loa.",
-    "Special 1 (Spirit Venom): Doctor Voodoo calls upon the Loa who poison his target's beneficial magics. On the final hit, each Buff on the Opponent has a 50% chance to be Nullified. For each Buff Nullified, inflict a X Poison Debuff for 20 seconds. [Direct Damage by tier (2★–7★): 2★: 460 | 3★: 1215 | 4★: 3042.5 | 5★: 6100 | 6★: 10407.5 | 7★: 24932.5]",
-    "Special 2 (Gift of the Loa): Doctor Voodoo requests aid from the spirit realm, and the Loa answer, granting him strength or sapping it from his enemy. 65% chance to convert up to 3 Loa, Nullifying them and placing either a Buff on himself or a Debuff on the opponent, based on current Combo Meter. Even Combo: Gain a Damballa Buff for 15 seconds, giving all attacks a 50% chance to Power Steal 2.5% of the Opponent's Max Power, granting 10% of the Power to Doctor Voodoo. Odd Combo: Inflict a X% Power Dissolve Debuff 10 seconds. [Power % by tier (2★–7★): 2★: 3.68% | 3★: 9.72% | 4★: 24.34% | 5★: 48.8% | 6★: 83.26% | 7★: 199.46%]",
+    "Special 1 (Spirit Venom): Doctor Voodoo calls upon the Loa who poison his target's beneficial magics. On the final hit, each Buff on the Opponent has a 50% chance to be Nullified. For each Buff Nullified, inflict a Poison Debuff for 20 seconds. [Direct Damage by tier (2★–7★): 2★: 460 | 3★: 1215 | 4★: 3042.5 | 5★: 6100 | 6★: 10407.5 | 7★: 24932.5]",
+    "Special 2 (Gift of the Loa): Doctor Voodoo requests aid from the spirit realm, and the Loa answer, granting him strength or sapping it from his enemy. 65% chance to convert up to 3 Loa, Nullifying them and placing either a Buff on himself or a Debuff on the opponent, based on current Combo Meter. Even Combo: Gain a Damballa Buff for 15 seconds, giving all attacks a 50% chance to Power Steal 2.5% of the Opponent's Max Power, granting 10% of the Power to Doctor Voodoo. Odd Combo: Inflict a Power Dissolve Debuff 10 seconds. [Power % by tier (2★–7★): 2★: 3.68% | 3★: 9.72% | 4★: 24.34% | 5★: 48.8% | 6★: 83.26% | 7★: 199.46%]",
     "Special 3 (Open the Gate): Doctor Voodoo calls to his patron Papa Legba, who throws open the gate to the Spirit Realm. 100% chance to inflict a Power Steal Debuff, stealing 45% Power over 20 seconds. When the Power Steal ends for any reason, Doctor Voodoo gains an equivalent Power Gain Buff."
   ],
   "awakening": {
-    "summary": "Brother Daniel - Passive: Brother Daniel will possess either Doctor Voodoo or his opponent moving between them based on Doctor Voodoo's combo meter when he uses a Special Attack. Combo Even: Doctor Voodoo is possessed gaining 100% increased Ability Accuracy and X% increased Buff Duration. [Duration % by tier (2★–7★): 2★–4★: 50 - 100.02% | 5★–7★: 66.5 - 125.02%] Odd Combo: Opponent is possessed gaining 50% decreased Ability Accuracy and X% increased Debuff Duration. [Duration % by tier (2★–7★): 2★–4★: 50 - 100.02% | 5★–7★: 66.5 - 125.02%]",
+    "summary": "Brother Daniel - Passive: Brother Daniel will possess either Doctor Voodoo or his opponent moving between them based on Doctor Voodoo's combo meter when he uses a Special Attack. Combo Even: Doctor Voodoo is possessed gaining 100% increased Ability Accuracy and increased Buff Duration. [Duration % by tier (2★–7★): 2★–4★: 50 - 100.02% | 5★–7★: 66.5 - 125.02%] Odd Combo: Opponent is possessed gaining 50% decreased Ability Accuracy and increased Debuff Duration. [Duration % by tier (2★–7★): 2★–4★: 50 - 100.02% | 5★–7★: 66.5 - 125.02%]",
     "needed": "Nice to Have",
     "sigLevel": "Adds Brother Daniel, who boosts whichever side your combo count picks."
   },

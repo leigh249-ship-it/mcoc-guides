@@ -15,7 +15,7 @@
   ],
   "utility": [
     "Special 1 (X-Slash): At 15+ Rage Charges, goes Berserk; 100% chance for 5s Bleed (tiers include 1207, 2059.5, 5231 Direct Damage).",
-    "Frenzied Rage: While Berserk, each hit pauses Rage falloff for 1s; if triggered while not Berserk, gains up to +X Attack (5★ 1810.5 / 6★ 3089.25 / 7★ 7846.5) based on Rage.",
+    "Frenzied Rage: While Berserk, each hit pauses Rage falloff for 1s; if triggered while not Berserk, gains up to this much extra Attack (5★ 1810.5 / 6★ 3089.25 / 7★ 7846.5) based on Rage.",
     "Special 3 (Scent of Blood): Gains Rage Charges up to 25 and goes Berserk; 100% chance for 15s Bleed (10462 shown)."
   ],
   "awakening": {

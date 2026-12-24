@@ -14,12 +14,12 @@
     "Only with the S.H.I.E.L.D. Survival Gear synergy: immune to Poison Debuffs from Non-Mutant Champions"
   ],
   "utility": [
-    "E.M.P. Arrow: 100% chance to Power Drain 75% of a bar of Power; final hit inflicts 10s Bleed Debuff dealing X Direct Damage (2★ 178 / 3★ 472 / 4★ 1182 / 5★ 2369 / 6★ 4042 / 7★ 10266). Perfect Release: Arrow attack is a Guaranteed Crit and 100% chance to inflict 8s Suppression Debuff (-50% Combat Power Rate).",
-    "Incendiary Arrow: 100% chance to inflict 25s Fragility Debuff (+X Critical Damage Rating (2★ 728.57 / 3★ 792.86 / 4★ 857.14 / 5★ 900 / 6★ 964.29 / 7★ 1178.57) when attacking, -50% Block Proficiency); final hit inflicts 2 Bleed Debuffs (15s). Perfect Release: Arrow attack is a Guaranteed Crit and inflicts an additional Fragility Debuff.",
+    "E.M.P. Arrow: 100% chance to Power Drain 75% of a bar of Power; final hit inflicts 10s Bleed Debuff dealing Direct Damage (2★ 178 / 3★ 472 / 4★ 1182 / 5★ 2369 / 6★ 4042 / 7★ 10266). Perfect Release: Arrow attack is a Guaranteed Crit and 100% chance to inflict 8s Suppression Debuff (-50% Combat Power Rate).",
+    "Incendiary Arrow: 100% chance to inflict 25s Fragility Debuff (extra Critical Damage Rating (2★ 728.57 / 3★ 792.86 / 4★ 857.14 / 5★ 900 / 6★ 964.29 / 7★ 1178.57) when attacking, -50% Block Proficiency); final hit inflicts 2 Bleed Debuffs (15s). Perfect Release: Arrow attack is a Guaranteed Crit and inflicts an additional Fragility Debuff.",
     "Explosive Barrage: Inflicts 3 Bleed Debuffs (20s) gaining up to +200% duration based on Critical Rating and able to become Critical Bleeds based on Critical Chance (Perfect SP3 Mini-Game grants max Critical Rating)."
   ],
   "awakening": {
-    "summary": "Hemorrhage (Passive): Landing a Critical Hit with an Arrow Shot turns any personal Bleed Debuff triggered into a Critical Bleed (potency multiplied by Critical Damage Multiplier); each Bleed Debuff on Opponent reduces their Physical Resistance by X (2★ 250.66-408.88 / 3★ 272.78-444.96 / 4★ 294.89-481.04 / 5★ 311.02-552.53 / 6★ 333.24-592 / 7★ 407.29-723.55).",
+    "summary": "Hemorrhage (Passive): Landing a Critical Hit with an Arrow Shot turns any personal Bleed Debuff triggered into a Critical Bleed (potency multiplied by Critical Damage Multiplier); each Bleed Debuff on Opponent reduces their Physical Resistance by the amount shown (2★ 250.66-408.88 / 3★ 272.78-444.96 / 4★ 294.89-481.04 / 5★ 311.02-552.53 / 6★ 333.24-592 / 7★ 407.29-723.55).",
     "needed": "Nice to Have",
     "sigLevel": "Makes arrow Bleeds critical and cuts Physical Resistance."
   },

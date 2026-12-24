@@ -3,6 +3,7 @@
 // so everything in here is real data. To update, re-run the import with newer exports.
 import data from './story.json';
 import earlyData from './story-acts-1-5.json';
+import { championPicker } from './championPicker';
 
 export interface Boss {
   name: string; chapterBoss: boolean; championId?: string; class?: string; tags?: string[];
@@ -52,6 +53,19 @@ export const storyActs = [earlyData, data].flatMap((d) => (d as unknown as { act
 export const getAct = (n: number) => storyActs.find((a) => a.act === n);
 export const allStoryQuests = () =>
   storyActs.flatMap((a) => a.chapters.flatMap((c) => c.quests.map((q) => ({ act: a, chapter: c, quest: q }))));
+/** The champions a quest's own path and boss picks name most often, for quests with no written team. */
+export function topPicks(q: StoryQuest, names: string[], count = 6) {
+  const pick = championPicker(names);
+  const texts = [
+    ...(q.pathGuide?.paths ?? []).flatMap((p) => [p.team, ...p.fights.flatMap((f) => [f.primaryChamp, f.backupChamp])]),
+    ...q.bosses.flatMap((b) => (b.recommendedCounters ?? []).map((c) => c.champion)),
+  ];
+  const tally = new Map<string, number>();
+  for (const t of texts) for (const n of t ? pick(t) : []) tally.set(n, (tally.get(n) ?? 0) + 1);
+  // Only champions picked more than once, and only when there are enough of them to be worth listing.
+  const repeat = [...tally].filter(([, n]) => n > 1);
+  return repeat.length < 3 ? [] : repeat.sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, count).map(([n]) => n);
+}
 export const questLabel = (act: number, q: StoryQuest) =>
   act === 10 ? `Epilogue ${q.chapter}.${q.questNumber}` : `Act ${act}.${q.chapter}.${q.questNumber}`;
 export const questTypeLabel = (q: StoryQuest) =>

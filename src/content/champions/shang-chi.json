@@ -9,12 +9,12 @@
   ],
   "immunities": [],
   "utility": [
-    "Critical Hits permanently grant +X Critical Damage Rating (2★ 27.64 / 3★ 30.08 / 4★ 32.52 / 5★ 34.15 / 6★ 36.59 / 7★ 44.72) for the rest of the fight (max 300 hits).",
+    "Critical Hits permanently grant extra Critical Damage Rating (2★ 27.64 / 3★ 30.08 / 4★ 32.52 / 5★ 34.15 / 6★ 36.59 / 7★ 44.72) for the rest of the fight (max 300 hits).",
     "Four Readied Wushu Strikes (usable on hit or into Block; each ends in a Guaranteed Critical Hit and grants 1 Chi Charge, scaling with Readied Strikes): Disarming (M-M) removes Unstoppable and inflicts Slow (5s each); Cleansing (M-L-M) Purifies 3 Debuffs and grants indefinite Cleanse Passives; Breaking (M-L-L-M) is Unblockable into Block and grants an Unblockable Buff (1.5s each, paused during Specials); Pin-Point (M-L-L-L-M) inflicts a flat 0.65s Stun each.",
     "Perfectly-Timed Blocks and Dodges grant 1 Chi Charge; Heavy Attacks grant a 15-second Precision Buff per Chi Charge (max 4 stacks), ready all Unreadied Wushu Strikes, and remove personal Stun effects.",
     "Special 1 (Aerial Kick) performs the last Wushu Strike used with equal potency (excluding Pin-Point Strike; defaults to Cleansing Strike if none used) on hit or into Block.",
-    "Special 2 (Wushu Barrage) consists of Guaranteed Critical Hits, consumes all Chi Charges for +X Attack Rating (2★ 51.9 / 3★ 137.4 / 4★ 344.4 / 5★ 690.3 / 6★ 1178.1 / 7★ 2991.9) per hit per Charge, and readies all Unreadied Wushu Strikes.",
-    "Special 3 (Total Focus) permanently grants +X Critical Damage Rating (2★ 147.83 / 3★ 160.87 / 4★ 173.91 / 5★ 182.61 / 6★ 195.65 / 7★ 239.13) for the rest of the fight and grants 4 Chi Charges."
+    "Special 2 (Wushu Barrage) consists of Guaranteed Critical Hits, consumes all Chi Charges for extra Attack Rating (2★ 51.9 / 3★ 137.4 / 4★ 344.4 / 5★ 690.3 / 6★ 1178.1 / 7★ 2991.9) per hit per Charge, and readies all Unreadied Wushu Strikes.",
+    "Special 3 (Total Focus) permanently grants extra Critical Damage Rating (2★ 147.83 / 3★ 160.87 / 4★ 173.91 / 5★ 182.61 / 6★ 195.65 / 7★ 239.13) for the rest of the fight and grants 4 Chi Charges."
   ],
   "awakening": {
     "summary": "Master of Kung Fu makes Critical Hits deal a percentage of hit damage (by tier, before Block Proficiency, Armor, and Resistances) as a burst of Physical Damage, and allows Shang-Chi to land Critical Hits and trigger on-Crit personal abilities through Block.",

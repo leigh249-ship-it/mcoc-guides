@@ -25,7 +25,7 @@
     "Special 3 (Flexible Schemes): Re-trigger selected Pre-Fight Planned Obsolescence Passives. Moves existing Plasma Mine behind Opponent and empowers it for 12s (auto-recharges every 0.5s)."
   ],
   "awakening": {
-    "summary": "Contingency Plans - Always Active: When Tactical Evasion Stun fails or is removed early, inflicts non-stacking X Energy Vulnerability Passive (147.03-273.76 [2-Star] to 237.84-685.8 [7-Star]) and grants 4s Stun Immunity. Starts fight with 1 Special Evade Charge (+1 per 60 sig levels) to Evade Special hits (removed on Heavy hit; regains when Plasma Mine triggers during Specials).",
+    "summary": "Contingency Plans - Always Active: When Tactical Evasion Stun fails or is removed early, inflicts non-stacking Energy Vulnerability Passive (147.03-273.76 [2-Star] to 237.84-685.8 [7-Star]) and grants 4s Stun Immunity. Starts fight with 1 Special Evade Charge (+1 per 60 sig levels) to Evade Special hits (removed on Heavy hit; regains when Plasma Mine triggers during Specials).",
     "needed": "Nice to Have",
     "sigLevel": "Adds Energy Vulnerability when his Stun fails."
   },

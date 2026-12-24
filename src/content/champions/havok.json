@@ -10,7 +10,7 @@
   ],
   "immunities": [
     "Immune to all forms of Incinerate",
-    "Passive: +X Energy Resistance (2★ 1700, 3★ 1850, 4★ 2000, 5★ 2100, 6★ 2250, 7★ 2750)",
+    "Passive: extra Energy Resistance (2★ 1700, 3★ 1850, 4★ 2000, 5★ 2100, 6★ 2250, 7★ 2750)",
     "Plasma Build Up Debuff: Havok, and Champions with an Armor Up Buff, take no damage from it"
   ],
   "utility": [
@@ -20,11 +20,11 @@
     "Plasma Build Up: overflow charges land on the Opponent and detonate for 25.2 to 1459.2 (2★ to 7★) Energy Damage (67.2 to 3891.2 (2★ to 7★) if Purified).",
     "Heavy Attack: converts Charges into Prowess while charging, and adds Feedback (8.4 to 486.4 (2★ to 7★) Energy Damage) per Build Up.",
     "Special 1 (Blast Waves): If Havok has 7+ Stacks of Prowess all hits of his Special Attacks become Unblockable. Converts up to 5 Plasma Charge(s) into Passive Prowess Effects, each increasing Special Attack Damage by 10% and lasting for 13 seconds. Havok releases waves of raw plasma energy, to batter his foes while building up dangerous levels of residual energy in their very cells. On activating this Special Attack Havok gains an Overcharge Passive Effect for the next 9 seconds, granting +1 Plasma Charge(s) per second.",
-    "Special 2 (Focused Blast): If Havok has 7+ Stacks of Prowess all hits of his Special Attacks become Unblockable. Converts up to 5 Plasma Charge(s) into Passive Prowess Effects, each increasing Special Attack Damage by 10% and lasting for 13 seconds. Havok harnesses the energy within himself, propelling into the air before releasing a blast of plasma channeled directly towards his opponent. +X Attack as long as the Opponent doesn’t have an active Armor Up Buff. [Attack Rating by tier (2★–7★): 2★: 294 | 3★: 782.25 | 4★: 1960 | 5★: 3928.75 | 6★: 6702.5 | 7★: 17024]",
-    "Special 3 (Overwhelming Power): If Havok has 7+ Stacks of Prowess all hits of his Special Attacks become Unblockable. Converts up to 5 Plasma Charge(s) into Passive Prowess Effects, each increasing Special Attack Damage by 10% and lasting for 13 seconds. Nearly losing control Havok burns bright enough to compete with the very stars, before unleashing a devastating series of plasma blasts! Convert all Plasma Charges into Prowess Passive Effects. +X Attack for each Plasma Charge converted. [Attack Rating by tier (2★–7★): 2★: 67.2 | 3★: 178.8 | 4★: 448 | 5★: 898 | 6★: 1532 | 7★: 3891.2] Purifies all Plasma Build Ups on the Opponent."
+    "Special 2 (Focused Blast): If Havok has 7+ Stacks of Prowess all hits of his Special Attacks become Unblockable. Converts up to 5 Plasma Charge(s) into Passive Prowess Effects, each increasing Special Attack Damage by 10% and lasting for 13 seconds. Havok harnesses the energy within himself, propelling into the air before releasing a blast of plasma channeled directly towards his opponent. extra Attack as long as the Opponent doesn’t have an active Armor Up Buff. [Attack Rating by tier (2★–7★): 2★: 294 | 3★: 782.25 | 4★: 1960 | 5★: 3928.75 | 6★: 6702.5 | 7★: 17024]",
+    "Special 3 (Overwhelming Power): If Havok has 7+ Stacks of Prowess all hits of his Special Attacks become Unblockable. Converts up to 5 Plasma Charge(s) into Passive Prowess Effects, each increasing Special Attack Damage by 10% and lasting for 13 seconds. Nearly losing control Havok burns bright enough to compete with the very stars, before unleashing a devastating series of plasma blasts! Convert all Plasma Charges into Prowess Passive Effects. extra Attack for each Plasma Charge converted. [Attack Rating by tier (2★–7★): 2★: 67.2 | 3★: 178.8 | 4★: 448 | 5★: 898 | 6★: 1532 | 7★: 3891.2] Purifies all Plasma Build Ups on the Opponent."
   ],
   "awakening": {
-    "summary": "Plasma Amplification – Passive: Each time Havok gains a Plasma Charge, from any source other than this ability he has a X% chance to gain another one. [Plasma Charge Chance % by tier (2★–7★): 2★–4★: 25 - 50.01% | 5★–7★: 25.04 - 55%]",
+    "summary": "Plasma Amplification – Passive: Each time Havok gains a Plasma Charge, from any source other than this ability he has a chance to gain another one. [Plasma Charge Chance % by tier (2★–7★): 2★–4★: 25 - 50.01% | 5★–7★: 25.04 - 55%]",
     "needed": "Nice to Have",
     "sigLevel": "Adds a chance for extra Plasma Charges."
   },

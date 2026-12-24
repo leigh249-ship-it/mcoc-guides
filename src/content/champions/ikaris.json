@@ -19,10 +19,10 @@
     "Incinerate: 16.74 to 381.06 (2★ to 6★) Energy Damage over 22s, added by Heavy Attacks, which also pause them for 8s.",
     "Special 1 (Meteor Strike): Inflicts 3 Incinerates per hit; final hit removes and reapplies all Incinerates at full duration; at 10 Energize Buffs gains 30s Protection Buff (5% max health damage cap per hit excl. SP3), otherwise gains 30s Armor Up Buff.",
     "Special 2 (Disintegration Beams): Doubles active Incinerates (or applies 10 if none); at 10 Energize Buffs gains 8s Unblockable Buff, otherwise gains 30s Physical Resistance Buff.",
-    "Special 3 (Eternal Destruction): True Damage; +X Attack Rating (2★ 22.32 / 3★ 59.28 / 4★ 148.56 / 5★ 297.84 / 6★ 508.08) per unique Buff on Ikaris and per Incinerate on opponent, then consumes all but 10 Incinerates."
+    "Special 3 (Eternal Destruction): True Damage; extra Attack Rating (2★ 22.32 / 3★ 59.28 / 4★ 148.56 / 5★ 297.84 / 6★ 508.08) per unique Buff on Ikaris and per Incinerate on opponent, then consumes all but 10 Incinerates."
   ],
   "awakening": {
-    "summary": "Energy Backblast (Always Active): Whenever Opponent tries to apply an effect Ikaris is Immune to, inflicts 10s Energy Vulnerability Passive reducing Energy Resistance by X (2★ 163.83-688.22 / 3★ 178.29-748.95 / 4★ 192.74-809.67 / 5★ 182.61-899 / 6★ 195.65-963.21) (max 10 stacks).",
+    "summary": "Energy Backblast (Always Active): Whenever Opponent tries to apply an effect Ikaris is Immune to, inflicts 10s Energy Vulnerability Passive reducing Energy Resistance by the amount shown (2★ 163.83-688.22 / 3★ 178.29-748.95 / 4★ 192.74-809.67 / 5★ 182.61-899 / 6★ 195.65-963.21) (max 10 stacks).",
     "needed": "Nice to Have",
     "sigLevel": "Adds Energy Vulnerability when immunities block the Opponent's effects."
   },

@@ -23,7 +23,7 @@
     "Special 3 (Wakandan Assault): Activates or refreshes Reflective Matrix and pauses it for 20s; gains 10 Reflect Charges and refreshes all Charges."
   ],
   "awakening": {
-    "summary": "Panther Habit - Always Active: Starts fights with 4-18.02 (2-4★) / 5-20.07 (5-7★) Reflect Charges; Reflective Matrix grants +X Physical Resistance (2★ 89.47-568.28 / 3★ 97.37-618.42 / 4★ 105.26-668.57 / 5★ 110.53-902.5 / 6★ 118.42-966.96 / 7★ 144.74-1181.84). At 10+ Charges, 20-80.19% / 25-100.05% chance to spend 10 Charges to absorb Heavy impacts and go Unstoppable for 0.75s.",
+    "summary": "Panther Habit - Always Active: Starts fights with 4-18.02 (2-4★) / 5-20.07 (5-7★) Reflect Charges; Reflective Matrix grants extra Physical Resistance (2★ 89.47-568.28 / 3★ 97.37-618.42 / 4★ 105.26-668.57 / 5★ 110.53-902.5 / 6★ 118.42-966.96 / 7★ 144.74-1181.84). At 10+ Charges, 20-80.19% / 25-100.05% chance to spend 10 Charges to absorb Heavy impacts and go Unstoppable for 0.75s.",
     "needed": "Nice to Have",
     "sigLevel": "Gives starting Reflect Charges, Physical Resistance and a chance to go Unstoppable through Heavy impacts."
   },

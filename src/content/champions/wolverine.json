@@ -16,10 +16,10 @@
   "utility": [
     "X-Slash: Delivers a signature slash with Adamantium claws (no additional Special 1-only mechanical effects listed on wiki beyond base kit Bleeds).",
     "Primal Rage: Multi-hit claw assault (no additional Special 2-only mechanical effects listed on wiki beyond base kit Bleeds).",
-    "Kill-Frenzy: 100% chance to inflict a Bleed Debuff dealing X Direct Damage (2★ 155.8 / 3★ 397.1 / 4★ 994.65 / 5★ 1993.1 / 6★ 3401) over 5 seconds."
+    "Kill-Frenzy: 100% chance to inflict a Bleed Debuff dealing Direct Damage (2★ 155.8 / 3★ 397.1 / 4★ 994.65 / 5★ 1993.1 / 6★ 3401) over 5 seconds."
   ],
   "awakening": {
-    "summary": "Cellular Regeneration (Passive): 8% chance when landing a hit or when struck to gain an additional Regeneration Buff restoring up to X Health (2★ 103.85-485.61 / 3★ 263.75-1233.32 / 4★ 661.35-3092.54 / 5★ 1951.95-8474.31 / 6★ 3330.62-14459.79) based on current Power over 5 seconds.",
+    "summary": "Cellular Regeneration (Passive): 8% chance when landing a hit or when struck to gain an additional Regeneration Buff restoring up to the shown Health (2★ 103.85-485.61 / 3★ 263.75-1233.32 / 4★ 661.35-3092.54 / 5★ 1951.95-8474.31 / 6★ 3330.62-14459.79) based on current Power over 5 seconds.",
     "needed": "Nice to Have",
     "sigLevel": "Adds Regeneration when hitting or hit."
   },

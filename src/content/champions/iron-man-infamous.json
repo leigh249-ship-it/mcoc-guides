@@ -22,11 +22,11 @@
     "Charged Heavy: swaps Shocks for a Stun; the final hit adds Cowardice.",
     "Aura of Iron: Specials become Unblockable, his Shocks turn into Power Burn, and he resists the last hit of enemy Specials and Heavies.",
     "Special 1 (Zero-Point Barrage): Enters Aura of Iron for 8s on activation (replaces personal Shocks with instant Energy Power Burn); if already active, passively Special Locks opponent for remaining Aura duration.",
-    "Special 2 (Aerial Uni-Bombardment): After first hit, gains +X Attack (2★ 47.5 / 3★ 125.75 / 4★ 315.25 / 5★ 631.75 / 6★ 1077.75 / 7★ 2737.5) per filled enemy Power bar; each beam hit inflicts 5s Shock (replaced by instant Energy Power Burn during Aura of Iron).",
-    "Special 3 (Wrath of von Doom): Enters Aura of Iron for 24s (cannot end early) and gains +X Critical Rating (2★ 1700 / 3★ 1850 / 4★ 2000 / 5★ 2100 / 6★ 2250 / 7★ 2750) per filled enemy Power bar until Aura expires."
+    "Special 2 (Aerial Uni-Bombardment): After first hit, gains extra Attack (2★ 47.5 / 3★ 125.75 / 4★ 315.25 / 5★ 631.75 / 6★ 1077.75 / 7★ 2737.5) per filled enemy Power bar; each beam hit inflicts 5s Shock (replaced by instant Energy Power Burn during Aura of Iron).",
+    "Special 3 (Wrath of von Doom): Enters Aura of Iron for 24s (cannot end early) and gains extra Critical Rating (2★ 1700 / 3★ 1850 / 4★ 2000 / 5★ 2100 / 6★ 2250 / 7★ 2750) per filled enemy Power bar until Aura expires."
   ],
   "awakening": {
-    "summary": "Arcane Overload (Passive): Once per fight below 15% Health, gains a Regeneration Buff healing 5–35% Max Health over 10 seconds while passively Special Locking the Opponent; while Aura of Iron is active, Opponent suffers -100% flat Unblockable Ability Accuracy; while personal Armor Up Buff is active, gains +X (2★ 89.55-728.56 / 3★ 97.45-792.85 / 4★ 105.35-857.13 / 5★ 110.52-899.98 / 6★ 118.42-964.26 / 7★ 144.73-1178.54) Block Proficiency and Energy Resistance.",
+    "summary": "Arcane Overload (Passive): Once per fight below 15% Health, gains a Regeneration Buff healing 5–35% Max Health over 10 seconds while passively Special Locking the Opponent; while Aura of Iron is active, Opponent suffers -100% flat Unblockable Ability Accuracy; while personal Armor Up Buff is active, gains the amount shown (2★ 89.55-728.56 / 3★ 97.45-792.85 / 4★ 105.35-857.13 / 5★ 110.52-899.98 / 6★ 118.42-964.26 / 7★ 144.73-1178.54) Block Proficiency and Energy Resistance.",
     "needed": "Required",
     "sigLevel": "Without it he cannot Block Unblockables or get his low Health Regeneration."
   },

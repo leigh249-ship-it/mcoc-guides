@@ -19,12 +19,12 @@
     "Neuroshock: 45.75 to 2639.75 (2★ to 7★) Energy Damage over 10s, stronger with her Prowess (up to 200%) and weaker under Cowardice. Gained from Shock or Bleed on her, hitting Exhausted foes, and enemy Purify.",
     "Psionic Charges (max 20): from Neuroshocks, Prowess, Specials and knockdowns; lost to Cowardice and Special Power Drain.",
     "Psionic Mode (10+ Charges): Neuroshocks tick much faster, Specials grant Prowess, and she is Stun Immune while dashing and using Mediums.",
-    "Special 1 (Psyblast): On activation, inflicts non-stacking Exhaustion Passive (-X Critical Damage Rating: 6.83 / 7.43 / 8.03 / 8.43 / 9.04 / 11.04) for 6s. Each hit inflicts Slow Debuff for 16s (turns into matching Slow Passive if purified by Skill). While active, personal Exhaustions are paused.",
-    "Special 2 (Shield Assault): On activation, gains non-stacking +X Bulwark Passive (1700 / 1850 / 2000 / 2100 / 2250 / 2750 Block Proficiency) until Psionic Mode ends; while active, Basic Attacks inflict Neuroshock Passive (even through Block). Hits in SP2 gain +X Critical Rating (3966.67 / 4316.67 / 4666.67 / 4900 / 5250 / 6416.67).",
+    "Special 1 (Psyblast): On activation, inflicts non-stacking Exhaustion Passive (reduced Critical Damage Rating: 6.83 / 7.43 / 8.03 / 8.43 / 9.04 / 11.04) for 6s. Each hit inflicts Slow Debuff for 16s (turns into matching Slow Passive if purified by Skill). While active, personal Exhaustions are paused.",
+    "Special 2 (Shield Assault): On activation, gains non-stacking extra Bulwark Passive (1700 / 1850 / 2000 / 2100 / 2250 / 2750 Block Proficiency) until Psionic Mode ends; while active, Basic Attacks inflict Neuroshock Passive (even through Block). Hits in SP2 gain extra Critical Rating (3966.67 / 4316.67 / 4666.67 / 4900 / 5250 / 6416.67).",
     "Special 3 (Go Medieval): Cannot be activated if Psionic Mode is active. Enters Psionic Mode and increases its duration by +8s. Gains non-stacking 60% Power Efficiency Passive until Psionic Mode expires, and gains 6 additional indefinite +15% Prowess Passives."
   ],
   "awakening": {
-    "summary": "Pure Soul - Always Active: Increases personal Exhaustion duration by X% per Psionic Charge (5 - 9% [2-4 Star] / 5 - 10.1% [5-7 Star]; Psionic Mode counts as 10 Psionic Charges). Each personal Neuroshock reduces Opponent's Energy Resistance by X% (18 - 30.56% [2-4 Star] / 18 - 35.01% [5-7 Star], max 100%).",
+    "summary": "Pure Soul - Always Active: Increases personal Exhaustion duration by the percentage shown per Psionic Charge (5 - 9% [2-4 Star] / 5 - 10.1% [5-7 Star]; Psionic Mode counts as 10 Psionic Charges). Each personal Neuroshock reduces Opponent's Energy Resistance by the percentage shown (18 - 30.56% [2-4 Star] / 18 - 35.01% [5-7 Star], max 100%).",
     "needed": "Nice to Have",
     "sigLevel": "Extends Exhaustion and lets each Neuroshock strip the Opponent's Energy Resistance."
   },

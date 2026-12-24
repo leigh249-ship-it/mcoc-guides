@@ -12,11 +12,11 @@
   ],
   "utility": [
     "Special 1 (Hey, take it easy man!): Cannot be Evaded; Unblockable if Crowd Excitement is above 1.",
-    "Rocknado: Gains +X Attack Rating (2★ 189.6 / 3★ 501.6 / 4★ 1256.4 / 5★ 2517.6 / 6★ 4296 / 7★ 10911.6) for 2.5s if Unblockable; inflicts 8s Bleed dealing X Direct Damage (2★ 173.8 / 3★ 459.8 / 4★ 1151.7 / 5★ 2307.8 / 6★ 3938 / 7★ 10002.3).",
+    "Rocknado: Gains extra Attack Rating (2★ 189.6 / 3★ 501.6 / 4★ 1256.4 / 5★ 2517.6 / 6★ 4296 / 7★ 10911.6) for 2.5s if Unblockable; inflicts 8s Bleed dealing Direct Damage (2★ 173.8 / 3★ 459.8 / 4★ 1151.7 / 5★ 2307.8 / 6★ 3938 / 7★ 10002.3).",
     "Friendly Fire: Increases Crowd Excitement by 9 for 20 seconds."
   ],
   "awakening": {
-    "summary": "Rock Hard Thorns (When Attacked): While Rock Shield is active, Medium/Heavy/Special contact hits (non-Energy) inflict X Physical Damage (2★ 63.26-221.21 / 3★ 167.37-585.23 / 4★ 419.22-1465.88 / 5★ 1049.23-2937.57 / 6★ 1790.4-5012.63 / 7★ 4547.5-12731.79) to Opponent (-25% vs Mutants); 30.58–69.99% (25.4–65% on 2–4★) chance to Purify Debuffs and gain 1 Rock Shield charge per Debuff Purified.",
+    "summary": "Rock Hard Thorns (When Attacked): While Rock Shield is active, Medium/Heavy/Special contact hits (non-Energy) inflict Physical Damage (2★ 63.26-221.21 / 3★ 167.37-585.23 / 4★ 419.22-1465.88 / 5★ 1049.23-2937.57 / 6★ 1790.4-5012.63 / 7★ 4547.5-12731.79) to Opponent (-25% vs Mutants); 30.58–69.99% (25.4–65% on 2–4★) chance to Purify Debuffs and gain 1 Rock Shield charge per Debuff Purified.",
     "needed": "Nice to Have",
     "sigLevel": "Adds Trample on dash attacks and Critical Bleeds against Rooted Opponents."
   },

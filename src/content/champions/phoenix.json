@@ -18,7 +18,7 @@
     "Force Charges: from Light and Medium hits; expiring ones become Regeneration.",
     "Charged Heavy: a 2.5s Stun; the Aura inflicts Incinerates (18.3 to 1055.9 (2★ to 7★) Energy Damage over 30s, max 12).",
     "Heavy hits: Armor Break (188.89 to 305.56 (2★ to 7★)).",
-    "Special 1 (Pyrokinetic Blast): On activation, gains +X Fury Buff (27.45 - 1583.85) plus 1 per 5 Incinerates on Opponent (max 9), lasting 3s (expire 1 at a time, paused below 3 Bars of Power). Special Echo: Gains Power Gain Buff (125% of a Bar of Power over 3s).",
+    "Special 1 (Pyrokinetic Blast): On activation, gains extra Fury Buff (27.45 - 1583.85) plus 1 per 5 Incinerates on Opponent (max 9), lasting 3s (expire 1 at a time, paused below 3 Bars of Power). Special Echo: Gains Power Gain Buff (125% of a Bar of Power over 3s).",
     "Special 2 (Cosmic Flame): Each hit grants 1 Phoenix Force Charge. Final hit activates Cosmic Flame Aura for 4s; after ending, Charges expire 75% slower until a new one is gained. Special Echo: When Cosmic Flame Aura expires naturally, reactivates 1 time.",
     "Special 3 (Rite of the Phoenix): Once per fight, gains indefinite Rite of the Phoenix Charge (consumed on KO for 5s Immortality and 20% Max Health Regeneration). Consumes all personal Fury, Power Gain Buffs, and Phoenix Force Charges. Special Echo (Consume): Gains 10s Regeneration Buff healing 0.33% Max Health per Fury and Power Gain consumed."
   ],

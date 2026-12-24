@@ -19,10 +19,10 @@
     "Reality Warps: lasting across wins, stronger damage and Stuns.",
     "Special 1 (Light Blast): On activation, inflict a non-stacking Halt Debuff for 20 seconds (prevents Unstoppable benefits).",
     "Special 2 (Soaring Strike): On activation, gains 1 personal Fury Passive for each Debuff on Opponent (max 10).",
-    "Special 3 (Channel the Void): Instead of Solar Energy, gains a Regeneration Buff for each Buff converted into a Passive, healing +X (23.5 / 62.45 / 156.6 / 313.98 / 535.76 / 1360.82) over 15s (max 20)."
+    "Special 3 (Channel the Void): Instead of Solar Energy, gains a Regeneration Buff for each Buff converted into a Passive, healing the amount shown (23.5 / 62.45 / 156.6 / 313.98 / 535.76 / 1360.82) over 15s (max 20)."
   ],
   "awakening": {
-    "summary": "Molecular Reformation - Passive: When struck by a basic attack, gain an Indestructible Passive for 2s (Cooldown: 89.7 - 60.15s [2-4 Star] / 89.7 - 29.7s [5-7 Star]). Entering a Solar Form with >20 Solar Energy pauses personal Debuffs for X seconds (0.1 - 0.3s / 0.1 - 0.5s) per Solar Energy over 20.",
+    "summary": "Molecular Reformation - Passive: When struck by a basic attack, gain an Indestructible Passive for 2s (Cooldown: 89.7 - 60.15s [2-4 Star] / 89.7 - 29.7s [5-7 Star]). Entering a Solar Form with >20 Solar Energy pauses personal Debuffs for the time shown (0.1 - 0.3s / 0.1 - 0.5s) per Solar Energy over 20.",
     "needed": "Nice to Have",
     "sigLevel": "Adds Indestructible when struck and more in Solar Forms."
   },

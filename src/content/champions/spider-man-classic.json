@@ -15,11 +15,11 @@
     "Stuns on non-Skill Opponents can't be shortened.",
     "Webbing: Debilitate, then Decelerate, then Suppression as it stacks.",
     "Special 1 (Web-Slinger): Each web-shooter attack applies 1 stack of Webbing (1+: 35% Debilitate; 2+: 50% Decelerate; 3+: 15% Suppression).",
-    "Special 2 (Swingin'): Inflicts a 3 second Stun Debuff. While Stun is active, Opponent's Physical Resistance is lowered by X (728.57 / 792.86 / 857.14 / 900 / 964.29 / 1178.57) for each Taunt on them.",
+    "Special 2 (Swingin'): Inflicts a 3 second Stun Debuff. While Stun is active, Opponent's Physical Resistance is lowered by the amount shown (728.57 / 792.86 / 857.14 / 900 / 964.29 / 1178.57) for each Taunt on them.",
     "Special 3 (Thwip, Thwip, Pow!): Applies 5 stacks of Webbing."
   ],
   "awakening": {
-    "summary": "Spider-Sense - When Attacked: Grants X% chance (5 - 24.99% [2-4 Star] / 7 - 27.95% [5-7 Star]) to Evade attacks (does not trigger while Blocking unless Unblockable). Personal Taunt duration +0.1 - 4s, potency +0.05 - 2% flat. 4+ Webbing: Debuffs from Webbing can stack up to 2 times.",
+    "summary": "Spider-Sense - When Attacked: Grants chance (5 - 24.99% [2-4 Star] / 7 - 27.95% [5-7 Star]) to Evade attacks (does not trigger while Blocking unless Unblockable). Personal Taunt duration +0.1 - 4s, potency +0.05 - 2% flat. 4+ Webbing: Debuffs from Webbing can stack up to 2 times.",
     "needed": "Nice to Have",
     "sigLevel": "Adds Evade and longer Taunt."
   },

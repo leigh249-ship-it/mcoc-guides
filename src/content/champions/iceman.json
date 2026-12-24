@@ -12,12 +12,12 @@
     "Ice Armor negates Stun while active (reforms in 15s, or 3s faster with Sig) and caps single-source damage at 5% Max Health"
   ],
   "utility": [
-    "Chill Out: Final hit inflicts Coldsnap (X Energy Damage (2★ 255 / 3★ 676.5 / 4★ 1696.5 / 5★ 3402 / 6★ 5803.5 / 7★ 14739) over 14s) and 2 personal Frostbite Passives.",
-    "Blizzard: Consumes Ice Armor to gain +X Attack Rating (2★ 255 / 3★ 676.5 / 4★ 1696.5 / 5★ 3402 / 6★ 5803.5 / 7★ 14739) for the duration of the attack (detonating Frostbite Passives).",
-    "Ice to Meet You: Inflicts Coldsnap (X Energy Damage (2★ 340 / 3★ 902 / 4★ 2262 / 5★ 4536 / 6★ 7738 / 7★ 19652) over 18s) and instantly reforms Ice Armor."
+    "Chill Out: Final hit inflicts Coldsnap (Energy Damage (2★ 255 / 3★ 676.5 / 4★ 1696.5 / 5★ 3402 / 6★ 5803.5 / 7★ 14739) over 14s) and 2 personal Frostbite Passives.",
+    "Blizzard: Consumes Ice Armor to gain extra Attack Rating (2★ 255 / 3★ 676.5 / 4★ 1696.5 / 5★ 3402 / 6★ 5803.5 / 7★ 14739) for the duration of the attack (detonating Frostbite Passives).",
+    "Ice to Meet You: Inflicts Coldsnap (Energy Damage (2★ 340 / 3★ 902 / 4★ 2262 / 5★ 4536 / 6★ 7738 / 7★ 19652) over 18s) and instantly reforms Ice Armor."
   ],
   "awakening": {
-    "summary": "Absolute Zero (Always Active): While Opponent has Coldsnap, Frostbite chance on Crits increases by 5–30.01% (5–20.03% on 2–4★) flat; Ice Armor reforms 3s faster; starts fight inflicting Coldsnap (X Energy Damage (2★ 170-365.53 / 3★ 451-969.72 / 4★ 1131-2431.83 / 5★ 2290.68-5568.74 / 6★ 3907.69-9499.76 / 7★ 9924.26-24126.29) over 12s).",
+    "summary": "Absolute Zero (Always Active): While Opponent has Coldsnap, Frostbite chance on Crits increases by 5–30.01% (5–20.03% on 2–4★) flat; Ice Armor reforms 3s faster; starts fight inflicting Coldsnap (Energy Damage (2★ 170-365.53 / 3★ 451-969.72 / 4★ 1131-2431.83 / 5★ 2290.68-5568.74 / 6★ 3907.69-9499.76 / 7★ 9924.26-24126.29) over 12s).",
     "needed": "Nice to Have",
     "sigLevel": "Adds more Frostbite, faster Ice Armor and a starting Coldsnap."
   },

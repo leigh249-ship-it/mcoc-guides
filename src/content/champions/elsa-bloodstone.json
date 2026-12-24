@@ -17,7 +17,7 @@
     "Bloodgem Protection: while Elsa is Bleeding, Non-Mutant opponents suffer a Degeneration and are Heal Blocked"
   ],
   "awakening": {
-    "summary": "Huntress of the Contest (Passive): Critical Hits with Hellfire Rounds deal +X (2★ 45.75-274.5 / 3★ 121.24-727.5 / 4★ 303.99-1824 / 5★ 609.24-3655.49 / 6★ 1039.49-6236.98 / 7★ 2639.71-15838.45) damage vs Science Champions; Critical Hits with Behemoth Busters deal the same amount of extra damage vs #Large/#XL Champions; +X Critical Damage Rating (2★ 89.47-728.57 / 3★ 97.36-792.86 / 4★ 105.26-857.14 / 5★ 110.52-900 / 6★ 118.42-964.28 / 7★ 144.73-1178.57) on the final node of a Quest.",
+    "summary": "Huntress of the Contest (Passive): Critical Hits with Hellfire Rounds deal the amount shown (2★ 45.75-274.5 / 3★ 121.24-727.5 / 4★ 303.99-1824 / 5★ 609.24-3655.49 / 6★ 1039.49-6236.98 / 7★ 2639.71-15838.45) damage vs Science Champions; Critical Hits with Behemoth Busters deal the same amount of extra damage vs #Large/#XL Champions; extra Critical Damage Rating (2★ 89.47-728.57 / 3★ 97.36-792.86 / 4★ 105.26-857.14 / 5★ 110.52-900 / 6★ 118.42-964.28 / 7★ 144.73-1178.57) on the final node of a Quest.",
     "needed": "Nice to Have",
     "sigLevel": "Adds damage against Science and large champions."
   },

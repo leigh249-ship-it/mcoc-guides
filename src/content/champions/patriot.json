@@ -18,12 +18,12 @@
     "Combo: climbs faster with Lights and blocks; each 10 gives a Resolve and 27.64 to 44.72 (2★ to 7★) Critical Damage Rating.",
     "Reversal (7+ Resolve): counters a Basic Attack while charging a Heavy, with a 228 to 13200 (2★ to 7★) Fury.",
     "Knockdowns: 1133.33 to 1833.33 (2★ to 7★) Precision that lets him Crit through Block.",
-    "Special 1 (Here's the Windup): Each of 4 hits grants +3 additional Combo Meter. For each multiple of 10 Combo passed during this attack, final hit inflicts one Physical Vulnerability Debuff (-X Armor: 566.67 / 616.67 / 666.67 / 700 / 750 / 916.67) for 30s.",
-    "Special 2 (Stars and Stripes): If activated while Opponent is standing up after a Reversal, Passively Unblockable and personal Fury/Precision Passives are paused during Special and for 8s after. Projectile hits inflict Rupture Debuffs (X Physical Damage: 106.4 / 282.8 / 709.1 / 1421.7 / 2425.5 / 6160) for 6.5s.",
+    "Special 1 (Here's the Windup): Each of 4 hits grants +3 additional Combo Meter. For each multiple of 10 Combo passed during this attack, final hit inflicts one Physical Vulnerability Debuff (reduced Armor: 566.67 / 616.67 / 666.67 / 700 / 750 / 916.67) for 30s.",
+    "Special 2 (Stars and Stripes): If activated while Opponent is standing up after a Reversal, Passively Unblockable and personal Fury/Precision Passives are paused during Special and for 8s after. Projectile hits inflict Rupture Debuffs (Physical Damage: 106.4 / 282.8 / 709.1 / 1421.7 / 2425.5 / 6160) for 6.5s.",
     "Special 3 (Adapt and Overcome): First 3 uses reduce Resolve Debuffs consumed by Reversal by 1 for rest of fight. Refreshes personal Fury and Precision Passives."
   ],
   "awakening": {
-    "summary": "To Act Is To Be Committed - Always Active: Personal Precision Passives gain X% increased potency (10 - 33.03% [2-4 Star] / 10 - 40.04% [5-7 Star]). Each Debuff on Patriot grants +X Block Proficiency (89.47 - 231.93 to 144.74 - 486.94 by tier); against Science Champions, Block Proficiency cannot be reduced below this value and Opponent's Block Penetration is locked to 0.",
+    "summary": "To Act Is To Be Committed - Always Active: Personal Precision Passives gain increased potency (10 - 33.03% [2-4 Star] / 10 - 40.04% [5-7 Star]). Each Debuff on Patriot grants extra Block Proficiency (89.47 - 231.93 to 144.74 - 486.94 by tier); against Science Champions, Block Proficiency cannot be reduced below this value and Opponent's Block Penetration is locked to 0.",
     "needed": "Nice to Have",
     "sigLevel": "Stronger Precision and Block Proficiency per Debuff."
   },

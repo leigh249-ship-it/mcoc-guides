@@ -9,7 +9,7 @@
     "#Size: S"
   ],
   "immunities": [
-    "Passive: Full Shock Resistance. Takes no damage from Shock effects, and each Shock grants +X Attack (37.2 / 110.8 / 277.4 / 556 / 948.6) and +15% Static Shock damage; enemy Shocks gain +75% Ability Accuracy and Duration",
+    "Passive: Full Shock Resistance. Takes no damage from Shock effects, and each Shock grants extra Attack (37.2 / 110.8 / 277.4 / 556 / 948.6) and +15% Static Shock damage; enemy Shocks gain +75% Ability Accuracy and Duration",
     "Only with the Energy Conduit - Level 2 synergy (Bishop): +15% Energy Resistance"
   ],
   "utility": [
@@ -21,7 +21,7 @@
     "Special 3 (Electrocution): 90% chance to Stun for 4.5 seconds."
   ],
   "awakening": {
-    "summary": "Electrostatic - Passive: Increases Critical Rating by up to X based on stored Power in both Electro and opponent (147.83 - 1701.21 [2-Star] / 160.87 - 1851.32 [3-Star] / 173.91 - 2001.42 [4-Star] / 305.28 - 3145.49 [5-Star] / 327.08 - 3370.17 [6-Star]).",
+    "summary": "Electrostatic - Passive: Increases Critical Rating by up to the amount shown based on stored Power in both Electro and opponent (147.83 - 1701.21 [2-Star] / 160.87 - 1851.32 [3-Star] / 173.91 - 2001.42 [4-Star] / 305.28 - 3145.49 [5-Star] / 327.08 - 3370.17 [6-Star]).",
     "needed": "Nice to Have",
     "sigLevel": "Adds Critical Rating from the Power stored by both fighters."
   },

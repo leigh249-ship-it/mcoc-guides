@@ -17,11 +17,11 @@
     "Stifle (max 12): applied with each Armor Break, 9% less Offensive Combat Power Rate for 4s. A first Medium turns one into a Fury of 50.4 to 1120.2 (2★ to 6★) Attack Rating; a dash back turns one into Unstoppable.",
     "Losing the Rod grants 3 Furies of 67.2 to 1493.6 (2★ to 6★) Attack Rating for 10s.",
     "Special 1 (Control Infestation): Each hit refreshes all Stifle Debuffs on opponent; final hit pauses all active Stifle Debuffs for 6s; each paused Stifle increases Annihilus's Offensive Combat Power Rate by 9%.",
-    "Special 2 (Cosmic Obliteration): On activation, consumes every Stifle on opponent, generating 1 Fury Buff per Stifle (+X Attack Rating for 18s; tiers: 50.4, 132, 327.6, 656.7, 1120.2).",
+    "Special 2 (Cosmic Obliteration): On activation, consumes every Stifle on opponent, generating 1 Fury Buff per Stifle (extra Attack Rating for 18s; tiers: 50.4, 132, 327.6, 656.7, 1120.2).",
     "Special 3 (The Living Death That Walks): Inflicts 10 Stifle Debuffs (-9% Offensive Combat Power Rate each for 4s); until opponent has 0 Stifles, Stifle duration is increased by 125%."
   ],
   "awakening": {
-    "summary": "Tremble Before Me (Passive) - While opponent's back is near a wall, gains Passive Aptitude increasing potency of all Fury, Armor Up, and Precision Buffs by X% (25.04-100% / 25-100%)",
+    "summary": "Tremble Before Me (Passive) - While opponent's back is near a wall, gains Passive Aptitude increasing potency of all Fury, Armor Up, and Precision Buffs by the percentage shown (25.04-100% / 25-100%)",
     "needed": "Nice to Have",
     "sigLevel": "near a wall behind your opponent, boosts his Fury, Armor Up and Precision by 10 to 100%"
   },

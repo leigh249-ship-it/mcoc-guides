@@ -22,7 +22,7 @@
     "Special 3 (Odin's Wrath): 100% chance to Stun for 4.5s."
   ],
   "awakening": {
-    "summary": "Ragnarok - Passive: Stunning Thor infuriates him, increasing Attack by X (37.2 / 98.8 / 247.6 / 496.4 / 846.8) for 4.5s. When Thor Stuns his opponent, tears apart Armor reducing it by X (360.61-2686.59 [2-Star] / 392.42-2923.64 [3-Star] / 424.24-3160.7 [4-Star] / 494.66-4361.54 [5-Star] / 529.99-4673.08 [6-Star]) for 7.5s.",
+    "summary": "Ragnarok - Passive: Stunning Thor infuriates him, increasing Attack by the amount shown (37.2 / 98.8 / 247.6 / 496.4 / 846.8) for 4.5s. When Thor Stuns his opponent, tears apart Armor reducing it by the amount shown (360.61-2686.59 [2-Star] / 392.42-2923.64 [3-Star] / 424.24-3160.7 [4-Star] / 494.66-4361.54 [5-Star] / 529.99-4673.08 [6-Star]) for 7.5s.",
     "needed": "Nice to Have",
     "sigLevel": "Adds Attack when Stunned and Armor tearing on Stuns."
   },

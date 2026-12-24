@@ -15,12 +15,12 @@
   "utility": [
     "How to play: use her against Buff-reliant Opponents, whose Buffs she copies.",
     "Always Active: Debuffs last 70% less.",
-    "Special 1 (Skin-to-skin): Replicates 5 of opponent's active Buffs (excluding Tech opponents and Unstoppable Buffs), preventing opponent from activating them while held (2.5s timer refreshed on hit/block). Second hit deals X Energy Damage (102.48 / 271.6 / 680.96 / 1364.72 / 2328.48) and heals Rogue for 100% of Life Stolen.",
+    "Special 1 (Skin-to-skin): Replicates 5 of opponent's active Buffs (excluding Tech opponents and Unstoppable Buffs), preventing opponent from activating them while held (2.5s timer refreshed on hit/block). Second hit deals Energy Damage (102.48 / 271.6 / 680.96 / 1364.72 / 2328.48) and heals Rogue for 100% of Life Stolen.",
     "Special 2 (Face Punch): Three punches, each with 100% chance to Power Steal 9% of opponent's Power (up to 27% total).",
     "Special 3 (Lethal Kiss): 100% chance to Power Steal 27% of opponent's Power. Activates 1 Buff per type Replicated during the fight; Buffs stay active as long as Rogue keeps touching opponent, who cannot activate them."
   ],
   "awakening": {
-    "summary": "Psyche Absorption - Passive: Every Life or Power Steal has an X% chance (10 - 35% [2-4 Star] / 23.65 - 39.96% [5-6 Star]) to be Critical, increasing the amount absorbed.",
+    "summary": "Psyche Absorption - Passive: Every Life or Power Steal has a chance (10 - 35% [2-4 Star] / 23.65 - 39.96% [5-6 Star]) to be Critical, increasing the amount absorbed.",
     "needed": "Nice to Have",
     "sigLevel": "Adds Critical Life and Power Steal."
   },

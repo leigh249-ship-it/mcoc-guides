@@ -16,10 +16,10 @@
     "Heavy at 30+ combo: re-inflicts her Bleeds and Shocks.",
     "Special 1 (The Strength to Endure): First hit is Guaranteed Critical; Crits pause all Buffs on Okoye and non-Stun Debuffs on Opponent for 1.5s. On activation, gain non-stacking 60% Endurance Buff for 14s (while active, each time a Debuff on Okoye expires, gain +2 Combo Meter and 2 Dexterity Precision Buffs).",
     "Special 2 (The Wisdom to Strike): First hit is Guaranteed Critical; Crits pause Buffs and non-Stun Debuffs for 1.5s. Critical Hits inflict an additional Bleed and Shock Debuff; Non-Critical Hits inflict 1 Bleed and Shock Debuff.",
-    "Special 3 (The Courage to Protect): First hit is Guaranteed Critical; Crits pause Buffs and non-Stun Debuffs for 1.5s. For every 10% Max Health Opponent is missing, gains +X Attack Rating (37 / 98 / 245.4 / 491.8 / 839.2 / 2131.4) and Opponent Passively suffers -10% Ability Accuracy."
+    "Special 3 (The Courage to Protect): First hit is Guaranteed Critical; Crits pause Buffs and non-Stun Debuffs for 1.5s. For every 10% Max Health Opponent is missing, gains extra Attack Rating (37 / 98 / 245.4 / 491.8 / 839.2 / 2131.4) and Opponent Passively suffers -10% Ability Accuracy."
   ],
   "awakening": {
-    "summary": "Midnight Angel - Always Active: Grants 3 Ranks of Deep Wounds Mastery (enhanced to include Shock Debuffs and inflict Instant Shocks). While Okoye's Health Points are lower than her Opponent's, all Endurance and Precision Buffs on her expire X% slower (5 - 35% [2-4 Star] / 5 - 45% [5-7 Star]).",
+    "summary": "Midnight Angel - Always Active: Grants 3 Ranks of Deep Wounds Mastery (enhanced to include Shock Debuffs and inflict Instant Shocks). While Okoye's Health Points are lower than her Opponent's, all Endurance and Precision Buffs on her expire slower (5 - 35% [2-4 Star] / 5 - 45% [5-7 Star]).",
     "needed": "Nice to Have",
     "sigLevel": "Adds Deep Wounds that covers Shock."
   },

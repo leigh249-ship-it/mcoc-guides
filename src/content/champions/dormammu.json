@@ -21,7 +21,7 @@
     "Special 3 (Lord of the Dark Dimension): Gains 20s Dimensional Link Buff generating Dark Energy (Imbued: Empowered Dimensional Link Regenerates 25% of Soul Bond detonation damage)."
   ],
   "awakening": {
-    "summary": "Soul Leech (Passive): Each time a Buff expires on Opponent, up to 100% chance (scales up over time since last trigger) to Degenerate them for X Direct Damage (2★ 84-218.42 / 3★ 222.5-578.56 / 4★ 557-1448.34 / 5★ 1572.74-3350.69 / 6★ 2682.94-5715.97) over 10 seconds.",
+    "summary": "Soul Leech (Passive): Each time a Buff expires on Opponent, up to 100% chance (scales up over time since last trigger) to Degenerate them for Direct Damage (2★ 84-218.42 / 3★ 222.5-578.56 / 4★ 557-1448.34 / 5★ 1572.74-3350.69 / 6★ 2682.94-5715.97) over 10 seconds.",
     "needed": "Nice to Have",
     "sigLevel": "Adds Degeneration when Buffs expire on the Opponent."
   },

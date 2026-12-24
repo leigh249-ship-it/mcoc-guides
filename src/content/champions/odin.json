@@ -18,7 +18,7 @@
     "Odinforce: a charge per knockdown; at 2 the next Odinforce attack is stronger.",
     "Buffs are paused while he is in striking distance. Heavy Attacks grant Energize.",
     "Vault (cross-fight): Thrudstok (Aptitude), Draupnir (damage cap) or Stormbreaker (Shock Resist) for the next teammate.",
-    "Special 1 (Spear of Legends): Gains 10s True Strike Buff on activation; Odinforce grants 10s Bulwark Buff (+X Block Proficiency; partial tiers: 566.67, 616.67, 750, 916.67).",
+    "Special 1 (Spear of Legends): Gains 10s True Strike Buff on activation; Odinforce grants 10s Bulwark Buff (extra Block Proficiency; partial tiers: 566.67, 616.67, 750, 916.67).",
     "Special 2 (Lightning Strike): Pauses all Buffs on Odin until SP2 ends; final hit deals burst Direct Damage per unique Buff on Odin (2.75% enemy Max Health each, capped by Base Attack).",
     "Special 3 (Judgment): Gains a copy of all personal Buffs gained during the fight; Odinforce grants 15s Extend Buff (+25% Buff duration, max 1 stack)."
   ],

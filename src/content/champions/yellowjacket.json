@@ -9,7 +9,7 @@
     "#Size: M"
   ],
   "immunities": [
-    "Always Active: +X Physical Resistance (915.38 / 996.15 / 1076.92 / 1130.77 / 1211.54) and +X Energy Resistance (3966.67 / 4316.67 / 4666.67 / 4900 / 5250)"
+    "Always Active: extra Physical Resistance (915.38 / 996.15 / 1076.92 / 1130.77 / 1211.54) and extra Energy Resistance (3966.67 / 4316.67 / 4666.67 / 4900 / 5250)"
   ],
   "utility": [
     "How to play: watch the Nuclear Core: going past 100 can trigger Meltdown.",
@@ -17,12 +17,12 @@
     "Core: each Charge strengthens his Debuffs and lowers enemy Regeneration.",
     "Meltdown (12s): contact bursts 65.8 to 1495.55 (2★ to 6★) Physical Damage.",
     "Against Unblockable Specials: spends Charge to cut enemy Attack.",
-    "Special 1 (Biosting Blast): Inflicts up to 3 Power Sting Debuffs (90% chance each, 10 seconds), dealing X Direct Damage (141 / 373.5 / 936.75 / 1878 / 3204.75) if opponent activates a Special Attack.",
+    "Special 1 (Biosting Blast): Inflicts up to 3 Power Sting Debuffs (90% chance each, 10 seconds), dealing Direct Damage (141 / 373.5 / 936.75 / 1878 / 3204.75) if opponent activates a Special Attack.",
     "Special 2 (Power Sting): 100% chance to inflict a 50% Potency Petrify Debuff for 15 seconds.",
-    "Special 3 (Biosting Barrage): 100% chance to inflict an indefinite Power Sting Debuff causing X Direct Damage (413.6 / 1095.6 / 2747.8 / 5508.8 / 9400.6) if opponent activates a Special Attack."
+    "Special 3 (Biosting Barrage): 100% chance to inflict an indefinite Power Sting Debuff causing Direct Damage (413.6 / 1095.6 / 2747.8 / 5508.8 / 9400.6) if opponent activates a Special Attack."
   ],
   "awakening": {
-    "summary": "Hostile Takeover - Personal Debuff Enhancement: SP1 Power Sting has 100% chance to inflict a X second Stun Debuff (0.5 - 1.2 [2-4 Star] / 0.7 - 2.1 [5-6 Star]) if it expires after full duration. SP2: Gain +X Core Charge (4 [2-4 Star] / 5 [5-6 Star]) when Petrify ends. SP3: Power Sting has 100% chance to re-apply once activated; chance decreases by X% each time (50 - 10.02% [2-4 Star] / 45 - 0% [5-6 Star]).",
+    "summary": "Hostile Takeover - Personal Debuff Enhancement: SP1 Power Sting has 100% chance to inflict a timed Stun Debuff (0.5 - 1.2 [2-4 Star] / 0.7 - 2.1 [5-6 Star]) if it expires after full duration. SP2: Gain extra Core Charge (4 [2-4 Star] / 5 [5-6 Star]) when Petrify ends. SP3: Power Sting has 100% chance to re-apply once activated; chance decreases by the percentage shown each time (50 - 10.02% [2-4 Star] / 45 - 0% [5-6 Star]).",
     "needed": "Nice to Have",
     "sigLevel": "Adds effects when Power Stings expire."
   },

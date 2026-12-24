@@ -12,14 +12,14 @@
     "Incinerate"
   ],
   "utility": [
-    "Every 10 seconds (+4 seconds if one is already active), Intimidating Presence inflicts 1 random Debuff: Agility (-30% Evade and Dexterity Ability Accuracy, max 2), Fatigue (-X Critical Rating (2★ 915.38 / 3★ 996.15 / 4★ 1076.92 / 5★ 1130.77 / 6★ 1211.54 / 7★ 1480.77), max 2), or 50% Petrify (max 2); opponents can remove 1 Intimidating Presence Debuff every 10 hits on their Combo Meter.",
-    "Opponents take X Direct Damage (2★ 16.4 / 3★ 43.6 / 4★ 109.2 / 5★ 218.9 / 6★ 373.4 / 7★ 948.4) per second for each unique Debuff type on them; when all Intimidating Presence Debuffs reach max stacks, they are removed after 5 seconds unless converted by his Signature Ability.",
+    "Every 10 seconds (+4 seconds if one is already active), Intimidating Presence inflicts 1 random Debuff: Agility (-30% Evade and Dexterity Ability Accuracy, max 2), Fatigue (reduced Critical Rating (2★ 915.38 / 3★ 996.15 / 4★ 1076.92 / 5★ 1130.77 / 6★ 1211.54 / 7★ 1480.77), max 2), or 50% Petrify (max 2); opponents can remove 1 Intimidating Presence Debuff every 10 hits on their Combo Meter.",
+    "Opponents take Direct Damage (2★ 16.4 / 3★ 43.6 / 4★ 109.2 / 5★ 218.9 / 6★ 373.4 / 7★ 948.4) per second for each unique Debuff type on them; when all Intimidating Presence Debuffs reach max stacks, they are removed after 5 seconds unless converted by his Signature Ability.",
     "Special 1 (Existential Threat) inflicts 1 Intimidating Presence Debuff.",
-    "Special 2 (Abyssal Glimpse) inflicts 2 Dark Stings lasting 12 seconds; activating a Special Attack while Dark Stung applies a 20-second 25% Weakness or a 20-second Degeneration Debuff (X Direct Damage (2★ 262.4 / 3★ 697.6 / 4★ 1747.2 / 5★ 3502.4 / 6★ 5974.4 / 7★ 15174.4)) per Sting.",
+    "Special 2 (Abyssal Glimpse) inflicts 2 Dark Stings lasting 12 seconds; activating a Special Attack while Dark Stung applies a 20-second 25% Weakness or a 20-second Degeneration Debuff (Direct Damage (2★ 262.4 / 3★ 697.6 / 4★ 1747.2 / 5★ 3502.4 / 6★ 5974.4 / 7★ 15174.4)) per Sting.",
     "Special 3 (Conquer the Void) grants a passive Fury based on unique Debuff types active on the opponent: +20% (1–2), +50% (3–4), or +250% (5+)."
   ],
   "awakening": {
-    "summary": "Fear of the Void converts max-stack Intimidating Presence Debuffs into a 40-second Passive Fear of the Void (max 2 stacks) that combines their effects, grants +X Attack Rating (2★ 33.46-196.83 / 3★ 88.96-523.27 / 4★ 222.8-1310.57 / 5★ 606.05-2955.37 / 6★ 1033.81-5041.27 / 7★ 2625.77-12804.35), and speeds up Intimidating Presence Debuff generation (by tier).",
+    "summary": "Fear of the Void converts max-stack Intimidating Presence Debuffs into a 40-second Passive Fear of the Void (max 2 stacks) that combines their effects, grants extra Attack Rating (2★ 33.46-196.83 / 3★ 88.96-523.27 / 4★ 222.8-1310.57 / 5★ 606.05-2955.37 / 6★ 1033.81-5041.27 / 7★ 2625.77-12804.35), and speeds up Intimidating Presence Debuff generation (by tier).",
     "needed": "Nice to Have",
     "sigLevel": "Combines maximum Debuff stacks into Fear of the Void."
   },

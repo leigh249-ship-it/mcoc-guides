@@ -15,12 +15,12 @@
     "Heavy Attacks: Bleed for 150.15 to 9170.85 (2★ to 7★) Direct Damage over 15s.",
     "Ravager: Bleeds may refresh each other; against Bleed immunity he Armor Breaks instead (1133.33 to 1833.33 (2★ to 7★)). Specials are Unblockable while the Opponent is Bleeding or Armor Broken.",
     "Gains 50% extra Power from landing hits.",
-    "Special 1 (Frenzied Assault): Mutates for 10s, then copies current Symbiotic Creation as Permanent Buff (max 5). Receives +X Critical Rating (915.38 - 1480.77).",
-    "Special 2 (Rabid Onslaught): Mutates for 10s, then copies current Symbiotic Creation as Permanent Buff (max 5). Receives +X Critical Damage Rating (1335.71 - 2160.71).",
-    "Special 3 (Aberrant Soul): Mutates for 10s, then copies current Symbiotic Creation as Permanent Buff (max 5). 100% chance to inflict Bleed dealing X Direct Damage (877.8 / 2468.1 / 5819.7 / 12374.7 / 21112.8 / 53614.2) over 30s."
+    "Special 1 (Frenzied Assault): Mutates for 10s, then copies current Symbiotic Creation as Permanent Buff (max 5). Receives extra Critical Rating (915.38 - 1480.77).",
+    "Special 2 (Rabid Onslaught): Mutates for 10s, then copies current Symbiotic Creation as Permanent Buff (max 5). Receives extra Critical Damage Rating (1335.71 - 2160.71).",
+    "Special 3 (Aberrant Soul): Mutates for 10s, then copies current Symbiotic Creation as Permanent Buff (max 5). 100% chance to inflict Bleed dealing Direct Damage (877.8 / 2468.1 / 5819.7 / 12374.7 / 21112.8 / 53614.2) over 30s."
   ],
   "awakening": {
-    "summary": "Bloodlust - Passive: Grants Power Gain Buff when activating Bleed or Armor Break on opponent lasting as long as Bleeding/Armor Broken, granting up to X% Bar of Power per second (6-8.48% [2-4 Star] / 6.5-9.5% [5-7 Star]) based on proximity.",
+    "summary": "Bloodlust - Passive: Grants Power Gain Buff when activating Bleed or Armor Break on opponent lasting as long as Bleeding/Armor Broken, granting up to the shown Bar of Power per second (6-8.48% [2-4 Star] / 6.5-9.5% [5-7 Star]) based on proximity.",
     "needed": "Nice to Have",
     "sigLevel": "Adds Power Gain while the Opponent is Bleeding or Armor Broken."
   },

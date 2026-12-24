@@ -17,12 +17,12 @@
     "Furies: every 10 of his combo or 5 of theirs, 39.5 to 2273.25 (2★ to 7★) Attack for 6s; idle 1.4s after a dodge back to keep one (5 per fight).",
     "Persistent Charges: restore up to 30 Furies from the last fight.",
     "Against Skill: also Armor Breaks (425 to 687.5 (2★ to 7★)).",
-    "Special 1 (Bloodthirsty): Special Attacks have 80% chance to inflict Bleed dealing X Direct Damage (126.4 / 334.4 / 837.6 / 1678.4 / 2864 / 7274.4) over 8 seconds. On activation and final hit, converts personal Fury Buffs into permanent Passive Fury effects.",
-    "Special 2 (Ferocious Throw): Special Attacks have 80% chance to inflict Bleed over 8s. Activates a Fury effect and immediately converts it to a Passive effect, increasing Attack Rating by X (23.7 / 62.7 / 157.05 / 314.7 / 537 / 1363.95) permanently. Final hit grants Regeneration Passive recovering X% of missing Health (15.8% / 41.8% / 104.7% / 209.8% / 358% / 909.3%) over 15 seconds.",
-    "Special 3 (Hunter's Onslaught): Special Attacks have 80% chance to inflict Bleed over 8s. Gains a Fury Buff increasing Attack Rating by X (71.1 / 188.1 / 471.15 / 944.1 / 1611 / 4091.85) for 2 seconds."
+    "Special 1 (Bloodthirsty): Special Attacks have 80% chance to inflict Bleed dealing Direct Damage (126.4 / 334.4 / 837.6 / 1678.4 / 2864 / 7274.4) over 8 seconds. On activation and final hit, converts personal Fury Buffs into permanent Passive Fury effects.",
+    "Special 2 (Ferocious Throw): Special Attacks have 80% chance to inflict Bleed over 8s. Activates a Fury effect and immediately converts it to a Passive effect, increasing Attack Rating by the amount shown (23.7 / 62.7 / 157.05 / 314.7 / 537 / 1363.95) permanently. Final hit grants Regeneration Passive recovering the percentage shown of missing Health (15.8% / 41.8% / 104.7% / 209.8% / 358% / 909.3%) over 15 seconds.",
+    "Special 3 (Hunter's Onslaught): Special Attacks have 80% chance to inflict Bleed over 8s. Gains a Fury Buff increasing Attack Rating by the amount shown (71.1 / 188.1 / 471.15 / 944.1 / 1611 / 4091.85) for 2 seconds."
   ],
   "awakening": {
-    "summary": "Untamed Heart - When Attacked: When struck or blocking a Critical Hit, gains Regeneration Passive healing X% of damage taken (20.16 - 59.96% over 30s [2-4 Star] / 25.08 - 69.95% over 25s [5-7 Star]); removed/prevented if Heal Blocked. Fury and Regeneration effects receive +X% flat Ability Accuracy (60.4 - 100% [2-4 Star] / 70.25 - 120% [5-7 Star]). Loses Regeneration stacks over time if not hitting or struck for >5s.",
+    "summary": "Untamed Heart - When Attacked: When struck or blocking a Critical Hit, gains Regeneration Passive healing the percentage shown of damage taken (20.16 - 59.96% over 30s [2-4 Star] / 25.08 - 69.95% over 25s [5-7 Star]); removed/prevented if Heal Blocked. Fury and Regeneration effects receive extra flat Ability Accuracy (60.4 - 100% [2-4 Star] / 70.25 - 120% [5-7 Star]). Loses Regeneration stacks over time if not hitting or struck for >5s.",
     "needed": "Nice to Have",
     "sigLevel": "Adds Regeneration when struck."
   },

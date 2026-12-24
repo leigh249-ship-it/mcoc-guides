@@ -8,7 +8,7 @@
     "#Size: S"
   ],
   "immunities": [
-    "Passive: +X Energy Resistance (1133.33 / 1233.33 / 1333.33 / 1400 / 1500 / 1833.33)",
+    "Passive: extra Energy Resistance (1133.33 / 1233.33 / 1333.33 / 1400 / 1500 / 1833.33)",
     "Ice Tempest: Immunity to Coldsnap and Frostbite (60% chance for incoming Basic Attacks to Glance)",
     "Lightning Tempest: Reduces potency of incoming Shock effects by 100%"
   ],
@@ -17,12 +17,12 @@
     "Always Active: Energy attacks and 1133.33 to 1833.33 (2★ to 7★) Energy Resistance; Purified Stuns return as Passives.",
     "Tempests: Ice (60% Glance against Basic Attacks, no Coldsnap) or Lightning (no Shock damage, Stun chance with Prowess). Knockdown activates the other.",
     "Prowess: from filled Bars (40% Special damage, max 12); 6 makes Specials Unblockable.",
-    "Special 1 (Cloudy With A Chance of Pain): Inflicts Passive Slow for duration of Special Attack. Ice Tempest: Each hit contacting Opponent generates 1 Prowess Buff (+10% Special Attack damage for remainder of SP1); final hit inflicts Passive Coldsnap dealing X Energy Damage (146.4 / 388 / 972.8 / 1949.6 / 3326.4 / 8447.2) over 14 seconds.",
-    "Special 2 (When Toads Meet Lightning): Each hit inflicts a Shock Debuff dealing X damage (146.4 / 388 / 972.8 / 1949.6 / 3326.4 / 8447.2) over 9 seconds (if Purified, deals the same amount as a burst of instant Shock Damage instead). Lightning Tempest: Shock damage increased by up to 90% based on Opponent's current Power; each Prowess reduces Opponent's Defensive Power Rate by 25%.",
-    "Special 3 (Accelerated Climate Change): If both Tempests are already active, increases Attack Rating by X (274.5 / 727.5 / 1824 / 3655.5 / 6237 / 15838.5) during this Special Attack. After SP3 ends, activates alternate Tempest for 35 seconds (paused while charging Heavy and launching Specials)."
+    "Special 1 (Cloudy With A Chance of Pain): Inflicts Passive Slow for duration of Special Attack. Ice Tempest: Each hit contacting Opponent generates 1 Prowess Buff (+10% Special Attack damage for remainder of SP1); final hit inflicts Passive Coldsnap dealing Energy Damage (146.4 / 388 / 972.8 / 1949.6 / 3326.4 / 8447.2) over 14 seconds.",
+    "Special 2 (When Toads Meet Lightning): Each hit inflicts a Shock Debuff dealing damage (146.4 / 388 / 972.8 / 1949.6 / 3326.4 / 8447.2) over 9 seconds (if Purified, deals the same amount as a burst of instant Shock Damage instead). Lightning Tempest: Shock damage increased by up to 90% based on Opponent's current Power; each Prowess reduces Opponent's Defensive Power Rate by 25%.",
+    "Special 3 (Accelerated Climate Change): If both Tempests are already active, increases Attack Rating by the amount shown (274.5 / 727.5 / 1824 / 3655.5 / 6237 / 15838.5) during this Special Attack. After SP3 ends, activates alternate Tempest for 35 seconds (paused while charging Heavy and launching Specials)."
   ],
   "awakening": {
-    "summary": "Wrath of Ororo Munroe - Passive: While below X% of her maximum health (10 - 25% [2-4 Star] / 10 - 30% [5-7 Star]), Storm activates both Tempests.",
+    "summary": "Wrath of Ororo Munroe - Passive: While below the percentage shown of her maximum health (10 - 25% [2-4 Star] / 10 - 30% [5-7 Star]), Storm activates both Tempests.",
     "needed": "Nice to Have",
     "sigLevel": "Activates both Tempests at low Health."
   },

@@ -20,7 +20,7 @@
     "Special 3 (Goblin King's Blitz): Pumpkin Bombs: 40% chance to inflict Power Drain, Weakness, Incinerate, and Poison."
   ],
   "awakening": {
-    "summary": "Oscorp Weaponry - Special Attacks: X% chance per bar of Power (15 - 30.01% [2-4 Star] / 22.05 - 40.01% [5-6 Star]) to activate a Super Bomb causing all Bag of Tricks effects to trigger instead of standard Pumpkin Bomb effect. Each Cunning and Madness charge increases Pumpkin Bomb damage by 10%.",
+    "summary": "Oscorp Weaponry - Special Attacks: chance per bar of Power (15 - 30.01% [2-4 Star] / 22.05 - 40.01% [5-6 Star]) to activate a Super Bomb causing all Bag of Tricks effects to trigger instead of standard Pumpkin Bomb effect. Each Cunning and Madness charge increases Pumpkin Bomb damage by 10%.",
     "needed": "Nice to Have",
     "sigLevel": "Adds a chance for a Super Bomb with every effect."
   },

@@ -6,6 +6,7 @@ import releaseYears from '../data/releaseYears.json';
 import { buildRecommended } from '../data/recommended';
 import { sameDefender } from '../data/mapMatch';
 import { nodeAnswer, fightNeeds, pickChampions, gatePool, type Champ } from '../data/fightPicks';
+import { nodeAnchor } from '../data/nodeFamilies';
 
 interface Props { id: string; globalNodes?: string[]; gates?: string[]; restrictions?: string; classPairs?: boolean }
 const { id, globalNodes = [], gates = [], restrictions = '', classPairs = false } = Astro.props;
@@ -59,7 +60,7 @@ if (rest.length) groups.push({ title: routes.length ? 'Other fights' : '', share
           {g.fresh.map((x) => (
             <li class="border-l-2 border-zinc-800 pl-3">
               <p class="font-semibold text-zinc-100">{view[x].defender ? <a class="hover:text-emerald-300 hover:underline" href={`/champions/${view[x].defender!.id}`}>{view[x].d}</a> : view[x].d}{view[x].boss ? ' (boss)' : ''}{view[x].defender && <span class="font-normal text-zinc-500"> · {view[x].defender!.class}</span>}</p>
-              {view[x].n.length > 0 && <ul class="text-zinc-400">{view[x].n.map((n) => <li><span class="text-zinc-300">{n}:</span> {nodeAnswer(n)?.[0]}</li>)}</ul>}
+              {view[x].n.length > 0 && <ul class="text-zinc-400">{view[x].n.map((n) => <li><a class="text-zinc-300 hover:underline" href={`/nodes/#${nodeAnchor(n)}`}>{n}:</a> {nodeAnswer(n)?.[0]}</li>)}</ul>}
               {view[x].lines.map((l) => (
                 <p class="text-zinc-300"><span class="text-zinc-500">{l.label}:</span> {l.picks.map((p, i) => <>{i > 0 && ' · '}<a class="text-emerald-300 hover:underline" href={`/champions/${p.id}`}>{p.name}</a>{p.why.length > 0 && <span class="text-zinc-500"> ({p.why.join(', ')})</span>}</>)}</p>
               ))}

@@ -8,7 +8,7 @@ const guides = await getCollection('everest');
 const known = new Set(SPECIAL_QUESTS.map((q) => q.id));
 const sections = SPECIAL_QUESTS.map((q) => ({
   ...q,
-  count: guides.filter((g) => g.data.category === q.id).length + dataGuides.filter((g) => g.category === q.id).length,
+  blurb: dataGuides.find((g) => g.category === q.id)?.blurb,
 }));
 const other = guides.filter((g) => !g.data.category || !known.has(g.data.category))
   .sort((a, b) => a.data.title.localeCompare(b.data.title));
@@ -27,9 +27,9 @@ const other = guides.filter((g) => !g.data.category || !known.has(g.data.categor
 
     <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
       {sections.map((s) => (
-        <a href={`/special-quests/section/${s.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-5 hover:border-purple-500/50 transition space-y-1">
-          <div class="text-xs text-purple-400 font-medium">{s.count} {s.count === 1 ? 'guide' : 'guides'}</div>
+        <a href={s.href} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-5 hover:border-purple-500/50 transition space-y-1">
           <div class="text-lg font-semibold text-zinc-100">{s.label}</div>
+          {s.blurb && <p class="text-xs text-zinc-400 line-clamp-3">{s.blurb}</p>}
         </a>
       ))}
     </div>

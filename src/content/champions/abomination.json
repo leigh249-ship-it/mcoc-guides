@@ -21,7 +21,7 @@
     "Special 3 (Gamma Bomb): What the Abomination hits into the air, the Abomination hits back down."
   ],
   "awakening": {
-    "summary": "Irradiate - Always Active: Contact with the Abomination’s gamma-irradiated body has a X% chance to Poison the target, reducing their Health recovery by 30% and dealing X Direct Damage over 12 seconds. [Chance % / Direct Damage by tier (2★–6★): 2★: 3 - 14.99% / 117.8 | 3★: 3 - 14.99% / 323.02 | 4★: 3 - 14.99% / 809.72 | 5★: 5.29 - 25.03% / 2093.6 | 6★: 5.29 - 25.03% / 3572]",
+    "summary": "Irradiate - Always Active: Contact with the Abomination’s gamma-irradiated body has a chance to Poison the target, reducing their Health recovery by 30% and dealing Direct Damage over 12 seconds. [Chance % / Direct Damage by tier (2★–6★): 2★: 3 - 14.99% / 117.8 | 3★: 3 - 14.99% / 323.02 | 4★: 3 - 14.99% / 809.72 | 5★: 5.29 - 25.03% / 2093.6 | 6★: 5.29 - 25.03% / 3572]",
     "needed": "Nice to Have",
     "sigLevel": "adds a Poison chance on contact that rises with sig level (up to about 25% at 6★)"
   },

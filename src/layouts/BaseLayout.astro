@@ -32,7 +32,7 @@ const navLinks = [
 ];
 
 const currentPath = Astro.url.pathname;
-const fullTitle = `${title} — MCOC Guides`;
+const fullTitle = currentPath === '/' ? title : `${title} — MCOC Guides`;
 const pageUrl = new URL(currentPath, Astro.site).href;
 const shareImage = new URL('/og-image.png', Astro.site).href;
 ---
@@ -259,6 +259,8 @@ const shareImage = new URL('/og-image.png', Astro.site).href;
               element: '#pagefind-search',
               showSubResults: true,
               showImages: false,
+              // Don't push long pages down, or the node glossary never shows.
+              ranking: { pageLength: 0 },
               // Ægon is spelled with Æ on the site, so let "Aegon" find him too.
               processTerm: (term) => term.replace(/\bae(?=gon?\b)/gi, 'Æ'),
             });

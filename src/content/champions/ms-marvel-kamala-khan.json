@@ -13,9 +13,9 @@
     "Full immunity to Poison"
   ],
   "utility": [
-    "Morpho-Punch: Triggers up to 4 stacks of Fury (+X Attack Rating (2★ 29.28 / 3★ 77.6 / 4★ 194.56 / 5★ 389.92 / 6★ 665.28) each for 9s); all Specials Nullify 2 Opponent Buffs while Ms. Marvel has 3+ Fury stacks.",
-    "Stretchy Cosmic Kick: 100% chance to gain 10s Fury Buff (+X Attack Rating (2★ 69.54 / 3★ 184.3 / 4★ 462.08 / 5★ 926.06 / 6★ 1580.04)).",
-    "Fake Out: 90% chance to grant a permanent Fury effect (+X Attack Rating (2★ 69.54 / 3★ 184.3 / 4★ 462.08 / 5★ 926.06 / 6★ 1580.04))."
+    "Morpho-Punch: Triggers up to 4 stacks of Fury (extra Attack Rating (2★ 29.28 / 3★ 77.6 / 4★ 194.56 / 5★ 389.92 / 6★ 665.28) each for 9s); all Specials Nullify 2 Opponent Buffs while Ms. Marvel has 3+ Fury stacks.",
+    "Stretchy Cosmic Kick: 100% chance to gain 10s Fury Buff (extra Attack Rating (2★ 69.54 / 3★ 184.3 / 4★ 462.08 / 5★ 926.06 / 6★ 1580.04)).",
+    "Fake Out: 90% chance to grant a permanent Fury effect (extra Attack Rating (2★ 69.54 / 3★ 184.3 / 4★ 462.08 / 5★ 926.06 / 6★ 1580.04))."
   ],
   "awakening": {
     "summary": "Morphogenetics (Passive): Increases Fury durations by +2.2–8s (+2–7.5s on 2–4★) and increases Fury potency by +10%.",

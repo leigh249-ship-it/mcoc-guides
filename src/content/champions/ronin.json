@@ -15,11 +15,11 @@
     "Cruelty (max 7): 210.11 to 339.89 (2★ to 7★) Critical Damage each; at 7, a 3157.14 to 5107.14 (2★ to 7★) Precision.",
     "Misses and Evades against him also grant Cruelty (210.11 to 339.89 (2★ to 7★)).",
     "Special 1 (Ambush from the Mists): Disorients opponent reducing Defensive Ability Accuracy by 60% and Block Proficiency by 50% for 9 seconds. Enters a prepared Stance.",
-    "Special 2 (Split the River): Inflicts a Bleed dealing X Direct Damage (62.3 / 165.2 / 413.7 / 829.15 / 1414.7 / 3593.1) over 3.5 seconds for each active Cruelty Passive; removes all Cruelty Passives.",
-    "Special 3 (Marksman's Revenge): Gains Fury Passive increasing Attack Rating by X (46.28 / 122.72 / 307.32 / 615.94 / 1050.92 / 2669.16) for 35s, plus the same again per active Cruelty Passive; removes all Cruelty Passives."
+    "Special 2 (Split the River): Inflicts a Bleed dealing Direct Damage (62.3 / 165.2 / 413.7 / 829.15 / 1414.7 / 3593.1) over 3.5 seconds for each active Cruelty Passive; removes all Cruelty Passives.",
+    "Special 3 (Marksman's Revenge): Gains Fury Passive increasing Attack Rating by the amount shown (46.28 / 122.72 / 307.32 / 615.94 / 1050.92 / 2669.16) for 35s, plus the same again per active Cruelty Passive; removes all Cruelty Passives."
   ],
   "awakening": {
-    "summary": "Unrelenting Agility - When Attacked: At 7 Cruelty Passives, gains Evasion on next hit for X seconds (0.4 - 1.5 [2-4 Star] / 0.4 - 2 [5-7 Star]), removing 3 Cruelty Passives. Evading grants Fury Passive increasing Attack Rating by X (23.14 - 35.57 / 61.36 - 94.31 / 153.66 - 236.17 / 307.97 - 473.81 / 525.46 - 808.41 / 1334.58 - 2053.23) for 12 seconds.",
+    "summary": "Unrelenting Agility - When Attacked: At 7 Cruelty Passives, gains Evasion on next hit for the time shown (0.4 - 1.5 [2-4 Star] / 0.4 - 2 [5-7 Star]), removing 3 Cruelty Passives. Evading grants Fury Passive increasing Attack Rating by the amount shown (23.14 - 35.57 / 61.36 - 94.31 / 153.66 - 236.17 / 307.97 - 473.81 / 525.46 - 808.41 / 1334.58 - 2053.23) for 12 seconds.",
     "needed": "Nice to Have",
     "sigLevel": "Adds Evasion at 7 Cruelty."
   },

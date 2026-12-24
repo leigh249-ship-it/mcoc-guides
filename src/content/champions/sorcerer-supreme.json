@@ -8,8 +8,8 @@
     "#Size: S"
   ],
   "immunities": [
-    "Reduced Physical Resistance, a weakness: -X (2★ 300, 3★ 326.47, 4★ 352.94, 5★ 370.59, 6★ 397.06, 7★ 485.29)",
-    "+X Energy Resistance (2★ 1700, 3★ 1850, 4★ 2000, 5★ 2100, 6★ 2250, 7★ 2750)"
+    "Reduced Physical Resistance, a weakness: the amount shown (2★ 300, 3★ 326.47, 4★ 352.94, 5★ 370.59, 6★ 397.06, 7★ 485.29)",
+    "extra Energy Resistance (2★ 1700, 3★ 1850, 4★ 2000, 5★ 2100, 6★ 2250, 7★ 2750)"
   ],
   "utility": [
     "How to play: pick a starting Blessing and use Heavy Attacks to rotate to the one you need.",
@@ -18,10 +18,10 @@
     "Heavy Attack: moves to the next Blessing.",
     "Special 1 (AURA OF SILENCE): Sorcerer Supreme conjures the Crimson Orbs of the Cosmos to launch missiles of mystical energy at the Opponent. Store 2 Rune(s) of the current Blessing. The first hit has a 100% chance to Nullify 1 Buff off the Opponent. After this attack, Sorcerer Supreme casts a Nullification Aura around herself for 10 second(s). Every 0.75 second(s) the Opponent spends in the Aura, 1 of their Buffs is Nullified.",
     "Special 2 (ASTRAL SLIDE): Using a seal of the Vishanti, Sorcerer Supreme enters the astral plane, charges at the Opponent, and detonates them with ethereal energy. Store 3 Rune(s) of the current Blessing. After consuming Runes, Pause all Rune effects until 5 second(s) after this attack ends.",
-    "Special 3 (SUPREME VERDICT): Sorcerer Supreme enchants her Crimson Orbs of the Cosmos to hunt down her Opponent and sear their soul with arcane electricity. The first time this is used in a fight, store a permanent Rune of the current Blessing. This Rune is never consumed. Subsequent uses store 2 non-permanent Runes instead. Attack Rating is increased by up to +X based on stored Runes. [Attack Rating by tier (2★–7★): 2★: 549 | 3★: 1455 | 4★: 3648 | 5★: 7311 | 6★: 12474 | 7★: 31677]"
+    "Special 3 (SUPREME VERDICT): Sorcerer Supreme enchants her Crimson Orbs of the Cosmos to hunt down her Opponent and sear their soul with arcane electricity. The first time this is used in a fight, store a permanent Rune of the current Blessing. This Rune is never consumed. Subsequent uses store 2 non-permanent Runes instead. Attack Rating is increased by up to the amount shown based on stored Runes. [Attack Rating by tier (2★–7★): 2★: 549 | 3★: 1455 | 4★: 3648 | 5★: 7311 | 6★: 12474 | 7★: 31677]"
   ],
   "awakening": {
-    "summary": "Ring of Oblivion - Passive: Sorcerer Supreme gains +X% Ability Accuracy. [Ability Accuracy % by tier (2★–7★): 2★–4★: 10 - 40.02% | 5★–7★: 10 - 50.03%] The Potency of Blessings is increased by X%. [Potency % by tier (2★–7★): 2★–4★: 5 - 25.05% | 5★–7★: 5 - 33.04%]",
+    "summary": "Ring of Oblivion - Passive: Sorcerer Supreme gains extra Ability Accuracy. [Ability Accuracy % by tier (2★–7★): 2★–4★: 10 - 40.02% | 5★–7★: 10 - 50.03%] The Potency of Blessings is increased by the percentage shown. [Potency % by tier (2★–7★): 2★–4★: 5 - 25.05% | 5★–7★: 5 - 33.04%]",
     "needed": "Nice to Have",
     "sigLevel": "Adds Ability Accuracy and stronger Blessings."
   },

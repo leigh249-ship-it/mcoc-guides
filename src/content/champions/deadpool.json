@@ -12,11 +12,11 @@
   "immunities": [],
   "utility": [
     "Spinnin' Groin Punch: no effect of its own.",
-    "Spinny Sword Attack: 100% chance to inflict 3s Bleed Debuff (X Direct Damage (1★ 230 / 2★ 445 / 3★ 1180 / 4★ 2955 / 5★ 6280 / 6★ 10105 / 7★ 25665)).",
-    "Hold Up: 100% chance to inflict 5.5s Bleed Debuff (X Direct Damage (2★ 516.2 / 3★ 1368.8 / 4★ 3427.8 / 5★ 7284.8 / 6★ 11721.8 / 7★ 29771.4))."
+    "Spinny Sword Attack: 100% chance to inflict 3s Bleed Debuff (Direct Damage (1★ 230 / 2★ 445 / 3★ 1180 / 4★ 2955 / 5★ 6280 / 6★ 10105 / 7★ 25665)).",
+    "Hold Up: 100% chance to inflict 5.5s Bleed Debuff (Direct Damage (2★ 516.2 / 3★ 1368.8 / 4★ 3427.8 / 5★ 7284.8 / 6★ 11721.8 / 7★ 29771.4))."
   ],
   "awakening": {
-    "summary": "Healing Factor (Passive): Permanently regenerates up to X Health (2★ 512.16-2559.65 / 3★ 1364.88-6821.33 / 4★ 3283.92-16412.22 / 5★ 11700.61-55321.32 / 6★ 17825.84-84281.83 / 7★ 45277.41-214074.8) per minute, scaling with Deadpool's Power Meter.",
+    "summary": "Healing Factor (Passive): Permanently regenerates up to the shown Health (2★ 512.16-2559.65 / 3★ 1364.88-6821.33 / 4★ 3283.92-16412.22 / 5★ 11700.61-55321.32 / 6★ 17825.84-84281.83 / 7★ 45277.41-214074.8) per minute, scaling with Deadpool's Power Meter.",
     "needed": "Required",
     "sigLevel": "Healing Factor is his sustain."
   },

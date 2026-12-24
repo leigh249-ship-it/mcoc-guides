@@ -11,15 +11,15 @@
     "#Stark Tech"
   ],
   "immunities": [
-    "Fighting Non-Cosmic Champions: each Armor Up Buff grants +X Energy Resistance (2★ 728.57 / 3★ 792.86 / 4★ 857.14 / 5★ 900 / 6★ 964.29 / 7★ 1178.57) and reduces incoming Bleed & Poison Debuff potency by 25%"
+    "Fighting Non-Cosmic Champions: each Armor Up Buff grants extra Energy Resistance (2★ 728.57 / 3★ 792.86 / 4★ 857.14 / 5★ 900 / 6★ 964.29 / 7★ 1178.57) and reduces incoming Bleed & Poison Debuff potency by 25%"
   ],
   "utility": [
     "Hulk-Smasher: 100% chance for 20s Armor Break & 1s Unblockable (all Specials); 100% chance to Stun for 1.5s, consuming all Armor Up Buffs if Block is broken to add +1.25s Stun duration per Armor Up.",
     "Hulk-Blaster: 100% chance for 20s Armor Break & 1s Unblockable; if Block is broken, all Beam hits Power Burn 1 Power Bar per hit; 100% chance to Power Lock for 3 seconds.",
-    "Hulk-Buster: Drains 50% of Opponent's current Power; up to 3 Shock Debuffs (80% each, X Energy Damage (2★ 101.75 / 3★ 269.5 / 4★ 674.85 / 5★ 1352.45 / 6★ 2307.8 / 7★ 5861.35) over 20s); Unblockable Buffs triggered gain +4.5s duration."
+    "Hulk-Buster: Drains 50% of Opponent's current Power; up to 3 Shock Debuffs (80% each, Energy Damage (2★ 101.75 / 3★ 269.5 / 4★ 674.85 / 5★ 1352.45 / 6★ 2307.8 / 7★ 5861.35) over 20s); Unblockable Buffs triggered gain +4.5s duration."
   ],
   "awakening": {
-    "summary": "Veronica Mk II (Below 15% Health, Once Per Fight): 100% chance to activate a 12s Self-Repair Buff recovering X Health (2★ 349.89-985.76 / 3★ 929.82-2619.64 / 4★ 2331.64-6569.09 / 5★ 5267.52-14814.94 / 6★ 8988.16-25279.28 / 7★ 22830.08-64209.79) (lost if Stunned); Giant-Buster grants +X Attack (2★ 37-185.09 / 3★ 98-490.23 / 4★ 245.4-1227.58 / 5★ 614.75-2827.84 / 6★ 1049-4825.38 / 7★ 2664.25-12255.5) while active; Iron Wall grants +14–45% (+10–40.01% on 2–4★) Self-Repair potency.",
+    "summary": "Veronica Mk II (Below 15% Health, Once Per Fight): 100% chance to activate a 12s Self-Repair Buff recovering Health (2★ 349.89-985.76 / 3★ 929.82-2619.64 / 4★ 2331.64-6569.09 / 5★ 5267.52-14814.94 / 6★ 8988.16-25279.28 / 7★ 22830.08-64209.79) (lost if Stunned); Giant-Buster grants extra Attack (2★ 37-185.09 / 3★ 98-490.23 / 4★ 245.4-1227.58 / 5★ 614.75-2827.84 / 6★ 1049-4825.38 / 7★ 2664.25-12255.5) while active; Iron Wall grants +14–45% (+10–40.01% on 2–4★) Self-Repair potency.",
     "needed": "Nice to Have",
     "sigLevel": "Adds a once per fight Self-Repair below 15% Health."
   },

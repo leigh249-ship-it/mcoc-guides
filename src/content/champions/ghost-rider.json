@@ -26,7 +26,7 @@
     "Special 3 (Evil's Bane): Inflicts 12s Damnation Passive (179 - 10364 Direct Damage) and converts all Judgments into additional Damnations (1 removed when struck)."
   ],
   "awakening": {
-    "summary": "Brother Blaze - Always Active: Fury Passives gain X% potency (10 - 40% [2-4 Star] / 10 - 50% [5-7 Star]). Against #Villains, Genesis Passives gain X% potency (50 - 150% [2-4 Star] / 50 - 200% [5-7 Star]).",
+    "summary": "Brother Blaze - Always Active: Fury Passives gain potency (10 - 40% [2-4 Star] / 10 - 50% [5-7 Star]). Against #Villains, Genesis Passives gain potency (50 - 150% [2-4 Star] / 50 - 200% [5-7 Star]).",
     "needed": "Nice to Have",
     "sigLevel": "Stronger Fury, and stronger Genesis against #Villains."
   },

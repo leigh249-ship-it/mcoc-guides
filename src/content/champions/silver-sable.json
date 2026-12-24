@@ -22,7 +22,7 @@
     "Special 3 (Wrap things up): Refreshes and pauses all personal Buffs, Debuffs, and Passives for 20s; deals burst Energy Damage (372 to 21510 by tier) and detonates all Sable Mines for extra bursts, putting them on cooldown."
   ],
   "awakening": {
-    "summary": "On the Hunt - Always Active: Activating a Special grants +X Cruelty Passive (1.86 to 538.43 by tier) for 15s per Shock on opponent (max 10). Intercepting Light/Medium attacks gain +10-50.08% (2-4★) / +10-60.02% (5-7★) flat Ability Accuracy to inflict an extra Shock.",
+    "summary": "On the Hunt - Always Active: Activating a Special grants extra Cruelty Passive (1.86 to 538.43 by tier) for 15s per Shock on opponent (max 10). Intercepting Light/Medium attacks gain +10-50.08% (2-4★) / +10-60.02% (5-7★) flat Ability Accuracy to inflict an extra Shock.",
     "needed": "Nice to Have",
     "sigLevel": "Adds Cruelty on Specials and better Intercepts."
   },

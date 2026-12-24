@@ -41,7 +41,7 @@ const sortedEpilogue = [...epilogueQuests].sort(
 const specialGuideCount = everestGuides.length + dataGuides.length;
 ---
 
-<BaseLayout title="Home" maxWidth="max-w-6xl">
+<BaseLayout title="MCOC Guides: Story Quests, Carina's Challenges & Champions" description="Free Marvel Contest of Champions guides: every Story act, Carina's Challenges, Special Quests, Alliance modes and a filterable champion directory." maxWidth="max-w-6xl">
   <div class="space-y-14">
     <section class="rounded-2xl bg-gradient-to-br from-zinc-900 via-zinc-900 to-blue-950/30 border border-zinc-800 p-6 sm:p-10 space-y-6">
       <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
@@ -131,7 +131,7 @@ const specialGuideCount = everestGuides.length + dataGuides.length;
       </div>
       <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
         {SPECIAL_QUESTS.map((q) => (
-          <a href={`/special-quests/section/${q.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-purple-500/50 transition">
+          <a href={q.href} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 hover:border-purple-500/50 transition">
             <div class="font-semibold text-zinc-100 text-sm">{q.label}</div>
           </a>
         ))}

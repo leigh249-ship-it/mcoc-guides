@@ -24,7 +24,7 @@
     "Special 3 (The Prosecution Rests): Inflicts indefinite 20% Debilitate Debuff (max 2), re-inflicts all personal Trauma Debuffs, and inflicts 12s 30% Weakness Debuff."
   ],
   "awakening": {
-    "summary": "Stare Decisis - Passive: Class-based effects (excl. Skill): vs Science, indefinite 5 - 15.04% Special Concussion Debuff on Opponent Special (max 4); vs Mystic, Fear and Trauma expire 15 - 49.89% slower below 1 Bar; vs Cosmic, Debuffs +3 - 10.01% duration per Unique Buff (max 5); vs Tech, +5 - 15.04% Combat Power Rate below 1 Bar; vs Mutant, +X Bulwark Passive during Opponent Specials (250 - 3385.08 [6-Star] / 305.56 - 4137.32 [7-Star]).",
+    "summary": "Stare Decisis - Passive: Class-based effects (excl. Skill): vs Science, indefinite 5 - 15.04% Special Concussion Debuff on Opponent Special (max 4); vs Mystic, Fear and Trauma expire 15 - 49.89% slower below 1 Bar; vs Cosmic, Debuffs +3 - 10.01% duration per Unique Buff (max 5); vs Tech, +5 - 15.04% Combat Power Rate below 1 Bar; vs Mutant, extra Bulwark Passive during Opponent Specials (250 - 3385.08 [6-Star] / 305.56 - 4137.32 [7-Star]).",
     "needed": "Nice to Have",
     "sigLevel": "Adds effects against each non-Skill class."
   },

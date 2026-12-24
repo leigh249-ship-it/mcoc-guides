@@ -142,4 +142,5 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
-console.log(`✅ Validated ${guidesChecked} guide file(s) and ${validChamps.size} champion file(s) against ${validNodes.size} nodes.`);
+// The site's guides live in src/data and are checked by validate-guides.mjs; this only counts files in src/content.
+console.log(`✅ Validated ${guidesChecked} content guide file(s) and ${validChamps.size} champion file(s) against ${validNodes.size} nodes.`);

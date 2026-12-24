@@ -9,7 +9,7 @@
     "#Size: M"
   ],
   "immunities": [
-    "Passive +X Physical Resistance (507.79 to 672.08)",
+    "Passive extra Physical Resistance (507.79 to 672.08)",
     "-60% incoming non-damaging Debuff duration",
     "-65% incoming Poison damage (Poison Resistance)"
   ],

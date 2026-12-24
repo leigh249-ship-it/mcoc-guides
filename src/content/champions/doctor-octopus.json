@@ -16,7 +16,7 @@
     "Proof: Duplicates 1 currently active Breakthrough for 5 seconds (+10 seconds per currently active Breakthrough)."
   ],
   "awakening": {
-    "summary": "Academic Background (Passive): Starts each fight with all Research Categories at 60 and upgrades Breakthroughs — Physics: Power Drains 100% of power gained & steals 5.71–15% (5–10% on 2–4★) of Power Drained; Chemistry: deals Direct Damage equal to 100% of Health gained & Lifesteals 15.71–25% (15–30.01% on 2–4★) of damage dealt; Biology: standard Armor Up plus +X Armor Penetration (2★ 300-491.97 / 3★ 326.47-535.38 / 4★ 352.94-578.79 / 5★ 400-863.68 / 6★ 428.57-925.37) while active.",
+    "summary": "Academic Background (Passive): Starts each fight with all Research Categories at 60 and upgrades Breakthroughs — Physics: Power Drains 100% of power gained & steals 5.71–15% (5–10% on 2–4★) of Power Drained; Chemistry: deals Direct Damage equal to 100% of Health gained & Lifesteals 15.71–25% (15–30.01% on 2–4★) of damage dealt; Biology: standard Armor Up plus extra Armor Penetration (2★ 300-491.97 / 3★ 326.47-535.38 / 4★ 352.94-578.79 / 5★ 400-863.68 / 6★ 428.57-925.37) while active.",
     "needed": "Required",
     "sigLevel": "Starts Research at 60 and changes every Breakthrough, including Health absorption."
   },

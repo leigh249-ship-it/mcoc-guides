@@ -11,7 +11,7 @@
   "immunities": [
     "40% Bleed Resistance",
     "Immune to Wither",
-    "Gains stacking +X Physical Resistance Passives (127.96 to 206.99, max 20) on 1st or 3rd Light Attack"
+    "Gains stacking extra Physical Resistance Passives (127.96 to 206.99, max 20) on 1st or 3rd Light Attack"
   ],
   "utility": [
     "How to play: hit with Light Attacks to stack Physical Resistance and Criticals to stack Bleeds. Mediums work against an enemy Punisher.",

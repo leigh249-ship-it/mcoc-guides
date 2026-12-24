@@ -12,7 +12,7 @@
   "utility": [
     "Charging a Heavy Attack creates an Earthquake dealing 22.93 to 306.19 (2★ to 5★) Physical Damage per second, inflicts Concussion (-100% Ability Accuracy), and increases the Aftershock Scale by 1 every 0.48 seconds.",
     "Passively Evades all Basic Attacks from opponents suffering from a Concussion.",
-    "An Aftershock triggers 10 seconds after an Earthquake, dealing X Physical Damage (2★ 64.68 / 3★ 171.93 / 4★ 430.98 / 5★ 863.61) per Aftershock Scale point, giving a 10% chance (+10% accuracy and duration per Scale point) to Stun for 1.5 seconds, and inflicting a 5-second 100% Concussion if the Scale exceeds 4 points.",
+    "An Aftershock triggers 10 seconds after an Earthquake, dealing Physical Damage (2★ 64.68 / 3★ 171.93 / 4★ 430.98 / 5★ 863.61) per Aftershock Scale point, giving a 10% chance (+10% accuracy and duration per Scale point) to Stun for 1.5 seconds, and inflicting a 5-second 100% Concussion if the Scale exceeds 4 points.",
     "Special 1 (Compression Wave) adds 2 points to the Aftershock Scale.",
     "Special 2 (Propulsion Pulse) adds 3 points to the Aftershock Scale and has a 100% chance to inflict a 5-second 100% Concussion.",
     "Special 3 (Epicenter) adds 6 points to the Aftershock Scale and has a 100% chance to Stun for 3 seconds."

@@ -15,11 +15,11 @@
   ],
   "utility": [
     "Blistering Assault: Gains 2 additional Heat Charges.",
-    "Scorched Earth: Expends 2 Heat Charges to Regenerate X Health (2★ 126.65 / 3★ 336.5 / 4★ 843.8 / 5★ 1691.85 / 6★ 2886.85 / 7★ 7332.55).",
-    "Necessary Measures: Expends 3 Heat Charges to Incinerate Opponent for X Energy Damage (2★ 712 / 3★ 1904 / 4★ 4796 / 5★ 9656 / 6★ 16476 / 7★ 41848) over 8s, removing Perfect Block Chance and reducing Block Proficiency by 50%."
+    "Scorched Earth: Expends 2 Heat Charges to Regenerate Health (2★ 126.65 / 3★ 336.5 / 4★ 843.8 / 5★ 1691.85 / 6★ 2886.85 / 7★ 7332.55).",
+    "Necessary Measures: Expends 3 Heat Charges to Incinerate Opponent for Energy Damage (2★ 712 / 3★ 1904 / 4★ 4796 / 5★ 9656 / 6★ 16476 / 7★ 41848) over 8s, removing Perfect Block Chance and reducing Block Proficiency by 50%."
   ],
   "awakening": {
-    "summary": "Second Strike (Passive): Starts fight with 2 Heat Charges; each Heat Charge grants +X Physical Resistance (2★ 52.58-220.43 / 3★ 57.22-239.88 / 4★ 61.86-259.33 / 5★ 66.06-313.79 / 6★ 70.78-336.21 / 7★ 86.51-410.92) and 8.06–20% (8.07–15.03% on 2–4★) Incinerate Damage Resistance.",
+    "summary": "Second Strike (Passive): Starts fight with 2 Heat Charges; each Heat Charge grants extra Physical Resistance (2★ 52.58-220.43 / 3★ 57.22-239.88 / 4★ 61.86-259.33 / 5★ 66.06-313.79 / 6★ 70.78-336.21 / 7★ 86.51-410.92) and 8.06–20% (8.07–15.03% on 2–4★) Incinerate Damage Resistance.",
     "needed": "Nice to Have",
     "sigLevel": "Adds Physical Resistance and starting Heat Charges."
   },

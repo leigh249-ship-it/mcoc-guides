@@ -23,11 +23,11 @@
     "Rage (max 15): 5% less damage each.",
     "Wrath of Tanaraq: Stun Immune, 915.38 to 1480.77 (2★ to 7★) Block Penetration, faster and cheaper Specials.",
     "Special 1 (Rock Throw): Each hit refreshes Rupture Debuffs (through block). If final hit is blocked, 20% chance for 3s Stun Debuff (100% during Wrath of Tanaraq).",
-    "Special 2 (Swing n' Slash): First 2 hits remove opponent Rupture Debuffs, gaining +X Attack Rating (222.6 - 12867.4) per Rupture removed (+50% during Wrath of Tanaraq). Final hit inflicts up to 3 Rupture Debuffs (238.5 - 13786.5 Physical Damage each over 17s).",
+    "Special 2 (Swing n' Slash): First 2 hits remove opponent Rupture Debuffs, gaining extra Attack Rating (222.6 - 12867.4) per Rupture removed (+50% during Wrath of Tanaraq). Final hit inflicts up to 3 Rupture Debuffs (238.5 - 13786.5 Physical Damage each over 17s).",
     "Special 3 (The Great Canadian Tundra): Passively Regenerates 10% missing health over 5s (+1% flat per Rage Stack); gains up to +5 Rage Stacks and enters Wrath of Tanaraq."
   ],
   "awakening": {
-    "summary": "Old Beast of the North: Below 40% max health, struck by Contact Attack has X% chance (10 - 50% [2-4 Star] / 10.01 - 70% [5-7 Star]) to Passively Regenerate 5% missing health over 20s (max 3). During Wrath of Tanaraq, Passively Unstoppable during Special/Heavy Attacks and reduces opponent Defensive Combat Power Rate by X% (10 - 50% [2-4 Star] / 10 - 70% [5-7 Star]).",
+    "summary": "Old Beast of the North: Below 40% max health, struck by Contact Attack has chance (10 - 50% [2-4 Star] / 10.01 - 70% [5-7 Star]) to Passively Regenerate 5% missing health over 20s (max 3). During Wrath of Tanaraq, Passively Unstoppable during Special/Heavy Attacks and reduces opponent Defensive Combat Power Rate by the percentage shown (10 - 50% [2-4 Star] / 10 - 70% [5-7 Star]).",
     "needed": "Nice to Have",
     "sigLevel": "Adds low Health Regeneration."
   },

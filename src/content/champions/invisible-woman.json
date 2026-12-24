@@ -9,8 +9,8 @@
     "#Size: S"
   ],
   "immunities": [
-    "Passive: Physical Resistance decreased by -X (566.67 / 616.67 / 666.67 / 700 / 750 / 916.67)",
-    "Force Field increases Physical and Energy Resistance by +X (300 / 326.47 / 352.94 / 370.59 / 397.06 / 485.29)"
+    "Passive: Physical Resistance decreased by the amount shown (566.67 / 616.67 / 666.67 / 700 / 750 / 916.67)",
+    "Force Field increases Physical and Energy Resistance by the amount shown (300 / 326.47 / 352.94 / 370.59 / 397.06 / 485.29)"
   ],
   "utility": [
     "How to play: dodge attacks to turn Invisible and stack Fragility on the Opponent. Turn the Force Field on before the fight for survival.",
@@ -19,11 +19,11 @@
     "Invisibility: 2s after a Dodge or a broken Field, making attacks Miss and adding 3157.14 to 5107.14 (2★ to 7★) Critical Rating.",
     "Fragility (max 50): each adds 27.64 to 44.72 (2★ to 7★) Critical Damage and lowers Block Proficiency.",
     "Special 1 (Field Trip): On last hit, if Force Field is active, adds flat 25% to current strength (can exceed 100%); if on Cooldown, 50% chance to restore at 50% strength.",
-    "Special 2 (Force Smash): First hit grants Fury for 9s increasing Attack Rating by X (183 / 485 / 1216 / 2437 / 4158 / 10559) scaling with current Force Field strength; Force Field is drained when Fury expires. If Blocked, 50% chance to turn Invisible.",
+    "Special 2 (Force Smash): First hit grants Fury for 9s increasing Attack Rating by the amount shown (183 / 485 / 1216 / 2437 / 4158 / 10559) scaling with current Force Field strength; Force Field is drained when Fury expires. If Blocked, 50% chance to turn Invisible.",
     "Special 3 (Now You See Me, Now You Don't): If Force Field is active, adds flat 100% to current strength; if on Cooldown, restores at 100% strength. Pauses Invisibility for 6 seconds."
   ],
   "awakening": {
-    "summary": "Vanishing Act - Passive: Turns Invisible at start of fight (not Paused). X% chance to turn Invisible when knocked down (10.04 - 50% [2-4 Star] / 10.01 - 60% [5-7 Star]). Whenever Opponent Misses, Force Field gains back X% of starting value (1.04 - 5.01% [2-4 Star] / 1.05 - 10% [5-7 Star]).",
+    "summary": "Vanishing Act - Passive: Turns Invisible at start of fight (not Paused). chance to turn Invisible when knocked down (10.04 - 50% [2-4 Star] / 10.01 - 60% [5-7 Star]). Whenever Opponent Misses, Force Field gains back the percentage shown of starting value (1.04 - 5.01% [2-4 Star] / 1.05 - 10% [5-7 Star]).",
     "needed": "Nice to Have",
     "sigLevel": "Adds starting Invisibility, chances on knockdown and Force Field recovery on Misses."
   },

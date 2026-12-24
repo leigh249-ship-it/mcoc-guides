@@ -18,7 +18,7 @@
     "Special 3 (Microsurgery Paralysis): Grants no Power to opponent. Steals 100% of opponent's Power and gains 5s Power Gain Buff for 40% of Power stolen."
   ],
   "awakening": {
-    "summary": "Deteriorating Mind - Always Active: When opponent Misses, inflicts 1s Degeneration Passive (12.46-62.3 [2-Star] / 35.07-175.35 [3-Star] / 87.71-438.55 [4-Star] / 421.21-1004.81 [5-Star] / 718.5-1714.02 [6-Star] / 1721.38-4106.45 [7-Star]). While opponent has Falter, reduces Auto-Block Ability Accuracy by 100% and grants X% Ability Power Rate (9-35% [2-4 Star] / 9.76-40% [5-7 Star]).",
+    "summary": "Deteriorating Mind - Always Active: When opponent Misses, inflicts 1s Degeneration Passive (12.46-62.3 [2-Star] / 35.07-175.35 [3-Star] / 87.71-438.55 [4-Star] / 421.21-1004.81 [5-Star] / 718.5-1714.02 [6-Star] / 1721.38-4106.45 [7-Star]). While opponent has Falter, reduces Auto-Block Ability Accuracy by 100% and grants Ability Power Rate (9-35% [2-4 Star] / 9.76-40% [5-7 Star]).",
     "needed": "Nice to Have",
     "sigLevel": "Adds Degeneration when the Opponent Misses, and Auto-Block shutdown under Falter."
   },

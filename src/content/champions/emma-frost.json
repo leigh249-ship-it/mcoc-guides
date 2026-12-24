@@ -10,8 +10,8 @@
   ],
   "immunities": [
     "While in Diamond Form: immune to all Stun, Bleed, Poison, Incinerate, Shock, Frostbite, Coldsnap, Fatigue, Concussion and Exhaustion effects",
-    "While in Diamond Form: +X Physical Resistance (2★ 1390.91, 3★ 1513.64, 4★ 1636.36, 5★ 1718.18, 6★ 1840.91, 7★ 2250)",
-    "While in Diamond Form: +X Critical Resistance Rating (2★ 1700, 3★ 1850, 4★ 2000, 5★ 2100, 6★ 2250, 7★ 2750)"
+    "While in Diamond Form: extra Physical Resistance (2★ 1390.91, 3★ 1513.64, 4★ 1636.36, 5★ 1718.18, 6★ 1840.91, 7★ 2250)",
+    "While in Diamond Form: extra Critical Resistance Rating (2★ 1700, 3★ 1850, 4★ 2000, 5★ 2100, 6★ 2250, 7★ 2750)"
   ],
   "utility": [
     "How to play: swap forms with Power: stay a Bar ahead for Telepath damage, let them get ahead for Diamond defense.",
@@ -19,12 +19,12 @@
     "Diamond Form: immune to Stun, Bleed, Poison, Incinerate, Shock, Frostbite, Coldsnap, Fatigue, Concussion and Exhaustion; big Armor, Block and Resistance bonuses; Well-Timed Blocks build Prowess (max 5).",
     "Telepath Form: attacks ignore Evade, Critical Hits grant and refresh Prowess (max 10), and each Prowess adds 300 to 485.29 (2★ to 7★) Critical Rate.",
     "Heavy Attack: in Diamond gains 50% more Power; in Telepath Taunts for 5s.",
-    "Special 1 (Mental Assault): Emma switches to Telepath form for the duration of the attack. Once Emma finishes a Special Attack, all Prowess Passives are removed. These attacks are Psychic and deal True Damage, ignoring all of the Opponent’s Armor. Emma assails the Opponent’s mind directly with a pair of telepathic strikes. 100% chance to inflict Power Sting for 8 second(s). An opponent with Power Sting takes X Direct Damage when activating a Special Attack. [Direct Damage by tier (2★–7★): 2★: 164.7 | 3★: 436.5 | 4★: 1094.4 | 5★: 2193.3 | 6★: 3742.2 | 7★: 9503.1]",
+    "Special 1 (Mental Assault): Emma switches to Telepath form for the duration of the attack. Once Emma finishes a Special Attack, all Prowess Passives are removed. These attacks are Psychic and deal True Damage, ignoring all of the Opponent’s Armor. Emma assails the Opponent’s mind directly with a pair of telepathic strikes. 100% chance to inflict Power Sting for 8 second(s). An opponent with Power Sting takes Direct Damage when activating a Special Attack. [Direct Damage by tier (2★–7★): 2★: 164.7 | 3★: 436.5 | 4★: 1094.4 | 5★: 2193.3 | 6★: 3742.2 | 7★: 9503.1]",
     "Special 2 (Brainstorm): Emma switches to Telepath form for the duration of the attack. Once Emma finishes a Special Attack, all Prowess Passives are removed. These attacks are Psychic and deal True Damage, ignoring all of the Opponent’s Armor. Emma launches a psychic blast at the opponent, following it up with a direct mental attack. 100% chance to inflict Concussion for 8 second(s), reducing the Opponent’s Ability Accuracy by 50%.",
     "Special 3 (Dominate the Mind): Emma switches to Telepath form for the duration of the attack. Once Emma finishes a Special Attack, all Prowess Passives are removed. These attacks are Psychic and deal True Damage, ignoring all of the Opponent’s Armor. Emma takes complete control of the Opponent’s mind, subjecting them to extreme mental trauma before giving them a harsh return to reality. 100% chance to reduce the opponent’s Power Gain from all sources by 75% for 8 seconds."
   ],
   "awakening": {
-    "summary": "White Queen - Passive: When Telepath Form is active and Emma Frost would lose more than X% (2★ 50-15% / 3★ 50-15% / 4★ 50-15% / 5★ 50-5% / 6★ 50-5% / 7★ 50-5%) of her Max Health from a single source, she activates Diamond Form for 3 seconds to reduce the damage. Against Tech Champions this ability triggers based on Max Health instead. This ability always activates before checking Armor and Resistances but does not activate on a Well-Timed Block. [Health % by tier (2★–7★): 2★–4★: 50 - 15% | 5★–7★: 50 - 5%] When Emma uses a Special Attack, the Opponent’s controls are reversed until just after the end of the attack. This will not trigger when fighting an Opponent with #Psychic Shielding.",
+    "summary": "White Queen - Passive: When Telepath Form is active and Emma Frost would lose more than the percentage shown (2★ 50-15% / 3★ 50-15% / 4★ 50-15% / 5★ 50-5% / 6★ 50-5% / 7★ 50-5%) of her Max Health from a single source, she activates Diamond Form for 3 seconds to reduce the damage. Against Tech Champions this ability triggers based on Max Health instead. This ability always activates before checking Armor and Resistances but does not activate on a Well-Timed Block. [Health % by tier (2★–7★): 2★–4★: 50 - 15% | 5★–7★: 50 - 5%] When Emma uses a Special Attack, the Opponent’s controls are reversed until just after the end of the attack. This will not trigger when fighting an Opponent with #Psychic Shielding.",
     "needed": "Nice to Have",
     "sigLevel": "Adds an emergency switch to Diamond Form against big hits."
   },

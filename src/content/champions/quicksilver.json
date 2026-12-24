@@ -17,12 +17,12 @@
     "Whiplash: 35% per Basic Attack, 97.5 to 5646.5 (2★ to 7★) damage after 12s; bursts early at 50 stacks or a Medium, Light, Medium combo.",
     "Momentum: shorter Evade cooldown; 300 stops Misses and Slows; 600 and 900 add more.",
     "Heavy Attack: double Momentum for 20s.",
-    "Special 1 (Hypersonic Trampling): On activation, gains 150 Momentum Charges. Last hit refreshes all Wither and Whiplash stacks. Terminal Velocity: Attack Rating increased by X (146.25 / 389.25 / 975 / 1954.5 / 3334.5 / 8469.75) and attacks become Unblockable except against Well-Timed Blocks.",
+    "Special 1 (Hypersonic Trampling): On activation, gains 150 Momentum Charges. Last hit refreshes all Wither and Whiplash stacks. Terminal Velocity: Attack Rating increased by the amount shown (146.25 / 389.25 / 975 / 1954.5 / 3334.5 / 8469.75) and attacks become Unblockable except against Well-Timed Blocks.",
     "Special 2 (Beat Down): First hit inflicts 15s Trauma Debuff (hits and Whiplashes deal +70% of recently dealt damage as burst Physical Damage). Terminal Velocity: Terminal Velocity and Whiplash are paused during Special, and last hit doubles Whiplashes on Opponent.",
     "Special 3 (I am Speed): Gains 900 Momentum Charges (every 120 above max pauses Terminal Velocity 1s, max 15s). Terminal Velocity: Inflicts 6s Stun Debuff; Whiplash Ability Accuracy +40% flat and max stacks before burst double until Terminal Velocity expires."
   ],
   "awakening": {
-    "summary": "Super Speed - Passive: Terminal Velocity duration increased by X seconds (0.1-4.25 [2-4 Star] / 0.11-5 [5-7 Star]) and Wither max stacks increased by 3. When 60+ Whiplash stacks expire at once, inflicts 5s Stun Debuff. While Opponent suffers from personal Stun, Combat Power Rate is reduced by X% (5-50% [2-4 Star] / 6.87-50% [5-7 Star]), and Light/Medium attacks lock Opponent in place and increase Quicksilver's Speed.",
+    "summary": "Super Speed - Passive: Terminal Velocity duration increased by the time shown (0.1-4.25 [2-4 Star] / 0.11-5 [5-7 Star]) and Wither max stacks increased by 3. When 60+ Whiplash stacks expire at once, inflicts 5s Stun Debuff. While Opponent suffers from personal Stun, Combat Power Rate is reduced by the percentage shown (5-50% [2-4 Star] / 6.87-50% [5-7 Star]), and Light/Medium attacks lock Opponent in place and increase Quicksilver's Speed.",
     "needed": "Nice to Have",
     "sigLevel": "Longer Terminal Velocity and more Wither."
   },

@@ -13,8 +13,8 @@
   "utility": [
     "How to play: maximise Critical Rate, since her Critical Hits remove Buffs.",
     "Critical Hits: 90% chance to Nullify a Buff.",
-    "Special 1 (Hex Sphere): Receives +X Critical Rating (1066.67 [1-Star] to 1833.33 [7-Star]).",
-    "Special 2 (Hex Bolt): Receives +X Critical Rating (1955.56 [1-Star] to 3361.11 [7-Star]).",
+    "Special 1 (Hex Sphere): Receives extra Critical Rating (1066.67 [1-Star] to 1833.33 [7-Star]).",
+    "Special 2 (Hex Bolt): Receives extra Critical Rating (1955.56 [1-Star] to 3361.11 [7-Star]).",
     "Special 3 (Chaotic Bombardment): 100% chance to Nullify, removing all positive status effects from opponents."
   ],
   "awakening": {

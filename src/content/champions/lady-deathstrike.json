@@ -22,12 +22,12 @@
     "Armor: a self-restoring Armor Up (242.86 to 392.86 (2★ to 7★)) plus more every 25 combo.",
     "Specials 1 and 2 against her: she regenerates 90% of the damage.",
     "Second Medium: Heal Block for 6s.",
-    "Special 1 (Precise Butchery): On activation, inflicts Torment Debuff for duration of Special (damaging Debuffs last +6s) and pauses all Ruptures during Special. Ferocity: +X Attack Rating (91.5 / 242.5 / 608 / 1218.5 / 2079 / 5279.5) and Torment lasts +8s.",
+    "Special 1 (Precise Butchery): On activation, inflicts Torment Debuff for duration of Special (damaging Debuffs last +6s) and pauses all Ruptures during Special. Ferocity: extra Attack Rating (91.5 / 242.5 / 608 / 1218.5 / 2079 / 5279.5) and Torment lasts +8s.",
     "Special 2 (Savage Assault): Gains 25 Ferocity Charges. Ferocity: Regains and pauses Ferocity with +6s duration (re-pauses if no attack blocked for 3s).",
     "Special 3 (Relentless Strikes): Gains non-stacking Relentless Passive (+35% Ferocity Attack Rating bonuses and allows Ruptures through Block) for 30s, paused while Ferocity is active."
   ],
   "awakening": {
-    "summary": "Cybernetic Assassin - Passive: Combo hits required for Armor Up Passive reduced to 15 and max stacks increased by 4. Ferocity increases Rupture potency by X% per Armor Up (1 - 8% [2-4 Star] / 1.29 - 10% [5-7 Star]). For every 2.5% of Opponent's Max Health prevented by Heal Block, inflicts a Rupture Debuff dealing X% of Armor Rating as Physical Damage over 3s (10 - 80% [2-4 Star] / 11.3 - 100% [5-7 Star]).",
+    "summary": "Cybernetic Assassin - Passive: Combo hits required for Armor Up Passive reduced to 15 and max stacks increased by 4. Ferocity increases Rupture potency by the percentage shown per Armor Up (1 - 8% [2-4 Star] / 1.29 - 10% [5-7 Star]). For every 2.5% of Opponent's Max Health prevented by Heal Block, inflicts a Rupture Debuff dealing the percentage shown of Armor Rating as Physical Damage over 3s (10 - 80% [2-4 Star] / 11.3 - 100% [5-7 Star]).",
     "needed": "Nice to Have",
     "sigLevel": "Faster Armor Ups and stronger Ruptures per Armor Up."
   },

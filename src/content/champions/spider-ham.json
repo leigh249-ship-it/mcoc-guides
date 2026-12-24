@@ -10,16 +10,16 @@
     "#10 Year Challenge"
   ],
   "immunities": [
-    "Passive +X Physical Resistance (2★ 231.82 / 3★ 252.27 / 4★ 272.73 / 5★ 286.36 / 6★ 306.82 / 7★ 375)",
+    "Passive extra Physical Resistance (2★ 231.82 / 3★ 252.27 / 4★ 272.73 / 5★ 286.36 / 6★ 306.82 / 7★ 375)",
     "Each stack of Spider-Nonsense (max 10) reduces Degeneration potency by 15% and Special Attack damage taken by 5%"
   ],
   "utility": [
     "The Set-Up: Pauses all Porker Poppers on the Opponent until they activate a Special Attack; Taunts the Opponent for 7 seconds afterward.",
-    "The Punchline: Unblockable if Opponent is Taunted; sets Spider-Nonsense to 10 and pauses its reset timer for 7 seconds; places 3 Porker Poppers (9s each, X Direct Damage (2★ 118.8 / 3★ 315 / 4★ 790.2 / 5★ 1584 / 6★ 2702.4 / 7★ 6863.4)).",
+    "The Punchline: Unblockable if Opponent is Taunted; sets Spider-Nonsense to 10 and pauses its reset timer for 7 seconds; places 3 Porker Poppers (9s each, Direct Damage (2★ 118.8 / 3★ 315 / 4★ 790.2 / 5★ 1584 / 6★ 2702.4 / 7★ 6863.4)).",
     "That's All, Folks!: Places 4 Porker Poppers if Opponent has triggered fewer than 15 in the fight; if 15+ triggered, places 1 Porker Popper per triggered Popper (once per fight, max 25; 10s each, 118.8 to 6863.4 (2★ to 7★) Direct Damage)."
   ],
   "awakening": {
-    "summary": "Hamming It Up (Passive): Whenever Spider-Ham Evades, places a Porker Popper on the Opponent; when struck while Stunned, 30% chance to remove 1 Spider-Nonsense and place a non-stacking Porker Popper (7–14.01s, X Direct Damage (2★ 69.3 / 3★ 183.75 / 4★ 460.95 / 5★ 924 / 6★ 1576.4 / 7★ 4003.65)); at 10 Spider-Nonsense, lasts an additional 0.2–2s (0.2–1.31s on 2–4★) before resetting.",
+    "summary": "Hamming It Up (Passive): Whenever Spider-Ham Evades, places a Porker Popper on the Opponent; when struck while Stunned, 30% chance to remove 1 Spider-Nonsense and place a non-stacking Porker Popper (7–14.01s, Direct Damage (2★ 69.3 / 3★ 183.75 / 4★ 460.95 / 5★ 924 / 6★ 1576.4 / 7★ 4003.65)); at 10 Spider-Nonsense, lasts an additional 0.2–2s (0.2–1.31s on 2–4★) before resetting.",
     "needed": "Nice to Have",
     "sigLevel": "Adds Porker Poppers on Evades."
   },

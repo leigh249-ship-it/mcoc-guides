@@ -25,7 +25,7 @@
     "Special 3 (Devil Incarnate): Adds a flat 15% strength to Gamma Radiation. Inflicts a 25% Petrify Debuff for 20s."
   ],
   "awakening": {
-    "summary": "The Green Door - Passive: Gains benefits above Gamma Radiation thresholds: 25%: Basic Attacks have X% chance to inflict 0.75s Stun Debuff (2.02-4% [2-4 Star] / 2.02-5% [5-7 Star]). 50%: When Opponent is Stun Immune or Stun expires, inflicts 4s Weakness Debuff (-X% Attack Rating: 25.06-40% [2-4 Star] / 25.03-45% [5-7 Star]). 75%: Inflicts indefinite Petrify Debuff of X% Potency (27.86-70% [2-4 Star] / 27.08-75% [5-7 Star]).",
+    "summary": "The Green Door - Passive: Gains benefits above Gamma Radiation thresholds: 25%: Basic Attacks have chance to inflict 0.75s Stun Debuff (2.02-4% [2-4 Star] / 2.02-5% [5-7 Star]). 50%: When Opponent is Stun Immune or Stun expires, inflicts 4s Weakness Debuff (reduced Attack Rating: 25.06-40% [2-4 Star] / 25.03-45% [5-7 Star]). 75%: Inflicts indefinite Petrify Debuff of Potency (27.86-70% [2-4 Star] / 27.08-75% [5-7 Star]).",
     "needed": "Nice to Have",
     "sigLevel": "Adds threshold bonuses as Gamma Radiation builds."
   },

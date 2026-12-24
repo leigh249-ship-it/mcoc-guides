@@ -12,8 +12,8 @@
     "Against Tech Champions: immune to Power Burn and Power Drain (Klyntar Buff)"
   ],
   "utility": [
-    "Constituent Lash: Each of the 3 strikes has a 55% chance to steal a Buff, Nullifying it, triggering a Genetic Memory Buff, and healing Venom for X Health (2★ 103.12 / 3★ 274.04 / 4★ 687.2 / 5★ 1377.88 / 6★ 2351.08 / 7★ 5971.76).",
-    "Constituent Carnage: Converts all Genetic Memory Buffs into Fury Buffs, each increasing Attack by X (2★ 40.26 / 3★ 106.7 / 4★ 267.52 / 5★ 536.14 / 6★ 914.76 / 7★ 2322.98) for 12 seconds.",
+    "Constituent Lash: Each of the 3 strikes has a 55% chance to steal a Buff, Nullifying it, triggering a Genetic Memory Buff, and healing Venom for Health (2★ 103.12 / 3★ 274.04 / 4★ 687.2 / 5★ 1377.88 / 6★ 2351.08 / 7★ 5971.76).",
+    "Constituent Carnage: Converts all Genetic Memory Buffs into Fury Buffs, each increasing Attack by the amount shown (2★ 40.26 / 3★ 106.7 / 4★ 267.52 / 5★ 536.14 / 6★ 914.76 / 7★ 2322.98) for 12 seconds.",
     "Hide-And-Seek: Grants +5% damage during this attack for each Buff on Venom."
   ],
   "awakening": {

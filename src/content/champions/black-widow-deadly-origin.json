@@ -15,7 +15,7 @@
   ],
   "utility": [
     "Special 1 (Flight of the Arachnid): Final hit inflicts 13s Shock Debuff (tiers: 183 / 485 / 1216 / 2437 / 4158 / 10559); ends with 6s Passive Evade (100% chance vs Basic Attacks, removed after triggering).",
-    "Spider Bite Combination: Inflicts an Instant Shock (X Energy Damage (2★ 347.7 / 3★ 921.5 / 4★ 2310.4 / 5★ 4630.3 / 6★ 7900.2 / 7★ 20062.1)) when striking Shocked Opponents; if Widow's Insight is active, all hits reduce Defensive Ability Accuracy by 70%.",
+    "Spider Bite Combination: Inflicts an Instant Shock (Energy Damage (2★ 347.7 / 3★ 921.5 / 4★ 2310.4 / 5★ 4630.3 / 6★ 7900.2 / 7★ 20062.1)) when striking Shocked Opponents; if Widow's Insight is active, all hits reduce Defensive Ability Accuracy by 70%.",
     "Special 3 (Dance of the Elusive Black Widow): Inflicts 16s Sabotage Debuff (-20% Defensive Ability Accuracy; tiers: 3.66 / 9.7 / 48.74 / 83.16 / 211.18 Direct Damage on failed defensive abilities); grants 1 Passive Cruelty (30s; partial tiers: 430.12 / 460.84 / 563.25) per 5 Widow's Insight gained since last SP3 and resets Widow's Insight to 0."
   ],
   "awakening": {

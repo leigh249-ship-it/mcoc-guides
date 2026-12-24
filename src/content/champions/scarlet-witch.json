@@ -11,11 +11,11 @@
   "immunities": [],
   "utility": [
     "Crushing Blow: First successful hit creates 1 Instability.",
-    "Chaos Bombardment: Each hit inflicts a random 10s Debuff (Poison with -30% Regen, Coldsnap, or Incinerate removing Perfect Block & -50% Block Proficiency) dealing X (2★ 320 / 3★ 848 / 4★ 2124.8 / 5★ 4259.2 / 6★ 7267.2 / 7★ 18459.2) Damage; duration +20% per Buff on either Champion (max +100%).",
-    "Collective Destruction: Nullifies up to 5 Opponent Buffs (+X Attack (2★ 60 / 3★ 159 / 4★ 398.4 / 5★ 798.6 / 6★ 1362.6 / 7★ 3461.1) per Buff Nullified); removes all Instabilities, each inflicting a 10s Passive Degeneration dealing X Direct Damage (2★ 550 / 3★ 1457.5 / 4★ 3652 / 5★ 7320.5 / 6★ 12490.5 / 7★ 31726.75)."
+    "Chaos Bombardment: Each hit inflicts a random 10s Debuff (Poison with -30% Regen, Coldsnap, or Incinerate removing Perfect Block & -50% Block Proficiency) dealing the amount shown (2★ 320 / 3★ 848 / 4★ 2124.8 / 5★ 4259.2 / 6★ 7267.2 / 7★ 18459.2) Damage; duration +20% per Buff on either Champion (max +100%).",
+    "Collective Destruction: Nullifies up to 5 Opponent Buffs (extra Attack (2★ 60 / 3★ 159 / 4★ 398.4 / 5★ 798.6 / 6★ 1362.6 / 7★ 3461.1) per Buff Nullified); removes all Instabilities, each inflicting a 10s Passive Degeneration dealing Direct Damage (2★ 550 / 3★ 1457.5 / 4★ 3652 / 5★ 7320.5 / 6★ 12490.5 / 7★ 31726.75)."
   ],
   "awakening": {
-    "summary": "Organized Chaos (On Chaos Surge Activation): 20% chance per Instability to inflict a 3s Petrify (40–100%; 30–80% on 2–4★) or Armor Break (-X Armor (2★ 424.87-1133.19 / 3★ 462.36-1233.17 / 4★ 499.85-1333.16 / 5★ 524.98-1400 / 6★ 562.48-1500 / 7★ 687.48-1833.33)) vs Cosmic/Mystic/Tech Opponents, and 20% chance per Instability to inflict a 3s Power Sting (X Direct Damage (2★ 120-240 / 3★ 318.01-635.99 / 4★ 796.83-1593.57 / 5★ 1597.19-3194.4 / 6★ 2725.18-5450.4 / 7★ 6922.14-13844.4)) or Heal Block vs Cosmic/Mutant/Skill Opponents.",
+    "summary": "Organized Chaos (On Chaos Surge Activation): 20% chance per Instability to inflict a 3s Petrify (40–100%; 30–80% on 2–4★) or Armor Break (reduced Armor (2★ 424.87-1133.19 / 3★ 462.36-1233.17 / 4★ 499.85-1333.16 / 5★ 524.98-1400 / 6★ 562.48-1500 / 7★ 687.48-1833.33)) vs Cosmic/Mystic/Tech Opponents, and 20% chance per Instability to inflict a 3s Power Sting (Direct Damage (2★ 120-240 / 3★ 318.01-635.99 / 4★ 796.83-1593.57 / 5★ 1597.19-3194.4 / 6★ 2725.18-5450.4 / 7★ 6922.14-13844.4)) or Heal Block vs Cosmic/Mutant/Skill Opponents.",
     "needed": "Nice to Have",
     "sigLevel": "Adds Petrify or Armor Break and more on Chaos Surge."
   },

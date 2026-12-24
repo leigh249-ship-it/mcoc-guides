@@ -18,7 +18,7 @@ const hasNotes = data.rewards.some((r: any) => r.notes);
 <BaseLayout title={`${data.title} · ${data.subtitle}`} description={`${data.title} guide: fight-by-fight team picks, Suicides verdicts, all exploration paths and defender counters.`} maxWidth="max-w-4xl">
   <div class="space-y-10">
     <header class="border-b border-zinc-800 pb-6 space-y-2">
-      <p class="text-xs uppercase tracking-wider text-purple-400 font-semibold"><a href="/special-quests" class="hover:underline">Special Quests</a> · <a href={`/special-quests/section/${data.slug}`} class="hover:underline">{data.title}</a></p>
+      <p class="text-xs uppercase tracking-wider text-purple-400 font-semibold"><a href="/special-quests" class="hover:underline">Special Quests</a> · {data.title}</p>
       <h1 class="text-3xl font-bold">{data.title} <span class="text-zinc-400 font-normal">· {data.subtitle}</span></h1>
       <p class="text-sm text-zinc-400">{data.stats.join(' · ')}</p>
       <p class="text-sm text-zinc-400">Unlocks at: {data.unlock}</p>

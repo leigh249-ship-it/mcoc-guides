@@ -21,10 +21,10 @@
     "Charging a Heavy: Unstoppable for 1s.",
     "Special 1 (Armed and Dangerous): On activation and each contact hit (2 hits), 100% chance to place 15s Toxic Pustule Buff on opponent (total 3 Pustules).",
     "Special 2 (Toxic Burst): On activation places 15s Toxic Pustule Buff; 100% chance to Nullify up to 2 Buffs per hit (3 hits = up to 6 Nullifies; Nullified Pustules burst into Poison and Armor Break).",
-    "Special 3 (Evil's Bane): 100% chance for 30s Fury Buff (+X Attack based on Agitation: 132.8 - 7665.6), 20s Poison Debuff (244.85 - 14133.45 damage, -30% Regen), and places 2 Toxic Pustule Buffs for 15s (plus 1 on activation)."
+    "Special 3 (Evil's Bane): 100% chance for 30s Fury Buff (extra Attack based on Agitation: 132.8 - 7665.6), 20s Poison Debuff (244.85 - 14133.45 damage, -30% Regen), and places 2 Toxic Pustule Buffs for 15s (plus 1 on activation)."
   ],
   "awakening": {
-    "summary": "Strength of the Swamp - Special Attacks: At >=50% Health, 100% chance for 10s Fury Buff (+X Attack: 20.76-41.5 to 1197.91-2874.6). Below 50% Health, 100% chance for 10s Regeneration Buff (72.46-115.92 to 4294.17-7728.93 Health).",
+    "summary": "Strength of the Swamp - Special Attacks: At >=50% Health, 100% chance for 10s Fury Buff (extra Attack: 20.76-41.5 to 1197.91-2874.6). Below 50% Health, 100% chance for 10s Regeneration Buff (72.46-115.92 to 4294.17-7728.93 Health).",
     "needed": "Nice to Have",
     "sigLevel": "Adds Fury above half Health and Regeneration below it."
   },

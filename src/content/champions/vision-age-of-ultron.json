@@ -21,7 +21,7 @@
     "Special 3 (Physical Disruption): Power Burns up to 48% of target's Max Power for proportional Direct Damage; inflicts 7s Heal Block if reduced to 0 Power."
   ],
   "awakening": {
-    "summary": "Power Steal (Passive) - Special Attacks have 100% chance to steal X% of opponent's Power (12-27.99% / 15.33-37.87%).",
+    "summary": "Power Steal (Passive) - Special Attacks have 100% chance to steal the percentage shown of opponent's Power (12-27.99% / 15.33-37.87%).",
     "needed": "Required",
     "sigLevel": "Power Steal on Specials is the core of his Power control."
   },

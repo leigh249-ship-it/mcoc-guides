@@ -17,11 +17,11 @@
     "Breaking loose: a 35.28 to 800.31 (2★ to 6★) Attack Fury and a Cruelty of 89.47 to 118.42 (2★ to 6★) Critical Damage Rating per charge for 10s.",
     "Always Active: immune to Bleed and shrugs Debuffs 55% faster.",
     "Special 1 (I am Groot): Pierces 85% of target's Armor.",
-    "Special 2 (I AM GROOT!): Unblockable. Advanced cellular regeneration recovers up to X Health (370.58 / 984.62 / 2469.04 / 4950.54 / 8447.18) over 6s based on lost health.",
-    "Special 3 (WE ARE GROOT!): 100% chance to inflict a Bleed Debuff dealing X Direct Damage (159.6 / 422.75 / 1058.3 / 2122.3 / 3620.45) over 3s."
+    "Special 2 (I AM GROOT!): Unblockable. Advanced cellular regeneration recovers up to the shown Health (370.58 / 984.62 / 2469.04 / 4950.54 / 8447.18) over 6s based on lost health.",
+    "Special 3 (WE ARE GROOT!): 100% chance to inflict a Bleed Debuff dealing Direct Damage (159.6 / 422.75 / 1058.3 / 2122.3 / 3620.45) over 3s."
   ],
   "awakening": {
-    "summary": "Gentle Giant - Passive: Begins fight with 2 Pacifism charges. Each Fury stack gained from throwing off gentle nature has X% chance (20-65.03% [2-4 Star] / 20-69.98% [5-6 Star]) to activate Resist Physical (+210.11 / 228.65 / 247.19 / 259.55 / 278.09 Physical Resistance each).",
+    "summary": "Gentle Giant - Passive: Begins fight with 2 Pacifism charges. Each Fury stack gained from throwing off gentle nature has chance (20-65.03% [2-4 Star] / 20-69.98% [5-6 Star]) to activate Resist Physical (+210.11 / 228.65 / 247.19 / 259.55 / 278.09 Physical Resistance each).",
     "needed": "Nice to Have",
     "sigLevel": "Starts with Pacifism charges and adds Physical Resistance."
   },

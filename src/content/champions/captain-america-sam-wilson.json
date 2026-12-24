@@ -18,12 +18,12 @@
     "He lands Ruptures instead of Critical Hits; 20 Sapped Charges drain 50% of the Opponent's max Power.",
     "Recon Scan: dodge back and hold Block 1.2s for Lock-On: 728.57 to 1178.57 (2★ to 7★) Critical Rating, no Misses, and Cowardice on the Opponent.",
     "Heavy or Intercept: a 728.57 to 1178.57 (2★ to 7★) Bulwark, during which hits on his Block lose their Ability Accuracy.",
-    "Special 1 (Fly by Attack): Final hit inflicts X Physical Vulnerability Debuff (425 / 462.5 / 500 / 525 / 562.5 / 687.5) for 30s (paused while Locked-On, max 8). Lock-On: Inflicts 1 Sapped Charge.",
-    "Special 2 (Airstrike): On activation, gains up to +X Attack Rating (259.5 to 14959.5) based on current Armor Rating (all but one personal Armor Up consumed at end). Each hit inflicts Rupture Debuff dealing X Physical Damage (34.6 to 1994.6) over 10s. Lock-On: Each hit inflicts extra instant Rupture Passive.",
-    "Special 3 (Master of the Sky): Gains Precision Buff (+X Critical Rating: 6800 to 11000) for 8s (pauses 0.5s on Hit; can crit through blocks). Consumes all but one Armor Up (each grants 10% chance for extra Sapped Charge on Rupture; Sapped Power Drain restores consumed Armor Ups). Lock-On: Inflicts 10s Special Lock Debuff."
+    "Special 1 (Fly by Attack): Final hit inflicts Physical Vulnerability Debuff (425 / 462.5 / 500 / 525 / 562.5 / 687.5) for 30s (paused while Locked-On, max 8). Lock-On: Inflicts 1 Sapped Charge.",
+    "Special 2 (Airstrike): On activation, gains up to this much extra Attack Rating (259.5 to 14959.5) based on current Armor Rating (all but one personal Armor Up consumed at end). Each hit inflicts Rupture Debuff dealing Physical Damage (34.6 to 1994.6) over 10s. Lock-On: Each hit inflicts extra instant Rupture Passive.",
+    "Special 3 (Master of the Sky): Gains Precision Buff (extra Critical Rating: 6800 to 11000) for 8s (pauses 0.5s on Hit; can crit through blocks). Consumes all but one Armor Up (each grants 10% chance for extra Sapped Charge on Rupture; Sapped Power Drain restores consumed Armor Ups). Lock-On: Inflicts 10s Special Lock Debuff."
   ],
   "awakening": {
-    "summary": "Vibranium Enhanced Exo-8 Falcon - Passive: Redwing Lock-On lasts 2s longer, Attack Rating increased by X (8.65 - 58.82 to 584.19 - 3989.23), and SP2 inflicts Ruptures through blocks. Well-Timed Blocks inflict Sapped Charge; when opponent Miss fails or ability fails due to low Ability Accuracy, inflicts instant Rupture dealing X Physical Damage (8.65 - 43.25 to 559.75 - 2991.86).",
+    "summary": "Vibranium Enhanced Exo-8 Falcon - Passive: Redwing Lock-On lasts 2s longer, Attack Rating increased by the amount shown (8.65 - 58.82 to 584.19 - 3989.23), and SP2 inflicts Ruptures through blocks. Well-Timed Blocks inflict Sapped Charge; when opponent Miss fails or ability fails due to low Ability Accuracy, inflicts instant Rupture dealing Physical Damage (8.65 - 43.25 to 559.75 - 2991.86).",
     "needed": "Nice to Have",
     "sigLevel": "Longer Lock-On, more Attack Rating, Ruptures through Block on SP2 and more Sapped Charges."
   },

@@ -13,7 +13,7 @@
     "Resists Incinerate: takes no Energy Damage from it and generates 12% of a Bar of Power per second instead"
   ],
   "utility": [
-    "Soul Imprisonment: Consumes 1 Persistent Soul Charge to imprison Opponent's Soul (-100% chance to activate Buffs for 15s); Incinerates Opponent for X Energy Damage (2★ 103.8 / 3★ 274.8 / 4★ 688.8 / 5★ 1380.6 / 6★ 2356.2) over 4s, removing Perfect Block Chance and reducing Block Proficiency by 50%.",
+    "Soul Imprisonment: Consumes 1 Persistent Soul Charge to imprison Opponent's Soul (-100% chance to activate Buffs for 15s); Incinerates Opponent for Energy Damage (2★ 103.8 / 3★ 274.8 / 4★ 688.8 / 5★ 1380.6 / 6★ 2356.2) over 4s, removing Perfect Block Chance and reducing Block Proficiency by 50%.",
     "Aura of Incineration: Activates an Aura of Incineration around himself for 8 seconds.",
     "Alternate Reality: Once per fight, instantly drains up to 2 Power Bars from Opponent; if maximum is drained, activates Aura of Incineration for the rest of the fight."
   ],

@@ -19,7 +19,7 @@
     "Special 3 (Fiery Thunderous Warhead): Inflicts 1 Stun, Incinerate Vulnerability (24s), and 3 Incinerates, all at +50% duration."
   ],
   "awakening": {
-    "summary": "Offensive Predetermination (Always Active) - As Attacker, Evade Counter-Attack inflicts X Incinerates (40-100% scaling shown); personal Incinerates paused during Specials; Striker Hits and Counter-Attacks pause Incinerate and Incinerate Vulnerability like Light Attacks.",
+    "summary": "Offensive Predetermination (Always Active) - As Attacker, Evade Counter-Attack inflicts Incinerates (40-100% scaling shown); personal Incinerates paused during Specials; Striker Hits and Counter-Attacks pause Incinerate and Incinerate Vulnerability like Light Attacks.",
     "needed": "Nice to Have",
     "sigLevel": "Adds Incinerates on her Evade counter."
   },

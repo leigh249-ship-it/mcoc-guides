@@ -3,3 +3,35 @@
 # /epilogue  /#epilogue  302
 # /everest   /#everest   302
 # /carina    /#carina    302
+
+# Each Special Quest section had one guide, so the section pages now go straight to it.
+/special-quests/section/realm-of-legends /special-quests/realm-of-legends/ 301
+/special-quests/section/realm-of-legends/ /special-quests/realm-of-legends/ 301
+/special-quests/section/road-to-the-labyrinth /special-quests/road-to-the-labyrinth/ 301
+/special-quests/section/road-to-the-labyrinth/ /special-quests/road-to-the-labyrinth/ 301
+/special-quests/section/labyrinth-of-legends /special-quests/labyrinth-of-legends/ 301
+/special-quests/section/labyrinth-of-legends/ /special-quests/labyrinth-of-legends/ 301
+/special-quests/section/abyss-of-legends /special-quests/abyss-of-legends/ 301
+/special-quests/section/abyss-of-legends/ /special-quests/abyss-of-legends/ 301
+/special-quests/section/grandmasters-gauntlet /special-quests/guide/grandmasters-gauntlet/ 301
+/special-quests/section/grandmasters-gauntlet/ /special-quests/guide/grandmasters-gauntlet/ 301
+/special-quests/section/eternity-of-pain /special-quests/guide/eternity-of-pain/ 301
+/special-quests/section/eternity-of-pain/ /special-quests/guide/eternity-of-pain/ 301
+/special-quests/section/shooting-stars /special-quests/guide/shooting-stars/ 301
+/special-quests/section/shooting-stars/ /special-quests/guide/shooting-stars/ 301
+/special-quests/section/paragon-gauntlet /special-quests/guide/paragon-gauntlet/ 301
+/special-quests/section/paragon-gauntlet/ /special-quests/guide/paragon-gauntlet/ 301
+/special-quests/section/necropolis /special-quests/guide/necropolis/ 301
+/special-quests/section/necropolis/ /special-quests/guide/necropolis/ 301
+/special-quests/section/crucible /special-quests/guide/crucible/ 301
+/special-quests/section/crucible/ /special-quests/guide/crucible/ 301
+/special-quests/section/deathless-mausoleum /special-quests/guide/deathless-mausoleum/ 301
+/special-quests/section/deathless-mausoleum/ /special-quests/guide/deathless-mausoleum/ 301
+/special-quests/section/epoch-of-pain /special-quests/guide/epoch-of-pain/ 301
+/special-quests/section/epoch-of-pain/ /special-quests/guide/epoch-of-pain/ 301
+/special-quests/section/valiant-gauntlet /special-quests/guide/valiant-gauntlet/ 301
+/special-quests/section/valiant-gauntlet/ /special-quests/guide/valiant-gauntlet/ 301
+/special-quests/section/wheel-of-fate /special-quests/guide/wheel-of-fate/ 301
+/special-quests/section/wheel-of-fate/ /special-quests/guide/wheel-of-fate/ 301
+/special-quests/section/revenge-of-legends /special-quests/guide/revenge-of-legends/ 301
+/special-quests/section/revenge-of-legends/ /special-quests/guide/revenge-of-legends/ 301

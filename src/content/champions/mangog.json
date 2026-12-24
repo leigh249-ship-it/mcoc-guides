@@ -19,7 +19,7 @@
     "Enraged: Unstoppable, takes half damage, Specials 1 and 2 are Unblockable.",
     "Heavy Attack: up to 980 to 56705 (2★ to 7★) Energy Damage by charge time; spends 2 Hatred to Armor Break when not Enraged.",
     "Special 1 (Flurry of Hate): On activation +2 Hatred (bypasses cooldown). 2nd and final hits inflict 14s Stagger Debuff. If Enraged, gains 15s Energy Protection Buff (Shock, Incinerate, Coldsnap, Frostbite immunity; paused while Enraged).",
-    "Special 2 (Energy Cannon): Each hit deals burst of X Energy Damage (88.2 - 5103.45). First hit Steals opponent's Power above nearest Full Bar (all Power if <1 Bar) and Mangog gains 100% of Power stolen. If Enraged, final hit inflicts 3s Stun (removed if struck).",
+    "Special 2 (Energy Cannon): Each hit deals burst of Energy Damage (88.2 - 5103.45). First hit Steals opponent's Power above nearest Full Bar (all Power if <1 Bar) and Mangog gains 100% of Power stolen. If Enraged, final hit inflicts 3s Stun (removed if struck).",
     "Special 3 (Unstoppable Rage And Malice): Nullifies up to 10 Buffs; gains 5s Regeneration Buff (+66.18 - 3831.43 Base Health, +extra per Buff Nullified). If Enraged, inflicts 2s Stun Debuff."
   ],
   "awakening": {

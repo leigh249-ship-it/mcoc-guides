@@ -14,11 +14,11 @@
     "All Attacks: 11% chance for a 6.5s Fury of 77.85 to 1767.15 (2★ to 6★) Attack.",
     "Element Gun (random, Specials 2 and 3): Fire Armor Break (1086.89 to 1438.52 (2★ to 6★)), Air Shock (330.43 to 7500.57 (2★ to 6★) Energy Damage), Water drains up to 50% Power, Earth Heal Block.",
     "Special 1 (Rocket Kick): Deals 20% bonus damage when striking a charging enemy.",
-    "Special 2 (Element Gun): Element Gun selects one element at random: Fire (Armor Break reducing Armor by X [1086.89 - 1438.52] for 8s), Air (Shock dealing X Energy Damage [330.43 - 7500.57] over 6s), Water (Power Drain up to 50% max Power), or Earth (Heal Block for 11s).",
+    "Special 2 (Element Gun): Element Gun selects one element at random: Fire (Armor Break reducing Armor by the amount shown [1086.89 - 1438.52] for 8s), Air (Shock dealing Energy Damage [330.43 - 7500.57] over 6s), Water (Power Drain up to 50% max Power), or Earth (Heal Block for 11s).",
     "Special 3 (Heroic Blast): Element Gun selects one element at random (Fire Armor Break, Air Shock, Water 50% Power Drain, or Earth 11s Heal Block)."
   ],
   "awakening": {
-    "summary": "Tactician - All Attacks: Increases Attack by X (3.46 - 8.71 / 9.16 - 23.05 / 22.96 - 57.78 / 57.53 - 137.31 / 98.18 - 234.34) for each hit of Combo Meter (max 400 hits). Gains X Block Proficiency (34.69 - 71.24 / 37.76 - 77.52 / 40.82 - 83.81 / 53.85 - 109.49 / 57.69 - 117.31) per hit of opponent's Combo Meter.",
+    "summary": "Tactician - All Attacks: Increases Attack by the amount shown (3.46 - 8.71 / 9.16 - 23.05 / 22.96 - 57.78 / 57.53 - 137.31 / 98.18 - 234.34) for each hit of Combo Meter (max 400 hits). Gains Block Proficiency (34.69 - 71.24 / 37.76 - 77.52 / 40.82 - 83.81 / 53.85 - 109.49 / 57.69 - 117.31) per hit of opponent's Combo Meter.",
     "needed": "Nice to Have",
     "sigLevel": "Adds Attack and Block Proficiency per combo hit."
   },

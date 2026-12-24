@@ -14,12 +14,12 @@
   ],
   "utility": [
     "Cannot land natural Critical Hits, instead inflicting an instant Shock dealing Energy Damage scaling with Critical Damage Rating; can trigger Parry against non-contact attacks; inflicts a Shock Debuff if all his Abilities stay below 100% for 3+ seconds.",
-    "Starts with an indefinite +X Armor (2★ 1700 / 3★ 1850 / 4★ 2000 / 5★ 2100 / 6★ 2250 / 7★ 2750) Up Buff (returns after 14 seconds if removed); while he has Armor Up, Well-Timed Blocks against Special Attacks grant 100% Perfect Block Chance over 0.5 seconds and 10% of a bar of Power per Perfect Block.",
+    "Starts with an indefinite extra Armor (2★ 1700 / 3★ 1850 / 4★ 2000 / 5★ 2100 / 6★ 2250 / 7★ 2750) Up Buff (returns after 14 seconds if removed); while he has Armor Up, Well-Timed Blocks against Special Attacks grant 100% Perfect Block Chance over 0.5 seconds and 10% of a bar of Power per Perfect Block.",
     "Gains 1 Force Field Charge every 12 seconds (up to 3 indefinite; extra charges last 22 seconds); with Armor Up, gains +15% chance per Charge (+15% vs Mutants, max 75%) to Auto-Block all hits of an opponent's Special Attack as a Well-Timed Block, and consumes 1 Charge to block Unblockable Mutant Specials.",
-    "Fourth Light Attack consumes 2 Force Field Charges to Power Drain 20% of the opponent's current Power; first hit of Heavy Attack consumes 1 Charge for a 15-second +X Armor (2★ 1700 / 3★ 1850 / 4★ 2000 / 5★ 2100 / 6★ 2250 / 7★ 2750) Up Buff.",
+    "Fourth Light Attack consumes 2 Force Field Charges to Power Drain 20% of the opponent's current Power; first hit of Heavy Attack consumes 1 Charge for a 15-second extra Armor (2★ 1700 / 3★ 1850 / 4★ 2000 / 5★ 2100 / 6★ 2250 / 7★ 2750) Up Buff.",
     "Special 1 (Supersonic Charge) grants 3 Force Field Charges after activation and inflicts a 6-second Taunt Debuff on the last hit.",
-    "Special 2 (Electromagnetic Beam) cannot be Evaded by Mutants, consumes all Force Field Charges for +X Attack (2★ 216.25 / 3★ 572.5 / 4★ 1435 / 5★ 2876.25 / 6★ 4908.75 / 7★ 12466.25) per Charge, and at 3+ Charges consumes 1 Armor Up Buff to inflict a 3-second Shock Debuff dealing X Energy Damage (2★ 432.5 / 3★ 1145 / 4★ 2870 / 5★ 5752.5 / 6★ 9817.5 / 7★ 24932.5).",
-    "Special 3 (Striking Oil) grants 6 indefinite Force Field Charges on activation and inflicts a 20-second Shock Debuff dealing X Energy Damage (2★ 259.5 / 3★ 687 / 4★ 1722 / 5★ 3451.5 / 6★ 5890.5 / 7★ 14959.5)."
+    "Special 2 (Electromagnetic Beam) cannot be Evaded by Mutants, consumes all Force Field Charges for extra Attack (2★ 216.25 / 3★ 572.5 / 4★ 1435 / 5★ 2876.25 / 6★ 4908.75 / 7★ 12466.25) per Charge, and at 3+ Charges consumes 1 Armor Up Buff to inflict a 3-second Shock Debuff dealing Energy Damage (2★ 432.5 / 3★ 1145 / 4★ 2870 / 5★ 5752.5 / 6★ 9817.5 / 7★ 24932.5).",
+    "Special 3 (Striking Oil) grants 6 indefinite Force Field Charges on activation and inflicts a 20-second Shock Debuff dealing Energy Damage (2★ 259.5 / 3★ 687 / 4★ 1722 / 5★ 3451.5 / 6★ 5890.5 / 7★ 14959.5)."
   ],
   "awakening": {
     "summary": "Weapon Alpha passively grants Block Proficiency, Energy Resistance, Bleed Resistance and Critical Damage Resistance while Guardian has an Armor Up effect.",

@@ -18,7 +18,7 @@
     "Special 3 (Drone Assault): 100% chance to inflict 12s Heal Block."
   ],
   "awakening": {
-    "summary": "Kang Armor (Passive): Stored Power fuels neuro-kinetic armor, granting up to +X Armor Rating (4★ 666.67-3716.25 / 5★ 903.35-6304.12 / 6★ 967.87-6754.41 / 7★ 1182.95-8255.39) based on stored Power.",
+    "summary": "Kang Armor (Passive): Stored Power fuels neuro-kinetic armor, granting up to this much extra Armor Rating (4★ 666.67-3716.25 / 5★ 903.35-6304.12 / 6★ 967.87-6754.41 / 7★ 1182.95-8255.39) based on stored Power.",
     "needed": "Nice to Have",
     "sigLevel": "Adds Armor Rating from stored Power."
   },

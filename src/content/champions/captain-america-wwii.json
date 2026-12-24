@@ -14,11 +14,11 @@
     "How to play: a simple, defensive Skill Champion who leans on Perfect Block and his Special Attack Bleed.",
     "Blocking: 30% chance of a Perfect Block that takes no damage.",
     "Special 1 (Shield Bash): 35% chance to inflict a 2.5 second Stun Debuff.",
-    "Special 2 (Shield Toss): 100% chance to inflict Bleed, dealing X Direct Damage (488.7 / 1377 / 3447.9 / 6517.8 / 11790.9) over 4 seconds.",
+    "Special 2 (Shield Toss): 100% chance to inflict Bleed, dealing Direct Damage (488.7 / 1377 / 3447.9 / 6517.8 / 11790.9) over 4 seconds.",
     "Special 3 (American Justice): 45% chance to Stun for 3 second(s)."
   ],
   "awakening": {
-    "summary": "Safeguard - Passive: The chance to Perfectly Block all damage increases by up to X% (10 - 51.36% [2-4 Star] / 16.01 - 60% [5-6 Star]) while opponents are under Buff effects.",
+    "summary": "Safeguard - Passive: The chance to Perfectly Block all damage increases by up to the percentage shown (10 - 51.36% [2-4 Star] / 16.01 - 60% [5-6 Star]) while opponents are under Buff effects.",
     "needed": "Nice to Have",
     "sigLevel": "Raises Perfect Block chance against Opponents with Buffs."
   },

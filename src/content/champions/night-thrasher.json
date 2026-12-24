@@ -7,7 +7,7 @@
     "#Size: M"
   ],
   "immunities": [
-    "Passive: Immune to Incinerate effects and +X Physical Resistance (566.67 / 616.67 / 666.67 / 700 / 750 / 916.67)"
+    "Passive: Immune to Incinerate effects and extra Physical Resistance (566.67 / 616.67 / 666.67 / 700 / 750 / 916.67)"
   ],
   "utility": [
     "How to play: put different Debuffs on the Opponent to raise his Critical Damage, and refresh them with knockdowns.",
@@ -15,12 +15,12 @@
     "Per unique Debuff: 89.47 to 144.74 (2★ to 7★) Critical Damage Rating.",
     "Skateboard hits (Medium, Heavy, Specials 1 and 2) have True Accuracy. Well-Timed Blocks and dodges give Power below 1 Bar.",
     "Knockdowns: refresh Gadget Debuffs and Purify one of his.",
-    "Special 1 (Vengeance on a Skateboard): Inflicts Shock dealing X Energy Damage (69.2 to 3989.2) for 15s; after Light Attack inflicts 15s Disorient (-50% DAA & Block Proficiency); after Medium Attack inflicts 15s Incinerate dealing X Energy Damage (69.2 to 3989.2).",
-    "Special 2 (Pavement to Pain): On activation, gains +X Precision Buff (566.67 / 616.67 / 666.67 / 700 / 750 / 916.67) for 18s (the same again per Unique Debuff on the opponent).",
+    "Special 1 (Vengeance on a Skateboard): Inflicts Shock dealing Energy Damage (69.2 to 3989.2) for 15s; after Light Attack inflicts 15s Disorient (-50% DAA & Block Proficiency); after Medium Attack inflicts 15s Incinerate dealing Energy Damage (69.2 to 3989.2).",
+    "Special 2 (Pavement to Pain): On activation, gains extra Precision Buff (566.67 / 616.67 / 666.67 / 700 / 750 / 916.67) for 18s (the same again per Unique Debuff on the opponent).",
     "Special 3 (Skateboard Warrior): Inflicts 45s Passive Debilitate (+75% Debuff duration) and refreshes all active Gadget Debuffs with extended duration."
   ],
   "awakening": {
-    "summary": "Board to Death - Passive: Final hit of Heavy Attack has 35% chance per active Gadget Debuff to inflict 10s Taunt; Skateboard Attacks vs Taunted opponent grant permanent Fury Buff (+X Attack: 17.3-34.61 / 45.8-91.64 / 114.8-229.7 / 230.1-460.19 / 392.7-785.38 / 997.3-1994.56; max 10, lost when Knocked Down). After Knockdown, 25-50% chance to Purify all Debuffs.",
+    "summary": "Board to Death - Passive: Final hit of Heavy Attack has 35% chance per active Gadget Debuff to inflict 10s Taunt; Skateboard Attacks vs Taunted opponent grant permanent Fury Buff (extra Attack: 17.3-34.61 / 45.8-91.64 / 114.8-229.7 / 230.1-460.19 / 392.7-785.38 / 997.3-1994.56; max 10, lost when Knocked Down). After Knockdown, 25-50% chance to Purify all Debuffs.",
     "needed": "Nice to Have",
     "sigLevel": "Adds Taunt from Heavies and permanent Fury from skateboard hits."
   },

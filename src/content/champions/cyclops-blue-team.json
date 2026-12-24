@@ -20,7 +20,7 @@
     "Special 3 (Gigawatt Blast): Attacker can only activate with 20+ personal Precisions once per fight, costing 100% less Power. On activation, gains 5% Power Efficiency Passive for 2s (plus Prowess Passives per Precision)."
   ],
   "awakening": {
-    "summary": "To Me, My X-Men - Always Active: Stores X% (50 - 80% [2-4 Star] / 50 - 90% [5-7 Star]) of damage taken from Bleeds and Physical Thorns as Adrenaline. Enters first fight with 1 Persistent Tactician Charge per other #X-Men Champion on team (+1 on win, max 10), each increasing personal Prowess potency by +X% flat (0.2 - 1.5% / 0.2 - 2%) and personal True Focus and Precision durations by +1s.",
+    "summary": "To Me, My X-Men - Always Active: Stores the percentage shown (50 - 80% [2-4 Star] / 50 - 90% [5-7 Star]) of damage taken from Bleeds and Physical Thorns as Adrenaline. Enters first fight with 1 Persistent Tactician Charge per other #X-Men Champion on team (+1 on win, max 10), each increasing personal Prowess potency by a flat (0.2 - 1.5% / 0.2 - 2%) and personal True Focus and Precision durations by +1s.",
     "needed": "Nice to Have",
     "sigLevel": "Stores Bleed and Thorns damage as Adrenaline and adds Prowess potency per #X-Men teammate."
   },

@@ -11,7 +11,7 @@
   ],
   "immunities": [
     "Reduces incoming Bleed Ability Accuracy by 75%",
-    "Gains stacking +X Physical Resistance Passives (43.59 to 57.69, max 20)",
+    "Gains stacking extra Physical Resistance Passives (43.59 to 57.69, max 20)",
     "Stun Immune while Unstoppable at 15+ Physical Resistance"
   ],
   "utility": [

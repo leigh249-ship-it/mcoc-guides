@@ -20,7 +20,7 @@
     "Special 3 (Rocket Punch): Charging to maximum power levels, Ms. Marvel releases concussive energy bursts from her hands."
   ],
   "awakening": {
-    "summary": "Energy Absorption - Passive: Attack is increased by up to X based on stored Power. In addition, blocking partially absorbs energy-based attacks, fueling Ms. Marvel's Power Meter. [Attack Rating by tier (2★–6★): 2★: 38 - 153.25 | 3★: 102.4 - 412.96 | 4★: 256.6 - 1034.81 | 5★: 678.24 - 3085.39 | 6★: 1157.12 - 5263.88]",
+    "summary": "Energy Absorption - Passive: Attack is increased by up to the amount shown based on stored Power. In addition, blocking partially absorbs energy-based attacks, fueling Ms. Marvel's Power Meter. [Attack Rating by tier (2★–6★): 2★: 38 - 153.25 | 3★: 102.4 - 412.96 | 4★: 256.6 - 1034.81 | 5★: 678.24 - 3085.39 | 6★: 1157.12 - 5263.88]",
     "needed": "Nice to Have",
     "sigLevel": "Adds Attack from stored Power and Power from Blocked Energy attacks."
   },

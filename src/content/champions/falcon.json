@@ -11,12 +11,12 @@
   ],
   "immunities": [],
   "utility": [
-    "Fading Barrage: 100% chance to inflict Bleed (X Direct Damage (2★ 202.65 / 3★ 537.6 / 4★ 1347.15 / 5★ 2699.55 / 6★ 4606.35 / 7★ 11035.5) over 3.5s); Zeroed In (while Locked On): 100% chance to inflict an additional Bleed.",
-    "Raptor Strike: Reduces Opponent's Physical Resistance by 100% during this attack; Zeroed In: +X Critical Damage Rating (2★ 661.11 / 3★ 719.44 / 4★ 777.78 / 5★ 816.67 / 6★ 875 / 7★ 1069.44) and second hit is a Guaranteed Critical Hit.",
-    "Tango Down: 100% chance to inflict Incinerate (X Energy Damage (2★ 308.8 / 3★ 819.2 / 4★ 2052.8 / 5★ 4113.6 / 6★ 7019.2 / 7★ 16816) over 10s, removes Perfect Block & -50% Block Proficiency); Zeroed In: 100% chance to inflict a 25s Fragility Debuff (+X (2★ 728.57 / 3★ 792.86 / 4★ 857.14 / 5★ 900 / 6★ 964.29 / 7★ 1178.57) Crit Damage Rating & -50% Opponent Block Proficiency)."
+    "Fading Barrage: 100% chance to inflict Bleed (Direct Damage (2★ 202.65 / 3★ 537.6 / 4★ 1347.15 / 5★ 2699.55 / 6★ 4606.35 / 7★ 11035.5) over 3.5s); Zeroed In (while Locked On): 100% chance to inflict an additional Bleed.",
+    "Raptor Strike: Reduces Opponent's Physical Resistance by 100% during this attack; Zeroed In: extra Critical Damage Rating (2★ 661.11 / 3★ 719.44 / 4★ 777.78 / 5★ 816.67 / 6★ 875 / 7★ 1069.44) and second hit is a Guaranteed Critical Hit.",
+    "Tango Down: 100% chance to inflict Incinerate (Energy Damage (2★ 308.8 / 3★ 819.2 / 4★ 2052.8 / 5★ 4113.6 / 6★ 7019.2 / 7★ 16816) over 10s, removes Perfect Block & -50% Block Proficiency); Zeroed In: 100% chance to inflict a 25s Fragility Debuff (the amount shown (2★ 728.57 / 3★ 792.86 / 4★ 857.14 / 5★ 900 / 6★ 964.29 / 7★ 1178.57) Crit Damage Rating & -50% Opponent Block Proficiency)."
   ],
   "awakening": {
-    "summary": "Exo-8 (Recon Scan): Redwing's Lock On lasts +2 seconds longer and provides an additional +X Critical Rating (2★ 300-1878.66 / 3★ 326.47-2044.42 / 4★ 352.94-2210.19 / 5★ 558.23-1861.69 / 6★ 598.1-1994.67 / 7★ 731.01-2437.93).",
+    "summary": "Exo-8 (Recon Scan): Redwing's Lock On lasts +2 seconds longer and provides an additional extra Critical Rating (2★ 300-1878.66 / 3★ 326.47-2044.42 / 4★ 352.94-2210.19 / 5★ 558.23-1861.69 / 6★ 598.1-1994.67 / 7★ 731.01-2437.93).",
     "needed": "Nice to Have",
     "sigLevel": "Longer Lock On with more Critical Rating."
   },

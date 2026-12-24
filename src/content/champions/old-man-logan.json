@@ -12,7 +12,7 @@
   "immunities": [
     "Always Active: Ability Accuracy cannot be decreased or increased",
     "While Regeneration Buff is active, incoming Bleed effects gain +50% duration and suffer -95% potency",
-    "While not fighting Tech Champions: +X base Critical Resistance (425 / 462.5 / 500 / 525 / 562.5)"
+    "While not fighting Tech Champions: extra base Critical Resistance (425 / 462.5 / 500 / 525 / 562.5)"
   ],
   "utility": [
     "How to play: lean on his frequent Regeneration and use self-Bleeds as you see fit.",
@@ -21,11 +21,11 @@
     "Attacking and being struck: stacks harmless Passive Bleeds on himself (max 15).",
     "Opponent Purifying a Bleed: takes 123 to 2685 (2★ to 6★) Direct Damage per Bleed.",
     "Special 1 (X-Slash): Removes all Regeneration Buffs and Bleed effects from self, gaining 1 Fury Buff (+21.32 to 465.4 (2★ to 6★) Attack for 12s, max 15) per effect removed (Unblockable at 5+ Fury). 100% chance to inflict Armor Break Debuff, removing 1 Armor Up Buff and reducing Armor Rating by 566.67 to 750 (2★ to 6★) for 10 seconds.",
-    "Special 2 (Primal Rage): Removes all Regeneration Buffs and Bleed effects for Fury Buffs (Unblockable at 5+ Fury). 80% chance per strike to inflict Bleed Debuff dealing X Direct Damage (114.8 / 292.6 / 732.9 / 1468.6 / 2506) over 5s. Each Critical Hit also has 80% chance to inflict Critical Bleed for 5s dealing 114.8 to 2506 (2★ to 6★) damage multiplied by Critical Damage Multiplier.",
-    "Special 3 (Kill Frenzy): Removes all Regeneration Buffs and Bleed effects for Fury Buffs (Unblockable at 5+ Fury). 100% chance to inflict Deep Bleed Debuff for 35s dealing X Direct Damage (246 / 627 / 1570.5 / 3147 / 5370); +1 additional Deep Bleed if at 5+ Fury. While Deep Bleed active, attacks gain +X Critical Rating (566.67 / 616.67 / 666.67 / 700 / 750) and ignore Physical Resistance. 100% Armor Penetration (no effect vs Tech)."
+    "Special 2 (Primal Rage): Removes all Regeneration Buffs and Bleed effects for Fury Buffs (Unblockable at 5+ Fury). 80% chance per strike to inflict Bleed Debuff dealing Direct Damage (114.8 / 292.6 / 732.9 / 1468.6 / 2506) over 5s. Each Critical Hit also has 80% chance to inflict Critical Bleed for 5s dealing 114.8 to 2506 (2★ to 6★) damage multiplied by Critical Damage Multiplier.",
+    "Special 3 (Kill Frenzy): Removes all Regeneration Buffs and Bleed effects for Fury Buffs (Unblockable at 5+ Fury). 100% chance to inflict Deep Bleed Debuff for 35s dealing Direct Damage (246 / 627 / 1570.5 / 3147 / 5370); +1 additional Deep Bleed if at 5+ Fury. While Deep Bleed active, attacks gain extra Critical Rating (566.67 / 616.67 / 666.67 / 700 / 750) and ignore Physical Resistance. 100% Armor Penetration (no effect vs Tech)."
   ],
   "awakening": {
-    "summary": "Old Scars - Passive: Whenever Logan gains a 0 Damage Passive Bleed, X% chance (25 - 64.99% [2-4 Star] / 26 - 61.7% [5-6 Star]) to gain +400% duration. Logan's first Special Attack each fight gains +X Attack Rating (82 - 218.63 / 209 - 557.23 / 523.5 - 1395.75 / 1069.98 - 2098.01 / 1825.8 - 3580.01).",
+    "summary": "Old Scars - Passive: Whenever Logan gains a 0 Damage Passive Bleed, chance (25 - 64.99% [2-4 Star] / 26 - 61.7% [5-6 Star]) to gain +400% duration. Logan's first Special Attack each fight gains extra Attack Rating (82 - 218.63 / 209 - 557.23 / 523.5 - 1395.75 / 1069.98 - 2098.01 / 1825.8 - 3580.01).",
     "needed": "Nice to Have",
     "sigLevel": "Longer self Bleeds and a stronger first Special."
   },

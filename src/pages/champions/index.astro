@@ -165,7 +165,7 @@ const classColors: Record<string, string> = {
             )}
             {c.utility.length > 0 && (
               <div class="flex flex-wrap gap-1">
-                {c.utility.slice(0, 3).map((u) => (
+                {c.utility.slice(0, 3).map((u) => (u.length > 100 ? u.slice(0, 100).replace(/\s+\S*$/, '') + '…' : u)).map((u) => (
                   <span class="text-[11px] px-2 py-0.5 rounded bg-zinc-950 border border-zinc-800 text-zinc-300"><span class="line-clamp-2">{u}</span></span>
                 ))}
               </div>

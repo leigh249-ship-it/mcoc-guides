@@ -16,12 +16,12 @@
     "Illusion: gained each time a combo passes a multiple of 10; Blocking a Basic Attack spends it to Falter the attacker for 2.5s. Knockdown removes it.",
     "Neural Arrows (max 5): from enemy Misses. Each adds a Neuroshock (121.6 to 7428.48 (2★ to 7★) Energy Damage over 8s) to a Special. Skill Champions cannot heal through it.",
     "Prowess (max 5): from Faltering the Opponent and hitting while they are Faltered; Specials turn them Passive, much stronger with more Arrows.",
-    "Special 1 (Psyche): First hit inflicts 24s Slow Passive. Just before final hit, gains Unblockable Passive (1s per Neural Arrow). Final hit inflicts non-stacking X Energy Vulnerability Passive for 30s (1700 / 1850 / 2000 / 2100 / 2250 / 2750).",
+    "Special 1 (Psyche): First hit inflicts 24s Slow Passive. Just before final hit, gains Unblockable Passive (1s per Neural Arrow). Final hit inflicts non-stacking Energy Vulnerability Passive for 30s (1700 / 1850 / 2000 / 2100 / 2250 / 2750).",
     "Special 2 (Mirage): Each hit grants 5s 10% Impact Passive (triggers through Block). Activating with 5+ Neural Arrows inflicts 25s 70% Overload Passive.",
     "Special 3 (Dark Angel): Costs 6% less Power, plus 6% less per Neural Arrow. Afterward, gains 6 Prowess Buffs and raises personal Prowess Buff limit to 10 until end of next Special Attack."
   ],
   "awakening": {
-    "summary": "Barbed Arrows - Passive: If a Neuroshock or Stun Debuff is removed early, X% chance (20-100% [2-4 Star] / 23.33-100% [5-7 Star]) to inflict 8s Neuroshock Passive dealing X Energy Damage (121.6 / 321.92 / 855.68 / 1714.56 / 2924.8 / 7428.48), ignoring Ability Accuracy Reduction. At <=10% Opponent Health, inflicts indefinite Marked Passive (-100% Immortality, Indestructible, and Regeneration Ability Accuracy).",
+    "summary": "Barbed Arrows - Passive: If a Neuroshock or Stun Debuff is removed early, chance (20-100% [2-4 Star] / 23.33-100% [5-7 Star]) to inflict 8s Neuroshock Passive dealing Energy Damage (121.6 / 321.92 / 855.68 / 1714.56 / 2924.8 / 7428.48), ignoring Ability Accuracy Reduction. At <=10% Opponent Health, inflicts indefinite Marked Passive (-100% Immortality, Indestructible, and Regeneration Ability Accuracy).",
     "needed": "Nice to Have",
     "sigLevel": "Spreads Neuroshocks when they are removed early and Marks Opponents at low Health."
   },

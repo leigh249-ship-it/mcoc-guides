@@ -22,7 +22,7 @@
     "Special 3 (Unbreakable): In flesh form he is a man; in steel form he is a hero, increasing his damage based on his current Armor level. Damage increases by up to 130% based on Armor."
   ],
   "awakening": {
-    "summary": "Unstoppable - Special Attacks: Whenever Colossus starts the fight or launches a Special Attack, he calls upon the power of Cyttorak, becoming Unstoppable and shrugging off all enemy attacks for X seconds. [Duration (sec) by tier (2★–6★): 2★: 2 - 4 | 3★: 2 - 4 | 4★: 2 - 4 | 5★: 2.3 - 4.1 | 6★: 2.3 - 4.1]",
+    "summary": "Unstoppable - Special Attacks: Whenever Colossus starts the fight or launches a Special Attack, he calls upon the power of Cyttorak, becoming Unstoppable and shrugging off all enemy attacks for the time shown. [Duration (sec) by tier (2★–6★): 2★: 2 - 4 | 3★: 2 - 4 | 4★: 2 - 4 | 5★: 2.3 - 4.1 | 6★: 2.3 - 4.1]",
     "needed": "Nice to Have",
     "sigLevel": "Adds Unstoppable at fight start and on Specials."
   },

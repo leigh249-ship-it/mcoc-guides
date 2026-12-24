@@ -23,7 +23,7 @@
     "Special 3 (Eradication): function Heal Block(remove all Poison effects, 1.5 seconds per Poison removed) function Stun(40% chance, 3 seconds) Ultron believes that peace can only be achieved by eradicating humanity."
   ],
   "awakening": {
-    "summary": "Nano-Inhibitors - Passive: For each Armor Up effect active, Ultron releases more Nano-Inhibitors, reducing his opponent's Offensive Ability Accuracy by X% per stack. [Ability Accuracy % by tier (1★–6★): 1★: 5 - 25% | 2★: 5 - 25% | 3★: 5 - 25% | 4★: 8 - 28.04% | 5★: 8 - 28.04% | 6★: 8 - 28.04%]",
+    "summary": "Nano-Inhibitors - Passive: For each Armor Up effect active, Ultron releases more Nano-Inhibitors, reducing his opponent's Offensive Ability Accuracy by the percentage shown per stack. [Ability Accuracy % by tier (1★–6★): 1★: 5 - 25% | 2★: 5 - 25% | 3★: 5 - 25% | 4★: 8 - 28.04% | 5★: 8 - 28.04% | 6★: 8 - 28.04%]",
     "needed": "Nice to Have",
     "sigLevel": "Lowers the Opponent's Offensive Ability Accuracy per Armor Up."
   },

@@ -17,7 +17,7 @@
     "SMASH THAT DISLIKE BUTTON!: Completes current Prompt and triggers Anti-Life Field Degeneration for every million Followers (up to 5M)."
   ],
   "awakening": {
-    "summary": "Big Mojo Energy (Passive): Activating Anti-Life Field with 5M+ Followers grants a +X (2★ 176-264 / 3★ 467-700.5 / 4★ 1171-1756.51 / 5★ 2346-4692.29 / 6★ 4004-8008.5 / 7★ 10168-20337.26) Fury Buff for its duration; starts each Quest with 1M Persistent Subscribers (up to 5M, +1M on win if Followers > Subscribers, -1M on loss; Followers cannot fall below Subscribers).",
+    "summary": "Big Mojo Energy (Passive): Activating Anti-Life Field with 5M+ Followers grants the amount shown (2★ 176-264 / 3★ 467-700.5 / 4★ 1171-1756.51 / 5★ 2346-4692.29 / 6★ 4004-8008.5 / 7★ 10168-20337.26) Fury Buff for its duration; starts each Quest with 1M Persistent Subscribers (up to 5M, +1M on win if Followers > Subscribers, -1M on loss; Followers cannot fall below Subscribers).",
     "needed": "Nice to Have",
     "sigLevel": "Adds Fury with 5M+ Followers and Subscribers that carry through the quest."
   },

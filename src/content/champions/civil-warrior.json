@@ -23,7 +23,7 @@
     "Special 3 (Overload): Pauses Armor Up Buffs (20s) and Heal Block Debuffs (6s). Opponent is Passively Power Locked during attack. 100% chance to Power Drain 1 Bar of Power; if reduced to 0 Power, inflicts 14s Power Lock Debuff."
   ],
   "awakening": {
-    "summary": "Arc Shield - Always Active: Begins fight with 2 indefinite Armor Up Buffs. Blocking during opponent's Special Attack (including prior to SP3) inflicts Passive Weakness, reducing Attack Rating by X% (10 - 50% [2-4 Star] / 15 - 60% [5-7 Star]).",
+    "summary": "Arc Shield - Always Active: Begins fight with 2 indefinite Armor Up Buffs. Blocking during opponent's Special Attack (including prior to SP3) inflicts Passive Weakness, reducing Attack Rating by the percentage shown (10 - 50% [2-4 Star] / 15 - 60% [5-7 Star]).",
     "needed": "Nice to Have",
     "sigLevel": "Adds two starting Armor Ups and Weakness on Opponents whose Specials he Blocks."
   },

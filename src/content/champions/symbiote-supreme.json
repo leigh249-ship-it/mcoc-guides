@@ -11,7 +11,7 @@
   "immunities": [],
   "utility": [
     "Special 1 (Grasping Tendrils): 100% chance to Nullify 1 Buff (+50 Genetic Potential if Nullified) and cycle to next Genetic Blessing (Chthon's Cunning -> Null's Shadow -> Set's Fangs).",
-    "Dark Triumvirate: Each hit has 100% chance to steal 15% Max Power during Chthon's Cunning, inflict a 33% Weakness Debuff (10s) during Null's Shadow, and inflict an Armor Break Debuff (-X Armor (2★ 1700 / 3★ 1850 / 4★ 2000 / 5★ 2100 / 6★ 2250 / 7★ 2750), 10s) during Set's Fangs.",
+    "Dark Triumvirate: Each hit has 100% chance to steal 15% Max Power during Chthon's Cunning, inflict a 33% Weakness Debuff (10s) during Null's Shadow, and inflict an Armor Break Debuff (reduced Armor (2★ 1700 / 3★ 1850 / 4★ 2000 / 5★ 2100 / 6★ 2250 / 7★ 2750), 10s) during Set's Fangs.",
     "Special 3 (Dimensional Hunger): Resets Genetic Blessing timer, activates all 3 Genetic Blessings, and grants +100 Genetic Potential."
   ],
   "awakening": {

@@ -10,7 +10,7 @@
   "immunities": [
     "Fight Start: Base Regeneration Rate set at 40%",
     "Immune to all effects that modify Regeneration Rate except Poison",
-    "Signature (Stick's Apprentice): reduces Passive Degeneration & Direct Damage by X% (40 - 100.01% / 50 - 100%) for 0.2s"
+    "Signature (Stick's Apprentice): reduces Passive Degeneration & Direct Damage by the percentage shown (40 - 100.01% / 50 - 100%) for 0.2s"
   ],
   "utility": [
     "How to play: stay under 15 combo to shed Debuffs, or push past 16 for damage.",
@@ -18,12 +18,12 @@
     "15 combo or lower: non-damaging Debuffs are Purified after 0.5s (adds 5 combo), with 2550 to 4125 (2★ to 7★) Physical Resistance against Basic Attacks.",
     "16 or higher: 728.57 to 1178.57 (2★ to 7★) Critical Rating, attacks cut enemy Defensive Ability Accuracy by 65%, and 45.25 to 2615.5 (2★ to 7★) Attack Rating per non-damaging Debuff on him. Each hit taken costs 1 combo.",
     "Heavy Attacks: spend 10 combo for a Cruelty of 348.19 to 563.25 (2★ to 7★) Critical Damage Rating.",
-    "Special 1 (Condemn): 100% chance to boost Critical Rating by X (566.67 / 616.67 / 666.67 / 700 / 750 / 916.67) for 15 seconds.",
-    "Special 2 (Swift Justice): 3 hits; each hit loses Combo Meter gained and spends 5 Combo Meter for 100% chance to inflict Bleed dealing X Direct Damage (226.25 / 601.25 / 1505 / 3017.5 / 5148.75 / 13077.5) over 5s. At end, gains 12s Rage Debuff replaced by Fury Buff (+X Attack: 144.8 to 8369.6) for 25s.",
+    "Special 1 (Condemn): 100% chance to boost Critical Rating by the amount shown (566.67 / 616.67 / 666.67 / 700 / 750 / 916.67) for 15 seconds.",
+    "Special 2 (Swift Justice): 3 hits; each hit loses Combo Meter gained and spends 5 Combo Meter for 100% chance to inflict Bleed dealing Direct Damage (226.25 / 601.25 / 1505 / 3017.5 / 5148.75 / 13077.5) over 5s. At end, gains 12s Rage Debuff replaced by Fury Buff (extra Attack: 144.8 to 8369.6) for 25s.",
     "Special 3 (Deliverance): 100% chance to gain 70s Righteous Wrath Passive (basic attacks have 35% chance for instant Bleed dealing 120% of hit damage as Direct Damage)."
   ],
   "awakening": {
-    "summary": "Sinner or Saint - Enhanced Modes: Murdock Boy: Exiting grants 100% chance for stacking Rage Debuff (no effect) for X seconds (5 - 15s / 6 - 17s). Stick's Apprentice: Attacks reduce opponent's Passive Degeneration & Direct Damage by X% (40 - 100.01% [2-4 Star] / 50 - 100% [5-7 Star]) for 0.2s.",
+    "summary": "Sinner or Saint - Enhanced Modes: Murdock Boy: Exiting grants 100% chance for stacking Rage Debuff (no effect) for the time shown (5 - 15s / 6 - 17s). Stick's Apprentice: Attacks reduce opponent's Passive Degeneration & Direct Damage by the percentage shown (40 - 100.01% [2-4 Star] / 50 - 100% [5-7 Star]) for 0.2s.",
     "needed": "Nice to Have",
     "sigLevel": "Adds modes that reduce Passive Degeneration and Direct Damage."
   },

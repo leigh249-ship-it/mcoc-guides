@@ -22,11 +22,11 @@
     "Transcendence (20 Charges, 15s): Purifies Debuffs, hits can't be Evaded, and Energy Vulnerability stacks (300 to 485.29 (2★ to 7★)).",
     "Pre-fight: a persistent charge blocks Reversed Controls.",
     "Special 1 (Psionic Flow State): After final hit, gains 3 Psionic Charges and channels up to 6 more (stops if acting or struck). After final hit, incoming Basic Attacks Passively Miss for 3.1s.",
-    "Special 2 (Advancing Psionic Barrage): All hits deal X Energy Damage (66.4 / 176 / 441.2 / 884.4 / 1509.2 / 3832.8), multiplied by Critical Damage Multiplier. Psionic Transcendence is paused during this attack (full-screen beam when awakened).",
-    "Special 3 (The Dragon of the Moon's Flame): Inflicts 25s Incinerate Debuff (X Energy Damage: 381.8 / 1012 / 2536.9 / 5085.3 / 8677.9 / 22038.6), removing Perfect Block Chance and decreasing Block Proficiency by 50%. During Psionic Transcendence, inflicts Critical Incinerate Passive and pauses Psionic Transcendence while active."
+    "Special 2 (Advancing Psionic Barrage): All hits deal Energy Damage (66.4 / 176 / 441.2 / 884.4 / 1509.2 / 3832.8), multiplied by Critical Damage Multiplier. Psionic Transcendence is paused during this attack (full-screen beam when awakened).",
+    "Special 3 (The Dragon of the Moon's Flame): Inflicts 25s Incinerate Debuff (Energy Damage: 381.8 / 1012 / 2536.9 / 5085.3 / 8677.9 / 22038.6), removing Perfect Block Chance and decreasing Block Proficiency by 50%. During Psionic Transcendence, inflicts Critical Incinerate Passive and pauses Psionic Transcendence while active."
   ],
   "awakening": {
-    "summary": "Disciple of the Shao-Lorn - While Psionic Transcendence is Active: Heavy Attacks gain X Critical Rating while under 1 Bar of Power (425-1699.74 [2-Star] to 687.5-4124.92 [7-Star]) and inflict indefinite Energy Vulnerability Debuff (or trigger Mind Blast when punishing a Special). Special Attacks are Passively Unblockable.",
+    "summary": "Disciple of the Shao-Lorn - While Psionic Transcendence is Active: Heavy Attacks gain Critical Rating while under 1 Bar of Power (425-1699.74 [2-Star] to 687.5-4124.92 [7-Star]) and inflict indefinite Energy Vulnerability Debuff (or trigger Mind Blast when punishing a Special). Special Attacks are Passively Unblockable.",
     "needed": "Nice to Have",
     "sigLevel": "Adds Critical Rating and damaging effects from Heavies in Transcendence."
   },

@@ -16,12 +16,12 @@
     "Vs Superior: 3 extra charges.",
     "True Strike on an attacker is Nullified for a charge.",
     "Heavy Attacks: Slow for 15s.",
-    "Special 1 (Swingin', Thwippin' & Kickin'): 100% chance to gain 10s Passive Trap-Spider (+X Critical Damage Rating [210.11 - 339.89] and 30% chance on attacks to Enervate for 5s); gains 1 Spider-Sense charge after activation.",
+    "Special 1 (Swingin', Thwippin' & Kickin'): 100% chance to gain 10s Passive Trap-Spider (extra Critical Damage Rating [210.11 - 339.89] and 30% chance on attacks to Enervate for 5s); gains 1 Spider-Sense charge after activation.",
     "Special 2 (Whiplash Web Kick): 100% chance to inflict 4s Stun Debuff that also reduces Regeneration Rate and Combat Power Rate by 80% while active.",
     "Special 3 (Web-Slinging Fun): 100% chance to gain 18s Passive Hunter-Spider, causing each attack to deal burst Physical Damage equal to 55% of attack damage dealt."
   ],
   "awakening": {
-    "summary": "Web Warrior - Passive: Slow Debuff lasts X seconds longer (0.5 - 2.5s / 0.5 - 3s); +X Critical Damage Rating per Spider-Sense charge (17.17 - 89.47 up to 27.78 - 175.53); SP2 Stun reduces Power & Health gains by extra +X% (5 - 60% / 5 - 70%); +X% Hunter-Spider and Trap-Spider duration (10 - 40% / 10 - 45%).",
+    "summary": "Web Warrior - Passive: Slow Debuff lasts the time shown longer (0.5 - 2.5s / 0.5 - 3s); extra Critical Damage Rating per Spider-Sense charge (17.17 - 89.47 up to 27.78 - 175.53); SP2 Stun reduces Power & Health gains by the percentage shown (5 - 60% / 5 - 70%); extra Hunter-Spider and Trap-Spider duration (10 - 40% / 10 - 45%).",
     "needed": "Nice to Have",
     "sigLevel": "Longer Slow and more Critical Damage."
   },

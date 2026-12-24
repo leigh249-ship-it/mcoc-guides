@@ -11,7 +11,7 @@
   ],
   "immunities": [
     "Molecular Armor grants full immunity to Bleed and Coldsnap while active",
-    "Critical Resistance increases by X (231.82 - 375) per active Armor effect",
+    "Critical Resistance increases by the amount shown (231.82 - 375) per active Armor effect",
     "Each Armor reduces Power Drain/Steal/Burn effectiveness by 18%"
   ],
   "utility": [
@@ -19,12 +19,12 @@
     "Armor: starts with 1 and gains more when hitting or struck (1917.02 to 3101.06 (2★ to 7★) each). Protects against Power effects, Bleed and Coldsnap; 4 stacks Auto-Blocks.",
     "Repulsor hits (first Medium, second and fourth Light, first Heavy): non-contact Energy Damage that cannot be Evaded and fuses Shock and Incinerate into Plasma.",
     "Heavy Attack: Armor Break, then an Unblockable Blade Arm that Heal Blocks Regenerating Opponents.",
-    "Special 1 (Zero-point Blasts): First hit is Unblockable Blade Arm inflicting 16s Heal Block vs Regeneration. Repulsor projectiles generate zero Power and have 100% chance to Shock for X Energy Damage (175 / 465 / 1165 / 2324 / 3965 / 10071) over 16s (+up to 50% duration based on opponent's Power).",
-    "Special 2 (Micro-missile Array): First two hits have 65% chance each for 12s Armor Break (566.67 - 916.67); missile barrage has 100% chance to Incinerate for X Energy Damage (281.75 - 16214.31) over 8s (or 25s Armor Break if target does not ignite); 50% chance per active Armor Break for 2.2s Stun. (Shock + Incinerate fuse into Plasma Passive, max 15 stacks).",
-    "Special 3 (Infinity Break): 100% chance for 3s Armor Break (188.89 - 305.56) and 100% chance to inflict a Plasma Passive dealing X damage (525 - 30213) over 10s (-20% chance per active Plasma)."
+    "Special 1 (Zero-point Blasts): First hit is Unblockable Blade Arm inflicting 16s Heal Block vs Regeneration. Repulsor projectiles generate zero Power and have 100% chance to Shock for Energy Damage (175 / 465 / 1165 / 2324 / 3965 / 10071) over 16s (+up to 50% duration based on opponent's Power).",
+    "Special 2 (Micro-missile Array): First two hits have 65% chance each for 12s Armor Break (566.67 - 916.67); missile barrage has 100% chance to Incinerate for Energy Damage (281.75 - 16214.31) over 8s (or 25s Armor Break if target does not ignite); 50% chance per active Armor Break for 2.2s Stun. (Shock + Incinerate fuse into Plasma Passive, max 15 stacks).",
+    "Special 3 (Infinity Break): 100% chance for 3s Armor Break (188.89 - 305.56) and 100% chance to inflict a Plasma Passive dealing damage (525 - 30213) over 10s (-20% chance per active Plasma)."
   ],
   "awakening": {
-    "summary": "Deflector Protocol - Passive: Once per fight if attacked at <=15% Health, grants X stacks (1.07 - 8.01 [2-4 Star] / 1.04 - 8 [5-7 Star]) of Molecular Armor. While <=15% Health with Armor active, gains Power Gain Passive (3.63 - 6.6% [2-4 Star] / 3.62 - 6.6% [5-7 Star] Max Power/sec, unaffected by Ability Accuracy) and 100% chance to Auto-Block without consuming Armor (triggers Parry).",
+    "summary": "Deflector Protocol - Passive: Once per fight if attacked at <=15% Health, grants stacks (1.07 - 8.01 [2-4 Star] / 1.04 - 8 [5-7 Star]) of Molecular Armor. While <=15% Health with Armor active, gains Power Gain Passive (3.63 - 6.6% [2-4 Star] / 3.62 - 6.6% [5-7 Star] Max Power/sec, unaffected by Ability Accuracy) and 100% chance to Auto-Block without consuming Armor (triggers Parry).",
     "needed": "Nice to Have",
     "sigLevel": "Adds emergency Armor at low Health."
   },

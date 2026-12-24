@@ -19,11 +19,11 @@
     "Raptor Strike (40 Charge): drains 50% Power on hit; on Block, a Decoy makes the next attack Miss.",
     "Heavy Attacks: 25 Charge for an Armor Break (728.57 to 964.29 (2★ to 6★)).",
     "Special 1 (Wingpack Strike): Inflicts Siphon Charge Debuff for 15 seconds (100% chance to trigger, passively drains 25% of opponent's Power gained from any source; all Power drained grants Core Charge at 1 Bar = 45 Charge).",
-    "Special 2 (Engine Flare): Inflicts Siphon Burn Debuff for 20 seconds (100% chance to trigger, passively drains 25% of opponent's Power gained from any source; all Power drained inflicts Direct Damage at 1 Bar = X Damage [365.4 / 972.3 / 2433.9 / 4880.4 / 8326.5]).",
-    "Special 3 (Hybrid Alien Technology): Incinerates the enemy dealing X Energy Damage (417.6 / 1111.2 / 2781.6 / 5577.6 / 9516) over 20 seconds, removing Perfect Block Chance and reducing Block Proficiency by 50%."
+    "Special 2 (Engine Flare): Inflicts Siphon Burn Debuff for 20 seconds (100% chance to trigger, passively drains 25% of opponent's Power gained from any source; all Power drained inflicts Direct Damage at 1 Bar = Damage [365.4 / 972.3 / 2433.9 / 4880.4 / 8326.5]).",
+    "Special 3 (Hybrid Alien Technology): Incinerates the enemy dealing Energy Damage (417.6 / 1111.2 / 2781.6 / 5577.6 / 9516) over 20 seconds, removing Perfect Block Chance and reducing Block Proficiency by 50%."
   ],
   "awakening": {
-    "summary": "Thermal Reconfiguration - Always Active: Begins the fight at full Chitauri Core Charge. While opponent is Incinerated, gains X% Max Power every 0.5 seconds (0.7 - 2.47% [2-4 Star] / 0.89 - 1.88% [5-6 Star]).",
+    "summary": "Thermal Reconfiguration - Always Active: Begins the fight at full Chitauri Core Charge. While opponent is Incinerated, gains the percentage shown of Max Power every 0.5 seconds (0.7 - 2.47% [2-4 Star] / 0.89 - 1.88% [5-6 Star]).",
     "needed": "Nice to Have",
     "sigLevel": "Starts at full Core Charge and adds Power from Incinerate."
   },

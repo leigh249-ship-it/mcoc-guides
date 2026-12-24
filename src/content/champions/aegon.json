@@ -15,11 +15,11 @@
     "Charging a Heavy: Combo Shield for 6s, so no hit other than a Special can take more than 5% of max Health (15s cooldown, cut 3s by landing a Heavy).",
     "When attacked: a 6s Fury of 100 to 2309.5 (2★ to 6★) Attack, plus one more per 50 combo hits (up to 6).",
     "Special 1 (ISO Discharge): Ægon releases the energy in his phantom limb as a blast of cosmic energy. Dev Notes: This Special Attack has no additional effects, but the blast of energy is able to hit the Opponent multiple times, which is useful for building up Ægon’s Combo Meter.",
-    "Special 2 (Spear of the Forsaken): Ægon knocks back his Opponent, invokes his phantom limb holding a spear, then attacks with a series of slashes and strikes. 100% chance to inflict Bleed over 6 seconds, dealing X direct damage for each hit of the Combo Meter, up to 60 hits. [Direct Damage by tier (2★–6★): 2★: 20 | 3★: 53.4 | 4★: 135.1 | 5★: 270.7 | 6★: 461.9]",
+    "Special 2 (Spear of the Forsaken): Ægon knocks back his Opponent, invokes his phantom limb holding a spear, then attacks with a series of slashes and strikes. 100% chance to inflict Bleed over 6 seconds, dealing direct damage for each hit of the Combo Meter, up to 60 hits. [Direct Damage by tier (2★–6★): 2★: 20 | 3★: 53.4 | 4★: 135.1 | 5★: 270.7 | 6★: 461.9]",
     "Special 3 (Beyond Limits): Ægon charges up his Iso-belt beyond his own limits, and releases the energy in a violent blast, tearing up the ground and sending his Opponent flying. 100% chance to Stun the Opponent for 1 second(s). The duration of the Stun increases by 0.1 second(s) for each hit of the Combo Meter, up to 7 second(s) total."
   ],
   "awakening": {
-    "summary": "Relentless Assault - End of Fight: At the end of the fight, Ægon adds X% (2★ 10-65% / 3★ 10-65% / 4★ 10-65% / 5★ 10-75% / 6★ 10-75%) of his final Combo Meter into his Persistent Combo, up to 999 hits total. Ægon’s abilities that count the Combo Meter add his Persistent Combo on top of it. [Combo Meter % by tier (2★–6★): 2★–4★: 10 - 65% | 5★–6★: 10 - 75%]",
+    "summary": "Relentless Assault - End of Fight: At the end of the fight, Ægon adds the percentage shown (2★ 10-65% / 3★ 10-65% / 4★ 10-65% / 5★ 10-75% / 6★ 10-75%) of his final Combo Meter into his Persistent Combo, up to 999 hits total. Ægon’s abilities that count the Combo Meter add his Persistent Combo on top of it. [Combo Meter % by tier (2★–6★): 2★–4★: 10 - 65% | 5★–6★: 10 - 75%]",
     "needed": "Nice to Have",
     "sigLevel": "carries 10 to 75% of each fight's combo into the next (up to 999 hits)"
   },

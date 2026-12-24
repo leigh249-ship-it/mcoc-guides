@@ -24,7 +24,7 @@
     "Special 3 (Physical Disruption): Burns up to 200% of a Power Bar for proportionate Direct Damage; unconditionally gains 1 Phase Charge and 20s Heal Block Passive."
   ],
   "awakening": {
-    "summary": "Phase Shift - Always Active: While Opponent is Heal Blocked, gains +X Attack Rating (403.27 - 1005.99 [6-Star] / 1024.15 - 2554.86 [7-Star]). Every 4% Opponent Max Health prevented by Heal Block inflicts instant Degeneration Direct Damage (612.32 - 1408.06 [6-Star] / 1555.09 - 3575.96 [7-Star]).",
+    "summary": "Phase Shift - Always Active: While Opponent is Heal Blocked, gains extra Attack Rating (403.27 - 1005.99 [6-Star] / 1024.15 - 2554.86 [7-Star]). Every 4% Opponent Max Health prevented by Heal Block inflicts instant Degeneration Direct Damage (612.32 - 1408.06 [6-Star] / 1555.09 - 3575.96 [7-Star]).",
     "needed": "Nice to Have",
     "sigLevel": "Adds Attack against Heal Blocked Opponents."
   },

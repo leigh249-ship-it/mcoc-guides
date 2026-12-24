@@ -19,11 +19,11 @@
     "Spider-Camo: after enemy Specials, attacks may Miss.",
     "Heavy Attacks: Taunt, plus Rupture (190 to 10950 (2★ to 7★)) with Camo.",
     "Special 1 (Triple Web Shot): Last hit has 100% chance to inflict a Weakness Debuff (-50% Attack Rating for 10s). Camo: Weakness gains +10s duration.",
-    "Special 2 (Pow! Thwack! Sizzle!): Final hit has 100% chance to inflict a Shock Debuff causing X Energy Damage (342 / 905.4 / 2269.8 / 4548.6 / 7759.8 / 19710) over 6s. Camo: Shock gains +30% Potency per personal Unique Debuff activated on Opponent this fight.",
-    "Special 3 (Flurry of Blows): 100% chance to inflict a Physical Vulnerability Debuff (-X Physical Resistance: 728.57 / 792.86 / 857.14 / 900 / 964.29 / 1178.57) for 50s. Camo: 100% chance to also inflict a 50s Power Sting Debuff (X Direct Damage: 427.5 / 1131.75 / 2837.25 / 5685.75 / 9699.75 / 24637.5 when Opponent activates Special)."
+    "Special 2 (Pow! Thwack! Sizzle!): Final hit has 100% chance to inflict a Shock Debuff causing Energy Damage (342 / 905.4 / 2269.8 / 4548.6 / 7759.8 / 19710) over 6s. Camo: Shock gains +30% Potency per personal Unique Debuff activated on Opponent this fight.",
+    "Special 3 (Flurry of Blows): 100% chance to inflict a Physical Vulnerability Debuff (reduced Physical Resistance: 728.57 / 792.86 / 857.14 / 900 / 964.29 / 1178.57) for 50s. Camo: 100% chance to also inflict a 50s Power Sting Debuff (Direct Damage: 427.5 / 1131.75 / 2837.25 / 5685.75 / 9699.75 / 24637.5 when Opponent activates Special)."
   ],
   "awakening": {
-    "summary": "Whatever A Spider Can - Spider-Challenges: Completing a Spider-Challenge grants a Passive Fury (+X Attack Rating for 12s: 66.5 - 191.79 [2-Star] to 4380 - 12039.99 [7-Star]). Spider-Challenges may be completed multiple times per fight (each still grants max 1 Spider-Sense Charge).",
+    "summary": "Whatever A Spider Can - Spider-Challenges: Completing a Spider-Challenge grants a Passive Fury (extra Attack Rating for 12s: 66.5 - 191.79 [2-Star] to 4380 - 12039.99 [7-Star]). Spider-Challenges may be completed multiple times per fight (each still grants max 1 Spider-Sense Charge).",
     "needed": "Nice to Have",
     "sigLevel": "Adds Fury for completed Spider-Challenges."
   },

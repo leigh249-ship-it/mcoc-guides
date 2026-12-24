@@ -22,10 +22,10 @@
     "Eviscerating Stun: rapid Lights that burst 3.24 to 187.43 (2★ to 7★) per Bleed or Rupture.",
     "Special 1 (Arterial Strike): Personal Bleed, Rupture, and Cruelty effects are paused during this Special Attack and for 5 seconds after.",
     "Special 2 (Triplicate Slash): On activation, gain a non-stacking 20% Vicious Passive for 10 seconds (paused during Opponent's Special Attacks). While active, Critical Hits inflict an additional Bleed Passive.",
-    "Special 3 (Finish the Mission): Consume all Frenzy to grant Laura a +X Cruelty Passive (89.47 / 97.37 / 105.26 / 110.53 / 118.42 / 144.74) for every 20 Frenzy consumed for 8 seconds (max 12 stacks, expire one at a time)."
+    "Special 3 (Finish the Mission): Consume all Frenzy to grant Laura an extra Cruelty Passive (89.47 / 97.37 / 105.26 / 110.53 / 118.42 / 144.74) for every 20 Frenzy consumed for 8 seconds (max 12 stacks, expire one at a time)."
   ],
   "awakening": {
-    "summary": "More Than Just an Animal - Always Active: While a Skill Opponent has 8+ personal Bleed/Rupture effects, Special Attacks or Eviscerating Stun inflict Marked Passive for 5s. When inflicted with Bleed, X% chance (39.99 - 68.6% [2-4 Star] / 40 - 80% [5-7 Star]) to gain a personal Regeneration Passive. Increases personal Vicious potency by X% (20 - 42.65% [2-4 Star] / 20 - 50% [5-7 Star]).",
+    "summary": "More Than Just an Animal - Always Active: While a Skill Opponent has 8+ personal Bleed/Rupture effects, Special Attacks or Eviscerating Stun inflict Marked Passive for 5s. When inflicted with Bleed, chance (39.99 - 68.6% [2-4 Star] / 40 - 80% [5-7 Star]) to gain a personal Regeneration Passive. Increases personal Vicious potency by the percentage shown (20 - 42.65% [2-4 Star] / 20 - 50% [5-7 Star]).",
     "needed": "Nice to Have",
     "sigLevel": "Adds Marked against Skill champions."
   },

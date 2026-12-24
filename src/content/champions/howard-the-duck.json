@@ -11,7 +11,7 @@
   ],
   "immunities": [
     "Always Active: Bulky ISO-Loader suit provides Immunity to Bleed effects",
-    "Signature Ability (with Class Advantage): Critical Resistance equal to X% of Armor Rating (5-35% / 8-40%) and incoming Debuffs suffer -X duration (0.1-1s / 0.2-1.3s)"
+    "Signature Ability (with Class Advantage): Critical Resistance equal to the percentage shown of Armor Rating (5-35% / 8-40%) and incoming Debuffs suffer reduced duration (0.1-1s / 0.2-1.3s)"
   ],
   "utility": [
     "How to play: tap Block repeatedly to MASH! for bonuses, or turn on the Auto-Masher before the fight. Longer fights favour him.",
@@ -24,7 +24,7 @@
     "Special 3 (Junkyard Smackdown): 100% chance to inflict a 3s Stun Debuff. Perfect result in SP3 Mini Game turns this Stun into a 4s Passive."
   ],
   "awakening": {
-    "summary": "Quack-Fu - Always Active: With Class Advantage, gains Critical Resistance equal to X% of Armor Rating (5 - 35% [2-4 Star] / 8 - 40% [5-7 Star]), Base Ability Accuracy of 115%, and incoming Debuffs suffer -X second(s) duration (0.1 - 1s / 0.2 - 1.3s).",
+    "summary": "Quack-Fu - Always Active: With Class Advantage, gains Critical Resistance equal to the percentage shown of Armor Rating (5 - 35% [2-4 Star] / 8 - 40% [5-7 Star]), Base Ability Accuracy of 115%, and incoming Debuffs suffer the time shown duration (0.1 - 1s / 0.2 - 1.3s).",
     "needed": "Nice to Have",
     "sigLevel": "With Class Advantage, adds Critical Resistance, Ability Accuracy and shorter Debuffs."
   },

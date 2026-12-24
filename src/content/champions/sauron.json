@@ -21,10 +21,10 @@
     "Heavy Attack: spends 3 Prowess for a 103 to 5964 (2★ to 7★) Attack Fury.",
     "Special 1 (Life Force Beam): After SP1 ends, heals for 25% of damage dealt per physical burst hit for 10s (all Specials pause Extinction Mode Degeneration for 8s on activation and remove Prowess Passives at end).",
     "Special 2 (Seething Claws): After SP2 ends, increases potency of all personal burst Physical Damage by 100% for 10s.",
-    "Special 3 (Hypnotic Trance): After SP3 ends, inflicts a 5s Degeneration Passive dealing +X direct damage (51.5 / 137 / 343.25 / 688.25 / 1174 / 2982) per expired personal Passive on Sauron or opponent (max 30; resets after SP3)."
+    "Special 3 (Hypnotic Trance): After SP3 ends, inflicts a 5s Degeneration Passive dealing extra direct damage (51.5 / 137 / 343.25 / 688.25 / 1174 / 2982) per expired personal Passive on Sauron or opponent (max 30; resets after SP3)."
   ],
   "awakening": {
-    "summary": "Doctor's Gift - Passive: After start of fight, if opponent attempts to inflict Bleed or Incinerate while a Degeneration Passive is active, inflicts a Passive version dealing +X damage (618 / 1644 / 4119 / 8259 / 14088 / 35784) over 2s. Increases personal Prowess Passive Potency by flat X% (1.77 - 7.77% [2-4 Star] / 2 - 10% [5-7 Star]).",
+    "summary": "Doctor's Gift - Passive: After start of fight, if opponent attempts to inflict Bleed or Incinerate while a Degeneration Passive is active, inflicts a Passive version dealing extra damage (618 / 1644 / 4119 / 8259 / 14088 / 35784) over 2s. Increases personal Prowess Passive Potency by flat the percentage shown (1.77 - 7.77% [2-4 Star] / 2 - 10% [5-7 Star]).",
     "needed": "Nice to Have",
     "sigLevel": "Adds Passive retaliation during Degeneration."
   },

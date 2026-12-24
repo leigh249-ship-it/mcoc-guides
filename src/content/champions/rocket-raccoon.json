@@ -16,12 +16,12 @@
     "Critical Hits: 300 to 485.29 (2★ to 7★) more Critical Rating per combo hit; Criticals gather Scrap, more from #Metal and stolen Armor.",
     "Shield (dash back and hold Block 1.2s, 25 Scrap): 915.38 to 1480.77 (2★ to 7★) Armor, 915.38 to 1480.77 (2★ to 7★) Physical Resistance, Combo Shield and Mutant Unblockable blocking for 6s.",
     "Heavy Attack: 10 Scrap for an Armor Break (188.89 to 305.56 (2★ to 7★), max 5).",
-    "Special 1 (Relentless Raccoon): Each hit inflicts a Rupture Debuff dealing X Physical Damage (185.4 / 493.2 / 1235.7 / 2477.7 / 4226.4 / 10735.2) over 12 seconds. Each hit consumes 15 Scrap Metal to Power Drain 15% of Opponent's Current Power over 1 second.",
-    "Special 2 (Grenade Toss): Consumes all Scrap Metal to gain up to +X Attack Rating (107.12 / 284.96 / 713.96 / 1431.56 / 2441.92 / 6202.56) for final explosion and inflict an Armor Break Debuff lasting 30 seconds reducing Armor Rating by up to X (1231.03 - 1991.38).",
-    "Special 3 (The Big Blaster): Consumes all Scrap Metal to inflict a 12s Power Drain Debuff (up to 2 bars of Power; Opponent Passively Special Locked while active). Also inflicts a Bleed Debuff dealing X Direct Damage (659.2 / 1753.6 / 4393.6 / 8809.6 / 15027.2 / 38169.6) over 30 seconds."
+    "Special 1 (Relentless Raccoon): Each hit inflicts a Rupture Debuff dealing Physical Damage (185.4 / 493.2 / 1235.7 / 2477.7 / 4226.4 / 10735.2) over 12 seconds. Each hit consumes 15 Scrap Metal to Power Drain 15% of Opponent's Current Power over 1 second.",
+    "Special 2 (Grenade Toss): Consumes all Scrap Metal to gain up to this much extra Attack Rating (107.12 / 284.96 / 713.96 / 1431.56 / 2441.92 / 6202.56) for final explosion and inflict an Armor Break Debuff lasting 30 seconds reducing Armor Rating by up to the amount shown (1231.03 - 1991.38).",
+    "Special 3 (The Big Blaster): Consumes all Scrap Metal to inflict a 12s Power Drain Debuff (up to 2 bars of Power; Opponent Passively Special Locked while active). Also inflicts a Bleed Debuff dealing Direct Damage (659.2 / 1753.6 / 4393.6 / 8809.6 / 15027.2 / 38169.6) over 30 seconds."
   ],
   "awakening": {
-    "summary": "Master Technician - Always Active: While Opponent is under Armor Break Debuff, they are Passively Heal Blocked; whenever they would gain health from regeneration, inflicted with Power Drain Debuff draining X% current Power over 0.5s (1 - 3.5% [2-4 Star] / 1 - 5% [5-7 Star]) per Armor Break. Shield System grants X Crit Resistance (915.38 - 2863.06) and X Block Proficiency (373.17 - 2539.43).",
+    "summary": "Master Technician - Always Active: While Opponent is under Armor Break Debuff, they are Passively Heal Blocked; whenever they would gain health from regeneration, inflicted with Power Drain Debuff draining current Power over 0.5s (1 - 3.5% [2-4 Star] / 1 - 5% [5-7 Star]) per Armor Break. Shield System grants Crit Resistance (915.38 - 2863.06) and Block Proficiency (373.17 - 2539.43).",
     "needed": "Nice to Have",
     "sigLevel": "Adds Heal Block and Power drain against Armor Broken Opponents."
   },

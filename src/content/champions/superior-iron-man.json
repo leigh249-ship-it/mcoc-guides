@@ -18,12 +18,12 @@
     "Buffs: Armor Up, Energy Resistance, Critical Resistance, Regeneration or Amplify (35s, shorter with more of them).",
     "Auto-Block: at 3+ unique Buffs, much better at 5+.",
     "Heavy charge: Instinct, to Parry non-contact attacks.",
-    "Special 1 (Repulsor Ray): For each unique Superior Buff on Tony, inflicts an Armor Break Debuff reducing Armor Rating by X (34.69 - 56.12) for 10s. If 2+ unique Superior Buffs are active, gains Superior Power Gain Buff (40% of a Bar of Power over 10s, won't trigger if active).",
-    "Special 2 (Uni-Beam): On activation, gains 1 copy of each active Core Superior Buff. Inflicts non-stacking 15s Armor Break Debuff reducing Armor Rating by X (300 - 485.29), with +50% potency per Buff on Tony.",
+    "Special 1 (Repulsor Ray): For each unique Superior Buff on Tony, inflicts an Armor Break Debuff reducing Armor Rating by the amount shown (34.69 - 56.12) for 10s. If 2+ unique Superior Buffs are active, gains Superior Power Gain Buff (40% of a Bar of Power over 10s, won't trigger if active).",
+    "Special 2 (Uni-Beam): On activation, gains 1 copy of each active Core Superior Buff. Inflicts non-stacking 15s Armor Break Debuff reducing Armor Rating by the amount shown (300 - 485.29), with +50% potency per Buff on Tony.",
     "Special 3 (Billion-Dollar Punch): Gains Superior Fury Buff (+86.5 - 4986.5 Attack Rating) for 10s; while active, pauses all other Superior Buffs (won't trigger if active)."
   ],
   "awakening": {
-    "summary": "Extremis 3.0verload - Always Active: Below 30% Health, increases Superior Regeneration potency by X% (50 - 279.76% [2-4 Star] / 48 - 304.1% [5-7 Star]). Reduces Endo-Sym Armor Auto-Block cooldown by X% (0.07 - 0.39% [2-4 Star] / 10.01 - 49.99% [5-7 Star]). When inflicted with Bleed, Incinerate, or Shock, pauses personal Buffs for X seconds (0.5 - 1.9s [2-4 Star] / 0.61 - 2.06s [5-7 Star]).",
+    "summary": "Extremis 3.0verload - Always Active: Below 30% Health, increases Superior Regeneration potency by the percentage shown (50 - 279.76% [2-4 Star] / 48 - 304.1% [5-7 Star]). Reduces Endo-Sym Armor Auto-Block cooldown by the percentage shown (0.07 - 0.39% [2-4 Star] / 10.01 - 49.99% [5-7 Star]). When inflicted with Bleed, Incinerate, or Shock, pauses personal Buffs for the time shown (0.5 - 1.9s [2-4 Star] / 0.61 - 2.06s [5-7 Star]).",
     "needed": "Nice to Have",
     "sigLevel": "Adds Regeneration and a shorter Auto-Block cooldown."
   },

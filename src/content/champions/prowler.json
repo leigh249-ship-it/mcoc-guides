@@ -17,11 +17,11 @@
     "Power Creep (max 30): charges from drained Power become 6.52 to 375.44 (2★ to 7★) Attack Furies on his Special.",
     "Heavy on 0 Power: Incinerate (244.5 to 14079 (2★ to 7★) Energy Damage); Ruptures expiring on it explode (73.35 to 4223.7 (2★ to 7★)).",
     "Special 1 (Approaching Dusk): On activation, gain 30s Pursuit Passive; final hit inflicts 4s Taunt Debuff; does not grant Power to opponent.",
-    "Special 2 (Creeping In The Night): First hit refreshes and pauses personal Ruptures until final hit; each hit inflicts 1s Rupture Passive dealing X Physical Damage (32.6 / 86.2 / 216.2 / 433.2 / 739.2 / 1877.2).",
+    "Special 2 (Creeping In The Night): First hit refreshes and pauses personal Ruptures until final hit; each hit inflicts 1s Rupture Passive dealing Physical Damage (32.6 / 86.2 / 216.2 / 433.2 / 739.2 / 1877.2).",
     "Special 3 (Enlightened Gloom): Overcharges Gauntlets until end of next Special (+50% Combat Power Rate, locks SP2/SP3, Power Creep Charges not removed on conversion, new Fury Passives ignore cap); as Attacker grants opponent 30s 100% Power Efficiency Passive."
   ],
   "awakening": {
-    "summary": "Courtesy of the Prowler - Always Active: While opponent is Faltered, gains +X Critical Rating (425 - 1700 / 462.5 - 1850 / 500 - 2000 / 525 - 3150 / 562.5 - 3375 / 687.5 - 4125). While Prowler has at least 30 Fury effects, Special Attacks are Passively Unblockable.",
+    "summary": "Courtesy of the Prowler - Always Active: While opponent is Faltered, gains extra Critical Rating (425 - 1700 / 462.5 - 1850 / 500 - 2000 / 525 - 3150 / 562.5 - 3375 / 687.5 - 4125). While Prowler has at least 30 Fury effects, Special Attacks are Passively Unblockable.",
     "needed": "Nice to Have",
     "sigLevel": "Adds Critical Rating against Faltered Opponents."
   },

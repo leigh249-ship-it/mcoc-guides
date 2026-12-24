@@ -27,6 +27,8 @@ const sitemap = {
 
 export default defineConfig({
   site,
+  // Astro 7 drops the spaces between inline elements by default, which runs words together. This keeps them.
+  compressHTML: true,
   integrations: [sitemap],
   // Old addresses of merged pages.
   redirects: {

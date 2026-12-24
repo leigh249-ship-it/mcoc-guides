@@ -9,12 +9,12 @@
   ],
   "immunities": [],
   "utility": [
-    "Optic Blast: 50% chance to inflict 5s Armor Break Debuff (removes 1 Armor Up, reduces Armor Rating by X (2★ 1390.91 / 3★ 1513.64 / 4★ 1636.36 / 5★ 1718.18 / 6★ 1840.91)); all Specials have 75% chance to boost Critical Rating by +X (2★ 915.38 / 3★ 996.15 / 4★ 1076.92 / 5★ 1130.77 / 6★ 1211.54) for 6s.",
-    "Vigilance: 55% chance to inflict 5s Armor Break Debuff (removes 1 Armor Up, reduces Armor Rating by X (2★ 1700 / 3★ 1850 / 4★ 2000 / 5★ 2100 / 6★ 2250)).",
-    "Gigawatt Blast: 100% chance to inflict 7.5s Armor Break Debuff (removes 1 Armor Up, reduces Armor Rating by X (2★ 2550 / 3★ 2775 / 4★ 3000 / 5★ 3150 / 6★ 3375))."
+    "Optic Blast: 50% chance to inflict 5s Armor Break Debuff (removes 1 Armor Up, reduces Armor Rating by the amount shown (2★ 1390.91 / 3★ 1513.64 / 4★ 1636.36 / 5★ 1718.18 / 6★ 1840.91)); all Specials have 75% chance to boost Critical Rating by the amount shown (2★ 915.38 / 3★ 996.15 / 4★ 1076.92 / 5★ 1130.77 / 6★ 1211.54) for 6s.",
+    "Vigilance: 55% chance to inflict 5s Armor Break Debuff (removes 1 Armor Up, reduces Armor Rating by the amount shown (2★ 1700 / 3★ 1850 / 4★ 2000 / 5★ 2100 / 6★ 2250)).",
+    "Gigawatt Blast: 100% chance to inflict 7.5s Armor Break Debuff (removes 1 Armor Up, reduces Armor Rating by the amount shown (2★ 2550 / 3★ 2775 / 4★ 3000 / 5★ 3150 / 6★ 3375))."
   ],
   "awakening": {
-    "summary": "Expertise (All Attacks): Beam attacks gain up to +X Critical Damage Rating (2★ 168.13-1041.7 / 3★ 182.97-1133.62 / 4★ 197.8-1225.53 / 5★ 207.69-1547.85 / 6★ 222.53-1658.41); Beam attack damage is not reduced by Blocking once a Combo of 15+ hits is reached.",
+    "summary": "Expertise (All Attacks): Beam attacks gain up to this much extra Critical Damage Rating (2★ 168.13-1041.7 / 3★ 182.97-1133.62 / 4★ 197.8-1225.53 / 5★ 207.69-1547.85 / 6★ 222.53-1658.41); Beam attack damage is not reduced by Blocking once a Combo of 15+ hits is reached.",
     "needed": "Nice to Have",
     "sigLevel": "Raises beam Critical Damage and lets beams hit through Block at high combo."
   },

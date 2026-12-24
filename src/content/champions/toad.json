@@ -19,11 +19,11 @@
     "Heavy hits: instant 103.8 to 5983.8 (2★ to 7★) Poison per stack used.",
     "Near a wall: Regeneration and Prowess.",
     "Special 1 (Prehensile Poke): On activation, gain a Paralytic Secretion Regeneration Passive. Last hit is a Tongue Attack (100% chance to inflict Paralytic Poison Debuff on contact).",
-    "Special 2 (Paralytic Whip): On activation, inflict a Slow Passive for 30 seconds. First 3 hits are Tongue Attacks. Each hit inflicts an Instant Poison dealing a burst of X Direct Damage (86.5 / 229 / 574 / 1150.5 / 1963.5 / 4986.5). At end of attack, removes all personal Prowess Passives.",
-    "Special 3 (Slippery Escape): Inflicts a X Paralytic Poison Passive (173 / 458 / 1148 / 2301 / 3297 / 9973) for 25 seconds. Removes all personal Prowess Passives."
+    "Special 2 (Paralytic Whip): On activation, inflict a Slow Passive for 30 seconds. First 3 hits are Tongue Attacks. Each hit inflicts an Instant Poison dealing a burst of Direct Damage (86.5 / 229 / 574 / 1150.5 / 1963.5 / 4986.5). At end of attack, removes all personal Prowess Passives.",
+    "Special 3 (Slippery Escape): Inflicts a Paralytic Poison Passive (173 / 458 / 1148 / 2301 / 3297 / 9973) for 25 seconds. Removes all personal Prowess Passives."
   ],
   "awakening": {
-    "summary": "Paralytic Resins - Always Active: When any Stun or personal Poison Debuff is Purified, Cleansed, or prevented by Immunity, gain an indefinite +X% Prowess Passive (5 - 21.25% [2-4 Star] / 5 - 25% [5-7 Star]; max stacks: 10). When a personal Poison Debuff is prevented by Immunity and Toad has 10+ Prowess Passives, consumes all personal Prowess Passives to inflict a 3s Stun Passive.",
+    "summary": "Paralytic Resins - Always Active: When any Stun or personal Poison Debuff is Purified, Cleansed, or prevented by Immunity, gain an indefinite extra Prowess Passive (5 - 21.25% [2-4 Star] / 5 - 25% [5-7 Star]; max stacks: 10). When a personal Poison Debuff is prevented by Immunity and Toad has 10+ Prowess Passives, consumes all personal Prowess Passives to inflict a 3s Stun Passive.",
     "needed": "Nice to Have",
     "sigLevel": "Adds Prowess when Stun or Poison fails."
   },

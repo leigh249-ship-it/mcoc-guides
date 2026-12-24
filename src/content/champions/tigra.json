@@ -9,8 +9,8 @@
   "immunities": [],
   "utility": [
     "Claws and Effect: Alternates triggering Primal Sense and Huntress Sense for 14 seconds (paused while Opponent is Neutralized). Primal Sense deals up to 168.3 to 9723.15 (2★ to 7★) burst Physical Damage on Rupture (+100% during Specials); Huntress Sense gives 10% Miss chance on non-contact Special hits and 10% Power bar on Rupture or Miss. (Unblockable Special hits when Opponent is far away inflict 8s Rupture.)",
-    "Crouching Tiger: Each hit has a 10% chance (+10% flat per damaging Debuff on Opponent) to inflict Rupture dealing X Physical Damage (2★ 168.3 / 3★ 446.25 / 4★ 1119.45 / 5★ 2244 / 6★ 3828.4 / 7★ 9723.15) over 4 seconds.",
-    "Prey for Mercy: Gains both Primal Sense and Huntress Sense for 14 seconds; inflicts a non-stacking indefinite Rupture dealing X Physical Damage (2★ 9.9 / 3★ 26.25 / 4★ 65.85 / 5★ 132 / 6★ 225.2 / 7★ 571.95) every 0.5 seconds (removed and reapplied on each Unblockable strike)."
+    "Crouching Tiger: Each hit has a 10% chance (+10% flat per damaging Debuff on Opponent) to inflict Rupture dealing Physical Damage (2★ 168.3 / 3★ 446.25 / 4★ 1119.45 / 5★ 2244 / 6★ 3828.4 / 7★ 9723.15) over 4 seconds.",
+    "Prey for Mercy: Gains both Primal Sense and Huntress Sense for 14 seconds; inflicts a non-stacking indefinite Rupture dealing Physical Damage (2★ 9.9 / 3★ 26.25 / 4★ 65.85 / 5★ 132 / 6★ 225.2 / 7★ 571.95) every 0.5 seconds (removed and reapplied on each Unblockable strike)."
   ],
   "awakening": {
     "summary": "Warrior Spirit (Passive): Starts each fight with Primal Sense and Huntress Sense active for 3-9s.",

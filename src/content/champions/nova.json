@@ -20,7 +20,7 @@
     "Special 3 (Gravimetric Hold): Consumes all Nova Charges and deals 0.5% of damage done as burst Energy Damage per Charge consumed. Re-activates permanent Fury Buff if on cooldown."
   ],
   "awakening": {
-    "summary": "The Human Rocket - Passive: Medium Attacks gain up to X Bonus Attack Rating (86.57-432.6 [2-Star] / 229.19-1145.27 [3-Star] / 574.47-2870.68 [4-Star] / 1150.62-5752.5 [5-Star] / 1963.7-9817.5 [6-Star] / 4987-24932.5 [7-Star]) based on dash distance. At 75+ Nova Charges, Auto-Block triggers Parry (cannot interrupt Specials). Buff duration +20-80%.",
+    "summary": "The Human Rocket - Passive: Medium Attacks gain up to the shown Bonus Attack Rating (86.57-432.6 [2-Star] / 229.19-1145.27 [3-Star] / 574.47-2870.68 [4-Star] / 1150.62-5752.5 [5-Star] / 1963.7-9817.5 [6-Star] / 4987-24932.5 [7-Star]) based on dash distance. At 75+ Nova Charges, Auto-Block triggers Parry (cannot interrupt Specials). Buff duration +20-80%.",
     "needed": "Nice to Have",
     "sigLevel": "Adds Attack to Medium Attacks."
   },

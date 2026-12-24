@@ -31,8 +31,8 @@
       },
       "bySuicidesVerdict": {
         "Not Recommended (Turn OFF)": 19,
-        "Optimal (Keep ON)": 15,
-        "Viable (Alt Team / Partial)": 15
+        "Optimal (Keep ON)": 14,
+        "Viable (Alt Team / Partial)": 16
       }
     },
     "filters": {
@@ -135,8 +135,8 @@
   "suicidesGuide": {
     "summary": {
       "totalChallenges": 49,
-      "optimal": 15,
-      "viable": 15,
+      "optimal": 14,
+      "viable": 16,
       "notRecommended": 19
     },
     "masterySetup": [
@@ -1644,7 +1644,7 @@
         "verdict": "Viable (Alt Team / Partial)",
         "verdictKey": "viable",
         "teams": "5-Star King Groot (MVP path carry), Ultron (double immune), Wolverine (Regen), Joe Fixit, Squirrel Girl (boss only)",
-        "alternateTeamGuide": "5-Star Ultron (MVP — double immune + Bleeds for Medusa), King Groot, Luke Cage, Red Hulk, Wolverine",
+        "alternateTeamGuide": "5-Star Ultron (MVP — double immune + Bleeds for Medusa), King Groot, Wolverine",
         "strategy": "Viable with sustain path carries. King Groot shrugs Bleed/Poison with Fury stacks and heals massively via SP3 (zero Recoil) to clear Biohazard; Ultron is double-immune; keep Squirrel Girl healthy for Medusa and favor heavy/SP3 bleeds over SP1/SP2 spam.",
         "masteryTweaks": "Ultron is the #1 Suicides swap here: double-immune AND applies Bleeds on crits to clear Medusa's Bloody Mess node without special spam. Pair with Luke Cage (Bleed immune) or King Groot (sheds Debuffs with Fury and regenerates) for the path.",
         "hazards": "Medusa's Bloody Mess node; Squirrel Girl loses health quickly to Recoil and Poison."
@@ -2009,7 +2009,7 @@
             "fightNumber": 2,
             "defender": "Luke Cage",
             "primaryChamp": "Spider-Man (Stealth Suit)",
-            "backupChamp": "She-Hulk",
+            "backupChamp": null,
             "notes": "Every 20 seconds he turns Unstoppable and Unblockable until you intercept him. Keep Slow running so it never starts, reload with Special 3 and be ready to dodge for a long time."
           },
           {
@@ -2302,162 +2302,162 @@
         "rating": "4/5 - Very Hard"
       },
       "standard": {
-        "teams": "Kate Bishop, Ægon, Stryfe, Shang-Chi, Longshot, Void, Falcon, Shuri, Wong, She-Hulk, Captain America (IW) (verified #Carina's Challengers pool)",
-        "strategy": "Take Path 1; ramp Ægon or carry with Kate Bishop/Shang-Chi/Stryfe, bring Longshot/Wong for buff-heavy Cosmics (CMM, VTD, Cull), Void/Shuri for regen/control fights, and Falcon/Ægon/Shang-Chi for Nameless Collector."
+        "teams": "Shang-Chi, Falcon, Longshot, Void, She-Hulk, Guillotine 2099, Warlock, Doctor Voodoo",
+        "strategy": "Take Path 1. Use Shang-Chi and Falcon for most fights, Longshot or Doctor Voodoo for buff-heavy Cosmics (CMM, VTD, Cull), Void for regen/control fights, and Falcon/Shang-Chi for Nameless Collector."
       },
       "suicides": {
         "verdict": "Optimal (Keep ON)",
         "verdictKey": "optimal",
-        "teams": "Immortal Abomination (MVP — loves Poison), Crossbones (shrugs debuffs into Fury), Ægon (Tenacity shrugs at 100+ combo), She-Hulk (Poison immune), Morningstar (Bleed immune), Stryfe",
-        "alternateTeamGuide": "Ægon (MVP — shrugs Suicides), Kingpin (Rage + Willpower), Guillotine 2099, Warlock, Diablo (heals from Poison), Claire Voyant",
-        "strategy": "Strong with Recoil-friendly #Carina's Challengers. Immortal Abomination converts Liquid Courage into Acid Burn pressure + healing; Crossbones shrugs Bleed/Poison into Fury stacks; Ægon shrugs debuffs once ramped; She-Hulk ignores Poison (rely on SP3/basics to dodge Recoil).",
-        "masteryTweaks": "Ægon + Kingpin + Diablo/G2099 make Abyss much faster with Suicides ON. Kingpin turns Bleed/Poison into instant Rage + Willpower heals; Ægon purifies debuffs and clears skirmish caps with +60% attack.",
-        "hazards": "Abyss Collector (rely on Ægon ramped basics/heavies/SP3 rather than SP1/SP2)."
+        "teams": "Immortal Abomination (MVP — loves Poison), Crossbones (shrugs debuffs into Fury), She-Hulk (Poison immune), Morningstar (Bleed immune), Warlock",
+        "alternateTeamGuide": "Guillotine 2099, Warlock, Diablo (heals from Poison), Crossbones",
+        "strategy": "Workable with Recoil-friendly #Carina's Challengers. Immortal Abomination converts Liquid Courage into Acid Burn pressure + healing; Crossbones shrugs Bleed/Poison into Fury stacks; She-Hulk ignores Poison (rely on SP3/basics to dodge Recoil).",
+        "masteryTweaks": "Diablo and Immortal Abomination turn Liquid Courage into healing, and Warlock and Guillotine 2099 ignore both Bleed and Poison.",
+        "hazards": "Abyss Collector (rely on basics, Heavies and SP3 rather than SP1/SP2)."
       },
       "pathGuide": {
         "pathName": "Abyss of Legends — Path 1 (Easy Path, 20 Fights)",
-        "recommendedTeam": "Ægon (or Kate Bishop), Wong (or Longshot), Shuri, Void, Falcon (or Shang-Chi / She-Hulk)",
-        "globalNotes": "All champs must carry the #Carina's Challengers tag. Kate Bishop + Wong + Shuri is the cheapest modern combo; Ægon remains the fastest Collector nuke.",
+        "recommendedTeam": "Shang-Chi, Falcon, Longshot, Void, She-Hulk (or Guillotine 2099 / Warlock)",
+        "globalNotes": "All champs must carry the #Carina's Challengers tag. Newer champions such as Kate Bishop, Wong, Shuri and Ægon do not have it. Picks were matched to the required tag using class advantage and the champion pages; they have not been tested in these fights.",
         "pathFights": [
           {
             "fightNumber": 1,
             "defender": "Thing",
-            "primaryChamp": "Ægon / Kate Bishop",
-            "backupChamp": "Shang-Chi / Stryfe",
-            "notes": "At 15 rock stacks he turns Unstoppable. Count them and bait a Special before then. Matchup: Ramp Ægon's combo early on Thing (or solo with Kate Bishop Coldsnap/Caltrops); count to 15 Rock Stacks."
+            "primaryChamp": "Shang-Chi",
+            "backupChamp": "Falcon / Crossbones",
+            "notes": "At 15 rock stacks he turns Unstoppable. Count them and bait a Special before then. Matchup: Skill beats Science, so this is a class advantage. Count to 15 Rock Stacks."
           },
           {
             "fightNumber": 2,
             "defender": "Omega Red",
-            "primaryChamp": "Ægon / Shuri",
-            "backupChamp": "Kate Bishop / Void",
-            "notes": "Spores build while you stand close and Degenerate you. Back off between combos; Bleeding him speeds them up. Matchup: Keep distance to shed Death Spores; Shuri's non-contact shocks avoid spore buildup completely."
+            "primaryChamp": "Warlock / Guillotine 2099",
+            "backupChamp": "Ultron",
+            "notes": "Spores build while you stand close and Degenerate you. Back off between combos; Bleeding him speeds them up. Matchup: Tech beats Mutant. Keep your distance to shed Death Spores."
           },
           {
             "fightNumber": 3,
             "defender": "Quake",
-            "primaryChamp": "Ægon / Kate Bishop",
-            "backupChamp": "Shuri / Shang-Chi",
-            "notes": "A very long health bar. Punish Heavy charges at once or you are Concussed. Matchup: 5.77M HP punching bag for ramped Ægon or Kate Bishop; bait SP1."
+            "primaryChamp": "Shang-Chi",
+            "backupChamp": "Falcon",
+            "notes": "A very long health bar. Punish Heavy charges at once or you are Concussed. Matchup: Skill beats Science, so this is a class advantage. A 5.77M HP fight; bait SP1."
           },
           {
             "fightNumber": 4,
             "defender": "Medusa",
-            "primaryChamp": "Wong / Longshot",
-            "backupChamp": "Kate Bishop / Ægon",
-            "notes": "Unstoppable every 30 seconds unless you Nullify a buff; Auto-Block at three Furies. Matchup: Mystics (Wong / Longshot) handle Medusa's Furies and Auto-Block cleanly."
+            "primaryChamp": "Longshot / Doctor Voodoo",
+            "backupChamp": "Diablo",
+            "notes": "Unstoppable every 30 seconds unless you Nullify a buff; Auto-Block at three Furies. Matchup: Mystics handle Medusa's Furies and Auto-Block."
           },
           {
             "fightNumber": 5,
             "defender": "Mephisto",
-            "primaryChamp": "Void / Human Torch (not tagged — use Shuri / Wong)",
-            "backupChamp": "Ægon / Kate Bishop",
-            "notes": "Incinerate aura, your buffs are blocked at the start and he regenerates heavily below 30%. Matchup: Void's Petrify reverses/halts Mephisto's Regen; Wong/Shuri ignore Aura chip comfortably."
+            "primaryChamp": "Void",
+            "backupChamp": "She-Hulk",
+            "notes": "Incinerate aura, your buffs are blocked at the start and he regenerates heavily below 30%. Matchup: Void's Petrify reverses/halts Mephisto's Regen, and Science beats Mystic."
           },
           {
             "fightNumber": 6,
             "defender": "Captain Marvel (Movie)",
-            "primaryChamp": "Wong / Longshot",
-            "backupChamp": "Kate Bishop / Ægon",
+            "primaryChamp": "Longshot / Doctor Voodoo",
+            "backupChamp": "Diablo",
             "notes": "Unstoppable every 30 seconds unless you Nullify, and Indestructible at 25 Binary charges. Matchup: Mystic control melts Binary buffs; watch CMM's Power Gain."
           },
           {
             "fightNumber": 7,
             "defender": "Ghost",
-            "primaryChamp": "Ægon / Kate Bishop",
-            "backupChamp": "Falcon / Shang-Chi",
-            "notes": "Armor Break her: hitting into her Armor Up ten times steals all your Power. She Phases often. Matchup: Wait out Phase; Falcon's Lock-On shuts down Ghost's Phase and crit mechanics completely!"
+            "primaryChamp": "Falcon",
+            "backupChamp": "Shang-Chi",
+            "notes": "Armor Break her: hitting into her Armor Up ten times steals all your Power. She Phases often. Matchup: Wait out Phase; Falcon's Lock-On shuts down Ghost's Phase."
           },
           {
             "fightNumber": 8,
             "defender": "Iron Man (Infinity War)",
-            "primaryChamp": "Ægon / Shuri",
-            "backupChamp": "Kate Bishop / Shang-Chi",
-            "notes": "Armor Break him. Below 15% he Auto-Blocks and gains Power constantly. Matchup: Ramped Ægon (True Accuracy) or Shuri (unblockable/non-contact shocks) bypasses IMIW's final 15% Auto-Block."
+            "primaryChamp": "Falcon",
+            "backupChamp": "Shang-Chi",
+            "notes": "Armor Break him. Below 15% he Auto-Blocks and gains Power constantly. Matchup: Save a Special for the final 15%, where he Auto-Blocks."
           },
           {
             "fightNumber": 9,
             "defender": "Joe Fixit",
-            "primaryChamp": "Void / Ægon",
-            "backupChamp": "Kate Bishop / Shuri",
-            "notes": "Every 10 seconds he gains a buff or you take a debuff; SP3 strips his buffs. His Hearts regeneration can undo a whole run. Matchup: Void shuts down Hearts Regen completely; ramped Ægon or Kate clears his 5.78M HP cleanly."
+            "primaryChamp": "Void",
+            "backupChamp": "Shang-Chi",
+            "notes": "Every 10 seconds he gains a buff or you take a debuff; SP3 strips his buffs. His Hearts regeneration can undo a whole run. Matchup: Void shuts down Hearts Regen; Shang-Chi has class advantage."
           },
           {
             "fightNumber": 10,
             "defender": "Mordo",
             "primaryChamp": "Void / Falcon",
-            "backupChamp": "Ægon / Kate Bishop",
+            "backupChamp": "She-Hulk",
             "notes": "Astral Evade triggers even from the 1% Abyss Evade, and he builds Power while blocking. Do not hit into his Parry. Matchup: Falcon's Lock-On bypasses Astral Evade; Void ticks Mordo down safely without hitting into stun."
           },
           {
             "fightNumber": 11,
             "defender": "Venom the Duck",
-            "primaryChamp": "Longshot / Wong",
-            "backupChamp": "Ægon / Kate Bishop",
-            "notes": "Unstoppable every 30 seconds unless you Nullify, with fast-stacking buffs. Matchup: Longshot SP2 obliterates buff-stacked VtD; Wong sustains endlessly through 5.78M HP."
+            "primaryChamp": "Longshot",
+            "backupChamp": "Doctor Voodoo",
+            "notes": "Unstoppable every 30 seconds unless you Nullify, with fast-stacking buffs. Matchup: Longshot SP2 obliterates buff-stacked VtD."
           },
           {
             "fightNumber": 12,
             "defender": "Howard the Duck",
-            "primaryChamp": "Ægon / Kate Bishop",
-            "backupChamp": "Shuri / Shang-Chi",
-            "notes": "Heavy Armor Ups that steal your Power after ten hits. Armor Break early. Matchup: Ramped Ægon or Kate shreds Howard's ISO-Loader Armor Ups cleanly."
+            "primaryChamp": "Shang-Chi",
+            "backupChamp": "Falcon",
+            "notes": "Heavy Armor Ups that steal your Power after ten hits. Armor Break early. Matchup: Break Howard's ISO-Loader Armor Ups before they stack."
           },
           {
             "fightNumber": 13,
             "defender": "Hyperion",
-            "primaryChamp": "Wong / Longshot",
-            "backupChamp": "Kate Bishop / Ægon",
-            "notes": "Very fast Power gain towards a lethal SP3. Keep him throwing SP1 and SP2. Matchup: Bait SP1/SP2 aggressively; Longshot/Wong punish his constant Power Gain buffs."
+            "primaryChamp": "Longshot",
+            "backupChamp": "Doctor Voodoo",
+            "notes": "Very fast Power gain towards a lethal SP3. Keep him throwing SP1 and SP2. Matchup: Bait SP1/SP2 aggressively; Longshot punishes his constant Power Gain buffs."
           },
           {
             "fightNumber": 14,
             "defender": "The Champion",
-            "primaryChamp": "Wong / She-Hulk",
-            "backupChamp": "Kate Bishop / Ægon",
-            "notes": "Unstoppable on a timer and from his own abilities, plus regeneration. Nullify, Stagger or Slow him. Matchup: She-Hulk's Slow or Wong's sustain controls Unstoppable cleanly."
+            "primaryChamp": "She-Hulk",
+            "backupChamp": "Longshot / Doctor Voodoo",
+            "notes": "Unstoppable on a timer and from his own abilities, plus regeneration. Nullify, Stagger or Slow him. Matchup: She-Hulk's Slow controls Unstoppable."
           },
           {
             "fightNumber": 15,
             "defender": "Cyclops (Blue Team)",
-            "primaryChamp": "Ægon / Kate Bishop",
-            "backupChamp": "Shuri / Shang-Chi",
-            "notes": "His Specials alternate: Parry the Spreadshot, then dodge the Overcharged one (Unblockable, cannot Miss). Mixing them up is a knockout. Matchup: 5.78M HP fight; ramped Ægon or Kate clears cleanly—dex beams carefully."
+            "primaryChamp": "Guillotine 2099 / Warlock",
+            "backupChamp": "Ultron",
+            "notes": "His Specials alternate: Parry the Spreadshot, then dodge the Overcharged one (Unblockable, cannot Miss). Mixing them up is a knockout. Matchup: Tech beats Mutant. A 5.78M HP fight; dex beams carefully."
           },
           {
             "fightNumber": 16,
             "defender": "Loki",
-            "primaryChamp": "Ægon / Kate Bishop",
-            "backupChamp": "Shuri / Void",
-            "notes": "Standing near him drains your Power, and four seconds at zero costs 35% of your health. Matchup: Avoid feeding buffs to Loki; Kate/Shuri/Ægon burn him down steadily."
+            "primaryChamp": "Void",
+            "backupChamp": "She-Hulk",
+            "notes": "Standing near him drains your Power, and four seconds at zero costs 35% of your health. Matchup: Avoid feeding buffs to Loki. Science beats Mystic."
           },
           {
             "fightNumber": 17,
             "defender": "Ægon",
-            "primaryChamp": "Ægon / Kate Bishop",
-            "backupChamp": "Shang-Chi / Shuri",
-            "notes": "Shorter fight. He shrugs off debuffs and gains Fury when struck. Matchup: Bait SP1; high-damage carries clear him well inside the skirmish cap."
+            "primaryChamp": "Shang-Chi",
+            "backupChamp": "Void",
+            "notes": "Shorter fight. He shrugs off debuffs and gains Fury when struck. Matchup: Bait SP1."
           },
           {
             "fightNumber": 18,
             "defender": "Invisible Woman",
-            "primaryChamp": "Ægon / Kate Bishop",
-            "backupChamp": "Shuri / Falcon",
-            "notes": "Filling a bar gives you a Power Sting that Stuns on expiry unless she has a debuff. Keep one on her. Matchup: Falcon's Lock-On shuts down Invisibility; Shuri/Kate bypass Force Field cleanly."
+            "primaryChamp": "Falcon",
+            "backupChamp": "Shang-Chi",
+            "notes": "Filling a bar gives you a Power Sting that Stuns on expiry unless she has a debuff. Keep one on her. Matchup: Falcon's Lock-On shuts down Invisibility, and Skill beats Science."
           },
           {
             "fightNumber": 19,
             "defender": "Cull Obsidian",
-            "primaryChamp": "Wong / Longshot",
-            "backupChamp": "Kate Bishop / Ægon",
-            "notes": "Unstoppable every 30 seconds unless you Nullify; big Unblockable damage from Rout. Matchup: 5.78M HP buff-heavy fight; Wong/Longshot or 999-combo Ægon shreds him."
+            "primaryChamp": "Longshot",
+            "backupChamp": "Doctor Voodoo",
+            "notes": "Unstoppable every 30 seconds unless you Nullify; big Unblockable damage from Rout. Matchup: A 5.78M HP buff-heavy fight that suits Mystics."
           },
           {
             "fightNumber": 20,
             "defender": "Nameless Collector (Boss)",
-            "primaryChamp": "Ægon (MVP) / Falcon",
-            "backupChamp": "Kate Bishop / Shang-Chi",
-            "notes": "Burst him before 85%, then no single hit can take more than 1% of his health. Knock him down to clear each Time Warp. From 55% his Specials cannot be avoided by Miss, Evade or Auto-Block. Below 10%, 20 Displacement stacks is a knockout, so only Parry or hit. Matchup: 999-combo Ægon (True Accuracy + massive crits) is the classic Collector nuke; Falcon's Lock-On + Shang-Chi Slow also chip cleanly."
+            "primaryChamp": "Falcon / Shang-Chi",
+            "backupChamp": "Void",
+            "notes": "Burst him before 85%, then no single hit can take more than 1% of his health. Knock him down to clear each Time Warp. From 55% his Specials cannot be avoided by Miss, Evade or Auto-Block. Below 10%, 20 Displacement stacks is a knockout, so only Parry or hit. Matchup: Falcon's Lock-On and Shang-Chi's Slow both chip him cleanly. This is a long fight without Ægon, so bring revives."
           }
         ]
       },
@@ -2597,9 +2597,9 @@
         "verdict": "Optimal (Keep ON)",
         "verdictKey": "optimal",
         "teams": "Ghost (MVP), Red Hulk (converts Poison to Heat Charges), Crossbones (shrugs Bleed/Poison into Fury), Luke Cage (Bleed immune), Baron Zemo (Cleanses Bleed/Poison), Juggernaut",
-        "alternateTeamGuide": "Ghost (MVP), Omega Red, Crossbones (shrugs Suicides into Fury), Red Hulk, Luke Cage, Juggernaut, Baron Zemo",
+        "alternateTeamGuide": "Ghost (MVP), Crossbones (shrugs Suicides into Fury), Red Hulk, Luke Cage, Juggernaut, Baron Zemo",
         "strategy": "Very strong with Suicides. Ghost turns Double Edge/Liquid Courage into huge Fury buffs via Phase; Red Hulk converts Liquid Courage into Heat Charges immediately; Crossbones & Zemo purify/cleanse Suicides; Luke Cage ignores Bleed and tanks SP3s.",
-        "masteryTweaks": "Loaded with Suicides gods. Use Ghost/Omega Red/Crossbones/Red Hulk to crush the path (and overlap Brotherhood via Juggernaut); stick to high-burst specials or SP3 on Thanos.",
+        "masteryTweaks": "Loaded with Suicides gods. Use Ghost/Crossbones/Red Hulk to crush the path (and overlap Brotherhood via Juggernaut); stick to high-burst specials or SP3 on Thanos.",
         "hazards": "Kraven/Ikaris/MODOK path hazards; Nameless Thanos special prompts."
       },
       "pathGuide": {
@@ -2721,7 +2721,7 @@
             "fightNumber": 2,
             "defender": "Ikaris",
             "primaryChamp": "Juggernaut",
-            "backupChamp": "Scarlet Witch / Rogue",
+            "backupChamp": "Scarlet Witch (Classic) / Rogue",
             "notes": "Knock him down to drop his Protection. Do not intercept his dash, which makes him debuff immune, and remember Stuns give him Fury. Matchup: Juggernaut crushes Ikaris's buff/energize loops with Mystic class advantage."
           },
           {
@@ -2762,7 +2762,7 @@
           {
             "fightNumber": 8,
             "defender": "Dormammu",
-            "primaryChamp": "Juggernaut / Scarlet Witch",
+            "primaryChamp": "Juggernaut / Scarlet Witch (Classic)",
             "backupChamp": "Rogue / Toad",
             "notes": "You need three buffs to damage him. Knock him down to move your Degeneration onto him, and wait out the Evade and Unstoppable after his Specials. Matchup: Keep buffs controlled to minimize Dormammu's Degen; bait SP2."
           },
@@ -2796,76 +2796,76 @@
         "rating": "3/5 - Hard"
       },
       "standard": {
-        "teams": "America Chavez (MVP), Kushala, Cosmic Ghost Rider, Absorbing Man, Future Ant-Man, Ghost Rider, Dormammu, The Hood",
-        "strategy": "Take the path best matched to your trio (use mid-path swap if needed); CGR and America Chavez nuke path fights, Kushala/Absorbing Man control buffs and immunities, and Chavez/Absorbing Man handle Nameless Thanos cleanly."
+        "teams": "America Chavez (MVP), Kushala, Cosmic Ghost Rider, Future Ant-Man, Ghost Rider, Dormammu, The Hood",
+        "strategy": "Take the path best matched to your trio (use mid-path swap if needed); CGR and America Chavez nuke path fights, Kushala controls buffs, and Chavez handles Nameless Thanos cleanly."
       },
       "suicides": {
         "verdict": "Viable (Alt Team / Partial)",
         "verdictKey": "viable",
-        "teams": "Absorbing Man (MVP — Bleed/Poison/Form immunities + Regen), Dormammu (double immune), Ghost Rider (Bleed immune + Regen), Future Ant-Man (high Bleed resistance + Armor), Cosmic Ghost Rider (Bleed immune)",
-        "alternateTeamGuide": "Dormammu (double immune), Kushala (Bleed immune), Absorbing Man, Ghost Rider (Bleed immune + Regen), America Chavez",
-        "strategy": "Strong with Absorbing Man & Ghost Rider. Absorbing Man ignores/shrugs Bleed & Poison and heals via forms; Dormammu is double-immune; CGR is Bleed-immune and finishes fast with SP2/SP3 bursts; lean on SP3 where possible to avoid Recoil on Thanos.",
-        "masteryTweaks": "Use mid-path swap node after clearing fights 1–4 with a Suicides carry. Dormammu is double-immune and Kushala/Ghost Rider ignore Bleed; limit SP1/SP2 spam on Chavez/Abs Man before Thanos.",
-        "hazards": "Heavy special cycling on Chavez/Kushala/Absorbing Man incurs Recoil."
+        "teams": "Dormammu (MVP — double immune), Ghost Rider (Bleed immune + Regen), Future Ant-Man (high Bleed resistance + Armor), Cosmic Ghost Rider (Bleed immune)",
+        "alternateTeamGuide": "Dormammu (double immune), Kushala (Bleed immune), Ghost Rider (Bleed immune + Regen), America Chavez",
+        "strategy": "Workable with Dormammu & Ghost Rider. Dormammu is double-immune; Ghost Rider ignores Bleed and heals; CGR is Bleed-immune and finishes fast with SP2/SP3 bursts; lean on SP3 where possible to avoid Recoil on Thanos.",
+        "masteryTweaks": "Use mid-path swap node after clearing fights 1–4 with a Suicides carry. Dormammu is double-immune and Kushala/Ghost Rider ignore Bleed; limit SP1/SP2 spam on Chavez before Thanos.",
+        "hazards": "Heavy special cycling on Chavez/Kushala incurs Recoil."
       },
       "pathGuide": {
         "pathName": "Eternity of Pain – Acceptance (Right Path (or Left Path), 8 Fights + Nameless Thanos)",
-        "recommendedTeam": "America Chavez (MVP), Kushala, Absorbing Man (or Cosmic Ghost Rider / Future Ant-Man / Dormammu)",
-        "globalNotes": "3-champ team with mid-path swap node after Fight 4. America Chavez + Kushala + Absorbing Man can clear almost any node in EoP.",
+        "recommendedTeam": "America Chavez (MVP), Kushala, Future Ant-Man (or Cosmic Ghost Rider / Dormammu)",
+        "globalNotes": "3-champ team with mid-path swap node after Fight 4. America Chavez, Kushala and Future Ant-Man cover most of the nodes between them. Picks were matched to the required tag using class advantage and the champion pages; they have not been tested in these fights.",
         "pathFights": [
           {
             "fightNumber": 1,
             "defender": "Peni Parker",
             "primaryChamp": "Future Ant-Man / Cosmic Ghost Rider",
-            "backupChamp": "America Chavez / Absorbing Man",
+            "backupChamp": "America Chavez",
             "notes": "Stay close (you heal up close and take damage far away), land a Special at least every 10 seconds, and reset your Light, Medium and Heavy charges with Specials. Well-timed blocks build a fuse that explodes. Matchup: Power-control or burst through Sync Shield cleanly."
           },
           {
             "fightNumber": 2,
             "defender": "Ikaris",
             "primaryChamp": "America Chavez / Kushala",
-            "backupChamp": "Absorbing Man",
+            "backupChamp": "Cosmic Ghost Rider",
             "notes": "Knock him down to drop his Protection. Do not intercept his dash, which makes him debuff immune, and remember Stuns give him Fury. Matchup: Chavez's Negative Dimensions punish Ikaris's Power Gain; Kushala melts his buffs."
           },
           {
             "fightNumber": 3,
             "defender": "Scorpion",
-            "primaryChamp": "Absorbing Man / Future Ant-Man",
-            "backupChamp": "America Chavez",
-            "notes": "Spend each bar within 8 seconds of filling it but never sit at zero, leave 15 seconds between Specials and knock him down to drop his Protection. Matchup: Absorbing Man's immunities and Regen shrug Scorpion's Sting pressure."
+            "primaryChamp": "Future Ant-Man",
+            "backupChamp": "Cosmic Ghost Rider",
+            "notes": "Spend each bar within 8 seconds of filling it but never sit at zero, leave 15 seconds between Specials and knock him down to drop his Protection. Matchup: Scorpion has class advantage over Mystics, so use Future Ant-Man or Cosmic Ghost Rider."
           },
           {
             "fightNumber": 4,
             "defender": "Kraven",
             "primaryChamp": "America Chavez / Kushala",
-            "backupChamp": "Absorbing Man",
+            "backupChamp": "Cosmic Ghost Rider",
             "notes": "You gain a bar only when he uses a Special. Do not fall far behind (Root), do not Nullify his buffs, and avoid blocking more than you must. Matchup: Respect Kraven's Root/Traps; Chavez heavy-chains safely."
           },
           {
             "fightNumber": 5,
             "defender": "The Overseer",
-            "primaryChamp": "America Chavez / Absorbing Man",
+            "primaryChamp": "America Chavez",
             "backupChamp": "Kushala / Future Ant-Man",
             "notes": "You are Heal Blocked. Be on a Special when the 20-second Stun is due, keep your Power below his and do not attack into his Well-Timed Block. Matchup: Mid-path swap into all-#Dimensional Being! Manage Encroaching Stun timers with special throws."
           },
           {
             "fightNumber": 6,
             "defender": "Crossbones",
-            "primaryChamp": "Absorbing Man / Kushala",
+            "primaryChamp": "Kushala",
             "backupChamp": "America Chavez",
             "notes": "You need three buffs to damage him. His Block heals him when struck by him on yours and can poison you, and the first hit of the fight places a Curse, so land it. Matchup: Transfer Bane cleanly and punish Crossbones's Furies with Mystic control."
           },
           {
             "fightNumber": 7,
             "defender": "Bishop",
-            "primaryChamp": "Absorbing Man / Future Ant-Man",
+            "primaryChamp": "Future Ant-Man",
             "backupChamp": "America Chavez",
-            "notes": "Stay close to generate Power, pass the Meltdown timer back with a Special, never use the same Special twice in a row and keep making contact. Matchup: Absorbing Man (Magma/Uru form) or Future Ant-Man mitigates Bishop's energy bursts."
+            "notes": "Stay close to generate Power, pass the Meltdown timer back with a Special, never use the same Special twice in a row and keep making contact. Matchup: Future Ant-Man has class advantage over Bishop."
           },
           {
             "fightNumber": 8,
             "defender": "Dormammu",
-            "primaryChamp": "America Chavez / Absorbing Man",
+            "primaryChamp": "America Chavez",
             "backupChamp": "Kushala",
             "notes": "You need three buffs to damage him. Knock him down to move your Degeneration onto him, and wait out the Evade and Unstoppable after his Specials. Matchup: Chavez punishes Dormammu's power gain cleanly; bait SP2."
           },
@@ -2873,7 +2873,7 @@
             "fightNumber": 9,
             "defender": "Nameless Thanos",
             "primaryChamp": "America Chavez (MVP)",
-            "backupChamp": "Absorbing Man / Kushala",
+            "backupChamp": "Kushala / Future Ant-Man",
             "notes": "No Power until 95% health, then stones add up to three bars at 65% and 30%. Back off while he has Death Touch. Matchup: Chavez's heavy-special rhythm and tankiness dominate Nameless Thanos through all 3 phases."
           }
         ],
@@ -2899,85 +2899,85 @@
         "rating": "3/5 - Hard"
       },
       "standard": {
-        "teams": "America Chavez (MVP), She-Hulk, Medusa, Scarlet Witch (Classic), Rogue, Captain Marvel (Movie), Photon, Nico Minoru",
-        "strategy": "Either path + Nameless Thanos (use mid-path swap node if desired); America Chavez and She-Hulk handle Thanos well, and bringing only Scarlet Witch (Classic) + Rogue double-dips Brotherhood of Mutants in the same run."
+        "teams": "She-Hulk, Medusa, Nico Minoru, Captain Marvel (Movie), Scarlet Witch (Classic), Rogue",
+        "strategy": "Either path + Nameless Thanos (use mid-path swap node if desired). She-Hulk and Medusa cover most fights, and bringing only Scarlet Witch (Classic) + Rogue double-dips Brotherhood of Mutants in the same run."
       },
       "suicides": {
         "verdict": "Optimal (Keep ON)",
         "verdictKey": "optimal",
-        "teams": "She-Hulk (Poison immune), Captain Marvel (Movie — Poison immune in Binary), Medusa (Poison immune), Photon (Bleed immune), Rogue (70% shorter debuffs + Life Steal)",
-        "alternateTeamGuide": "Captain Marvel (Movie), Medusa, She-Hulk, Guardian (SP3 nuke), Sasquatch",
-        "strategy": "Very solid with Poison-immune carries. She-Hulk, CMM, and Medusa ignore Liquid Courage completely; Photon ignores Double Edge and hits hard with basic/SP3 loops; avoid SP1/SP2 spam on Thanos to keep Recoil chip manageable.",
-        "masteryTweaks": "CMM, Medusa, and She-Hulk are Poison immune (free +30% attack + Willpower heal w/ 3/3 Coagulate), while Guardian runs an SP3-heavy rotation with huge block proficiency for Thanos.",
-        "hazards": "Recoil if spamming She-Hulk SP1 or Chavez SP2; favor Guardian SP3 / CMM Binary bursts."
+        "teams": "She-Hulk (Poison immune), Captain Marvel (Movie — Poison immune in Binary), Medusa (Poison immune), Rogue (70% shorter debuffs + Life Steal)",
+        "alternateTeamGuide": "Captain Marvel (Movie), Medusa, She-Hulk",
+        "strategy": "Very solid with Poison-immune carries. She-Hulk, CMM, and Medusa ignore Liquid Courage completely; avoid SP1/SP2 spam on Thanos to keep Recoil chip manageable.",
+        "masteryTweaks": "CMM, Medusa, and She-Hulk are Poison immune (free +30% attack + Willpower heal w/ 3/3 Coagulate).",
+        "hazards": "Recoil if spamming She-Hulk SP1; favor CMM Binary bursts."
       },
       "pathGuide": {
         "pathName": "Eternity of Pain – Acceptance (Right Path (or Left Path), 8 Fights + Nameless Thanos)",
-        "recommendedTeam": "America Chavez, She-Hulk, Medusa (or Guardian / Sasquatch / Photon / Nico Minoru / Scarlet Witch Classic)",
-        "globalNotes": "Mid-path swap node after Fight 4. Note: Finishing with Scarlet Witch (Classic) + Rogue double-dips Brotherhood of Mutants.",
+        "recommendedTeam": "She-Hulk, Medusa, Nico Minoru (or Captain Marvel (Movie) / Rogue / Scarlet Witch Classic)",
+        "globalNotes": "Mid-path swap node after Fight 4. Note: Finishing with Scarlet Witch (Classic) + Rogue double-dips Brotherhood of Mutants. Picks were matched to the required tag using class advantage and the champion pages; they have not been tested in these fights.",
         "pathFights": [
           {
             "fightNumber": 1,
             "defender": "Peni Parker",
-            "primaryChamp": "Medusa / Guardian",
-            "backupChamp": "America Chavez / She-Hulk",
+            "primaryChamp": "Medusa",
+            "backupChamp": "She-Hulk",
             "notes": "Stay close (you heal up close and take damage far away), land a Special at least every 10 seconds, and reset your Light, Medium and Heavy charges with Specials. Well-timed blocks build a fuse that explodes. Matchup: Medusa's Armor Shattered shuts down Peni's Tech kit completely!"
           },
           {
             "fightNumber": 2,
             "defender": "Ikaris",
-            "primaryChamp": "America Chavez / Nico Minoru",
-            "backupChamp": "She-Hulk / Sasquatch",
-            "notes": "Knock him down to drop his Protection. Do not intercept his dash, which makes him debuff immune, and remember Stuns give him Fury. Matchup: Chavez and Nico feast on Ikaris's Power Gain & Energize buffs."
+            "primaryChamp": "Nico Minoru",
+            "backupChamp": "She-Hulk / Medusa",
+            "notes": "Knock him down to drop his Protection. Do not intercept his dash, which makes him debuff immune, and remember Stuns give him Fury. Matchup: Nico Minoru feeds on Ikaris's Power Gain & Energize buffs."
           },
           {
             "fightNumber": 3,
             "defender": "Scorpion",
-            "primaryChamp": "She-Hulk / Photon",
-            "backupChamp": "Guardian / Medusa",
+            "primaryChamp": "She-Hulk",
+            "backupChamp": "Medusa",
             "notes": "Spend each bar within 8 seconds of filling it but never sit at zero, leave 15 seconds between Specials and knock him down to drop his Protection. Matchup: She-Hulk is Poison-immune; punish Scorpion's SP2 cleanly."
           },
           {
             "fightNumber": 4,
             "defender": "Kraven",
-            "primaryChamp": "America Chavez / She-Hulk",
-            "backupChamp": "Guardian / Sasquatch",
+            "primaryChamp": "She-Hulk",
+            "backupChamp": "Captain Marvel (Movie)",
             "notes": "You gain a bar only when he uses a Special. Do not fall far behind (Root), do not Nullify his buffs, and avoid blocking more than you must. Matchup: Watch Kraven's Traps and Root; She-Hulk's Slow handles Unstoppable cleanly."
           },
           {
             "fightNumber": 5,
             "defender": "The Overseer",
-            "primaryChamp": "America Chavez / She-Hulk",
-            "backupChamp": "Guardian / Photon",
+            "primaryChamp": "She-Hulk",
+            "backupChamp": "Medusa / Nico Minoru",
             "notes": "You are Heal Blocked. Be on a Special when the 20-second Stun is due, keep your Power below his and do not attack into his Well-Timed Block. Matchup: Mid-path swap here! Time specials cleanly through Encroaching Stun."
           },
           {
             "fightNumber": 6,
             "defender": "Crossbones",
-            "primaryChamp": "Guardian / Medusa",
-            "backupChamp": "She-Hulk / Sasquatch",
-            "notes": "You need three buffs to damage him. His Block heals him when struck by him on yours and can poison you, and the first hit of the fight places a Curse, so land it. Matchup: Transfer Bane cleanly; Guardian's high Block Proficiency keeps HP topped up."
+            "primaryChamp": "Medusa",
+            "backupChamp": "She-Hulk",
+            "notes": "You need three buffs to damage him. His Block heals him when struck by him on yours and can poison you, and the first hit of the fight places a Curse, so land it. Matchup: Transfer Bane cleanly."
           },
           {
             "fightNumber": 7,
             "defender": "Bishop",
-            "primaryChamp": "Guardian / Photon",
-            "backupChamp": "America Chavez / She-Hulk",
-            "notes": "Stay close to generate Power, pass the Meltdown timer back with a Special, never use the same Special twice in a row and keep making contact. Matchup: Guardian's high Energy Resistance and SP2 Shock melt Bishop cleanly."
+            "primaryChamp": "She-Hulk",
+            "backupChamp": "Medusa",
+            "notes": "Stay close to generate Power, pass the Meltdown timer back with a Special, never use the same Special twice in a row and keep making contact. Matchup: No A-Force champion has a class advantage here, so play the node rules above and use whoever has the most health left."
           },
           {
             "fightNumber": 8,
             "defender": "Dormammu",
-            "primaryChamp": "America Chavez / She-Hulk",
-            "backupChamp": "Guardian / Photon",
-            "notes": "You need three buffs to damage him. Knock him down to move your Degeneration onto him, and wait out the Evade and Unstoppable after his Specials. Matchup: Control Dormammu's power cleanly and bait SP2."
+            "primaryChamp": "She-Hulk",
+            "backupChamp": "Nico Minoru / Rogue",
+            "notes": "You need three buffs to damage him. Knock him down to move your Degeneration onto him, and wait out the Evade and Unstoppable after his Specials. Matchup: She-Hulk has class advantage. Control Dormammu's power cleanly and bait SP2."
           },
           {
             "fightNumber": 9,
             "defender": "Nameless Thanos",
-            "primaryChamp": "America Chavez / She-Hulk",
-            "backupChamp": "Guardian / Photon",
-            "notes": "No Power until 95% health, then stones add up to three bars at 65% and 30%. Back off while he has Death Touch. Matchup: She-Hulk's Fury ramps and Chavez's durability make Nameless Thanos very manageable."
+            "primaryChamp": "She-Hulk",
+            "backupChamp": "Medusa / Captain Marvel (Movie)",
+            "notes": "No Power until 95% health, then stones add up to three bars at 65% and 30%. Back off while he has Death Touch. Matchup: She-Hulk's Fury ramps make Nameless Thanos manageable."
           }
         ],
         "mapId": "me_painquest_accpt_quest"
@@ -4000,70 +4000,70 @@
         "rating": "4/5 - Very Hard"
       },
       "standard": {
-        "teams": "Serpent (MVP), Odin, Beta Ray Bill, Angela, Kushala, Heimdall (avoid relying on Hercules — Necropolis nerfs his immortality)",
-        "strategy": "Clear Path 1 from Titania through the midpoint (7 fights, no Grandmaster). Use Serpent to carry Titania/path fights (his cheat-death/burst holds up well), Odin for prefights & damage, Beta Ray Bill/Angela for power-burn/bleed-free DPS, and Heimdall for single-hit cheat-death safety."
+        "teams": "Serpent (MVP), Odin, Angela, Heimdall, Shathra, Thing (avoid relying on Hercules — Necropolis nerfs his immortality)",
+        "strategy": "Clear Path 1 from Titania through the midpoint (7 fights, no Grandmaster). Use Serpent to carry Titania/path fights (his cheat-death/burst holds up well), Odin for prefights & damage, Angela for bleed-free DPS, and Heimdall for single-hit cheat-death safety."
       },
       "suicides": {
         "verdict": "Viable (Alt Team / Partial)",
         "verdictKey": "viable",
-        "teams": "Angela (MVP — high sig shrugs debuffs + Willpower heals), Beta Ray Bill (high sustain), Serpent, Odin, Heimdall",
-        "alternateTeamGuide": "Angela (MVP — high sig shrugs Suicides + Willpower), Odin (prefights for Angela), Beta Ray Bill, Serpent, Heimdall",
-        "strategy": "Viable with Angela & Odin prefights. Max-sig Angela reduces Double Edge/Liquid Courage duration to near-zero for continuous Willpower healing; Serpent & Beta Ray Bill benefit from +60% attack (use SP3/basic loops when HP is tight to limit Recoil chip across long Necropolis health pools).",
-        "masteryTweaks": "Put Odin's 3 prefights on max-sig Angela so Double Edge/Liquid Courage drop almost instantly while she net-heals via Willpower with +60% attack. Use Serpent/BRB with SP3-heavy rotations.",
+        "teams": "Angela (MVP — high sig shrugs debuffs + Willpower heals), Serpent, Odin, Heimdall",
+        "alternateTeamGuide": "Angela (MVP — high sig shrugs Suicides + Willpower), Odin (prefights for Angela), Serpent, Heimdall",
+        "strategy": "Viable with Angela & Odin prefights. Max-sig Angela reduces Double Edge/Liquid Courage duration to near-zero for continuous Willpower healing; Serpent benefits from +60% attack (use SP3/basic loops when HP is tight to limit Recoil chip across long Necropolis health pools).",
+        "masteryTweaks": "Put Odin's 3 prefights on max-sig Angela so Double Edge/Liquid Courage drop almost instantly while she net-heals via Willpower with +60% attack. Use Serpent with SP3-heavy rotations.",
         "hazards": "5M+ HP Necropolis fights punish SP1/SP2 Recoil heavily; Hercules immortality is nerfed in Necro."
       },
       "pathGuide": {
         "pathName": "The Necropolis — Path 1 Half-Path (Titania to Psycho-Man, 7 Fights — No Grandmaster)",
-        "recommendedTeam": "Serpent (MVP), Odin (Prefights), Beta Ray Bill, Angela, Kushala (or Heimdall)",
-        "globalNotes": "Half-path challenge: it stops after fight 7 (Psycho-Man) and the Grandmaster is not required. Do not rely on Hercules, whose immortality is weakened here. Well-timed Blocks Tranquilize you throughout, and from the fourth fight defenders Evade half of your Mediums and hurt you for striking them against the wall.",
+        "recommendedTeam": "Serpent (MVP), Odin (Prefights), Angela, Heimdall, Shathra (or Thing)",
+        "globalNotes": "Half-path challenge: it stops after fight 7 (Psycho-Man) and the Grandmaster is not required. Do not rely on Hercules, whose immortality is weakened here. Well-timed Blocks Tranquilize you throughout, and from the fourth fight defenders Evade half of your Mediums and hurt you for striking them against the wall. Picks were matched to the required tag using class advantage and the champion pages; they have not been tested in these fights.",
         "pathFights": [
           {
             "fightNumber": 1,
             "defender": "Titania",
             "primaryChamp": "Serpent",
-            "backupChamp": "Angela / Beta Ray Bill",
+            "backupChamp": "Angela",
             "notes": "Each well-timed block builds Tranquilize on you, so block with purpose. Do not dash back twice in quick succession unless you mean to pause her Haymakers. Matchup: Keep her cornered so she doesn't dash-trigger Haymaker; if Haymaker activates, dash back once and whiff a light to wait it out."
           },
           {
             "fightNumber": 2,
             "defender": "Vision (Aarkus)",
-            "primaryChamp": "Kushala / Serpent",
+            "primaryChamp": "Serpent / Shathra",
             "backupChamp": "Angela / Odin",
-            "notes": "Each well-timed block Tranquilizes you. An SP3 Special Locks you for 6 seconds, and Armor Break or Coldsnap immunity or Purify feeds him Power. Matchup: Kushala melts his Power Gain/Armor buffs via Soul Barb; Serpent's Coldsnap immunity + burst also carries cleanly."
+            "notes": "Each well-timed block Tranquilizes you. An SP3 Special Locks you for 6 seconds, and Armor Break or Coldsnap immunity or Purify feeds him Power. Matchup: Serpent's Coldsnap immunity + burst carries cleanly; Shathra has class advantage."
           },
           {
             "fightNumber": 3,
             "defender": "Omega Sentinel",
-            "primaryChamp": "Serpent / Beta Ray Bill",
-            "backupChamp": "Odin / Kushala",
+            "primaryChamp": "Serpent",
+            "backupChamp": "Odin / Heimdall",
             "notes": "Three phases: her Auto-Block can Parry you from the start, Critical Hits give her Armor Up below 70%, and blocking makes her Armor Break immune below 40%. Matchup: Watch Auto-Block Incinerates and rooted specials; Odin's True Strike or Serpent's True Focus cuts right through Auto-Block."
           },
           {
             "fightNumber": 4,
             "defender": "Air-Walker",
-            "primaryChamp": "Serpent / Kushala",
-            "backupChamp": "Odin / Beta Ray Bill",
+            "primaryChamp": "Serpent / Shathra",
+            "backupChamp": "Odin / Angela",
             "notes": "Knock him down at least every 15 seconds or he gains his Power of Galactus and three bars. He Evades half of Medium attacks, and keep him out of the corner. Matchup: KNOCK HIM DOWN before his 15-second timer expires or he goes Unstoppable + massive Regen; never let him hit SP3."
           },
           {
             "fightNumber": 5,
             "defender": "Captain Britain",
             "primaryChamp": "Serpent / Angela",
-            "backupChamp": "Beta Ray Bill / Odin",
+            "backupChamp": "Odin / Heimdall",
             "notes": "She Evades half of Medium attacks. A debuff Purified off you reverses your controls. Do not fight with her back to the wall using contact hits. Matchup: Watch Reverse Controls from Exhaustion/Prowess; block first hit of SP1 and dex second, or carry with Serpent's burst."
           },
           {
             "fightNumber": 6,
             "defender": "Wiccan",
             "primaryChamp": "Serpent / Angela",
-            "backupChamp": "Beta Ray Bill / Odin",
+            "backupChamp": "Odin / Thing",
             "notes": "Keep your bar count different from theirs: 12 seconds level and they steal all your Power. Mind the wall. Matchup: Watch Neutralize/Incinerate (avoid spamming buffs into Neutralize); high-sig Angela shrugs debuffs cleanly."
           },
           {
             "fightNumber": 7,
             "defender": "Psycho-Man",
             "primaryChamp": "Serpent / Odin",
-            "backupChamp": "Beta Ray Bill / Angela",
+            "backupChamp": "Angela / Heimdall",
             "notes": "Perform the action the Control Box asks for (Heavy, Special or Block) within 12 seconds or lose your buffs and 15% health. Matchup: Follow his 3 Control Box prompts (Block an attack, throw a Special, throw a Heavy) to avoid burst damage. Challenge completes here!"
           }
         ],
@@ -4178,70 +4178,70 @@
         "rating": "4/5 - Very Hard"
       },
       "standard": {
-        "teams": "Kate Bishop (MVP), Shuri, Ægon, Wong, Shang-Chi, Wiccan, Void",
-        "strategy": "Clear Path 4 from Jubilee through the midpoint (no Grandmaster). Kate Bishop's Coldsnap/Caltrops loops melt most defenders (with Shuri handling crit-punish/shock matchups and Wong/Ægon as backup carries); watch trap node timing closely."
+        "teams": "Shang-Chi, Guillotine 2099, Warlock, Void, Falcon, She-Hulk",
+        "strategy": "Clear Path 4 from Jubilee through the midpoint (no Grandmaster). Guillotine 2099 and Warlock take the Mutants, Shang-Chi and Falcon the Science champions, and Void handles Diablo; watch trap node timing closely."
       },
       "suicides": {
-        "verdict": "Optimal (Keep ON)",
-        "verdictKey": "optimal",
-        "teams": "Ægon (MVP — shrugs debuffs at 100+ combo), Immortal Abomination (loves Poison), Crossbones (shrugs debuffs into Fury), She-Hulk (Poison immune), Shuri (use SP3)",
-        "alternateTeamGuide": "Ægon (MVP — shrugs Suicides), Kingpin (Rage + Willpower), Guillotine 2099, Warlock, Diablo (Poison heals)",
-        "strategy": "Strong if running Ægon or iBom, rough for Kate Bishop/Wong. Turn Suicides OFF if carrying with Kate Bishop (SP1 spam + Recoil drains her fast); if keeping Suicides ON, ramp Ægon to shrug debuffs and pair with iBom/She-Hulk/Crossbones, relying on basic combos & SP3 to avoid Recoil.",
-        "masteryTweaks": "Swap off Kate Bishop (who hates Recoil due to constant SP1 spam) and make Ægon your primary carry. Ramped Ægon purifies both debuffs and tears through Path 4 using basics/heavies/SP3.",
-        "hazards": "Standard MVPs Kate Bishop, Shuri, and Wong take heavy Recoil/Poison chip—don't pair them with Suicides."
+        "verdict": "Viable (Alt Team / Partial)",
+        "verdictKey": "viable",
+        "teams": "Immortal Abomination (loves Poison), Crossbones (shrugs debuffs into Fury), She-Hulk (Poison immune), Warlock",
+        "alternateTeamGuide": "Guillotine 2099, Warlock, Diablo (Poison heals)",
+        "strategy": "Workable with Immortal Abomination, Warlock, She-Hulk and Crossbones, relying on basic combos & SP3 to avoid Recoil.",
+        "masteryTweaks": "Turn Suicides off if Shang-Chi, Falcon or Void is your main carry.",
+        "hazards": "Recoil from repeated Specials adds up over these long health bars."
       },
       "pathGuide": {
         "pathName": "The Necropolis — Path 4 Half-Path (Jubilee to Sunspot, 7 Fights — No Grandmaster)",
-        "recommendedTeam": "Kate Bishop (MVP), Shuri, Wong, Ægon (Suicides MVP), Void / Sandman (Diablo counter), America Chavez / Shang-Chi",
-        "globalNotes": "Half-path challenge ONLY—stops after Fight 7 (Sunspot). Path 4 Trap Node: Crits inflict Stifle (reduced Combat Power Rate) & Fatigue passives—favors Coldsnap/Shock/Rupture or Ægon ramp.",
+        "recommendedTeam": "Shang-Chi, Guillotine 2099, Warlock, Void (Diablo counter), Falcon",
+        "globalNotes": "Half-path challenge ONLY—stops after Fight 7 (Sunspot). Path 4 Trap Node: Crits inflict Stifle (reduced Combat Power Rate) & Fatigue passives. Kate Bishop, Shuri, Wong and Ægon do not carry the #Carina's Challengers tag. Picks were matched to the required tag using class advantage and the champion pages; they have not been tested in these fights.",
         "pathFights": [
           {
             "fightNumber": 1,
             "defender": "Jubilee",
-            "primaryChamp": "Kate Bishop / Ægon",
-            "backupChamp": "Shuri / Wong",
-            "notes": "Attack with the basic that matches her Firework colour (orange Heavy, pink Light, blue Medium). The wrong one, or using Dexterity on her Specials, hands her a full bar. Matchup: Easy opener to ramp Ægon or settle into Kate's Coldsnap loop; dex SP1/SP2 cleanly."
+            "primaryChamp": "Guillotine 2099 / Warlock",
+            "backupChamp": "Shang-Chi",
+            "notes": "Attack with the basic that matches her Firework colour (orange Heavy, pink Light, blue Medium). The wrong one, or using Dexterity on her Specials, hands her a full bar. Matchup: Tech beats Mutant; dex SP1/SP2 cleanly."
           },
           {
             "fightNumber": 2,
             "defender": "Abomination (Immortal)",
-            "primaryChamp": "Kate Bishop / Shuri",
-            "backupChamp": "Ægon / Void",
-            "notes": "Poison immunity works for you: each immune trigger puts a Poison on him. Critical hits against him apply Stifle and Fatigue to you. Matchup: Keep Acid Burn/Poison stacks managed; Kate's Tranquilize shuts down his Poisons completely!"
+            "primaryChamp": "Warlock / Shang-Chi",
+            "backupChamp": "Falcon",
+            "notes": "Poison immunity works for you: each immune trigger puts a Poison on him. Critical hits against him apply Stifle and Fatigue to you. Matchup: Keep Acid Burn/Poison stacks managed; Warlock is immune to Poison and Shang-Chi has class advantage."
           },
           {
             "fightNumber": 3,
             "defender": "Diablo",
-            "primaryChamp": "Void / Sandman",
-            "backupChamp": "Kate Bishop / Ægon",
-            "notes": "He picks an Alchemical Ingredient every 18 seconds. Match it: Light attacks rotate yours, a Medium combo ender brews it, then dash back and hold Block to drink. Missing it costs 15% health. Matchup: Key heal-control fight! Void or Sandman's SP1 Petrify reverses/halts Diablo's huge potion Regen."
+            "primaryChamp": "Void",
+            "backupChamp": "She-Hulk",
+            "notes": "He picks an Alchemical Ingredient every 18 seconds. Match it: Light attacks rotate yours, a Medium combo ender brews it, then dash back and hold Block to drink. Missing it costs 15% health. Matchup: Key heal-control fight! Void's Petrify reverses/halts Diablo's huge potion Regen."
           },
           {
             "fightNumber": 4,
             "defender": "Squirrel Girl",
-            "primaryChamp": "Wong / Kate Bishop",
-            "backupChamp": "Shuri / Ægon",
+            "primaryChamp": "Guillotine 2099",
+            "backupChamp": "Shang-Chi / Void",
             "notes": "Keep a damaging debuff on her or you collect Power Detonations. Willpower is removed, controls reverse after her Specials and do not Heavy her while she is Stunned. Matchup: Watch Tippy-Toe Ruptures (throw specials/knockdowns carefully; don't heavy while stunned or she goes Unstoppable)."
           },
           {
             "fightNumber": 5,
             "defender": "Silver Centurion",
-            "primaryChamp": "Kate Bishop / Shuri",
-            "backupChamp": "Ægon / Wong",
+            "primaryChamp": "Guillotine 2099 / Falcon",
+            "backupChamp": "Shang-Chi",
             "notes": "Hit at least every 6 seconds or his Lock-On comes sooner, and while it is up his Specials are free. Controls reverse after his Specials. Matchup: Dangerous Lock-On makes his specials cost 0 power—keep hitting within 6s and control power tightly."
           },
           {
             "fightNumber": 6,
             "defender": "Spider-Man 2099",
-            "primaryChamp": "Kate Bishop / Shuri",
-            "backupChamp": "Ægon / Shang-Chi",
+            "primaryChamp": "Shang-Chi / Falcon",
+            "backupChamp": "Crossbones",
             "notes": "Willpower is removed. Avoid a hit with Dexterity to shake off the Wither, and block to strip his Power Gain. Controls reverse after his Specials. Matchup: Avoid blocking carelessly so S2099 doesn't stack Power Gain; punish SP1 cleanly."
           },
           {
             "fightNumber": 7,
             "defender": "Sunspot",
-            "primaryChamp": "Kate Bishop / Wong",
-            "backupChamp": "Shuri / Ægon",
+            "primaryChamp": "Guillotine 2099 / Warlock",
+            "backupChamp": "Ultron",
             "notes": "Shock immune. Critical Hits and his Specials drain his Solar Charges; in Solar Flare, contact burns you, so keep your Specials for after it. Matchup: Once Flare charges run out, hitting him triggers Power Stings & removes Block Proficiency—avoid throwing specials when Stung. Challenge completes here!"
           }
         ],
@@ -4267,48 +4267,48 @@
         "rating": "5/5 - Everest"
       },
       "standard": {
-        "teams": "Future Ant-Man (MVP — essential for Silver Centurion & Squirrel Girl), Kushala (Odin solo MVP), Wong, America Chavez, Absorbing Man, Shathra, Wiccan",
-        "strategy": "Clear Path 6 from Odin through the midpoint (no Grandmaster). Kushala easily solos Odin via Ignition/Soul Barb; Future Ant-Man is crucial for power-controlling Silver Centurion and surviving Squirrel Girl; America Chavez/Wong handle Claire Voyant, Shang-Chi, and Spider-Man 2099."
+        "teams": "Future Ant-Man (MVP — essential for Silver Centurion & Squirrel Girl), Kushala (Odin solo MVP), America Chavez, Cosmic Ghost Rider, Shathra",
+        "strategy": "Clear Path 6 from Odin through the midpoint (no Grandmaster). Kushala easily solos Odin via Ignition/Soul Barb; Future Ant-Man is crucial for power-controlling Silver Centurion and surviving Squirrel Girl; America Chavez handles Claire Voyant, Shang-Chi, and Spider-Man 2099."
       },
       "suicides": {
         "verdict": "Viable (Alt Team / Partial)",
         "verdictKey": "viable",
-        "teams": "Absorbing Man (MVP — form immunities + Regen), Future Ant-Man (high Bleed resistance + Armor), Cosmic Ghost Rider (Bleed immune), Dormammu (double immune), Ghost Rider",
-        "alternateTeamGuide": "Absorbing Man (immunities + Regen), Kushala (Bleed immune), Dormammu (double immune), Ghost Rider (Bleed immune + Regen), America Chavez",
-        "strategy": "Harder with Suicides — turn OFF if relying on Kushala, Wong, or Chavez (heavy SP1/SP2 cycling gets shredded by Recoil + Poison). If keeping Suicides ON, lean heavily on Absorbing Man (immunities + form healing) and Future Ant-Man, using SP3/basic loops to dodge Recoil.",
-        "masteryTweaks": "Standard MVP Wong cycles SP1/SP2 heavily (Recoil hurts over 5M+ HP fights)—either turn Suicides OFF for Wong, or anchor with Absorbing Man, Kushala, and Dormammu using SP3 loops.",
-        "hazards": "5M+ HP fights punish Wong/Wiccan/Chavez special spam under Recoil."
+        "teams": "Future Ant-Man (high Bleed resistance + Armor), Dormammu (double immune), Cosmic Ghost Rider (Bleed immune), Ghost Rider",
+        "alternateTeamGuide": "Kushala (Bleed immune), Dormammu (double immune), Ghost Rider (Bleed immune + Regen), America Chavez",
+        "strategy": "Harder with Suicides — turn OFF if relying on Kushala or Chavez (heavy SP1/SP2 cycling gets shredded by Recoil + Poison). If keeping Suicides ON, lean heavily on Dormammu and Future Ant-Man, using SP3/basic loops to dodge Recoil.",
+        "masteryTweaks": "Anchor with Future Ant-Man and Dormammu using SP3 loops, or turn Suicides OFF for Kushala and Chavez.",
+        "hazards": "5M+ HP fights punish Chavez and Kushala special spam under Recoil."
       },
       "pathGuide": {
         "pathName": "The Necropolis — Path 6 Half-Path (Odin to Sunspot, 7 Fights — No Grandmaster)",
-        "recommendedTeam": "Future Ant-Man (MVP — essential for Silver Centurion), Kushala (Odin MVP), America Chavez, Wong, Absorbing Man (or Shathra / CGR)",
-        "globalNotes": "Half-path challenge ONLY—stops after Fight 7 (Sunspot). Path 6 Trap Node: Controls are INVERTED for several seconds after every defender special attack—practice reverse controls first!",
+        "recommendedTeam": "Future Ant-Man (MVP — essential for Silver Centurion), Kushala (Odin MVP), America Chavez, Cosmic Ghost Rider (or Shathra)",
+        "globalNotes": "Half-path challenge ONLY—stops after Fight 7 (Sunspot). Path 6 Trap Node: Controls are INVERTED for several seconds after every defender special attack—practice reverse controls first! Picks were matched to the required tag using class advantage and the champion pages; they have not been tested in these fights.",
         "pathFights": [
           {
             "fightNumber": 1,
             "defender": "Odin",
             "primaryChamp": "Kushala (Solo MVP)",
-            "backupChamp": "America Chavez / Absorbing Man",
+            "backupChamp": "America Chavez",
             "notes": "He takes no damage with fewer than six buffs on you. Your Block is nearly perfect here, and his Heavy charge locks both of you. Matchup: Takes 0 damage unless Odin has 6+ buffs! Kushala places Ignition buffs on him automatically and melts him with SP2 Soul Barb."
           },
           {
             "fightNumber": 2,
             "defender": "Black Widow (Claire Voyant)",
             "primaryChamp": "America Chavez / Future Ant-Man",
-            "backupChamp": "Wong / Absorbing Man",
+            "backupChamp": "Kushala",
             "notes": "You are immune to Bleed, Poison and Incinerate. When her Clairvoyance reaches 0 or 20 she gets Death Touch and one hit kills: back off for 8 seconds. Matchup: Watch Death Touch and inverted controls after SP1/SP2; SP2 Buff Immunity heals nicely with Willpower."
           },
           {
             "fightNumber": 3,
             "defender": "Shang-Chi",
             "primaryChamp": "Future Ant-Man / America Chavez",
-            "backupChamp": "Wong / Kushala",
+            "backupChamp": "Kushala",
             "notes": "Watch which combos he has readied, land Heavies to ready them and keep him supplied with Chi by letting him use SP1 sparingly. A Special with no Chi costs 15% health. Matchup: Perform Shang-Chi's Wushu combos (MM, MLLM, etc.) to give him Chi charges before he throws SP1; Heavy resets strikes in Phases 1–2."
           },
           {
             "fightNumber": 4,
             "defender": "Squirrel Girl",
-            "primaryChamp": "Future Ant-Man / Wong",
+            "primaryChamp": "Future Ant-Man",
             "backupChamp": "America Chavez",
             "notes": "Keep a damaging debuff on her or you collect Power Detonations. Willpower is removed, controls reverse after her Specials and do not Heavy her while she is Stunned. Matchup: Time knockdowns to manage Tippy-Toe Ruptures; high-sig Future Ant-Man turns Bleeds into sustain and drops massive SP2 Disintegrations."
           },
@@ -4316,20 +4316,20 @@
             "fightNumber": 5,
             "defender": "Silver Centurion",
             "primaryChamp": "Future Ant-Man (MVP)",
-            "backupChamp": "Wong / Absorbing Man",
-            "notes": "Hit at least every 6 seconds or his Lock-On comes sooner, and while it is up his Specials are free. Controls reverse after his Specials. Matchup: Hardest fight on Path 6—Lock-On grants free specials. Future Ant-Man's Power Detonation/control is the cleanest #Dimensional Being answer!"
+            "backupChamp": "Cosmic Ghost Rider",
+            "notes": "Hit at least every 6 seconds or his Lock-On comes sooner, and while it is up his Specials are free. Controls reverse after his Specials. Matchup: Hardest fight on Path 6—Lock-On grants free specials. Future Ant-Man's Power Detonation/control is the cleanest #Dimensional Being answer, and Cosmic beats Tech!"
           },
           {
             "fightNumber": 6,
             "defender": "Spider-Man 2099",
             "primaryChamp": "America Chavez / Future Ant-Man",
-            "backupChamp": "Wong / Kushala",
+            "backupChamp": "Kushala",
             "notes": "Willpower is removed. Avoid a hit with Dexterity to shake off the Wither, and block to strip his Power Gain. Controls reverse after his Specials. Matchup: Watch inverted controls after SP1 and avoid giving him excessive Power Gain from blocks."
           },
           {
             "fightNumber": 7,
             "defender": "Sunspot",
-            "primaryChamp": "Wong / Future Ant-Man",
+            "primaryChamp": "Future Ant-Man",
             "backupChamp": "America Chavez",
             "notes": "Shock immune. Critical Hits and his Specials drain his Solar Charges; in Solar Flare, contact burns you, so keep your Specials for after it. Matchup: Manage Flare charges and avoid throwing specials while Power Stung; watch inverted controls after SP1. Challenge completes here!"
           }

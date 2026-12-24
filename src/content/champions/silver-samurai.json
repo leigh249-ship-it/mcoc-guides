@@ -23,7 +23,7 @@
     "Special 3 (Ghost in Moonlit War): The ultimate showdown commences. Gain a non-stacking 35% Power Efficiency Passive for 30 seconds. Inflict a non-stacking 15% Overload Passive for 60 seconds."
   ],
   "awakening": {
-    "summary": "Silver Shogun - Always Active: Silver Samurai lives for the big fight, yearning for a challenge. At the start of a Battlegrounds or final Quest node fight, he grants the Opponent 20 Combo Meter and he gains a X% Power Efficiency Passive for 30 seconds. [Power Efficiency % by tier (2★–7★): 2★: 15 - 26.03% | 3★: 15 - 26.03% | 4★: 15 - 26.03% | 5★: 15 - 30.01% | 6★: 15 - 30.01% | 7★: 15 - 30.01%] Each hit of Special Attacks 1 and 2 gain +X Critical Rating per Daunted on the Opponent. [Critical Rating by tier (2★–7★): 2★: 34.69 - 80.16 | 3★: 37.76 - 87.23 | 4★: 40.82 - 94.3 | 5★: 42.86 - 110.61 | 6★: 45.92 - 118.51 | 7★: 56.12 - 144.85]",
+    "summary": "Silver Shogun - Always Active: Silver Samurai lives for the big fight, yearning for a challenge. At the start of a Battlegrounds or final Quest node fight, he grants the Opponent 20 Combo Meter and he gains a Power Efficiency Passive for 30 seconds. [Power Efficiency % by tier (2★–7★): 2★: 15 - 26.03% | 3★: 15 - 26.03% | 4★: 15 - 26.03% | 5★: 15 - 30.01% | 6★: 15 - 30.01% | 7★: 15 - 30.01%] Each hit of Special Attacks 1 and 2 gain extra Critical Rating per Daunted on the Opponent. [Critical Rating by tier (2★–7★): 2★: 34.69 - 80.16 | 3★: 37.76 - 87.23 | 4★: 40.82 - 94.3 | 5★: 42.86 - 110.61 | 6★: 45.92 - 118.51 | 7★: 56.12 - 144.85]",
     "needed": "Nice to Have",
     "sigLevel": "Adds a bonus in Battlegrounds and final Quest fights."
   },

@@ -9,7 +9,7 @@
     "#X-Men"
   ],
   "immunities": [
-    "Always Active: +X Energy Resistance (1133.33 / 1233.33 / 1333.33 / 1400 / 1500)"
+    "Always Active: extra Energy Resistance (1133.33 / 1233.33 / 1333.33 / 1400 / 1500)"
   ],
   "utility": [
     "How to play: pick a Firework colour for the job: Orange for damage, Pink for Power control, Blue for defensive abilities.",
@@ -22,7 +22,7 @@
     "Special 3 (Flashy Finale): On activation, gain 16s Firework Surge; consumes up to 12 Prowess Buffs for indefinite Prowess Passives (+12.5% Special Attack Damage each, max 12)."
   ],
   "awakening": {
-    "summary": "Princess of Pyrotechnics - Passive: When a personal Debuff expires on opponent, deals burst of X Energy Damage (77.47 - 143.26 / 205.64 - 380.26 / 515.92 - 954.04 / 1028.66 - 2040 / 1754.78 - 3480). When opponent Purifies any Debuff, deals burst of X Energy Damage (125.98 - 238.74 / 334.41 - 633.73 / 839 - 1589.94 / 1671.58 - 3315 / 2851.51 - 5655).",
+    "summary": "Princess of Pyrotechnics - Passive: When a personal Debuff expires on opponent, deals burst of Energy Damage (77.47 - 143.26 / 205.64 - 380.26 / 515.92 - 954.04 / 1028.66 - 2040 / 1754.78 - 3480). When opponent Purifies any Debuff, deals burst of Energy Damage (125.98 - 238.74 / 334.41 - 633.73 / 839 - 1589.94 / 1671.58 - 3315 / 2851.51 - 5655).",
     "needed": "Nice to Have",
     "sigLevel": "Adds Energy bursts when her Debuffs expire or are Purified."
   },

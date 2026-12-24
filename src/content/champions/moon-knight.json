@@ -14,12 +14,12 @@
     "Waxing: chance of a 837.37 to 1108.21 (2★ to 6★) Precision. Waning: chance of a 77.85 to 1767.15 (2★ to 6★) Fury.",
     "Critical Hits: 70% Bleed (95.15 to 2159.85 (2★ to 6★) over 3s); under a Full Moon 15% Stun.",
     "New Moon: 5% Evade.",
-    "Special 1 (Waxing Crescents): Marc Spector's two Crescent Darts increase in size from the opponent's perspective. This attack receives X additional Critical Rating. [Critical Rating by tier (2★–6★): 2★: 425 | 3★: 462.5 | 4★: 500 | 5★: 525 | 6★: 562.5]",
+    "Special 1 (Waxing Crescents): Marc Spector's two Crescent Darts increase in size from the opponent's perspective. This attack receives additional Critical Rating. [Critical Rating by tier (2★–6★): 2★: 425 | 3★: 462.5 | 4★: 500 | 5★: 525 | 6★: 562.5]",
     "Special 2 (Divine Justice): Bearing the mantle of the Moon-god Khonshu, Spector's truncheon brings two-handed justice. Any Bleed effects triggered by this attack have 50% increased duration.",
     "Special 3 (Knight of Vengeance): The Moon's knight of vengeance hands down some serious discipline with years of training, years of practice, and mountains of self-restraint."
   ],
   "awakening": {
-    "summary": "Synodic Tide - Passive: Either Combat Power Rate is enhanced by up to X%, or enemies suffer X% reduced Combat Power Rate. This cycles every 6 hours. [Combat Power Rate % by tier (2★–6★): 2★: 8 - 30.02% | 3★: 8 - 30.02% | 4★: 8 - 30.02% | 5★: 10 - 33.02% | 6★: 10 - 33.02%]",
+    "summary": "Synodic Tide - Passive: Either Combat Power Rate is enhanced by up to the percentage shown, or enemies suffer reduced Combat Power Rate. This cycles every 6 hours. [Combat Power Rate % by tier (2★–6★): 2★: 8 - 30.02% | 3★: 8 - 30.02% | 4★: 8 - 30.02% | 5★: 10 - 33.02% | 6★: 10 - 33.02%]",
     "needed": "Nice to Have",
     "sigLevel": "Adds a Combat Power Rate effect that cycles every 6 hours."
   },
