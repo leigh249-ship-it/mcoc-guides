@@ -93,7 +93,7 @@ for (const [name, texts] of nodes) {
 }
 // Hand-written entries for nodes that aren't on any map here.
 for (const [k, n] of written)
-  if (!families.has(k)) families.set(k, { id: n.id, name: n.name, levels: [{ label: '', text: n.summary }], counters: n.counters ?? [], places: [], areas: [] });
+  if (!families.has(k)) families.set(k, { id: n.id, name: n.name, levels: [{ label: '', text: n.summary }], tip: nodeAnswer(n.name)?.[0], counters: n.counters ?? [], places: [], areas: [] });
 
 const areaOrder = AREAS.map(([id]) => id);
 export const nodeFamilies = [...families.values()].map((f) => {
