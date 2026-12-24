@@ -193,7 +193,7 @@
       },
       "standard": {
         "teams": "3-Star Cosmic Ghost Rider, Guillotine 2099, Spider-Man (Stark Enhanced), Ægon, Nick Fury, Colossus, Ghost",
-        "strategy": "Take the shortest outer path avoiding class gates; rely on high-burst or ramp champions (CGR, Ægon, Colossus) to overcome the -50% non-Mystic attack global."
+        "strategy": "Take the Dormammu path to Mordo and use ramp or burst champions to keep fights short."
       },
       "suicides": {
         "verdict": "Optimal (Keep ON)",
@@ -207,7 +207,7 @@
       "pathGuide": {
         "pathName": "Act 5.3.1: the Dormammu path to Mordo",
         "recommendedTeam": "3-Star Cosmic Ghost Rider, Guillotine 2099, Ghost, Ægon, Colossus (or Nick Fury)",
-        "globalNotes": "Global node reduces Non-Mystic attack by 50%. Run full attack boosts and bring high-burst or ramp 3-Stars to keep fights short.",
+        "globalNotes": "The one map-wide node is that every defender has its Special 3, so do not let fights drag. Mordo is the boss.",
         "pathFights": [
           {
             "fightNumber": 1,
@@ -282,7 +282,7 @@
       },
       "standard": {
         "teams": "3-Star Loki (solo)",
-        "strategy": "Take the upper-right Vigor (Vitality) path; cast SP3 to apply Curse and spam heavies to refresh Curse and steal Vigor regeneration for near-immortality. Against Act 5 Ultron, apply Curse and parry to steal his Fury buffs and burst him down."
+        "strategy": "Take the Vigor path past Green Goblin to Ultron. Loki's Special 3 Curses the defender and lets him steal Buffs, and Special 1 steals the Buffs already there. Against Ultron, Curse him and take his Fury Buffs."
       },
       "suicides": {
         "verdict": "Not Recommended (Turn OFF)",
@@ -296,7 +296,7 @@
       "pathGuide": {
         "pathName": "Act 5.4.6: the Vigor path (Green Goblin) to Ultron",
         "recommendedTeam": "3-Star Loki (Solo — Awakened strongly recommended for passive Power Gain to 1 bar)",
-        "globalNotes": "On the Vigor (Vitality) path, cast SP3 to place Curse and heavy-refresh Curse to steal Vigor's massive Regeneration (+700 HP/tick) for near-immortality. Avoid getting clipped by Green Goblin.",
+        "globalNotes": "Vigor heals the defender for half their health every 15 seconds, so plan each push. While they are Cursed, Loki's Heavy attacks are guaranteed Criticals and refresh it. Ultron is Bleed and Poison immune and has his Special 3.",
         "pathFights": [
           {
             "fightNumber": 1,
@@ -378,7 +378,7 @@
       },
       "standard": {
         "teams": "3-Star Cyclops (Blue Team) + 3-Star Cyclops (New Xavier School)",
-        "strategy": "Bring both 3-Star Cyclops variants to maximize value from team revives; take the simplest lane to The Collector and chip him down with unblockable SP1/SP2 beams during openings."
+        "strategy": "Bring both 3-Star Cyclops variants to get the most from team revives, take the Iron Patriot path and chip The Collector down with Specials in his openings."
       },
       "suicides": {
         "verdict": "Not Recommended (Turn OFF)",
@@ -392,7 +392,7 @@
       "pathGuide": {
         "pathName": "Act 5.2.6: the Iron Patriot path to The Collector",
         "recommendedTeam": "3-Star Cyclops (Blue Team) + 3-Star Cyclops (New Xavier School)",
-        "globalNotes": "Bring BOTH 3-Star Cyclops variants so every Team Revive gives you 2 attackers against The Collector. Manage Bane timers strictly by ending combos right as Bane ticks over.",
+        "globalNotes": "Bring both Cyclops variants so each Team Revive brings back two attackers for The Collector. Pass his Bane back quickly; he also has his Special 3 and reverses class advantages.",
         "pathFights": [
           {
             "fightNumber": 1,
@@ -467,7 +467,7 @@
       },
       "standard": {
         "teams": "5-Star Rogue (MVP), Wolverine, Storm, Gambit, Jubilee",
-        "strategy": "Take the far-left Bane path; Rogue can solo nearly the entire lane and Crossbones boss using SP1 Life Steal and shortened debuff durations (refresh buffs/debuffs with basic hits) while timing Bane transfers cleanly."
+        "strategy": "Take the path that starts with Superior Iron Man. Rogue can carry most of it: her Debuffs expire much faster and her Special 1 heals her."
       },
       "suicides": {
         "verdict": "Viable (Alt Team / Partial)",
@@ -475,13 +475,13 @@
         "teams": "5-Star Rogue (MVP), Wolverine, Storm, Gambit, Jubilee (Viable w/ Willpower)",
         "alternateTeamGuide": "5-Star Rogue (MVP), Wolverine, Gambit, Storm, Nightcrawler",
         "strategy": "Manageable with Rogue and Wolverine. Rogue shrinks Double Edge/Liquid Courage duration by 70% and heals Recoil via SP1 Life Steal; high-sig Wolverine out-heals Poison with Regeneration (avoid unnecessary SP1/SP2 casts).",
-        "masteryTweaks": "Run 3/3 Coagulate. Rogue reduces Double Edge duration by 70% and uses SP1 Life Steal to offset Recoil; Wolverine regens through chip; Gambit uses SP3 stun-lock. Consider turning OFF for Crossbones boss if Poison/Vigor out-races DPS.",
-        "hazards": "Crossbones boss (Vigor + Biohazard + Shrug-off); Poison reduces healing by 30%."
+        "masteryTweaks": "Run 3/3 Coagulate. Rogue shortens Double Edge by 70% and heals off Recoil with her Special 1. Turn Suicides off for Crossbones if his healing outruns you.",
+        "hazards": "Crossbones boss starts you Poisoned and regains health with Arc Overload."
       },
       "pathGuide": {
         "pathName": "Act 6.1.5 — Left Easy Path (Removes Bane Node from Crossbones)",
         "recommendedTeam": "5-Star Rogue (MVP), Wolverine, Storm, Gambit, Jubilee (pick any 5 of the 8 eligible 90s X-Men)",
-        "globalNotes": "Take the far-left path starting with Superior Iron Man to strip Bane off the Crossbones boss. Rogue's 70% shorter debuff duration + SP1 Life Steal lets her solo almost the entire quest.",
+        "globalNotes": "Power Struggle applies to the whole quest: you gain Power only when the defender fills a bar. Crossbones is the boss; he Poisons you from the start and heals every 20 seconds.",
         "pathFights": [
           {
             "fightNumber": 1,
@@ -563,7 +563,7 @@
       },
       "standard": {
         "teams": "5-Star Hercules, Cosmic Ghost Rider, Corvus Glaive, Captain Marvel (Movie), Hyperion, Medusa",
-        "strategy": "Take Portal F (Poison lane) or the cleanest path for your roster; manage Do Not Go Gentle charges and counter Mordo by punishing heavies/specials without striking into parry-stun Astral Evade."
+        "strategy": "Take the Hela path to Mordo. Every defender on it has Godslayer, so dodge every Special. Punish Mordo's Heavies and Specials without striking into his Parry."
       },
       "suicides": {
         "verdict": "Optimal (Keep ON)",
@@ -571,13 +571,13 @@
         "teams": "5-Star Corvus Glaive (MVP), Captain Marvel (Movie), Hercules, Angela (high sig), King Groot, Hyperion",
         "alternateTeamGuide": "5-Star Corvus Glaive (MVP), Angela (high sig), Captain Marvel (Movie), Medusa, King Groot, Hyperion",
         "strategy": "Very strong with Suicides. Corvus ignores Bleed damage while Glaive Immunity is active and heals Liquid Courage via Willpower; CMM is Poison-immune in Binary; Angela shrugs debuffs at high sig; stick to SP2/SP3 finishers to minimize Recoil.",
-        "masteryTweaks": "Take Portal F (Poison lane). Corvus heals off Liquid Courage while ignoring Bleed; Medusa/CMM/King Groot get free +30% attack. vs. Mordo boss, use heavy/intercepts or SP3 to avoid Astral Evade and Recoil.",
-        "hazards": "Mordo Astral Evade + global Do Not Go Gentle node."
+        "masteryTweaks": "Corvus Glaive ignores Bleed with his Glaive active and heals off Liquid Courage through Willpower. Favour Special 3 on Mordo to limit Recoil.",
+        "hazards": "Godslayer Specials on the path, then Mordo's Do Not Go Gentle."
       },
       "pathGuide": {
         "pathName": "Act 6.2.5: the Hela path (Godslayer) to Mordo",
         "recommendedTeam": "5-Star Hercules, Cosmic Ghost Rider, Corvus Glaive, Captain Marvel (Movie), Medusa (or Hyperion)",
-        "globalNotes": "Global Node: Do Not Go Gentle (build charges every 5 hits; intercept or heavy to avoid taking reflected damage). Portal F Poison lane is free for Poison-immune Cosmics (Medusa, CMM, Hyperion, Corvus).",
+        "globalNotes": "Godslayer makes defender Special Criticals hit far harder. Mordo adds Strength in Numbers and Do Not Go Gentle, so keep your best attackers alive for him.",
         "pathFights": [
           {
             "fightNumber": 1,
@@ -666,7 +666,7 @@
       },
       "standard": {
         "teams": "6-Star (or 5-Star) Ms. Marvel (Kamala Khan) solo",
-        "strategy": "Take the easiest outer path (no linked nodes required on The Champion after Act 6 nerf); stack Fury buffs to push phases and dex The Champion's SP1 three times in the final 10% Indestructible phase."
+        "strategy": "Take the short Stark Spider-Man path. Stack Fury on The Champion to push his phases, and dodge his Special 1 three times in the last 10% while he is Indestructible."
       },
       "suicides": {
         "verdict": "Viable (Alt Team / Partial)",
@@ -1638,7 +1638,7 @@
       },
       "standard": {
         "teams": "5-Star Squirrel Girl (top Medusa bleed counter), Joe Fixit, King Groot, Ultron, Wolverine",
-        "strategy": "Take the Biohazard or easiest path to Medusa; bring a reliable Bleed applier (Squirrel Girl parry-heavy/SP2, Wolverine, or Joe Fixit) since Medusa's Do You Bleed node only allows damage while Bleeding."
+        "strategy": "Take the Invisible Woman path to Medusa and bring a reliable Bleed (Squirrel Girl, Wolverine or Joe Fixit): she takes 90% less damage unless Bleeding."
       },
       "suicides": {
         "verdict": "Viable (Alt Team / Partial)",
@@ -1647,12 +1647,12 @@
         "alternateTeamGuide": "5-Star Ultron (MVP — double immune + Bleeds for Medusa), King Groot, Luke Cage, Red Hulk, Wolverine",
         "strategy": "Viable with sustain path carries. King Groot shrugs Bleed/Poison with Fury stacks and heals massively via SP3 (zero Recoil) to clear Biohazard; Ultron is double-immune; keep Squirrel Girl healthy for Medusa and favor heavy/SP3 bleeds over SP1/SP2 spam.",
         "masteryTweaks": "Ultron is the #1 Suicides swap here: double-immune AND applies Bleeds on crits to clear Act 6.3.1 Medusa's Do You Bleed node without special spam. Pair with Luke Cage (Bleed immune) or King Groot (Poison immune + Regen) for the path.",
-        "hazards": "Medusa's Do You Bleed node; non-Suicides MVP Squirrel Girl gets shredded by Recoil/Poison."
+        "hazards": "Medusa's Bloody Mess node; Squirrel Girl loses health quickly to Recoil and Poison."
       },
       "pathGuide": {
         "pathName": "Act 6.3.1: the Invisible Woman (Biohazard) path to Medusa",
         "recommendedTeam": "5-Star King Groot (Biohazard MVP), Ultron (double immune + Bleeds), Squirrel Girl (Medusa MVP), Hyperion (Black Bolt), Joe Fixit / Wolverine",
-        "globalNotes": "Never hit opponent blocks on the Biohazard path (inflicts Poison). Duped King Groot shrugs off debuffs with Fury stacks and heals to full; turn OFF Dexterity mastery for Medusa if using Squirrel Girl to prevent Buffet healing.",
+        "globalNotes": "Mysterio is the Biohazard fight: striking him can Bleed you and hitting his Block can Poison you. King Groot shrugs off Debuffs with Fury and heals with Special 3. Save your Bleed champion for Medusa.",
         "pathFights": [
           {
             "fightNumber": 1,
@@ -1748,7 +1748,7 @@
       },
       "standard": {
         "teams": "5-Star Doctor Octopus solo",
-        "strategy": "Take the simplest lane to Havok; on Havok, maintain Armor Up and a tight Power Lock loop (push Havok to 1 bar, parry-heavy refresh) so Havok never detonates Plasma charges."
+        "strategy": "Take the Groot path to Havok. Keep an Armor Up on Doctor Octopus, which stops Plasma Build Up damaging him, and drain Havok's Power."
       },
       "suicides": {
         "verdict": "Not Recommended (Turn OFF)",
@@ -1762,7 +1762,7 @@
       "pathGuide": {
         "pathName": "Act 6.3.3: the Groot path (Combo Party on Bishop) to Havok",
         "recommendedTeam": "5-Star Doctor Octopus (Solo — Awakened strongly recommended for Power Lock drain/damage)",
-        "globalNotes": "Bring 5-Star Doc Ock (awakened helps massively on Havok). Keep Armor Up active via Physics Research to prevent Havok's Plasma Detonation.",
+        "globalNotes": "Use a 5-Star Doctor Octopus. His Biology research gives the Armor Up that protects against Havok's Plasma, and Physics research drains Power. Bishop has Combo Party and Havok has his Special 3.",
         "pathFights": [
           {
             "fightNumber": 1,
@@ -1865,7 +1865,7 @@
       },
       "standard": {
         "teams": "6-Star (and/or 5-Star) Hulk (Ragnarok), Thor (Ragnarok), and Korg",
-        "strategy": "Take the easiest Grandmaster lane; use Hulk (Ragnarok) for passive DoT / Face Me! matchups, follow Grandmaster prompts cleanly, and unleash your highest-rank attacker during Wounded phases."
+        "strategy": "Use Hulk (Ragnarok) for the path and his Face Me! matchups, then follow The Grandmaster's phase rules and finish with a Special 3."
       },
       "suicides": {
         "verdict": "Viable (Alt Team / Partial)",
@@ -1873,20 +1873,20 @@
         "teams": "6-Star Hulk (Ragnarok — Poison immune), Korg (Bleed immune), Thor (Ragnarok)",
         "alternateTeamGuide": "6-Star Hulk (Ragnarok — Poison immune, primary carry), Korg (Bleed immune), Thor (Ragnarok)",
         "strategy": "Solid with Suicides. Hulk (Ragnarok) ignores Liquid Courage and Korg ignores Double Edge, while +60% attack accelerates Grandmaster Wounded phases; avoid SP1/SP2 outside required Grandmaster prompts (stick to SP3 or basic combos).",
-        "masteryTweaks": "Hulk (Ragnarok) ignores Liquid Courage and Korg ignores Double Edge. However, Grandmaster prompts force SP1/SP2 throws—turn Suicides OFF before the boss if tight on revives.",
-        "hazards": "Grandmaster prompts force SP1/SP2 (guaranteed Recoil); Phase 3 reverse controls."
+        "masteryTweaks": "Hulk (Ragnarok) ignores Liquid Courage and Korg ignores Double Edge. Turn Suicides off before the boss if you are tight on revives.",
+        "hazards": "Grandmaster Phase 3 reverses your controls, and Phase 4 needs your Special 3."
       },
       "pathGuide": {
         "pathName": "Act 6.4.6 — Masochism Path (Activates +50% Wounded Attack vs. Grandmaster)",
         "recommendedTeam": "6-Star (and/or 5-Star) Hulk (Ragnarok — MVP), Thor (Ragnarok), Korg",
-        "globalNotes": "Taking the Masochism path activates the Inflation node benefit (+50% attack during Grandmaster's Wounded phases). Hulk Ragnarok can carry almost the entire lane.",
+        "globalNotes": "Hulk (Ragnarok) can carry most of the path. The Grandmaster only takes damage from hits, is capped at 5% of his health per hit, and needs a Special 3 to finish.",
         "pathFights": [
           {
             "fightNumber": 1,
             "defender": "Psylocke",
             "primaryChamp": "Hulk (Ragnarok)",
             "backupChamp": "Thor (Ragnarok)",
-            "notes": "Masochism path removes Grandmaster's Inflation block (+50% Wounded attack!). Bait SP1 cleanly. Keep some Power; do not let her drain you to 0."
+            "notes": "Keep some Power; do not let her drain you to 0. Bait Special 1 cleanly."
           },
           {
             "fightNumber": 2,
@@ -1956,7 +1956,7 @@
             "defender": "Grandmaster",
             "primaryChamp": "Hulk (Ragnarok) / Thor (Ragnarok)",
             "backupChamp": "Korg",
-            "notes": "Follow all 4 phase prompts (Phase 1 Banning, Phase 2 Grandmaster Says, Phase 3 Reverse Controls, Phase 4 SP1/SP2/SP3 Intercept). Masochism path gives +50% Wounded attack for faster burns!"
+            "notes": "Phase 1 (100-70%): he bans tactics and you gain no Power; pass his Special 1 prompts to make him Wounded. Phase 2 (69-30%): he is Stun immune; finish the five challenges for a Wounded window. Phase 3 (29-1%): answer his timed challenges; controls reverse every 42.5 seconds. Phase 4: survive 18 seconds, then finish with your Special 3."
           }
         ],
         "mapId": "6-4-6"
