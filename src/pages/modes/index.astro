@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { modeGuides } from '../../data/modes';
+---
+
+<BaseLayout title="Modes" description="MCOC game mode guides: how each works, rules, rewards and which champions to use." maxWidth="max-w-6xl">
+  <div class="space-y-8">
+    <header class="border-b border-zinc-800 pb-6">
+      <h1 class="text-3xl font-bold">Modes</h1>
+      <p class="text-sm text-zinc-400 mt-1">How each mode works, its rules and rewards, and which champions to use.</p>
+    </header>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+      {modeGuides.map((g) => (
+        <a href={`/modes/${g.id}`} class="rounded-xl bg-zinc-900/70 border border-zinc-800 p-5 hover:border-cyan-500/50 transition space-y-1">
+          <div class="text-xs text-cyan-400 font-medium">{g.subtitle}</div>
+          <div class="text-lg font-semibold text-zinc-100">{g.title}</div>
+          <p class="text-xs text-zinc-400">{g.blurb}</p>
+        </a>
+      ))}
+    </div>
+  </div>
+</BaseLayout>

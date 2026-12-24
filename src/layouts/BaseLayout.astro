@@ -5,6 +5,7 @@ import { specialQuestsMenu } from '../data/specialQuests';
 import { carinaMenu } from '../data/carina';
 import { gameInfoMenu } from '../data/gameInfoMenu';
 import { allianceMenu } from '../data/alliance/menu';
+import { modesMenu } from '../data/modes';
 
 interface Props {
   title: string;
@@ -23,6 +24,7 @@ const navLinks = [
   { label: 'Special Quests', href: '/special-quests', children: specialQuestsMenu },
   { label: "Carina's", href: '/carina', children: carinaMenu },
   { label: 'Alliance & BG', href: '/alliance', children: allianceMenu },
+  { label: 'Modes', href: '/modes', children: modesMenu },
   { label: 'Champions', href: '/champions' },
   { label: 'Mastery Guide', href: '/mastery-guide' },
   { label: 'Nodes', href: '/nodes' },
@@ -70,7 +72,7 @@ const shareImage = new URL('/og-image.png', Astro.site).href;
   <body class="min-h-screen flex flex-col">
     <header class="sticky top-0 z-40 border-b border-zinc-800 bg-zinc-950/90 backdrop-blur">
       <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
-        <div class="flex items-center gap-6">
+        <div class="flex items-center gap-3">
           <button
             id="open-mobile-nav"
             type="button"
@@ -87,10 +89,10 @@ const shareImage = new URL('/og-image.png', Astro.site).href;
             MCOC<span class="text-blue-500">Guides</span>
           </a>
 
-          <nav class="hidden min-[1180px]:flex items-center gap-1">
+          <nav class="hidden min-[1180px]:flex items-center">
             {navLinks.map((link) => {
               const isActive = currentPath.startsWith(link.href) || (link.href === '/story' && currentPath.startsWith('/epilogue'));
-              const linkClass = `px-3 py-1.5 rounded-md text-sm font-medium whitespace-nowrap transition ${
+              const linkClass = `px-2 py-1.5 rounded-md text-sm font-medium whitespace-nowrap transition ${
                 isActive
                   ? 'bg-zinc-800 text-white'
                   : 'text-zinc-400 hover:text-zinc-100 hover:bg-zinc-900'
@@ -131,7 +133,7 @@ const shareImage = new URL('/og-image.png', Astro.site).href;
           </svg>
           <span class="hidden sm:max-[1099px]:inline whitespace-nowrap">Search quests, bosses, champs...</span>
           <span class="sm:max-[1099px]:hidden">Search</span>
-          <kbd class="hidden lg:inline-block whitespace-nowrap px-1.5 py-0.5 text-[11px] font-mono rounded bg-zinc-950 border border-zinc-800 text-zinc-400">
+          <kbd class="hidden lg:inline-block min-[1180px]:hidden whitespace-nowrap px-1.5 py-0.5 text-[11px] font-mono rounded bg-zinc-950 border border-zinc-800 text-zinc-400">
             Ctrl K
           </kbd>
         </button>
@@ -182,6 +184,7 @@ const shareImage = new URL('/og-image.png', Astro.site).href;
           <a href="/special-quests/" class="hover:text-zinc-100">Special Quests</a>
           <a href="/carina/" class="hover:text-zinc-100">Carina's Challenges</a>
           <a href="/alliance/" class="hover:text-zinc-100">Alliance &amp; BG</a>
+          <a href="/modes/" class="hover:text-zinc-100">Modes</a>
           <a href="/carina/suicides-guide/" class="hover:text-zinc-100">Suicides Guide</a>
           <a href="/game-info/" class="hover:text-zinc-100">Game Info</a>
           <a href="https://github.com/leigh249-ship-it/mcoc-guides/issues" rel="noopener" class="hover:text-zinc-100">Report an error</a>

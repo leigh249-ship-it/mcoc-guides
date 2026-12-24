@@ -1,0 +1,71 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ChampPill from '../../components/ChampPill.astro';
+import { modeGuides, type ModeGuide } from '../../data/modes';
+
+export function getStaticPaths() {
+  return modeGuides.map((guide) => ({ params: { id: guide.id }, props: { guide } }));
+}
+const { guide } = Astro.props as { guide: ModeGuide };
+
+const champions = await getCollection('champions');
+const idByName = new Map(champions.map((c) => [c.data.name, c.id]));
+const championId = (name: string) => {
+  const id = idByName.get(name);
+  if (!id) throw new Error(`Mode guide "${guide.id}": no champion named "${name}"`);
+  return id;
+};
+---
+
+<BaseLayout title={guide.title} description={guide.blurb}>
+  <div class="space-y-8">
+    <header class="border-b border-zinc-800 pb-6 space-y-2">
+      <p class="text-xs uppercase tracking-wider text-cyan-400 font-semibold"><a href="/modes" class="hover:underline">Modes</a> · {guide.subtitle}</p>
+      <h1 class="text-3xl font-bold">{guide.title}</h1>
+      <p class="text-sm text-zinc-400">{guide.blurb}</p>
+    </header>
+
+    {guide.sections.map((s) => (
+      <section class="space-y-3 text-sm">
+        <h2 class="text-xl font-bold border-b border-zinc-800 pb-2">{s.heading}</h2>
+        {s.text?.map((t) => <p class="text-zinc-300">{t}</p>)}
+        {s.list && <ul class="list-disc pl-5 space-y-1 text-zinc-300">{s.list.map((li) => <li>{li}</li>)}</ul>}
+        {s.champions && s.champions.every((c) => !c.note) && (
+          <div class="flex flex-wrap gap-2">
+            {s.champions.map((c) => <ChampPill id={championId(c.name)} size="md" />)}
+          </div>
+        )}
+        {s.champions && s.champions.some((c) => c.note) && (
+          <ul class="space-y-2">
+            {s.champions.map((c) => (
+              <li class="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-3">
+                <span class="shrink-0"><ChampPill id={championId(c.name)} size="md" /></span>
+                {c.note && <span class="text-zinc-300">{c.note}</span>}
+              </li>
+            ))}
+          </ul>
+        )}
+        {s.table && (
+          <div class="overflow-x-auto rounded-xl border border-zinc-800">
+            <table class="w-full text-left">
+              {s.table.caption && <caption class="px-3 py-2 text-left text-zinc-400 border-b border-zinc-800">{s.table.caption}</caption>}
+              <thead class="bg-zinc-900 text-zinc-400">
+                <tr>{s.table.head.map((h) => <th class="px-3 py-2 font-semibold">{h}</th>)}</tr>
+              </thead>
+              <tbody class="divide-y divide-zinc-800 text-zinc-300">
+                {s.table.rows.map((row) => <tr class="align-top">{row.map((cell) => <td class="px-3 py-2">{cell}</td>)}</tr>)}
+              </tbody>
+            </table>
+          </div>
+        )}
+      </section>
+    ))}
+
+    <section class="text-xs text-zinc-500 space-y-1">
+      <p class="uppercase tracking-wider">Sources</p>
+      <p>Written in our own words from these pages, read on {guide.checked}. Wiki text is shared under CC BY-SA.</p>
+      <ul class="space-y-0.5">{guide.sources.map((s) => <li><a class="underline text-blue-400" href={s.url} target="_blank" rel="noopener">{s.label}</a></li>)}</ul>
+    </section>
+  </div>
+</BaseLayout>
