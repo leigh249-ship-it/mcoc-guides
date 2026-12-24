@@ -12,6 +12,11 @@
     "Passive: Immunity to Cold Damage (Coldsnap and Frostbite)"
   ],
   "utility": [
+    "How to play: a long-quest Champion: turn Furies permanent by dodging back and idling, and carry them to the boss.",
+    "Always Active: immune to Coldsnap and Frostbite; Stuns he inflicts can't be shortened.",
+    "Furies: every 10 of his combo or 5 of theirs, 39.5 to 2273.25 (2★ to 7★) Attack for 6s; idle 1.4s after a dodge back to keep one (5 per fight).",
+    "Persistent Charges: restore up to 30 Furies from the last fight.",
+    "Against Skill: also Armor Breaks (425 to 687.5 (2★ to 7★)).",
     "Special 1 (Bloodthirsty): Special Attacks have 80% chance to inflict Bleed dealing X Direct Damage (126.4 / 334.4 / 837.6 / 1678.4 / 2864 / 7274.4) over 8 seconds. On activation and final hit, converts personal Fury Buffs into permanent Passive Fury effects.",
     "Special 2 (Ferocious Throw): Special Attacks have 80% chance to inflict Bleed over 8s. Activates a Fury effect and immediately converts it to a Passive effect, increasing Attack Rating by X (23.7 / 62.7 / 157.05 / 314.7 / 537 / 1363.95) permanently. Final hit grants Regeneration Passive recovering X% of missing Health (15.8% / 41.8% / 104.7% / 209.8% / 358% / 909.3%) over 15 seconds.",
     "Special 3 (Hunter's Onslaught): Special Attacks have 80% chance to inflict Bleed over 8s. Gains a Fury Buff increasing Attack Rating by X (71.1 / 188.1 / 471.15 / 944.1 / 1611 / 4091.85) for 2 seconds."

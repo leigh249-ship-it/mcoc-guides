@@ -11,6 +11,11 @@
     "Immunity and Reduced Duration (resistance, Always Active): Shocker’s custom padded suit grants him Immunity to Shock effects and Concussion Debuffs, and reduces the duration of incoming Stuns by 50%"
   ],
   "utility": [
+    "How to play: build 50+ Vibro-Shock Charges, then finish with a fully charged Heavy Attack.",
+    "Always Active: immune to Shock and Concussion, shorter Stuns, removes Limber; no Critical Hits, ignores Armor instead.",
+    "Charges (max 100): at 50+, Unblockable dashes and Auto-Block against Specials.",
+    "Mediums: can Invalidate Prowess and Stun.",
+    "Heavy Attack: spends Charges for 176 to 10168 (2★ to 7★) Attack each on the final hit.",
     "Special 1 (Vibro-Shock Assault): Shocker's custom gauntlets fire their signature long-range shockwave. +1% chance per Vibro-Shock Charge to inflict a Stun Debuff for 3 seconds. Cooldown: 10 seconds. At 50+ Vibro-Shock Charges, this attack is Passively Unblockable. At the end of this attack, gain 30 Vibro-Shock Charges.",
     "Special 2 (Shockwave Salvo): Rapid-fire impacts set Shocker up for a colossal ground pound. The final hit inflicts a X Physical Vulnerability Passive and a Stun Passive for 5 seconds, plus 0.05 seconds per Vibro-Shock Charge. [Physical Vulnerability by tier (2★–7★): 2★: 728.57 | 3★: 792.86 | 4★: 857.14 | 5★: 900 | 6★: 964.29 | 7★: 1178.57] These effects are not affected by Ability Accuracy and are removed once the Opponent is struck 3 times.",
     "Special 3 (Excessive Property Damage): An overwhelming force blasts back the opponent before Shocker finishes the job himself. Gain a 100% Energize Passive until the next time Shocker reaches 2 Bars of Power. While this Energize is active, Vibro-Shock Charge max is increased to 150."

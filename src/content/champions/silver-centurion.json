@@ -13,6 +13,12 @@
     "While personal Armor Up Buff is active, immune to Bleed and Shock effects"
   ],
   "utility": [
+    "How to play: ready Lock-On by staying close, and fuse Shock with Incinerate into Plasma before firing a Special.",
+    "Armor Up: 566.67 to 750 (2★ to 6★) Armor with Bleed and Shock immunity; returns after 10s.",
+    "Critical Hits become Shocks.",
+    "Light ender: Incinerate (25.95 to 589.05 (2★ to 6★) over 12s).",
+    "Lock-On: activated by a Special once ready; second Mediums then burst 51.9 to 1178.1 (2★ to 6★) per Plasma.",
+    "Heavy Attacks: Slow.",
     "Special 1 (Iron Barrage): On activation, refreshes Lock-On if active. Inflicts 10s Heal Block Debuff (turns into 15s Passive if opponent is under Regeneration).",
     "Special 2 (Drone Onslaught): If Locked-On, refreshes all Plasma effects; at 5+ Plasma stacks final hit deals burst X Energy Damage (173 / 458 / 1148 / 2301 / 3927) per stack, otherwise inflicts 3 Plasma stacks. If not Locked-On, last hit inflicts 12s Plasma Debuff.",
     "Special 3 (Electrical Cage): Activates Lock-On unconditionally. Inflicts 28s Slow Debuff and 10s Power Drain Debuff removing 1 Bar of Power (+25% Bar per Plasma stack)."

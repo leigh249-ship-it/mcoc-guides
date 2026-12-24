@@ -11,6 +11,12 @@
     "Always Active: Immune to all Nullify, Fateseal, and Incinerate effects"
   ],
   "utility": [
+    "How to play: inflict Debuffs for Bulwarks, turn Buffs into Passives with Specials, and progress through his Solar Forms.",
+    "Always Active: immune to Nullify, Fate Seal and Incinerate; Critical Damage becomes Attack.",
+    "Bulwark (max 20): 43.59 to 70.51 (2★ to 7★) per Debuff he inflicts.",
+    "Buff Conversion: a Special's final hit makes active Buffs into 15s Passives, which give Solar Energy.",
+    "Solar Forms (every 20 Energy): Absolute Strength (Wither), then Brilliant Might (Energy Vulnerability), then a Reality Warp.",
+    "Reality Warps: lasting across wins, stronger damage and Stuns.",
     "Special 1 (Light Blast): On activation, inflict a non-stacking Halt Debuff for 20 seconds (prevents Unstoppable benefits).",
     "Special 2 (Soaring Strike): On activation, gains 1 personal Fury Passive for each Debuff on Opponent (max 10).",
     "Special 3 (Channel the Void): Instead of Solar Energy, gains a Regeneration Buff for each Buff converted into a Passive, healing +X (23.5 / 62.45 / 156.6 / 313.98 / 535.76 / 1360.82) over 15s (max 20)."

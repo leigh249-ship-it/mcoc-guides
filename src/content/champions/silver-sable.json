@@ -8,8 +8,15 @@
     "#Psychic Shielding",
     "#Size: S"
   ],
-  "immunities": ["As Attacker: passing over a Sable Mine Purifies 1 non-Damaging Debuff"],
+  "immunities": [
+    "As Attacker: passing over a Sable Mine Purifies 1 non-Damaging Debuff"
+  ],
   "utility": [
+    "How to play: lay out Sable Mines, pass over them for Fervor, and let the Opponent walk into them.",
+    "Light and Medium: 30% Shock (130.2 to 7528.5 (2★ to 7★) Energy Damage over 30s, max 30).",
+    "Heavy: cannot Miss, and Disorients (100% against Science).",
+    "Against Shock immunity: a 139.5 to 8066.25 (2★ to 7★) burst instead.",
+    "Sable Mines: burst 55.8 to 3226.5 (2★ to 7★) Energy Damage when the Opponent hits one; passing over gives her Fervor and Purifies.",
     "Special 1 (Bait and Trap): Final hit sets a Sable Mine in front of opponent (arms in 2s, max 3; Defender spawns 1 at Sable's location armed immediately) and inflicts a 20s Tracking Passive.",
     "Special 2 (Split the Bounty): First hit grants non-stacking 20s Cruelty Buff (186 to 10755 by tier). Knocking opponent into a Sable Mine converts up to 15 personal Shock Debuffs into 5s Critical Shock Passives.",
     "Special 3 (Wrap things up): Refreshes and pauses all personal Buffs, Debuffs, and Passives for 20s; deals burst Energy Damage (372 to 21510 by tier) and detonates all Sable Mines for extra bursts, putting them on cooldown."

@@ -9,8 +9,17 @@
     "#Size: XL",
     "#10 Year Challenge"
   ],
-  "immunities": ["Always Active: Immune to Poison, Bleed, Armor Break, Coldsnap and Frostbite effects","For every 10 Analysis Charges (max 100): +X Armor Rating and Critical Resistance (2★ 168.13, 3★ 182.97, 4★ 197.8, 5★ 207.69, 6★ 222.53, 7★ 271.98)","For every 10 Analysis Charges: incoming Instant Damaging effects from Champions have 5% less potency"],
+  "immunities": [
+    "Always Active: Immune to Poison, Bleed, Armor Break, Coldsnap and Frostbite effects",
+    "For every 10 Analysis Charges (max 100): +X Armor Rating and Critical Resistance (2★ 168.13, 3★ 182.97, 4★ 197.8, 5★ 207.69, 6★ 222.53, 7★ 271.98)",
+    "For every 10 Analysis Charges: incoming Instant Damaging effects from Champions have 5% less potency"
+  ],
   "utility": [
+    "How to play: it learns from repetition: the longer the fight and the more the Opponent repeats moves, the stronger it gets.",
+    "Always Active: immune to Poison, Bleed, Armor Break, Coldsnap and Frostbite.",
+    "Analysis Charges (max 100): from repeated actions, double vs Mutants; every 10 adds 168.13 to 271.98 (2★ to 7★) Armor and Critical Resistance, 18.6 to 1075.5 (2★ to 7★) Attack and cheaper Specials.",
+    "At 100: Debuffs go through Block and last longer; Heavy charge is Unstoppable.",
+    "Heavy Attack: Intimidate (300 to 485.29 (2★ to 7★)) below 100, and a Shock (247.38 to 14304.15 (2★ to 7★) over 4s).",
     "Special 1 (ISO Fusion): REGULATION: When superheated ISO exceeds safety regulations, disperse towards aggressors. The first hit inflicts a Heal Block Debuff for 16 seconds. Successive hits have a 50% chance to inflict an Armor Break Debuff, reducing Armor Rating by X for 6 seconds. [Armor Rating by tier (2★–7★): 2★: 425 | 3★: 462.5 | 4★: 500 | 5★: 525 | 6★: 562.5 | 7★: 687.5]",
     "Special 2 (ISO Barrage): PACIFICATION: Sacrifice extremities. Saturate tactical short-range missiles with excess ISO and bombard target. Fabricate new extremities. Each hit inflicts an Incinerate Debuff, dealing X Energy Damage over 4 seconds. Each hit also has a 50% chance to inflict an additional Incinerate. [Energy Damage by tier (2★–7★): 2★: 65.1 | 3★: 172.9 | 4★: 433.3 | 5★: 868.7 | 6★: 1481.9 | 7★: 3764.25]",
     "Special 3 (ISO Detonation): SOLUTION: ISO temperature exceeded. Central AI assuming direct control. Replacing faulty unit with more adaptable model. This attack destroys the current Sentinel bot and removes all Buffs and Debuffs that were on it. Then a spare Sentinel bot is called in to take its place, which arrives at full Health. Spare Sentinel bots are Persistent, with only 1 available per Quest. As a Defender, regain 1 spare Sentinel at the end of the fight. While no spare Sentinel is available, this Special cannot be activated."

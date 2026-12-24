@@ -7,8 +7,15 @@
     "#Spider-Verse Heroes",
     "#Size: S"
   ],
-  "immunities": ["Nullifies True Strike Buffs when struck"],
+  "immunities": [
+    "Nullifies True Strike Buffs when struck"
+  ],
   "utility": [
+    "How to play: collect Spider-Sense charges for Attack and Evade, and keep Slow up with Heavies.",
+    "Spider-Sense (max 5): starts with 1, gains from being struck 5 times; 27.45 to 1583.85 (2★ to 7★) Attack and 7% Evade each.",
+    "Vs Superior: 3 extra charges.",
+    "True Strike on an attacker is Nullified for a charge.",
+    "Heavy Attacks: Slow for 15s.",
     "Special 1 (Swingin', Thwippin' & Kickin'): 100% chance to gain 10s Passive Trap-Spider (+X Critical Damage Rating [210.11 - 339.89] and 30% chance on attacks to Enervate for 5s); gains 1 Spider-Sense charge after activation.",
     "Special 2 (Whiplash Web Kick): 100% chance to inflict 4s Stun Debuff that also reduces Regeneration Rate and Combat Power Rate by 80% while active.",
     "Special 3 (Web-Slinging Fun): 100% chance to gain 18s Passive Hunter-Spider, causing each attack to deal burst Physical Damage equal to 55% of attack damage dealt."

@@ -9,8 +9,15 @@
     "#Champions",
     "#Size: S"
   ],
-  "immunities": ["Each Spider-Sense Charge grants a 7% chance to Evade (max 3)"],
+  "immunities": [
+    "Each Spider-Sense Charge grants a 7% chance to Evade (max 3)"
+  ],
   "utility": [
+    "How to play: complete the Spider-Challenges each fight to get In The Zone.",
+    "Spider-Sense (max 3): one per challenge, 7% Evade and 19 to 1095 (2★ to 7★) Attack each.",
+    "Challenges: block 15, land 50, avoid 10.",
+    "Spider-Camo: after enemy Specials, attacks may Miss.",
+    "Heavy Attacks: Taunt, plus Rupture (190 to 10950 (2★ to 7★)) with Camo.",
     "Special 1 (Triple Web Shot): Last hit has 100% chance to inflict a Weakness Debuff (-50% Attack Rating for 10s). Camo: Weakness gains +10s duration.",
     "Special 2 (Pow! Thwack! Sizzle!): Final hit has 100% chance to inflict a Shock Debuff causing X Energy Damage (342 / 905.4 / 2269.8 / 4548.6 / 7759.8 / 19710) over 6s. Camo: Shock gains +30% Potency per personal Unique Debuff activated on Opponent this fight.",
     "Special 3 (Flurry of Blows): 100% chance to inflict a Physical Vulnerability Debuff (-X Physical Resistance: 728.57 / 792.86 / 857.14 / 900 / 964.29 / 1178.57) for 50s. Camo: 100% chance to also inflict a 50s Power Sting Debuff (X Direct Damage: 427.5 / 1131.75 / 2837.25 / 5685.75 / 9699.75 / 24637.5 when Opponent activates Special)."

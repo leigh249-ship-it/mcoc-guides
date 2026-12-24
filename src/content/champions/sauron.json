@@ -14,6 +14,11 @@
     "Takes -95% less damage from Bleed effects and gains +25% Critical Resistance while Bleeding"
   ],
   "utility": [
+    "How to play: let chance abilities fail to build Prowess; 7 gives Unblockable, 10 gives Bleeds and Extinction Mode.",
+    "Always Active: immune to Poison and Power Steal; little Bleed damage; fixed Regeneration Rate.",
+    "Prowess (max 10): from failed abilities; spent after Specials.",
+    "At 10: Bleed on dashing attacks (154.5 to 8946 (2★ to 7★)) and a Degeneration (82.4 to 4771.2 (2★ to 7★) over 5s).",
+    "Heavy Attack: spends 3 Prowess for a 103 to 5964 (2★ to 7★) Attack Fury.",
     "Special 1 (Life Force Beam): After SP1 ends, heals for 25% of damage dealt per physical burst hit for 10s (all Specials pause Extinction Mode Degeneration for 8s on activation and remove Prowess Passives at end).",
     "Special 2 (Seething Claws): After SP2 ends, increases potency of all personal burst Physical Damage by 100% for 10s.",
     "Special 3 (Hypnotic Trance): After SP3 ends, inflicts a 5s Degeneration Passive dealing +X direct damage (51.5 / 137 / 343.25 / 688.25 / 1174 / 2982) per expired personal Passive on Sauron or opponent (max 30; resets after SP3)."

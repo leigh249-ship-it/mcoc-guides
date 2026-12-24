@@ -13,6 +13,11 @@
     "Resistance Up Passives (max 100 stacks, boosting Physical and Energy Resistance)"
   ],
   "utility": [
+    "How to play: Dodge to pause your Debuffs, and Block-hit a Withered Opponent to stack Rupture.",
+    "Always Active: immune to Buffs (each pauses his Debuffs); untouchable while Dodging back.",
+    "Rupture (max 20): 38 to 2190 (2★ to 7★) Physical Damage over 10s; bursts for 57 to 3285 (2★ to 7★) each when they hit zero Power or gain a Bar.",
+    "Heavy Attacks: Exhaustion (49.51 to 80.1 (2★ to 7★) less Critical Damage, max 5).",
+    "Resistance Up: 70.83 to 114.58 (2★ to 7★) each time he is attacked.",
     "Special 1 (Raging Claws): Gains 15 Resistance Up Passives on activation (partial tiers: 87.5 / 93.75 / 114.58); final 3 hits guarantee 15s Physical Vulnerability Debuffs (partial tiers: 233.33 / 250 / 305.56, max 15 stacks).",
     "Special 2 (Maximum Pressure): Inflicts 125% Wither Debuff for 15s (max 5 stacks) on activation; each hit deals burst Physical Damage (partial tiers: 947.63 / 1616.63 / 4106.25) per Unique Debuff on enemy.",
     "Special 3 (Spider Venom): Inflicts 4s Stun Debuff and 25s Slow Debuff (Slow counts as 4 Unique Debuffs)."

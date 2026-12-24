@@ -13,6 +13,12 @@
     "Signature Ability grants Crush Immunity while Steadfast is active"
   ],
   "utility": [
+    "How to play: charge the ISO Core in Absorb Mode, then switch to Release Mode for a burst of damage.",
+    "Always Active: Fractured Power Bar; immune to Bleed and Poison; Parry Stuns non-contact attacks; no Critical Hits, but 557.25 to 1415.25 (6★ to 7★) Attack per Energize.",
+    "Armor Ups: starts with 5 (562.5 to 687.5 (6★ to 7★) Armor).",
+    "ISO Core (max 100): charges over time, from Energy and Mutant damage, Coldsnap and Specials.",
+    "Absorb Mode: second Medium Coldsnaps (1114.5 to 2830.5 (6★ to 7★) over 20s).",
+    "Release Mode: Reverb up to 300% while the charge drains.",
     "Special 1 (ISO Polarity Shift): On activation, switches ISO Core Mode. Absorb Mode (5+ Armor Ups): final hit Power Drains 30% of Opponent's current Power. Release Mode (5+ Energizes): final hit inflicts 2.5s Stun Debuff. (Divert Charge: tap Block during Specials to spend 10 Core Charge for indefinite Armor Up in Absorb Mode, or 1 Armor Up for 14s +15% Energize Passive in Release Mode, max 10).",
     "Special 2 (Hyper Kinetic Flurry): Absorb Mode: final hit inflicts Power Drain Debuff draining 2% of Opponent's current Power/sec for 10s (paused in Absorb Mode). Release Mode: final hit inflicts 15s Heal Block Passive (paused in Release Mode).",
     "Special 3 (ISO Core Unbound): Gains up to +X Attack Rating (16717.5 [6-Star] / 42457.5 [7-Star]) based on Core Charge, then consumes all Core Charge and enters Absorb Mode."

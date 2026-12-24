@@ -10,6 +10,10 @@
   ],
   "immunities": [],
   "utility": [
+    "How to play: Parry often to stack Taunt, then web the Opponent with Specials.",
+    "Basic Attacks: 25% Taunt, far likelier on Stunned Opponents; each Taunt adds 2% Evade.",
+    "Stuns on non-Skill Opponents can't be shortened.",
+    "Webbing: Debilitate, then Decelerate, then Suppression as it stacks.",
     "Special 1 (Web-Slinger): Each web-shooter attack applies 1 stack of Webbing (1+: 35% Debilitate; 2+: 50% Decelerate; 3+: 15% Suppression).",
     "Special 2 (Swingin'): Inflicts a 3 second Stun Debuff. While Stun is active, Opponent's Physical Resistance is lowered by X (728.57 / 792.86 / 857.14 / 900 / 964.29 / 1178.57) for each Taunt on them.",
     "Special 3 (Thwip, Thwip, Pow!): Applies 5 stacks of Webbing."

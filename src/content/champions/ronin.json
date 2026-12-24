@@ -9,6 +9,11 @@
   ],
   "immunities": [],
   "utility": [
+    "How to play: prepare a stance with a Light hit, dodge back to enter it, and collect Cruelty as you switch.",
+    "Sword attacks: chance to Bleed (62.3 to 3593.1 (2★ to 7★) over 3.5s), always on Critical Hits.",
+    "Stances: Light 1 Guard (Parry anything, Purify), Light 2 Wraith (cuts Defensive Ability Accuracy), Light 3 Demon (Bleeds through Block).",
+    "Cruelty (max 7): 210.11 to 339.89 (2★ to 7★) Critical Damage each; at 7, a 3157.14 to 5107.14 (2★ to 7★) Precision.",
+    "Misses and Evades against him also grant Cruelty (210.11 to 339.89 (2★ to 7★)).",
     "Special 1 (Ambush from the Mists): Disorients opponent reducing Defensive Ability Accuracy by 60% and Block Proficiency by 50% for 9 seconds. Enters a prepared Stance.",
     "Special 2 (Split the River): Inflicts a Bleed dealing X Direct Damage (62.3 / 165.2 / 413.7 / 829.15 / 1414.7 / 3593.1) over 3.5 seconds for each active Cruelty Passive; removes all Cruelty Passives.",
     "Special 3 (Marksman's Revenge): Gains Fury Passive increasing Attack Rating by X (46.28 / 122.72 / 307.32 / 615.94 / 1050.92 / 2669.16) for 35s, plus an additional X per active Cruelty Passive; removes all Cruelty Passives."

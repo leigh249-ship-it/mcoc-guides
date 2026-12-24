@@ -14,6 +14,10 @@
     "Silver Samurai can generate tachyon charges within his own body, making all his attacks deal Energy Damage and granting him 100% Resistance to Bleed effects"
   ],
   "utility": [
+    "How to play: let the Opponent build combo, then consume it to stack Daunted until he turns Unblockable.",
+    "Always Active: Energy attacks and Bleed resistance; he gives the Opponent Combo Shield and extra combo.",
+    "Daunted (max 25): 1 per 5 combo consumed; lose one on knockdown.",
+    "At 16+ after consuming: Unblockable for 7s, inflicting Overload.",
     "Special 1 (Shuriken Whispers): Let shurikens fly before leaning in for some swift strikes. On activation and on the first two hits of this attack, consume up to 10 Combo from the Opponent’s Combo Meter. During this attack, increase the current potency of Silver Samurai's Overload Passive by 10% per Daunted on the Opponent.",
     "Special 2 (Honor Bound in Silent Steel): A powerful flurry of steel and sheer power. The first hit consumes up to 100 Combo from the Opponent’s Combo Meter.",
     "Special 3 (Ghost in Moonlit War): The ultimate showdown commences. Gain a non-stacking 35% Power Efficiency Passive for 30 seconds. Inflict a non-stacking 15% Overload Passive for 60 seconds."
