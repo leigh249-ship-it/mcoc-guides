@@ -25057,7 +25057,9 @@
          "countersSource": {
           "label": "Krain & Mirtle",
           "url": "https://krain-mirtle.ru/en/guides/10.2.1"
-         }
+         },
+         "coreMechanics": "He starts with a Brace that is switched off for 16 seconds each time you Punish one of his Specials. His Specials reverse your controls, and firing your own Special gives 8 seconds of immunity to that. His Glances build Prowess Buffs on you; getting hit drops one and finishing your Special spends them all.",
+         "weakness": "Atrophy (grants you Vicious) and reliable Special punishes."
         },
         {
          "name": "Captain America (Infinity War)",
@@ -25129,7 +25131,9 @@
          "countersSource": {
           "label": "Krain & Mirtle",
           "url": "https://krain-mirtle.ru/en/guides/10.2.1"
-         }
+         },
+         "coreMechanics": "Stun immune with Unblockable Specials that Root or reverse you in turn. The last hit of each Special leaves a 6 second Imminent Death that only a Light combo ender removes. Repeating a combo ender gets it Auto-Blocked. While Kinetically Charged he resists damage and strips Unstoppable.",
+         "weakness": "Alternate combo enders and always have a Light ender ready. Crossbones, Taskmaster and Rogue exploit his kit."
         },
         {
          "name": "Black Widow (Claire Voyant)",
@@ -25172,7 +25176,9 @@
            "name": "Free Spirited - 2",
            "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
           }
-         ]
+         ],
+         "coreMechanics": "One Curse at a time gives her Bleed (default), Poison or Incinerate immunity, rotating on your 4th Light Attack. Dodging puts Heal Block, Taunt and Disorient on both of you. Heavy hits make her Unblockable; a Special knockdown swaps that for Unstoppable. At 20 Clairvoyance Charges she gains Death Touch.",
+         "weakness": "Put 4 or more Debuffs on her to become immune to damage over time Debuffs."
         }
        ],
        "suicides": {
@@ -25233,7 +25239,9 @@
          "countersSource": {
           "label": "Krain & Mirtle",
           "url": "https://krain-mirtle.ru/en/guides/10.2.2"
-         }
+         },
+         "coreMechanics": "Odin cannot help here. His Auto-Blocks inflict Plasma, Overcharges Nullify a Buff and he repairs 100% faster unless Armor Broken or taking damage. Phase 2 adds permanent Fumble, Phase 3 Fumble or Crush during his Specials, and in Phase 4 his Health only drains while you are close.",
+         "weakness": "Carina (major Attack and Plasma Resistance here); keep Armor Break or damage on him."
         }
        ],
        "suicides": {
@@ -25321,7 +25329,9 @@
          "countersSource": {
           "label": "Krain & Mirtle",
           "url": "https://krain-mirtle.ru/en/guides/10.2.3"
-         }
+         },
+         "coreMechanics": "Every 30 seconds all Buffs are Nullified and whoever loses most gets a huge Fury and Unblockable. His Buffs place Judgments; at 5 you take Damnation. Land a hit at least every 8 seconds or you Falter, and do not linger near him. Bleed and Incinerate immune.",
+         "weakness": "Fate Seal and Buff control; carry more Buffs than him when the 30 second wipe hits."
         },
         {
          "name": "Punisher 2099",
@@ -25367,7 +25377,9 @@
            "url": "https://www.youtube.com/watch?v=2epVHqPRAq0"
           }
          ],
-         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+         "coreMechanics": "His Specials are Unblockable. Critical hits deal 30% more to him and everything else 30% less. He opens with 7 Cruelty Passives; each interrupted Heavy moves one to you. After his Special, knock him down within 8 seconds or be Combo Locked. Every 5 combo hits lets you block one Unblockable.",
+         "weakness": "High Critical damage and Heavy interrupts."
         },
         {
          "name": "Franken-Castle",
@@ -25413,7 +25425,9 @@
            "url": "https://www.youtube.com/watch?v=y_qTvsEB5ns"
           }
          ],
-         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+         "coreMechanics": "He takes 90% less damage except during your Specials when you have had a Prowess effect in them. Every 10 seconds he is Unstoppable and therefore Stun immune; your Prowess effects shorten it. You are Rooted during his Specials. Poison, Petrify and Spectre immune.",
+         "weakness": "Prowess champions; Mutants build it by inflicting Debuffs."
         }
        ],
        "suicides": {
@@ -25471,7 +25485,9 @@
          "countersSource": {
           "label": "Krain & Mirtle",
           "url": "https://krain-mirtle.ru/en/guides/10.2.4"
-         }
+         },
+         "coreMechanics": "Gaining a Death Immunity effect hands him his Special 3, so do not rely on one. His Divine Punishment Prowess lasts 14 seconds and drops one stack at a time. Never Back Down now also triggers in Phase 2, and in Phase 3 his Specials reverse your controls after the first hit lands. Class boosts are off.",
+         "weakness": "Carina (huge Special damage here) and a clean defensive game with no Death Immunity."
         }
        ],
        "suicides": {
@@ -25538,7 +25554,9 @@
            "url": "https://www.youtube.com/watch?v=QIHfn9_a9Yg"
           }
          ],
-         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+         "coreMechanics": "She takes 90% less damage except from Specials, which gain Attack per bar spent. Every 15 seconds you lose all Power unless you are mid Special or dodging back. Well-Timed Blocks Disorient you. Bleed and Poison are 90% weaker on her and Heal Blocks come straight off.",
+         "weakness": "Big Special 3 damage that does not lean on Bleed, Poison or Heal Block."
         },
         {
          "name": "Cassandra Nova",
@@ -25580,7 +25598,9 @@
            "url": "https://www.youtube.com/watch?v=QIHfn9_a9Yg"
           }
          ],
-         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+         "coreMechanics": "A Brace Passive stays up until you interrupt her Heavy (16 seconds off). Every 20 combo gives her a stacking 5 second Unblockable. You cannot heal above your starting Health, and she throws Heavies often. Your Stuns on her cannot be shortened, including Parry Stun.",
+         "weakness": "Heavy interrupts; watch your combo count so the Unblockable does not catch you."
         },
         {
          "name": "Magik",
@@ -25630,7 +25650,9 @@
            "url": "https://www.youtube.com/watch?v=QIHfn9_a9Yg"
           }
          ],
-         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+         "coreMechanics": "Using the same Special level she used last halves your damage and makes her Stun immune for 7 seconds. She turns Unstoppable for 2 seconds every 10, staying close feeds you Placebo Buffs, and her Special 1 opens Unblockable. Power Sting immune.",
+         "weakness": "Track her last Special and fire a different one; sit on empty bars for Degeneration resistance."
         }
        ],
        "suicides": {
@@ -25702,7 +25724,9 @@
            "url": "https://www.youtube.com/watch?v=vueXF_gOQ1U"
           }
          ],
-         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+         "coreMechanics": "Two extra Phases and cheaper Specials. In Phases 1 to 7, hitting her up close during or right after her Special burns a quarter bar of her Power. Phase 6 hits Degenerate through ordinary Blocks, Phase 7 punishes staying close, and Phase 8 starts with 2 bars or more. Power control does not work.",
+         "weakness": "Carina; punish every Special and give her space in Phase 7."
         }
        ],
        "suicides": {
@@ -25769,7 +25793,9 @@
            "url": "https://www.youtube.com/watch?v=3AvaQcT-_ag"
           }
          ],
-         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+         "coreMechanics": "Interrupting its Heavy makes it Angry for 6 seconds (Unblockable, aggressive). That and every intercept stack Fury on it; the fifth stack is traded for a large Fury on you. Every 16 seconds Undermine lands on it if you are close, on you if not. Stun immune while Unstoppable. Slow, Armor Break, Poison and Bleed immune.",
+         "weakness": "Punish its Specials to Halt it; be close when Dig Dig Dig triggers."
         },
         {
          "name": "Thor (Ragnarok)",
@@ -25808,7 +25834,9 @@
            "name": "Free Spirited - 2",
            "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
           }
-         ]
+         ],
+         "coreMechanics": "He takes 90% less damage except during your Specials. Go 4 seconds without landing a hit and you are Shocked until you do. Repeating a combo ender Purifies his Stun and Evades it, and his Specials add 20 combo (punishing one removes 30). Shock and Wither immune.",
+         "weakness": "Special damage and punishes; a Special hit removes his Boon of the Gods."
         },
         {
          "name": "Odin",
@@ -25858,7 +25886,9 @@
            "url": "https://www.youtube.com/watch?v=GuhHemIYrIk"
           }
          ],
-         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+         "coreMechanics": "His damage is banked until you knock him down with a Special, which deals double what was stored; getting knocked down costs you it instead. He takes 60% less damage while you have no Buffs. His Specials Root and Crush or Fumble you, and he is Stun immune on dashes and opening hits until you land a Well-Timed Block.",
+         "weakness": "Attackers with steady Buffs and frequent Special knockdowns."
         }
        ],
        "suicides": {
@@ -25926,7 +25956,9 @@
            "url": "https://www.youtube.com/watch?v=UlmBUDoiQRs"
           }
          ],
-         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+         "coreMechanics": "Each bar you fill gives her a Desecrated Charge, and in the Maelstrom she steals Power unless she is mid Special. From Phase 2 you fall asleep every 30 seconds unless you are firing a Special when the timer ends. In Phase 4 that timer keeps running in the Maelstrom.",
+         "weakness": "Carina; hold a Special for the Sleep timer."
         }
        ],
        "suicides": {
@@ -25994,7 +26026,9 @@
            "name": "Free Spirited - 2",
            "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
           }
-         ]
+         ],
+         "coreMechanics": "Land a hit every 8 seconds or take a permanent Shock until you do. After his Special you have 10 seconds to knock him down before your controls reverse. Armor Breaks fall off fast, each of your Debuffs cuts your healing, and with Armor Up he is Shock and Incinerate immune.",
+         "weakness": "Parry (it Armor Breaks him) and Well-Timed Blocks that charge Prowess for your Specials."
         },
         {
          "name": "Mister Fantastic",
@@ -26033,7 +26067,9 @@
            "name": "Free Spirited - 2",
            "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
           }
-         ]
+         ],
+         "coreMechanics": "Repeat a Basic attack and he Evades it. After your Special, firing a different level within 40 seconds costs a quarter of your Health, yet repeating one stacks Careful Study against it. Your Stuns are 60% shorter, standing close builds Weakness, and your Debuffs cut healing and feed his damage.",
+         "weakness": "Mix Basic attacks, avoid Debuffs or Purify them, and give him space to shed Weakness."
         },
         {
          "name": "Doctor Doom",
@@ -26072,7 +26108,9 @@
            "name": "Free Spirited - 2",
            "effect": "The Attacker's Offensive Spirit Gain Rate is increased 50%."
           }
-         ]
+         ],
+         "coreMechanics": "His damage is banked until a Special knocks him down. After 5 of his Specials he ignores Stun, Slow and Petrify for 10 seconds. Go 6 seconds without a hit and you are Shocked. You are Rooted every 25 seconds unless mid Special. Armor Break, Shatter and Shock do nothing.",
+         "weakness": "Slow or Petrify to stop his Aura; keep hitting and time Specials over the Root."
         }
        ],
        "suicides": {
@@ -26132,7 +26170,9 @@
            "url": "https://www.youtube.com/watch?v=HHDZ4ZEPdPg"
           }
          ],
-         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+         "coreMechanics": "He limits how far you can dodge back in Phases 1 to 3. Light and Medium hits while his Aura is down spend his Patience; at zero he regains 4 Will and lights the Aura. Patience starts at 40 and drops to 30, 20 and 10 in later Phases, so the Aura comes far more often.",
+         "weakness": "Carina (each Aura expiry costs him 2 Will); count your Light and Medium hits."
         }
        ],
        "suicides": {
@@ -26161,7 +26201,9 @@
            "url": "https://www.youtube.com/watch?v=Z-qrVihTQJ0"
           }
          ],
-         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+         "coreMechanics": "Three fights. She takes 90% less from everything but Chrono Corruption, which you build by letting Infections expire mid Special or Striker (Mutant and Mystic fight), reflecting her ISO Blast (Science and Tech fight) or knocking her into Traps (Skill and Cosmic fight). At 15 or more she uses Special 2 and loses 1% Health per Corruption. Elder’s Resistance heals you through it.",
+         "weakness": "The matching classes heal extra in each fight. Bringing Carina adds a last phase that needs a Special 3, so follow the map node for it."
         }
        ],
        "suicides": {
@@ -26216,7 +26258,9 @@
            "url": "https://www.youtube.com/watch?v=R3dvulTocns"
           }
          ],
-         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes."
+         "countersNote": "Champions that players used in YouTube videos, linked above. Their rank and build may differ from yours, and older videos may predate changes.",
+         "coreMechanics": "20 health bars with cumulative phases. Only dodging back avoids his Specials; on Special 2 also swipe up (Major Mode) or down (Minor) after the third claw. Stun, Sleep and Power denial fail and stat changes are cut 90%. Under half of the last bar, only a Special with 2 or more Vigors finishes him.",
+         "weakness": "Intercepts and Special punishes, which grant Vigor. Keep hitting him to refresh it."
         }
        ],
        "suicides": {
