@@ -24,7 +24,8 @@ const gateFor = new Map(gates.map((g) => [g.slice(0, g.indexOf(': ')), g.slice(g
 const PAIRS = [['Science', 'Tech'], ['Cosmic', 'Skill'], ['Mutant', 'Mystic']];
 
 const view = (map?.fights ?? []).map((f) => {
-  const defender = champs.find((c) => sameDefender(f.d, c.name));
+  // Necropolis maps write "Ex. Kraven" for that champion.
+  const defender = champs.find((c) => sameDefender(f.d.replace(/^Ex\. /, ''), c.name));
   const needs = fightNeeds([...globalNodes, ...map.global, ...f.n], defender);
   const gate = gateFor.get(f.d);
   const gated = gate ? gatePool(pool, gate, years) : null;
