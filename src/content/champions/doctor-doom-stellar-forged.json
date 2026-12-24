@@ -1,0 +1,33 @@
+{
+  "name": "Doctor Doom (Stellar-Forged)",
+  "class": "Cosmic",
+  "tags": [
+    "#Defensive: Guard",
+    "#Offensive: Damage Over Time",
+    "#Villain",
+    "#Stellar-Forged",
+    "#Metal"
+  ],
+  "statBasis": "6★ Rank 5, Signature 200 (Ascended)",
+  "immunities": [
+    "Immune to Special Lock, Petrify and Wither",
+    "Poison potency reduced by 90%",
+    "Disintegration potency reduced by 50% (Immune during his Specials while the Aura is active)"
+  ],
+  "utility": [
+    "Not yet available: Kabam says he comes to Summoners in 2027, so details may still change.",
+    "How to play: in short fights, use Special 1 for the Aura of Infinity, then Special 2 (strongest at 3 bars) while landing as many Heavy Attacks as you can. In longer fights, use Special 1 at 3 bars, then Special 3 while the Aura is up, then rush to Special 2. Keep Armor Breaks on the Opponent, which boost his Corrosion.",
+    "Always Active: he has a Fractured Power Bar. As a Defender he gains a 40% Fortitude Buff for 10s at the start and every 10s.",
+    "Cosmic Magic: a Tech Opponent gaining Unblockable on Special activation gives him a 1s Untouchable (as an Attacker, 5s cooldown if it causes a Miss). His first Medium grants a 2s Pentacle Buff, and an unpunished Special grants one for 6s. His fourth Light spends an Empty Buff for a 20s Undermine. Charging a Heavy in reach with an Empty Buff, while not Hindered, spends it for a 0.6s Stun (2s cooldown, 15s as a Defender), and landing the Heavy soon after inflicts a 1500 Armor Break for 20s (max 4).",
+    "Aura of Infinity: a Power Gain of 1.6% Max Power per second. During his Specials he gains Unblockable and Disintegration Immunity. Being about to take the final hit of a Special or Heavy (also a Combo-Ender as a Defender) grants Untouchable. A Buff that fails or is removed returns as a Passive, and Corrosion pauses Armor Breaks. It pauses during Specials and for 3s when he is Stunned. As an Attacker it has a 10s cooldown after expiring, cut by 2s per personal effect gained.",
+    "Special 1 (Invocation of Sorcery): an Aura of 6s per bar of Power, minus 3s per Hinder effect on him (not if the Aura is already up), and a Power Gain of 4% Max Power per second during the attack. Each hit inflicts a 1690.46 Armor Break for 3s (max 4).",
+    "Special 2 (Cosmic Energy Absorption): the final 3 hits each inflict a 17160.66 Corrosion for 8s, 33% stronger at 3 bars. As a Defender it is 68.58% weaker (5392.8).",
+    "Special 3 (Hassenstadt Tour): refreshes and enhances an active Aura, or starts an enhanced one for 12s. While enhanced, Armor Break max stacks rise by 4 and Basic Attacks have a 50% chance to inflict a 3081.6 Corrosion for 10s."
+  ],
+  "awakening": {
+    "summary": "Indomitable Cosmic Power: his Armor Breaks are 33% stronger. As a Defender, using a Special gives a 10% chance per Buff on him (non-personal Buffs count twice) to gain Untouchable. Failing to Stun through reduced Ability Accuracy or Stun Immunity also grants Untouchable."
+  },
+  "defenseTips": "Always punish his Special Attacks, or he gains a Pentacle Buff and can Stun you with a Heavy. Push him to 2 bars so he uses Special 2 rather than raising his Aura (his Fractured Power Bar can spoil this). He has no defense against Hinder effects.",
+  "synergyBonuses": "Control Freaks (Maestro, The Overseer, Red Skull, Kang) — Doctor Doom (Stellar-Forged), Maestro: a 20% Intensify Buff for 20s at the start of each fight. Red Skull, Kang: inflict a 24% Cowardice for 20s. The Overseer: inflicts a 15% Reckless for 20s. Requires 3★ or higher. Unique Synergy. | Eidol Domination (Imperiosa, Isophyne, Lumatrix, Solvarch) — Doctor Doom (Stellar-Forged): the first Special 2 of a fight costs 12.5% less Power per #Eidol on the team. Requires 4★ or higher. Unique Synergy. | Doomania (Doctor Doom (Doomsday), Iron Man (Infamous)) — Doctor Doom (Stellar-Forged): a personal Armor Break has a 33% chance to inflict a 10% Pulverize. Doctor Doom (Doomsday): Poisons last 25% longer. Iron Man (Infamous): his replacement of 2 or more Prowess gained at once also covers Prowess gained within 1.8s. Requires 5★ or higher. Unique Synergy. | Doomania: Stellar-Forged (Doctor Doom (Stellar-Forged)) — #Stellar-Forged Champions: +3% Attack Rating per #Stellar-Forged on the team. Requires 5★ or higher. Unique Synergy.",
+  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-doctor-doom-stellar-forged/"
+}

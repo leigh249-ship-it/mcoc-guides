@@ -1,0 +1,32 @@
+{
+  "name": "Doctor Doom (Doomsday)",
+  "class": "Science",
+  "tags": [
+    "#Defensive: Utility",
+    "#Control: Denial",
+    "#Villain",
+    "#Size: M",
+    "#Metal"
+  ],
+  "statBasis": "6★ Rank 5, Signature 200 (Ascended)",
+  "immunities": [
+    "Immune to Shock and Poison",
+    "+6750 Critical Resistance"
+  ],
+  "utility": [
+    "How to play: control the Opponent's Power. Open with Special 3 for the long Aura of Latveria, then use Special 1 to stack Withers and Power Gains and Special 2 to add Power Dissolve, so lost Power hurts them. He does best against Opponents with plenty of their own Power Gain. Hold Block to discourage their Specials.",
+    "Always Active: for each Wither on the Opponent (up to 3) he gains 50% of the Power they fail to gain from the reduced Ability Power Rate. Each Precision or Empty Buff Nullified or Staggered on either Champion makes him inflict Poison, Wither, Power Dissolve or Power Gain, in that cycling order, with double duration.",
+    "Basic Attacks: Medium Attacks inflict a 593.1 Poison for 2s if none is active. Charging a Heavy within reach of a Poisoned Opponent removes the Poisons and Stuns for 0.6s. Performing a Heavy (it can whiff) starts the Aura of Latveria for 3s, replacing the Special 1 Aura.",
+    "Aura of Latveria: inflicts a Severe Stagger and a 55% Severe Wither, each re-applied 3s after removal, and Willpower gives the Opponent 70% less Health. It pauses during his Specials, which apply Severe Crush. It gives a fixed 15% chance to be Stun Immune, Auto-Block and Counter-Attack against non-Combo-Opening Basic Attacks, and 100% when a Heavy, Special 1 or Special 2 would knock him down. A Critical Light or Medium hit on him removes it.",
+    "Special 1 (Ray of Doom): a 10s Aura. Each of the 3 hits inflicts a 55% Wither for 30s (max 1) and gives the Opponent a Power Gain worth 25% of their current Power over 3.5s (max 2, 90% slower during his Specials). Use it when their Power is high.",
+    "Special 2 (Rising Doom): the final 3 hits each inflict a 118.62 Power Dissolve for 17s, which damages them whenever they lose Power other than by using a Special.",
+    "Special 3 (Enchroaching Doom): a 24s Aura that raises his stack limits by 2 and can't be replaced, with Special 3 locked while it lasts. After 4s it Stuns for 2s."
+  ],
+  "awakening": {
+    "summary": "Ruler of Latveria: starts each fight with the Aura active for 5s. Staggering a Power Gain Buff gives its owner a Power Gain Passive worth 125% of its Power over 10s."
+  },
+  "defenseTips": "His Aura is removed by a Critical Light or Medium hit. Its Auto-Block chance is fixed, so Ability Accuracy reduction won't stop it, but the Severe Stagger and Wither can be affected (Tranquilize works). Don't rely on Poison or Shock.",
+  "bestRelic": "Spider-Man 2099 battlecast",
+  "synergyBonuses": "I AM DOOM (Self) — Doctor Doom: +200 Physical and Energy Resistance for each Knocked Out team member. Requires 3★ or higher. Solo Synergy. | No One Rivals Doom (Doctor Doom, Iron Man (Infamous)) — Synergy Champions: non-Stun effects from Heavy Attacks last 50% longer. Requires 4★ or higher. Unique Synergy. | Accursed Quartet (Mister Fantastic, Invisible Woman, Human Torch, Thing) — Doctor Doom: +3% Attack Rating per #Fantastic Four Champion on the team. Mister Fantastic: Staggering a Buff inflicts a 20% Poison for 10s. Invisible Woman: +300 Physical Resistance while Invisible. Human Torch: against Mystic Champions, Temperature can't fall below 10 while the Opponent is Incinerated. Thing: Rock Stacks grant Critical Rating instead of Resistances. Requires 5★ or higher. Unique Synergy. | Beneath the Mask (Iron Man (Infinity War)) — Synergy Champions: +200 Armor Rating. Requires 3★ or higher. | Enemies (Professor X, Thor, Shuri, Loki, Winter Soldier) — All Champions: +155 Critical Rating.",
+  "sourceUrl": "https://playcontestofchampions.com/news/champion-spotlight-doctor-doom-doomsday/"
+}
