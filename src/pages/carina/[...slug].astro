@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import CompleteToggle from '../../components/CompleteToggle.astro';
 import ShowCompleted from '../../components/ShowCompleted.astro';
+import LegendsMap from '../../components/LegendsMap.astro';
 import { carinaVolumes, carinaChallenges, verdictStyle } from '../../data/carina';
 import eventMaps from '../../data/eventMaps.json';
 import questMaps from '../../data/questMaps.json';
@@ -129,6 +130,8 @@ const desc = volume ? `Carina's Challenges ${volume.name}: all ${volume.challeng
         {challenge.suicides.masteryTweaks && <div><span class="text-xs uppercase tracking-wider text-zinc-500">Mastery tweaks</span><p class="text-zinc-300 text-sm">{challenge.suicides.masteryTweaks}</p></div>}
         {challenge.suicides.hazards && <div><span class="text-xs uppercase tracking-wider text-zinc-500">Hazards</span><p class="text-zinc-300 text-sm">{challenge.suicides.hazards}</p></div>}
       </section>
+
+      {challenge.pathGuide?.legendsMap && <LegendsMap id={challenge.pathGuide.legendsMap.quest} only={challenge.pathGuide.legendsMap.route} />}
 
       {challenge.pathGuide && (
         <section class="space-y-3">

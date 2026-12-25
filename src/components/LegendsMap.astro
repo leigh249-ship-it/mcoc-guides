@@ -1,11 +1,14 @@
 ---
 import maps from '../data/legendsMaps.json';
-const { id, fights = [] } = Astro.props;
+// `only` shows a single route (a run number or an extra route's key), for pages about one route such as Carina's Challenges.
+const { id, fights = [], only } = Astro.props;
 type Point = { x: number; y: number; t: string; d?: string; c?: string; n?: number };
 type Step = { d: string; f: string[] };
-type Run = { name: string; note?: string; order?: string[]; tiles: number; s: number[]; steps: Step[] };
+type Run = { name: string; note?: string; order?: string[]; tiles?: number; s: number[]; steps: Step[] };
 type Stretch = { p: number[]; l?: string; f?: string[] };
-const map = (maps as unknown as Record<string, { source: string; points: Point[]; stretches: Stretch[]; runs: Run[]; left: string[] }>)[id];
+const map = (maps as unknown as Record<string, { source: string; points: Point[]; stretches: Stretch[]; runs: Run[]; extra?: Record<string, Run>; left: string[] }>)[id];
+const runs = only ? [map.extra?.[only] ?? map.runs[Number(only) - 1]] : map.runs;
+const quest = id === 'abyss-of-legends' ? 'Abyss of Legends' : 'Labyrinth of Legends';
 const inner = !map.points.some((p) => p.t === 'fight'); // Abyss: every fight but the boss is an ambush
 
 // The game draws its grid tilted: x runs southeast and y runs southwest.
@@ -20,30 +23,36 @@ const runLine = (r: Run) => r.s.flatMap((i, n) => { const o = i < 0 ? [...stretc
 const arrows = (r: Run) => { const o = runLine(r); return o.flatMap((q, i) => (i % 5 === 2 && o[i + 1] ? [{ x: (q[0] + o[i + 1][0]) / 2, y: (q[1] + o[i + 1][1]) / 2, a: (Math.atan2(o[i + 1][1] - q[1], o[i + 1][0] - q[0]) * 180) / Math.PI }] : [])); };
 const fill: Record<string, string> = { Cosmic: '#0369a1', Tech: '#1d4ed8', Mutant: '#a16207', Skill: '#b91c1c', Science: '#15803d', Mystic: '#7e22ce', Superior: '#3f3f46' };
 const guideFight = (n?: number) => n !== undefined && fights.some((f: any) => f.n === n);
-const numbered = map.points.filter((p) => p.n).sort((a, b) => a.n! - b.n!);
-const lettered = stretches.filter((s) => s.l).sort((a, b) => a.l!.localeCompare(b.l!));
+// With a single route, only the markers it passes are drawn.
+const onRoute = only ? new Set(runLine(runs[0]).map((q) => q.join(','))) : undefined;
+const points = map.points.filter((p) => !onRoute || ['start', 'boss'].includes(p.t) || onRoute.has(px(p.x, p.y).join(',')));
+const numbered = points.filter((p) => p.n).sort((a, b) => a.n! - b.n!);
+const routeStretches = new Set(runs[0].s.map((i) => (i < 0 ? -i - 1 : i)));
+const lettered = stretches.filter((s, i) => s.l && (!only || routeStretches.has(i))).sort((a, b) => a.l!.localeCompare(b.l!));
+const start = map.points.find((p) => p.t === 'start')!;
+const startAt = px(start.x, start.y);
 const btn = 'px-3 py-1.5 rounded-lg text-sm font-medium border transition bg-zinc-900 border-zinc-800 text-zinc-300 hover:border-zinc-600 aria-pressed:bg-purple-600 aria-pressed:border-purple-500 aria-pressed:text-white';
 ---
 <section id="map" class="space-y-4 scroll-mt-20" data-legends-map>
   <h2 class="text-xl font-bold border-b border-zinc-800 pb-2">Map</h2>
-  <p class="text-sm text-zinc-300">Pick a run to see its route. Together these {map.runs.length} runs cross every tile, which is the fewest that can. Directions are as the map appears in the game: northwest is up and to the left, southeast is down and to the right.</p>
-  <div class="flex flex-wrap gap-2">
+  <p class="text-sm text-zinc-300">{only ? 'The route for this challenge is drawn in purple.' : `Pick a run to see its route. Together these ${runs.length} runs cross every tile, which is the fewest that can.`} Directions are as the map appears in the game: northwest is up and to the left, southeast is down and to the right.{only && <> For every route, see <a class="underline text-blue-400" href={`/special-quests/${id}/#map`}>the full {quest} map</a>.</>}</p>
+  {!only && <div class="flex flex-wrap gap-2">
     <button type="button" class={btn} data-run="" aria-pressed="false">Whole map</button>
-    {map.runs.map((r, i) => <button type="button" class={btn} data-run={i + 1} aria-pressed={i === 0 ? 'true' : 'false'}>{i + 1}. {r.name}</button>)}
-  </div>
+    {runs.map((r, i) => <button type="button" class={btn} data-run={i + 1} aria-pressed={i === 0 ? 'true' : 'false'}>{i + 1}. {r.name}</button>)}
+  </div>}
 
   <div class="relative">
     <div class="absolute right-2 top-2 z-10 flex gap-1">
       <button type="button" data-zoom="-1" aria-label="Zoom out" class="w-10 h-10 rounded-lg border border-zinc-700 bg-zinc-900 text-lg text-zinc-100">−</button>
       <button type="button" data-zoom="1" aria-label="Zoom in" class="w-10 h-10 rounded-lg border border-zinc-700 bg-zinc-900 text-lg text-zinc-100">+</button>
     </div>
-    <div class="overflow-auto rounded-xl border border-zinc-800 bg-zinc-950 max-h-[75vh]" data-map-box tabindex="0" role="region" aria-label="Quest map, scrolls in both directions">
+    <div class="overflow-auto rounded-xl border border-zinc-800 bg-zinc-950 max-h-[75vh]" data-map-box data-start={`${startAt[0] / 2000},${startAt[1] / 1040}`} tabindex="0" role="region" aria-label="Quest map, scrolls in both directions">
       <svg viewBox="0 0 2000 1040" class="block max-w-none" style="width:100%" data-map-svg role="img" aria-label={`Map with the start, ${inner ? 'the lettered stretches' : 'the numbered fights'} and the final boss. The same information is listed below.`}>
         <g fill="none" stroke="#52525b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
           {stretches.map((s) => <polyline points={line(s.o)} />)}
         </g>
         <g fill="#a1a1aa">{dots.map(([x, y]) => <circle cx={x} cy={y} r="4.5" />)}</g>
-        {map.runs.map((r, i) => (
+        {runs.map((r, i) => (
           <g data-run-line={i + 1} class={i ? 'hidden' : ''}>
             <polyline points={line(runLine(r))} fill="none" stroke="#c084fc" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
             {arrows(r).map((a) => <path d="M-14,-9 L16,0 L-14,9 L-8,0 Z" fill="#fff" stroke="#581c87" stroke-width="2" transform={`translate(${a.x} ${a.y}) rotate(${a.a})`} />)}
@@ -53,12 +62,12 @@ const btn = 'px-3 py-1.5 rounded-lg text-sm font-medium border transition bg-zin
           {lettered.map((s) => { const [x, y] = s.o[Math.floor(s.o.length / 2)]; return (
             <g><title>{`${s.l}: ${s.f!.join(', ')}`}</title><rect x={x - 17} y={y - 17} width="34" height="34" rx="8" fill="#fbbf24" stroke="#09090b" stroke-width="3" /><text x={x} y={y + 8} font-size="24" fill="#09090b">{s.l}</text></g>
           ); })}
-          {map.points.map((p) => { const [x, y] = px(p.x, p.y);
+          {points.map((p) => { const [x, y] = px(p.x, p.y);
             if (p.t === 'start') return <g><circle cx={x} cy={y} r="19" fill="#22d3ee" stroke="#09090b" stroke-width="3" /><text x={x} y={y + 42} font-size="24" fill="#67e8f9" stroke="#09090b" stroke-width="5" paint-order="stroke">Start</text></g>;
             if (p.t === 'chest') return <g><title>Abyssal Chest</title><rect x={x - 17} y={y - 13} width="34" height="26" rx="4" fill="#f59e0b" stroke="#09090b" stroke-width="3" /><path d={`M${x - 17},${y - 2} H${x + 17}`} stroke="#09090b" stroke-width="3" /><text x={x} y={y + 36} font-size="22" fill="#fcd34d" stroke="#09090b" stroke-width="5" paint-order="stroke">Chest</text></g>;
             if (p.t === 'final') return null;
             if (p.t === 'ambush') return <g><circle cx={x} cy={y} r="15" fill="#fbbf24" stroke="#09090b" stroke-width="3" /><text x={x + 24} y={y + 4} font-size="22" text-anchor="start" fill="#fcd34d" stroke="#09090b" stroke-width="5" paint-order="stroke">{p.d}</text></g>;
-            if (p.t === 'boss') return <g><circle cx={x} cy={y} r="24" fill="#dc2626" stroke="#fff" stroke-width="3" /><text x={x} y={y + 8} font-size="22" fill="#fff">B</text><text x={x} y={y - 34} font-size="24" fill="#fca5a5" stroke="#09090b" stroke-width="5" paint-order="stroke">{p.d}</text></g>;
+            if (p.t === 'boss') return <g><circle cx={x} cy={y} r="24" fill="#dc2626" stroke="#fff" stroke-width="3" /><text x={x} y={y + 8} font-size="26" fill="#fff">★</text><text x={x} y={y - 34} font-size="24" fill="#fca5a5" stroke="#09090b" stroke-width="5" paint-order="stroke">{p.d}</text></g>;
             return <g><title>{`${p.n}: ${p.d} (${p.c})`}</title><circle cx={x} cy={y} r="19" fill={fill[p.c!]} stroke="#fff" stroke-width="3" /><text x={x} y={y + 8} font-size="22" fill="#fff">{p.n}</text></g>;
           })}
         </g>
@@ -66,11 +75,11 @@ const btn = 'px-3 py-1.5 rounded-lg text-sm font-medium border transition bg-zin
     </div>
   </div>
 
-  {map.runs.map((r, i) => (
+  {runs.map((r, i) => (
     <div data-run-steps={i + 1} class:list={['rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 text-sm space-y-2', i && 'hidden']}>
-      <h3 class="font-semibold text-zinc-100">Run {i + 1}: {r.name} <span class="font-normal text-zinc-400">({r.tiles} tiles)</span></h3>
+      <h3 class="font-semibold text-zinc-100">{only ? 'Route' : `Run ${i + 1}`}: {r.name} {r.tiles && <span class="font-normal text-zinc-400">({r.tiles} tiles)</span>}</h3>
       {r.note && <p class="text-zinc-400">{r.note}</p>}
-      {r.order && <p class="text-zinc-300"><span class="text-purple-400">Fights in order:</span> {r.order.join(' → ')}</p>}
+      {r.order && !only && <p class="text-zinc-300"><span class="text-purple-400">Fights in order:</span> {r.order.join(' → ')}</p>}
       <p class="text-zinc-400">Which way to go at the start and at each fork:</p>
       <ol class="list-decimal pl-6 space-y-1 text-zinc-300">
         {r.steps.map((s) => <li><strong class="text-zinc-100">{s.d[0].toUpperCase() + s.d.slice(1)}</strong>{s.f.length > 0 && `: ${s.f.join(', ')}`}</li>)}
@@ -95,8 +104,10 @@ const btn = 'px-3 py-1.5 rounded-lg text-sm font-medium border transition bg-zin
     {inner ? (
       <>
         <p><strong class="text-zinc-100">Every fight before the boss is an ambush,</strong> so the game never shows exactly where each one is. The letters mark the stretch each defender is on, worked out from Gwenpool's messages in the quest, the forks on the map and the order of the fights. Near a fork, a defender may be just before or just after it.</p>
-        <p><strong class="text-zinc-100">Also in the quest, position not confirmed:</strong> {map.left.join(', ')}.</p>
+        {!only && <p><strong class="text-zinc-100">Also in the quest, position not confirmed:</strong> {map.left.join(', ')}.</p>}
       </>
+    ) : only ? (
+      <p><strong class="text-zinc-100">Numbered fights are in their exact places.</strong> Colossus is an ambush between Unstoppable Colossus (5) and Falcon (7), so the game never shows exactly where. The Golden Adaptoid and Symbioid ambushes are random.</p>
     ) : (
       <>
         <p><strong class="text-zinc-100">Only the {numbered.length} numbered fights and the boss sit on the map.</strong> The rest are ambushes, so the game never shows exactly where they are. Each run above lists them in the order the wiki gives. In runs 2 to 6 more than one way through the inner maze fits that order, so an ambush there may turn up on a different run than listed.</p>
@@ -123,6 +134,10 @@ const btn = 'px-3 py-1.5 rounded-lg text-sm font-medium border transition bg-zin
       root.querySelectorAll<HTMLButtonElement>('[data-zoom]').forEach((b) => { b.disabled = b.dataset.zoom === '1' ? z === widths.length - 1 : z === 0; b.classList.toggle('opacity-40', b.disabled); });
     };
     zoom(z);
+    // Open on the start tile when the whole map does not fit.
+    const [sx, sy] = box.dataset.start!.split(',').map(Number);
+    box.scrollLeft = sx * box.scrollWidth - box.clientWidth / 2;
+    box.scrollTop = sy * box.scrollHeight - box.clientHeight / 2;
     root.addEventListener('click', (e) => {
       const b = (e.target as Element).closest<HTMLButtonElement>('button');
       if (!b) return;

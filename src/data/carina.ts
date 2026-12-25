@@ -20,7 +20,7 @@ export interface PathFight {
   primaryChamp?: string | null; backupChamp?: string | null; notes?: string | null;
 }
 export interface PathGuide {
-  pathName: string; unit?: string; mapId?: string; recommendedTeam?: string | null; globalNotes?: string | null; pathFights: PathFight[];
+  pathName: string; unit?: string; mapId?: string; legendsMap?: { quest: string; route: string }; recommendedTeam?: string | null; globalNotes?: string | null; pathFights: PathFight[];
 }
 export interface CarinaVolume {
   id: string; name: string; releaseDateLabel: string; progressionMin: string;

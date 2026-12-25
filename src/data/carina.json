@@ -782,6 +782,7 @@
       },
       "pathGuide": {
         "pathName": "Labyrinth of Legends — Easy Path (17 Fights via Colossus Shortcut)",
+        "legendsMap": { "quest": "labyrinth-of-legends", "route": "1" },
         "recommendedTeam": "4-Star Guardian (MVP), Sasquatch, Sabretooth, Old Man Logan, Wolverine (Weapon X) / Squirrel Girl",
         "globalNotes": "After Unstoppable Colossus (Fight 5), turn left then right through Colossus to take the outer-right shortcut to Falcon. Max boosts extend 4-Star Enrage timers.",
         "pathFights": [
@@ -949,6 +950,7 @@
       },
       "pathGuide": {
         "pathName": "Labyrinth of Legends — Easy Path (17 Fights via Colossus Shortcut)",
+        "legendsMap": { "quest": "labyrinth-of-legends", "route": "1" },
         "recommendedTeam": "4-Star Medusa, 4-Star Vox (Modern MVP), 4-Star Quake, 4-Star Black Bolt, 4-Star Karnak (drop Kamala Khan)",
         "globalNotes": "After Unstoppable Colossus (Fight 5), turn left then right through Colossus to Falcon. No-Quake Alternative: 8-fight inner short path with 4-Star Ascended Vox (Star-Lord -> Jane Foster -> Daredevil HK -> Venompool -> Dr. Strange -> Kamala Khan -> Rocket -> Maestro).",
         "pathFights": [
@@ -1116,6 +1118,7 @@
       },
       "pathGuide": {
         "pathName": "Labyrinth of Legends — Easy Path (17 Fights via Colossus Shortcut)",
+        "legendsMap": { "quest": "labyrinth-of-legends", "route": "1" },
         "recommendedTeam": "4-Star Star-Lord (Solo — High Sig required for combo attack scaling)",
         "globalNotes": "Hold combo streaks past 100–200 hits so Star-Lord's Sig scales past Enrage timers. Avoid throwing SP1/SP2 into Daredevil Classic.",
         "pathFights": [
@@ -1995,6 +1998,7 @@
       },
       "pathGuide": {
         "pathName": "Abyss of Legends: Easy Path Shortcut to The Champion, then across to Green Goblin (12 fights)",
+        "legendsMap": { "quest": "abyss-of-legends", "route": "green-goblin" },
         "recommendedTeam": "Anti-Venom, Knull, Spider-Ham, Spider-Man (Stealth Suit), Symbiote Supreme",
         "globalNotes": "Start on Darkhawk, turn down to Old Man Logan and Havok, merge onto the Easy Path at Joe Fixit, and after The Champion cross over to Green Goblin. You only need to beat him, so do not continue to the Collector. The team and picks come from simula67's run, which used 13 revives.",
         "pathFights": [
@@ -2130,6 +2134,7 @@
       },
       "pathGuide": {
         "pathName": "Abyss of Legends — Path 1 (Easy Path, 20 Fights)",
+        "legendsMap": { "quest": "abyss-of-legends", "route": "1" },
         "recommendedTeam": "Stryfe (MVP), Apocalypse (Horseman), Onslaught, Magneto (Red — #Metal MVP), Kitty Pryde (or Professor X)",
         "globalNotes": "Make Stryfe a Horseman via Apocalypse early. Magneto deletes #Metal fights (IMIW, Howard). Modern 7-Star Onslaught drastically lowers revive costs.",
         "pathFights": [
@@ -2233,7 +2238,7 @@
           },
           {
             "fightNumber": 15,
-            "defender": "Cyclops (Blue Team)",
+            "defender": "Cyclops (New Xavier School)",
             "primaryChamp": "Magneto (Red) / Stryfe",
             "backupChamp": "Onslaught / Kitty Pryde",
             "notes": "His Specials alternate: Parry the Spreadshot, then dodge the Overcharged one (Unblockable, cannot Miss). Mixing them up is a knockout. Matchup: Watch unblockable beams during Skirmish; Stryfe or Onslaught drops his 5.78M HP steadily."
@@ -2316,6 +2321,7 @@
       },
       "pathGuide": {
         "pathName": "Abyss of Legends — Path 1 (Easy Path, 20 Fights)",
+        "legendsMap": { "quest": "abyss-of-legends", "route": "1" },
         "recommendedTeam": "Shang-Chi, Falcon, Longshot, Void, She-Hulk (or Guillotine 2099 / Warlock)",
         "globalNotes": "All champs must carry the #Carina's Challengers tag. Newer champions such as Kate Bishop, Wong, Shuri and Ægon do not have it. Picks were matched to the required tag using class advantage and the champion pages; they have not been tested in these fights.",
         "pathFights": [
@@ -2419,7 +2425,7 @@
           },
           {
             "fightNumber": 15,
-            "defender": "Cyclops (Blue Team)",
+            "defender": "Cyclops (New Xavier School)",
             "primaryChamp": "Guillotine 2099 / Warlock",
             "backupChamp": "Ultron",
             "notes": "His Specials alternate: Parry the Spreadshot, then dodge the Overcharged one (Unblockable, cannot Miss). Mixing them up is a knockout. Matchup: Tech beats Mutant. A 5.78M HP fight; dex beams carefully."
@@ -5034,6 +5040,7 @@
       },
       "pathGuide": {
         "pathName": "Abyss of Legends — Path 1 (Easy Path, 20 Fights)",
+        "legendsMap": { "quest": "abyss-of-legends", "route": "1" },
         "recommendedTeam": "7-Star Nico Minoru (or Kushala), Medusa (Ghost/IMIW MVP), Northstar (or Sentry / Chee'ilth / Beta Ray Bill for Collector), White Magneto (Prefight)",
         "globalNotes": "7-Star R3/R4 stats melt Abyss HP well inside skirmish limits. Bring 1 Mystic buff-controller, 1 Cosmic Armor Breaker (Medusa), and 1 Collector Slow/Grit counter. Every defender can Evade (1%) and Stun on hit, SP3 is unlocked and lethal, class disadvantage caps your damage per hit, and 8 seconds without an attack triggers Rampage.",
         "pathFights": [
@@ -5137,7 +5144,7 @@
           },
           {
             "fightNumber": 15,
-            "defender": "Cyclops (Blue Team)",
+            "defender": "Cyclops (New Xavier School)",
             "primaryChamp": "7-Star Sentry / Okoye",
             "backupChamp": "Medusa / Chee'ilth",
             "notes": "His Specials alternate: Parry the Spreadshot, then dodge the Overcharged one (Unblockable, cannot Miss). Mixing them up is a knockout. Matchup: 5.78M HP straightforward 7-Star DPS check; dex Cyclops beams cleanly."
@@ -5220,6 +5227,7 @@
       },
       "pathGuide": {
         "pathName": "Abyss of Legends — Path 1 (Easy Path, 20 Fights)",
+        "legendsMap": { "quest": "abyss-of-legends", "route": "1" },
         "recommendedTeam": "7-Star Purgatory (Collector MVP — capture Ægon's soul!), Mister Sinister (Path MVP), Serpent, Onslaught, Deathless She-Hulk (or Deathless Thanos / Shathra)",
         "globalNotes": "One of the cleanest 7-Star Suicides runs too! Make sure Purgatory takes the kill on Ægon (Fight 17) to unlock her Collector-shredding Skill Soul. Every defender can Evade (1%) and Stun on hit, SP3 is unlocked and lethal, class disadvantage caps your damage per hit, and 8 seconds without an attack triggers Rampage.",
         "pathFights": [
@@ -5323,7 +5331,7 @@
           },
           {
             "fightNumber": 15,
-            "defender": "Cyclops (Blue Team)",
+            "defender": "Cyclops (New Xavier School)",
             "primaryChamp": "7-Star Mister Sinister / Onslaught",
             "backupChamp": "Deathless Thanos / Serpent",
             "notes": "His Specials alternate: Parry the Spreadshot, then dodge the Overcharged one (Unblockable, cannot Miss). Mixing them up is a knockout. Matchup: 5.78M HP straightforward solo; dex beams cleanly."
