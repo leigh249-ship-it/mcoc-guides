@@ -1,0 +1,81 @@
+---
+// Every path fight of an Act 6-8 quest: what its nodes ask of you, how to handle the defender, and picks.
+import { getCollection } from 'astro:content';
+import questMaps from '../data/questMaps.json';
+import releaseYears from '../data/releaseYears.json';
+import { buildRecommended } from '../data/recommended';
+import { sameDefender } from '../data/mapMatch';
+import { nodeAnswer, fightNeeds, kitNeeds, pickChampions, type Champ } from '../data/fightPicks';
+import { nodeAnchor } from '../data/nodeFamilies';
+import { fightGroups, pathNodeSources, isAct6Linked, ACT_6_UNLISTED, type StoryMap } from '../data/pathNodes';
+
+interface Props { id: string; hasGuide?: boolean }
+const { id, hasGuide = false } = Astro.props;
+const map = (questMaps.quests as unknown as Record<string, StoryMap>)[id];
+
+const champs = (await getCollection('champions')).map((c) => ({ ...(c.data as unknown as Omit<Champ, 'id'> & { defenseTips?: string }), id: c.id.replace(/\.json$/, '') }));
+const used = buildRecommended(champs.map((c) => ({ id: c.id, name: c.name })));
+const popularity = (cid: string) => used.get(cid)?.length ?? 0;
+const pool = champs.filter((c) => (releaseYears as Record<string, number>)[c.name]);
+
+const crossing = map ? pathNodeSources(id, map) : new Map<number, Set<number>>();
+const groups = (map ? fightGroups(id, map) : []).map((g) => {
+  const explained = new Set<string>(map.global);
+  return {
+    ...g,
+    count: g.blocks.reduce((n, b) => n + b.fights.length, 0),
+    blocks: g.blocks.map((b) => {
+      const fresh = b.nodes.filter((n) => !explained.has(n));
+      const again = b.nodes.filter((n) => explained.has(n) && !map.global.includes(n));
+      fresh.forEach((n) => explained.add(n));
+      const total = new Map<string, { id: string; name: string; score: number }>();
+      const fights = b.fights.map((x) => {
+        const { d } = map.fights[x];
+        const defender = champs.find((c) => c.name === d) ?? champs.find((c) => sameDefender(d, c.name));
+        const all = pickChampions(pool, fightNeeds([...map.global, ...b.nodes], defender), defender, popularity, pool.length, true, kitNeeds(defender));
+        for (const p of all) total.set(p.id, { id: p.id, name: p.name, score: (total.get(p.id)?.score ?? 0) + p.score });
+        return { d, defender, picks: all.slice(0, 3), crosses: (crossing.get(x)?.size ?? 0) > 1 };
+      });
+      const team = fights.length > 2 ? [...total.values()].sort((p, q) => q.score - p.score || p.name.localeCompare(q.name)).slice(0, 5) : [];
+      return { fresh, again, fights, team };
+    }),
+  };
+});
+const linked = crossing.size > 0;
+---
+{map && (
+  <section id="fights" class="space-y-3 scroll-mt-20" data-pagefind-ignore>
+    <h2 class="text-xl font-bold border-b border-zinc-800 pb-2">Fight by fight</h2>
+    <p class="text-sm text-zinc-400">Open a path to see what its nodes ask of you, how to handle each defender, and champions that fit.{hasGuide && ' Where the path guide above covers a fight, use its picks first.'}</p>
+    {linked && isAct6Linked(id) && <p class="text-sm text-zinc-400">The map data lists a path's nodes on its last fight only. The wiki calls them linked nodes, so they are shown here for the whole path. Tap a defender in game to check.</p>}
+    {ACT_6_UNLISTED.includes(id) && <p class="text-sm text-amber-300">The map data lists nodes only on each path's miniboss. The wiki says these paths have shared nodes too, but not which ones, so tap each defender in game before you fight.</p>}
+    {groups.map((g) => (
+      <details class="rounded-lg bg-zinc-900 border border-zinc-800 text-sm">
+        <summary class="cursor-pointer px-4 py-3 font-semibold text-zinc-100">{g.title} <span class="font-normal text-zinc-500">({g.count} {g.count === 1 ? 'fight' : 'fights'})</span></summary>
+        <div class="px-4 pb-4 space-y-4">
+          {g.shared.length > 0 && <p class="text-zinc-500">Also on this route, covered above: {g.shared.map((x) => map.fights[x].d).join(', ')}</p>}
+          {g.merged && <p class="text-zinc-500">Several routes lead here, so you meet only some of these fights in one run.</p>}
+          {g.blocks.map((b) => (
+            <div class="space-y-2">
+              {b.fresh.length > 0 && <ul class="space-y-1 text-zinc-400">{b.fresh.map((n) => <li><a class="text-zinc-200 hover:underline" href={`/nodes/#${nodeAnchor(n)}`}>{n}:</a> {nodeAnswer(n)?.[0]}</li>)}</ul>}
+              {b.again.length > 0 && <p class="text-zinc-500">{b.fresh.length ? 'Also active' : 'Same nodes as above'}: {b.again.join(', ')}</p>}
+              {b.team.length > 0 && <p class="text-zinc-300"><span class="text-zinc-500">Best fit across these fights:</span> {b.team.map((p, i) => <>{i > 0 && ' · '}<a class="text-emerald-300 hover:underline" href={`/champions/${p.id}`}>{p.name}</a></>)}</p>}
+              <ol class="space-y-2">
+                {b.fights.map((f) => (
+                  <li class="border-l-2 border-zinc-800 pl-3">
+                    <p class="font-semibold text-zinc-100">{f.defender ? <a class="hover:text-emerald-300 hover:underline" href={`/champions/${f.defender.id}`}>{f.d}</a> : f.d}{f.defender && <span class="font-normal text-zinc-500"> · {f.defender.class}</span>}</p>
+                    {f.crosses && <p class="text-zinc-500">Paths cross here, so this fight may have another path's nodes. Tap it in game to check.</p>}
+                    {f.d.includes('(Legacy)') && <p class="text-zinc-500">This is the older version of the champion, and the tip is for the current one, so some of it may not apply.</p>}
+                    {f.defender?.defenseTips && <p class="text-zinc-300">{f.defender.defenseTips}</p>}
+                    {f.picks.length > 0 && <p class="text-zinc-300"><span class="text-zinc-500">Picks:</span> {f.picks.map((p, i) => <>{i > 0 && ' · '}<a class="text-emerald-300 hover:underline" href={`/champions/${p.id}`}>{p.name}</a>{p.why.length > 0 && <span class="text-zinc-500"> ({p.why.join(', ')})</span>}</>)}</p>}
+                  </li>
+                ))}
+              </ol>
+            </div>
+          ))}
+        </div>
+      </details>
+    ))}
+    <p class="text-xs text-zinc-500">Picks are matched from the immunities and abilities on each champion page, with class advantage and use in other guides here as tie-breaks. They have not been tested in these fights, and some abilities only work under certain conditions, so read the champion page.</p>
+  </section>
+)}

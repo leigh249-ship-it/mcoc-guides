@@ -3248,7 +3248,7 @@
                 "label": "Hard",
                 "why": "A mostly clean path, paired with a tedious Mysterio boss that punishes Tunnel Vision slips and Poisons you with Toxic Behavior."
               },
-              "keyNotes": "Only the Angela miniboss carries path nodes (Aggression: Armor Up, Heavy-Handed, Unblockable Specials). Iceman still calls for a Coldsnap-immune attacker. Against Mysterio, alternate inputs to beat Tunnel Vision, wait out SP1 Reflection Gas, and bring Magneto or a Poison-immune heavy hitter.",
+              "keyNotes": "The map data lists this path's nodes on the Angela miniboss (Aggression: Armor Up, Heavy-Handed, Unblockable Specials), and the wiki links them to the whole path, so be ready for them in every fight. Iceman still calls for a Coldsnap-immune attacker. Against Mysterio, alternate inputs to beat Tunnel Vision, wait out SP1 Reflection Gas, and bring Magneto or a Poison-immune heavy hitter.",
               "standard": {
                 "teams": "Warlock / Ghost for Iceman, Magneto / Corvus for path, Magneto / Domino (+ Red Hulk) / Poison-immune heavy hitter for Mysterio",
                 "strategy": "Bring Coldsnap immunity for Iceman, alternate inputs against Mysterio's Tunnel Vision, wait out SP1 Reflection Gas, and use Magneto or a Poison-immune attacker."
@@ -3424,7 +3424,7 @@
                 "label": "Brutal",
                 "why": "The easiest path in 6.3 paired with a brutal chapter boss: only critical hits matter, and his Kinetic Shield sends the stored damage back."
               },
-              "keyNotes": "The path is quick, with nodes only on the Ægon miniboss. Captain America (Infinity War) takes 90% less damage from anything that isn't a critical hit and tends to throw Specials in order up to SP3. Don't let him hit you or your Block while his 10-second Kinetic Shield is up. Bring Ghost + Hood synergy (phases SP3) or an SP3-survival or guaranteed-crit counter.",
+              "keyNotes": "The path is quick. The map data lists its nodes on the Ægon miniboss, and the wiki links them to the whole path, so be ready for them in every fight. Captain America (Infinity War) takes 90% less damage from anything that isn't a critical hit and tends to throw Specials in order up to SP3. Don't let him hit you or your Block while his 10-second Kinetic Shield is up. Bring Ghost + Hood synergy (phases SP3) or an SP3-survival or guaranteed-crit counter.",
               "standard": {
                 "teams": "Ghost Trinity (+ Hood synergy!) + 1 non-Metal counter for Magneto (House of X)",
                 "strategy": "Clear the quick path, never get hit while Cap's Kinetic Shield is up, and phase or survive his SP3."
@@ -3621,7 +3621,7 @@
                 "label": "Hard",
                 "why": "A manageable intro to 6.4: the path is mostly node-free, and the work is the Green Goblin miniboss and Iceman's damage cap and Power lock."
               },
-              "keyNotes": "Only the Green Goblin miniboss carries path nodes: Tyranny, Biohazard, Nano-Plague, Tunnel Vision and Enhanced Special 1. Iceman caps each hit at 4% of their Health (Protection Shielding, off for 8 seconds after it triggers), lets you gain Power only when Iceman fires a Special (Matador) and boosts their Energy damage.",
+              "keyNotes": "The map data lists path nodes only on the Green Goblin miniboss: Tyranny, Biohazard, Nano-Plague, Tunnel Vision and Enhanced Special 1. Iceman caps each hit at 4% of their Health (Protection Shielding, off for 8 seconds after it triggers), lets you gain Power only when Iceman fires a Special (Matador) and boosts their Energy damage.",
               "standard": {
                 "teams": "Ghost, Colossus, Warlock, Human Torch, Corvus Glaive, or Sabretooth",
                 "strategy": "Vary your inputs against Green Goblin's Tunnel Vision, then bring a Coldsnap-immune burst counter for Iceman."
@@ -3803,7 +3803,7 @@
                 "label": "Hard",
                 "why": "The path is smooth apart from the Rogue miniboss, but Thor (Ragnarok) takes no damage until your combo reaches 10 and throws cheap Unblockable Specials."
               },
-              "keyNotes": "Only the Rogue miniboss carries path nodes. Thor (Ragnarok) takes no damage while your combo is below 10, his Specials are Unblockable and cost half Power, and you are Special Locked for a second each time you gain a bar. His combo doesn't reset when you hit him.",
+              "keyNotes": "The map data lists path nodes only on the Rogue miniboss. Thor (Ragnarok) takes no damage while your combo is below 10, his Specials are Unblockable and cost half Power, and you are Special Locked for a second each time you gain a bar. His combo doesn't reset when you hit him.",
               "standard": {
                 "teams": "Ghost, Quake, Havok (for Domino), plus Doctor Doom / Magik / Ægon for Thor (Ragnarok)",
                 "strategy": "Clear the path, back off now and then on Rogue to shed Weakness, then power lock Thor (Ragnarok) with Doctor Doom or Magik."
@@ -4167,7 +4167,7 @@
                 "label": "Hard",
                 "why": "The path is clean up to the Wasp miniboss, and Mystic counters like Symbiote Supreme and Doctor Doom make Captain Marvel easy."
               },
-              "keyNotes": "Only the Wasp miniboss carries path nodes: Energy Adoption: Fire (use an Incinerate-immune or Phasing attacker), Rage (single hits are capped at 2.5%) and Rising Sun. Against Captain Marvel, stay close (Close Encounters), don't hit into her Heavy, avoid knocking her down, and bring a Mystic Nullifier. Her Energy Charges persist across revives.",
+              "keyNotes": "The map data lists path nodes only on the Wasp miniboss: Energy Adoption: Fire (use an Incinerate-immune or Phasing attacker), Rage (single hits are capped at 2.5%) and Rising Sun. Against Captain Marvel, stay close (Close Encounters), don't hit into her Heavy, avoid knocking her down, and bring a Mystic Nullifier. Her Energy Charges persist across revives.",
               "standard": {
                 "teams": "Ghost + Incinerate-immune (Colossus) for the path, plus Symbiote Supreme / Doctor Doom for Captain Marvel",
                 "strategy": "Use an Incinerate-immune or Ghost attacker on Wasp, stay close to Captain Marvel, and Nullify her Binary Ignition with Symbiote Supreme or Doctor Doom."
@@ -4350,7 +4350,7 @@
                 "label": "Very Hard",
                 "why": "A fast path on raw damage, then an Adaptoid boss that punishes missed Unblockable Special dexes and unchecked Vigor healing."
               },
-              "keyNotes": "Only the Guillotine 2099 miniboss carries path nodes: Lionheart, Arc Overload and Energetic Exercise, so don't use heal reversal against it. The Adaptoid (Super Adaptoid Hydra) boss uses Iron Man (OG) Specials under Unblockable Specials, Matador, Force of Will and Vigor (50% base Health every 15 seconds). Shut down Vigor and dex cleanly.",
+              "keyNotes": "The map data lists path nodes only on the Guillotine 2099 miniboss: Lionheart, Arc Overload and Energetic Exercise, so don't use heal reversal against it. The Adaptoid (Super Adaptoid Hydra) boss uses Iron Man (OG) Specials under Unblockable Specials, Matador, Force of Will and Vigor (50% base Health every 15 seconds). Shut down Vigor and dex cleanly.",
               "standard": {
                 "teams": "Ghost for Path A; Spider-Man (Stealth Suit), Captain America (Infinity War), She-Hulk, Symbiote Supreme, or Doctor Doom for Adaptoid",
                 "strategy": "Avoid heal-reversal Debuffs on Guillotine 2099 (Lionheart), then neutralize Vigor and dex Iron Man (OG) Specials cleanly on the Adaptoid."
@@ -4628,7 +4628,7 @@
                 "label": "Brutal",
                 "why": "The Grandmaster (1,344,000 PI) was left alone in the June 2022 Act 6 update and retuned in v53.0—still a pure 4-phase mechanics skill check requiring SP1 mini-game execution, rotating challenges, Reverse Controls mastery, and an SP3 finish."
               },
-              "keyNotes": "The Act 6 finale unlocking Thronebreaker (with one 6-Star Rank 3). Path A is a Cosmic lane that is ideal for ramping Ægon to 300+ combo before the Choice Node after Sentinel, with nodes only on the Angela miniboss. The Grandmaster takes damage only from direct attacks (DoT/passives deal 0) and revolves around earning Tokens of Competence (+380% Base Attack and +200 Critical Rating while he is Wounded; up to 5 persist across KO/revives) while avoiding 10 Tokens of Blunder (instant unblockable SP3 KO).",
+              "keyNotes": "The Act 6 finale unlocking Thronebreaker (with one 6-Star Rank 3). Path A is a Cosmic lane that is ideal for ramping Ægon to 300+ combo before the Choice Node after Sentinel, with nodes listed only on the Angela miniboss. The Grandmaster takes damage only from direct attacks (DoT/passives deal 0) and revolves around earning Tokens of Competence (+380% Base Attack and +200 Critical Rating while he is Wounded; up to 5 persist across KO/revives) while avoiding 10 Tokens of Blunder (instant unblockable SP3 KO).",
               "standard": {
                 "teams": "Ægon + Doctor Doom for Cosmic Path A, plus Juggernaut / Professor X / Mister Sinister / Hercules for The Grandmaster",
                 "strategy": "Ramp Ægon on Path A (or bring Doctor Doom for Cosmic buff control), swap in Juggernaut or a Reverse Controls-immune counter at the Choice Node, master the SP1 mini-game, and finish Phase 4 with SP3."

@@ -19,6 +19,7 @@ import questMaps from '../../../data/questMaps.json';
 import earlyMaps from '../../../data/story-acts-1-5-maps.json';
 import mapLayouts from '../../../data/mapLayouts.json';
 import { offRoute } from '../../../data/mapMatch';
+import StoryFights from '../../../components/StoryFights.astro';
 import nodeGlossary from '../../../data/nodeGlossary.json';
 const { act, actTitle, chapter, quest, prev, next } = Astro.props;
 const champs = new Set((await getCollection('champions')).map((c) => c.id));
@@ -139,6 +140,8 @@ const pathNodes = [...new Set(quest.pathGuide?.paths.flatMap((p) => p.fights.fla
         {quest.routes.map((p) => <div class="rounded-lg bg-zinc-900/70 border border-zinc-800 p-4 text-sm space-y-1"><div class="font-medium text-zinc-100">{p.label}</div>{p.classGate && <p class="text-zinc-300">Class gate: {p.classGate}</p>}</div>)}
       </section>
     )}
+
+    {act >= 6 && act <= 8 && <StoryFights id={quest.id} hasGuide={!!quest.pathGuide} />}
 
     <QuestMap id={quest.id} db={mapDb} sourceUrl={mapUrl} guideDefenders={quest.pathGuide?.paths.flatMap((p) => p.fights.map((f) => f.defender)) ?? []} />
 

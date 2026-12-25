@@ -14,21 +14,13 @@
    "pc"
   ]
  ],
- "Academic Constitution": [
-  "Bring a Science champion. If Poison does land, dex or parry to clear it."
- ],
- "Accident Prone": [
-  "Bring a Purify, and save Specials for when the Special Lock isn't up."
- ],
- "Acclimation": [
-  "Bring a Mutant and keep your combo going; every 5 hits clears the damage and gives Power."
- ],
+ "Academic Constitution": ["Bring a Science champion. If Poison does land, dex or parry to clear it.",["Science"]],
+ "Accident Prone": ["Bring a Purify, and save Specials for when the Special Lock isn't up.",["pu"]],
+ "Acclimation": ["Bring a Mutant and keep your combo going; every 5 hits clears the damage and gives Power.",["Mutant"]],
  "Achilles Heel": [
   "Damage with Specials, Heavies and Unblockables."
  ],
- "Acid Wash": [
-  "Keep them Poisoned, or your damage is cut by 90%."
- ],
+ "Acid Wash": ["Keep them Poisoned, or your damage is cut by 90%.",["poison"]],
  "Act of War": [
   "Use your Striker before your Block Proficiency runs out."
  ],
@@ -44,9 +36,7 @@
  "Adamant Axiom": [
   "Ability Accuracy reduction will not touch any node here; answer them by play."
  ],
- "Adaptive (Buff)": [
-  "Mix physical and energy damage so neither Resistance stacks too high, or Nullify the Buffs."
- ],
+ "Adaptive (Buff)": ["Mix physical and energy damage so neither Resistance stacks too high, or Nullify the Buffs.",["nu"]],
  "Adaptive (Passive)": [
   "Mix physical and energy damage so neither Resistance stacks too high. These are Passives, so Nullify won't help."
  ],
@@ -78,9 +68,7 @@
    "nc"
   ]
  ],
- "Aggravate": [
-  "Bring Debuff immunity or a Purify if you rely on Defensive Ability Accuracy."
- ],
+ "Aggravate": ["Bring Debuff immunity or a Purify if you rely on Defensive Ability Accuracy.",["pu"]],
  "Aggression (Armor Up)": [
   "Stay on them, or Armor Break the stacks.",
   [
@@ -135,9 +123,7 @@
  "Anamnesis": [
   "Expect more copied effects than usual, and end the fight before they pile up."
  ],
- "Ancient Knowledge": [
-  "Bring a Mystic champion."
- ],
+ "Ancient Knowledge": ["Bring a Mystic champion.",["Mystic"]],
  "Ankh of the Necropolis I": [
   "Damage per hit is capped, so use many small hits and damage over time instead of one big hit."
  ],
@@ -150,9 +136,7 @@
  "Ankh of the Necropolis IV": [
   "Finish fast with class advantage, use Strikers to add charges, and stay close once they run out."
  ],
- "Antagonistic": [
-  "Bring a Mutant and knock them down with Heavies for a short Unblockable window."
- ],
+ "Antagonistic": ["Bring a Mutant and knock them down with Heavies for a short Unblockable window.",["Mutant"]],
  "Apex Predators": [
   "Every 30 seconds all Buffs go; hold fewer than them or be ready for their Unblockable."
  ],
@@ -170,12 +154,7 @@
    "nu"
   ]
  ],
- "Arcane Zeal": [
-  "Mystic: Nullify to make the Furies permanent.",
-  [
-   "nu"
-  ]
- ],
+ "Arcane Zeal": ["Mystic: Nullify to make the Furies permanent.",["Mystic","nu"]],
  "Armor Infection": [
   "Intercept or Armor Break Bahamet to shed Armor Infection."
  ],
@@ -188,12 +167,8 @@
    "ab"
   ]
  ],
- "Armored Core": [
-  "Bring a Tech champion with high Armor, and have Armor Ups active before a Special."
- ],
- "Armored Striker": [
-  "Bring a Tech champion and use your Striker for the Armor Ups."
- ],
+ "Armored Core": ["Bring a Tech champion with high Armor, and have Armor Ups active before a Special.",["Tech"]],
+ "Armored Striker": ["Bring a Tech champion and use your Striker for the Armor Ups.",["Tech"]],
  "Arms Race": [
   "Keep their Power low; spend yours when theirs is under a bar.",
   [
@@ -215,9 +190,7 @@
  "Aspect of War": [
   "Win before your Block Proficiency runs out. After their Special, intercept a Dash or Heavy to end the Unstoppable."
  ],
- "Assassin Striker": [
-  "Bring a Skill champion that crits often, and attack hard after your Striker."
- ],
+ "Assassin Striker": ["Bring a Skill champion that crits often, and attack hard after your Striker.",["Skill"]],
  "Assault Battery": [
   "Knock them down with a Special to cash the battery; never get knocked down yourself."
  ],
@@ -242,9 +215,7 @@
  "BERSERK - Machina": [
   "While they're Disarmed, don't rely on parrying a Dash; intercept or dex it."
  ],
- "BERSERK - Polymorphic": [
-  "They heal most hit damage while Disarmed, so save your burst or use Heal Block, and dex their Specials."
- ],
+ "BERSERK - Polymorphic": ["They heal most hit damage while Disarmed, so save your burst or use Heal Block, and dex their Specials.",["hb"]],
  "BERSERK - Sicarius": [
   "Dexterity won't save you while they're Disarmed; block or keep them Stunned."
  ],
@@ -266,18 +237,14 @@
  "Backboard Brawler": [
   "Do not pin them in the corner for long."
  ],
- "Backfire": [
-  "Bring a Science champion and parry before they throw a Special."
- ],
+ "Backfire": ["Bring a Science champion and parry before they throw a Special.",["Science"]],
  "Backhanded Compliment": [
   "Heavy to Taunt and slow their Power."
  ],
  "Backlash Pulse": [
   "Bring a champion that doesn't trigger Buffs."
  ],
- "Backup Recovery": [
-  "Push through 50% quickly and watch for a Special. Lowering Ability Accuracy swaps the Power for a 15% heal."
- ],
+ "Backup Recovery": ["Push through 50% quickly and watch for a Special. Lowering Ability Accuracy swaps the Power for a 15% heal.",["aar"]],
  "Bahamet Unshackled": [
   "Don't throw the same Special twice in a row, and be ready for Fire Blasts from Phase 2."
  ],
@@ -355,9 +322,7 @@
  "Block Unblockable: All": [
   "Unblockable won't get through their block; bait an attack and punish it."
  ],
- "Blood Drive": [
-  "Bring a Skill champion that Bleeds. The Slow also stops Evade and Unstoppable."
- ],
+ "Blood Drive": ["Bring a Skill champion that Bleeds. The Slow also stops Evade and Unstoppable.",["Skill","bleed"]],
  "Blood Thirsty": [
   "Expect more damage from the first hit, and play safe until you have control."
  ],
@@ -367,15 +332,11 @@
    "pu"
   ]
  ],
- "Bloodletting": [
-  "Bring Bleed immunity or a Purify."
- ],
+ "Bloodletting": ["Bring Bleed immunity or a Purify.",["bi","pu"]],
  "Bloody Fight": [
   "Bring Bleed immunity; they still take their own Bleeds."
  ],
- "Bloody Mess": [
-  "Keep them Bleeding, or your damage is cut by 90%."
- ],
+ "Bloody Mess": ["Keep them Bleeding, or your damage is cut by 90%.",["bleed"]],
  "Bob and Weave": [
   "Intercept or dex every 10 seconds to stop the guaranteed Crits."
  ],
@@ -415,9 +376,7 @@
  "Bravado": [
   "Keep Cowardice on them, or win before the Furies build up."
  ],
- "Brave and the Boulder": [
-  "Dex or block the end of Special 2, or Nullify the Fury."
- ],
+ "Brave and the Boulder": ["Dex or block the end of Special 2, or Nullify the Fury.",["nu"]],
  "Brawl": [
   "Back off for the 5 seconds when both of you are Unstoppable."
  ],
@@ -567,9 +526,7 @@
  "CQC Expert": [
   "Well-Timed Block each contact hit of their Specials."
  ],
- "Cage Rattler": [
-  "Bring a Skill champion and hit into their block with a high combo to Stun them."
- ],
+ "Cage Rattler": ["Bring a Skill champion and hit into their block with a high combo to Stun them.",["Skill"]],
  "Calcify": [
   "Purify or be ready for low Power and healing; keep their bars low.",
   [
@@ -628,15 +585,9 @@
  "Catalytic Reaction": [
   "Bring Incinerate, Coldsnap or Rupture to stack Endurance."
  ],
- "Catatonic": [
-  "Bring something that Purifies or shrugs off Root, and don't rely on blocking while it's on you."
- ],
- "Catch This!": [
-  "Stop the Evade with True Strike or Slow, or Purify the web Debuff."
- ],
- "Caustic Temper": [
-  "Keep a Fury active and bring Poison immunity."
- ],
+ "Catatonic": ["Bring something that Purifies or shrugs off Root, and don't rely on blocking while it's on you.",["pu"]],
+ "Catch This!": ["Stop the Evade with True Strike or Slow, or Purify the web Debuff.",["ts","sl","pu"]],
+ "Caustic Temper": ["Keep a Fury active and bring Poison immunity.",["pi"]],
  "Caustic Temper (Buff)": [
   "Needs a Fury up, plus Poison immunity.",
   [
@@ -644,9 +595,7 @@
    "fury"
   ]
  ],
- "Celestial Vision": [
-  "Bring a Cosmic champion with several different Buffs."
- ],
+ "Celestial Vision": ["Bring a Cosmic champion with several different Buffs.",["Cosmic"]],
  "Cement Shoes": [
   "Block something every so often to shed charges."
  ],
@@ -733,9 +682,7 @@
  "Cold Turkey": [
   "Do not rely on Purify."
  ],
- "Cold Vulnerability": [
-  "Keep them Coldsnapped for triple damage."
- ],
+ "Cold Vulnerability": ["Keep them Coldsnapped for triple damage.",["coldsnap"]],
  "Collar Tech V": [
   "Expect to build Power more slowly against Tech champions, so don't plan around quick Specials."
  ],
@@ -745,9 +692,7 @@
  "Combat Déjà vu (Placebo)": [
   "Alternate Light and Medium openers."
  ],
- "Combat Déjà vu (Prowess Buff)": [
-  "Alternate Light and Medium Attacks, or Nullify the Prowess before their Special."
- ],
+ "Combat Déjà vu (Prowess Buff)": ["Alternate Light and Medium Attacks, or Nullify the Prowess before their Special.",["nu"]],
  "Combat Déjà vu (Unblockable)": [
   "Alternate Light and Medium openers."
  ],
@@ -832,18 +777,9 @@
  "Cornered": [
   "Avoid damage over time, or bring Power control."
  ],
- "Cosmic Ascendancy": [
-  "Cosmic attackers hit hardest."
- ],
- "Cosmic Avalanche": [
-  "Cosmic: stack unique Buffs before Specials.",
-  [
-   "buffs"
-  ]
- ],
- "Cosmic Fracture": [
-  "Bring a Cosmic champion that crits, and use Light Attacks to Armor Break."
- ],
+ "Cosmic Ascendancy": ["Cosmic attackers hit hardest.",["Cosmic"]],
+ "Cosmic Avalanche": ["Cosmic: stack unique Buffs before Specials.",["Cosmic","buffs"]],
+ "Cosmic Fracture": ["Bring a Cosmic champion that crits, and use Light Attacks to Armor Break.",["Cosmic"]],
  "Cosmic Horror": [
   "Bring a Cosmic champion, use your Striker, then open with Heavies to stop Miss and Evade."
  ],
@@ -853,12 +789,8 @@
    "buffs"
   ]
  ],
- "Cosmic Wrath": [
-  "Bring a Cosmic champion."
- ],
- "Cosmos Intensifying": [
-  "Bring a Cosmic champion that keeps 3 or more Buffs running."
- ],
+ "Cosmic Wrath": ["Bring a Cosmic champion.",["Cosmic"]],
+ "Cosmos Intensifying": ["Bring a Cosmic champion that keeps 3 or more Buffs running.",["Cosmic"]],
  "Countdown of War!": [
   "Use Special 2 to hand a charge back; it shuts off Doom's Aura and his Power."
  ],
@@ -880,21 +812,14 @@
  "Coward": [
   "Tap block often to chip them down, but dex their attacks because you can't block them."
  ],
- "Crack in the Armor": [
-  "Cosmic: Damaging effects Armor Break them and build your Fury.",
-  [
-   "dot"
-  ]
- ],
+ "Crack in the Armor": ["Cosmic: Damaging effects Armor Break them and build your Fury.",["Cosmic","dot"]],
  "Cramping": [
   "Purify or avoid Weakness.",
   [
    "pu"
   ]
  ],
- "Crimson Rage": [
-  "Keep them Bleeding when the 8 second timer ends."
- ],
+ "Crimson Rage": ["Keep them Bleeding when the 8 second timer ends.",["bleed"]],
  "Crippling Detonation": [
   "Keep a damaging Debuff on them when they fill a bar.",
   [
@@ -958,9 +883,7 @@
  "Crush Crush Revolution (Debuff)": [
   "Do not double dash back."
  ],
- "Crushing Striker": [
-  "Bring a Science champion and use your Striker to set up damage."
- ],
+ "Crushing Striker": ["Bring a Science champion and use your Striker to set up damage.",["Science"]],
  "Curse of Death": [
   "Win before 20 Clairvoyance Charges; Ability Accuracy reduction won't stop Death Touch."
  ],
@@ -1009,18 +932,14 @@
  "DISARMED - Critical Hit": [
   "Bring a champion that crits often, and burst while they're Disarmed."
  ],
- "DISARMED - Damaging Effect": [
-  "Get Bleed, Poison or other damage on them while they're Disarmed."
- ],
+ "DISARMED - Damaging Effect": ["Get Bleed, Poison or other damage on them while they're Disarmed.",["dot"]],
  "DISARMED - Energy Vulnerability": [
   "Use energy damage while they're Disarmed."
  ],
  "DISARMED - Heavy Attack": [
   "Parry, then use a Heavy while they're Disarmed."
  ],
- "DISARMED - Non-Damaging Debuff": [
-  "Put a Debuff such as Armor Break or Heal Block on them while they're Disarmed."
- ],
+ "DISARMED - Non-Damaging Debuff": ["Put a Debuff such as Armor Break or Heal Block on them while they're Disarmed.",["ab","hb"]],
  "DISARMED - Physical Vulnerability": [
   "Use physical damage while they're Disarmed."
  ],
@@ -1094,9 +1013,7 @@
    "dot"
   ]
  ],
- "Death's Embrace": [
-  "Nullify the Furies, and back off for 5 seconds each time Hela gains one."
- ],
+ "Death's Embrace": ["Nullify the Furies, and back off for 5 seconds each time Hela gains one.",["nu"]],
  "Deathstrike Ferocity": [
   "Don't dash back while Ferocity is active; make her block to remove charges."
  ],
@@ -1241,9 +1158,7 @@
  "Diversion": [
   "Back out of range when the 15 second timer hits."
  ],
- "Divine Barrier": [
-  "Mystics: Nullify outside the 6 second immune window."
- ],
+ "Divine Barrier": ["Mystics: Nullify outside the 6 second immune window.",["Mystic","nu"]],
  "Dizzy": [
   "Deny their Evade with True Strike or Ability Accuracy reduction.",
   [
@@ -1267,9 +1182,7 @@
  "Do Unto Others (Miss)": [
   "Bring a champion that causes or prevents Miss."
  ],
- "Do You Bleed?": [
-  "Bleed them, or hit into their block. Nothing else does damage."
- ],
+ "Do You Bleed?": ["Bleed them, or hit into their block. Nothing else does damage.",["bleed"]],
  "Dodge Souls (Prowess)": [
   "Intercept and block instead of dexing."
  ],
@@ -1288,9 +1201,7 @@
  "Dot Dot Dot": [
   "Use Passive damage, or non-damaging Debuffs, so you aren't Power Locked."
  ],
- "Double Down": [
-  "Bring a Skill champion that applies Debuffs they're immune to, for free Precision."
- ],
+ "Double Down": ["Bring a Skill champion that applies Debuffs they're immune to, for free Precision.",["Skill"]],
  "Double Tap": [
   "Her ammo applies twice: immunity or Purify.",
   [
@@ -1337,9 +1248,7 @@
  "Dynamo": [
   "Bring Superiority and stack Fury, Armor Up or Prowess against energy damage."
  ],
- "E.M.P. Modification": [
-  "Bring a champion with few Buffs, or be Shock immune."
- ],
+ "E.M.P. Modification": ["Bring a champion with few Buffs, or be Shock immune.",["si"]],
  "E.V. Tags": [
   "Dex instead of blocking, since the Vulnerability lands through block."
  ],
@@ -1367,9 +1276,7 @@
  "ERADICATE - Well-Timed Block Special": [
   "Let Scourge reach 10, then parry a hit of their Special."
  ],
- "Eat Crow": [
-  "Bring a Science champion with Poison immunity for the Fury."
- ],
+ "Eat Crow": ["Bring a Science champion with Poison immunity for the Fury.",["Science","pi"]],
  "Ebb and Flow - Heavy": [
   "Land a Heavy to open a damage window."
  ],
@@ -1382,9 +1289,7 @@
  "Ego-Test": [
   "Clear the Detonation with a Special when you can, and intercept a Dash to pause it."
  ],
- "Eldritch Scar": [
-  "Bring a Mystic champion that Nullifies often."
- ],
+ "Eldritch Scar": ["Bring a Mystic champion that Nullifies often.",["Mystic","nu"]],
  "Electric Defense": [
   "Armor Break before attacking.",
   [
@@ -1433,9 +1338,7 @@
  "Endurance Trial": [
   "Stack 4 Debuffs on them to remove the damage reduction."
  ],
- "Energetic Exercise": [
-  "Nullify the Buffs, or bring Power control."
- ],
+ "Energetic Exercise": ["Nullify the Buffs, or bring Power control.",["nu","pc"]],
  "Energetic Overconfidence": [
   "Spend Power before reaching 3 bars."
  ],
@@ -1468,24 +1371,16 @@
    "si"
   ]
  ],
- "Energy Conduit": [
-  "Expect a slightly quicker first Special, and Nullify the Prowess if you can."
- ],
+ "Energy Conduit": ["Expect a slightly quicker first Special, and Nullify the Prowess if you can.",["nu"]],
  "Energy Convert": [
   "Only charge a Heavy when you want Power turned into Fury."
  ],
  "Energy Sensitive": [
   "Don't hit Captain Marvel's block, and use fewer, bigger hits so she gains charges more slowly."
  ],
- "Engineered Fracture": [
-  "Bring a Tech champion with a damaging effect to stop their healing."
- ],
- "Enhanced Armor Break": [
-  "Bring Armor Break immunity or a Purify."
- ],
- "Enhanced Armor Up": [
-  "Armor Break or Nullify the Armor Ups."
- ],
+ "Engineered Fracture": ["Bring a Tech champion with a damaging effect to stop their healing.",["Tech","dot"]],
+ "Enhanced Armor Break": ["Bring Armor Break immunity or a Purify.",["pu"]],
+ "Enhanced Armor Up": ["Armor Break or Nullify the Armor Ups.",["ab","nu"]],
  "Enhanced Bleed": [
   "Bleed immunity.",
   [
@@ -1498,9 +1393,7 @@
    "nu"
   ]
  ],
- "Enhanced Criticals": [
-  "Nullify Precision and Cruelty, or bring Critical Resistance."
- ],
+ "Enhanced Criticals": ["Nullify Precision and Cruelty, or bring Critical Resistance.",["nu"]],
  "Enhanced Crits": [
   "Bring Critical Resistance, and avoid getting hit."
  ],
@@ -1516,9 +1409,7 @@
    "nu"
   ]
  ],
- "Enhanced Incinerate": [
-  "Bring Incinerate immunity."
- ],
+ "Enhanced Incinerate": ["Bring Incinerate immunity.",["ii"]],
  "Enhanced Parry (Armor Break)": [
   "Parry to Armor Break them."
  ],
@@ -1528,18 +1419,12 @@
  "Enhanced Parry (Power Gain)": [
   "Parry for Power."
  ],
- "Enhanced Poison": [
-  "Bring Poison immunity."
- ],
- "Enhanced Power Gain": [
-  "Nullify the Power Gain, or bring Power control."
- ],
+ "Enhanced Poison": ["Bring Poison immunity.",["pi"]],
+ "Enhanced Power Gain": ["Nullify the Power Gain, or bring Power control.",["nu","pc"]],
  "Enhanced Power Removal": [
   "Expect harsher Power loss."
  ],
- "Enhanced Precision": [
-  "Nullify the Precision, or bring Critical Resistance."
- ],
+ "Enhanced Precision": ["Nullify the Precision, or bring Critical Resistance.",["nu"]],
  "Enhanced Recovery": [
   "Heal Block.",
   [
@@ -1570,9 +1455,7 @@
  "Enhanced Warning": [
   "Keep them below 3 bars of Power."
  ],
- "Enhanced Weakening": [
-  "Bring a Purify, or a champion immune to Weakness and Fatigue."
- ],
+ "Enhanced Weakening": ["Bring a Purify, or a champion immune to Weakness and Fatigue.",["pu"]],
  "Entropic Aptitude": [
   "Keep some Paradox for stronger Buffs, and dex when it gets close to 12."
  ],
@@ -1609,9 +1492,7 @@
  "Escalating Pierce (Buff)": [
   "Nullify the Pierce, win early, and dex rather than block late in the fight."
  ],
- "Escalating Prowess (Buff)": [
-  "Nullify the Prowess, or win before their Specials get too strong."
- ],
+ "Escalating Prowess (Buff)": ["Nullify the Prowess, or win before their Specials get too strong.",["nu"]],
  "Escalation": [
   "Win fast. Fury grows every second and can't be Nullified."
  ],
@@ -1633,9 +1514,7 @@
    "raw"
   ]
  ],
- "Evolutionary Advantage": [
-  "Bring a Mutant and keep Bleed, Armor Break or Concussion on them."
- ],
+ "Evolutionary Advantage": ["Bring a Mutant and keep Bleed, Armor Break or Concussion on them.",["Mutant","bleed","ab"]],
  "Evolutionary Energy": [
   "Keep an Energize up; Regeneration gives you one. Without it, dex instead of blocking."
  ],
@@ -1667,9 +1546,7 @@
  "Fallen Hero of the Storm": [
   "Control when you fill a bar, and use your Power before the Maelstrom steals it."
  ],
- "False Confidence": [
-  "Intercept them so the Fury Buffs run out, or Nullify them."
- ],
+ "False Confidence": ["Intercept them so the Fury Buffs run out, or Nullify them.",["nu"]],
  "Faltering Finishers": [
   "Repeat a combo ender to Falter them."
  ],
@@ -1707,9 +1584,7 @@
    "nu"
   ]
  ],
- "Feeling Blessed (Armor Up)": [
-  "Armor Break or Nullify the Armor Up, and repeat every 5 seconds."
- ],
+ "Feeling Blessed (Armor Up)": ["Armor Break or Nullify the Armor Up, and repeat every 5 seconds.",["ab","nu"]],
  "Feeling Blessed (Cruelty)": [
   "Nullify or ignore; it returns.",
   [
@@ -1722,9 +1597,7 @@
    "nu"
   ]
  ],
- "Feeling Blessed (Regeneration)": [
-  "Heal Block them, or Nullify the Regeneration every time it returns."
- ],
+ "Feeling Blessed (Regeneration)": ["Heal Block them, or Nullify the Regeneration every time it returns.",["hb","nu"]],
  "Feline Ferocity": [
   "Tigra's senses last double."
  ],
@@ -1734,12 +1607,8 @@
    "sl"
   ]
  ],
- "Fighting Dirty": [
-  "Shock them before their Special ends, or dex for 6 seconds afterwards."
- ],
- "Fighting Fit": [
-  "Bring a Skill champion that Purifies or is immune to Debuffs."
- ],
+ "Fighting Dirty": ["Shock them before their Special ends, or dex for 6 seconds afterwards.",["shock"]],
+ "Fighting Fit": ["Bring a Skill champion that Purifies or is immune to Debuffs.",["Skill","pu"]],
  "Filibuster": [
   "Keep hitting to hold Steady, and use Special 3 to get it back."
  ],
@@ -1749,9 +1618,7 @@
  "Finisher": [
   "Build a long combo, then Special."
  ],
- "Fire of Hades": [
-  "Bring Incinerate immunity, or keep away from Mephisto for 10 seconds."
- ],
+ "Fire of Hades": ["Bring Incinerate immunity, or keep away from Mephisto for 10 seconds.",["ii"]],
  "Fissure": [
   "Block less; dodge."
  ],
@@ -1807,24 +1674,18 @@
  "Foresight": [
   "Intercept for triple damage."
  ],
- "Fortification": [
-  "Bring a Tech champion and keep an Armor Up active."
- ],
+ "Fortification": ["Bring a Tech champion and keep an Armor Up active.",["Tech"]],
  "Fossilization": [
   "Land a hit at least every 8 seconds if you need healing or Power."
  ],
  "Fractured Arena (Tech)": [
   "Bring a Tech champion to use the Fractured Power Bar."
  ],
- "Fractured Guard": [
-  "Block sparingly and clear the Armor Breaks with your Specials."
- ],
+ "Fractured Guard": ["Block sparingly and clear the Armor Breaks with your Specials.",["pu"]],
  "Free Spirited": [
   "Your Spirit fills faster."
  ],
- "Freezer Burn": [
-  "Bring Incinerate and Coldsnap immunity, and don't hit into their block."
- ],
+ "Freezer Burn": ["Bring Incinerate and Coldsnap immunity, and don't hit into their block.",["ii","ci"]],
  "Freight Train": [
   "Do not try to hit them mid-dash; Nullify hands you a Fury.",
   [
@@ -1873,9 +1734,7 @@
  "Gamma Induced Rage": [
   "Keep hitting so Fragility never drops; wait through your gap only during their Specials."
  ],
- "Gassed": [
-  "Bring a Purify or Fatigue immunity, or stop attacking while Fatigued."
- ],
+ "Gassed": ["Bring a Purify or Fatigue immunity, or stop attacking while Fatigued.",["pu"]],
  "Gauss Warp": [
   "Shock them to strip the Gauss charges.",
   [
@@ -1891,9 +1750,7 @@
  "Genetic Recode - Hive Mind": [
   "Expect the Aberration Buff sooner than usual."
  ],
- "Genetic Recode - Survival": [
-  "Nullify the Survival Buffs when they appear."
- ],
+ "Genetic Recode - Survival": ["Nullify the Survival Buffs when they appear.",["nu"]],
  "Genetic Refinement": [
   "Apocalypse counts you as a Mutant."
  ],
@@ -1960,15 +1817,11 @@
    "ii"
   ]
  ],
- "Greater Incinerate": [
-  "Bring Incinerate immunity; they still burn."
- ],
+ "Greater Incinerate": ["Bring Incinerate immunity; they still burn.",["ii"]],
  "Grief and Malice": [
   "Keep Armor Breaks and damaging Debuffs on Cerastes to slow his repairs, then attack in the longer Stun."
  ],
- "Gripped by Fear": [
-  "Hit Void before he can charge a Heavy, or Nullify the Furies."
- ],
+ "Gripped by Fear": ["Hit Void before he can charge a Heavy, or Nullify the Furies.",["nu"]],
  "Grudge": [
   "Heal Block or Power Lock them for double Power Rate.",
   [
@@ -1993,9 +1846,7 @@
  "Hard Knock Life": [
   "Well-Timed Block to Disorient them."
  ],
- "Harmful Blocks": [
-  "Bring Bleed immunity, or dex instead of blocking."
- ],
+ "Harmful Blocks": ["Bring Bleed immunity, or dex instead of blocking.",["bi"]],
  "Harmful Thoughts": [
   "Bring Bleed resistance or dex instead, since parrying hurts both of you."
  ],
@@ -2011,9 +1862,7 @@
  "Hazard Shift - Incinerate, Bleed": [
   "Bring a champion immune to both Incinerate and Bleed."
  ],
- "Hazard Shift - Incinerate, Poison": [
-  "Bring a champion immune to both Incinerate and Poison."
- ],
+ "Hazard Shift - Incinerate, Poison": ["Bring a champion immune to both Incinerate and Poison.",["ii","pi"]],
  "Hazard Shift - Poison, Coldsnap": [
   "Bring a champion immune to both Poison and Coldsnap."
  ],
@@ -2057,9 +1906,7 @@
    "hb"
   ]
  ],
- "Healing Factor": [
-  "Bring a Mutant with Prowess and use Specials to heal."
- ],
+ "Healing Factor": ["Bring a Mutant with Prowess and use Specials to heal.",["Mutant"]],
  "Healthy Disposition": [
   "Watch the Stun, Slow, Heal Block rotation before applying each."
  ],
@@ -2099,18 +1946,11 @@
    "bleed"
   ]
  ],
- "High Voltage": [
-  "Tech with power control gets an extra Shock.",
-  [
-   "pc"
-  ]
- ],
+ "High Voltage": ["Tech with power control gets an extra Shock.",["Tech","pc"]],
  "Higher, Further, Faster": [
   "Well-Timed Block the Specials during Ignition; avoid hitting into block early."
  ],
- "Highly Flammable": [
-  "Bring a champion that applies Incinerate."
- ],
+ "Highly Flammable": ["Bring a champion that applies Incinerate.",["incinerate"]],
  "Hit Me, I Dare You": [
   "Armor Break the Armor Up every ten hits.",
   [
@@ -2264,9 +2104,7 @@
  "Impart": [
   "Hold back your Debuffs, or time them for a Buff you don't mind."
  ],
- "Impatience": [
-  "Cosmic with chance-based Buffs gains Fury here."
- ],
+ "Impatience": ["Cosmic with chance-based Buffs gains Fury here.",["Cosmic"]],
  "Impending Extortion": [
   "Let them build a bar within 14 seconds; do not drain it all."
  ],
@@ -2288,12 +2126,7 @@
  "Inevitability": [
   "Block or dex the whole Special so you don't get Stunned."
  ],
- "Infectious Wrath": [
-  "Tech: Heal Block builds your Fury.",
-  [
-   "hb"
-  ]
- ],
+ "Infectious Wrath": ["Tech: Heal Block builds your Fury.",["Tech","hb"]],
  "Inflated Ego": [
   "Let them hold three Buffs, or you cannot damage them."
  ],
@@ -2321,9 +2154,7 @@
  "Interstellar Intensity": [
   "Bring a champion with Intensify or Fury Buffs, or your damage is halved."
  ],
- "Intervention: Fury Buff:": [
-  "Don't let 3 Interventions build up on you, or Nullify the Fury."
- ],
+ "Intervention: Fury Buff:": ["Don't let 3 Interventions build up on you, or Nullify the Fury.",["nu"]],
  "Intervention: Villainous": [
   "Bring a champion that isn't a #Villain, or avoid knocking them down."
  ],
@@ -2509,27 +2340,21 @@
  "Malevolence": [
   "Bring a #Villain."
  ],
- "Martial Discipline": [
-  "Bring a Skill champion that crits often."
- ],
+ "Martial Discipline": ["Bring a Skill champion that crits often.",["Skill"]],
  "Martial Mastery": [
   "Block or dex; don't take combos, because every sixth hit Stuns."
  ],
  "Masochism": [
   "Don't use Debuffs, or bait the Purify with a small one and use the 7 second cooldown."
  ],
- "Masochism Over Time": [
-  "Heal Block them, or bait the Purify with a small Debuff and use the 7 second cooldown."
- ],
+ "Masochism Over Time": ["Heal Block them, or bait the Purify with a small Debuff and use the 7 second cooldown.",["hb"]],
  "Master of Evil": [
   "Use Passives to avoid the Cleanses, or burn through all 3 and be ready for the Root."
  ],
  "Master of the Sword": [
   "Expect Morningstar's Soul abilities to be ready at once."
  ],
- "Mastermind": [
-  "Bring a #Villain with Bleed, Poison, Incinerate or Shock."
- ],
+ "Mastermind": ["Bring a #Villain with Bleed, Poison, Incinerate or Shock.",["dot"]],
  "Matador": [
   "You only get Power from their Specials; bait them."
  ],
@@ -2545,9 +2370,7 @@
  "Mercy": [
   "Dex, then Well-Timed Block to give them Mercy, then Special."
  ],
- "Mesmerize": [
-  "Bring True Strike, or Slow and other effects that stop Evade."
- ],
+ "Mesmerize": ["Bring True Strike, or Slow and other effects that stop Evade.",["ts","sl"]],
  "Mess With The Bull...": [
   "Do not interrupt their Heavy."
  ],
@@ -2609,24 +2432,14 @@
  "Moth to the Flame": [
   "Keep landing Basics and stay close before each Special."
  ],
- "Muscle Wizard": [
-  "Bring a Mystic champion and knock them down for Unstoppable, then Fury."
- ],
- "Mutagenic Acceleration": [
-  "Bring a Mutant that heals or fills bars often, or a Tech champion with high Armor."
- ],
- "Mutant Ascendancy": [
-  "Bring a Mutant, or a Tech champion. Leave Skill at home."
- ],
- "Mutant Mastery": [
-  "Bring a Mutant that stacks Debuffs, then use a Special."
- ],
+ "Muscle Wizard": ["Bring a Mystic champion and knock them down for Unstoppable, then Fury.",["Mystic"]],
+ "Mutagenic Acceleration": ["Bring a Mutant that heals or fills bars often, or a Tech champion with high Armor.",["Mutant","Tech"]],
+ "Mutant Ascendancy": ["Bring a Mutant, or a Tech champion. Leave Skill at home.",["Mutant","Tech"]],
+ "Mutant Mastery": ["Bring a Mutant that stacks Debuffs, then use a Special.",["Mutant"]],
  "Mutant Pursuit": [
   "Don't bring a Mutant if you rely on Special damage."
  ],
- "Mutant Wrath": [
-  "Bring a Mutant."
- ],
+ "Mutant Wrath": ["Bring a Mutant.",["Mutant"]],
  "Mutual Combo Shield": [
   "Getting hit doesn't cost either of you combo, so keep building yours."
  ],
@@ -2639,18 +2452,12 @@
  "Mutual Spectre": [
   "Healing hurts both sides."
  ],
- "Mystic Ascendancy": [
-  "Mystic or Science attackers."
- ],
+ "Mystic Ascendancy": ["Mystic or Science attackers.",["Mystic","Science"]],
  "Mystic Conditioning": [
   "Nullify, Fate Seal and Stagger get weaker with each use, so save them for the Buffs that matter."
  ],
- "Mystic Consumption": [
-  "Bring a Mystic champion that Nullifies or blocks Buffs."
- ],
- "Mystic Curse": [
-  "Bring a Mystic champion and use Specials while they have many Buffs."
- ],
+ "Mystic Consumption": ["Bring a Mystic champion that Nullifies or blocks Buffs.",["Mystic","nu"]],
+ "Mystic Curse": ["Bring a Mystic champion and use Specials while they have many Buffs.",["Mystic"]],
  "Mystic Disruption": [
   "Fate Seal, Stagger or Soul Barb them.",
   [
@@ -2666,9 +2473,7 @@
  "Mystic Ward": [
   "Do not rely on Nullify."
  ],
- "Mystic Wrath": [
-  "Bring a Mystic champion."
- ],
+ "Mystic Wrath": ["Bring a Mystic champion.",["Mystic"]],
  "Mystical Defenses": [
   "Neutralize and Fate Seal won't work; try Nullify or Stagger."
  ],
@@ -2882,9 +2687,7 @@
  "Neutralizing Aura": [
   "Step out before 2 seconds, again and again."
  ],
- "Never Back Down": [
-  "Don't dash back twice within 1.2 seconds. Heal Block helps if you slip."
- ],
+ "Never Back Down": ["Don't dash back twice within 1.2 seconds. Heal Block helps if you slip.",["hb"]],
  "Newton's Law": [
   "Intercept while they are Unstoppable to Slow them and take it.",
   [
@@ -2936,9 +2739,7 @@
  "Now You See Me": [
   "Land a hit at least every 10 seconds."
  ],
- "Nowhere To Hide": [
-  "Bring a Cosmic champion that stops Miss."
- ],
+ "Nowhere To Hide": ["Bring a Cosmic champion that stops Miss.",["Cosmic"]],
  "Null Dex": [
   "Don't rely on Precision from Dexterity."
  ],
@@ -2957,9 +2758,7 @@
  "Obstinate Charge": [
   "Well-Timed Block, then intercept while the immunity is down."
  ],
- "Occult Equilibrium": [
-  "Mystic healers drain them."
- ],
+ "Occult Equilibrium": ["Mystic healers drain them.",["Mystic"]],
  "Occult Immunity - Heavy": [
   "Heavy knockdown before you Nullify.",
   [
@@ -2996,12 +2795,8 @@
  "One Too Many Hits": [
   "Wait 8 seconds after they gain a bar before your Special."
  ],
- "One-Two Punch": [
-  "Bring a Science champion with Power Sting, Slow, Taunt or Weakness, then knock them down."
- ],
- "Opportunist": [
-  "Nullify their Buffs."
- ],
+ "One-Two Punch": ["Bring a Science champion with Power Sting, Slow, Taunt or Weakness, then knock them down.",["Science"]],
+ "Opportunist": ["Nullify their Buffs.",["nu"]],
  "Oppressive Curse": [
   "Dex Morningstar's attacks instead of blocking."
  ],
@@ -3173,9 +2968,7 @@
  "Personal Space (Fury)": [
   "Step back between combos; 2 seconds away removes a Fury."
  ],
- "Pessimist": [
-  "Open strong and get them under 75%, or Nullify the Buffs."
- ],
+ "Pessimist": ["Open strong and get them under 75%, or Nullify the Buffs.",["nu"]],
  "Phantom Pain (Bleed)": [
   "Use the free Bleed if your champion gains from Bleeding opponents."
  ],
@@ -3188,9 +2981,7 @@
  "Physical Overclock Wrath": [
   "Bring a Tech or Skill champion."
  ],
- "Physical Perfection": [
-  "Bring a Skill champion."
- ],
+ "Physical Perfection": ["Bring a Skill champion.",["Skill"]],
  "Physical Resistance": [
   "Use energy damage."
  ],
@@ -3299,15 +3090,11 @@
  "Power Leak": [
   "Bring Critical Resistance, and spend your Power often."
  ],
- "Power Lock 1 (Debuff)": [
-  "Use Special 1 as soon as you have it, or Purify the Power Lock."
- ],
+ "Power Lock 1 (Debuff)": ["Use Special 1 as soon as you have it, or Purify the Power Lock.",["pu"]],
  "Power Lock 1 (Passive)": [
   "Use Special 1 as soon as you have it."
  ],
- "Power Lock 2 (Debuff)": [
-  "Use Special 2 as soon as you have it, or Purify the Power Lock."
- ],
+ "Power Lock 2 (Debuff)": ["Use Special 2 as soon as you have it, or Purify the Power Lock.",["pu"]],
  "Power Looper": [
   "If it's on, you have less time in each Power Loop, so act quickly."
  ],
@@ -3365,21 +3152,15 @@
  "Power Start (Attacker)": [
   "You start with a bar."
  ],
- "Power Sting": [
-  "Avoid Yellowjacket's Power Sting; use Purify or Power Sting immunity before your next Special."
- ],
+ "Power Sting": ["Avoid Yellowjacket's Power Sting; use Purify or Power Sting immunity before your next Special.",["pu"]],
  "Power Stone": [
   "Read The Champion's page first; his kit is much stronger here."
  ],
  "Power Struggle": [
   "You gain Power only when they do; never drain them."
  ],
- "Power Suppression": [
-  "Bring a Science champion and use a Special with several Debuffs on them."
- ],
- "Power Technician": [
-  "Bring a Tech champion with an Armor Up and Power control, and parry often."
- ],
+ "Power Suppression": ["Bring a Science champion and use a Special with several Debuffs on them.",["Science"]],
+ "Power Technician": ["Bring a Tech champion with an Armor Up and Power control, and parry often.",["Tech","pc"]],
  "Power Thief - Miss": [
   "Use True Strike or Accuracy so you do not Miss.",
   [
@@ -3500,9 +3281,7 @@
    "buffs"
   ]
  ],
- "Punishment Glutton": [
-  "Bring a Skill champion with short damaging effects."
- ],
+ "Punishment Glutton": ["Bring a Skill champion with short damaging effects.",["Skill","dot"]],
  "Purified Slate": [
   "Apply Debuffs after their Special."
  ],
@@ -3554,9 +3333,7 @@
  "Ragnarok": [
   "Stun little and do not get stunned."
  ],
- "Rain of Fire": [
-  "Dex the last hit of Special 1, or bring Incinerate immunity."
- ],
+ "Rain of Fire": ["Dex the last hit of Special 1, or bring Incinerate immunity.",["ii"]],
  "Rainbow of Power": [
   "Expect their Power to come quickly, so bring Power control."
  ],
@@ -3578,15 +3355,11 @@
  "Recharge": [
   "Do not hold block; it charges them faster than you."
  ],
- "Reckless Abandon": [
-  "Bring a Mutant with Unblockable attacks."
- ],
+ "Reckless Abandon": ["Bring a Mutant with Unblockable attacks.",["Mutant"]],
  "Recovery": [
   "Heal Block them, or bring Petrify."
  ],
- "Recurring Poison": [
-  "Bring Poison immunity."
- ],
+ "Recurring Poison": ["Bring Poison immunity.",["pi"]],
  "Redlining": [
   "Stay under 75% Power."
  ],
@@ -3611,15 +3384,11 @@
    "hb"
   ]
  ],
- "Rejuvenate": [
-  "Poison them."
- ],
+ "Rejuvenate": ["Poison them.",["poison"]],
  "Release Valve": [
   "Block their Specials instead of dexing if you need your combo."
  ],
- "Relentless Mutation": [
-  "Bring a Mutant that Regenerates."
- ],
+ "Relentless Mutation": ["Bring a Mutant that Regenerates.",["Mutant"]],
  "Reluctant Retaliation": [
   "Use fewer Specials, or don't rely on Special damage."
  ],
@@ -3722,9 +3491,7 @@
  "Rising Sun": [
   "Land a Heavy before 10 Furies."
  ],
- "Robust Rivalry": [
-  "Keep at least one Buff on yourself, or Heal Block them."
- ],
+ "Robust Rivalry": ["Keep at least one Buff on yourself, or Heal Block them.",["hb"]],
  "Role Reversal": [
   "Bring the class that would normally be at a disadvantage."
  ],
@@ -3881,9 +3648,7 @@
  "Sands Of Time": [
   "Power control works for 4 seconds after their Special; keep hitting to hold it off."
  ],
- "Scare Tactics": [
-  "Petrify them; a Slow, Decelerate or Taunt also does it."
- ],
+ "Scare Tactics": ["Petrify them; a Slow, Decelerate or Taunt also does it.",["sl"]],
  "Scared Stiff": [
   "Land a hit every 10 seconds, or Purify.",
   [
@@ -3896,15 +3661,11 @@
  "Schadenfreude": [
   "Bring Debuff immunity, or play safely for 10 seconds after each Debuff."
  ],
- "Science Ascendancy": [
-  "Bring a Science champion, or a Skill champion. Leave Mystic at home."
- ],
+ "Science Ascendancy": ["Bring a Science champion, or a Skill champion. Leave Mystic at home.",["Science","Skill"]],
  "Science Research": [
   "Don't rely on long Debuffs if you bring a Science champion."
  ],
- "Science Wrath": [
-  "Science attackers."
- ],
+ "Science Wrath": ["Science attackers.",["Science"]],
  "Scrap Wars": [
   "Armor Break trades armor with them.",
   [
@@ -3932,9 +3693,7 @@
  "See The Light": [
   "Dex or parry their Specials; a normal block won't work."
  ],
- "Seeing Red": [
-  "Bring a Mutant; clear Bleeds with a Special or Purify to gain Fury."
- ],
+ "Seeing Red": ["Bring a Mutant; clear Bleeds with a Special or Purify to gain Fury.",["Mutant","pu"]],
  "Selective Timestream": [
   "Keep Incinerate or Shock on them or they reset to full.",
   [
@@ -3967,18 +3726,14 @@
  "Shake and Bake": [
   "Knock them down to clear Concussions."
  ],
- "Shake it Off": [
-  "Bring a Skill champion and dash back a few times in a row to clear Debuffs."
- ],
+ "Shake it Off": ["Bring a Skill champion and dash back a few times in a row to clear Debuffs.",["Skill"]],
  "Shank": [
   "Bleed immunity, or keep off their block.",
   [
    "bi"
   ]
  ],
- "Sharing is Caring": [
-  "Don't heal, or Heal Block them first."
- ],
+ "Sharing is Caring": ["Don't heal, or Heal Block them first.",["hb"]],
  "Sharpened Claws": [
   "Bleed immunity, or dex instead of block.",
   [
@@ -4021,21 +3776,14 @@
    "shock"
   ]
  ],
- "Short Burst Lock Down": [
-  "Play safely for 12 seconds, or Purify both."
- ],
+ "Short Burst Lock Down": ["Play safely for 12 seconds, or Purify both.",["pu"]],
  "Showtime! (Power Drain)": [
   "Raise your combo by 15 in every 15 seconds, or spend your Power first."
  ],
  "Singularity": [
   "Avoid taking combos from M.O.D.O.K., because every fifth attack crits."
  ],
- "Siphoning Strength": [
-  "Mystic power control builds your Fury.",
-  [
-   "pc"
-  ]
- ],
+ "Siphoning Strength": ["Mystic power control builds your Fury.",["Mystic","pc"]],
  "Six Powers Combined": [
   "Expect stronger abilities from Maestro, and read his page first."
  ],
@@ -4048,15 +3796,11 @@
  "Size Matters": [
   "Larger attackers beat Glance."
  ],
- "Skill Ascendancy": [
-  "Bring a Skill champion, or a Mutant. Leave Science at home."
- ],
+ "Skill Ascendancy": ["Bring a Skill champion, or a Mutant. Leave Science at home.",["Skill","Mutant"]],
  "Skill Training": [
   "Don't rely on Critical Hits if you bring a Skill champion."
  ],
- "Skill Wrath": [
-  "Bring a Skill champion."
- ],
+ "Skill Wrath": ["Bring a Skill champion.",["Skill"]],
  "Slap Me Not": [
   "Do not Nullify if you need Stun."
  ],
@@ -4123,9 +3867,7 @@
    "pu"
   ]
  ],
- "Snowballing (Fury)": [
-  "Nullify their Buffs down to 2 or fewer."
- ],
+ "Snowballing (Fury)": ["Nullify their Buffs down to 2 or fewer.",["nu"]],
  "Snowballing (Indestructible)": [
   "Nullify their Buffs down to 4 or fewer."
  ],
@@ -4135,9 +3877,7 @@
  "Solace of Oblivion": [
   "Bring a champion that holds 5 or more Buffs for Steadfast and Intensify, and dex his Specials."
  ],
- "Sorcerer Striker": [
-  "Mystic with a Striker."
- ],
+ "Sorcerer Striker": ["Mystic with a Striker.",["Mystic"]],
  "Soul Seeker": [
   "Expect Mephisto's Soul effects sooner, and win quickly."
  ],
@@ -4282,9 +4022,7 @@
  "Splash Zone": [
   "Block their Specials: each blocked hit hurts them, and each missed hit hurts you."
  ],
- "Split Atom": [
-  "Bring a Science champion."
- ],
+ "Split Atom": ["Bring a Science champion.",["Science"]],
  "Sponsorship Deal": [
   "Mojo completes a Prompt every 20 seconds; kill fast."
  ],
@@ -4297,9 +4035,7 @@
  "Spreading Infection": [
   "Use fewer of the actions that give you Virus charges."
  ],
- "Spry (Debuff)": [
-  "Stop the Evade, or Purify the Fatigue."
- ],
+ "Spry (Debuff)": ["Stop the Evade, or Purify the Fatigue.",["ts","sl","pu"]],
  "Spry (Passive)": [
   "Stop the Evade, or don't rely on Critical Hits."
  ],
@@ -4312,9 +4048,7 @@
  "Stable Decay": [
   "Spend your Power to resist Degeneration."
  ],
- "Stack Overflow": [
-  "Bring more Tech champions for longer Debuffs."
- ],
+ "Stack Overflow": ["Bring more Tech champions for longer Debuffs.",["Tech"]],
  "Stacking Power": [
   "Your Power comes only from Buffs.",
   [
@@ -4342,9 +4076,7 @@
  "Standing in Fear (Fatigue)": [
   "Step out every couple of seconds to shed their Fatigue."
  ],
- "Star Asunder": [
-  "Bring a Cosmic champion with damaging Debuffs."
- ],
+ "Star Asunder": ["Bring a Cosmic champion with damaging Debuffs.",["Cosmic","dot"]],
  "Star Power": [
   "Bring 6-star champions."
  ],
@@ -4354,9 +4086,7 @@
  "Static Blast": [
   "Dex their Specials."
  ],
- "Static Defence": [
-  "Bring Shock immunity, or remove the Armor Ups."
- ],
+ "Static Defence": ["Bring Shock immunity, or remove the Armor Ups.",["si","ab","nu"]],
  "Stay Awhile and Listen (Debuff)": [
   "Purify it, or use your Special before the Root lands."
  ],
@@ -4400,9 +4130,7 @@
  "Stellar Pulse": [
   "Bring a Cosmic champion."
  ],
- "Stellar Striker": [
-  "Bring a Cosmic champion with strong Buffs, and use your Striker first."
- ],
+ "Stellar Striker": ["Bring a Cosmic champion with strong Buffs, and use your Striker first.",["Cosmic"]],
  "Stoppable (Intercept)": [
   "Intercept them for Grit before you take on an Unstoppable."
  ],
@@ -4457,9 +4185,7 @@
  "Stunning Immunity": [
   "Do not trigger immunities if you need Stun."
  ],
- "Stunning Performance": [
-  "Bring a Mutant, parry, then use a Special during the Stun."
- ],
+ "Stunning Performance": ["Bring a Mutant, parry, then use a Special during the Stun.",["Mutant"]],
  "Stunning Reflection (Bleed, Shock)": [
   "Bleed or Shock them first, then parry and attack for 8 seconds."
  ],
@@ -4530,9 +4256,7 @@
  "Superiority: Underdog": [
   "Bring class disadvantage for the bonus and 40% Attack."
  ],
- "Suppressing Fire": [
-  "Incinerate them to apply Suppression and get your Ability Accuracy back."
- ],
+ "Suppressing Fire": ["Incinerate them to apply Suppression and get your Ability Accuracy back.",["incinerate"]],
  "Suppressive Barrage": [
   "Dex rather than block."
  ],
@@ -4593,27 +4317,17 @@
  "Tech Advancement": [
   "Don't rely on Power control if you bring a Tech champion."
  ],
- "Tech Ascendancy": [
-  "Tech or Cosmic attackers."
- ],
- "Tech Wrath": [
-  "Bring a Tech champion."
- ],
- "Technical Intimidation": [
-  "Bring a Tech champion that stacks Debuffs and Armor Ups."
- ],
- "Technical Supression": [
-  "Tech attackers Heal Block with Specials."
- ],
+ "Tech Ascendancy": ["Tech or Cosmic attackers.",["Tech","Cosmic"]],
+ "Tech Wrath": ["Bring a Tech champion.",["Tech"]],
+ "Technical Intimidation": ["Bring a Tech champion that stacks Debuffs and Armor Ups.",["Tech"]],
+ "Technical Supression": ["Tech attackers Heal Block with Specials.",["Tech"]],
  "Tenacity": [
   "Use effects that reapply or are Passive."
  ],
  "Terminal Velocity": [
   "Bring a champion that doesn't crit, or bait Specials often."
  ],
- "Termination Contract": [
-  "Bring True Strike if you're his target."
- ],
+ "Termination Contract": ["Bring True Strike if you're his target.",["ts"]],
  "That's Gonna Sting": [
   "Keep Power Sting on them, or your damage is cut by 90%."
  ],
@@ -4630,9 +4344,7 @@
  "The Floor is Lava": [
   "Do not knock them down with non-damaging Debuffs on them, or be Incinerate resistant."
  ],
- "The Gloves Are Off": [
-  "Bring a Tech champion with short Armor Ups for frequent Furies."
- ],
+ "The Gloves Are Off": ["Bring a Tech champion with short Armor Ups for frequent Furies.",["Tech"]],
  "The Last Stick": [
   "Use fewer, bigger hits, and be ready at 100."
  ],
@@ -4648,9 +4360,7 @@
  "The Weak Link": [
   "Keep Weakness or Disorient on them for extra damage."
  ],
- "Thermostat": [
-  "Balance hits with blocks and Specials to stay between 0 and 20, or bring Incinerate and Coldsnap immunity."
- ],
+ "Thermostat": ["Balance hits with blocks and Specials to stay between 0 and 20, or bring Incinerate and Coldsnap immunity.",["ii","ci"]],
  "Third Law": [
   "Do not gain Unblockable, Unstoppable, Indestructible, Power Gain or Evade.",
   [
@@ -4666,9 +4376,7 @@
  "Thorns (Physical)": [
   "Use non-contact attacks, or bring Physical Resistance."
  ],
- "Throw Down": [
-  "Bring a Science champion with Fury, and keep knocking them down."
- ],
+ "Throw Down": ["Bring a Science champion with Fury, and keep knocking them down.",["Science"]],
  "Thunderbolts": [
   "Dex the attack he's targeting instead of blocking it."
  ],
@@ -4681,21 +4389,13 @@
  "Ticking Time Bomb": [
   "Hit their block to remove Fuses before three."
  ],
- "Time Trial (Bleed)": [
-  "Bring Bleed immunity, or Purify it."
- ],
+ "Time Trial (Bleed)": ["Bring Bleed immunity, or Purify it.",["bi","pu"]],
  "Time Trial (Direct Damage)": [
   "You have limited time, so bring your fastest damage dealer."
  ],
- "Time Trial (Incinerate)": [
-  "Bring Incinerate immunity, or Purify it."
- ],
- "Time Trial (Poison)": [
-  "Bring Poison immunity, or Purify it."
- ],
- "Time Trial (Shock)": [
-  "Bring Shock immunity, or Purify it."
- ],
+ "Time Trial (Incinerate)": ["Bring Incinerate immunity, or Purify it.",["ii","pu"]],
+ "Time Trial (Poison)": ["Bring Poison immunity, or Purify it.",["pi","pu"]],
+ "Time Trial (Shock)": ["Bring Shock immunity, or Purify it.",["si","pu"]],
  "Time to Strike": [
   "Heal Block or Power Lock them.",
   [
@@ -4705,9 +4405,7 @@
  "Timing is Everything": [
   "Dodge back, hold block and release as the 0.6 second timer ends."
  ],
- "Tired": [
-  "Purify the Fatigue, or stop attacking until it ends."
- ],
+ "Tired": ["Purify the Fatigue, or stop attacking until it ends.",["pu"]],
  "Titan's Favor": [
   "Win early if you can, and expect Cull Obsidian to be stronger after 15 seconds."
  ],
@@ -4720,18 +4418,12 @@
    "ab"
   ]
  ],
- "Toxic Behavior": [
-  "Don't leave 3 Chemical Gas on you for 8 seconds, or bring Poison immunity."
- ],
+ "Toxic Behavior": ["Don't leave 3 Chemical Gas on you for 8 seconds, or bring Poison immunity.",["pi"]],
  "Toxic Rage": [
   "Back off for 5 seconds when Diablo uses Philosopher's Mix."
  ],
- "Toxic Splash": [
-  "Bring Poison immunity, or Purify the Poisons before their Special."
- ],
- "Toxicant? Toxi-can!": [
-  "Bring Poison immunity; your own hits still Poison them."
- ],
+ "Toxic Splash": ["Bring Poison immunity, or Purify the Poisons before their Special.",["pi","pu"]],
+ "Toxicant? Toxi-can!": ["Bring Poison immunity; your own hits still Poison them.",["pi"]],
  "Tranquility": [
   "Plan around the 20 second reset."
  ],
@@ -4750,9 +4442,7 @@
  "Traumatic Therapy": [
   "Don't use Buffs you're immune to."
  ],
- "Trial by Fire": [
-  "Land a hit at least every 2 seconds, or bring Incinerate immunity."
- ],
+ "Trial by Fire": ["Land a hit at least every 2 seconds, or bring Incinerate immunity.",["ii"]],
  "Triple Threat": [
   "Build a high combo to weaken the Debuffs, or bring the immunities."
  ],
@@ -4858,9 +4548,7 @@
  "Veiled Aggression": [
   "Be ready for a Special whenever they Auto-Block, Evade or make you Miss."
  ],
- "Vexing Blight": [
-  "Bring a Science champion that's immune to Poison or removes it."
- ],
+ "Vexing Blight": ["Bring a Science champion that's immune to Poison or removes it.",["Science","pi"]],
  "Vicious Mockery": [
   "Bring a champion that applies Atrophy, and follow up at once."
  ],
@@ -4897,9 +4585,7 @@
  "WEAPON - Asgardian Hammer": [
   "Avoid non-damaging Debuffs, and Disarm them."
  ],
- "WEAPON - Corrosive Concoction": [
-  "Avoid Armor Up Buffs, bring Poison or Armor Break immunity, and Disarm them."
- ],
+ "WEAPON - Corrosive Concoction": ["Avoid Armor Up Buffs, bring Poison or Armor Break immunity, and Disarm them.",["pi"]],
  "WEAPON - Cosmic Control Shard": [
   "Bring Debuff immunity, and Disarm them before you use Nullify or Armor Break."
  ],
@@ -4924,15 +4610,11 @@
  "WEAPON - Hel Blade": [
   "Don't block or hit into their block, and Disarm them."
  ],
- "WEAPON - Hydra Shock Gauntlet": [
-  "Bring Shock immunity, or dex everything until they're Disarmed."
- ],
+ "WEAPON - Hydra Shock Gauntlet": ["Bring Shock immunity, or dex everything until they're Disarmed.",["si"]],
  "WEAPON - Infernal Contract": [
   "Dex instead of blocking, and avoid Buffs before their Special."
  ],
- "WEAPON - Inferno X-Gene": [
-  "Bring Incinerate immunity, and don't hit into their block."
- ],
+ "WEAPON - Inferno X-Gene": ["Bring Incinerate immunity, and don't hit into their block.",["ii"]],
  "WEAPON - Micro-Stinger": [
   "Remove their Prowess, or Disarm them before their Special."
  ],
@@ -4942,15 +4624,11 @@
  "WEAPON - Red Riot Shield": [
   "Dex instead of blocking, and Disarm them before the Traumas stack."
  ],
- "WEAPON - Red Wing Drone": [
-  "Nullify their Buffs, or Disarm them."
- ],
+ "WEAPON - Red Wing Drone": ["Nullify their Buffs, or Disarm them.",["nu"]],
  "WEAPON - Sentinel Nanites": [
   "Do your healing before their Special, or Disarm them first."
  ],
- "WEAPON - Sub-Zero X-Gene": [
-  "Bring Coldsnap immunity or Critical Resistance, and Disarm them."
- ],
+ "WEAPON - Sub-Zero X-Gene": ["Bring Coldsnap immunity or Critical Resistance, and Disarm them.",["ci"]],
  "WEAPON - Tactical Skateboard": [
   "Remove their Armor Ups, dex instead of blocking, and Disarm them."
  ],
@@ -4960,9 +4638,7 @@
  "WEAPON - Transmode Infection": [
   "Don't block or hit into their block, or you're Power Locked."
  ],
- "WEAPON - Wakandan Claws": [
-  "Bring a champion with few Buffs, or Bleed immunity, and Disarm them."
- ],
+ "WEAPON - Wakandan Claws": ["Bring a champion with few Buffs, or Bleed immunity, and Disarm them.",["bi"]],
  "Wakanda Leadership": [
   "Expect Unstoppable and Indestructible early, so save your burst."
  ],
@@ -5030,12 +4706,8 @@
    "raw"
   ]
  ],
- "X-Gene": [
-  "Bring a Mutant."
- ],
- "X-Striker": [
-  "Bring a Mutant, and use your Striker just before a Special."
- ],
+ "X-Gene": ["Bring a Mutant.",["Mutant"]],
+ "X-Striker": ["Bring a Mutant, and use your Striker just before a Special.",["Mutant"]],
  "X-Terminate": [
   "Bring a Mutant, use your Striker, then open with Heavies to keep the Energize going."
  ],

@@ -16,7 +16,7 @@ const CONDITIONAL = /while|when|only|synergy|resist|reduc|pre-fight|rotating|con
 
 const EFFECTS: [string, RegExp][] = [
   ['bleed', /\bBleeds?\b/], ['poison', /\bPoisons?\b/], ['shock', /\bShocks?\b/], ['incinerate', /\bIncinerates?\b/],
-  ['ab', /Armor Break|Armor Shatter(ed)?/], ['hb', /Heal Block\b/], ['nu', /Nullif(y|ies)|Stagger|Fate Seal/],
+  ['coldsnap', /\bColdsnaps?\b/], ['ab', /Armor Break|Armor Shatter(ed)?/], ['hb', /Heal Block\b/], ['nu', /Nullif(y|ies)|Stagger|Fate Seal/],
   ['pc', /Power (Drain|Burn|Lock|Steal)s?\b/], ['sl', /\bSlow\b/], ['ts', /True Strike/],
 ];
 const NOT_INFLICTED = /immun|resist|incoming|purif|paus|(opponent|defender)['’]s (Bleed|Poison|Shock|Incinerate|Nullify)|cannot be/i;
@@ -26,7 +26,7 @@ const capsCache = new Map<string, Map<string, string>>();
 export function capsOf(c: Champ) {
   let caps = capsCache.get(c.id);
   if (caps) return caps;
-  caps = new Map();
+  caps = new Map([[c.class, c.class]]); // nodes that ask for a class use its name as the need
   for (const entry of c.immunities) {
     if (CONDITIONAL.test(entry) || !(/immun/i.test(entry) || IMMUNITY.some(([, w]) => entry === w))) continue;
     for (const [tag, word] of IMMUNITY) if (entry.includes(word)) caps.set(tag, `${word} immune`);
@@ -48,8 +48,19 @@ export function capsOf(c: Champ) {
   return caps;
 }
 
-const WEIGHT: Record<string, number> = { incinerate: 3, shock: 3, poison: 3, bleed: 3, bi: 2, pi: 2, ii: 2, si: 2, ci: 2, unst: 2 };
+const WEIGHT: Record<string, number> = { Skill: 2.5, Science: 2.5, Mystic: 2.5, Cosmic: 2.5, Tech: 2.5, Mutant: 2.5, coldsnap: 3, incinerate: 3, shock: 3, poison: 3, bleed: 3, bi: 2, pi: 2, ii: 2, si: 2, ci: 2, unst: 2 };
 const DAMAGE = ['bleed', 'poison', 'shock', 'incinerate'];
+const ANSWER_TO: Record<string, string> = { bleed: 'bi', poison: 'pi', shock: 'si', incinerate: 'ii' };
+
+/** Immunities that shut off the damage a defender deals with their own abilities. */
+export const kitNeeds = (defender?: Champ) => new Set(defender ? DAMAGE.filter((t) => capsOf(defender).has(t)).map((t) => ANSWER_TO[t]) : []);
+
+// Nodes that make an answer useless.
+const SHUTS_OFF: Record<string, string[]> = {
+  Powerful: ['pc'], 'Power Bond': ['pc'], 'Power Struggle': ['pc'], 'Occult Immunity - Heavy': ['nu'], 'Empyreal Defiance': ['nu'], 'Mystic Ward': ['nu'],
+  'Force of Will': ['aar'], 'Adamant Axiom': ['aar'], 'Cold Turkey': ['pu'], 'WEAPON - Exceptional X-Gene': ['pu'], 'True Lies': ['ts'],
+  'Unhealthy Interactions': ['hb'], 'Empathic Lock': ['pc', 'hb', 'nu'],
+};
 
 /** What the fight's nodes call for, minus what the defender or another node shuts off. */
 export function fightNeeds(nodes: string[], defender?: Champ) {
@@ -62,18 +73,17 @@ export function fightNeeds(nodes: string[], defender?: Champ) {
     if (word.includes('Damaging Effects')) drop(...DAMAGE, 'dot');
     if (word.includes('(Debuffs)')) drop(...DAMAGE, 'dot', 'ab', 'hb', 'nu');
   }
-  if (names.some((n) => n === 'Powerful')) drop('pc');
-  if (names.some((n) => ['Occult Immunity - Heavy', 'Empyreal Defiance', 'Mystic Ward'].includes(n))) drop('nu');
+  for (const n of names) if (SHUTS_OFF[n]) drop(...SHUTS_OFF[n]);
   return needs;
 }
 
-export type Pick = { id: string; name: string; why: string[] };
+export type Pick = { id: string; name: string; why: string[]; score: number };
 
 /**
  * Up to `count` champions from `pool`: most of the fight's needs first, then class advantage,
- * then how many guides on this site already use them.
+ * then how many guides on this site already use them. `kit` needs come from the defender and count for less.
  */
-export function pickChampions(pool: Champ[], needs: Set<string>, defender: Champ | undefined, popularity: (id: string) => number, count = 4, requireMatch = true): Pick[] {
+export function pickChampions(pool: Champ[], needs: Set<string>, defender: Champ | undefined, popularity: (id: string) => number, count = 4, requireMatch = true, kit = new Set<string>()): Pick[] {
   const noImmunity = needs.has('noimm');
   return pool
     .map((c) => {
@@ -82,12 +92,13 @@ export function pickChampions(pool: Champ[], needs: Set<string>, defender: Champ
       const met = [...needs].filter((t) => caps.has(t));
       const advantage = !!defender && BEATS[c.class] === defender.class;
       const disadvantage = !!defender && BEATS[defender.class] === c.class;
-      if (requireMatch && !met.length && !advantage) return null;
-      const score = met.reduce((sum, t) => sum + 10 * (WEIGHT[t] ?? 1), 0) + (advantage ? 6 : 0) - (disadvantage ? 4 : 0) + Math.min(popularity(c.id), 40) / 8;
-      const why = [...new Set(met.map((t) => caps.get(t)!))].slice(0, 3);
+      const answers = [...kit].filter((t) => !needs.has(t) && caps.has(t));
+      if (requireMatch && !met.length && !answers.length && !advantage) return null;
+      const score = met.reduce((sum, t) => sum + 10 * (WEIGHT[t] ?? 1), 0) + 7 * answers.length + (advantage ? 6 : 0) - (disadvantage ? 4 : 0) + Math.min(popularity(c.id), 40) / 8;
+      const why = [...new Set([...met, ...answers].map((t) => caps.get(t)!))].slice(0, 3);
       return { id: c.id, name: c.name, why: advantage ? [...why, 'class advantage'] : why, score };
     })
-    .filter((p): p is Pick & { score: number } => !!p)
+    .filter((p): p is Pick => !!p)
     .sort((a, b) => b.score - a.score || a.name.localeCompare(b.name))
     .slice(0, count);
 }
