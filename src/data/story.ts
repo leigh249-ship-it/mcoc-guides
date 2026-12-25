@@ -22,7 +22,7 @@ export interface Boss {
   countersSource?: { label: string; url: string };
 }
 export interface PathFight { fightNumber: number; defender: string; classes?: string; pathNodes?: string[]; primaryChamp?: string; backupChamp?: string; notes?: string }
-export interface PathGuide { recommendedTeam?: string; globalNotes?: string; tipsEstimated?: boolean; paths: { name: string; team?: string; notes?: string; fights: PathFight[] }[] }
+export interface PathGuide { recommendedTeam?: string; globalNotes?: string; tipsEstimated?: boolean; paths: { name: string; partial?: boolean; team?: string; notes?: string; fights: PathFight[] }[] }
 export interface StoryQuest {
   id: string; act: number | string; chapter: number; questNumber: number; title: string;
   energyPerTile?: number; questType?: string; choiceNodeBeforeBoss?: boolean; releaseDate?: string;

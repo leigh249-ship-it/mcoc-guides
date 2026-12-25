@@ -1913,6 +1913,7 @@
                 "paths": [
                   {
                     "name": "Easy Path (Confirmed Final Stretch before Kingpin)",
+                    "partial": true,
                     "fights": [
                       {
                         "fightNumber": 1,
@@ -2309,6 +2310,7 @@
                 "paths": [
                   {
                     "name": "Notable Path Hazards (Before Choice Node)",
+                    "partial": true,
                     "fights": [
                       {
                         "fightNumber": 1,
@@ -5155,6 +5157,7 @@
                 ]
               },
               "pathGuide": {
+                "tipsEstimated": true,
                 "recommendedTeam": "Easy Path (Mix Master / Special Delivery): Magneto, Colossus (with Omega Red synergy), Captain America (Infinity War) (with Cosmic synergy for Emma Frost Armor Break), Falcon, Corvus Glaive (with Proxima Midnight synergy), Ghost, Quake, Blade.",
                 "globalNotes": "Star Power, Adrenaline Rush, Hold the Line. Includes 1 Choice Node before the boss. Stupefy and Block Proficiency masteries help Parry-Heavy play on Mix Master.",
                 "paths": [
@@ -5174,7 +5177,19 @@
                         "notes": "Alternate Light/Medium hits (or only hit while Stunned via Parry-Heavy) for Mix Master, and throw a Special within 15 hits for Special Delivery. Magneto (#Metal) builds Prowess and melts Red Skull with SP3 Shrapnel Bleeds."
                       },
                       {
-                        "fightNumber": 2,
+                          "fightNumber": 2,
+                          "defender": "Black Panther",
+                          "classes": "Skill",
+                          "pathNodes": [
+                              "Mix Master",
+                              "Special Delivery"
+                          ],
+                          "primaryChamp": "Colossus",
+                          "backupChamp": "Magneto",
+                          "notes": "He Bleeds you on every Critical Hit. Colossus is Bleed Immune, incoming Bleeds are 90% weaker on Magneto, and both have class advantage. Use Parry-Heavy to stay clear of Mix Master, throw a Special within 15 hits, and avoid being hit while recovering from a Heavy or Special, when he gains extra Cruelty."
+                      },
+                      {
+                        "fightNumber": 3,
                         "defender": "Doctor Octopus",
                         "classes": "Tech",
                         "pathNodes": [
@@ -5186,7 +5201,7 @@
                         "notes": "#Metal Tech defender; Parry-Heavy to build Prowess and drop SP3 within 15 hits."
                       },
                       {
-                        "fightNumber": 3,
+                        "fightNumber": 4,
                         "defender": "Silver Surfer",
                         "classes": "Cosmic",
                         "pathNodes": [
@@ -5198,7 +5213,7 @@
                         "notes": "Parry-Heavy stacks Colossus's Armor Ups safely without triggering Mix Master; launch SP2 before 15 hits expire."
                       },
                       {
-                        "fightNumber": 4,
+                        "fightNumber": 5,
                         "defender": "Guillotine 2099",
                         "classes": "Tech",
                         "pathNodes": [
@@ -5210,7 +5225,7 @@
                         "notes": "#Metal Robot defender; Magneto shuts down Digi-Cloak Miss and one-shots with a 40-Prowess SP3. Falcon (Redwing Lock-On) and Quake also counter cleanly."
                       },
                       {
-                        "fightNumber": 5,
+                        "fightNumber": 6,
                         "defender": "Emma Frost",
                         "classes": "Mutant",
                         "pathNodes": [
@@ -12697,6 +12712,7 @@
                 ]
               },
               "pathGuide": {
+                "tipsEstimated": true,
                 "recommendedTeam": "Easy Path (Accident Prone / Ebb and Flow - Heavy): Kingpin, Shang-Chi, Mole Man, Nick Fury, Elsa Bloodstone, Black Widow (Deadly Origin), Hit-Monkey, Falcon, plus Human Torch for Mystic defenders. Other lanes: Doctor Doom + Abomination (Immortal) (Acid Wash / Mystic lane).",
                 "globalNotes": "Pulling Rank - 6-Stars, Adrenaline Rush, Hold the Line. Includes 1-3 Choice Nodes before the boss island.",
                 "paths": [
@@ -12726,6 +12742,18 @@
                         "primaryChamp": "Shang-Chi",
                         "backupChamp": "Human Torch",
                         "notes": "Use MLM to purify debuffs for Furies, Heavy to drop Protection, and SP2 to nuke—or bring Human Torch to melt Mystic defenders."
+                      },
+                      {
+                          "fightNumber": 3,
+                          "defender": "Hulk (Immortal)",
+                          "classes": "Science",
+                          "pathNodes": [
+                              "Accident Prone",
+                              "Ebb and Flow - Heavy"
+                          ],
+                          "primaryChamp": "Nick Fury",
+                          "backupChamp": "Falcon",
+                          "notes": "Knock him down with a Heavy every 12 seconds to keep Protection off and stop him Purifying your Bleeds. Bleed damage does not build his Gamma Radiation, but hits do, so avoid Degeneration, which makes him store more. If he survives a knockout, he is Unblockable for 8 seconds and then heals: back off and dodge, do not block. He is Poison Immune."
                       },
                       {
                         "fightNumber": 4,
@@ -19688,22 +19716,6 @@
                       },
                       {
                         "fightNumber": 3,
-                        "defender": "Wasp",
-                        "classes": "Science",
-                        "pathNodes": [
-                          "SCOURGE - Evade",
-                          "SCOURGE - Cleanse",
-                          "PROLIFERATE - Special Knockdown",
-                          "CLARIFY - Cornered",
-                          "Buff Toggle (Unstoppable) 2",
-                          "Defender Bias (Special 2)"
-                        ],
-                        "primaryChamp": "Kate Bishop",
-                        "backupChamp": "Shang-Chi",
-                        "notes": "Corner her quickly or keep Coldsnap/Slow active so she cannot trigger her Shock-counter Evade."
-                      },
-                      {
-                        "fightNumber": 4,
                         "defender": "Falcon",
                         "classes": "Skill",
                         "pathNodes": [
@@ -19717,6 +19729,22 @@
                         "primaryChamp": "Archangel",
                         "backupChamp": "Kate Bishop",
                         "notes": "Parry-Heavy to push Falcon to the corner; at 3+ Neurotoxins Archangel shuts down both Scourge Evade and the Unstoppable toggle."
+                      },
+                      {
+                        "fightNumber": 4,
+                        "defender": "Wasp",
+                        "classes": "Science",
+                        "pathNodes": [
+                          "SCOURGE - Evade",
+                          "SCOURGE - Cleanse",
+                          "PROLIFERATE - Special Knockdown",
+                          "CLARIFY - Cornered",
+                          "Buff Toggle (Unstoppable) 2",
+                          "Defender Bias (Special 2)"
+                        ],
+                        "primaryChamp": "Kate Bishop",
+                        "backupChamp": "Shang-Chi",
+                        "notes": "Corner her quickly or keep Coldsnap/Slow active so she cannot trigger her Shock-counter Evade."
                       },
                       {
                         "fightNumber": 5,

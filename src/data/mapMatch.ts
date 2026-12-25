@@ -3,27 +3,26 @@ const norm = (s: string) => s.toLowerCase().replace(/\(legacy\)|\bthe\b/g, '').r
 const aliases: Record<string, string> = {"Captain Marvel (Movie)":"Captain Marvel","Scarlet Witch (Sigil)":"Scarlet Witch","Scarlet Witch (Classic)":"Scarlet Witch","Iron Man (Silver Centurion)":"Silver Centurion","Mister Knight":"Mr. Knight","Falcon":"Falcon (Joaquin Torres)","Scarlet Witch":"Scarlet Witch (Classic)","Magneto (White Suit)":"Magneto (House of X)","Black Widow (Classic)":"Black Widow"};
 export const sameDefender = (guide: string, map: string) => norm(guide) === norm(map) || norm(aliases[guide] ?? guide) === norm(map);
 
-type MapFight = { d: string; n?: string[] };
-/**
- * True when the map's own node data backs the path: every defender is on the map, none of their
- * recorded nodes contradict the guide, and the last fight carries exactly the path's nodes. The map often records
- * a path's nodes only on its last fight, and its route list mixes paths, so this is checked first.
- */
-function laneConfirmed(path: { defender: string; pathNodes?: string[] }[], fights: MapFight[]) {
-  const own = (f: MapFight) => (f.n ?? []).filter((n) => !n.startsWith('Slipstream'));
-  return path.every(({ defender, pathNodes = [] }, i) => fights.some((f) => {
-    if (!sameDefender(defender, f.d)) return false;
-    const nodes = own(f);
-    if (!nodes.every((n) => pathNodes.includes(n))) return false;
-    return i < path.length - 1 || (nodes.length > 0 && nodes.length === pathNodes.length);
-  }));
-}
-
-/** True when the map gives no support for the guide path: not one route, and not one set of path nodes. */
-export function offRoute(path: { defender: string; pathNodes?: string[] }[], map?: { fights: MapFight[]; routes: number[][] }) {
-  if (!map || laneConfirmed(path, map.fights)) return false;
-  const defenders = path.map((f) => f.defender);
-  return !map.routes.some((r) => defenders.every((d) => r.some((x) => sameDefender(d, map.fights[x].d))));
+type Layout = { s: number; e: number[]; p?: number[]; f: number[] };
+/** True when the path cannot be walked on the map: from the start, meeting exactly these fights in this order. */
+export function offRoute(path: { defender: string }[], fights?: { d: string }[], map?: Layout) {
+  if (!fights || !map) return false;
+  const next: Record<number, number[]> = {};
+  const link = (a: number, b: number) => (next[a] ??= []).push(b);
+  for (let i = 0; i < map.e.length; i += 2) { link(map.e[i], map.e[i + 1]); link(map.e[i + 1], map.e[i]); }
+  for (let i = 0; i < (map.p ?? []).length; i += 2) link(map.p![i], map.p![i + 1]); // portals go one way
+  const fightAt = new Map(map.f.map((t, i) => [t, fights[i].d]));
+  const used = new Set([map.s]);
+  const walk = (tile: number, met: number): boolean => met === path.length || (next[tile] ?? []).some((t) => {
+    if (used.has(t)) return false;
+    const fight = fightAt.get(t);
+    if (fight && !sameDefender(path[met].defender, fight)) return false;
+    used.add(t);
+    const found = walk(t, met + (fight ? 1 : 0));
+    used.delete(t);
+    return found;
+  });
+  return !walk(map.s, 0);
 }
 
 /**

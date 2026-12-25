@@ -17,6 +17,7 @@ export async function getStaticPaths() {
 import QuestMap from '../../../components/QuestMap.astro';
 import questMaps from '../../../data/questMaps.json';
 import earlyMaps from '../../../data/story-acts-1-5-maps.json';
+import mapLayouts from '../../../data/mapLayouts.json';
 import { offRoute } from '../../../data/mapMatch';
 import nodeGlossary from '../../../data/nodeGlossary.json';
 const { act, actTitle, chapter, quest, prev, next } = Astro.props;
@@ -31,7 +32,8 @@ const typeLabel = questTypeLabel(quest);
 // Acts 1-5 keep their maps in their own file. MCOC Vault files Acts 1-3 under "p" (Prologue) ids.
 const mapDb = act <= 5 ? earlyMaps : questMaps;
 const mapUrl = act <= 5 ? `https://www.mcocvault.com/quests/${act <= 3 ? 'p' : 'a'}0${act}_ch0${chapter.chapter}_q0${quest.questNumber}` : undefined;
-const map = (mapDb.quests as unknown as Record<string, Parameters<typeof offRoute>[1]>)[quest.id];
+const map = (mapDb.quests as unknown as Record<string, { fights: { d: string }[] }>)[quest.id];
+const layout = (mapLayouts as unknown as Record<string, Parameters<typeof offRoute>[2]>)[quest.id];
 // What each path node does: the exact map text where the map has it, otherwise our own glossary.
 const nodeText: Record<string, string> = { ...nodeGlossary, ...(mapDb.nodes as Record<string, string>) };
 const pathNodes = [...new Set(quest.pathGuide?.paths.flatMap((p) => p.fights.flatMap((f) => f.pathNodes ?? [])) ?? [])]
@@ -100,7 +102,7 @@ const pathNodes = [...new Set(quest.pathGuide?.paths.flatMap((p) => p.fights.fla
         {quest.pathGuide.paths.map((p) => (
           <div class="space-y-2">
             <p class="text-sm font-semibold text-zinc-200">{p.name}</p>
-            {offRoute(p.fights, map) && <p class="text-sm text-amber-300">This path may not match the current map: its defenders don't all appear on one route in the full map below.</p>}
+            {!p.partial && offRoute(p.fights, map?.fights, layout) && <p class="text-sm text-amber-300">This path may not match the current map: its fights can't be followed in this order on the map below.</p>}
             {p.notes && <p class="text-sm text-zinc-300">{p.notes}</p>}
             {p.team && <p class="text-sm text-zinc-400"><span class="text-zinc-500">Suggested champions:</span> {p.team}</p>}
             {p.fights.map((f) => (
