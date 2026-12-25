@@ -42,7 +42,7 @@ const btn = 'px-3 py-1.5 rounded-lg text-sm font-medium border transition bg-zin
   </div>}
 
   <div class="relative">
-    <div class="absolute right-2 top-2 z-10 flex gap-1">
+    <div class="absolute right-5 top-2 z-10 flex gap-1">
       <button type="button" data-zoom="-1" aria-label="Zoom out" class="w-10 h-10 rounded-lg border border-zinc-700 bg-zinc-900 text-lg text-zinc-100">−</button>
       <button type="button" data-zoom="1" aria-label="Zoom in" class="w-10 h-10 rounded-lg border border-zinc-700 bg-zinc-900 text-lg text-zinc-100">+</button>
     </div>
@@ -119,33 +119,5 @@ const btn = 'px-3 py-1.5 rounded-lg text-sm font-medium border transition bg-zin
 </section>
 
 <script>
-  document.querySelectorAll<HTMLElement>('[data-legends-map]').forEach((root) => {
-    const box = root.querySelector<HTMLElement>('[data-map-box]')!;
-    const svg = root.querySelector<SVGElement>('[data-map-svg]')!;
-    const widths = [1, 1.6, 2.4, 3.6, 5];
-    let z = box.clientWidth < 600 ? 2 : 0;
-    // Zoom keeps whatever is in the middle of the box in the middle.
-    const zoom = (next: number) => {
-      const cx = (box.scrollLeft + box.clientWidth / 2) / box.scrollWidth, cy = (box.scrollTop + box.clientHeight / 2) / box.scrollHeight;
-      z = Math.max(0, Math.min(widths.length - 1, next));
-      svg.style.width = `${widths[z] * 100}%`;
-      box.scrollLeft = cx * box.scrollWidth - box.clientWidth / 2;
-      box.scrollTop = cy * box.scrollHeight - box.clientHeight / 2;
-      root.querySelectorAll<HTMLButtonElement>('[data-zoom]').forEach((b) => { b.disabled = b.dataset.zoom === '1' ? z === widths.length - 1 : z === 0; b.classList.toggle('opacity-40', b.disabled); });
-    };
-    zoom(z);
-    // Open on the start tile when the whole map does not fit.
-    const [sx, sy] = box.dataset.start!.split(',').map(Number);
-    box.scrollLeft = sx * box.scrollWidth - box.clientWidth / 2;
-    box.scrollTop = sy * box.scrollHeight - box.clientHeight / 2;
-    root.addEventListener('click', (e) => {
-      const b = (e.target as Element).closest<HTMLButtonElement>('button');
-      if (!b) return;
-      if (b.dataset.zoom) return zoom(z + Number(b.dataset.zoom));
-      if (b.dataset.run === undefined) return;
-      root.querySelectorAll<HTMLElement>('[data-run]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
-      root.querySelectorAll('[data-run-line]').forEach((x) => x.classList.toggle('hidden', x.getAttribute('data-run-line') !== b.dataset.run));
-      root.querySelectorAll('[data-run-steps]').forEach((x) => x.classList.toggle('hidden', x.getAttribute('data-run-steps') !== b.dataset.run));
-    });
-  });
+  import '../scripts/questMap';
 </script>

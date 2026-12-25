@@ -25,3 +25,22 @@ export function offRoute(path: { defender: string; pathNodes?: string[] }[], map
   const defenders = path.map((f) => f.defender);
   return !map.routes.some((r) => defenders.every((d) => r.some((x) => sameDefender(d, map.fights[x].d))));
 }
+
+/**
+ * The first map route that has every named defender in order, with the fights they are.
+ * Failing that, the route that differs in a single fight, with the two names in `differs`.
+ */
+export function matchRoute(path: string[], names: string[], routes: number[][]): { route: number; fights: number[]; differs?: { guide: string; map: string } } | undefined {
+  const clean = (s: string) => s.replace(/^Ex\. /, '').replace(/ \(Boss\)$/, '');
+  for (const [route, r] of routes.entries()) {
+    let i = 0;
+    const fights = path.map((d) => { while (i < r.length && !sameDefender(clean(d), clean(names[r[i]]))) i++; return r[i++]; });
+    if (fights.every((x) => x !== undefined)) return { route, fights };
+  }
+  for (const [route, fights] of routes.entries()) {
+    if (fights.length !== path.length) continue;
+    const off = path.flatMap((d, i) => (sameDefender(clean(d), clean(names[fights[i]])) ? [] : [i]));
+    if (off.length === 1) return { route, fights, differs: { guide: clean(path[off[0]]), map: clean(names[fights[off[0]]]) } };
+  }
+  return undefined;
+}

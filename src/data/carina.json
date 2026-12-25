@@ -2615,59 +2615,59 @@
         "pathFights": [
           {
             "fightNumber": 1,
-            "defender": "Peni Parker",
-            "primaryChamp": "Ghost / Juggernaut",
-            "backupChamp": "Crossbones / Red Hulk",
-            "notes": "Stay close (you heal up close and take damage far away), land a Special at least every 10 seconds, and reset your Light, Medium and Heavy charges with Specials. Well-timed blocks build a fuse that explodes. Matchup: Break Peni's Sync Shield with heavy/burst hits; Ghost SP2 melts her cleanly."
+            "defender": "Dormammu",
+            "primaryChamp": "Juggernaut / Luke Cage",
+            "backupChamp": "Red Hulk / Ghost",
+            "notes": "You need three buffs to damage him. Knock him down to move your Degeneration onto him, and wait out the Evade and Unstoppable after his Specials. Matchup: Manage Degen/Buff transfer cleanly; bait SP2."
           },
           {
             "fightNumber": 2,
-            "defender": "Ikaris",
-            "primaryChamp": "Juggernaut",
-            "backupChamp": "Ghost / Baron Zemo",
-            "notes": "Knock him down to drop his Protection. Do not intercept his dash, which makes him debuff immune, and remember Stuns give him Fury. Matchup: Juggernaut's Unstoppable + Nullify/Stagger smashes through Ikaris's Energize bursts."
-          },
-          {
-            "fightNumber": 3,
-            "defender": "Scorpion",
-            "primaryChamp": "Crossbones / Baron Zemo",
-            "backupChamp": "Ghost / Luke Cage",
-            "notes": "Spend each bar within 8 seconds of filling it but never sit at zero, leave 15 seconds between Specials and knock him down to drop his Protection. Matchup: Shrug/Cleanse Scorpion's Sting debuffs; punish SP2 cleanly."
-          },
-          {
-            "fightNumber": 4,
-            "defender": "Kraven",
-            "primaryChamp": "Ghost / Juggernaut",
-            "backupChamp": "Baron Zemo / Crossbones",
-            "notes": "You gain a bar only when he uses a Special. Do not fall far behind (Root), do not Nullify his buffs, and avoid blocking more than you must. Matchup: Watch Kraven's Traps and Root; Ghost phases traps/DoTs effortlessly."
-          },
-          {
-            "fightNumber": 5,
-            "defender": "The Overseer",
-            "primaryChamp": "Juggernaut / Crossbones",
-            "backupChamp": "Baron Zemo / Luke Cage",
-            "notes": "You are Heal Blocked. Be on a Special when the 20-second Stun is due, keep your Power below his and do not attack into his Well-Timed Block. Matchup: Swap into all-#Thunderbolts here! Manage Encroaching Stun with Zemo Cleanse or Crossbones Shrug."
-          },
-          {
-            "fightNumber": 6,
-            "defender": "Crossbones",
-            "primaryChamp": "Ghost / Luke Cage",
-            "backupChamp": "Juggernaut / Red Hulk",
-            "notes": "You need three buffs to damage him. His Block heals him when struck by him on yours and can poison you, and the first hit of the fight places a Curse, so land it. Matchup: Transfer Bane cleanly; Luke Cage ignores Bleed and tanks hits safely."
-          },
-          {
-            "fightNumber": 7,
             "defender": "Bishop",
             "primaryChamp": "Ghost / Juggernaut",
             "backupChamp": "Luke Cage / Red Hulk",
             "notes": "Stay close to generate Power, pass the Meltdown timer back with a Special, never use the same Special twice in a row and keep making contact. Matchup: Watch Bishop's Prowess/Energy feedback; Ghost phases SP1/SP2 cleanly."
           },
           {
+            "fightNumber": 3,
+            "defender": "Crossbones",
+            "primaryChamp": "Ghost / Luke Cage",
+            "backupChamp": "Juggernaut / Red Hulk",
+            "notes": "You need three buffs to damage him. His Block heals him when struck by him on yours and can poison you, and the first hit of the fight places a Curse, so land it. Matchup: Transfer Bane cleanly; Luke Cage ignores Bleed and tanks hits safely."
+          },
+          {
+            "fightNumber": 4,
+            "defender": "The Overseer",
+            "primaryChamp": "Juggernaut / Crossbones",
+            "backupChamp": "Baron Zemo / Luke Cage",
+            "notes": "You are Heal Blocked. Be on a Special when the 20-second Stun is due, keep your Power below his and do not attack into his Well-Timed Block. Matchup: Manage Encroaching Stun with Zemo Cleanse or Crossbones Shrug."
+          },
+          {
+            "fightNumber": 5,
+            "defender": "Kraven",
+            "primaryChamp": "Ghost / Juggernaut",
+            "backupChamp": "Baron Zemo / Crossbones",
+            "notes": "You gain a bar only when he uses a Special. Do not fall far behind (Root), do not Nullify his buffs, and avoid blocking more than you must. Matchup: Swap into all-#Thunderbolts here! Watch Kraven's Traps and Root; Ghost phases traps/DoTs effortlessly."
+          },
+          {
+            "fightNumber": 6,
+            "defender": "Scorpion",
+            "primaryChamp": "Crossbones / Baron Zemo",
+            "backupChamp": "Ghost / Luke Cage",
+            "notes": "Spend each bar within 8 seconds of filling it but never sit at zero, leave 15 seconds between Specials and knock him down to drop his Protection. Matchup: Shrug/Cleanse Scorpion's Sting debuffs; punish SP2 cleanly."
+          },
+          {
+            "fightNumber": 7,
+            "defender": "Ikaris",
+            "primaryChamp": "Juggernaut",
+            "backupChamp": "Ghost / Baron Zemo",
+            "notes": "Knock him down to drop his Protection. Do not intercept his dash, which makes him debuff immune, and remember Stuns give him Fury. Matchup: Juggernaut's Unstoppable + Nullify/Stagger smashes through Ikaris's Energize bursts."
+          },
+          {
             "fightNumber": 8,
-            "defender": "Dormammu",
-            "primaryChamp": "Juggernaut / Luke Cage",
-            "backupChamp": "Red Hulk / Ghost",
-            "notes": "You need three buffs to damage him. Knock him down to move your Degeneration onto him, and wait out the Evade and Unstoppable after his Specials. Matchup: Manage Degen/Buff transfer cleanly; bait SP2."
+            "defender": "Peni Parker",
+            "primaryChamp": "Ghost / Juggernaut",
+            "backupChamp": "Crossbones / Red Hulk",
+            "notes": "Stay close (you heal up close and take damage far away), land a Special at least every 10 seconds, and reset your Light, Medium and Heavy charges with Specials. Well-timed blocks build a fuse that explodes. Matchup: Break Peni's Sync Shield with heavy/burst hits; Ghost SP2 melts her cleanly."
           },
           {
             "fightNumber": 9,
@@ -2718,59 +2718,59 @@
         "pathFights": [
           {
             "fightNumber": 1,
-            "defender": "Peni Parker",
-            "primaryChamp": "Magneto (Red)",
-            "backupChamp": "Juggernaut / Toad",
-            "notes": "Stay close (you heal up close and take damage far away), land a Special at least every 10 seconds, and reset your Light, Medium and Heavy charges with Specials. Well-timed blocks build a fuse that explodes. Matchup: Magneto (#Metal!) turns Peni Parker into an easy SP3 nuke."
+            "defender": "Dormammu",
+            "primaryChamp": "Juggernaut / Scarlet Witch (Classic)",
+            "backupChamp": "Rogue / Toad",
+            "notes": "You need three buffs to damage him. Knock him down to move your Degeneration onto him, and wait out the Evade and Unstoppable after his Specials. Matchup: Keep buffs controlled to minimize Dormammu's Degen; bait SP2."
           },
           {
             "fightNumber": 2,
-            "defender": "Ikaris",
-            "primaryChamp": "Juggernaut",
-            "backupChamp": "Scarlet Witch (Classic) / Rogue",
-            "notes": "Knock him down to drop his Protection. Do not intercept his dash, which makes him debuff immune, and remember Stuns give him Fury. Matchup: Juggernaut crushes Ikaris's buff/energize loops with Mystic class advantage."
-          },
-          {
-            "fightNumber": 3,
-            "defender": "Scorpion",
-            "primaryChamp": "Toad / Juggernaut",
-            "backupChamp": "Rogue / Magneto (Red)",
-            "notes": "Spend each bar within 8 seconds of filling it but never sit at zero, leave 15 seconds between Specials and knock him down to drop his Protection. Matchup: Toad's Poison immunity + Regen shrugs Scorpion's chip; punish SP2."
-          },
-          {
-            "fightNumber": 4,
-            "defender": "Kraven",
-            "primaryChamp": "Juggernaut",
-            "backupChamp": "Rogue / Toad",
-            "notes": "You gain a bar only when he uses a Special. Do not fall far behind (Root), do not Nullify his buffs, and avoid blocking more than you must. Matchup: Keep unstoppable momentum going and respect Kraven's Root traps."
-          },
-          {
-            "fightNumber": 5,
-            "defender": "The Overseer",
-            "primaryChamp": "Juggernaut / Rogue",
-            "backupChamp": "Toad / Magneto (Red)",
-            "notes": "You are Heal Blocked. Be on a Special when the 20-second Stun is due, keep your Power below his and do not attack into his Well-Timed Block. Matchup: Mid-path swap into all-#Brotherhood! Time Encroaching Stun cleanly."
-          },
-          {
-            "fightNumber": 6,
-            "defender": "Crossbones",
-            "primaryChamp": "Toad / Juggernaut",
-            "backupChamp": "Magneto (Red) / Rogue",
-            "notes": "You need three buffs to damage him. His Block heals him when struck by him on yours and can poison you, and the first hit of the fight places a Curse, so land it. Matchup: Time Bane transfers carefully; Toad's healing offsets chip."
-          },
-          {
-            "fightNumber": 7,
             "defender": "Bishop",
             "primaryChamp": "Juggernaut / Rogue",
             "backupChamp": "Toad",
             "notes": "Stay close to generate Power, pass the Meltdown timer back with a Special, never use the same Special twice in a row and keep making contact. Matchup: Bait SP1/SP2 and avoid feeding Bishop energy/Prowess; Juggernaut bursts through."
           },
           {
-            "fightNumber": 8,
-            "defender": "Dormammu",
-            "primaryChamp": "Juggernaut / Scarlet Witch (Classic)",
+            "fightNumber": 3,
+            "defender": "Crossbones",
+            "primaryChamp": "Toad / Juggernaut",
+            "backupChamp": "Magneto (Red) / Rogue",
+            "notes": "You need three buffs to damage him. His Block heals him when struck by him on yours and can poison you, and the first hit of the fight places a Curse, so land it. Matchup: Time Bane transfers carefully; Toad's healing offsets chip."
+          },
+          {
+            "fightNumber": 4,
+            "defender": "The Overseer",
+            "primaryChamp": "Juggernaut / Rogue",
+            "backupChamp": "Toad / Magneto (Red)",
+            "notes": "You are Heal Blocked. Be on a Special when the 20-second Stun is due, keep your Power below his and do not attack into his Well-Timed Block. Matchup: Time Encroaching Stun cleanly."
+          },
+          {
+            "fightNumber": 5,
+            "defender": "Kraven",
+            "primaryChamp": "Juggernaut",
             "backupChamp": "Rogue / Toad",
-            "notes": "You need three buffs to damage him. Knock him down to move your Degeneration onto him, and wait out the Evade and Unstoppable after his Specials. Matchup: Keep buffs controlled to minimize Dormammu's Degen; bait SP2."
+            "notes": "You gain a bar only when he uses a Special. Do not fall far behind (Root), do not Nullify his buffs, and avoid blocking more than you must. Matchup: Mid-path swap into all-#Brotherhood! Keep unstoppable momentum going and respect Kraven's Root traps."
+          },
+          {
+            "fightNumber": 6,
+            "defender": "Scorpion",
+            "primaryChamp": "Toad / Juggernaut",
+            "backupChamp": "Rogue / Magneto (Red)",
+            "notes": "Spend each bar within 8 seconds of filling it but never sit at zero, leave 15 seconds between Specials and knock him down to drop his Protection. Matchup: Toad's Poison immunity + Regen shrugs Scorpion's chip; punish SP2."
+          },
+          {
+            "fightNumber": 7,
+            "defender": "Ikaris",
+            "primaryChamp": "Juggernaut",
+            "backupChamp": "Scarlet Witch (Classic) / Rogue",
+            "notes": "Knock him down to drop his Protection. Do not intercept his dash, which makes him debuff immune, and remember Stuns give him Fury. Matchup: Juggernaut crushes Ikaris's buff/energize loops with Mystic class advantage."
+          },
+          {
+            "fightNumber": 8,
+            "defender": "Peni Parker",
+            "primaryChamp": "Magneto (Red)",
+            "backupChamp": "Juggernaut / Toad",
+            "notes": "Stay close (you heal up close and take damage far away), land a Special at least every 10 seconds, and reset your Light, Medium and Heavy charges with Specials. Well-timed blocks build a fuse that explodes. Matchup: Magneto (#Metal!) turns Peni Parker into an easy SP3 nuke."
           },
           {
             "fightNumber": 9,
@@ -2821,59 +2821,59 @@
         "pathFights": [
           {
             "fightNumber": 1,
-            "defender": "Peni Parker",
-            "primaryChamp": "Future Ant-Man / Cosmic Ghost Rider",
-            "backupChamp": "America Chavez",
-            "notes": "Stay close (you heal up close and take damage far away), land a Special at least every 10 seconds, and reset your Light, Medium and Heavy charges with Specials. Well-timed blocks build a fuse that explodes. Matchup: Power-control or burst through Sync Shield cleanly."
+            "defender": "Dormammu",
+            "primaryChamp": "America Chavez",
+            "backupChamp": "Kushala",
+            "notes": "You need three buffs to damage him. Knock him down to move your Degeneration onto him, and wait out the Evade and Unstoppable after his Specials. Matchup: Chavez punishes Dormammu's power gain cleanly; bait SP2."
           },
           {
             "fightNumber": 2,
-            "defender": "Ikaris",
-            "primaryChamp": "America Chavez / Kushala",
-            "backupChamp": "Cosmic Ghost Rider",
-            "notes": "Knock him down to drop his Protection. Do not intercept his dash, which makes him debuff immune, and remember Stuns give him Fury. Matchup: Chavez's Negative Dimensions punish Ikaris's Power Gain; Kushala melts his buffs."
-          },
-          {
-            "fightNumber": 3,
-            "defender": "Scorpion",
-            "primaryChamp": "Future Ant-Man",
-            "backupChamp": "Cosmic Ghost Rider",
-            "notes": "Spend each bar within 8 seconds of filling it but never sit at zero, leave 15 seconds between Specials and knock him down to drop his Protection. Matchup: Scorpion has class advantage over Mystics, so use Future Ant-Man or Cosmic Ghost Rider."
-          },
-          {
-            "fightNumber": 4,
-            "defender": "Kraven",
-            "primaryChamp": "America Chavez / Kushala",
-            "backupChamp": "Cosmic Ghost Rider",
-            "notes": "You gain a bar only when he uses a Special. Do not fall far behind (Root), do not Nullify his buffs, and avoid blocking more than you must. Matchup: Respect Kraven's Root/Traps; Chavez heavy-chains safely."
-          },
-          {
-            "fightNumber": 5,
-            "defender": "The Overseer",
-            "primaryChamp": "America Chavez",
-            "backupChamp": "Kushala / Future Ant-Man",
-            "notes": "You are Heal Blocked. Be on a Special when the 20-second Stun is due, keep your Power below his and do not attack into his Well-Timed Block. Matchup: Mid-path swap into all-#Dimensional Being! Manage Encroaching Stun timers with special throws."
-          },
-          {
-            "fightNumber": 6,
-            "defender": "Crossbones",
-            "primaryChamp": "Kushala",
-            "backupChamp": "America Chavez",
-            "notes": "You need three buffs to damage him. His Block heals him when struck by him on yours and can poison you, and the first hit of the fight places a Curse, so land it. Matchup: Transfer Bane cleanly and punish Crossbones's Furies with Mystic control."
-          },
-          {
-            "fightNumber": 7,
             "defender": "Bishop",
             "primaryChamp": "Future Ant-Man",
             "backupChamp": "America Chavez",
             "notes": "Stay close to generate Power, pass the Meltdown timer back with a Special, never use the same Special twice in a row and keep making contact. Matchup: Future Ant-Man has class advantage over Bishop."
           },
           {
-            "fightNumber": 8,
-            "defender": "Dormammu",
+            "fightNumber": 3,
+            "defender": "Crossbones",
+            "primaryChamp": "Kushala",
+            "backupChamp": "America Chavez",
+            "notes": "You need three buffs to damage him. His Block heals him when struck by him on yours and can poison you, and the first hit of the fight places a Curse, so land it. Matchup: Transfer Bane cleanly and punish Crossbones's Furies with Mystic control."
+          },
+          {
+            "fightNumber": 4,
+            "defender": "The Overseer",
             "primaryChamp": "America Chavez",
-            "backupChamp": "Kushala",
-            "notes": "You need three buffs to damage him. Knock him down to move your Degeneration onto him, and wait out the Evade and Unstoppable after his Specials. Matchup: Chavez punishes Dormammu's power gain cleanly; bait SP2."
+            "backupChamp": "Kushala / Future Ant-Man",
+            "notes": "You are Heal Blocked. Be on a Special when the 20-second Stun is due, keep your Power below his and do not attack into his Well-Timed Block. Matchup: Manage Encroaching Stun timers with special throws."
+          },
+          {
+            "fightNumber": 5,
+            "defender": "Kraven",
+            "primaryChamp": "America Chavez / Kushala",
+            "backupChamp": "Cosmic Ghost Rider",
+            "notes": "You gain a bar only when he uses a Special. Do not fall far behind (Root), do not Nullify his buffs, and avoid blocking more than you must. Matchup: Mid-path swap into all-#Dimensional Being! Respect Kraven's Root/Traps; Chavez heavy-chains safely."
+          },
+          {
+            "fightNumber": 6,
+            "defender": "Scorpion",
+            "primaryChamp": "Future Ant-Man",
+            "backupChamp": "Cosmic Ghost Rider",
+            "notes": "Spend each bar within 8 seconds of filling it but never sit at zero, leave 15 seconds between Specials and knock him down to drop his Protection. Matchup: Scorpion has class advantage over Mystics, so use Future Ant-Man or Cosmic Ghost Rider."
+          },
+          {
+            "fightNumber": 7,
+            "defender": "Ikaris",
+            "primaryChamp": "America Chavez / Kushala",
+            "backupChamp": "Cosmic Ghost Rider",
+            "notes": "Knock him down to drop his Protection. Do not intercept his dash, which makes him debuff immune, and remember Stuns give him Fury. Matchup: Chavez's Negative Dimensions punish Ikaris's Power Gain; Kushala melts his buffs."
+          },
+          {
+            "fightNumber": 8,
+            "defender": "Peni Parker",
+            "primaryChamp": "Future Ant-Man / Cosmic Ghost Rider",
+            "backupChamp": "America Chavez",
+            "notes": "Stay close (you heal up close and take damage far away), land a Special at least every 10 seconds, and reset your Light, Medium and Heavy charges with Specials. Well-timed blocks build a fuse that explodes. Matchup: Power-control or burst through Sync Shield cleanly."
           },
           {
             "fightNumber": 9,
@@ -2924,59 +2924,59 @@
         "pathFights": [
           {
             "fightNumber": 1,
-            "defender": "Peni Parker",
-            "primaryChamp": "Medusa",
-            "backupChamp": "She-Hulk",
-            "notes": "Stay close (you heal up close and take damage far away), land a Special at least every 10 seconds, and reset your Light, Medium and Heavy charges with Specials. Well-timed blocks build a fuse that explodes. Matchup: Medusa's Armor Shattered shuts down Peni's Tech kit completely!"
+            "defender": "Dormammu",
+            "primaryChamp": "She-Hulk",
+            "backupChamp": "Nico Minoru / Rogue",
+            "notes": "You need three buffs to damage him. Knock him down to move your Degeneration onto him, and wait out the Evade and Unstoppable after his Specials. Matchup: She-Hulk has class advantage. Control Dormammu's power cleanly and bait SP2."
           },
           {
             "fightNumber": 2,
-            "defender": "Ikaris",
-            "primaryChamp": "Nico Minoru",
-            "backupChamp": "She-Hulk / Medusa",
-            "notes": "Knock him down to drop his Protection. Do not intercept his dash, which makes him debuff immune, and remember Stuns give him Fury. Matchup: Nico Minoru feeds on Ikaris's Power Gain & Energize buffs."
-          },
-          {
-            "fightNumber": 3,
-            "defender": "Scorpion",
-            "primaryChamp": "She-Hulk",
-            "backupChamp": "Medusa",
-            "notes": "Spend each bar within 8 seconds of filling it but never sit at zero, leave 15 seconds between Specials and knock him down to drop his Protection. Matchup: She-Hulk is Poison-immune; punish Scorpion's SP2 cleanly."
-          },
-          {
-            "fightNumber": 4,
-            "defender": "Kraven",
-            "primaryChamp": "She-Hulk",
-            "backupChamp": "Captain Marvel (Movie)",
-            "notes": "You gain a bar only when he uses a Special. Do not fall far behind (Root), do not Nullify his buffs, and avoid blocking more than you must. Matchup: Watch Kraven's Traps and Root; She-Hulk's Slow handles Unstoppable cleanly."
-          },
-          {
-            "fightNumber": 5,
-            "defender": "The Overseer",
-            "primaryChamp": "She-Hulk",
-            "backupChamp": "Medusa / Nico Minoru",
-            "notes": "You are Heal Blocked. Be on a Special when the 20-second Stun is due, keep your Power below his and do not attack into his Well-Timed Block. Matchup: Mid-path swap here! Time specials cleanly through Encroaching Stun."
-          },
-          {
-            "fightNumber": 6,
-            "defender": "Crossbones",
-            "primaryChamp": "Medusa",
-            "backupChamp": "She-Hulk",
-            "notes": "You need three buffs to damage him. His Block heals him when struck by him on yours and can poison you, and the first hit of the fight places a Curse, so land it. Matchup: Transfer Bane cleanly."
-          },
-          {
-            "fightNumber": 7,
             "defender": "Bishop",
             "primaryChamp": "She-Hulk",
             "backupChamp": "Medusa",
             "notes": "Stay close to generate Power, pass the Meltdown timer back with a Special, never use the same Special twice in a row and keep making contact. Matchup: No A-Force champion has a class advantage here, so play the node rules above and use whoever has the most health left."
           },
           {
-            "fightNumber": 8,
-            "defender": "Dormammu",
+            "fightNumber": 3,
+            "defender": "Crossbones",
+            "primaryChamp": "Medusa",
+            "backupChamp": "She-Hulk",
+            "notes": "You need three buffs to damage him. His Block heals him when struck by him on yours and can poison you, and the first hit of the fight places a Curse, so land it. Matchup: Transfer Bane cleanly."
+          },
+          {
+            "fightNumber": 4,
+            "defender": "The Overseer",
             "primaryChamp": "She-Hulk",
-            "backupChamp": "Nico Minoru / Rogue",
-            "notes": "You need three buffs to damage him. Knock him down to move your Degeneration onto him, and wait out the Evade and Unstoppable after his Specials. Matchup: She-Hulk has class advantage. Control Dormammu's power cleanly and bait SP2."
+            "backupChamp": "Medusa / Nico Minoru",
+            "notes": "You are Heal Blocked. Be on a Special when the 20-second Stun is due, keep your Power below his and do not attack into his Well-Timed Block. Matchup: Time specials cleanly through Encroaching Stun."
+          },
+          {
+            "fightNumber": 5,
+            "defender": "Kraven",
+            "primaryChamp": "She-Hulk",
+            "backupChamp": "Captain Marvel (Movie)",
+            "notes": "You gain a bar only when he uses a Special. Do not fall far behind (Root), do not Nullify his buffs, and avoid blocking more than you must. Matchup: Mid-path swap here! Watch Kraven's Traps and Root; She-Hulk's Slow handles Unstoppable cleanly."
+          },
+          {
+            "fightNumber": 6,
+            "defender": "Scorpion",
+            "primaryChamp": "She-Hulk",
+            "backupChamp": "Medusa",
+            "notes": "Spend each bar within 8 seconds of filling it but never sit at zero, leave 15 seconds between Specials and knock him down to drop his Protection. Matchup: She-Hulk is Poison-immune; punish Scorpion's SP2 cleanly."
+          },
+          {
+            "fightNumber": 7,
+            "defender": "Ikaris",
+            "primaryChamp": "Nico Minoru",
+            "backupChamp": "She-Hulk / Medusa",
+            "notes": "Knock him down to drop his Protection. Do not intercept his dash, which makes him debuff immune, and remember Stuns give him Fury. Matchup: Nico Minoru feeds on Ikaris's Power Gain & Energize buffs."
+          },
+          {
+            "fightNumber": 8,
+            "defender": "Peni Parker",
+            "primaryChamp": "Medusa",
+            "backupChamp": "She-Hulk",
+            "notes": "Stay close (you heal up close and take damage far away), land a Special at least every 10 seconds, and reset your Light, Medium and Heavy charges with Specials. Well-timed blocks build a fuse that explodes. Matchup: Medusa's Armor Shattered shuts down Peni's Tech kit completely!"
           },
           {
             "fightNumber": 9,
@@ -5593,7 +5593,7 @@
             "notes": "Answer every hit of his SP1 and SP2 with the right input: Sword is a well-timed block, Axe a dodge, Spear a Light attack, Minigun a swipe up or down. SP1 (orange axe): dodge, parry, parry, light, dodge. SP2 (blue sword): parry, parry, light, dodge, dodge, swipe. SP3 is a knockout. Phases: your health percentage cannot exceed his; he then favours two-bar Specials; from 60% punish only with the Act of Aggression the fight picks; from 30% he gains Haste; at 1% keep avoiding Special hits and intercepting to strip his Immortality. Matchup: Ares Boss: Persistent pre-fight Furies/Cruelties (Stellar Star-Lord & Heimdall) bypass Ares's buff caps! SP1 (orange Axe): Dex, Parry, Parry, Light, Dex. SP2 (blue Sword): Parry, Parry, Light, Dex, Dex, Swipe Up."
           }
         ],
-        "mapId": "me_pain2024_fin_quest"
+        "mapId": "me_pain2024_fin_ques2"
       }
     },
     {
@@ -5808,7 +5808,7 @@
             "notes": "Answer every hit of his SP1 and SP2 with the right input: Sword is a well-timed block, Axe a dodge, Spear a Light attack, Minigun a swipe up or down. SP1 (orange axe): dodge, parry, parry, light, dodge. SP2 (blue sword): parry, parry, light, dodge, dodge, swipe. SP3 is a knockout. Phases: your health percentage cannot exceed his; he then favours two-bar Specials; from 60% punish only with the Act of Aggression the fight picks; from 30% he gains Haste; at 1% keep avoiding Special hits and intercepting to strip his Immortality. Matchup: Ares Boss: Learn Ares's weapon glows! SP1 (orange Axe): Dex, Parry, Parry, Light, Dex. SP2 (blue Sword): Parry, Parry, Light, Dex, Dex, Swipe Up. D-Thanos & Serpent carry phases strongly."
           }
         ],
-        "mapId": "me_pain2024_fin_quest"
+        "mapId": "me_pain2024_fin_ques2"
       }
     },
     {

@@ -1,0 +1,138 @@
+---
+// A drawn map of one quest: tiles, fights, portals, chests and every route.
+// `path` (defender names in order) shows only the route that has them, for pages about one route such as Carina's Challenges.
+import layouts from '../data/mapLayouts.json';
+import { matchRoute } from '../data/mapMatch';
+import { placeLabels } from '../data/mapLabels';
+const { id, fights, path, fullMap, source } = Astro.props as { id: string; fights?: { d: string; boss?: boolean }[]; path?: string[]; fullMap?: { href: string; label: string }; source?: string };
+type Layout = { t: number[]; s: number; e: number[]; f: number[]; c: string[]; r: number[][]; b?: number[]; p?: number[]; ch?: number[]; it?: [number, string][]; g?: [number, string][]; w?: [number, string][]; a?: string[]; n?: string[] };
+const map = (layouts as unknown as Record<string, Layout>)[id];
+const names = map ? map.n ?? fights!.map((f) => f.d) : [];
+const name = (i: number) => names[i].replace(/^Ex\. /, '');
+// A start tile next to a lone boss has nothing to draw.
+const show = map && map.t.length > 4;
+
+const count = show ? map.t.length / 2 : 0;
+const S = 22;
+const raw = Array.from({ length: count }, (_, i) => [(map.t[i * 2] - map.t[i * 2 + 1]) * S, (map.t[i * 2] + map.t[i * 2 + 1]) * S * 0.58]);
+const fightAt = new Map((map?.f ?? []).map((t, i) => [t, i]));
+const hit = show && path ? matchRoute(path, names, map.r.map((r) => r.filter((t) => fightAt.has(t)).map((t) => fightAt.get(t)!))) : undefined;
+// Half-path challenges stop at their last fight, so the line stops there too.
+const cut = (r: number[]) => { const last = hit!.fights.at(-1)!; return r.slice(0, r.indexOf(map.f[last]) + 1); };
+const routes = !show ? [] : hit ? [cut(map.r[hit.route])] : map.r;
+const single = routes.length === 1;
+// Pages that number their fights in order get the same numbers here; full maps use the numbers in their defender list.
+const inOrder = show && (hit || map.n) ? routes[0].filter((t) => fightAt.has(t)).map((t) => fightAt.get(t)!) : undefined;
+const num = (i: number) => (inOrder ? inOrder.indexOf(i) : i) + 1;
+// A single picked route is framed on its own; otherwise the whole map is.
+const frame = hit ? routes[0].map((t) => raw[t]) : raw;
+const pad = hit ? 20 : 0;
+const minX = Math.min(...frame.map((q) => q[0])) - 140 - pad, minY = Math.min(...frame.map((q) => q[1])) - 50 - pad;
+const W = Math.max(...frame.map((q) => q[0])) + 140 + pad - minX, H = Math.max(...frame.map((q) => q[1])) + 60 + pad - minY;
+const px = raw.map(([x, y]) => [Math.round(x - minX), Math.round(y - minY)]);
+const pairs = (a: number[] = []) => a.flatMap((_, i) => (i % 2 ? [] : [[a[i], a[i + 1]]]));
+const boss = new Set(map?.b ?? []);
+const portal = new Set(pairs(map?.p).map((q) => q.join()));
+
+const seg = (r: number[], jump: boolean) => r.flatMap((t, i) => (i && portal.has([r[i - 1], t].join()) === jump ? [`M${px[r[i - 1]]}L${px[t]}`] : [])).join('');
+// Arrowheads on every other step, all in one path to keep the page small.
+const arrows = (r: number[]) => r.flatMap((t, i) => { if (i % 2 === 0) return []; const [a, b] = [px[r[i - 1]], px[t]]; const d = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1; const [ux, uy] = [(b[0] - a[0]) / d, (b[1] - a[1]) / d]; const at = (f: number, w: number) => `${Math.round((a[0] + b[0]) / 2 + ux * f - uy * w)},${Math.round((a[1] + b[1]) / 2 + uy * f + ux * w)}`; return [`M${at(-10, -8)}L${at(12, 0)}L${at(-10, 8)}L${at(-6, 0)}Z`]; }).join('');
+const on = (t: number) => routes.flatMap((r, i) => (r.includes(t) ? [i + 1] : [])).join(' ');
+const visible = (t: number) => !hit || routes[0].includes(t);
+const items = new Map(map?.it ?? []);
+const gates = new Map(map?.g ?? []);
+const swaps = new Map(map?.w ?? []);
+const chests = new Set(map?.ch ?? []);
+const tally = (list: string[]) => [...list.reduce((m, x) => m.set(x, (m.get(x) ?? 0) + 1), new Map<string, number>())].map(([x, n]) => (n > 1 ? `${x} (${n} tiles)` : x));
+const info = routes.map((r) => ({
+  fights: r.filter((t) => fightAt.has(t)).map((t) => fightAt.get(t)!),
+  tiles: r.filter((t, i) => i && !portal.has([r[i - 1], t].join())).length,
+  chests: r.filter((t) => chests.has(t)).length,
+  items: tally(r.filter((t) => items.has(t)).map((t) => items.get(t)!)),
+  gates: tally(r.filter((t) => gates.has(t)).map((t) => gates.get(t)!)),
+  swaps: r.filter((t) => swaps.has(t)).length,
+}));
+const any = (s: { has: (t: number) => boolean }) => raw.some((_, t) => visible(t) && s.has(t));
+const tele = pairs(map?.p).filter(([a, b]) => !hit || routes[0].some((t, i) => i && routes[0][i - 1] === a && t === b));
+const fill: Record<string, string> = { Cosmic: '#0369a1', Tech: '#1d4ed8', Mutant: '#a16207', Skill: '#b91c1c', Science: '#15803d', Mystic: '#7e22ce', Superior: '#3f3f46' };
+const classes = Object.keys(fill).filter((c) => map?.f.some((t, i) => visible(t) && !boss.has(i) && map.c[i] === c));
+// Long names go on two lines so neighbours stay readable.
+const lines = (n: string) => { if (n.length < 13 || !n.includes(' ')) return [n]; const w = n.split(' '); let k = 1; for (let i = 1; i < w.length; i++) if (Math.abs(w.slice(0, i).join(' ').length - n.length / 2) < Math.abs(w.slice(0, k).join(' ').length - n.length / 2)) k = i; return [w.slice(0, k).join(' '), w.slice(k).join(' ')]; };
+const labels = show ? placeLabels(px, map.f.map((t, i) => ({ t, i, big: boss.has(i), lines: lines(name(i)) })).filter((f) => visible(f.t)), raw.map((_, t) => t).filter((t) => visible(t) && (t === map.s || fightAt.has(t) || chests.has(t))), map.s) : new Map();
+const btn = 'min-w-9 px-2.5 py-1.5 rounded-lg text-sm font-medium border transition bg-zinc-900 border-zinc-800 text-zinc-300 hover:border-zinc-600 aria-pressed:bg-purple-600 aria-pressed:border-purple-500 aria-pressed:text-white';
+const key = 'inline-flex items-center gap-1.5';
+---
+{show && (
+  <div class="space-y-3" data-legends-map>
+    {hit ? <p class="text-sm text-zinc-300">The route for this challenge is drawn in purple.{fullMap && <> For every route, see <a class="underline text-blue-400" href={fullMap.href}>{fullMap.label}</a>.</>}{hit.differs && ` The map shows ${hit.differs.map} where the path guide below has ${hit.differs.guide}.`}</p>
+      : !single && <p class="text-sm text-zinc-300">Pick a route to see where it goes and who is on it.</p>}
+    {!single && (
+      <div class="flex flex-wrap gap-1.5" role="group" aria-label="Routes">
+        <button type="button" class={btn} data-run="" aria-pressed="true">Whole map</button>
+        {routes.map((_, i) => <button type="button" class={btn} data-run={i + 1} aria-pressed="false" aria-label={`Route ${i + 1}`}>{i + 1}</button>)}
+      </div>
+    )}
+
+    <div class="relative">
+      <div class="absolute right-5 top-2 z-10 flex gap-1">
+        <button type="button" data-zoom="-1" aria-label="Zoom out" class="w-10 h-10 rounded-lg border border-zinc-700 bg-zinc-900 text-lg text-zinc-100">−</button>
+        <button type="button" data-zoom="1" aria-label="Zoom in" class="w-10 h-10 rounded-lg border border-zinc-700 bg-zinc-900 text-lg text-zinc-100">+</button>
+      </div>
+      <div class="overflow-auto rounded-xl border border-zinc-800 bg-zinc-950 max-h-[75vh]" data-map-box data-start={`${(px[map.s][0] / W).toFixed(3)},${(px[map.s][1] / H).toFixed(3)}`} tabindex="0" role="region" aria-label="Quest map, scrolls in both directions">
+        <svg viewBox={`0 0 ${Math.round(W)} ${Math.round(H)}`} class="block max-w-none mx-auto" style={`width:min(100%,${Math.round(W)}px)`} data-width={Math.round(W)} data-map-svg role="img" aria-label="Map with the start, the numbered fights and the boss. The fights are also listed below.">
+          <path d={pairs(map.e).map(([a, b]) => `M${px[a]}L${px[b]}`).join('')} fill="none" stroke="#52525b" stroke-width="4" stroke-linecap="round" />
+          {tele.map(([a, b]) => <path d={`M${px[a]}L${px[b]}`} stroke="#f43f5e" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round" opacity="0.7" data-on={on(a)} />)}
+          <g fill="#a1a1aa">{px.map(([x, y]) => <circle cx={x} cy={y} r="5" />)}</g>
+          {routes.map((r, i) => (
+            <g data-run-line={i + 1} class={single ? '' : 'hidden'}>
+              <path d={seg(r, false)} fill="none" stroke="#c084fc" stroke-width="9" stroke-linecap="round" />
+              <path d={seg(r, true)} fill="none" stroke="#c084fc" stroke-width="6" stroke-dasharray="4 12" stroke-linecap="round" />
+              <path d={arrows(r)} fill="#fff" stroke="#581c87" stroke-width="2" />
+            </g>
+          ))}
+          <g fill="#09090b">{raw.map((_, t) => visible(t) && (fightAt.has(t) || chests.has(t) || items.has(t) || swaps.has(t) || gates.has(t)) && <circle cx={px[t][0]} cy={px[t][1]} r={fightAt.has(t) ? 18 : 12} />)}</g>
+          <g font-family="system-ui, sans-serif" font-weight="700" text-anchor="middle">
+            {tele.map(([a, b]) => <g data-on={on(a)}><title>Portal</title>{[a, b].map((t, k) => <circle cx={px[t][0]} cy={px[t][1]} r="11" fill={k ? '#09090b' : '#f43f5e'} stroke="#f43f5e" stroke-width="4" />)}</g>)}
+            {[...swaps].filter(([t]) => visible(t) && !fightAt.has(t)).map(([t, s]) => <g data-on={on(t)}><title>{s}</title><path d="M0,-13 L13,0 L0,13 L-13,0 Z" fill="#14b8a6" stroke="#09090b" stroke-width="2" transform={`translate(${px[t]})`} /></g>)}
+            {[...items].filter(([t]) => visible(t) && !fightAt.has(t)).map(([t, s]) => <g data-on={on(t)}><title>{s}</title><circle cx={px[t][0]} cy={px[t][1]} r="9" fill="#a3e635" stroke="#09090b" stroke-width="2" /></g>)}
+            {[...chests].filter(visible).map((t) => { const [x, y] = px[t]; return <g data-on={on(t)}><title>Chest</title><rect x={x - 14} y={y - 11} width="28" height="22" rx="4" fill="#f59e0b" stroke="#09090b" stroke-width="2.5" /><path d={`M${x - 14},${y - 2} H${x + 14}`} stroke="#09090b" stroke-width="2.5" /></g>; })}
+            {[...gates].filter(([t]) => visible(t)).map(([t, s]) => { const [x, y] = px[t]; return <g data-on={on(t)}><title>{s}</title><path d={`M${x - 7},${y - 3} v-6 a7,7 0 0 1 14,0 v6`} fill="none" stroke="#e4e4e7" stroke-width="4" /><rect x={x - 12} y={y - 4} width="24" height="18" rx="3" fill="#e4e4e7" stroke="#09090b" stroke-width="2" /></g>; })}
+            {map.f.map((t, i) => { if (!visible(t)) return null; const [x, y] = px[t]; const l = lines(name(i)); const B = boss.has(i); const at = labels.get(i)!; return (
+              <g data-on={on(t)}><title>{`${num(i)}: ${name(i)} (${map.c[i]})${B ? ', boss' : ''}`}</title>
+                <circle cx={x} cy={y} r={B ? 21 : 17} fill={B ? '#dc2626' : fill[map.c[i]]} stroke="#fff" stroke-width="2.5" />
+                <text x={x} y={y + (B ? 8 : 6)} font-size={B ? 22 : 17} fill="#fff">{B ? '★' : num(i)}</text>
+                {l.map((s, k) => <text x={x + at.x} y={y + at.y + k * 13} text-anchor={at.a} font-size="13" fill={B ? '#fca5a5' : '#e4e4e7'} stroke="#09090b" stroke-width="4" paint-order="stroke">{s}</text>)}
+              </g>
+            ); })}
+            <g><circle cx={px[map.s][0]} cy={px[map.s][1]} r="16" fill="#22d3ee" stroke="#09090b" stroke-width="3" /><text x={px[map.s][0]} y={px[map.s][1] + 33} font-size="17" fill="#67e8f9" stroke="#09090b" stroke-width="4" paint-order="stroke">Start</text></g>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <div class="flex flex-wrap gap-x-4 gap-y-1.5 text-xs text-zinc-400" aria-label="Map key">
+      {classes.map((c) => <span class={key}><span class="inline-block w-3 h-3 rounded-full" style={`background:${fill[c]}`} />{c}</span>)}
+      {map.f.some((t, i) => boss.has(i) && visible(t)) && <span class={key}><span class="text-red-500">★</span>Boss</span>}
+      {any(chests) && <span class={key}><span class="inline-block w-3 h-2.5 rounded-sm bg-amber-500" />Chest</span>}
+      {any(items) && <span class={key}><span class="inline-block w-2.5 h-2.5 rounded-full bg-lime-400" />Item</span>}
+      {tele.length > 0 && <span class={key}><span class="inline-block w-3 h-3 rounded-full border-2 border-rose-500 bg-rose-500" />Portal in<span class="inline-block w-3 h-3 rounded-full border-2 border-rose-500" />out</span>}
+      {any(swaps) && <span class={key}><span class="inline-block w-2.5 h-2.5 rotate-45 bg-teal-500" />Swap tile</span>}
+      {any(gates) && <span class={key}><span class="inline-block w-3 h-2.5 rounded-sm bg-zinc-200" />Gate</span>}
+    </div>
+
+    {info.map((r, i) => (
+      <div data-run-steps={i + 1} class:list={['rounded-xl bg-zinc-900/70 border border-zinc-800 p-4 text-sm space-y-1.5', !single && 'hidden']}>
+        <p class="text-zinc-300"><strong class="text-zinc-100">{single ? 'Route' : `Route ${i + 1}`}</strong> <span class="text-zinc-500">({r.tiles} tiles, {r.fights.length} {r.fights.length === 1 ? 'fight' : 'fights'}):</span> {r.fights.map((x) => `${num(x)} ${name(x)}`).join(' → ')}</p>
+        {r.gates.length > 0 && <p class="text-zinc-300"><span class="text-zinc-500">Gates:</span> {r.gates.join('. ')}</p>}
+        {r.swaps > 0 && <p class="text-zinc-300"><span class="text-zinc-500">Swap tiles:</span> {r.swaps}</p>}
+        {(r.chests > 0 || r.items.length > 0) && <p class="text-zinc-300"><span class="text-zinc-500">On the way:</span> {[r.chests > 0 && `${r.chests} ${r.chests === 1 ? 'chest' : 'chests'}`, ...r.items].filter(Boolean).join(' · ')}</p>}
+      </div>
+    ))}
+    {map.a && <p class="text-sm text-zinc-400"><span class="text-zinc-500">Ambushes that can appear and have no fixed place on the map:</span> {map.a.map((n) => n.replace(/^Ex\. /, '')).join(', ')}</p>}
+    {source && <p class="text-xs text-zinc-500">Map layout from <a class="underline text-blue-400" href={source} target="_blank" rel="noopener">MCOC Vault</a>.</p>}
+  </div>
+)}
+
+<script>
+  import '../scripts/questMap';
+</script>

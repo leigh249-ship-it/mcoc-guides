@@ -101,7 +101,7 @@ const champLink = (name: string) => slugOf.get(name.replace(/’/g, "'").toLower
           </details>
         )}
         <FightList id={q.map} globalNodes={q.globalNodes?.map((n) => n.name)} gates={q.gates} restrictions={q.restrictions} classPairs={!!q.pathNodes} />
-        <QuestMap id={q.map} db={eventMaps} heading="Map and nodes" sourceUrl={`https://www.mcocvault.com/quests/${q.map}`} />
+        <QuestMap id={q.map} db={eventMaps} heading="Map and nodes" anchor={`map-${q.map}`} sourceUrl={`https://www.mcocvault.com/quests/${q.map}`} />
       </section>
     ))}
 

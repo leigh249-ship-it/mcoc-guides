@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import CompleteToggle from '../../components/CompleteToggle.astro';
+import RouteMap from '../../components/RouteMap.astro';
 import data from '../../data/realm-of-legends.json';
 
 const diffStyle = (s: number) => (s >= 4 ? 'text-red-300 border-red-500/40 bg-red-500/10' : s === 3 ? 'text-amber-300 border-amber-500/40 bg-amber-500/10' : 'text-emerald-300 border-emerald-500/40 bg-emerald-500/10');
@@ -59,6 +60,11 @@ const label = 'text-xs uppercase tracking-wider text-zinc-500';
           <div class="rounded-lg bg-zinc-900/70 border border-zinc-800 p-3 text-sm"><strong class="text-zinc-100">{m.mastery}</strong> <span class="text-purple-300">({m.rank})</span><p class="text-zinc-400">{m.reason}</p></div>
         ))}
       </div>
+    </section>
+
+    <section id="map" class="space-y-3 scroll-mt-20">
+      <h2 class="text-xl font-bold border-b border-zinc-800 pb-2">Map</h2>
+      <RouteMap id="eq_legends_e" source="https://www.mcocvault.com/quests/eq_legends_e" />
     </section>
 
     <section class="space-y-4">

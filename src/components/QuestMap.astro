@@ -1,8 +1,9 @@
 ---
 import data from '../data/questMaps.json';
+import RouteMap from './RouteMap.astro';
 import { sameDefender } from '../data/mapMatch';
 // Story pages use the default map data; Special Quest pages pass their own db, source link and heading.
-const { id, guideDefenders = [], db = data, sourceUrl, heading = 'Full map' } = Astro.props;
+const { id, guideDefenders = [], db = data, sourceUrl, heading = 'Map', anchor = 'map' } = Astro.props;
 type Fight = { d: string; n: string[]; boss?: boolean };
 const all = db.quests as unknown as Record<string, { global: string[]; fights: Fight[]; routes: number[][] }>;
 const nodes = db.nodes as Record<string, string>;
@@ -14,14 +15,15 @@ const pad = (n = '') => n.padStart(2, '0');
 const source = sourceUrl ?? `https://www.mcocvault.com/quests/${a === 'e' ? 'epilogue' : 'a' + pad(a)}_ch${pad(c)}_q${pad(q)}`;
 ---
 {map && (
-  <section class="space-y-3">
+  <section id={anchor} class="space-y-3 scroll-mt-20">
     <h2 class="text-xl font-bold border-b border-zinc-800 pb-2">{heading}</h2>
     {unmatched.length > 0 && (
       <p class="text-sm text-amber-300">The path guide above names defenders that are not in this map ({unmatched.join(', ')}). Where they differ, check the map.</p>
     )}
     {map.global.length > 0 && <p class="text-sm text-zinc-300"><span class="text-zinc-500">Active on the whole map:</span> {map.global.join(', ')}</p>}
+    <RouteMap id={id} fights={map.fights} />
     {map.routes.some((r) => r.length > 1) && <details class="text-sm">
-      <summary class="cursor-pointer font-semibold text-zinc-200">Routes ({map.routes.length})</summary>
+      <summary class="cursor-pointer font-semibold text-zinc-200">All routes as a list ({map.routes.length})</summary>
       <ol class="mt-2 space-y-1 text-zinc-300">
         {map.routes.map((r, i) => <li><strong class="text-zinc-100">Route {i + 1}:</strong> {r.map((x) => map.fights[x].d).join(' → ')}</li>)}
       </ol>
@@ -29,7 +31,7 @@ const source = sourceUrl ?? `https://www.mcocvault.com/quests/${a === 'e' ? 'epi
     <details class="text-sm">
       <summary class="cursor-pointer font-semibold text-zinc-200">{used.length ? 'Defenders and their nodes' : 'Defenders'} ({map.fights.length})</summary>
       <ul class="mt-2 space-y-1 text-zinc-300">
-        {map.fights.map((f) => <li><strong class="text-zinc-100">{f.d}{f.boss ? ' (boss)' : ''}{used.length ? ':' : ''}</strong> {f.n.length ? f.n.join(', ') : map.global.length ? 'global nodes only' : used.length ? 'no nodes' : ''}</li>)}
+        {map.fights.map((f, i) => <li><span class="text-zinc-500">{i + 1}.</span> <strong class="text-zinc-100">{f.d}{f.boss ? ' (boss)' : ''}{used.length ? ':' : ''}</strong> {f.n.length ? f.n.join(', ') : map.global.length ? 'global nodes only' : used.length ? 'no nodes' : ''}</li>)}
       </ul>
     </details>
     {used.length > 0 && <details class="text-sm">
