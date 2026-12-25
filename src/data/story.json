@@ -996,6 +996,7 @@
               "pathGuide": {
                 "recommendedTeam": "Ghost or Corvus Glaive for the path; Omega Red, Iceman, Sentinel, Ultron, Warlock, Hyperion or Emma Frost for Crossbones",
                 "globalNotes": "Defenders can use Special 3. Power Struggle: you can't gain Power normally; you get a bar when the Defender fills one, and lose the same amount when they use a Special. Choice Node available before the boss.",
+                "tipsEstimated": true,
                 "paths": [
                   {
                     "name": "Easy Path",
@@ -1090,6 +1091,94 @@
                         "primaryChamp": "Omega Red",
                         "backupChamp": "Iceman",
                         "notes": "Each Buff you trigger (Dexterity included) is Nullified and heals him 5% (7-second cooldown). He also carries Bane, so keep passing the Curse back."
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Hard path (Ronan to Ms. Marvel)",
+                    "team": "Kushala, Sunspot, Dormammu, Colossus, She-Hulk",
+                    "notes": "Power Struggle covers every fight: you only get a bar when the defender fills one, and you lose the same amount when they fire a Special. So spend your bar as soon as you get it, before they throw theirs. Proxima Midnight, Ultron and Hela all start with an Incinerate worth 100% of your Health over 30 seconds, so an Incinerate-immune champion is a must for those three. Proxima Midnight and Ultron also heal whenever you gain a Buff.",
+                    "fights": [
+                      {
+                        "fightNumber": 1,
+                        "defender": "Ronan",
+                        "classes": "Cosmic",
+                        "primaryChamp": "Dormammu",
+                        "backupChamp": "Iceman",
+                        "notes": "Biohazard makes you Bleed when you hit him and Poisons you when he Blocks. Dormammu and Iceman are immune to both. Special 1 always Stuns, so dodge it instead of blocking it.",
+                        "pathNodes": [
+                          "Escalating Prowess (Buff) - 3",
+                          "Biohazard"
+                        ]
+                      },
+                      {
+                        "fightNumber": 2,
+                        "defender": "Agent Venom",
+                        "classes": "Skill",
+                        "primaryChamp": "Kushala",
+                        "backupChamp": "Colossus",
+                        "notes": "Keep hitting him. After 6 seconds without landing a hit, Brute Force starts to drain all your Health, and he gains Precision every 2 seconds you leave him alone. His first 25 hits taken wear off the extra Armor, so expect a slow start. Kushala and Colossus are immune to the Bleed and Incinerate on his Specials.",
+                        "pathNodes": [
+                          "Aggression (Precision)",
+                          "Brute Force",
+                          "Adaptive (Buff)",
+                          "Breakthrough"
+                        ]
+                      },
+                      {
+                        "fightNumber": 3,
+                        "defender": "Proxima Midnight",
+                        "classes": "Cosmic",
+                        "primaryChamp": "Sunspot",
+                        "backupChamp": "Havok",
+                        "notes": "Both picks ignore the starting Incinerate, and it even gives Sunspot Solar Charges. Do not bring anyone who relies on Buffs, because Buffet turns them into healing for her. Nullify hardly works here because of Mystic Ward. Her Specials 2 and 3 always Stun.",
+                        "pathNodes": [
+                          "Time Trial (Incinerate) - 1",
+                          "Mystic Ward - 3",
+                          "Escalating Prowess (Buff) - 3",
+                          "Buffet Over Time - 1"
+                        ]
+                      },
+                      {
+                        "fightNumber": 4,
+                        "defender": "Ultron (Classic)",
+                        "classes": "Tech",
+                        "primaryChamp": "Peni Parker",
+                        "backupChamp": "Sunspot",
+                        "notes": "Same starting Incinerate, and Buffet heals him for 10% each time, so avoid gaining Buffs. He is immune to Poison and Bleed but not Incinerate. He Evades about every 7 seconds and each Evade cuts your Critical Rating, so keep combos short and be ready to block. Peni Parker is the safer class match, as Ultron has the advantage over Sunspot.",
+                        "pathNodes": [
+                          "Time Trial (Incinerate) - 1",
+                          "Spry (Passive)",
+                          "Buffet Over Time - 2"
+                        ]
+                      },
+                      {
+                        "fightNumber": 5,
+                        "defender": "Hela",
+                        "classes": "Cosmic",
+                        "primaryChamp": "Kushala",
+                        "backupChamp": "Ghost Rider",
+                        "notes": "She is Unstoppable for 5 seconds at the start and again about every 30 seconds, when her Fury comes back. Back off until it ends. Bane passes back and forth with each hit, so hit her quickly whenever the Curse is on you. Kushala can Nullify her Fury with Special 1, though it is less reliable than usual in this fight.",
+                        "pathNodes": [
+                          "Time Trial (Incinerate) - 1",
+                          "Death's Embrace",
+                          "Immortal Souls",
+                          "Bane - 2"
+                        ]
+                      },
+                      {
+                        "fightNumber": 6,
+                        "defender": "Ms. Marvel",
+                        "classes": "Cosmic",
+                        "primaryChamp": "She-Hulk",
+                        "backupChamp": "Dragon Man",
+                        "notes": "Mesmerize gives her a small chance to Evade and Stun you, and Slow stops the Evade. She-Hulk puts Slow on with a Heavy Attack, so no Power is needed. Dragon Man needs Special 1 for his. After a Stun runs out she cannot be Stunned again for 5 seconds, so do not count on back-to-back Parries. Pass the Bane Curse back by landing a hit.",
+                        "pathNodes": [
+                          "Immunity (Bleed)",
+                          "Fool Me Once (Stun) - 1",
+                          "Mesmerize",
+                          "Bane - 2"
+                        ]
                       }
                     ]
                   }
@@ -1214,6 +1303,7 @@
               "pathGuide": {
                 "recommendedTeam": "Medusa, Corvus Glaive, Hyperion, Warlock, Colossus, Archangel, Morningstar, Magik, Star-Lord, Quake",
                 "globalNotes": "Defenders can use Special 3. Repetitive Hate: each time you use the same Special twice in a row, the Defender gains a +50% Attack Fury; a Heavy removes one. Choice Node available before the boss.",
+                "tipsEstimated": true,
                 "paths": [
                   {
                     "name": "Easy Path (Arc Overload 2.0 / Vigorous Assault Path)",
@@ -1309,6 +1399,105 @@
                         "primaryChamp": "Warlock",
                         "backupChamp": "Archangel",
                         "notes": "Indomitable prevents heal reversal—rely on Heal Block (Warlock) or Neurotoxins."
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Hard path (Mesmerize / Limber)",
+                    "team": "Shang-Chi, Nick Fury, She-Hulk, Warlock, Corvus Glaive, Kushala",
+                    "notes": "From Mordo onward every defender has Mesmerize, a 7% chance to Evade and Stun you, and Limber, which shortens each Stun you land. Champions who stop Evade with Slow or cannot be Evaded make these five fights much safer. Repetitive Hate gives the defender a big Fury each time you repeat the same Special, so switch between Specials or land a Heavy Attack to remove one.",
+                    "fights": [
+                      {
+                        "fightNumber": 1,
+                        "defender": "Moon Knight",
+                        "classes": "Skill",
+                        "primaryChamp": "Colossus",
+                        "backupChamp": "Warlock",
+                        "notes": "He hits hardest with Bleeds from Critical Hits, and both picks are immune to Bleed. Colossus has class advantage too. Be most careful during the Full Moon, when his Critical Hits can Stun.",
+                        "pathNodes": []
+                      },
+                      {
+                        "fightNumber": 2,
+                        "defender": "Havok",
+                        "classes": "Mutant",
+                        "primaryChamp": "Warlock",
+                        "backupChamp": "Nimrod",
+                        "notes": "Draining his Power empties his Plasma Charges. Warlock always has an Armor Up, which stops the damage from Plasma Build Up, and both picks have class advantage.",
+                        "pathNodes": []
+                      },
+                      {
+                        "fightNumber": 3,
+                        "defender": "Heimdall",
+                        "classes": "Cosmic",
+                        "primaryChamp": "Kushala",
+                        "backupChamp": "Doctor Doom",
+                        "notes": "Remove his Buffs before Special 3, which turns them into Passives you cannot Nullify. Kushala’s Incinerate also pauses them. Be careful with Dexterity while his True Strike is active.",
+                        "pathNodes": []
+                      },
+                      {
+                        "fightNumber": 4,
+                        "defender": "Mordo",
+                        "classes": "Mystic",
+                        "primaryChamp": "She-Hulk",
+                        "backupChamp": "Spider-Gwen",
+                        "notes": "Do not hit him while he is Stunned: he Purifies it, Evades and counters. Bait an attack, then punish with a Heavy to Slow him, which also shuts off Mesmerize. Keep Buffs off yourself, because they raise his Attack. His Debuffs last twice as long here.",
+                        "pathNodes": [
+                          "Limber - 1",
+                          "Mesmerize",
+                          "Debilitate"
+                        ]
+                      },
+                      {
+                        "fightNumber": 5,
+                        "defender": "Spider-Man (Miles Morales)",
+                        "classes": "Science",
+                        "primaryChamp": "Shang-Chi",
+                        "backupChamp": "Nick Fury",
+                        "notes": "Shang-Chi’s Disarming Strike (Medium, Medium) inflicts Slow and stops the Evades. Nick Fury cannot be Evaded with 5 or more Tactical Charges. After every knockdown Miles is ready to Evade for 6 seconds, so wait it out or let one safe Light Attack use it up.",
+                        "pathNodes": [
+                          "Limber - 1",
+                          "Mesmerize",
+                          "Evasive Maneuvers - 1"
+                        ]
+                      },
+                      {
+                        "fightNumber": 6,
+                        "defender": "Taskmaster",
+                        "classes": "Skill",
+                        "primaryChamp": "Nick Fury",
+                        "backupChamp": "Toad",
+                        "notes": "He can Evade 30% of attacks that match the one he is set to exploit, so mix up your attacks. Nick Fury gets past that once he has 5 Tactical Charges. Each Debuff on Taskmaster weakens the next until he is immune, so do not depend on Bleeds for the whole fight. Toad’s Special 2 puts a long Passive Slow on him.",
+                        "pathNodes": [
+                          "Limber - 1",
+                          "Mesmerize",
+                          "Termination Contract"
+                        ]
+                      },
+                      {
+                        "fightNumber": 7,
+                        "defender": "M.O.D.O.K.",
+                        "classes": "Science",
+                        "primaryChamp": "Shang-Chi",
+                        "backupChamp": "Nick Fury",
+                        "notes": "Only Heavy or Unblockable Attacks can remove his Force Field here. Break it with Shang-Chi’s Breaking Strike (Medium, Light, Light, Medium), Nick Fury at 15 or more Tactical Charges, or any safe Heavy. Save your damage until the field is down.",
+                        "pathNodes": [
+                          "Limber - 1",
+                          "Mesmerize",
+                          "Enhanced Force Field"
+                        ]
+                      },
+                      {
+                        "fightNumber": 8,
+                        "defender": "Iron Man (Infinity War)",
+                        "classes": "Tech",
+                        "primaryChamp": "Corvus Glaive",
+                        "backupChamp": "Annihilus",
+                        "notes": "His Armor Ups are 40% stronger and at 4 he Auto-Blocks. Corvus Glaive’s Well-Timed Blocks strip them, and Annihilus Armor Breaks with normal attacks. Clear the Armor first, then go for damage.",
+                        "pathNodes": [
+                          "Limber - 1",
+                          "Mesmerize",
+                          "Enhanced Armor Up"
+                        ]
                       }
                     ]
                   }
@@ -2052,6 +2241,7 @@
               "pathGuide": {
                 "recommendedTeam": "Quake, Spider-Gwen, She-Hulk, Spider-Man (Stealth Suit), Void, Archangel, Wasp, Blade (+ Ghost Rider), Warlock",
                 "globalNotes": "Defenders can use Special 3. There is no other quest-wide node. Choice Node available before the boss.",
+                "tipsEstimated": true,
                 "paths": [
                   {
                     "name": "Easy Path (Portal 9 -> Path C — 8 Path Fights)",
@@ -2165,6 +2355,131 @@
                         "primaryChamp": "Ghost",
                         "backupChamp": "Warlock",
                         "notes": "A Stun that runs out makes him Stun Immune for 5 seconds, so intercept. The first hit of his Special 2 is Unblockable."
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Hard path (Critical Resistance)",
+                    "team": "Annihilus, Hulkling, Terrax, Ikaris, Doctor Doom",
+                    "notes": "Every defender is Tech, so Cosmic champions have class advantage all the way. They also have 80% more Critical Resistance, so choose champions whose damage does not depend on Critical Hits. The other nodes change with each fight, and most of them punish one habit: check the note before you start.",
+                    "fights": [
+                      {
+                        "fightNumber": 1,
+                        "defender": "Ghost",
+                        "classes": "Tech",
+                        "primaryChamp": "Annihilus",
+                        "backupChamp": "Beta Ray Bill",
+                        "notes": "Plagued Mind drains your Power every 20 seconds. Annihilus is immune to it, and Beta Ray Bill gains Power from it. Armor Break stops Ghost’s Phasing, which Annihilus does with normal attacks. Do not leave her alone, because she gains a lot of Cruelty every 2 seconds she is not hit.",
+                        "pathNodes": [
+                          "Gifted (Critical Resistance) - 5",
+                          "Enhanced Fury",
+                          "Plagued Mind - 3",
+                          "Fool Me Once (Stun) - 1",
+                          "Aggression (Cruelty)"
+                        ]
+                      },
+                      {
+                        "fightNumber": 2,
+                        "defender": "Star-Lord",
+                        "classes": "Tech",
+                        "primaryChamp": "Doctor Doom",
+                        "backupChamp": "Hulkling",
+                        "notes": "Counter Tactics raises his Attack by 20% for every hit on your Combo Meter, so a long combo makes one mistake deadly. Play carefully rather than quickly once the number is high. Doctor Doom’s Heavy inflicts Stagger, which removes his next Fury, and Doom can steal Power to hold back Specials. Do not use Incinerate damage: he is immune.",
+                        "pathNodes": [
+                          "Gifted (Critical Resistance) - 5",
+                          "Enhanced Fury",
+                          "Counter Tactics",
+                          "Immunity (Incinerate)",
+                          "Stun"
+                        ]
+                      },
+                      {
+                        "fightNumber": 3,
+                        "defender": "Spider-Man (Stark Enhanced)",
+                        "classes": "Tech",
+                        "primaryChamp": "Terrax",
+                        "backupChamp": "King Groot",
+                        "notes": "You start with a Bleed worth 100% of your Health over 60 seconds, so use a Bleed-immune champion. Hitting him with a Special while Stark AI is active gives him a bar of Power, so wait until it is off. Each block weakens the next one, so dodge when you can.",
+                        "pathNodes": [
+                          "Gifted (Critical Resistance) - 5",
+                          "Arc Converter",
+                          "Gifted (Ability Accuracy) - 1",
+                          "Time Trial (Bleed) - 2",
+                          "Soft Guard - 3"
+                        ]
+                      },
+                      {
+                        "fightNumber": 4,
+                        "defender": "Darkhawk",
+                        "classes": "Tech",
+                        "primaryChamp": "Annihilus",
+                        "backupChamp": "King Groot",
+                        "notes": "He starts in Null Mode, where his Light and Medium Attacks cannot be blocked. Dodge back and punish instead of using Parry. You are Power Locked after your first bar: Annihilus is immune, and King Groot can spend a Fury to Purify it. Change how you end each combo to keep the Juke Attack bonus.",
+                        "pathNodes": [
+                          "Gifted (Critical Resistance) - 5",
+                          "Raptor Upgrades",
+                          "Force of Will",
+                          "Juke",
+                          "Power Lock 1 (Debuff)"
+                        ]
+                      },
+                      {
+                        "fightNumber": 5,
+                        "defender": "Green Goblin",
+                        "classes": "Tech",
+                        "primaryChamp": "Hulkling",
+                        "backupChamp": "Annihilus",
+                        "notes": "Damage over time gives him extra Power, so leave Bleed, Poison and Incinerate champions out. Losing a Buff normally drains your Power, but both picks are immune to Power Drain. Your tenth dodge makes his attacks Unblockable for 15 seconds, so count them and keep your distance when it happens.",
+                        "pathNodes": [
+                          "Gifted (Critical Resistance) - 5",
+                          "Gifted (Ability Accuracy) - 1",
+                          "Burden of Might",
+                          "Cornered - 1",
+                          "Counterstrike - 1"
+                        ]
+                      },
+                      {
+                        "fightNumber": 6,
+                        "defender": "Nebula",
+                        "classes": "Tech",
+                        "primaryChamp": "Ikaris",
+                        "backupChamp": "Maestro (Cosmic)",
+                        "notes": "Both picks are immune to the starting Incinerate and to her Shocks. Every 30 seconds you are Stunned for 3 seconds unless you are in the middle of a Special, so save one for that moment. Your combo raises her Attack here too, and she gains Power 50% faster. A Stun removes her Self-Repair.",
+                        "pathNodes": [
+                          "Gifted (Critical Resistance) - 5",
+                          "Time Trial (Incinerate) - 2",
+                          "Encroaching Stun - 1",
+                          "Counter Tactics",
+                          "Energize - 1"
+                        ]
+                      },
+                      {
+                        "fightNumber": 7,
+                        "defender": "Red Skull",
+                        "classes": "Tech",
+                        "primaryChamp": "Terrax",
+                        "backupChamp": "Proxima Midnight",
+                        "notes": "Gaining a Buff heals him, so skip Terrax’s Special 2, which gives him one. Terrax is immune to Red Skull’s Shocks and can Armor Break him. Red Skull cannot be Nullified, and he drains your Power when he blocks normal attacks, so do not hit his block.",
+                        "pathNodes": [
+                          "Gifted (Critical Resistance) - 5",
+                          "Fury",
+                          "Buffet Over Time - 1",
+                          "Enhanced Armor Up"
+                        ]
+                      },
+                      {
+                        "fightNumber": 8,
+                        "defender": "Iron Man (Infinity War)",
+                        "classes": "Tech",
+                        "primaryChamp": "Hulkling",
+                        "backupChamp": "Maestro (Cosmic)",
+                        "notes": "Two rules at once: he heals 1% per second while you have no Buffs, and each Debuff on him gives him Attack and Power, with Bleed, Poison and Armor Break counting twice. Use a champion with constant Buffs and few Debuffs. Specials cost half Power for both of you, so expect them often. At 4 Armor he Auto-Blocks.",
+                        "pathNodes": [
+                          "Gifted (Critical Resistance) - 5",
+                          "Redoubled Determination - 1",
+                          "Robust Rivalry",
+                          "Power Reserve"
+                        ]
                       }
                     ]
                   }
@@ -2307,6 +2622,7 @@
               "pathGuide": {
                 "recommendedTeam": "Doctor Doom, Symbiote Supreme, Rintrah, The Hood, She-Hulk, Morningstar, Magik, Captain America (Infinity War), Nick Fury (for path Void)",
                 "globalNotes": "No quest-wide node. One center path and 8 split paths (9–21 fights per path). Choice Node available before the boss.",
+                "tipsEstimated": true,
                 "paths": [
                   {
                     "name": "Notable Path Hazards (Before Choice Node)",
@@ -2332,6 +2648,62 @@
                         "notes": "Notable tough path fight; Nick Fury shrugs/bursts Void cleanly.",
                         "pathNodes": [
                           "Unblockable Finale"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Hard section (Bloody Mess fights)",
+                    "partial": true,
+                    "team": "Carnage, Warlock, Magneto (House of X), Gorr, Archangel",
+                    "notes": "These four fights come one after another on one of the longer routes, so this is that section rather than the full path. Bloody Mess makes the defender take 90% less damage unless they are Bleeding, and 25% more from Bleeds. Without a steady Bleed the fights barely move. Bring at least two champions who can Bleed often, and hold big attacks until a Bleed is active.",
+                    "fights": [
+                      {
+                        "fightNumber": 1,
+                        "defender": "Emma Frost (Legacy)",
+                        "classes": "Mutant",
+                        "primaryChamp": "Carnage",
+                        "backupChamp": "Warlock",
+                        "notes": "She is immune to Bleed in Diamond Form, and an Armor Break forces her out of it. Carnage Armor Breaks opponents who are immune to Bleed, then Bleeds them once the form drops. Any Special you use also puts a 5-second Armor Break on her because of the node, so use one if she is stuck in Diamond Form.",
+                        "pathNodes": [
+                          "Bloody Mess - 3",
+                          "Special Burst Lock Down (Attacker) - 1"
+                        ]
+                      },
+                      {
+                        "fightNumber": 2,
+                        "defender": "Killmonger",
+                        "classes": "Skill",
+                        "primaryChamp": "Magneto (House of X)",
+                        "backupChamp": "Archangel",
+                        "notes": "Fearless lets him Purify your Bleeds and heal while his Vibranium Armor is up. Armor Break turns the Armor off, so land that before you try to Bleed him. Each Bleed from Archangel makes the next Purify less likely. Magneto (House of X) is Bleed immune, which stops Killmonger’s Special 3 from working.",
+                        "pathNodes": [
+                          "Bloody Mess - 3",
+                          "Fearless"
+                        ]
+                      },
+                      {
+                        "fightNumber": 3,
+                        "defender": "Ghost",
+                        "classes": "Tech",
+                        "primaryChamp": "Carnage",
+                        "backupChamp": "Gorr",
+                        "notes": "Get the Bleed on while she is not Phasing, because damage over time on her becomes a Fury while she Phases. She blocks and dodges more than usual here, so wait for her to attack and punish it instead of chasing. Armor Break stops her Phasing.",
+                        "pathNodes": [
+                          "Bloody Mess - 3",
+                          "Defender Bias (Defensive)"
+                        ]
+                      },
+                      {
+                        "fightNumber": 4,
+                        "defender": "Old Man Logan",
+                        "classes": "Mutant",
+                        "primaryChamp": "Warlock",
+                        "backupChamp": "Carnage",
+                        "notes": "While he Regenerates, Bleeds do very little damage but last longer, which still keeps Bloody Mess switched off. Warlock’s Heavy Attack inflicts Bleed, and his Infection stops the healing. Stuns get shorter each time because of Limber.",
+                        "pathNodes": [
+                          "Bloody Mess - 3",
+                          "Limber - 1"
                         ]
                       }
                     ]
@@ -3439,6 +3811,7 @@
               "pathGuide": {
                 "recommendedTeam": "Ghost (+ Hood synergy!), Ægon, Corvus Glaive, Killmonger, Gwenpool, Spider-Man (Stark Enhanced), Doctor Doom",
                 "globalNotes": "Defenders can use Special 3. There is no other quest-wide node. Choice Node available before the boss.",
+                "tipsEstimated": true,
                 "paths": [
                   {
                     "name": "Easy Path",
@@ -3518,6 +3891,163 @@
                         "primaryChamp": "Ghost",
                         "backupChamp": "Colossus",
                         "notes": "Miniboss. Each Dexterity evade gives you a Counterstrike charge; at 10 they are lost and Ægon turns Unblockable for 15 seconds. Keep striking to clear Aggression Furies, and dex the Unblockable Specials."
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Hard path (Safeguard / Backlash Pulse)",
+                    "team": "Doctor Doom, Captain America (Infinity War), Human Torch, Nick Fury, Kushala",
+                    "notes": "Safeguard means no single hit can take more than 1% of the defender’s Health, so big bursts are wasted and every fight is long. Backlash Pulse hurts you and drains 25% of your Power each time you would gain a Buff. Dismay deals damage over time if you lose your highest combo. Your Debuffs last 80% less, and lowering the defender’s Ability Accuracy does not work. Bring champions who use few Buffs, play safe, and use many quick hits.",
+                    "fights": [
+                      {
+                        "fightNumber": 1,
+                        "defender": "Luke Cage",
+                        "classes": "Science",
+                        "primaryChamp": "Nick Fury",
+                        "backupChamp": "Falcon",
+                        "notes": "Both picks have class advantage. Luke Cage is immune to Bleed, so your hits have to do the work. Nick Fury Purifies Luke Cage’s Debuffs with 10 or more Tactical Charges.",
+                        "pathNodes": [
+                          "Safeguard",
+                          "Backlash Pulse",
+                          "Rapid Metabolism - 3",
+                          "Dismay - 1",
+                          "Force of Will"
+                        ]
+                      },
+                      {
+                        "fightNumber": 2,
+                        "defender": "Nebula",
+                        "classes": "Tech",
+                        "primaryChamp": "Doctor Doom",
+                        "backupChamp": "Mole Man",
+                        "notes": "Both picks are immune to her Shocks. She charges them while blocking, so do not hit her block. A Stun removes her Self-Repair. With Mole Man, dodge instead of holding block, because blocking can give him an Unstoppable Buff and set off Backlash Pulse.",
+                        "pathNodes": [
+                          "Safeguard",
+                          "Backlash Pulse",
+                          "Rapid Metabolism - 3",
+                          "Dismay - 1",
+                          "Force of Will"
+                        ]
+                      },
+                      {
+                        "fightNumber": 3,
+                        "defender": "Ghost Rider",
+                        "classes": "Mystic",
+                        "primaryChamp": "Captain America (Infinity War)",
+                        "backupChamp": "Human Torch",
+                        "notes": "Captain America gets his bonuses as Passives, so Backlash Pulse ignores them, and he Glances Mystic attacks while Kinetically Charged. Ghost Rider is immune to Incinerate, so choose Human Torch’s Flame On! before the fight if you use him.",
+                        "pathNodes": [
+                          "Safeguard",
+                          "Backlash Pulse",
+                          "Rapid Metabolism - 3",
+                          "Dismay - 1",
+                          "Force of Will"
+                        ]
+                      },
+                      {
+                        "fightNumber": 4,
+                        "defender": "Vision (Age of Ultron)",
+                        "classes": "Tech",
+                        "primaryChamp": "Doctor Doom",
+                        "backupChamp": "Captain America (Infinity War)",
+                        "notes": "His Specials burn your Power for damage, so spend your own Power before he fires one. Doctor Doom steals Power with Light Attacks and Special 1, which holds the Specials back.",
+                        "pathNodes": [
+                          "Safeguard",
+                          "Backlash Pulse",
+                          "Rapid Metabolism - 3",
+                          "Dismay - 1",
+                          "Force of Will"
+                        ]
+                      },
+                      {
+                        "fightNumber": 5,
+                        "defender": "Unstoppable Colossus",
+                        "classes": "Mystic",
+                        "primaryChamp": "Captain America (Infinity War)",
+                        "backupChamp": "Human Torch",
+                        "notes": "Captain America Nullifies Unstoppable Buffs on hit while Kinetically Charged. Human Torch has class advantage too, and Colossus can be Incinerated.",
+                        "pathNodes": [
+                          "Safeguard",
+                          "Backlash Pulse",
+                          "Rapid Metabolism - 3",
+                          "Dismay - 1",
+                          "Force of Will"
+                        ]
+                      },
+                      {
+                        "fightNumber": 6,
+                        "defender": "Darkhawk",
+                        "classes": "Tech",
+                        "primaryChamp": "Doctor Doom",
+                        "backupChamp": "Mole Man",
+                        "notes": "Knocking him down puts him in Shield Mode, where hitting his block Shocks you. Both picks are immune to Shock. Wait about 10 seconds for the mode to end before going in again.",
+                        "pathNodes": [
+                          "Safeguard",
+                          "Backlash Pulse",
+                          "Rapid Metabolism - 3",
+                          "Dismay - 1",
+                          "Force of Will"
+                        ]
+                      },
+                      {
+                        "fightNumber": 7,
+                        "defender": "Thing",
+                        "classes": "Science",
+                        "primaryChamp": "Nick Fury",
+                        "backupChamp": "Falcon",
+                        "notes": "Once he has 15 Rock Stacks he can turn Unstoppable in the middle of your combo, which could cost you the combo and start Dismay. Use short combos and back off as soon as he stops reacting to hits. He is also immune to Bleed.",
+                        "pathNodes": [
+                          "Safeguard",
+                          "Backlash Pulse",
+                          "Rapid Metabolism - 3",
+                          "Dismay - 1",
+                          "Force of Will"
+                        ]
+                      },
+                      {
+                        "fightNumber": 8,
+                        "defender": "Sentinel",
+                        "classes": "Tech",
+                        "primaryChamp": "Human Torch",
+                        "backupChamp": "Doctor Doom",
+                        "notes": "He grows stronger each time you repeat an action, and twice as fast against Mutants. Vary your combos, dodges and Specials. He is immune to Bleed, Poison and Armor Break, but not to Incinerate or Shock.",
+                        "pathNodes": [
+                          "Safeguard",
+                          "Backlash Pulse",
+                          "Rapid Metabolism - 3",
+                          "Dismay - 1",
+                          "Force of Will"
+                        ]
+                      },
+                      {
+                        "fightNumber": 9,
+                        "defender": "Groot",
+                        "classes": "Cosmic",
+                        "primaryChamp": "Doctor Doom",
+                        "backupChamp": "Kushala",
+                        "notes": "Critical Hits and Specials build him up to a burst of Fury and Cruelty. Nullify those Buffs when they appear, or stay back until they end.",
+                        "pathNodes": [
+                          "Safeguard",
+                          "Backlash Pulse",
+                          "Rapid Metabolism - 3",
+                          "Dismay - 1",
+                          "Force of Will"
+                        ]
+                      },
+                      {
+                        "fightNumber": 10,
+                        "defender": "Dormammu",
+                        "classes": "Mystic",
+                        "primaryChamp": "Captain America (Infinity War)",
+                        "backupChamp": "Human Torch",
+                        "notes": "He gains Dark Energy whenever you lose Power, and Backlash Pulse drains Power, so gaining Buffs hurts you twice in this fight. Neither pick relies on them. He is immune to Bleed and Poison.",
+                        "pathNodes": [
+                          "Safeguard",
+                          "Backlash Pulse",
+                          "Rapid Metabolism - 3",
+                          "Dismay - 1",
+                          "Force of Will"
+                        ]
                       }
                     ]
                   }
@@ -3991,6 +4521,7 @@
               "pathGuide": {
                 "recommendedTeam": "Human Torch, Captain Marvel, Doctor Doom, Symbiote Supreme (for Annihilus), Ghost, Corvus Glaive, Medusa",
                 "globalNotes": "Defenders can use Special 3. There is no other quest-wide node. Choice Node available before the boss.",
+                "tipsEstimated": true,
                 "paths": [
                   {
                     "name": "Easy Path",
@@ -4098,6 +4629,128 @@
                         "primaryChamp": "Symbiote Supreme",
                         "backupChamp": "Doctor Doom",
                         "notes": "Miniboss. No Retreat, so don't dash back twice within 1.2 seconds. Stymied Defenses stops Evade; Nullify or Stagger the Cosmic Control Rod."
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Hard path (Scarlet Witch to Cable)",
+                    "team": "Nick Fury, Annihilus, Kushala, Colossus, Peni Parker, Captain America (Infinity War)",
+                    "notes": "The nodes change with every fight, so this path tests how many different champions you have. Cable at the end is the hardest: he has seven nodes, and you start that fight with a Poison worth 100% of your Health over 60 seconds. Keep a healthy Poison-immune champion for him.",
+                    "fights": [
+                      {
+                        "fightNumber": 1,
+                        "defender": "Scarlet Witch (Classic)",
+                        "classes": "Mystic",
+                        "primaryChamp": "Captain America (Infinity War)",
+                        "backupChamp": "Titania",
+                        "notes": "She starts with a 100% Cruelty Buff that comes back 5 seconds after you remove it, and your Armor is cut for the first 12 seconds, so open carefully. Captain America Glances Mystic attacks while Kinetically Charged, and a Glance cannot be Critical. Titania never has Buffs for her to Nullify.",
+                        "pathNodes": [
+                          "Gifted (Ability Accuracy) - 1",
+                          "Feeling Blessed (Cruelty)",
+                          "Short Burst Lock Down - 3"
+                        ]
+                      },
+                      {
+                        "fightNumber": 2,
+                        "defender": "Doctor Octopus",
+                        "classes": "Tech",
+                        "primaryChamp": "Annihilus",
+                        "backupChamp": "Corvus Glaive",
+                        "notes": "His Armor Ups are stronger and his Buffs last longer. Armor Break him often, and attack early before his research builds up.",
+                        "pathNodes": [
+                          "Enhanced Buff Duration - 3",
+                          "Enhanced Armor Up"
+                        ]
+                      },
+                      {
+                        "fightNumber": 3,
+                        "defender": "Gamora",
+                        "classes": "Cosmic",
+                        "primaryChamp": "Kushala",
+                        "backupChamp": "Doctor Doom",
+                        "notes": "Nullify her Buffs, especially the True Strike and Fury. Kushala is immune to her Bleeds and Doctor Doom to her Armor Breaks.",
+                        "pathNodes": [
+                          "Enhanced Fury",
+                          "Enhanced Armor Break"
+                        ]
+                      },
+                      {
+                        "fightNumber": 4,
+                        "defender": "Luke Cage",
+                        "classes": "Science",
+                        "primaryChamp": "Nick Fury",
+                        "backupChamp": "Shang-Chi",
+                        "notes": "Never hit him while he is Stunned: all of that damage comes back to you. Dodge and punish instead of using Parry, and avoid Specials that Stun. That means Nick Fury’s Special 1, not 2, and no Pin-Point Strike with Shang-Chi. He also becomes Indestructible every 5 combo hits, so do not waste a Special on it.",
+                        "pathNodes": [
+                          "One Eye Open",
+                          "Reborn!"
+                        ]
+                      },
+                      {
+                        "fightNumber": 5,
+                        "defender": "Captain America (Infinity War)",
+                        "classes": "Science",
+                        "primaryChamp": "Korg",
+                        "backupChamp": "Colossus",
+                        "notes": "Leave Mystic champions out, because he Glances their attacks while Kinetically Charged. His Bleeds are 40% stronger, and both picks are immune to Bleed.",
+                        "pathNodes": [
+                          "Enhanced Fury",
+                          "Enhanced Bleed - 1"
+                        ]
+                      },
+                      {
+                        "fightNumber": 6,
+                        "defender": "Quake",
+                        "classes": "Science",
+                        "primaryChamp": "Nick Fury",
+                        "backupChamp": "Mole Man",
+                        "notes": "She Evades normal attacks while you are Concussed. Nick Fury cannot be Evaded with 5 or more Tactical Charges and Purifies at 10. Mole Man Purifies too. Do not try to lower her Ability Accuracy, and finish quickly because her Prowess builds every 10 seconds.",
+                        "pathNodes": [
+                          "Escalating Prowess (Buff) - 3",
+                          "Force of Will"
+                        ]
+                      },
+                      {
+                        "fightNumber": 7,
+                        "defender": "Spider-Man (Stark Enhanced)",
+                        "classes": "Tech",
+                        "primaryChamp": "Hulkling",
+                        "backupChamp": "Annihilus",
+                        "notes": "He is immune to Bleed. You start with Heal Block and less Armor for 12 seconds, so stay safe early. Hulkling is immune to his Shocks. Do not rely on Evade after his Special 3.",
+                        "pathNodes": [
+                          "Fury",
+                          "Immunity (Bleed)",
+                          "Short Burst Lock Down - 3"
+                        ]
+                      },
+                      {
+                        "fightNumber": 8,
+                        "defender": "Nick Fury",
+                        "classes": "Skill",
+                        "primaryChamp": "Colossus",
+                        "backupChamp": "Iceman",
+                        "notes": "Every Bleed on you lasts twice as long, and hitting his block can Bleed you as well. Use a Bleed-immune champion: both picks are, and both have class advantage.",
+                        "pathNodes": [
+                          "Bloodletting",
+                          "Shank - 1"
+                        ]
+                      },
+                      {
+                        "fightNumber": 9,
+                        "defender": "Cable (Legacy)",
+                        "classes": "Mutant",
+                        "primaryChamp": "Peni Parker",
+                        "backupChamp": "Warlock",
+                        "notes": "Both picks ignore the starting Poison, and Peni Parker is also immune to his Incinerate. His Specials cannot be blocked, and he gains Power each time he hits your block, so dodge as much as you can. Peni Parker’s Special 1 burns his Power. Every 30 seconds you are Stunned unless you are using a Special. Heavy Attacks lose half their damage after each one you use.",
+                        "pathNodes": [
+                          "Unblockable Specials",
+                          "Defender Bias (Aggressive)",
+                          "Encroaching Stun - 1",
+                          "Force of Will",
+                          "Kinetic Reactor",
+                          "Time Trial (Poison) - 2",
+                          "Small Arms"
+                        ]
                       }
                     ]
                   }
@@ -6615,6 +7268,7 @@
               "pathGuide": {
                 "recommendedTeam": "Easy Path (Clapback / Buffet / Eat Crow): Human Torch, Captain America (Infinity War) (with Tech/Skill/Cosmic synergies), Sunspot, Quake, Abomination (Immortal), Void, She-Hulk, Ghost (for Spider-Witch). Alternate Easy Path (Footloose / Transducer): Doctor Doom.",
                 "globalNotes": "Star Power, Adrenaline Rush, Hold the Line. Includes 1 Choice Node before the boss.",
+                "tipsEstimated": true,
                 "paths": [
                   {
                     "name": "Path 1 (Easy — Clapback / Buffet / Eat Crow)",
@@ -6696,6 +7350,97 @@
                         "primaryChamp": "Human Torch",
                         "backupChamp": "Captain America (Infinity War)",
                         "notes": "Use Science attackers so Eat Crow prevents Buffet healing; watch for Bleed/Poison if blocking poorly."
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Hard path (Power Shield / Recharge)",
+                    "team": "Kushala, Quake, Blade, Havok, Colossus",
+                    "notes": "Your basic attacks deal no damage on this path, but your Specials hit with 400% more Attack, so every fight is about reaching Specials. Hits build no Power. Instead you gain 10% per second while holding Block, and the defender gains 15% per second while they Block. Each attack you block adds a Bubble Shield, and every 10th makes the next attack Unblockable. So hold Block at a distance to charge up, dodge the attack itself, and avoid hitting their block. Specials cannot be blocked by either side. Champions who gain Power by themselves or deal damage from abilities are the best fit.",
+                    "fights": [
+                      {
+                        "fightNumber": 1,
+                        "defender": "Drax",
+                        "classes": "Cosmic",
+                        "primaryChamp": "Kushala",
+                        "backupChamp": "Doctor Strange",
+                        "notes": "Kushala gains Power whenever Drax gains a Buff, and her Light Attacks can put Buffs on him. She is also immune to his Bleeds. Doctor Strange gains Power every second and removes new Furies.",
+                        "pathNodes": [
+                          "Recharge",
+                          "Power Shield - 3",
+                          "Bubble Shield - 3",
+                          "Perforate"
+                        ]
+                      },
+                      {
+                        "fightNumber": 2,
+                        "defender": "Blade",
+                        "classes": "Skill",
+                        "primaryChamp": "Colossus",
+                        "backupChamp": "Iceman",
+                        "notes": "Blade gains Power while you are Bleeding, so use a Bleed-immune champion. Both picks are immune and have class advantage. Do not bring Kushala: Blade is much stronger against Dimensional Beings.",
+                        "pathNodes": [
+                          "Recharge",
+                          "Power Shield - 3",
+                          "Bubble Shield - 3",
+                          "Perforate"
+                        ]
+                      },
+                      {
+                        "fightNumber": 3,
+                        "defender": "Hulk",
+                        "classes": "Science",
+                        "primaryChamp": "Blade",
+                        "backupChamp": "Shang-Chi",
+                        "notes": "Blade’s Well-Timed Blocks always inflict Bleed, and he gains Power while Hulk is Bleeding. Watch your Bubble Shields if you use Parry a lot. Do not depend on a long Stun, and stay away when Hulk is low on Health and enraged.",
+                        "pathNodes": [
+                          "Recharge",
+                          "Power Shield - 3",
+                          "Bubble Shield - 3",
+                          "Perforate"
+                        ]
+                      },
+                      {
+                        "fightNumber": 4,
+                        "defender": "Guillotine",
+                        "classes": "Mystic",
+                        "primaryChamp": "Quake",
+                        "backupChamp": "Kushala",
+                        "notes": "Quake’s earthquakes come from charging a Heavy Attack and are ability damage rather than a basic hit. She also Evades attacks while Guillotine is Concussed, which avoids Bubble Shields. Kushala is immune to Guillotine’s Bleeds.",
+                        "pathNodes": [
+                          "Recharge",
+                          "Power Shield - 3",
+                          "Bubble Shield - 3",
+                          "Perforate"
+                        ]
+                      },
+                      {
+                        "fightNumber": 5,
+                        "defender": "Night Thrasher",
+                        "classes": "Skill",
+                        "primaryChamp": "Havok",
+                        "backupChamp": "Storm (Pyramid X)",
+                        "notes": "Havok gains Power every second, deals Energy Damage and has class advantage. Night Thrasher resists Physical Damage and is immune to Incinerate. His skateboard attacks cannot be Evaded.",
+                        "pathNodes": [
+                          "Recharge",
+                          "Power Shield - 3",
+                          "Bubble Shield - 3",
+                          "Perforate"
+                        ]
+                      },
+                      {
+                        "fightNumber": 6,
+                        "defender": "Captain America",
+                        "classes": "Science",
+                        "primaryChamp": "Blade",
+                        "backupChamp": "Quake",
+                        "notes": "Unblockable attacks get past most of his defense, and every Special is Unblockable here. Charge up at a distance and use each Special as soon as it is ready. His own Specials can Stun, so dodge them all.",
+                        "pathNodes": [
+                          "Recharge",
+                          "Power Shield - 3",
+                          "Bubble Shield - 3",
+                          "Perforate"
+                        ]
                       }
                     ]
                   }
@@ -8127,6 +8872,7 @@
               "pathGuide": {
                 "recommendedTeam": "Corvus Glaive, Captain Marvel (Movie), Angela, Ghost, Doctor Doom, Killmonger, Wasp, Korg, Professor X, Sunspot, Storm (Pyramid X)",
                 "globalNotes": "Act 7 global nodes: a Special 3 is active. 6-Star attackers get a permanent +700 Fury (Star Power). Adrenaline Rush gives the attacker up to 100% damage reduction, scaling with Adrenaline, and Hold The Line gives up to +80 Block Proficiency the same way.",
+                "tipsEstimated": true,
                 "paths": [
                   {
                     "name": "Easy path (the boss follows these fights)",
@@ -8196,6 +8942,113 @@
                           "Matador - 3"
                         ],
                         "notes": "Only Specials used with a Prowess do real damage, so bring a champion that gains Prowess. You only gain Power when they use a Special, so bait their Specials. Finish quickly and do not let the node's Fury Buffs run out. Against Guillotine 2099: Armor Break or Nullify her Armor, and reset her combo."
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Hard path (Heavy Assault / Encroaching Stun)",
+                    "team": "Iceman, Kushala, Human Torch, Warlock, Nick Fury, Hulkling",
+                    "notes": "Heavy Attacks have 500% more Attack for both sides, so one good Heavy after a Parry or a missed Special can do most of the work. The defender is Unstoppable while charging theirs, so never dash in at that time. Every 20 seconds you are Stunned for 3 seconds unless you are using a Special. Two dashes back within 1.2 seconds weaken your block, so dash back once and pause. An intercept raises your Attack by 200% for 5 seconds. You cannot Evade or Auto-Block, and their attacks ignore Armor and Resistances. Gwenpool at the end has no path nodes.",
+                    "fights": [
+                      {
+                        "fightNumber": 1,
+                        "defender": "Cosmic Ghost Rider",
+                        "classes": "Cosmic",
+                        "primaryChamp": "Kushala",
+                        "backupChamp": "The Hood",
+                        "notes": "Remove his Buffs, because each new one makes the rest last longer. The Hood’s Special 2 inflicts Fate Seal, which also clears his Judgments. Kushala is immune to his Incinerate.",
+                        "pathNodes": [
+                          "Under Pressure - 3",
+                          "Heavy Assault",
+                          "Encroaching Stun - 3",
+                          "Foresight",
+                          "Stymied Defenses"
+                        ]
+                      },
+                      {
+                        "fightNumber": 2,
+                        "defender": "Mephisto",
+                        "classes": "Mystic",
+                        "primaryChamp": "Human Torch",
+                        "backupChamp": "Anti-Venom",
+                        "notes": "Both picks are immune to Incinerate, which covers his burning Aura. Mephisto resists Incinerate too, so choose Flame On! before the fight with Human Torch. Avoid champions who need Buffs.",
+                        "pathNodes": [
+                          "Under Pressure - 3",
+                          "Heavy Assault",
+                          "Encroaching Stun - 3",
+                          "Foresight",
+                          "Stymied Defenses"
+                        ]
+                      },
+                      {
+                        "fightNumber": 3,
+                        "defender": "Quake",
+                        "classes": "Science",
+                        "primaryChamp": "Nick Fury",
+                        "backupChamp": "Mole Man",
+                        "notes": "Her earthquakes come from charging a Heavy, and she is Unstoppable while she does it here. Stay back and punish afterwards. Nick Fury cannot be Evaded with 5 or more Tactical Charges, and both picks can Purify Concussion.",
+                        "pathNodes": [
+                          "Under Pressure - 3",
+                          "Heavy Assault",
+                          "Encroaching Stun - 3",
+                          "Foresight",
+                          "Stymied Defenses"
+                        ]
+                      },
+                      {
+                        "fightNumber": 4,
+                        "defender": "Elsa Bloodstone",
+                        "classes": "Skill",
+                        "primaryChamp": "Iceman",
+                        "backupChamp": "Colossus",
+                        "notes": "Both picks are immune to her Incinerate and Coldsnap and have class advantage. Iceman’s Ice Armor also blocks a Stun and comes back in 15 seconds, in time for each Encroaching Stun if nothing else breaks it.",
+                        "pathNodes": [
+                          "Under Pressure - 3",
+                          "Heavy Assault",
+                          "Encroaching Stun - 3",
+                          "Foresight",
+                          "Stymied Defenses"
+                        ]
+                      },
+                      {
+                        "fightNumber": 5,
+                        "defender": "Sabretooth",
+                        "classes": "Mutant",
+                        "primaryChamp": "Warlock",
+                        "backupChamp": "Nimrod",
+                        "notes": "Both picks are immune to Bleed and have class advantage. He makes his Furies permanent when he dodges back and waits, so stay close and keep him busy. Warlock’s Heavy Attack also inflicts Bleed.",
+                        "pathNodes": [
+                          "Under Pressure - 3",
+                          "Heavy Assault",
+                          "Encroaching Stun - 3",
+                          "Foresight",
+                          "Stymied Defenses"
+                        ]
+                      },
+                      {
+                        "fightNumber": 6,
+                        "defender": "Red Skull",
+                        "classes": "Tech",
+                        "primaryChamp": "Hulkling",
+                        "backupChamp": "Corvus Glaive",
+                        "notes": "Hulkling is immune to his Shocks and Power Drain. Corvus Glaive’s Well-Timed Blocks strip Armor Ups. Red Skull cannot be Nullified. Do not hit his block, because he uses it to drain your Power and deal damage.",
+                        "pathNodes": [
+                          "Under Pressure - 3",
+                          "Heavy Assault",
+                          "Encroaching Stun - 3",
+                          "Foresight",
+                          "Stymied Defenses",
+                          "GWENMASTERY"
+                        ]
+                      },
+                      {
+                        "fightNumber": 7,
+                        "defender": "Gwenpool",
+                        "classes": "Skill",
+                        "primaryChamp": "Iceman",
+                        "backupChamp": "Colossus",
+                        "notes": "The map shows no path nodes on her. She relies on Bleeds, with Incinerate on Special 1, and both picks are immune to the two of them.",
+                        "pathNodes": []
                       }
                     ]
                   }
@@ -9627,6 +10480,7 @@
               "pathGuide": {
                 "recommendedTeam": "Abomination (either version), Archangel, Diablo, Black Widow (Claire Voyant), Ægon, Nick Fury, Corvus Glaive, Cosmic Ghost Rider, Hercules, Gamora, Star-Lord, Nebula, Spider-Man (Stark Enhanced), She-Hulk, Guillotine 2099, Hit-Monkey, Shang-Chi, Vision (either version), Colossus (with his synergy)",
                 "globalNotes": "Act 7 global nodes: a Special 3 is active. 6-Star attackers get a permanent +700 Fury (Star Power). Adrenaline Rush gives the attacker up to 100% damage reduction, scaling with Adrenaline, and Hold The Line gives up to +80 Block Proficiency the same way.",
+                "tipsEstimated": true,
                 "paths": [
                   {
                     "name": "Easy path (the boss follows these fights)",
@@ -9702,6 +10556,100 @@
                           "Toxicant? Toxi-can!"
                         ],
                         "notes": "You need a Poison on them to do real damage. Keep Debuffs off them, especially Bleed, Poison and Armor Break, which count twice. Apply Debuffs before knocking them down. Against Emma Frost: Armor Break forces Telepath Form; keep your Power behind hers to see less Diamond Form."
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Hard path (Safeguard, then Selective Timestream)",
+                    "team": "Ikaris, Human Torch, Nick Fury, Cosmic Ghost Rider, Night Thrasher",
+                    "notes": "This path has two halves. In the first two fights the defender is immune to Debuffs until you have 3 Paradox, and you gain one for every 5 combo hits. No hit can take more than 1% of their Health, so use many quick hits. Interrupting a Light or Medium Attack removes a Paradox. In the last four, the defender heals to full every 20 seconds unless they are Incinerated or Shocked at that moment. Those two Debuffs also raise your Attack by 200% each, so one champion who can keep them active solves both problems. The defender switches every 15 seconds between heavy damage and heavy Armor: defend during the first and attack during the second.",
+                    "fights": [
+                      {
+                        "fightNumber": 1,
+                        "defender": "Punisher 2099",
+                        "classes": "Tech",
+                        "primaryChamp": "Cosmic Ghost Rider",
+                        "backupChamp": "Medusa",
+                        "notes": "He charges up more slowly while you have Buffs, and both picks gain plenty. Reach 15 combo hits before you count on any Debuff. He can drain Health back below 15%, so stay careful at the end. He uses more Heavy Attacks and dashes here, which are good chances to punish.",
+                        "pathNodes": [
+                          "Paradox: Combo",
+                          "Entropic Extinction (2)",
+                          "Quantum Immunity",
+                          "Safeguard",
+                          "Defender Bias (Aggressive)",
+                          "Neuro-Kinetic Paradox - Fury - Disabled"
+                        ]
+                      },
+                      {
+                        "fightNumber": 2,
+                        "defender": "Spider-Gwen",
+                        "classes": "Science",
+                        "primaryChamp": "Nick Fury",
+                        "backupChamp": "Mole Man",
+                        "notes": "Slow and Coldsnap will not stop her Evade until you have 3 Paradox. Nick Fury cannot be Evaded with 5 or more Tactical Charges, and Mole Man has True Accuracy early on. Do not bring True Strike, because she removes it and gains a charge.",
+                        "pathNodes": [
+                          "Paradox: Combo",
+                          "Entropic Extinction (2)",
+                          "Quantum Immunity",
+                          "Safeguard",
+                          "Defender Bias (Aggressive)"
+                        ]
+                      },
+                      {
+                        "fightNumber": 3,
+                        "defender": "Doctor Octopus",
+                        "classes": "Tech",
+                        "primaryChamp": "Ikaris",
+                        "backupChamp": "Beta Ray Bill",
+                        "notes": "Ikaris’s Incinerate lasts 22 seconds and Beta Ray Bill’s Shock lasts 25, so one of them started shortly before the 20-second mark will block the heal. Ikaris’s Heavy also pauses his Incinerates. Both have class advantage.",
+                        "pathNodes": [
+                          "Selective Timestream",
+                          "Oscillate - 2",
+                          "Incinerate Vulnerability",
+                          "Shock Vulnerability"
+                        ]
+                      },
+                      {
+                        "fightNumber": 4,
+                        "defender": "Tigra",
+                        "classes": "Mystic",
+                        "primaryChamp": "Human Torch",
+                        "backupChamp": "Doctor Doom",
+                        "notes": "Human Torch Incinerates with normal attacks, so it is easy to keep going. Charge Heavies to 10 Temperature and his attacks cannot Miss. Doctor Doom Shocks with Medium Attacks and Incinerates with Special 2.",
+                        "pathNodes": [
+                          "Selective Timestream",
+                          "Oscillate - 2",
+                          "Incinerate Vulnerability",
+                          "Shock Vulnerability"
+                        ]
+                      },
+                      {
+                        "fightNumber": 5,
+                        "defender": "Spider-Man (Miles Morales)",
+                        "classes": "Science",
+                        "primaryChamp": "Night Thrasher",
+                        "backupChamp": "Ikaris",
+                        "notes": "Night Thrasher’s Special 1 inflicts Shock, and Incinerate as well after a Medium Attack. Both last 15 seconds, so fire it in the last part of each 20-second cycle. His skateboard attacks have True Accuracy, which beats the Evades.",
+                        "pathNodes": [
+                          "Selective Timestream",
+                          "Oscillate - 2",
+                          "Incinerate Vulnerability",
+                          "Shock Vulnerability"
+                        ]
+                      },
+                      {
+                        "fightNumber": 6,
+                        "defender": "Ebony Maw",
+                        "classes": "Mystic",
+                        "primaryChamp": "Human Torch",
+                        "backupChamp": "Doctor Doom",
+                        "notes": "Only his first Light and his Heavy make contact, so he is hard to Parry. Dodge back and punish the end of his combo. Knock him down to break his Focus, and keep an Incinerate or Shock going the whole time.",
+                        "pathNodes": [
+                          "Selective Timestream",
+                          "Oscillate - 2",
+                          "Incinerate Vulnerability",
+                          "Shock Vulnerability"
+                        ]
                       }
                     ]
                   }
@@ -11559,6 +12507,7 @@
               "pathGuide": {
                 "recommendedTeam": "Human Torch, Nick Fury, Black Widow (Deadly Origin), Black Panther, Sunspot, Hyperion, Ultron, Howard the Duck, Silver Surfer, Magneto",
                 "globalNotes": "Act 7 global nodes: a Special 3 is active. 6-Star attackers get a permanent +700 Fury (Star Power). Adrenaline Rush gives the attacker up to 100% damage reduction, scaling with Adrenaline, and Hold The Line gives up to +80 Block Proficiency the same way.",
+                "tipsEstimated": true,
                 "paths": [
                   {
                     "name": "Easy path (the boss follows these fights)",
@@ -11622,6 +12571,104 @@
                           "Foresight"
                         ],
                         "notes": "They Purify every Debuff, but each one adds a Snack Charge: reach ten inside 30 seconds and they Degenerate, stay below ten and they heal. Bring a champion that applies Debuffs quickly. Avoid blocking; each block weakens your Block and builds an Unblockable hit. Intercept to triple your Attack for 5 seconds. Against Warlock: Bleed, Poison, Coldsnap and Frostbite do nothing to him."
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Hard path (Quantum Invasion / Power Alternator)",
+                    "team": "Kushala, Anti-Venom, She-Hulk, Shang-Chi, Human Torch",
+                    "notes": "Your Paradox count decides everything here. With 2 or fewer, the defender’s attacks are all Unblockable, so get to 3 quickly. You gain one each time you knock the defender down. More Paradox also gives you Power faster, but each one lowers your Resistance, and at 12 they burst and hurt you badly. Aim for 3 to 8. Ending a combo with a Light Attack removes one, so end with a Medium when you are low and a Light when you are high. Paradox carries over to the next fight. Every 15 seconds, if you have more Power than the defender, the two of you swap, so use your Special before then.",
+                    "fights": [
+                      {
+                        "fightNumber": 1,
+                        "defender": "Diablo",
+                        "classes": "Mystic",
+                        "primaryChamp": "Anti-Venom",
+                        "backupChamp": "She-Hulk",
+                        "notes": "Both picks are immune to Poison and have class advantage. Anti-Venom also weakens Mystic Unblockable attacks. This is the first fight, so dodge everything until you have your third knockdown.",
+                        "pathNodes": [
+                          "Paradox: Knock Down",
+                          "Entropic Generator (2)",
+                          "Quantum Invasion",
+                          "Power Alternator",
+                          "Kinetic Instigator",
+                          "Slipstream - Bleed - Disabled"
+                        ]
+                      },
+                      {
+                        "fightNumber": 2,
+                        "defender": "Gamora",
+                        "classes": "Cosmic",
+                        "primaryChamp": "Kushala",
+                        "backupChamp": "Doctor Doom",
+                        "notes": "Nullify her Buffs. Kushala is immune to her Bleeds and Doctor Doom to her Armor Breaks. Special 3 gives her True Strike, so do not let her reach it.",
+                        "pathNodes": [
+                          "Paradox: Knock Down",
+                          "Entropic Generator (2)",
+                          "Quantum Invasion",
+                          "Power Alternator",
+                          "Kinetic Instigator"
+                        ]
+                      },
+                      {
+                        "fightNumber": 3,
+                        "defender": "America Chavez",
+                        "classes": "Mystic",
+                        "primaryChamp": "She-Hulk",
+                        "backupChamp": "Captain America (Infinity War)",
+                        "notes": "She resists more Energy Damage for each Buff on you and each Dimension she opens, so use Physical attackers with few Buffs. Both picks get their Fury as a Passive. Her Heavy Attack opens Dimensions, so interrupt or punish it.",
+                        "pathNodes": [
+                          "Paradox: Knock Down",
+                          "Entropic Generator (2)",
+                          "Quantum Invasion",
+                          "Power Alternator",
+                          "Kinetic Instigator"
+                        ]
+                      },
+                      {
+                        "fightNumber": 4,
+                        "defender": "Red Goblin",
+                        "classes": "Cosmic",
+                        "primaryChamp": "Kushala",
+                        "backupChamp": "Ghost Rider",
+                        "notes": "Both picks are immune to Incinerate and have class advantage. He gets stronger with each different Debuff on you, and Kushala can also Nullify his Buffs.",
+                        "pathNodes": [
+                          "Paradox: Knock Down",
+                          "Entropic Generator (2)",
+                          "Quantum Invasion",
+                          "Power Alternator",
+                          "Kinetic Instigator"
+                        ]
+                      },
+                      {
+                        "fightNumber": 5,
+                        "defender": "Mephisto",
+                        "classes": "Mystic",
+                        "primaryChamp": "Anti-Venom",
+                        "backupChamp": "Human Torch",
+                        "notes": "Both picks are immune to Incinerate, so his Aura does much less. Special 1 stops your Buffs for 15 seconds, and Special 3 can drain 2 bars, so spend Power early.",
+                        "pathNodes": [
+                          "Paradox: Knock Down",
+                          "Entropic Generator (2)",
+                          "Quantum Invasion",
+                          "Power Alternator",
+                          "Kinetic Instigator"
+                        ]
+                      },
+                      {
+                        "fightNumber": 6,
+                        "defender": "Anti-Venom",
+                        "classes": "Science",
+                        "primaryChamp": "Shang-Chi",
+                        "backupChamp": "Nick Fury",
+                        "notes": "Purify removes the Klyntar Debuff he heals from. Shang-Chi does this with Cleansing Strike (Medium, Light, Medium), and Nick Fury at 10 or more Tactical Charges. Every 10 hits from either side brings another Debuff, so try to have a Purify ready at that point.",
+                        "pathNodes": [
+                          "Paradox: Knock Down",
+                          "Entropic Generator (2)",
+                          "Quantum Invasion",
+                          "Power Alternator",
+                          "Kinetic Instigator"
+                        ]
                       }
                     ]
                   }
@@ -13262,6 +14309,7 @@
               "pathGuide": {
                 "recommendedTeam": "Easy Path (Seeing Red / Caltrops): Colossus (with Omega Red synergy), Apocalypse + Cable, Omega Red, Archangel, Iceman, Magneto (House of X), Storm (Pyramid X), Bishop. Boss (Scytalis): Apocalypse, Magneto, King Groot, Abomination (Immortal), Kitty Pryde, Colossus, Hercules, Hit-Monkey.",
                 "globalNotes": "Pulling Rank - 6-Stars, Adrenaline Rush, Hold the Line. Includes Choice Nodes before Black Widow (Scytalis). Note that different paths in 8-1-6 add path-linked modifiers to Scytalis.",
+                "tipsEstimated": true,
                 "paths": [
                   {
                     "name": "Path 1 (Easy — Seeing Red / Caltrops / Acclimation)",
@@ -13355,6 +14403,103 @@
                         "primaryChamp": "Apocalypse",
                         "backupChamp": "Colossus",
                         "notes": "Avoid #Metal attackers like Cable (Magnetism reduces Ability Accuracy); use non-Metal Mutants (Apocalypse, Old Man Logan) or Armor Break-immune Colossus."
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Hard path (Tesseract Crystal)",
+                    "team": "Magik, Shang-Chi, Hulkling, Dragon Man, Nick Fury",
+                    "notes": "Hold two bars and look for this order: dodge or intercept an attack, use a Well-Timed Block, then fire Special 2. The dodge or intercept turns off their guaranteed Critical Hits for 6 seconds. The Well-Timed Block Disarms them for 20 seconds. While Disarmed they take 400% more damage from Special 2, so save your Power for that. Do not hit their block, because it can burn half a bar of your Power. They also gain Power every 15 seconds, so expect a Special even if you play safe.",
+                    "fights": [
+                      {
+                        "fightNumber": 1,
+                        "defender": "Heimdall",
+                        "classes": "Cosmic",
+                        "primaryChamp": "Magik",
+                        "backupChamp": "Doctor Voodoo",
+                        "notes": "Magik’s Special 2 steals Power and can Power Lock him. Remove his Buffs before Special 3 turns them into Passives. Be careful with Dexterity while his True Strike is active: use the intercept to turn off his Critical Hits instead.",
+                        "pathNodes": [
+                          "WEAPON - Tesseract Crystal",
+                          "DISARM - Well-Timed Block",
+                          "DISARMED - Special 2",
+                          "Bob and Weave - 3",
+                          "Supercharge"
+                        ]
+                      },
+                      {
+                        "fightNumber": 2,
+                        "defender": "M.O.D.O.K.",
+                        "classes": "Science",
+                        "primaryChamp": "Shang-Chi",
+                        "backupChamp": "Nick Fury",
+                        "notes": "Break his Force Field before you use Special 2, or much of it is wasted. Shang-Chi gains Chi from well-timed blocks and dodges, which this path asks for anyway.",
+                        "pathNodes": [
+                          "WEAPON - Tesseract Crystal",
+                          "DISARM - Well-Timed Block",
+                          "DISARMED - Special 2",
+                          "Bob and Weave - 3",
+                          "Supercharge"
+                        ]
+                      },
+                      {
+                        "fightNumber": 3,
+                        "defender": "Medusa",
+                        "classes": "Cosmic",
+                        "primaryChamp": "Dragon Man",
+                        "backupChamp": "Ghost Rider",
+                        "notes": "Both picks are immune to Bleed and have class advantage, and Dragon Man is immune to Armor Shattered too. She can Auto-Block once she has 3 Furies, and hitting that always burns your Power. Nullify or wait out the Furies first.",
+                        "pathNodes": [
+                          "WEAPON - Tesseract Crystal",
+                          "DISARM - Well-Timed Block",
+                          "DISARMED - Special 2",
+                          "Bob and Weave - 3",
+                          "Supercharge"
+                        ]
+                      },
+                      {
+                        "fightNumber": 4,
+                        "defender": "Darkhawk",
+                        "classes": "Tech",
+                        "primaryChamp": "Hulkling",
+                        "backupChamp": "Annihilus",
+                        "notes": "Both picks are immune to Power Burn, so the Crystal does nothing to them, and both have class advantage. Hulkling is also immune to the Shocks from Shield Mode. Darkhawk enters that mode when knocked down, so give it 10 seconds to end.",
+                        "pathNodes": [
+                          "WEAPON - Tesseract Crystal",
+                          "DISARM - Well-Timed Block",
+                          "DISARMED - Special 2",
+                          "Bob and Weave - 3",
+                          "Supercharge"
+                        ]
+                      },
+                      {
+                        "fightNumber": 5,
+                        "defender": "The Overseer",
+                        "classes": "Science",
+                        "primaryChamp": "Shang-Chi",
+                        "backupChamp": "Nick Fury",
+                        "notes": "He gets stronger when you fill a bar of Power, so do not hold two bars longer than you need to. Disarm him, fire Special 2 and start again. He is immune to Nullify and Poison, and he Auto-Blocks for 7 seconds after his own Special.",
+                        "pathNodes": [
+                          "WEAPON - Tesseract Crystal",
+                          "DISARM - Well-Timed Block",
+                          "DISARMED - Special 2",
+                          "Bob and Weave - 3",
+                          "Supercharge"
+                        ]
+                      },
+                      {
+                        "fightNumber": 6,
+                        "defender": "Nova",
+                        "classes": "Cosmic",
+                        "primaryChamp": "Magik",
+                        "backupChamp": "Doctor Voodoo",
+                        "notes": "Nullify his Fury, which he needs for his Auto-Block when he dashes. Avoid True Strike, Unblockable and guaranteed Critical Hits: your Attack drops by 70% when they hit him. Bait a Heavy, let it miss, and punish.",
+                        "pathNodes": [
+                          "WEAPON - Tesseract Crystal",
+                          "DISARM - Well-Timed Block",
+                          "DISARMED - Special 2",
+                          "Bob and Weave - 3",
+                          "Supercharge"
+                        ]
                       }
                     ]
                   }
@@ -14817,6 +15962,7 @@
               "pathGuide": {
                 "recommendedTeam": "Kingpin, Shang-Chi, Baron Zemo, Ant-Man (Future), Hercules, Cosmic Ghost Rider",
                 "globalNotes": "Adrenaline Rush, Hold the Line, and Pulling Rank (6-Stars) are active, with Choice Nodes before Hulk (Bahamet). The Sentry lane is the most neutral completion path without heavy trap nodes, letting you preserve health for Bahamet.",
+                "tipsEstimated": true,
                 "paths": [
                   {
                     "name": "Easy Path (Sentry Path)",
@@ -14868,6 +16014,103 @@
                         "primaryChamp": "Kingpin",
                         "backupChamp": "Shang-Chi",
                         "notes": "Maintain spacing around her Neutralize and long-reach SP1 and SP2 animations. Avoid dashing blindly into her Heavy Miss."
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Hard path (Tactical Skateboard)",
+                    "team": "Warlock, Nimrod, Iceman, Shang-Chi, Magneto (House of X)",
+                    "notes": "The defender gains Armor every 2 seconds you do not hit them, and that Armor turns into Cruelty when they hit you or your block. So keep attacking, and dodge instead of blocking. To take the weapon away, bait a Special and dodge it, which Disarms them for 20 seconds, then knock them down with your own Special 1 to Capture it for 45 seconds. Keep one bar ready for that. Blocked attacks also give the defender Power.",
+                    "fights": [
+                      {
+                        "fightNumber": 1,
+                        "defender": "Professor X",
+                        "classes": "Mutant",
+                        "primaryChamp": "Warlock",
+                        "backupChamp": "Nimrod",
+                        "notes": "Both picks have class advantage. His Health is low, so steady damage over time works well. Special 3 gives him a large Prowess for 40 seconds, so make him use Specials early.",
+                        "pathNodes": [
+                          "WEAPON - Tactical Skateboard",
+                          "DISARM - Dodge Specials",
+                          "CAPTURE - Special 1 Knockdown",
+                          "Aggression (Armor Up)",
+                          "Kinetic Transference - 2"
+                        ]
+                      },
+                      {
+                        "fightNumber": 2,
+                        "defender": "Red Guardian",
+                        "classes": "Science",
+                        "primaryChamp": "Shang-Chi",
+                        "backupChamp": "Warlock",
+                        "notes": "His Shield stops Heavy and Unblockable Attacks, and breaking it with one Stuns you. Wear it down with Light and Medium Attacks and do not use Shang-Chi’s Breaking Strike on his block. Cleansing Strike removes his Debuffs.",
+                        "pathNodes": [
+                          "WEAPON - Tactical Skateboard",
+                          "DISARM - Dodge Specials",
+                          "CAPTURE - Special 1 Knockdown",
+                          "Aggression (Armor Up)",
+                          "Kinetic Transference - 2"
+                        ]
+                      },
+                      {
+                        "fightNumber": 3,
+                        "defender": "Omega Red",
+                        "classes": "Mutant",
+                        "primaryChamp": "Nimrod",
+                        "backupChamp": "Sentinel",
+                        "notes": "Both picks are Robots, so Death Spores build up 4 times slower, and both are immune to Poison with class advantage. Do not Bleed him. It barely hurts him and turns on his Death Field.",
+                        "pathNodes": [
+                          "WEAPON - Tactical Skateboard",
+                          "DISARM - Dodge Specials",
+                          "CAPTURE - Special 1 Knockdown",
+                          "Aggression (Armor Up)",
+                          "Kinetic Transference - 2"
+                        ]
+                      },
+                      {
+                        "fightNumber": 4,
+                        "defender": "Daredevil (Hell's Kitchen)",
+                        "classes": "Skill",
+                        "primaryChamp": "Iceman",
+                        "backupChamp": "Magneto (House of X)",
+                        "notes": "At 15 combo or lower he Purifies Debuffs that do no damage, such as Stun, so use damaging ones like Coldsnap. He hits harder above 15, so break up his combo. Both picks have class advantage.",
+                        "pathNodes": [
+                          "WEAPON - Tactical Skateboard",
+                          "DISARM - Dodge Specials",
+                          "CAPTURE - Special 1 Knockdown",
+                          "Aggression (Armor Up)",
+                          "Kinetic Transference - 2"
+                        ]
+                      },
+                      {
+                        "fightNumber": 5,
+                        "defender": "Apocalypse",
+                        "classes": "Mutant",
+                        "primaryChamp": "Warlock",
+                        "backupChamp": "Nimrod",
+                        "notes": "At 4 Genetic Code a Light Attack into your block Stuns you, which is one more reason to dodge. He becomes immune to Bleed or Incinerate after 8 seconds of it, so do not depend on either. Both picks are immune to his Poison.",
+                        "pathNodes": [
+                          "WEAPON - Tactical Skateboard",
+                          "DISARM - Dodge Specials",
+                          "CAPTURE - Special 1 Knockdown",
+                          "Aggression (Armor Up)",
+                          "Kinetic Transference - 2"
+                        ]
+                      },
+                      {
+                        "fightNumber": 6,
+                        "defender": "Crossbones",
+                        "classes": "Skill",
+                        "primaryChamp": "Iceman",
+                        "backupChamp": "Magneto (House of X)",
+                        "notes": "He normally cannot land Critical Hits, but the weapon gives him guaranteed ones, so Disarm him early. When he dashes back and holds Block he is starting Overrun, which builds his Furies: get in and stop it. Iceman is immune to his Incinerate.",
+                        "pathNodes": [
+                          "WEAPON - Tactical Skateboard",
+                          "DISARM - Dodge Specials",
+                          "CAPTURE - Special 1 Knockdown",
+                          "Aggression (Armor Up)",
+                          "Kinetic Transference - 2"
+                        ]
                       }
                     ]
                   }
@@ -16405,6 +17648,7 @@
               "pathGuide": {
                 "recommendedTeam": "Doctor Doom, The Hood, Longshot, Tigra, Ronan, Venom",
                 "globalNotes": "Defenders gain indefinite Fury buffs up close (Personal Space) and periodic Unblockable buffs (Buff Toggle), both paused at range (Long Distance Eternity). Mystic attackers trigger Neutralize and +3% Power per Nullify (Eldritch Scar - 1), while Parry grants +75% Fury and +200% Attack while stunned (Parry Vulnerability).",
+                "tipsEstimated": true,
                 "paths": [
                   {
                     "name": "Easy Path (Hyperion / Eldritch Scar Path)",
@@ -16504,6 +17748,109 @@
                         "primaryChamp": "Tigra",
                         "backupChamp": "Doctor Doom",
                         "notes": "Neutralize and Nullify shut down his Pierce, Indestructible, and Unblockable buffs while fueling Eldritch Scar - 1 power gain. Tigra keeps his buffs suppressed for a clean finish."
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Hard path (Sub-Zero X-Gene)",
+                    "team": "Iceman, Nick Fury, Human Torch, Scarlet Witch, Kate Bishop",
+                    "notes": "Critical Hits from the defender inflict Coldsnap, even through your block, so a Coldsnap-immune champion takes most of the danger away. At every 15 combo hits the defender is Disarmed for 20 seconds. Call your Striker then to Capture the weapon for 45 seconds. While Disarmed they take 200% more damage from Critical Hits. If you Coldsnap the defender, your Attack goes up by 200%, so Iceman fits this path from both sides. After each knockdown the defender has a huge Cruelty Buff for 7 seconds, so stay back or Nullify it.",
+                    "fights": [
+                      {
+                        "fightNumber": 1,
+                        "defender": "Spider-Man (Classic)",
+                        "classes": "Science",
+                        "primaryChamp": "Iceman",
+                        "backupChamp": "Kate Bishop",
+                        "notes": "Coldsnap stops his Evade and sets off the Attack bonus. Iceman gets it from Special 1 and Kate Bishop from her Cryo arrow. He Taunts far more often while you are Stunned, and each Taunt adds to his Evade.",
+                        "pathNodes": [
+                          "WEAPON - Sub-Zero X-Gene",
+                          "DISARM - Combo Threshold",
+                          "DISARMED - Critical Hit",
+                          "CAPTURE - Striker",
+                          "No Hit-M...ercy (Buff) - 2",
+                          "Cold Vulnerability"
+                        ]
+                      },
+                      {
+                        "fightNumber": 2,
+                        "defender": "Loki",
+                        "classes": "Mystic",
+                        "primaryChamp": "Iceman",
+                        "backupChamp": "Human Torch",
+                        "notes": "He steals Buffs, so do not bring a champion who depends on them. Special 2 does nothing if you have more Health than he does. Both picks are immune to Coldsnap, and Human Torch has class advantage.",
+                        "pathNodes": [
+                          "WEAPON - Sub-Zero X-Gene",
+                          "DISARM - Combo Threshold",
+                          "DISARMED - Critical Hit",
+                          "CAPTURE - Striker",
+                          "No Hit-M...ercy (Buff) - 2",
+                          "Cold Vulnerability"
+                        ]
+                      },
+                      {
+                        "fightNumber": 3,
+                        "defender": "The Champion",
+                        "classes": "Cosmic",
+                        "primaryChamp": "Scarlet Witch",
+                        "backupChamp": "Doctor Strange",
+                        "notes": "Nullify his Furies. He loses a charge for every 20 hits on your combo, and long combos also Disarm him, so this fight rewards patience. Both picks can Coldsnap him, but neither is immune to it, so dodge instead of blocking.",
+                        "pathNodes": [
+                          "WEAPON - Sub-Zero X-Gene",
+                          "DISARM - Combo Threshold",
+                          "DISARMED - Critical Hit",
+                          "CAPTURE - Striker",
+                          "No Hit-M...ercy (Buff) - 2",
+                          "Cold Vulnerability"
+                        ]
+                      },
+                      {
+                        "fightNumber": 4,
+                        "defender": "Invisible Woman",
+                        "classes": "Science",
+                        "primaryChamp": "Nick Fury",
+                        "backupChamp": "Iceman",
+                        "notes": "Your attacks Miss while she is Invisible. Nick Fury cannot Miss with 5 or more Tactical Charges, and keeping her Bleeding stops her Invisibility from pausing. Her Force Field returns 20 seconds after it breaks, so attack hard in between.",
+                        "pathNodes": [
+                          "WEAPON - Sub-Zero X-Gene",
+                          "DISARM - Combo Threshold",
+                          "DISARMED - Critical Hit",
+                          "CAPTURE - Striker",
+                          "No Hit-M...ercy (Buff) - 2",
+                          "Cold Vulnerability"
+                        ]
+                      },
+                      {
+                        "fightNumber": 5,
+                        "defender": "Spider-Gwen",
+                        "classes": "Science",
+                        "primaryChamp": "Iceman",
+                        "backupChamp": "Nick Fury",
+                        "notes": "Coldsnap turns off her Evade as well as raising your Attack. If you use Nick Fury, build 5 Tactical Charges first. Do not bring True Strike Buffs, because she removes them.",
+                        "pathNodes": [
+                          "WEAPON - Sub-Zero X-Gene",
+                          "DISARM - Combo Threshold",
+                          "DISARMED - Critical Hit",
+                          "CAPTURE - Striker",
+                          "No Hit-M...ercy (Buff) - 2",
+                          "Cold Vulnerability"
+                        ]
+                      },
+                      {
+                        "fightNumber": 6,
+                        "defender": "Mangog",
+                        "classes": "Mystic",
+                        "primaryChamp": "Iceman",
+                        "backupChamp": "Human Torch",
+                        "notes": "He builds Hatred, then becomes Enraged and Unstoppable after a Special. An Enraged Special 1 also makes him immune to Coldsnap and Incinerate, so do your damage before that. He is always immune to Bleed and Armor Break.",
+                        "pathNodes": [
+                          "WEAPON - Sub-Zero X-Gene",
+                          "DISARM - Combo Threshold",
+                          "DISARMED - Critical Hit",
+                          "CAPTURE - Striker",
+                          "No Hit-M...ercy (Buff) - 2",
+                          "Cold Vulnerability"
+                        ]
                       }
                     ]
                   }
@@ -18046,6 +19393,7 @@
               "pathGuide": {
                 "recommendedTeam": "Doctor Doom, Absorbing Man, Emma Frost, Storm (Pyramid X), Kitty Pryde, Hulk",
                 "globalNotes": "This Mystic-favored Left lane rewards Stagger and Nullify while defenders gain Energize, making SP2 baits safer than pushing toward SP3. Use the pre-boss Choice Nodes to swap in Glykhan counters after clearing the lane.",
+                "tipsEstimated": true,
                 "paths": [
                   {
                     "name": "Easy Path (Left Mystic / Energize Path)",
@@ -18097,6 +19445,109 @@
                         "primaryChamp": "Doctor Doom",
                         "backupChamp": "Emma Frost",
                         "notes": "Check which debuff immunity Scorpion selects before committing to Shock or Poison, and bait SP2 cleanly under Energize."
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Hard path (Nova Corps Rocket / Berserk)",
+                    "team": "Iceman, Magneto, Nick Fury, Human Torch, Shang-Chi",
+                    "notes": "After the defender dashes or dodges they have True Strike for 3 seconds. A Special used in that time cannot be blocked and has 500% more Attack, so bait Specials when they have been standing still. Dodging a Special Disarms them, and that changes the fight. For those 20 seconds they take far more Energy Damage, but every hit is Critical and your dodges stop working. Switch to blocking, use Parry to Stun them and Capture the weapon for 45 seconds, then attack. Champions who deal Energy Damage gain the most.",
+                    "fights": [
+                      {
+                        "fightNumber": 1,
+                        "defender": "Black Widow (Deadly Origin)",
+                        "classes": "Skill",
+                        "primaryChamp": "Magneto",
+                        "backupChamp": "Storm (Pyramid X)",
+                        "notes": "Both picks deal Energy Damage and have class advantage. Shock hardly hurts Magneto, or Storm if you choose the Lightning Tempest. Special 1 lets Black Widow Evade your next basic attack, so test it with one Light.",
+                        "pathNodes": [
+                          "WEAPON - Nova Corps. Rocket",
+                          "DISARM - Dodge Specials",
+                          "DISARMED - Energy Vulnerability",
+                          "CAPTURE - Stun",
+                          "BERSERK - Sicarius",
+                          "Defender Bias (Aggressive)"
+                        ]
+                      },
+                      {
+                        "fightNumber": 2,
+                        "defender": "Mister Fantastic",
+                        "classes": "Science",
+                        "primaryChamp": "Nick Fury",
+                        "backupChamp": "Shang-Chi",
+                        "notes": "He gets stronger with each Debuff on you, and both picks can Purify. Nick Fury cannot be Evaded with 5 or more Tactical Charges. Do not repeat the same Special, because each repeat makes it weaker.",
+                        "pathNodes": [
+                          "WEAPON - Nova Corps. Rocket",
+                          "DISARM - Dodge Specials",
+                          "DISARMED - Energy Vulnerability",
+                          "CAPTURE - Stun",
+                          "BERSERK - Sicarius",
+                          "Defender Bias (Aggressive)"
+                        ]
+                      },
+                      {
+                        "fightNumber": 3,
+                        "defender": "Hit-Monkey",
+                        "classes": "Skill",
+                        "primaryChamp": "Iceman",
+                        "backupChamp": "Magneto",
+                        "notes": "Most of his damage is Bleed and Critical Hits. Iceman is immune to Bleed, and Ice Armor limits how much one hit can take. Be extra careful while he is Disarmed, when every hit is Critical.",
+                        "pathNodes": [
+                          "WEAPON - Nova Corps. Rocket",
+                          "DISARM - Dodge Specials",
+                          "DISARMED - Energy Vulnerability",
+                          "CAPTURE - Stun",
+                          "BERSERK - Sicarius",
+                          "Defender Bias (Aggressive)"
+                        ]
+                      },
+                      {
+                        "fightNumber": 4,
+                        "defender": "Silk",
+                        "classes": "Science",
+                        "primaryChamp": "Nick Fury",
+                        "backupChamp": "Shang-Chi",
+                        "notes": "She always Evades a Special if hers is ready. Landing 20 hits or a Critical Hit puts it on cooldown, so do that before you fire one. Both picks have class advantage.",
+                        "pathNodes": [
+                          "WEAPON - Nova Corps. Rocket",
+                          "DISARM - Dodge Specials",
+                          "DISARMED - Energy Vulnerability",
+                          "CAPTURE - Stun",
+                          "BERSERK - Sicarius",
+                          "Defender Bias (Aggressive)"
+                        ]
+                      },
+                      {
+                        "fightNumber": 5,
+                        "defender": "Scarlet Witch",
+                        "classes": "Mystic",
+                        "primaryChamp": "Human Torch",
+                        "backupChamp": "Anti-Venom",
+                        "notes": "Human Torch deals Energy Damage, has class advantage and is immune to her Incinerate and Coldsnap. Anti-Venom is immune to her Incinerate and Poison. Neither needs Buffs, which she would Nullify.",
+                        "pathNodes": [
+                          "WEAPON - Nova Corps. Rocket",
+                          "DISARM - Dodge Specials",
+                          "DISARMED - Energy Vulnerability",
+                          "CAPTURE - Stun",
+                          "BERSERK - Sicarius",
+                          "Defender Bias (Aggressive)"
+                        ]
+                      },
+                      {
+                        "fightNumber": 6,
+                        "defender": "Kate Bishop",
+                        "classes": "Skill",
+                        "primaryChamp": "Iceman",
+                        "backupChamp": "Magneto",
+                        "notes": "Do not hit her while she is Stunned: she Purifies it, Evades and answers with a Stun arrow. The Stun itself is enough to Capture the weapon, so Parry, step back and start again. Iceman is immune to her Coldsnap arrow, and Ice Armor blocks one Stun.",
+                        "pathNodes": [
+                          "WEAPON - Nova Corps. Rocket",
+                          "DISARM - Dodge Specials",
+                          "DISARMED - Energy Vulnerability",
+                          "CAPTURE - Stun",
+                          "BERSERK - Sicarius",
+                          "Defender Bias (Aggressive)"
+                        ]
                       }
                     ]
                   }
