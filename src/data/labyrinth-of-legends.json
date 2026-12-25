@@ -536,7 +536,7 @@
    "name": "Path 1 — Easy Path (First-Time Completion)",
    "count": 17,
    "roadblocks": "Ex. Colossus (Shortcut), Ex. Maestro (plus Magik, War Machine, Ant-Man)",
-   "order": "Red Hulk -> OML -> Elektra -> Ms. Marvel -> Unst. Colossus -> [Left-Right] Ex. Colossus -> Falcon -> Gamora -> Magik -> War Machine -> Ant-Man -> DPX -> Daredevil -> Venom -> Iron Fist -> Civil Warrior -> Ex. Maestro",
+   "order": "Red Hulk -> Old Man Logan -> Elektra -> Ms. Marvel -> Unstoppable Colossus -> Colossus -> Falcon -> Gamora -> Magik -> War Machine -> Ant-Man -> Deadpool (X-Force) -> Daredevil (Classic) -> Venom -> Iron Fist -> Civil Warrior -> Maestro",
    "strategy": "Best path for completion & all 3 Vol. 1 Carina's Challenges; Colossus shortcut skips Spider-Gwen, Vision & Red Cyclops.",
    "difficulty": {
     "rating": "3/5 - Hard",
@@ -544,66 +544,77 @@
    }
   },
   {
-   "name": "Path 2 — Inner Short Path (Star-Lord -> Rocket)",
-   "count": 14,
-   "roadblocks": "Ex. Star-Lord, Ex. Jane Foster, Ex. Daredevil (HK), Ex. Venompool, Ex. Dr. Strange, Ex. Ms. Marvel, Ex. Rocket, Ex. Maestro",
-   "order": "Red Hulk -> OML -> Elektra -> Ex. Star-Lord -> Ex. Thor (JF) -> Ex. Daredevil (HK) -> Ex. Venompool -> Ex. Dr. Strange -> Ex. Ms. Marvel -> Ex. Rocket Raccoon -> Venom -> Iron Fist -> Civil Warrior -> Ex. Maestro",
-   "strategy": "Bring Void/Human Torch for Dr. Strange, avoid blocking on Star-Lord & DD (HK), and bring buff-free raw DPS for Venompool.",
+   "name": "Inner Short Path (8 fights)",
+   "count": 8,
+   "roadblocks": "Ex. Star-Lord, Ex. Jane Foster, Ex. Daredevil (HK), Ex. Venompool, Ex. Doctor Strange, Ex. Ms. Marvel, Ex. Rocket, Ex. Maestro",
+   "order": "Star-Lord -> Thor (Jane Foster) -> Daredevil (Hell's Kitchen) -> Venompool -> Doctor Strange -> Ms. Marvel (Kamala Khan) -> Rocket Raccoon -> Maestro",
+   "strategy": "The no-Quake alternative for Carina's Challenges. It stays in the inner maze, so nearly every fight is Enigmatic. Bring Void/Human Torch for Doctor Strange, avoid blocking on Star-Lord & Daredevil (HK), and bring buff-free raw DPS for Venompool.",
    "difficulty": {
     "rating": "4/5 - Very Hard",
     "score": 4
    }
   },
   {
-   "name": "Path 3 — Abomination / Guillotine / Magneto / Vision",
+   "name": "Path 2 — Abomination and Guillotine",
+   "count": 15,
+   "roadblocks": "Ex. Star-Lord, Ex. Jane Foster, Ex. Abomination (Perm Poison), Ex. Guillotine (Perm Bleed), Ex. Venompool, Ex. Doctor Strange, Ex. Maestro",
+   "order": "Star-Lord -> Thor (Jane Foster) -> Abomination -> Unstoppable Colossus -> Vision (Age of Ultron) -> Spider-Gwen -> Cyclops (New Xavier School) -> Guillotine -> Falcon -> Gamora -> Venompool -> Doctor Strange -> Ms. Marvel (Kamala Khan) -> Rocket Raccoon -> Maestro",
+   "strategy": "Mandatory Double-Immune (Warlock, G2099, or ramped Ægon) for Abomination & Guillotine. Avoid blocking on Star-Lord, use buff-free raw DPS for Venompool, and bring Void or Human Torch for Doctor Strange.",
+   "difficulty": {
+    "rating": "5/5 - Roadblock",
+    "score": 5
+   }
+  },
+  {
+   "name": "Path 3 — Magneto and Moon Knight",
    "count": 17,
-   "roadblocks": "Ex. Abomination (Perm Poison), Ex. Guillotine (Perm Bleed), Ex. Magneto (#Metal stun), Ex. Vision (Dash Power Drain), Ex. Black Widow, Ex. Maestro",
-   "order": "Outer start -> Ex. Abomination -> Ex. Guillotine -> Ex. Magneto -> Ex. Vision -> Ex. Black Widow -> Ex. Dr. Strange -> outer exit -> Ex. Maestro",
-   "strategy": "Mandatory Double-Immune (Warlock, G2099, or ramped Ægon) for Abom & Guillotine; NEVER bring #Metal champs vs. Magneto!",
-   "difficulty": {
-    "rating": "5/5 - Roadblock",
-    "score": 5
-   }
-  },
-  {
-   "name": "Path 4 — Electro / Blue Cyclops / Rhino (Hardest Path)",
-   "count": 19,
-   "roadblocks": "Ex. Red Cyclops, Ex. Vision, Ex. Thor, Ex. Electro, Ex. Blue Cyclops (Hardest Fight!), Ex. Rhino (90% Phys Resist), Ex. Maestro",
-   "order": "Outer start -> Ex. Cyclops (New Xavier) -> Ex. Vision -> Ex. Thor -> Ex. Electro -> Ex. Cyclops (Blue Team) -> Ex. Rhino -> Venom -> Iron Fist -> Civil Warrior -> Ex. Maestro",
-   "strategy": "Hardest exploration lane! Bring AAR/non-contact for Electro (Ægon, Omega Red, Namor), Energy/SP3 for Rhino, and Ghost/Kitty/Ægon for Blue Cyclops.",
-   "difficulty": {
-    "rating": "5/5 - Roadblock",
-    "score": 5
-   }
-  },
-  {
-   "name": "Path 5 — Groot / Juggernaut / Hulkbuster / Black Widow",
-   "count": 14,
-   "roadblocks": "Ex. Groot, Ex. BPCW, Ex. Juggernaut (Infinite Unstoppable), Ex. Hulkbuster (Block Reflect), Ex. Black Widow, Ex. Maestro",
-   "order": "Outer start -> Ex. Groot -> Ex. BPCW -> Ex. Juggernaut -> Ex. Hulkbuster -> Ex. Black Widow -> Ex. Dr. Strange -> Ex. Maestro",
-   "strategy": "Bait/counter-Heavy Juggernaut (or bring Slow!), NEVER hit Hulkbuster's block, and wait 3s after Black Widow's specials.",
+   "roadblocks": "Ex. Magneto (#Metal stun), Ex. Daredevil (HK), Ex. Miles Morales, Ex. Black Widow, Ex. Doctor Strange, Ex. Moon Knight, Ex. Maestro",
+   "order": "Red Hulk -> Old Man Logan -> Elektra -> Ms. Marvel -> Unstoppable Colossus -> Vision (Age of Ultron) -> Spider-Gwen -> Cyclops (New Xavier School) -> Falcon -> Magneto -> Daredevil (Hell's Kitchen) -> Spider-Man (Miles Morales) -> Black Widow -> Doctor Strange -> Moon Knight -> Rocket Raccoon -> Maestro",
+   "strategy": "NEVER bring #Metal champs vs. Magneto! Avoid blocking on Daredevil (HK), use SP1/SP2 to clear Miles's buffs, wait 3s after Black Widow's specials, bring Void or Human Torch for Doctor Strange, and avoid the New Moon phase on Moon Knight.",
    "difficulty": {
     "rating": "4/5 - Very Hard",
     "score": 4
    }
   },
   {
-   "name": "Path 6 — Agent Venom / Miles / Blue Cyclops / Ultron",
-   "count": 10,
-   "roadblocks": "Ex. Agent Venom (3s Incinerate), Ex. DD (HK), Ex. Miles Morales, Ex. Venompool, Ex. Blue Cyclops, Ex. Ultron, Ex. Maestro",
-   "order": "Inner start -> Ex. Agent Venom -> Ex. DD (HK) -> Ex. Miles Morales -> Ex. Venompool -> Ex. Cyclops (Blue Team) -> Ex. Ultron (AoU) -> Venom -> Iron Fist -> Civil Warrior -> Ex. Maestro",
-   "strategy": "Short fight count, brutal Enigmatics: stay aggressive on Agent Venom to pass the 3s timer, use SP1/SP2 to clear Miles buffs, Medusa/Magneto for Ultron.",
+   "name": "Path 4 — Groot, Electro and Rhino (Hardest Path)",
+   "count": 19,
+   "roadblocks": "Ex. Groot, Ex. Vision (Dash Power Drain), Ex. Thor, Ex. Electro, Ex. Black Widow, Ex. Blue Cyclops (Hardest Fight!), Ex. Rhino (90% Phys Resist), Ex. Maestro",
+   "order": "Red Hulk -> Old Man Logan -> Elektra -> Ms. Marvel -> Unstoppable Colossus -> Vision (Age of Ultron) -> Spider-Gwen -> Cyclops (New Xavier School) -> Groot -> Vision -> Thor -> Electro -> Black Widow -> Cyclops (Blue Team) -> Rhino -> Venom -> Iron Fist -> Civil Warrior -> Maestro",
+   "strategy": "Hardest exploration lane! Bring AAR/non-contact for Electro (Ægon, Omega Red, Namor), Energy/SP3 for Rhino, and Ghost/Kitty/Ægon for Blue Cyclops. Avoid triggering Regeneration against Groot, Willpower included.",
    "difficulty": {
     "rating": "5/5 - Roadblock",
     "score": 5
    }
   },
   {
-   "name": "Path 7 — Outer-Right Detour (OG Spider-Man / X-23)",
+   "name": "Path 5 — Juggernaut and Hulkbuster",
+   "count": 14,
+   "roadblocks": "Ex. BPCW, Ex. Vision (Dash Power Drain), Ex. Juggernaut (Infinite Unstoppable), Ex. Hulkbuster (Block Reflect), Ex. Black Widow, Ex. Doctor Strange, Ex. Maestro",
+   "order": "Red Hulk -> Old Man Logan -> Elektra -> Ms. Marvel -> Unstoppable Colossus -> Black Panther (Civil War) -> Vision -> Juggernaut -> Hulkbuster -> Black Widow -> Doctor Strange -> Ms. Marvel (Kamala Khan) -> Rocket Raccoon -> Maestro",
+   "strategy": "Bait/counter-Heavy Juggernaut (or bring Slow!), NEVER hit Hulkbuster's block, and wait 3s after Black Widow's specials. Bring Void or Human Torch for Doctor Strange.",
+   "difficulty": {
+    "rating": "4/5 - Very Hard",
+    "score": 4
+   }
+  },
+  {
+   "name": "Path 6 — Agent Venom and Ultron",
+   "count": 10,
+   "roadblocks": "Ex. Star-Lord, Ex. Agent Venom (3s Incinerate), Ex. Daredevil (HK), Ex. Venompool, Ex. Blue Cyclops, Ex. Ultron, Ex. Maestro",
+   "order": "Star-Lord -> Agent Venom -> Daredevil (Hell's Kitchen) -> Venompool -> Cyclops (Blue Team) -> Ultron -> Venom -> Iron Fist -> Civil Warrior -> Maestro",
+   "strategy": "Short fight count, brutal Enigmatics: stay aggressive on Agent Venom to pass the 3s timer, use buff-free raw DPS for Venompool, Ghost/Kitty/Ægon for Blue Cyclops, and Medusa/Magneto for Ultron.",
+   "difficulty": {
+    "rating": "5/5 - Roadblock",
+    "score": 5
+   }
+  },
+  {
+   "name": "Path 7 — Easy Path with Spider-Man and X-23",
    "count": 19,
-   "roadblocks": "Ex. Spider-Gwen, Ex. Vision, Ex. Moon Knight, Ex. OG Spider-Man (100% Evade!), Ex. Wolverine X-23 (Massive Regen!), Ex. Maestro",
-   "order": "Easy Path start -> Unst. Colossus -> Ex. Spider-Gwen -> Ex. Vision -> Ex. Moon Knight -> Ex. OG Spider-Man -> Ex. X-23 -> Falcon -> War Machine -> Ant-Man -> Daredevil -> Venom -> Iron Fist -> Civil Warrior -> Ex. Maestro",
-   "strategy": "Mandatory Evade counter for OG Spider-Man (Venom solos!) and Heal Reversal for X-23 (Void solos in ~140 hits!). Avoid New Moon phase for Moon Knight.",
+   "roadblocks": "Ex. Colossus, Ex. OG Spider-Man (100% Evade!), Ex. Wolverine X-23 (Massive Regen!), Ex. Maestro",
+   "order": "Red Hulk -> Old Man Logan -> Elektra -> Ms. Marvel -> Unstoppable Colossus -> Colossus -> Falcon -> Gamora -> Magik -> War Machine -> Spider-Man (Classic) -> Ant-Man -> Deadpool (X-Force) -> Daredevil (Classic) -> Wolverine (X-23) -> Venom -> Iron Fist -> Civil Warrior -> Maestro",
+   "strategy": "Path 1 again, with two short detours. Mandatory Evade counter for OG Spider-Man (Venom solos!) and Heal Reversal for X-23 (Void solos in ~140 hits!).",
    "difficulty": {
     "rating": "4/5 - Very Hard",
     "score": 4
@@ -1003,5 +1014,6 @@
    "difficulty": "4/5 - Very Hard",
    "verdict": "Not Recommended (Turn OFF)"
   }
- ]
+ ],
+ "pathsNote": "Paths 1 to 7 are the same as runs 1 to 7 on the map. The Inner Short Path is an extra route and is not needed for exploration."
 }
