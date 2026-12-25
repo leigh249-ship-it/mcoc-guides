@@ -5295,6 +5295,7 @@
               "pathGuide": {
                 "recommendedTeam": "Juggernaut, Ægon, Doctor Doom, Professor X, Mister Sinister, Hercules, Cosmic Ghost Rider, Warlock, Wiccan, Moondragon",
                 "globalNotes": "No quest-wide node. Choice Node available between Sentinel and The Grandmaster.",
+                "tipsEstimated": true,
                 "paths": [
                   {
                     "name": "Easy Path (Path A — Cosmic Lane)",
@@ -5393,6 +5394,109 @@
                         "primaryChamp": "Ægon",
                         "backupChamp": "Doctor Doom",
                         "notes": "Low-PI (8,805) pre-boss fight right before the Choice Node.",
+                        "pathNodes": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Hard path (Cable to Killmonger)",
+                    "team": "Colossus, Cosmic Ghost Rider, Corvus Glaive, Doctor Doom, Captain America (Infinity War)",
+                    "notes": "This path is about reaching Killmonger with a healthy Bleed-immune champion. The map lists no nodes on the other fights (tap a defender in game to check), so save your best Bleed-immune champion and your potions for him. Killmonger takes no damage from Debuffs, and he heals 10% of his Health instead of being knocked out unless you have just knocked him down. Colossus suits him well, so use him early on only if you can keep him healthy.",
+                    "fights": [
+                      {
+                        "fightNumber": 1,
+                        "defender": "Cable (Legacy)",
+                        "classes": "Mutant",
+                        "primaryChamp": "Peni Parker",
+                        "backupChamp": "Colossus",
+                        "notes": "Both picks are immune to his Incinerate, and Peni Parker has class advantage. Special 1 cannot be Evaded and still weakens you through a block, so try to make him use it from a distance.",
+                        "pathNodes": []
+                      },
+                      {
+                        "fightNumber": 2,
+                        "defender": "Yondu",
+                        "classes": "Tech",
+                        "primaryChamp": "Corvus Glaive",
+                        "backupChamp": "King Groot",
+                        "notes": "His arrow can inflict Rupture through your block, so dodge rather than block. His Debuffs slow your Power gain. King Groot can spend Furies to Purify them. Leave Armor Up champions out, because he can steal it. Both picks have class advantage.",
+                        "pathNodes": []
+                      },
+                      {
+                        "fightNumber": 3,
+                        "defender": "Squirrel Girl",
+                        "classes": "Skill",
+                        "primaryChamp": "Colossus",
+                        "backupChamp": "Magneto (House of X)",
+                        "notes": "Almost all of her damage is Bleed, and it goes through block. Both picks are immune to Bleed and have class advantage.",
+                        "pathNodes": []
+                      },
+                      {
+                        "fightNumber": 4,
+                        "defender": "Proxima Midnight",
+                        "classes": "Cosmic",
+                        "primaryChamp": "Doctor Doom",
+                        "backupChamp": "Kushala",
+                        "notes": "Both picks have class advantage. Finish quickly, before she completes her missions, and dodge Specials 2 and 3, which always Stun.",
+                        "pathNodes": []
+                      },
+                      {
+                        "fightNumber": 5,
+                        "defender": "Juggernaut",
+                        "classes": "Mystic",
+                        "primaryChamp": "Captain America (Infinity War)",
+                        "backupChamp": "Human Torch",
+                        "notes": "Captain America Nullifies Unstoppable Buffs on hit while Kinetically Charged, and he Glances Mystic attacks. Both picks have class advantage. Do not bring champions who depend on Buffs, because Juggernaut can Nullify them.",
+                        "pathNodes": []
+                      },
+                      {
+                        "fightNumber": 6,
+                        "defender": "Winter Soldier",
+                        "classes": "Skill",
+                        "primaryChamp": "Colossus",
+                        "backupChamp": "Magneto (House of X)",
+                        "notes": "All of his Specials can inflict Bleed, and both picks are immune to it with class advantage. Colossus is also immune to the Incinerate from his Incendiary ammo.",
+                        "pathNodes": []
+                      },
+                      {
+                        "fightNumber": 7,
+                        "defender": "Vulture",
+                        "classes": "Tech",
+                        "primaryChamp": "Cosmic Ghost Rider",
+                        "backupChamp": "Corvus Glaive",
+                        "notes": "Cosmic Ghost Rider is immune to his Incinerate. Use Special 2 rather than Special 1, because Vulture is immune to Incinerate too and gains Core Charge from it. After a dash back he may follow with a Raptor Strike that drains half your Power. Dodge it, because blocking it makes your next attack Miss.",
+                        "pathNodes": []
+                      },
+                      {
+                        "fightNumber": 8,
+                        "defender": "Ultron",
+                        "classes": "Tech",
+                        "primaryChamp": "Cosmic Ghost Rider",
+                        "backupChamp": "King Groot",
+                        "notes": "He Evades for 1.5 seconds every 7 seconds, and nothing you do to his Ability Accuracy stops it, so keep combos short. Below 50% and again below 25% Health he starts to repair himself. Save a Stun for each one, because it cancels the healing. He is immune to Bleed and Poison.",
+                        "pathNodes": []
+                      },
+                      {
+                        "fightNumber": 9,
+                        "defender": "Killmonger",
+                        "classes": "Skill",
+                        "primaryChamp": "Colossus",
+                        "backupChamp": "Magneto (House of X)",
+                        "notes": "Blocking his attacks puts 5 Bleeds on you, so both picks are Bleed immune, which also stops his Special 3 from working. He starts with 3 Indestructible and Unstoppable Charges, so play safe until they are used up. Knock him down with Heavy Attacks all through the fight: each knockdown turns his Knockout Shield off for longer, from 0.8 seconds up to 5.6. When he is nearly out of Health, knock him down once more and finish him before the shield returns. No hit can take more than 2.5% of his Health, and every hit that reaches that limit gives him a Fury. At 5 of those his attacks become Unblockable, so avoid throwing your biggest hits until the end.",
+                        "pathNodes": [
+                          "Lifecycle - 3",
+                          "Rage 2.5",
+                          "Soft Guard - 3",
+                          "Sharpened Claws - 1",
+                          "Wakanda Leadership"
+                        ]
+                      },
+                      {
+                        "fightNumber": 10,
+                        "defender": "Sentinel",
+                        "classes": "Tech",
+                        "primaryChamp": "Cosmic Ghost Rider",
+                        "backupChamp": "Corvus Glaive",
+                        "notes": "No nodes on this one. He grows stronger when you repeat yourself, so vary your combos and finish quickly. He is immune to Bleed, Poison and Armor Break. Spend no more Health than you need to: the Choice Node and The Grandmaster are next.",
                         "pathNodes": []
                       }
                     ]
